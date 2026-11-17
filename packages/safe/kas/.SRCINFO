@@ -1,0 +1,19 @@
+pkgbase = kas
+	pkgdesc = Setup tool for bitbake based projects
+	pkgver = 5.4
+	pkgrel = 1
+	url = https://github.com/siemens/kas
+	arch = any
+	license = CUSTOM
+	makedepends = python-setuptools
+	depends = python
+	depends = python-yaml
+	depends = python-distro
+	depends = python-jsonschema
+	depends = python-kconfiglib
+	depends = python-gitpython
+	optdepends = libnewt: text based ui of menu plugin
+	source = kas-5.4.tar.gz::https://github.com/siemens/kas/archive/refs/tags/5.4.tar.gz
+	sha512sums = 5bf549ec9f8bccaa2adfd77387e3a267a5afe281f30efb0a3b3d116a47e1d87fc3bcfeeedd5f08d0bacfda97fe5aa39f7fdb6ea6a30f15e99ad6473b442bec8b
+
+pkgname = kas

@@ -1,0 +1,25 @@
+pkgbase = tund-bin
+	pkgdesc = Lightweight virtual LAN tool that creates a private IPv4 subnet over UDP. Hub-and-spoke architecture, TUN interface, SipHash-2-4 auth and written in C.
+	pkgver = 3.0
+	pkgrel = 1
+	url = https://github.com/danterolle/tund
+	arch = x86_64
+	license = MIT
+	depends = glibc
+	provides = tund
+	conflicts = tund
+	options = !strip
+	source = LICENSE-3.0::https://raw.githubusercontent.com/danterolle/tund/v3.0/LICENSE
+	source = README-3.0.md::https://raw.githubusercontent.com/danterolle/tund/v3.0/README.md
+	source = USAGE-3.0.md::https://raw.githubusercontent.com/danterolle/tund/v3.0/docs/USAGE.md
+	source = TECHNICAL-3.0.md::https://raw.githubusercontent.com/danterolle/tund/v3.0/docs/TECHNICAL.md
+	source = TROUBLESHOOTING-3.0.md::https://raw.githubusercontent.com/danterolle/tund/v3.0/docs/TROUBLESHOOTING.md
+	sha256sums = c01a423b28a33749256456bc1a70597afc875614705f78dd5cc4face0f994933
+	sha256sums = a4e165b147222b227c5a1b9b2b6c64571537cc5ca0d8cce505022c1f66aff2f5
+	sha256sums = 42d18c790d670d754e13a989ca84a04f0c604ffd20ef1224b18649dcd1989416
+	sha256sums = 40d562b9473f7acc44c7068207b2878bf5c6ed25dc7780d031d746931a078bff
+	sha256sums = 80d829722d8fed51a3e08b7727b5403f721de904fbc5f6fd02b2fbdbfef6b17f
+	source_x86_64 = tund-x86_64-3.0::https://github.com/danterolle/tund/releases/download/v3.0/tund-cli-linux-x86_64
+	sha256sums_x86_64 = b4f6502fe345cbc74b0d0db80ac112264ed08b58611cd7d2fb5554d63a368086
+
+pkgname = tund-bin

@@ -1,0 +1,28 @@
+pkgbase = mingw-w64-librsvg
+	pkgdesc = SVG rendering library (mingw-w64)
+	pkgver = 2.62.3
+	pkgrel = 1
+	url = https://wiki.gnome.org/action/show/Projects/LibRsvg
+	arch = any
+	license = LGPL-2.1-or-later
+	makedepends = cargo-c
+	makedepends = mingw-w64-meson
+	makedepends = mingw-w64-rust>=1.58
+	makedepends = mingw-w64-wine
+	makedepends = gdk-pixbuf2
+	makedepends = gobject-introspection
+	makedepends = git
+	depends = mingw-w64-gdk-pixbuf2
+	depends = mingw-w64-pango
+	depends = mingw-w64-cairo
+	depends = mingw-w64-libxml2
+	depends = mingw-w64-freetype2
+	options = !strip
+	options = staticlibs
+	options = !buildflags
+	source = git+https://gitlab.gnome.org/GNOME/librsvg.git#tag=2.62.3
+	source = 0002-avoid-link-whole.patch
+	b2sums = 63d921e517bb95362259f477cacfbafcf788ed9f40fe15697f10b0dfdff32831c7963eb4fce65ab03ad94790555741f6450f275713a9ae9aca7ceb27af653e85
+	b2sums = b9219e64e605b7d92bee720882496c5c03872a61c1f1bce6ff4673df75b282aec920c2befcd3a81a1bd401a7c33f8f29f8846a91e30ae2886d29c9b74b71650c
+
+pkgname = mingw-w64-librsvg

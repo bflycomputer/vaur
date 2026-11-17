@@ -1,0 +1,13 @@
+diff -ura lameta-3.0.18-betaorig/package.json lameta-3.0.18-betanew/package.json
+--- lameta-3.0.18-betaorig/package.json	2026-05-29 07:14:23.686125283 +0200
++++ lameta-3.0.18-betanew/package.json	2026-05-29 07:15:38.308913428 +0200
+@@ -259,9 +259,6 @@
+     "xmllint-wasm": "^4.0.2",
+     "xpath": "^0.0.33"
+   },
+-  "engines": {
+-    "node": "22.16.0"
+-  },
+   "debug": {
+     "env": {
+       "VITE_DEV_SERVER_URL": "http://127.0.0.1:7777"

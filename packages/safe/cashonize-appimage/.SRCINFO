@@ -1,0 +1,14 @@
+pkgbase = cashonize-appimage
+	pkgdesc = A Bitcoin Cash (BCH) Wallet which supports CashTokens, WalletConnect and CashConnect.
+	pkgver = 0.15.2
+	pkgrel = 1
+	url = https://cashonize.com/
+	arch = x86_64
+	depends = fuse2
+	provides = cashonize
+	conflicts = cashonize
+	options = !strip
+	source = https://github.com/cashonize/cashonize-wallet/releases/download/v0.15.2/Cashonize-0.15.2.AppImage
+	sha512sums = a1391dc51156faff6855cce0a833b3fc14253da962163112193c1f99c5c46c3e7fd830371ef9fa087b6231f1ef551c3efadcd1a1cafd9d254da3c43dc21fd5a4
+
+pkgname = cashonize-appimage

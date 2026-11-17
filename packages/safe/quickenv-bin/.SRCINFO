@@ -1,0 +1,18 @@
+pkgbase = quickenv-bin
+	pkgdesc = An unintrusive environment manager
+	pkgver = 0.5.0
+	pkgrel = 1
+	url = https://codeberg.org/untitaker/quickenv
+	arch = x86_64
+	license = MIT
+	depends = glibc
+	provides = quickenv
+	conflicts = quickenv
+	source = README-0.5.0.md::https://codeberg.org/untitaker/quickenv/raw/tag/0.5.0/README.md
+	source = LICENSE-0.5.0::https://codeberg.org/untitaker/quickenv/raw/tag/0.5.0/LICENSE
+	sha256sums = 3c5518a7b2413c314a075207cc4266bc50751a64a2178e0df1229a9cc321831d
+	sha256sums = 4b513c329b9e11c30ce64d9cc38113f6dc758116cd90c01fc4e5e7628829144b
+	source_x86_64 = quickenv-x86_64-0.5.0.tgz::https://codeberg.org/untitaker/quickenv/releases/download/0.5.0/quickenv-0.5.0-x86_64-unknown-linux-gnu.tar.gz
+	sha256sums_x86_64 = 1a6477dc4f556c099de4d81f141e26dcc581f715c86246a9b8941a018eb9e8d4
+
+pkgname = quickenv-bin

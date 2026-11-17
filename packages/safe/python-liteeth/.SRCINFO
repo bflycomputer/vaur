@@ -1,0 +1,20 @@
+pkgbase = python-liteeth
+	pkgdesc = Small footprint and configurable Ethernet core
+	pkgver = 2025.08
+	pkgrel = 1
+	url = https://github.com/enjoy-digital/liteeth
+	arch = any
+	license = BSD-2-Clause
+	checkdepends = python-pytest
+	makedepends = python-build
+	makedepends = python-installer
+	makedepends = python-setuptools
+	makedepends = python-wheel
+	depends = python
+	depends = python-pyyaml
+	depends = python-migen
+	depends = python-litex
+	source = python-liteeth-2025.08.tar.gz::https://github.com/enjoy-digital/liteeth/archive/refs/tags/2025.08.tar.gz
+	sha256sums = b2085b9b0ad2808c07ac8d52e4777ff1217d4c7d67994153e58cfd2991dbd107
+
+pkgname = python-liteeth

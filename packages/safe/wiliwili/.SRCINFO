@@ -1,0 +1,33 @@
+pkgbase = wiliwili
+	pkgdesc = 专为手柄控制设计的第三方跨平台B站客户端
+	pkgver = 1.6.0
+	pkgrel = 1
+	url = https://github.com/xfangfang/wiliwili
+	arch = x86_64
+	arch = aarch64
+	license = GPL-3.0-or-later
+	makedepends = cmake
+	makedepends = git
+	makedepends = libxi
+	makedepends = libxinerama
+	makedepends = ninja
+	makedepends = python
+	makedepends = wayland-protocols
+	depends = curl
+	depends = dbus
+	depends = fmt
+	depends = gcc-libs
+	depends = glibc
+	depends = hicolor-icon-theme
+	depends = libwebp
+	depends = mpv
+	depends = opencc
+	depends = openssl
+	depends = pystring
+	depends = qrcodegencpp-cmake
+	depends = tinyxml2
+	depends = zlib
+	source = wiliwili::git+https://github.com/xfangfang/wiliwili.git#tag=v1.6.0
+	b2sums = 4cbc2b1d5d043e1b570345bcc8d5d4e291e4339455a19602fa33f7bbc2fab17c40acf65ef5402b3961416edef63ed48aac4dad3c632fd9307134657ca4cecdaa
+
+pkgname = wiliwili

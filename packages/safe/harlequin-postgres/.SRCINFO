@@ -1,0 +1,19 @@
+pkgbase = harlequin-postgres
+	pkgdesc = The Postgres adapter for Harlequin
+	pkgver = 1.6.0
+	pkgrel = 3
+	url = https://harlequin.sh/
+	arch = any
+	license = MIT
+	makedepends = python-build
+	makedepends = python-installer
+	makedepends = python-hatchling
+	makedepends = python-wheel
+	depends = python
+	depends = harlequin
+	depends = python-psycopg-pool
+	options = !strip
+	source = https://files.pythonhosted.org/packages/source/h/harlequin_postgres/harlequin_postgres-1.6.0.tar.gz
+	b2sums = 97b9186b528b3f44014767082637a20810cbc873d3b40758072a95256fd1ca03eb36a62d9bb3231d6192fd5aaf9a5cebd6e03aa723cc5f8fae74b3b826e4babe
+
+pkgname = harlequin-postgres

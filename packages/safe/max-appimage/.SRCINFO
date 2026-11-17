@@ -1,0 +1,16 @@
+pkgbase = max-appimage
+	pkgdesc = MAX messenger.
+	pkgver = 26.1.4.11224
+	pkgrel = 1
+	url = https://max.ru
+	arch = x86_64
+	license = custom:max
+	optdepends = libappindicator-gtk3: tray icon
+	optdepends = libayatana-appindicator: tray icon
+	provides = max
+	conflicts = max
+	options = !strip
+	source_x86_64 = http://download.max.ru/electron/MAX.AppImage
+	sha256sums_x86_64 = 2a62165974fce37f268037823178cfaac4e5f81c215d5df8564109fff7378281
+
+pkgname = max-appimage

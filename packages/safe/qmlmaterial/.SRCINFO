@@ -1,0 +1,18 @@
+pkgbase = qmlmaterial
+	pkgdesc = Material Design 3 for QML
+	pkgver = 0.7.0
+	pkgrel = 1
+	url = https://github.com/hypengw/QmlMaterial
+	arch = x86_64
+	license = MIT
+	makedepends = git
+	makedepends = git-lfs
+	makedepends = cmake
+	depends = qt6-base
+	depends = qt6-declarative
+	depends = qt6-shadertools
+	provides = libqml_material.so
+	source = git+https://github.com/hypengw/QmlMaterial.git#tag=v0.7.0
+	sha256sums = 69cd07d637a291d3463907556a254c7d8322e97193e53de24e1bd42e40dd50fa
+
+pkgname = qmlmaterial

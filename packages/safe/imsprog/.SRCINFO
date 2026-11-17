@@ -1,0 +1,16 @@
+pkgbase = imsprog
+	pkgdesc = I2C, SPI and MicroWire EEPROM/flash chip programmer for CH341a devices.
+	pkgver = 1.8.3
+	pkgrel = 1
+	url = https://github.com/bigbigmdm/imsprog
+	arch = x86_64
+	license = GPL-3.0-only
+	makedepends = cmake>=3.10.0,
+	makedepends = qt5-tools
+	depends = libusb>=1.0.20
+	depends = qt5-base
+	depends = wget
+	source = https://github.com/bigbigmdm/imsprog/archive/refs/tags/v1.8.3.tar.gz
+	b2sums = 7af16b4f415ced3ebe742317431e75cd8613d7958ca2ce32a0caa611ee7564eeacfe796729bbb6712e66ad41bebfb5edbbb9874ae835fa97cad3b0c18faacf5f
+
+pkgname = imsprog

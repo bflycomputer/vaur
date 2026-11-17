@@ -1,0 +1,19 @@
+pkgbase = netronome-bin
+	pkgdesc = A modern network speed testing and monitoring tool
+	pkgver = 0.16.0
+	pkgrel = 1
+	url = https://github.com/autobrr/netronome
+	arch = x86_64
+	arch = aarch64
+	license = GPL-2.0-or-later
+	provides = netronome
+	conflicts = netronome
+	options = !strip
+	source = netronome.service
+	sha256sums = 5656181fd7951c3a7b20fa32777c7564101e5824fd2471521748ed52cb261cb5
+	source_x86_64 = netronome-x86_64-0.16.0.tgz::https://github.com/autobrr/netronome/releases/download/v0.16.0/netronome_0.16.0_linux_x86_64.tar.gz
+	sha256sums_x86_64 = 0d179ef53e187dcb5e3954438043e5017277e583036dc3696fb87731bb95d163
+	source_aarch64 = netronome-aarch64-0.16.0.tgz::https://github.com/autobrr/netronome/releases/download/v0.16.0/netronome_0.16.0_linux_arm64.tar.gz
+	sha256sums_aarch64 = 2359bb679f0ea4710ffa5df71e431b1d8839331031eefe336a026740442fc8ff
+
+pkgname = netronome-bin

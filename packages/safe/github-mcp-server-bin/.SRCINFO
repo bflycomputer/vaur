@@ -1,0 +1,19 @@
+pkgbase = github-mcp-server-bin
+	pkgdesc = GitHub's official MCP server which connects AI tools directly to GitHub's platform
+	pkgver = 2.1.0
+	pkgrel = 1
+	url = https://github.com/github/github-mcp-server
+	arch = aarch64
+	arch = i686
+	arch = x86_64
+	license = MIT
+	provides = github-mcp-server
+	conflicts = github-mcp-server
+	source_aarch64 = github-mcp-server_2.1.0_Linux_arm64.tar.gz::https://github.com/github/github-mcp-server/releases/download/v2.1.0/github-mcp-server_Linux_arm64.tar.gz
+	sha256sums_aarch64 = 34d5a268f65cd1e9b7107fa976f3571ccd575f9df00cec489fec79a039923a22
+	source_i686 = github-mcp-server_2.1.0_Linux_i386.tar.gz::https://github.com/github/github-mcp-server/releases/download/v2.1.0/github-mcp-server_Linux_i386.tar.gz
+	sha256sums_i686 = 3038e5915e7f1500de316f3ebb297ad111f004dd3e5d850b6679f6e7bf2e2b02
+	source_x86_64 = github-mcp-server_2.1.0_Linux_x86_64.tar.gz::https://github.com/github/github-mcp-server/releases/download/v2.1.0/github-mcp-server_Linux_x86_64.tar.gz
+	sha256sums_x86_64 = a442f9db287cea01008bcb55fe6bc0292270301046c3edbd1a8b22d6e4157b2b
+
+pkgname = github-mcp-server-bin

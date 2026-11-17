@@ -1,0 +1,22 @@
+pkgbase = sk1
+	pkgdesc = Open source vector graphics editor for prepress
+	pkgver = 2.0rc5
+	pkgrel = 1
+	epoch = 1
+	url = https://sk1project.net/
+	arch = i686
+	arch = x86_64
+	license = GPL3
+	depends = lcms2
+	depends = cairo
+	depends = imagemagick
+	depends = pango
+	depends = python2-wxpython3
+	depends = python2-cairo
+	depends = python2-pillow
+	depends = python2-reportlab
+	depends = python2-pycups
+	source = https://sourceforge.net/projects/fabiololix-os-archive/files/src/sk1-2.0rc5.tar.gz
+	sha256sums = 1f70dd490a62aad97118454bd18f13c3459dcbd910823835404d6b639f7ef637
+
+pkgname = sk1

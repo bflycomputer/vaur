@@ -1,0 +1,19 @@
+pkgbase = rsyncy-bin
+	pkgdesc = A status/progress bar for rsync
+	pkgver = 2.2.0
+	pkgrel = 1
+	url = https://github.com/laktak/rsyncy
+	arch = x86_64
+	license = MIT
+	depends = rsync
+	provides = rsyncy
+	conflicts = rsyncy
+	conflicts = rsyncy-git
+	source = LICENSE_2.2.0::https://raw.githubusercontent.com/laktak/rsyncy/v2.2.0/LICENSE
+	source = README_2.2.0.md::https://raw.githubusercontent.com/laktak/rsyncy/v2.2.0/README.md
+	sha256sums = b04ffed3126b1640db6a77dbf8990785723ffc59d07b808e663830f04768bbf5
+	sha256sums = eb7e5e8470e1572027ada671687f417634b020f390df9c631c1be221ebc13ac1
+	source_x86_64 = rsyncy_2.2.0_x86_64.tar.gz::https://github.com/laktak/rsyncy/releases/download/v2.2.0/rsyncy-linux-amd64.tar.gz
+	sha256sums_x86_64 = 956f2722e8614db66864aa063304d2694150ae70416105444692ef969cf17f5e
+
+pkgname = rsyncy-bin

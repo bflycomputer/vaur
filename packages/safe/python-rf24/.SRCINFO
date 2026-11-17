@@ -1,0 +1,16 @@
+pkgbase = python-rf24
+	pkgdesc = Python bindings for RF24 radio modules
+	pkgver = 1.5.0
+	pkgrel = 1
+	url = http://tmrh20.github.io/RF24/
+	arch = any
+	license = GPL2
+	makedepends = boost
+	makedepends = python-setuptools
+	depends = boost-libs
+	depends = python
+	depends = rf24
+	source = https://github.com/nRF24/RF24/archive/refs/tags/v1.5.0.tar.gz
+	sha256sums = fd66d5f4fa0b8153231b4863f4c9747aad4484e61461076919cb8dbaabfc8a36
+
+pkgname = python-rf24

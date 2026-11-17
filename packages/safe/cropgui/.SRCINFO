@@ -1,0 +1,18 @@
+pkgbase = cropgui
+	pkgdesc = A GTK GUI for lossless JPEG cropping
+	pkgver = 0.9
+	pkgrel = 3
+	url = https://codeberg.org/jepler/cropgui
+	arch = any
+	license = GPL-2.0-or-later
+	depends = gtk3
+	depends = python
+	depends = python-pillow
+	depends = python-gobject
+	depends = libjpeg-turbo
+	depends = perl-image-exiftool
+	depends = imagemagick
+	source = cropgui-0.9.tar.gz::https://codeberg.org/jepler/cropgui/archive/v0.9.tar.gz
+	sha256sums = 08f4414157157d438e8225678255724afebd498b07edb4281096d535e8ee2b0c
+
+pkgname = cropgui

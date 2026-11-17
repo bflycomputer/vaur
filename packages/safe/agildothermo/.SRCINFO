@@ -1,0 +1,22 @@
+pkgbase = agildothermo
+	pkgdesc = Monitor na bandeja: CPU, GPU, RAM, disco e rede (C++/Qt6, nativo Wayland)
+	pkgver = 2.0.0
+	pkgrel = 1
+	url = https://github.com/juglesbass/AgildoThermo
+	install = agildothermo.install
+	arch = x86_64
+	license = GPL-3.0-or-later
+	makedepends = cmake
+	makedepends = ninja
+	makedepends = librsvg
+	depends = gcc-libs
+	depends = glibc
+	depends = qt6-base
+	optdepends = nvidia-utils: sensores NVIDIA via nvidia-smi
+	optdepends = kde-cli-tools: kdesu para abrir Cheats como root
+	source = AgildoThermo-2.0.0.tar.gz::https://github.com/juglesbass/AgildoThermo/archive/refs/tags/v2.0.0.tar.gz
+	source = agildothermo-autostart.desktop
+	sha256sums = SKIP
+	sha256sums = 43d81b46fd58acf6604cac1dd31cc517d0bae9cf2868a777a1606beb74a03221
+
+pkgname = agildothermo

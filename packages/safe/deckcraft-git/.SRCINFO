@@ -1,0 +1,26 @@
+pkgbase = deckcraft-git
+	pkgdesc = vibe coded clean-room reimplementation of Microsoft PowerPoint (Git HEAD)
+	pkgver = 0.12.0.r5.g3a4e30e
+	pkgrel = 1
+	url = https://getartcraft.com/apps/deckcraft
+	arch = x86_64
+	license = MIT
+	license = Apache-2.0
+	makedepends = cargo
+	makedepends = git
+	depends = alsa-lib
+	depends = glibc
+	depends = hicolor-icon-theme
+	depends = libgcc
+	provides = deckcraft=0.12.0.r5.g3a4e30e
+	conflicts = deckcraft
+	source = git+https://github.com/storytold/deckcraft.git
+	sha256sums = SKIP
+
+pkgname = deckcraft-git
+	depends = alsa-lib
+	depends = glibc
+	depends = hicolor-icon-theme
+	depends = libgcc
+	depends = libasound.so
+	depends = libgcc_s.so

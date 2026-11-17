@@ -1,0 +1,11 @@
+_srvname=zapret2.service
+
+post_upgrade() {
+  if systemctl is-active --quiet $_srvname; then
+    systemctl restart $_srvname
+  fi
+}
+
+pre_remove() {
+  systemctl disable --now $_srvname
+}

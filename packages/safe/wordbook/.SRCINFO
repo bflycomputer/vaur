@@ -1,0 +1,27 @@
+pkgbase = wordbook
+	pkgdesc = A dictionary application built for GNOME.
+	pkgver = 1.0.0
+	pkgrel = 3
+	url = https://apps.gnome.org/Wordbook
+	arch = any
+	license = GPL-3.0-or-later
+	makedepends = blueprint-compiler
+	makedepends = git
+	makedepends = meson
+	depends = espeak-ng
+	depends = gtk4
+	depends = libadwaita
+	depends = python
+	depends = python-gobject
+	depends = python-pydantic
+	depends = python-rapidfuzz
+	depends = python-wn
+	noextract = english-wordnet-2025-plus.xml.gz
+	source = Wordbook-1.0.0.tar.gz::https://github.com/mufeedali/Wordbook/archive/refs/tags/1.0.0.tar.gz
+	source = https://github.com/globalwordnet/english-wordnet/releases/download/2025-edition/english-wordnet-2025-plus.xml.gz
+	source = subproject.patch
+	sha256sums = 529065472166c2992afa289280849a0190c2506dee3fc5ed6646db277aa20a69
+	sha256sums = 31f4af16c54b532fd5484d4cc33aee588a31bb5b70683ae8197842fde5b586bc
+	sha256sums = 135e9a631a0f11e65dd48d7d419efecc72b05969c3f211929684986dedb345cb
+
+pkgname = wordbook

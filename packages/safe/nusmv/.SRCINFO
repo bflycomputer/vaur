@@ -1,0 +1,19 @@
+pkgbase = nusmv
+	pkgdesc = A new symbolic model checker
+	pkgver = 2.7.1
+	pkgrel = 1
+	url = http://nusmv.fbk.eu/index.html
+	arch = i686
+	arch = x86_64
+	license = LGPL2.1
+	makedepends = python
+	makedepends = flex
+	makedepends = bison
+	makedepends = meson
+	depends = libxml2
+	depends = libedit
+	optdepends = perl: for scripts in /usr/share/nusmv/contrib/
+	source = http://nusmv.fbk.eu/distrib/2.7.1/NuSMV-2.7.1.tar.xz
+	sha256sums = f1e11931f71d98aa9b84181eed67db584d7111100c2e967c904a31c15f823f60
+
+pkgname = nusmv

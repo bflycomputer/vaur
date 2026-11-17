@@ -1,0 +1,20 @@
+pkgbase = python-pycaption
+	pkgdesc = Python module to read/write popular video caption formats
+	pkgver = 2.3.16
+	pkgrel = 1
+	url = https://github.com/pbs/pycaption
+	arch = any
+	license = Apache-2.0
+	checkdepends = python-pytest
+	checkdepends = python-pytest-lazy-fixture
+	makedepends = python-setuptools
+	makedepends = python-build
+	makedepends = python-installer
+	makedepends = python-wheel
+	depends = python-beautifulsoup4
+	depends = python-lxml
+	depends = python-cssutils
+	source = python-pycaption-2.3.16.tar.gz::https://github.com/pbs/pycaption/archive/2.3.16.tar.gz
+	sha512sums = 1851ca107e7b7df5431fa09d921b1ce736a0e0dd7416d1428083078605ab4e2a5eb21f4f21eeb128d41865fb8bd7567f269a36b9ccd9172e1c969f28541fff50
+
+pkgname = python-pycaption

@@ -1,0 +1,18 @@
+pkgbase = weakauras-companion-bin
+	pkgdesc = A cross-platform application built to provide the missing link between Wago.io and World of Warcraft.
+	pkgver = 5.3.1
+	pkgrel = 1
+	url = https://github.com/WeakAuras/WeakAuras-Companion
+	arch = x86_64
+	license = GPL2
+	depends = libxshmfence
+	depends = nss
+	depends = at-spi2-atk
+	depends = atk
+	depends = libdrm
+	depends = gdk-pixbuf2
+	depends = gtk3
+	source = https://github.com/WeakAuras/WeakAuras-Companion/releases/download/v5.3.1/weakauras-companion_5.3.1_amd64.deb
+	sha512sums = 6170807926daf26297de896c213e52e0a938c7431bae79e63ea9a87106b12e0f71bb00d26e9de84a27b3db172b38f9ced765e58b7e734703e8dbf8548d01e47a
+
+pkgname = weakauras-companion-bin

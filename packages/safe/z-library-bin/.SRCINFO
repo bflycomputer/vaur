@@ -1,0 +1,20 @@
+pkgbase = z-library-bin
+	pkgdesc = Z-library application
+	pkgver = 3.3.1
+	pkgrel = 1
+	url = https://z-lib.fm/z-access
+	arch = x86_64
+	license = ISC
+	depends = gtk3
+	depends = libnotify
+	depends = nss
+	depends = libxss
+	depends = libxtst
+	depends = at-spi2-core
+	depends = util-linux-libs
+	depends = libsecret
+	depends = libappindicator-gtk3
+	source = https://s3proxy-alp.cdn-zlib.sk/swfs_second_public_files/soft/desktop/Z-Library_3.3.1_amd64.deb
+	sha256sums = SKIP
+
+pkgname = z-library-bin

@@ -1,0 +1,23 @@
+pkgbase = altersend-bin
+	pkgdesc = Private peer-to-peer file transfer application (prebuilt binary)
+	pkgver = 2.0.0
+	pkgrel = 1
+	url = https://altersend.com/
+	arch = x86_64
+	arch = aarch64
+	license = Apache-2.0
+	depends = gtk3
+	depends = libnotify
+	depends = libsecret
+	depends = libxss
+	depends = nss
+	provides = altersend
+	conflicts = altersend
+	conflicts = altersend-git
+	options = !strip
+	source_x86_64 = AlterSend-x86_64.AppImage::https://github.com/denislupookov/altersend/releases/download/v2.0.0/AlterSend-x86_64.AppImage
+	sha256sums_x86_64 = 74cb05a1cac649767c09537aa457467914c0a47a6fc214915b78c0e91a7a3dda
+	source_aarch64 = AlterSend-arm64.AppImage::https://github.com/denislupookov/altersend/releases/download/v2.0.0/AlterSend-arm64.AppImage
+	sha256sums_aarch64 = a45c0eeaa3768da6f0df3544fcc72e0da0e9739229b76df0a9b2c3ff59d9b68b
+
+pkgname = altersend-bin

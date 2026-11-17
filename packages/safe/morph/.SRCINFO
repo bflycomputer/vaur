@@ -1,0 +1,26 @@
+pkgbase = morph
+	pkgdesc = Modern music player with dynamic UI and QML theme support
+	pkgver = 0.2.4
+	pkgrel = 1
+	url = https://github.com/lizapropanol/morph
+	arch = x86_64
+	license = GPL3
+	makedepends = cmake
+	makedepends = gcc
+	depends = qt6-base
+	depends = qt6-declarative
+	depends = qt6-multimedia
+	depends = qt6-svg
+	depends = qt6-5compat
+	depends = gst-plugins-good
+	depends = gst-plugins-bad
+	depends = gst-plugins-ugly
+	depends = gst-libav
+	depends = hicolor-icon-theme
+	depends = yt-dlp
+	depends = ffmpeg
+	depends = openssl
+	source = https://github.com/lizapropanol/morph/archive/refs/tags/v0.2.4.tar.gz
+	sha256sums = 865d6ab682bb277996baeb1c1ce7af81890a9e16b1ee7700b8d658d665c18cef
+
+pkgname = morph

@@ -1,0 +1,19 @@
+pkgbase = diodon
+	pkgdesc = GTK+ clipboard manager
+	pkgver = 1.14.0
+	pkgrel = 1
+	url = https://github.com/diodon-dev/diodon
+	arch = x86_64
+	license = GPL-2.0-or-later
+	makedepends = gobject-introspection
+	makedepends = meson
+	makedepends = vala
+	makedepends = xorg-server-xvfb
+	depends = gtk3
+	depends = libayatana-appindicator
+	depends = libpeas
+	depends = zeitgeist
+	source = diodon-1.14.0.tar.gz::https://github.com/diodon-dev/diodon/archive/refs/tags/1.14.0.tar.gz
+	sha256sums = b4cae905261ac0cca099f04b0de8463f1d289c0295c9ea2df521eda03af1055e
+
+pkgname = diodon

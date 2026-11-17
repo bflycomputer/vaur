@@ -1,0 +1,20 @@
+pkgbase = libkeyfinder-git
+	pkgdesc = Musical key detection for digital audio.
+	pkgver = 2.2.8.r10.g941e517
+	pkgrel = 1
+	url = https://github.com/mixxxdj/libkeyfinder
+	arch = i686
+	arch = x86_64
+	license = GPL-3.0-or-later
+	makedepends = ninja
+	makedepends = git
+	makedepends = cmake
+	depends = fftw
+	depends = gcc-libs
+	depends = glibc
+	provides = libkeyfinder
+	conflicts = libkeyfinder
+	source = libkeyfinder-git::git+https://github.com/mixxxdj/libkeyfinder.git
+	sha256sums = SKIP
+
+pkgname = libkeyfinder-git

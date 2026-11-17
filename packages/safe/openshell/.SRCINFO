@@ -1,0 +1,27 @@
+pkgbase = openshell
+	pkgdesc = The safe, private runtime for autonomous AI agents.
+	pkgver = 0.1.8
+	pkgrel = 1
+	url = https://github.com/NVIDIA/OpenShell
+	install = openshell.install
+	arch = x86_64
+	arch = aarch64
+	license = Apache-2.0
+	checkdepends = openssh
+	makedepends = cargo
+	makedepends = cmake
+	makedepends = pandoc
+	depends = z3
+	depends = sqlite
+	depends = git
+	optdepends = bash-completion: bash completions
+	optdepends = docker: compute driver
+	optdepends = podman: compute driver
+	optdepends = openssh: ssh access and port forwarding
+	conflicts = openshell-bin
+	conflicts = openshell-git
+	options = !lto
+	source = openshell-0.1.8.tar.gz::https://github.com/NVIDIA/OpenShell/archive/refs/tags/v0.1.8.tar.gz
+	b2sums = 8351f3736d43294c670859d8a44b72eefb0a059ccdae8bd106f833cfef8bcd410fa5e19ce2e6076328e3a9ee173f6087d262638b58fecdf373ca8e0a5caa5664
+
+pkgname = openshell

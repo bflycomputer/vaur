@@ -1,0 +1,15 @@
+pkgbase = fastwc
+	pkgdesc = fastwc, a fast wc rewrite, builds from source
+	pkgver = 23
+	pkgrel = 1
+	url = https://github.com/CallMeAlphabet/fastwc
+	arch = x86_64
+	license = Apache-2.0
+	makedepends = rustup
+	depends = gcc-libs
+	provides = fastwc
+	conflicts = fastwc-bin
+	source = fastwc-23-00233f1f7ec59f19e0b96f2f22e48d41b20f2170.tar.gz::https://github.com/CallMeAlphabet/fastwc/archive/00233f1f7ec59f19e0b96f2f22e48d41b20f2170.tar.gz
+	sha256sums = SKIP
+
+pkgname = fastwc

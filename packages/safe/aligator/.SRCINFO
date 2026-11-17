@@ -1,0 +1,26 @@
+pkgbase = aligator
+	pkgdesc = A versatile and efficient framework for constrained trajectory optimization
+	pkgver = 0.19.0
+	pkgrel = 1
+	url = https://github.com/Simple-Robotics/aligator
+	arch = i686
+	arch = x86_64
+	license = BSD-2-Clause
+	makedepends = cmake
+	makedepends = eigen
+	makedepends = fmt
+	makedepends = boost
+	makedepends = benchmark
+	makedepends = python-pytest
+	depends = boost-libs
+	depends = eigenpy
+	depends = pinocchio
+	depends = crocoddyl
+	depends = mimalloc
+	optdepends = doxygen
+	source = aligator-0.19.0.tar.gz::https://github.com/Simple-Robotics/aligator/archive/refs/tags/v0.19.0.tar.gz
+	sha256sums = 4ba9502d9a65bbbb2aeab9586275c8905dac84c7f59ecf89b556041d33171c9b
+
+pkgname = aligator
+
+pkgname = aligator-docs

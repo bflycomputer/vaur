@@ -1,0 +1,22 @@
+pkgbase = python-tryton
+	pkgdesc = Tryton desktop client
+	pkgver = 8.2.1
+	pkgrel = 1
+	url = https://tryton.org
+	arch = any
+	license = GPL-3.0-or-later
+	makedepends = python-build
+	makedepends = python-installer
+	makedepends = python-setuptools
+	makedepends = python-wheel
+	depends = python-cairo
+	depends = python-dateutil
+	depends = python-gobject
+	optdepends = python-goocalendar: calendar support
+	optdepends = python-playsound: sound support
+	provides = tryton
+	conflicts = tryton
+	source = https://pypi.org/packages/source/t/tryton/tryton-8.2.1.tar.gz
+	sha512sums = f6317e7cddae92385a673924bfa04107ba064c58abf1115c2a1d3c851d75fd417b65e3c6cf840c4a2ef520647855cd9ec18a909f71bf21b37feaa0160d4a7a8f
+
+pkgname = python-tryton

@@ -1,0 +1,19 @@
+pkgbase = portablemc
+	pkgdesc = Cross platform command line utility for launching Minecraft quickly and reliably with included support for Mojang versions and popular mod loaders.
+	pkgver = 5.0.6
+	pkgrel = 1
+	url = https://github.com/theorzr/portablemc
+	arch = x86_64
+	arch = aarch64
+	arch = i686
+	license = Apache-2.0
+	makedepends = rust
+	depends = gcc-libs
+	depends = glibc
+	depends = openssl
+	options = !lto
+	options = !buildflags
+	source = portablemc-5.0.6.tar.gz::https://github.com/theorzr/portablemc/archive/refs/tags/v5.0.6.tar.gz
+	sha256sums = 421b9c95ccc8902050756fb31a43a63aa340eab871cb9d18c2a905b043f9cb3c
+
+pkgname = portablemc

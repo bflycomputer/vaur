@@ -1,0 +1,24 @@
+pkgbase = qrcp-bin
+	pkgdesc = Transfer files over wifi from your computer to your mobile device by scanning a QR code without leaving the terminal.
+	pkgver = 0.11.7
+	pkgrel = 1
+	url = https://github.com/claudiodangelis/qrcp
+	arch = x86_64
+	arch = i686
+	arch = armv7h
+	arch = aarch64
+	license = MIT
+	provides = qrcp
+	conflicts = qrcp
+	conflicts = qrcp-git
+	options = !debug
+	source_x86_64 = qrcp-bin-0.11.7-x86_64.tar.gz::https://github.com/claudiodangelis/qrcp/releases/download/v0.11.7/qrcp_0.11.7_linux_amd64.tar.gz
+	sha256sums_x86_64 = 84220cc93e6e33ba63658b46619c9946c65a86d62ba063d4eac5be34753e786e
+	source_i686 = qrcp-bin-0.11.7-i686.tar.gz::https://github.com/claudiodangelis/qrcp/releases/download/v0.11.7/qrcp_0.11.7_linux_386.tar.gz
+	sha256sums_i686 = a2bfec42b4bac5befc7760ab77357d86a6ce9b54e47148270357cf8bc049451e
+	source_armv7h = qrcp-bin-0.11.7-armv7h.tar.gz::https://github.com/claudiodangelis/qrcp/releases/download/v0.11.7/qrcp_0.11.7_linux_armv7.tar.gz
+	sha256sums_armv7h = ea8049525df777561885b048be8f87cd1613413dd1535885ff84ae69c01b62d2
+	source_aarch64 = qrcp-bin-0.11.7-aarch64.tar.gz::https://github.com/claudiodangelis/qrcp/releases/download/v0.11.7/qrcp_0.11.7_linux_arm64.tar.gz
+	sha256sums_aarch64 = ee318873074e4a2935f5cf9b3e289f65083cc8894af19d51805b07a73b9c790f
+
+pkgname = qrcp-bin

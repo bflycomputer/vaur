@@ -1,0 +1,16 @@
+pkgbase = hg-evolve
+	pkgdesc = Flexible evolution of Mercurial history
+	pkgver = 12.0.0
+	pkgrel = 1
+	url = https://www.mercurial-scm.org/doc/evolution/
+	arch = any
+	license = GPL-2.0-or-later
+	makedepends = python-build
+	makedepends = python-installer
+	makedepends = python-wheel
+	makedepends = python-setuptools
+	depends = mercurial
+	source = https://files.pythonhosted.org/packages/source/h/hg-evolve/hg_evolve-12.0.0.tar.gz
+	sha512sums = 8891421b927bd255b4032adc2d97824d7ed875294323f777f4b8dabfe7fe0df7ee9e59090e1c6cf345a199d7f8ddd8c5e969180d22273c50fde68de3fb8a35e4
+
+pkgname = hg-evolve

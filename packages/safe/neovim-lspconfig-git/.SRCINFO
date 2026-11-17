@@ -1,0 +1,14 @@
+pkgbase = neovim-lspconfig-git
+	pkgdesc = Quickstart configurations for the Neovim LSP client
+	pkgver = 2.8.0.r10.g8a9378a8
+	pkgrel = 1
+	url = https://github.com/neovim/nvim-lspconfig
+	arch = any
+	groups = neovim-plugins
+	license = Apache-2.0
+	makedepends = git
+	source = git+https://github.com/neovim/nvim-lspconfig.git
+	sha512sums = SKIP
+
+pkgname = neovim-lspconfig-git
+	depends = neovim

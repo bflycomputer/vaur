@@ -1,0 +1,18 @@
+pkgbase = git-review
+	pkgdesc = Tool to submit code to Gerrit
+	pkgver = 2.5.0
+	pkgrel = 3
+	url = https://opendev.org/opendev/git-review
+	arch = any
+	license = Apache-2.0
+	makedepends = python-build
+	makedepends = python-installer
+	makedepends = python-pbr
+	makedepends = python-setuptools
+	makedepends = python-wheel
+	depends = git
+	depends = python-requests
+	source = git+https://opendev.org/opendev/git-review.git#tag=2.5.0
+	sha256sums = 80dd10ea2f43036ac61a4618335e413d99dd6ea1af7bb424011c277218fc7e7b
+
+pkgname = git-review

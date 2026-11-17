@@ -1,0 +1,16 @@
+pkgbase = eparaksts-token-signing
+	pkgdesc = eParaksts browser plugins
+	pkgver = 2.3.10
+	pkgrel = 1
+	url = https://www.eparaksts.lv
+	install = eparaksts.install
+	arch = x86_64
+	groups = eparaksts
+	license = LGPL-2.1-or-later
+	depends = pcsclite
+	depends = qt5-base
+	optdepends = latvia-eid-middleware: libraries for Latvia eID cards
+	source = https://www.eparaksts.lv/files/ep3updates/debian/pool/eparaksts/e/eparaksts-token-signing/eparaksts-token-signing_2.3.10_amd64.deb
+	sha512sums = 91e38c613d9729b59fc42d33b6817580d1bbdc1696fee5c0717ba6f141bbabac269d7525c6fc44964fe3596a04cf75f20cd95ca4e8e4da6ab5d98d286ca554fe
+
+pkgname = eparaksts-token-signing

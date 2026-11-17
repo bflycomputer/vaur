@@ -1,0 +1,26 @@
+pkgbase = tuxtalk-appimage
+	pkgdesc = Voice dictation for Linux: hold a key, talk, and your words are typed for you
+	pkgver = 0.23.1
+	pkgrel = 1
+	url = https://tuxtalk.app/
+	arch = x86_64
+	license = MIT
+	depends = fuse2
+	depends = wl-clipboard
+	depends = libayatana-appindicator
+	optdepends = pipewire-pulse: PipeWire audio support
+	optdepends = pulseaudio: PulseAudio support
+	provides = tuxtalk
+	provides = talktype
+	conflicts = talktype
+	conflicts = talktype-appimage
+	replaces = talktype-appimage
+	options = !strip
+	install = tuxtalk-appimage.install
+	noextract = TuxTalk-v0.23.1-x86_64.AppImage
+	source = TuxTalk-v0.23.1-x86_64.AppImage::https://github.com/ronb1964/TuxTalk/releases/download/v0.23.1/TuxTalk-v0.23.1-x86_64.AppImage
+	source = tuxtalk.desktop
+	sha256sums = 05ddd811a296bf3741cbc9e6c71d1e2f92a73f3934290087291d61d687e686c7
+	sha256sums = SKIP
+
+pkgname = tuxtalk-appimage

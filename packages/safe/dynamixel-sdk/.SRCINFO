@@ -1,0 +1,16 @@
+pkgbase = dynamixel-sdk
+	pkgdesc = SDK for communicating with Dynamixel motors (C and C++ bindings)
+	pkgver = 4.1.0
+	pkgrel = 1
+	url = https://github.com/ROBOTIS-GIT/DynamixelSDK
+	arch = x86_64
+	arch = i386
+	license = Apache-2.0
+	makedepends = cmake
+	depends = glibc
+	depends = libgcc
+	depends = libstdc++
+	source = dynamixel-sdk-4.1.0.tar.gz::https://github.com/ROBOTIS-GIT/DynamixelSDK/archive/refs/tags/4.1.0.tar.gz
+	sha512sums = fb44d8e1abb3b4f6c18716b3bd8998664d9244a4e3663c9bfb4eb32c29f773895710a44d9344b245e3767c939dc60c9548c2aecea16f2adece605881f47eafaf
+
+pkgname = dynamixel-sdk

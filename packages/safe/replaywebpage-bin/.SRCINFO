@@ -1,0 +1,19 @@
+pkgbase = replaywebpage-bin
+	pkgdesc = Serverless Web Archive Replay
+	pkgver = 2.5.4
+	pkgrel = 1
+	url = https://github.com/webrecorder/replayweb.page
+	arch = x86_64
+	license = AGPL3
+	makedepends = util-linux
+	depends = glibc
+	depends = fuse2
+	depends = xdg-desktop-portal
+	depends = zlib
+	provides = replaywebpage
+	conflicts = replaywebpage
+	options = !strip
+	source = https://github.com/webrecorder/replayweb.page/releases/download/v2.5.4/ReplayWeb.page-2.5.4.AppImage
+	sha512sums = 44d9676a96b5cbacca9a48bdf4dff6b8dcc1d959fcd408a4906b7c51a2af1166684234884cddcaeb67f1616e6a5989a70639d196810a07ed6e33eb8e461da4ec
+
+pkgname = replaywebpage-bin

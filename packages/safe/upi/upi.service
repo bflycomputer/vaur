@@ -1,0 +1,12 @@
+[Unit]
+Description=URL Poller and Trigger (upi)
+After=network.target
+
+[Service]
+Type=simple
+ExecStart=/usr/bin/upi --config /etc/upi/config.yml
+Restart=on-failure
+RestartSec=10
+
+[Install]
+WantedBy=multi-user.target

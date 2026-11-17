@@ -1,0 +1,17 @@
+pkgbase = aimp-skin-modern-night
+	pkgdesc = AIMP skin: Modern Night 2009-12-28 (by Pro.Grammer)
+	pkgver = 20261014
+	pkgrel = 1
+	url = https://github.com/badcast/aimpskins
+	arch = any
+	license = custom
+	groups = AIMP_Skins
+	makedepends = libarchive
+	depends = aimp
+	noextract = aimp-skin-modern-night-9.archive
+	options = !strip
+	options = !debug
+	source = aimp-skin-modern-night-9.archive::https://aimp.ru/?do=catalog.download&id=9
+	sha256sums = SKIP
+
+pkgname = aimp-skin-modern-night

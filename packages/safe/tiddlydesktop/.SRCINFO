@@ -1,0 +1,22 @@
+pkgbase = tiddlydesktop
+	pkgdesc = TiddlyDesktop is a special purpose web browser for working with locally stored TiddlyWikis
+	pkgver = 0.0.22
+	pkgrel = 1
+	url = https://github.com/Jermolene/TiddlyDesktop
+	arch = x86_64
+	license = BSD
+	depends = gconf
+	depends = libxss
+	optdepends = tiddlywiki: empty tiddlywiki file and utility script
+	provides = tiddlydesktop
+	options = !strip
+	source = https://github.com/Jermolene/TiddlyDesktop/releases/download/v0.0.22/tiddlydesktop-linux64-v0.0.22.zip
+	source = https://github.com/Jermolene/TiddlyDesktop/archive/v0.0.22.zip
+	source = tiddlydesktop.sh
+	source = tiddlydesktop.desktop
+	sha256sums = fe221e77ecd6fc7d5c93a2475b3c47b06b3e6d37435bbdcfd60bf4a59e90424a
+	sha256sums = 6e1188c12bfcfa02c89236258105bad1d42653d52aa5c2bba13241ffc154b964
+	sha256sums = 9f47a64b912a2ab3efc67a94559130c6d4e76a74b6a4a37c400972ef768b87e0
+	sha256sums = 10086a0f3e65e8276cd6d80be940c623adf049f8fd21dcf12c397703e4521193
+
+pkgname = tiddlydesktop

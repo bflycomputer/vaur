@@ -1,0 +1,14 @@
+--- a/src/osgEarthDrivers/CMakeLists.txt
++++ b/src/osgEarthDrivers/CMakeLists.txt
+@@ -34,7 +34,10 @@
+ # now requires C++20
+ #add_subdirectory(cache_rocksdb)
+ 
++OPTION(DISABLE_FASTDXT "Disale fastdxt build" OFF)
+ if(NOT APPLE AND NOT ANDROID)
+-    add_subdirectory(fastdxt)
++    if(NOT DISABLE_FASTDXT)
++        add_subdirectory(fastdxt)
++    endif()
+     add_subdirectory(lerc)
+ endif()

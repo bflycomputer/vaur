@@ -1,0 +1,17 @@
+pkgbase = altirrasdl-git
+	pkgdesc = An 8-bit Atari computer emulator, native SDL
+	pkgver = r231.763c477
+	pkgrel = 1
+	url = https://github.com/ilmenit/AltirraSDL
+	arch = x86_64
+	arch = aarch64
+	license = GPL2
+	makedepends = git
+	depends = cmake
+	depends = sdl3
+	depends = sdl3_image
+	optdepends = librashader
+	source = git+https://github.com/ilmenit/AltirraSDL.git
+	sha256sums = SKIP
+
+pkgname = altirrasdl-git

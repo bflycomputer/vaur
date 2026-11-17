@@ -1,0 +1,20 @@
+pkgbase = novel-cli-git
+	pkgdesc = A terminal-based novel and webnovel reader with ncurses
+	pkgver = r37.6b65ac5
+	pkgrel = 1
+	url = https://github.com/Rahaman146/novel-cli
+	arch = x86_64
+	license = GPL3
+	makedepends = git
+	makedepends = gcc
+	makedepends = make
+	depends = ncurses
+	depends = curl
+	depends = cjson
+	provides = novel-cli
+	conflicts = novel-cli
+	options = !debug
+	source = git+https://github.com/Rahaman146/novel-cli.git
+	md5sums = SKIP
+
+pkgname = novel-cli-git

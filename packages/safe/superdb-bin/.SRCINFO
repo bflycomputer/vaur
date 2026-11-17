@@ -1,0 +1,20 @@
+pkgbase = superdb-bin
+	pkgdesc = An analytics database that puts JSON and relational tables on equal footing
+	pkgver = 0.4.0
+	pkgrel = 1
+	url = https://github.com/brimdata/super
+	arch = x86_64
+	arch = aarch64
+	license = BSD-3-Clause
+	provides = super
+	conflicts = super
+	source = README-0.4.0.md::https://raw.githubusercontent.com/brimdata/super/v0.4.0/README.md
+	source = LICENSE-0.4.0::https://raw.githubusercontent.com/brimdata/super/v0.4.0/LICENSE.md
+	sha256sums = 7ea248c198a3954cdcb9a99ba67a92e51400086e92204b2c027859b337cb3e3d
+	sha256sums = 1e0caf90614141d28ec61f9003de6b2a55b9845c823dda571cb60a7842eeb451
+	source_x86_64 = super-x86_64-0.4.0.tgz::https://github.com/brimdata/super/releases/download/v0.4.0/super-v0.4.0.linux-amd64.tar.gz
+	sha256sums_x86_64 = 41067ee343374c1b946500acdcb2e6e0f130cde7946d95bb38d73507957fce90
+	source_aarch64 = super-aarch64-0.4.0.tgz::https://github.com/brimdata/super/releases/download/v0.4.0/super-v0.4.0.linux-arm64.tar.gz
+	sha256sums_aarch64 = c775b96b1494e5decc935e517a3787d66e0b4458660a4537a0a6d09065aaefbb
+
+pkgname = superdb-bin

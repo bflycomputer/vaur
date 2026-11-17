@@ -1,0 +1,16 @@
+pkgbase = yesvgmap-bin
+	pkgdesc = CLI app for generating SVG sprite maps from any number of standalone SVG images.
+	pkgver = 0.8.9
+	pkgrel = 1
+	url = https://github.com/Blobfolio/yesvgmap
+	arch = x86_64
+	license = WTFPL
+	makedepends = tar
+	depends = glibc
+	depends = gcc-libs
+	provides = yesvgmap
+	conflicts = yesvgmap
+	source_x86_64 = https://github.com/Blobfolio/yesvgmap/releases/download/v0.8.9/yesvgmap_0.8.9-1_amd64.deb
+	sha256sums_x86_64 = 2df745281a459bd7b813817cec7aeb9e48ce49ff87a3a6496e2e1adbc64f8466
+
+pkgname = yesvgmap-bin

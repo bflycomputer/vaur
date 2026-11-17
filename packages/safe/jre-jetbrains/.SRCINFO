@@ -1,0 +1,26 @@
+pkgbase = jre-jetbrains
+	pkgdesc = OpenJDK Java 25 runtime with some fixes and enhancements by JetBrains
+	pkgver = 25.0.4.1b635.79
+	pkgrel = 2
+	url = https://github.com/JetBrains/JetBrainsRuntime
+	install = jre-jetbrains.install
+	arch = x86_64
+	license = GPL-2.0-only
+	depends = java-runtime-common
+	depends = ca-certificates-java
+	depends = java-environment-common
+	provides = java-runtime=25
+	provides = java-runtime-headless=25
+	provides = java-environment=25
+	provides = java-runtime-openjdk=25
+	provides = java-runtime-headless-jre=25
+	provides = java-environment-openjdk=25
+	provides = jetbrains-jre
+	conflicts = jetbrains-jre
+	replaces = jetbrains-jre
+	options = !strip
+	options = !debug
+	source = https://cache-redirector.jetbrains.com/intellij-jbr/jbr_jcef-25.0.4.1-linux-x64-b635.79.tar.gz
+	b2sums = 6f82c497d301d2126ec01dfec516cb90e7dd6df1c8515bc0b5eb1880c2f22ebee7a08732a5cbf5ca2cad40b695d136bbf4300ff97c1726f86fdfedc698a90675
+
+pkgname = jre-jetbrains

@@ -1,0 +1,20 @@
+pkgbase = zx_go
+	pkgdesc = A ZX Spectrum emulator written in Go
+	pkgver = 1.13.0
+	pkgrel = 1
+	url = https://github.com/conorarmstrong/zx_go
+	arch = x86_64
+	license = MIT
+	makedepends = go
+	makedepends = libxcursor
+	makedepends = libxrandr
+	makedepends = libxinerama
+	makedepends = libxi
+	makedepends = libglvnd
+	depends = libx11
+	depends = alsa-lib
+	depends = opengl-driver
+	source = zx_go-1.13.0.tar.gz::https://github.com/conorarmstrong/zx_go/archive/refs/tags/v1.13.0.tar.gz
+	sha256sums = 139564f71fa0ae6e2320b4028f9be76655444a071b4f8e6b4686bb3c4915c1b0
+
+pkgname = zx_go

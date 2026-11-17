@@ -1,0 +1,20 @@
+pkgbase = kanshi-git
+	pkgdesc = Dynamic output configuration for Wayland WMs
+	pkgver = 1.8.0.r1.g02e8601
+	pkgrel = 4
+	url = https://gitlab.freedesktop.org/emersion/kanshi
+	arch = x86_64
+	license = MIT
+	makedepends = git
+	makedepends = meson
+	makedepends = ninja
+	depends = wayland
+	depends = libscfg-git
+	provides = kanshi=1.8.0
+	conflicts = kanshi
+	source = kanshi::git+https://gitlab.freedesktop.org/emersion/kanshi.git#commit=02e8601705caf9c583e5240541929d6af2de640f
+	source = kanshi.service
+	md5sums = SKIP
+	md5sums = 204747a0d0e0dd77d0e4f88f229c9c28
+
+pkgname = kanshi-git

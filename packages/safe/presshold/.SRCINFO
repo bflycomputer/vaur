@@ -1,0 +1,18 @@
+pkgbase = presshold
+	pkgdesc = macOS-style accent character selector for Linux
+	pkgver = 0.2.9
+	pkgrel = 1
+	url = https://github.com/jalovisko/presshold
+	arch = x86_64
+	license = MIT
+	makedepends = cargo
+	makedepends = pkg-config
+	depends = gtk4
+	depends = gtk4-layer-shell
+	depends = libx11
+	optdepends = wtype: character injection on Wayland
+	optdepends = xdotool: character injection on X11
+	source = presshold-0.2.9.tar.gz::https://github.com/jalovisko/presshold/archive/refs/tags/v0.2.9.tar.gz
+	sha256sums = 422027fea158cc8556d71a5c1a83204dc5f4937ab0c8ac43e21a16bc5cc05969
+
+pkgname = presshold

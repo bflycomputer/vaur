@@ -1,0 +1,16 @@
+pkgbase = yourls
+	pkgdesc = your own URL shortener
+	pkgver = 1.10.6
+	pkgrel = 1
+	url = https://github.com/YOURLS/YOURLS
+	install = yourls.install
+	arch = any
+	license = MIT
+	depends = php>=8.1
+	optdepends = mariadb>=10.0
+	conflicts = yourls-svn
+	backup = etc/webapps/yourls/config.php
+	source = yourls-1.10.6.tar.gz::https://github.com/YOURLS/YOURLS/archive/1.10.6.tar.gz
+	sha512sums = f29442f02c56f95cd43e13dccf1440fc0e1706b95ee2ab2a2c0286244f1fa440d464cdbc4220cf10434fee0d6c2fcb5cd394bf1f8637fd177f439228f57677c7
+
+pkgname = yourls

@@ -1,0 +1,20 @@
+pkgbase = plasma-weather-plus
+	pkgdesc = Weather widget for KDE Plasma with meteogram and extensive customization
+	pkgver = 4.7
+	pkgrel = 1
+	epoch = 1
+	url = https://github.com/tully-t/weather-widget-plus
+	arch = any
+	license = GPL-2.0-or-later
+	makedepends = gettext
+	depends = plasma-workspace
+	depends = plasma5support
+	depends = libplasma
+	depends = kirigami
+	depends = kcmutils
+	depends = qt6-declarative
+	depends = qt6-5compat
+	source = plasma-weather-plus-4.7.tar.gz::https://github.com/tully-t/weather-widget-plus/archive/refs/tags/v4.7.tar.gz
+	sha256sums = 8996c1f02675f2947c28c7a773dd4f65e564a1019eaf1ba54f67623aa4c3ea36
+
+pkgname = plasma-weather-plus

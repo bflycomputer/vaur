@@ -1,0 +1,18 @@
+pkgbase = rsenv
+	pkgdesc = Hierarchical environment management with secure vault storage
+	pkgver = 7.1.1
+	pkgrel = 1
+	url = https://github.com/sysid/rs-env
+	arch = x86_64
+	arch = aarch64
+	license = BSD-3-Clause
+	makedepends = rust
+	depends = glibc
+	depends = gcc-libs
+	depends = direnv
+	depends = sops
+	provides = rsenv
+	source = rsenv-v7.1.1.tgz::https://github.com/sysid/rs-env/archive/v7.1.1.tar.gz
+	sha256sums = af2bcf0bfcaff6887a8eb213769a46810a7df255df6c9534562a9f398aedb799
+
+pkgname = rsenv

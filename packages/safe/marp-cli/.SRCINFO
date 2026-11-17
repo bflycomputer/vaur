@@ -1,0 +1,19 @@
+pkgbase = marp-cli
+	pkgdesc = A CLI interface for Marp and Marpit based converters
+	pkgver = 4.5.1
+	pkgrel = 1
+	url = https://github.com/marp-team/marp-cli
+	arch = x86_64
+	license = MIT
+	makedepends = npm
+	makedepends = jq
+	depends = nodejs
+	optdepends = chromium: PDF/PPTX/image conversion
+	optdepends = google-chrome: PDF/PPTX/image conversion
+	conflicts = marp-cli-bin
+	replaces = marp
+	options = !strip
+	source = https://registry.npmjs.org/@marp-team/marp-cli/-/marp-cli-4.5.1.tgz
+	b2sums = f24e497d6c7c784ad26a7ddae8b62c72ff8df752f7af34d6b7e6ff5ff02b8a660a7d376c35ecd5aba01d5fe0ff5aac4a0d77a6010f05c9806c58924e8a8c8998
+
+pkgname = marp-cli

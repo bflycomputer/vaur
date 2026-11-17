@@ -1,0 +1,40 @@
+pkgbase = yosys-nightly
+	pkgdesc = Yosys Open SYnthesis Suite, A framework for RTL synthesis
+	pkgver = 20261116_v0.71_34_ge419c4eef
+	pkgrel = 1
+	epoch = 1
+	url = https://yosyshq.net/yosys/
+	arch = x86_64
+	license = custom:ISC
+	makedepends = git
+	makedepends = gcc
+	makedepends = bison
+	makedepends = flex
+	makedepends = pkgconf
+	makedepends = gawk
+	makedepends = protobuf
+	makedepends = iverilog
+	makedepends = pybind11
+	makedepends = uv
+	depends = tcl
+	depends = libffi
+	depends = python
+	depends = boost-libs
+	depends = zlib
+	depends = readline
+	optdepends = graphviz: Schematics display support
+	optdepends = xdot: Design netlist display support
+	provides = yosys=34
+	conflicts = yosys
+	conflicts = yosys-git
+	conflicts = python-yosys
+	replaces = yosys
+	replaces = yosys-git
+	replaces = python-yosys
+	options = !strip
+	source = yosys::git+https://github.com/YosysHQ/yosys.git#commit=e419c4eef
+	source = yosys.conf
+	sha256sums = SKIP
+	sha256sums = 19f15460e07c8e737857026e30a611236c8bb076b7befec7d547d9e46f36d8a3
+
+pkgname = yosys-nightly

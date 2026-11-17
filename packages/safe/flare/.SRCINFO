@@ -1,0 +1,27 @@
+pkgbase = flare
+	pkgdesc = Chat with your friends on Signal
+	pkgver = 0.22.8
+	pkgrel = 1
+	url = https://gitlab.com/schmiddi-on-mobile/flare
+	arch = i686
+	arch = x86_64
+	arch = armv6h
+	arch = armv7h
+	arch = aarch64
+	license = AGPL-3.0-only
+	makedepends = blueprint-compiler
+	makedepends = cargo
+	makedepends = meson
+	makedepends = protobuf
+	depends = libadwaita
+	depends = libsecret
+	depends = protobuf
+	depends = gst-libav
+	depends = gtksourceview5
+	optdepends = feedbackd: for vibrating notifications
+	optdepends = libspelling: for spell-checking support
+	options = !lto
+	source = https://gitlab.com/schmiddi-on-mobile/flare/-/archive/0.22.8/flare-0.22.8.tar.gz
+	sha256sums = c099409c4a1ec8351849b2bd2d7d8257594a1524ae83d4be097bd9512a2f1db3
+
+pkgname = flare

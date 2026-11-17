@@ -1,0 +1,18 @@
+pkgbase = vapoursynth-plugin-fpng-git
+	pkgdesc = Plugin for VapourSynth: fpng (GIT version)
+	pkgver = r15.50c628e
+	pkgrel = 1
+	url = https://github.com/Mikewando/vsfpng
+	arch = x86_64
+	license = LGPL
+	makedepends = git
+	makedepends = python-build
+	makedepends = python-installer
+	makedepends = meson-python
+	depends = vapoursynth
+	provides = vapoursynth-plugin-fpng
+	conflicts = vapoursynth-plugin-fpng
+	source = fpng::git+https://github.com/Mikewando/vsfpng.git
+	b2sums = SKIP
+
+pkgname = vapoursynth-plugin-fpng-git

@@ -1,0 +1,17 @@
+[Unit]
+Description=Frp Client Service
+After=network.target
+Wants=network.target
+
+[Service]
+Type=exec
+LoadCredential=config:/etc/frp/frpc.ini
+LoadCredential=config_toml:/etc/frp/frpc.toml
+DynamicUser=yes
+Restart=on-failure
+RestartSec=5s
+ExecStart=/usr/bin/frpc -c ${CREDENTIALS_DIRECTORY}/config
+ExecReload=/usr/bin/frpc reload -c ${CREDENTIALS_DIRECTORY}/config
+
+[Install]
+WantedBy=multi-user.target

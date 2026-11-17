@@ -1,0 +1,21 @@
+pkgbase = redex-git
+	pkgdesc = A bytecode optimizer for Android apps
+	pkgver = r10012.570e5ca41
+	pkgrel = 1
+	url = http://fbredex.com/
+	arch = i686
+	arch = x86_64
+	license = BSD
+	makedepends = git
+	makedepends = boost
+	makedepends = kotlin
+	depends = python
+	depends = boost-libs
+	depends = jsoncpp
+	depends = protobuf
+	provides = redex
+	conflicts = redex
+	source = git+https://github.com/facebook/redex/
+	sha256sums = SKIP
+
+pkgname = redex-git

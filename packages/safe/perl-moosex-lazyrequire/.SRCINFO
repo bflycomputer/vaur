@@ -1,0 +1,24 @@
+pkgbase = perl-moosex-lazyrequire
+	pkgdesc = Required attributes which fail only when trying to use them
+	pkgver = 0.11
+	pkgrel = 3
+	url = https://metacpan.org/dist/MooseX-LazyRequire
+	arch = any
+	license = Artistic-1.0-Perl OR GPL-1.0-or-later
+	checkdepends = perl-extutils-makemaker
+	checkdepends = perl-pathtools
+	checkdepends = perl-test-fatal
+	checkdepends = perl-test-simple
+	makedepends = perl-extutils-makemaker
+	makedepends = perl-module-build-tiny>=0.037
+	depends = perl-aliased>=0.30
+	depends = perl-carp
+	depends = perl-moose
+	depends = perl-namespace-autoclean
+	depends = perl>=5.6.0
+	optdepends = perl-cpan-meta
+	options = !emptydirs
+	source = https://cpan.metacpan.org/authors/id/E/ET/ETHER/MooseX-LazyRequire-0.11.tar.gz
+	sha256sums = ef620c1e019daf9cf3f23a943d25a94c91e93ab312bcd63be2e9740ec0b94288
+
+pkgname = perl-moosex-lazyrequire

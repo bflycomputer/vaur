@@ -1,0 +1,39 @@
+pkgbase = vencord
+	pkgdesc = The cutest Discord client mod
+	pkgver = 1.15.17
+	pkgrel = 1
+	url = https://vencord.dev
+	arch = any
+	license = GPL3
+	makedepends = git
+	makedepends = nodejs
+	makedepends = pnpm
+	source = git+https://github.com/Vendicated/Vencord.git#tag=v1.15.17
+	sha256sums = 01fdc1f75b469e43c36d83b4f1d00290b346adee83be5aabbb1a5914fda31f8a
+
+pkgname = vencord
+	pkgdesc = The cutest Discord client mod (replaces Vesktop's built-in Vencord)
+	install = vencord.install
+	depends = vesktop
+
+pkgname = chromium-vencord
+	pkgdesc = The cutest Discord client mod (unpacked webextension)
+	install = vencord.install
+	optdepends = chromium
+	optdepends = vivaldi
+	optdepends = google-chrome
+	optdepends = opera
+	optdepends = brave
+	optdepends = ungoogled-chromium
+
+pkgname = firefox-vencord
+	install = vencord.install
+	depends = firefox
+
+pkgname = firefox-developer-edition-vencord
+	install = vencord.install
+	depends = firefox-developer-edition
+
+pkgname = librewolf-vencord
+	install = vencord.install
+	depends = librewolf

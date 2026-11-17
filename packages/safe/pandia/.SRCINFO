@@ -1,0 +1,20 @@
+pkgbase = pandia
+	pkgdesc = A powerful, open-source JSON visualization and editing tool for developers
+	pkgver = 1.0.7
+	pkgrel = 1
+	url = https://www.pandia.app/
+	arch = x86_64
+	license = Apache-2.0
+	makedepends = rust
+	makedepends = npm
+	depends = gtk3
+	depends = cairo
+	depends = libsoup3
+	depends = webkit2gtk-4.1
+	options = !lto
+	source = pandia-1.0.7.tar.gz::https://github.com/hendurhance/pandia/archive/v1.0.7.tar.gz
+	source = pandia.desktop
+	sha256sums = 7904ff5f3ee3cd69106efd4968cf1efc44549fd0a6f796c4f041d9dc973fb064
+	sha256sums = a271b0980d3c1b4c0fc011de9d92e746a04c754610a955181cc4ed6fe659d95e
+
+pkgname = pandia

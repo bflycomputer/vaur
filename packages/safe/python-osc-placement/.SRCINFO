@@ -1,0 +1,20 @@
+pkgbase = python-osc-placement
+	pkgdesc = OpenStackClient plugin for the Placement service
+	pkgver = 4.7.0
+	pkgrel = 1
+	url = http://docs.openstack.org/osc-placement
+	arch = any
+	license = Apache
+	checkdepends = python-oslotest
+	checkdepends = python-openstackclient
+	checkdepends = python-stestr
+	checkdepends = python-wsgi-intercept
+	makedepends = python-setuptools
+	depends = python-pbr
+	depends = python-six
+	depends = python-keystoneauth1
+	depends = python-osc-lib
+	source = https://tarballs.opendev.org/openstack/osc-placement/osc_placement-4.7.0.tar.gz
+	sha512sums = 1039fc5668e2f6ce7251199259fed891a192c6455e762aabe0286d8e1f2352b1539874d1ee298c66b87bc97b452b97e3efcb339f4c3534877e5c49f8799cc041
+
+pkgname = python-osc-placement

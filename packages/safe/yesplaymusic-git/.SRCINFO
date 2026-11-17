@@ -1,0 +1,29 @@
+pkgbase = yesplaymusic-git
+	pkgdesc = A third party music application for Netease Music.高颜值的第三方网易云播放器.
+	pkgver = 0.4.11.r0.g5d5fa23
+	pkgrel = 1
+	url = https://music.qier222.com/
+	arch = any
+	license = MIT
+	makedepends = npm
+	makedepends = nvm
+	makedepends = git
+	makedepends = jq
+	makedepends = yarn
+	makedepends = gendesk
+	makedepends = jq
+	depends = electron13-bin
+	provides = yesplaymusic=0.4.11
+	conflicts = yesplaymusic
+	conflicts = my-yesplaymusic
+	conflicts = yesplaymusic-appimage
+	conflicts = yesplaymusicosd-electron
+	conflicts = yesplaymusicosd-origin
+	conflicts = r3play
+	conflicts = r3playx
+	source = yesplaymusic.git::git+https://github.com/qier222/YesPlayMusic.git
+	source = yesplaymusic.sh
+	sha256sums = SKIP
+	sha256sums = cebedc3391cbab6d43f37fbf3a87ddaad16597cb5ea487a4d55b1f478d810082
+
+pkgname = yesplaymusic-git

@@ -1,0 +1,23 @@
+pkgbase = picgo-electron
+	pkgdesc = A simple & beautiful tool for pictures uploading built by electron-vue.
+	pkgver = 3.0.4
+	pkgrel = 1
+	url = https://github.com/Molunerfinn/PicGo
+	arch = any
+	license = MIT
+	makedepends = npm
+	makedepends = nvm
+	makedepends = git
+	makedepends = pnpm
+	makedepends = jq
+	depends = electron38-bin
+	conflicts = picgo
+	conflicts = picgo-electron
+	source = picgo-electron-3.0.4.tar.gz::https://github.com/Molunerfinn/PicGo/archive/refs/tags/v3.0.4.tar.gz
+	source = picgo-electron.js
+	source = picgo-electron.sh
+	sha256sums = bd1eeb55b39c33b66f62374908fed3c5c78aea104d322c10adf5a82779e00fb3
+	sha256sums = 562897be8a17076176f8d985c0d7bc1c685f2e7c9b3a932339ce015963243627
+	sha256sums = d1e4e7e73d690e97039739dd1bf8f1eb046c2fd7e44305b15008ad842a503904
+
+pkgname = picgo-electron

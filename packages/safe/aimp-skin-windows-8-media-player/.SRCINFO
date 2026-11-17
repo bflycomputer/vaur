@@ -1,0 +1,17 @@
+pkgbase = aimp-skin-windows-8-media-player
+	pkgdesc = AIMP skin: Windows 8 Media Player 2012-10-26 (by ZeoN7)
+	pkgver = 20261014
+	pkgrel = 1
+	url = https://github.com/badcast/aimpskins
+	arch = any
+	license = custom
+	groups = AIMP_Skins
+	makedepends = libarchive
+	depends = aimp
+	noextract = aimp-skin-windows-8-media-player-334.archive
+	options = !strip
+	options = !debug
+	source = aimp-skin-windows-8-media-player-334.archive::https://aimp.ru/?do=catalog.download&id=334
+	sha256sums = SKIP
+
+pkgname = aimp-skin-windows-8-media-player

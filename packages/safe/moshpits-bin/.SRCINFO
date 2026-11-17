@@ -1,0 +1,23 @@
+pkgbase = moshpits-bin
+	pkgdesc = moshpits server — SSH and Mosh inspired remote terminal server (pre-compiled binary)
+	pkgver = 0.9.3
+	pkgrel = 1
+	url = https://github.com/rustyhorde/moshpit
+	install = moshpits.install
+	arch = x86_64
+	arch = aarch64
+	license = MIT
+	license = Apache-2.0
+	depends = moshpit-keygen
+	provides = moshpits
+	conflicts = moshpits
+	source = https://github.com/rustyhorde/moshpit/releases/download/v0.9.3/dist-mps.tar.gz
+	source = mps.service
+	sha256sums = 8af079ff84260fb8a1538ccb8748cd1535e02fee967eae48a5dba7fb83de002b
+	sha256sums = SKIP
+	source_x86_64 = mps-x86_64::https://github.com/rustyhorde/moshpit/releases/download/v0.9.3/mps-x86_64-unknown-linux-musl
+	sha256sums_x86_64 = 903a341331f12d6188afa2578b46a3a9aa45ccdbfd8a63b4fdf9695b7eb7af65
+	source_aarch64 = mps-aarch64::https://github.com/rustyhorde/moshpit/releases/download/v0.9.3/mps-aarch64-unknown-linux-musl
+	sha256sums_aarch64 = 11f3052fd33542fa3e68a275eb76895485e04217a0ee013fb3524c043caa637b
+
+pkgname = moshpits-bin

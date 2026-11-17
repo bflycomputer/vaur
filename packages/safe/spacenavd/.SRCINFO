@@ -1,0 +1,16 @@
+pkgbase = spacenavd
+	pkgdesc = Free user-space driver for 6-dof space-mice
+	pkgver = 1.4
+	pkgrel = 1
+	url = https://spacenav.sourceforge.net/
+	arch = x86_64
+	license = GPL-3.0-or-later
+	depends = libx11
+	depends = libxext
+	backup = etc/spnavrc
+	source = https://github.com/FreeSpacenav/spacenavd/releases/download/v1.4/spacenavd-1.4.tar.gz
+	source = spacenavd.service
+	sha256sums = de57c7e16520c0ae6fa123108231d316aab69a74c1b2ee46972cfd4a3b0c43e0
+	sha256sums = 8ec0531f98dabde894412c3e5d60870f776ed546c11873f190ea6f7ccf6ad956
+
+pkgname = spacenavd

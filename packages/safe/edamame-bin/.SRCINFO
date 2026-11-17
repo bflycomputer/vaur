@@ -1,0 +1,19 @@
+pkgbase = edamame-bin
+	pkgdesc = A Terminal Markdown editor that stays rendered while you edit
+	pkgver = 0.1.7
+	pkgrel = 1
+	url = https://github.com/mijowi/edamame
+	arch = x86_64
+	arch = aarch64
+	license = Apache-2.0
+	depends = glibc
+	depends = libgcc
+	provides = edamame
+	conflicts = edamame
+	options = !strip
+	source_x86_64 = edamame-x86_64-0.1.7.txz::https://github.com/mijowi/edamame/releases/download/v0.1.7/edamame-x86_64-unknown-linux-gnu.tar.xz
+	sha256sums_x86_64 = 7962f15a2d9f758b1161fb5c836a0bb2fd5331ef5ef24e3c2e55e4584f8d7eee
+	source_aarch64 = edamame-aarch64-0.1.7.txz::https://github.com/mijowi/edamame/releases/download/v0.1.7/edamame-aarch64-unknown-linux-gnu.tar.xz
+	sha256sums_aarch64 = 33d3c471976d2ddb5f232482e860bfcf8d839520b4d671af4349bcf680c62e33
+
+pkgname = edamame-bin

@@ -1,0 +1,26 @@
+pkgbase = pane-fm-git
+	pkgdesc = A themeable file manager built with Tauri and Svelte
+	pkgver = 0.1.9.r1.g2ee733b
+	pkgrel = 1
+	url = https://github.com/jakeb-grant/pane-fm
+	arch = x86_64
+	license = MIT
+	makedepends = cargo
+	makedepends = bun
+	makedepends = git
+	depends = webkit2gtk-4.1
+	depends = gtk3
+	depends = libsoup3
+	depends = glib2
+	depends = cairo
+	depends = gdk-pixbuf2
+	optdepends = zstd: .tar.zst archive support
+	optdepends = udisks2: drive mounting from sidebar
+	optdepends = ttf-jetbrains-mono-nerd: UI glyphs and monospace font
+	optdepends = inter-font: UI font
+	provides = pane-fm
+	conflicts = pane-fm
+	source = git+https://github.com/jakeb-grant/pane-fm.git
+	sha256sums = SKIP
+
+pkgname = pane-fm-git

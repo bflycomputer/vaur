@@ -1,0 +1,17 @@
+pkgbase = mod_wsgi
+	pkgdesc = Python WSGI adapter module for Apache
+	pkgver = 6.0.2
+	pkgrel = 1
+	url = http://www.modwsgi.org/
+	install = mod_wsgi.install
+	arch = x86_64
+	license = APACHE
+	makedepends = apache
+	makedepends = python>=3.8
+	depends = apache
+	depends = python
+	conflicts = mod_wsgi2
+	source = https://github.com/GrahamDumpleton/mod_wsgi/releases/download/mod_wsgi-6.0.2/mod_wsgi-6.0.2.tar.gz
+	sha256sums = 1bb9ee6adc679f80b915066167dc73801af4ed249deb89ec269cd4774ed39658
+
+pkgname = mod_wsgi

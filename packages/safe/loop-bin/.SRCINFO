@@ -1,0 +1,20 @@
+pkgbase = loop-bin
+	pkgdesc = Lightning Loop is a non-custodial service offered by Lightning Labs that makes it easy to move bitcoin into and out of the Lightning Network.
+	pkgver = 0.35.4_beta
+	pkgrel = 1
+	url = https://github.com/lightninglabs/loop
+	arch = any
+	license = MIT
+	depends = lnd
+	provides = loop
+	provides = loopd
+	source = https://github.com/lightninglabs/loop/releases/download/v0.35.4-beta/loop-linux-amd64-v0.35.4-beta.tar.gz
+	source = manifest-v0.35.4-beta.txt.sig::https://github.com/lightninglabs/loop/releases/download/v0.35.4-beta/manifest-v0.35.4-beta.txt.sig
+	source = https://github.com/lightninglabs/loop/releases/download/v0.35.4-beta/manifest-v0.35.4-beta.txt
+	validpgpkeys = DE23E73BFA8A0AD5587D2FCDE80D2F3F311FD87E
+	validpgpkeys = E80D2F3F311FD87E
+	sha256sums = 6ab0fc50fc1f61da4f2d1997a79f0d0c465a20ed379866241e56e54a79208b52
+	sha256sums = SKIP
+	sha256sums = cfb97164c1079d4fb357cad06f1d074e2624bd780b2d378a28751564ab20ecab
+
+pkgname = loop-bin

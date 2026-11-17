@@ -1,0 +1,17 @@
+pkgbase = libretro-azahar-bin
+	pkgdesc = An open-source 3DS emulator project based on Citra.
+	pkgver = 2126.2
+	pkgrel = 1
+	url = https://github.com/azahar-emu/azahar
+	arch = x86_64
+	license = GPL-3.0-or-later
+	depends = libgcc
+	depends = libstdc++
+	depends = glibc
+	depends = libretro-core-info
+	provides = libretro-azahar
+	conflicts = libretro-azahar
+	source = https://github.com/azahar-emu/azahar/releases/download/2126.2/azahar-libretro-linux-x86_64-2126.2.zip
+	sha256sums = 2223444b74de2c922bae1efcfed60002f696b3c2aaf4fc73fc03e66a395dc26e
+
+pkgname = libretro-azahar-bin

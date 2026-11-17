@@ -1,0 +1,16 @@
+pkgbase = govulncheck-git
+	pkgdesc = Database client and tools for the Go vulnerability database (git version)
+	pkgver = 1.8.0.r0.g709015412
+	pkgrel = 1
+	url = https://go.googlesource.com/vuln/
+	arch = x86_64
+	license = BSD-3-Clause
+	makedepends = go
+	makedepends = git
+	depends = glibc
+	provides = govulncheck=1.8.0.r0.g709015412
+	conflicts = govulncheck
+	source = git+https://go.googlesource.com/vuln
+	b2sums = SKIP
+
+pkgname = govulncheck-git

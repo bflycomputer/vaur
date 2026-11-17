@@ -1,0 +1,25 @@
+pkgbase = task-maker-rust
+	pkgdesc = Tool for building tasks for informatics competitions, with support for cache, distributed computations and more
+	pkgver = 0.7.5
+	pkgrel = 1
+	url = https://github.com/olimpiadi-informatica/task-maker-rust
+	arch = i686
+	arch = x86_64
+	arch = armv7h
+	arch = aarch64
+	license = MPL2
+	makedepends = cargo
+	makedepends = clang
+	optdepends = texlive-core: for compiling tex statements
+	optdepends = gcc: for running C/C++ solutions
+	optdepends = mono: for running C# solutions
+	optdepends = nodejs: for running JavaScript solutions
+	optdepends = fpc: for running Pascal solutions
+	optdepends = python: for running Python solutions
+	optdepends = cargo: for running Rust solutions
+	optdepends = bash: for running Bash solutions
+	options = !lto
+	source = https://github.com/olimpiadi-informatica/task-maker-rust/archive/v0.7.5.tar.gz
+	sha256sums = d2b7870580b5ee438869b1a01d7f0a7ad5401d120688dc7ae09109c4d0219149
+
+pkgname = task-maker-rust

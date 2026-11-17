@@ -1,0 +1,47 @@
+pkgbase = libastal-lua-git
+	pkgdesc = Lua bindings for libastal.
+	pkgver = r40.9e2cf76
+	pkgrel = 2
+	epoch = 1
+	url = https://github.com/tokyob0t/astal-lua
+	arch = x86_64
+	groups = libastal
+	license = LGPL-2.1-only
+	makedepends = git
+	makedepends = lua
+	makedepends = lua-lgi
+	makedepends = lua51
+	makedepends = lua51-lgi
+	makedepends = lua53
+	makedepends = lua53-lgi
+	makedepends = lua54
+	makedepends = lua54-lgi
+	makedepends = luarocks
+	depends = gobject-introspection
+	depends = libastal-io
+	depends = libastal
+	depends = libastal-4
+	optdepends = libastal-meta: provides all astal libs, needed for eg bluetooth, audio, etc
+	provides = libastal-lua
+	source = git+https://github.com/tokyob0t/astal-lua.git
+	sha256sums = SKIP
+
+pkgname = libastal-lua-git
+	pkgdesc = lua bindings for libstal.
+	depends = lua
+	depends = lua-lgi
+
+pkgname = libastal-lua51-git
+	pkgdesc = lua bindings for libstal.
+	depends = lua51
+	depends = lua51-lgi
+
+pkgname = libastal-lua53-git
+	pkgdesc = lua bindings for libstal.
+	depends = lua53
+	depends = lua53-lgi
+
+pkgname = libastal-lua54-git
+	pkgdesc = lua bindings for libstal.
+	depends = lua54
+	depends = lua54-lgi

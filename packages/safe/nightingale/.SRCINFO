@@ -1,0 +1,22 @@
+pkgbase = nightingale
+	pkgdesc = Machine learning powered Karaoke app (with scores!)
+	pkgver = 1.4.1
+	pkgrel = 1
+	url = https://github.com/rzru/nightingale
+	arch = x86_64
+	license = GPL-3.0-or-later
+	makedepends = cargo
+	makedepends = pnpm
+	depends = glibc
+	depends = libgcc
+	depends = alsa-lib
+	depends = glib2
+	depends = webkit2gtk-4.1
+	depends = cairo
+	depends = gtk3
+	depends = gdk-pixbuf2
+	depends = libsoup3
+	source = https://github.com/rzru/nightingale/archive/refs/tags/v1.4.1.tar.gz
+	sha256sums = ca3638dfefea75795d6cb1407d2bbc0d03ddae9d2b9697dcff2cb6a7879b3fee
+
+pkgname = nightingale

@@ -1,0 +1,16 @@
+pkgbase = dxtime
+	pkgdesc = Program for time tracking
+	pkgver = 1.2.6
+	pkgrel = 1
+	url = https://dxtime.dxsolutions.org
+	install = dxtime.install
+	arch = i686
+	arch = x86_64
+	license = GPL
+	makedepends = cmake
+	depends = wxwidgets-gtk3
+	depends = curl
+	source = http://downloads.sourceforge.net/sourceforge/dxtime/dxtime-1.2.6.tar.gz
+	md5sums = 35fcc8892ff891064905195969ef62b3
+
+pkgname = dxtime

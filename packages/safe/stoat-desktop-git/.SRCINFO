@@ -1,0 +1,24 @@
+pkgbase = stoat-desktop-git
+	pkgdesc = Stoat for Desktop.
+	pkgver = 1.5.4.r0.g03b757c
+	pkgrel = 1
+	url = https://stoat.chat/
+	arch = aarch64
+	arch = x86_64
+	license = AGPL-3.0-only
+	makedepends = git
+	makedepends = curl
+	makedepends = jq
+	makedepends = zip
+	makedepends = pnpm
+	makedepends = nvm
+	depends = electron44
+	depends = libpipewire
+	provides = stoat-desktop=1.5.4
+	conflicts = stoat-desktop
+	source = stoat-desktop.git::git+https://github.com/stoatchat/for-desktop.git
+	source = stoat-desktop.sh
+	sha256sums = SKIP
+	sha256sums = a774c2f54fbbeeaac3cefc0f7250796d30c86d27f0fd40b7eaf9c0fdb021623d
+
+pkgname = stoat-desktop-git

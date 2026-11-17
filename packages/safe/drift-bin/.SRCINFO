@@ -1,0 +1,17 @@
+pkgbase = drift-bin
+	pkgdesc = Terminal screensaver and idle visualizer with animated scenes
+	pkgver = 1.3.0
+	pkgrel = 1
+	url = https://github.com/phlx0/drift
+	arch = x86_64
+	arch = aarch64
+	license = MIT
+	provides = drift
+	conflicts = drift
+	conflicts = drift-git
+	source_x86_64 = drift-bin-1.3.0-x86_64.tar.gz::https://github.com/phlx0/drift/releases/download/v1.3.0/drift_linux_amd64.tar.gz
+	sha256sums_x86_64 = 5e9083ab1e8705c74452d66fa2f0175fc442a415340ac8c3b82faaf104a9c720
+	source_aarch64 = drift-bin-1.3.0-aarch64.tar.gz::https://github.com/phlx0/drift/releases/download/v1.3.0/drift_linux_arm64.tar.gz
+	sha256sums_aarch64 = 9cf38bfbbe1a9b6e5b0dcde08f07a33082e1e8fdeb0e891dc8e321f95244e86c
+
+pkgname = drift-bin

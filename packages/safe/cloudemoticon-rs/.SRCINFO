@@ -1,0 +1,23 @@
+pkgbase = cloudemoticon-rs
+	pkgdesc = A cloud solution to your favorite emoticons.
+	pkgver = 1.0.0
+	pkgrel = 1
+	url = https://github.com/TransparentLC/cloudemoticon-rs
+	arch = x86_64
+	license = AGPL-3.0-or-later
+	depends = cairo
+	depends = desktop-file-utils
+	depends = gdk-pixbuf2
+	depends = glib2
+	depends = gtk3
+	depends = hicolor-icon-theme
+	depends = libsoup
+	depends = pango
+	depends = webkit2gtk-4.1
+	depends = libappindicator-gtk3
+	options = !strip
+	options = !emptydirs
+	source_x86_64 = cloudemoticon-rs_1.0.0_amd64.deb::https://github.com/TransparentLC/cloudemoticon-rs/releases/download/v1.0.0/cloudemoticon-rs_1.0.0_amd64.deb
+	sha256sums_x86_64 = ecf2e08897fd78980092b1e291b35e4f87fe5063e0887214da8658bf234f1605
+
+pkgname = cloudemoticon-rs

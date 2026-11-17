@@ -1,0 +1,18 @@
+pkgbase = deadlock-api-ingest-git
+	pkgdesc = Client for uploading match data to deadlock-api
+	pkgver = 0.4.2
+	pkgrel = 2
+	url = https://github.com/deadlock-api/deadlock-api-ingest
+	arch = x86_64
+	license = MIT
+	makedepends = git
+	makedepends = cargo
+	depends = libpcap
+	provides = deadlock-api-ingest
+	conflicts = deadlock-api-ingest
+	source = git+https://github.com/deadlock-api/deadlock-api-ingest.git
+	source = deadlock-api-ingest.service
+	sha512sums = SKIP
+	sha512sums = e4d90ffab8efe2231033a8fa19ad29602059c395ba216dd9a209a0f732760c094f82d68e57da0ae75acec7cd0f8f9745002346f52c67c55be12da5008284ec7d
+
+pkgname = deadlock-api-ingest-git

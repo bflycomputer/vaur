@@ -1,0 +1,16 @@
+diff --git a/clang-tools-extra/clangd/ClangdLSPServer.cpp b/clang-tools-extra/clangd/ClangdLSPServer.cpp
+index 7d646d6f7583..c854bcc017f1 100644
+--- a/clang-tools-extra/clangd/ClangdLSPServer.cpp
++++ b/clang-tools-extra/clangd/ClangdLSPServer.cpp
+@@ -1455,7 +1455,10 @@ void ClangdLSPServer::applyConfiguration(
+         tooling::CompileCommand(std::move(Command.workingDirectory), File,
+                                 std::move(Command.compilationCommand),
+                                 /*Output=*/"");
+-    if (CDB->setCompileCommand(File, std::move(Cmd))) {
++    if (Cmd.CommandLine.empty() && Cmd.Directory.empty()) {
++      if (CDB->setCompileCommand(File, std::nullopt))
++        ModifiedFiles.insert(File);
++    } else if (CDB->setCompileCommand(File, std::move(Cmd))) {
+       ModifiedFiles.insert(File);
+     }
+   }

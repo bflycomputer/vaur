@@ -1,0 +1,17 @@
+pkgbase = aimp-skin-will-to-live
+	pkgdesc = AIMP skin: Will To Live 2016-02-25 (by Sakhnov)
+	pkgver = 20261014
+	pkgrel = 1
+	url = https://github.com/badcast/aimpskins
+	arch = any
+	license = custom
+	groups = AIMP_Skins
+	makedepends = libarchive
+	depends = aimp
+	noextract = aimp-skin-will-to-live-751.archive
+	options = !strip
+	options = !debug
+	source = aimp-skin-will-to-live-751.archive::https://aimp.ru/?do=catalog.download&id=751
+	sha256sums = SKIP
+
+pkgname = aimp-skin-will-to-live

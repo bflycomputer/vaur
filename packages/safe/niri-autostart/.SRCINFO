@@ -1,0 +1,14 @@
+pkgbase = niri-autostart
+	pkgdesc = Declarative autostart and layout restoration for the niri Wayland compositor
+	pkgver = 0.3.2
+	pkgrel = 1
+	url = https://github.com/partanskiy/niri-autostart
+	arch = x86_64
+	arch = aarch64
+	license = GPL-3.0-or-later
+	makedepends = cargo
+	optdepends = niri: run niri-autostart inside the niri compositor
+	source = niri-autostart-0.3.2.tar.gz::https://github.com/partanskiy/niri-autostart/archive/refs/tags/v0.3.2.tar.gz
+	sha256sums = 05ff439bebf62492ca5d7d877379a61c34a717fbddd7c4e29d4c833399ce45ac
+
+pkgname = niri-autostart

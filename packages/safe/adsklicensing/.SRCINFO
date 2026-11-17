@@ -1,0 +1,15 @@
+pkgbase = adsklicensing
+	pkgdesc = Autodesk License Checking Software
+	pkgver = 16.5.0.16154
+	pkgrel = 1
+	url = https://www.autodesk.com/
+	install = adsklicensing.install
+	arch = x86_64
+	license = custom
+	depends = adskidentitymanager>=1.18
+	depends = openssl-1.1
+	options = !strip
+	source = manual://adsklicensing16.5.0.16154-0-0.x86_64.rpm
+	b2sums = c003a1ad65a13a2cde518ab84d2ec069aee41a32eaa1ce5b2a3f2276a310e49906086ac88d0d846ae8c6aaefabde8ae90d621b601ebb6ede569295d01dd77f48
+
+pkgname = adsklicensing

@@ -1,0 +1,19 @@
+pkgbase = python-pysvn
+	pkgdesc = The Pythonic interface to Subversion
+	pkgver = 1.9.25
+	pkgrel = 3
+	url = https://pysvn.sourceforge.io/
+	arch = i686
+	arch = x86_64
+	license = Apache
+	makedepends = python-pycxx
+	makedepends = python-setuptools
+	depends = apr
+	depends = python
+	depends = subversion
+	source = https://downloads.sourceforge.net/project/pysvn/pysvn/V1.9.25/pysvn-1.9.25.tar.gz
+	source = fix-setup.py.patch
+	sha256sums = 33d2f352bffa15949458541d18ce84c35ff2484e42fd0edc3578be8c66be25d6
+	sha256sums = c82137919f3a766f0de4c4807fe079caa8f12b05c37dddbe63734a96bcd60f4e
+
+pkgname = python-pysvn

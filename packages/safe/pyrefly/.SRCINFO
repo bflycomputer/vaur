@@ -1,0 +1,15 @@
+pkgbase = pyrefly
+	pkgdesc = A fast type checker and IDE for Python
+	pkgver = 1.4.1
+	pkgrel = 1
+	url = https://github.com/facebook/pyrefly
+	arch = x86_64
+	arch = aarch64
+	license = MIT
+	makedepends = cargo
+	makedepends = git
+	options = !lto
+	source = pyrefly::git+https://github.com/facebook/pyrefly#tag=1.4.1
+	b2sums = 86f1dc2c96e37b98e85f6cdf12847c4f5fc3fbef29dca8f3a42b575ccba2581ecbecdef24917151233324455766aa2a690a705df8f4da5af4ecb1ada3fceba4e
+
+pkgname = pyrefly

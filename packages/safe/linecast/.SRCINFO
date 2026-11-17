@@ -1,0 +1,20 @@
+pkgbase = linecast
+	pkgdesc = Weather, sunlight, tides, radar, the moon, and maps, in your terminal
+	pkgver = 2.12.0
+	pkgrel = 1
+	url = https://github.com/ashuttl/linecast
+	arch = any
+	license = MIT
+	makedepends = python-setuptools
+	makedepends = python-wheel
+	makedepends = python-build
+	makedepends = python-installer
+	makedepends = python-hatchling
+	depends = python
+	depends = python-truststore
+	provides = linecast
+	conflicts = python-linecast
+	source = linecast-2.12.0.tar.gz::https://github.com/ashuttl/linecast/archive/refs/tags/v2.12.0.tar.gz
+	sha256sums = b780ec5774e8adeb7f0d598c10f7c70b4d9ad22095d3066d58dc2d53ebed9351
+
+pkgname = linecast

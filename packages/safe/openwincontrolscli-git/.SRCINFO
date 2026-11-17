@@ -1,0 +1,17 @@
+pkgbase = openwincontrolscli-git
+	pkgdesc = Open source GPD WinControls replacement (command-line)
+	pkgver = 1.0
+	pkgrel = 3
+	url = https://github.com/OpenWinControls/OpenWinControlsCLI
+	install = owc.install
+	arch = x86_64
+	license = GPL-3.0-or-later
+	makedepends = git
+	makedepends = cmake
+	optdepends = openwincontrols-rules: rules to allow non-root access
+	provides = openwincontrolscli
+	conflicts = openwincontrolscli
+	source = git+https://github.com/OpenWinControls/OpenWinControlsCLI.git
+	sha256sums = SKIP
+
+pkgname = openwincontrolscli-git

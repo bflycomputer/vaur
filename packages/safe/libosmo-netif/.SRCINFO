@@ -1,0 +1,19 @@
+pkgbase = libosmo-netif
+	pkgdesc = Osmocom's abstract network interfacing library
+	pkgver = 1.8.0
+	pkgrel = 3
+	url = https://osmocom.org/projects/libosmo-netif
+	arch = i686
+	arch = x86_64
+	arch = aarch64
+	arch = armv7h
+	license = GPL-2.0-or-later
+	depends = lksctp-tools
+	depends = libpcap
+	depends = libosmocore
+	provides = libosmonetif.so=11-64
+	conflicts = libosmo-netif-git
+	source = https://downloads.osmocom.org/releases/libosmo-netif/libosmo-netif-1.8.0.tar.bz2
+	sha256sums = 0482ca5c7de71334b207a7295d1b3148855c27a680604ce96a13bd7f8558f242
+
+pkgname = libosmo-netif

@@ -1,0 +1,19 @@
+pkgbase = vimb-git
+	pkgdesc = A Vim-like web browser that is inspired by Pentadactyl and Vimprobable.
+	pkgver = 3.7.1.r1828.0801283
+	pkgrel = 1
+	url = http://fanglingsu.github.io/vimb
+	arch = i686
+	arch = x86_64
+	license = GPL-3.0
+	makedepends = git
+	depends = gtk4
+	depends = webkitgtk-6.0
+	optdepends = gst-plugins-good
+	provides = vimb
+	conflicts = vimb
+	conflicts = vimb2
+	source = vimb-git::git+https://github.com/fanglingsu/vimb.git
+	md5sums = SKIP
+
+pkgname = vimb-git

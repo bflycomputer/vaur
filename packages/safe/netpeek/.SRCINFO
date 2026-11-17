@@ -1,0 +1,22 @@
+pkgbase = netpeek
+	pkgdesc = Mordern network scanner for GNOME
+	pkgver = 0.3.4
+	pkgrel = 1
+	url = https://github.com/ZingyTomato/NetPeek
+	arch = any
+	license = GPL-3.0-or-later
+	makedepends = git
+	makedepends = meson
+	makedepends = ninja
+	depends = dconf
+	depends = glib2
+	depends = gtk4
+	depends = hicolor-icon-theme
+	depends = libadwaita
+	depends = python
+	depends = python-gobject
+	depends = python-nmap
+	source = git+https://github.com/ZingyTomato/NetPeek.git#tag=v0.3.4
+	sha256sums = 24490985ff01a746bdbe0269c50654574dcc90f8e888049741191d67cd70aa2d
+
+pkgname = netpeek

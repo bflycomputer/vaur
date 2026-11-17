@@ -1,0 +1,14 @@
+pkgbase = qpxtool-unofficial-git
+	pkgdesc = Enhanced (unofficial) qpxtool version
+	pkgver = r157.f35f02a
+	pkgrel = 1
+	url = https://github.com/speed47/qpxtool
+	arch = x86_64
+	license = GPL
+	makedepends = git
+	makedepends = qt5-tools
+	depends = qt5-base
+	source = git+https://github.com/speed47/qpxtool.git
+	sha256sums = SKIP
+
+pkgname = qpxtool-unofficial-git

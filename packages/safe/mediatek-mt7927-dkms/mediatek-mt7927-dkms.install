@@ -1,0 +1,71 @@
+_pkgname=mediatek-mt7927
+
+# Install/upgrade: handled by pacman's built-in DKMS hooks (70-dkms-install.hook,
+# 70-dkms-upgrade.hook) which automatically add, build, and install modules for
+# all kernels with headers present - skipping kernels without headers.
+
+_check_wifi_firmware() {
+  # Since 2.14-4 this package no longer installs the WiFi blobs, so they stop
+  # shadowing the newer vendor build in linux-firmware. On a system whose
+  # linux-firmware predates MR !1055 that leaves no copy at all, and on a
+  # WiFi-only machine that is the connection needed to fix it. Warn while the
+  # user is still looking at the terminal.
+  local fw=/usr/lib/firmware/mediatek/mt7927/WIFI_RAM_CODE_MT6639_2_1
+  if [[ ! -e "${fw}.bin" && ! -e "${fw}.bin.zst" ]]; then
+    cat <<'EOF'
+==> WARNING: no MT7927 WiFi firmware found on this system.
+    This package does not ship WIFI_RAM_CODE_MT6639_2_1.bin, because doing so
+    shadowed the newer MediaTek-submitted build in linux-firmware.
+    Your linux-firmware appears to predate that submission.
+    Install or update linux-firmware (or linux-firmware-mediatek) BEFORE
+    rebooting, or extract the blobs manually - see "WiFi firmware" in the README.
+EOF
+  fi
+}
+
+_check_bt_optin() {
+  # Since 2.14-6 the Bluetooth modules are not built on kernel 7.1+, where
+  # MT6639 is native. The one device that still needs them is 0489:e156, whose
+  # ID is not upstream and has to be in the driver's own btmtk_mt6639_devs[]
+  # table. Warn only when such a device is actually plugged in, so everyone
+  # else gets no noise.
+  local d vid pid
+  for d in /sys/bus/usb/devices/*; do
+    [[ -r "$d/idVendor" && -r "$d/idProduct" ]] || continue
+    read -r vid < "$d/idVendor" 2>/dev/null || continue
+    read -r pid < "$d/idProduct" 2>/dev/null || continue
+    [[ "$vid" == "0489" && "$pid" == "e156" ]] || continue
+    if ! grep -qiE '^[[:space:]]*BUILD_BT=(y|yes|1|true)' \
+        /etc/mediatek-mt7927-dkms.conf 2>/dev/null; then
+      cat <<'EOF'
+==> NOTE: Bluetooth device 0489:e156 detected.
+    On kernel 7.1+ this package no longer builds btusb/btmtk by default,
+    because MT6639 Bluetooth is native there. Your device ID is not upstream,
+    so you still need these modules. Enable them with:
+
+      echo 'BUILD_BT=yes' | sudo tee /etc/mediatek-mt7927-dkms.conf
+      sudo dkms autoinstall
+EOF
+    fi
+    return
+  done
+}
+
+post_install() {
+  _check_wifi_firmware
+  _check_bt_optin
+}
+
+post_upgrade() {
+  _check_wifi_firmware
+  _check_bt_optin
+}
+
+pre_remove() {
+  # Query actual installed version instead of hardcoding (avoids drift)
+  local ver
+  ver=$(dkms status "$_pkgname" 2>/dev/null | grep -oP "${_pkgname}[,/]\s*\K[0-9.]+" | head -1 || true)
+  if [[ -n "$ver" ]]; then
+    dkms remove "${_pkgname}/${ver}" --all || true
+  fi
+}

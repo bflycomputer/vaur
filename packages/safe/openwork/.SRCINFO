@@ -1,0 +1,27 @@
+pkgbase = openwork
+	pkgdesc = An Open source alternative to Claude Cowork
+	pkgver = 0.18.67
+	pkgrel = 1
+	url = https://github.com/different-ai/openwork
+	arch = x86_64
+	arch = aarch64
+	license = MIT
+	depends = gtk3
+	depends = nss
+	depends = alsa-lib
+	depends = libxss
+	depends = libxtst
+	depends = xdg-utils
+	depends = at-spi2-core
+	depends = libdrm
+	depends = libxkbcommon
+	depends = mesa
+	depends = dbus
+	depends = hicolor-icon-theme
+	options = !strip
+	source_x86_64 = openwork-0.18.67-x64.tar.gz::https://github.com/different-ai/openwork/releases/download/v0.18.67/openwork-linux-x64-0.18.67.tar.gz
+	sha256sums_x86_64 = f2fcd499e9611c07e951fca056ddc23f8519afb4fe86e47fe3842affb21d939d
+	source_aarch64 = openwork-0.18.67-arm64.tar.gz::https://github.com/different-ai/openwork/releases/download/v0.18.67/openwork-linux-arm64-0.18.67.tar.gz
+	sha256sums_aarch64 = bcace6520253e5fab8ac3275cd4fb2428b86c51f990306811af204eb1d89cd46
+
+pkgname = openwork

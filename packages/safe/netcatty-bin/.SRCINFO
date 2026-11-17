@@ -1,0 +1,27 @@
+pkgbase = netcatty-bin
+	pkgdesc = AI-Powered SSH Client, SFTP Browser & Terminal Manager
+	pkgver = 1.1.90
+	pkgrel = 1
+	url = https://github.com/binaricat/Netcatty
+	arch = x86_64
+	arch = aarch64
+	license = GPL-3.0-or-later
+	depends = alsa-lib
+	depends = cups
+	depends = gtk3
+	depends = libnotify
+	depends = libsecret
+	depends = libxkbcommon
+	depends = libxss
+	depends = nss
+	optdepends = libappindicator: system tray icon support
+	provides = netcatty
+	conflicts = netcatty
+	options = !strip
+	options = !debug
+	source_x86_64 = netcatty-1.1.90-x86_64.pacman::https://github.com/binaricat/Netcatty/releases/download/v1.1.90/Netcatty-1.1.90-linux-x64.pacman
+	sha256sums_x86_64 = 6546fce731441b9ed1d2db2cc884e9a707c81ccf53c389a6eba4460088881a4c
+	source_aarch64 = netcatty-1.1.90-aarch64.pacman::https://github.com/binaricat/Netcatty/releases/download/v1.1.90/Netcatty-1.1.90-linux-aarch64.pacman
+	sha256sums_aarch64 = 1aca1a311bdd73887739f5903accdc3f59c6ce4b45907821f986f0523db09b2a
+
+pkgname = netcatty-bin

@@ -1,0 +1,18 @@
+pkgbase = python-dony
+	pkgdesc = A lightweight Python command runner
+	pkgver = 0.6.0
+	pkgrel = 1
+	url = https://pypi.org/project/dony/
+	arch = any
+	license = MIT
+	makedepends = python-setuptools
+	makedepends = python-wheel
+	makedepends = python-build
+	makedepends = python-installer
+	depends = python
+	depends = python-prompt_toolkit
+	depends = python-questionary
+	source = https://files.pythonhosted.org/packages/source/d/dony/dony-0.6.0.tar.gz
+	sha256sums = 410f759a12693f7b1db43b3818ee2d1bc33c6c4e66b07ef2988bb9a994260347
+
+pkgname = python-dony

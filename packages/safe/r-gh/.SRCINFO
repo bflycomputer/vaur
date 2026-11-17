@@ -1,0 +1,26 @@
+pkgbase = r-gh
+	pkgdesc = 'GitHub' 'API'
+	pkgver = 1.6.1
+	pkgrel = 1
+	url = https://cran.r-project.org/package=gh
+	arch = any
+	license = MIT
+	depends = r
+	depends = r-cli
+	depends = r-gitcreds
+	depends = r-httr2
+	depends = r-ini
+	depends = r-jsonlite
+	depends = r-rlang
+	optdepends = r-covr
+	optdepends = r-knitr
+	optdepends = r-mockery
+	optdepends = r-rmarkdown
+	optdepends = r-rprojroot
+	optdepends = r-spelling
+	optdepends = r-testthat
+	optdepends = r-withr
+	source = https://cran.r-project.org/src/contrib/gh_1.6.1.tar.gz
+	sha256sums = b5ad2aae31fad5cdf40ca679a4f0e560a63fe60ef2d4bd63f8ab39a669bd2fa3
+
+pkgname = r-gh

@@ -1,0 +1,22 @@
+pkgbase = naps2
+	pkgdesc = NAPS2 - Not Another PDF Scanner. Scan documents to PDF and more, as simply as possible.
+	pkgver = 8.6.0
+	pkgrel = 1
+	url = https://www.naps2.com
+	arch = aarch64
+	arch = x86_64
+	license = GPL-2.0-or-later
+	makedepends = dotnet-sdk=10.0
+	makedepends = dpkg
+	makedepends = ttf-liberation
+	makedepends = noto-fonts
+	makedepends = noto-fonts-cjk
+	depends = sane
+	depends = gtk3
+	optdepends = sane-airscan: airscan support
+	options = !strip
+	options = !debug
+	source = naps2-8.6.0.tar.gz::https://github.com/cyanfish/naps2/archive/refs/tags/v8.6.0.tar.gz
+	b2sums = dbe1f9d74cfce9690f66e1acb43de58a3289c65ee959ca716340a9382fae90d7fde9623ba88fd3ba192a2806d3e2210c616ee3518789452d04abb984cb838b09
+
+pkgname = naps2

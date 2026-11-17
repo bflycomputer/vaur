@@ -1,0 +1,25 @@
+pkgbase = oh-my-posh-bin
+	pkgdesc = A prompt theme engine for any shell.
+	pkgver = 32.1.0
+	pkgrel = 1
+	url = https://github.com/JanDeDobbeleer/oh-my-posh
+	arch = x86_64
+	arch = armv7h
+	arch = aarch64
+	license = MIT
+	makedepends = curl
+	provides = oh-my-posh
+	conflicts = oh-my-posh
+	noextract = themes-4a1852d721cccd19258cf88b6a17963de211358deb8b5b1cebce0fa02781a4fd.zip
+	source = themes-4a1852d721cccd19258cf88b6a17963de211358deb8b5b1cebce0fa02781a4fd.zip::https://github.com/JanDeDobbeleer/oh-my-posh/releases/download/v32.1.0/themes.zip
+	source = LICENSE-a5308c4e51268229a039ec4ec9a251a4cdb89d9380383e6e13aeba64a74f19ad::https://raw.githubusercontent.com/JanDeDobbeleer/oh-my-posh/v32.1.0/COPYING
+	sha256sums = 4a1852d721cccd19258cf88b6a17963de211358deb8b5b1cebce0fa02781a4fd
+	sha256sums = a5308c4e51268229a039ec4ec9a251a4cdb89d9380383e6e13aeba64a74f19ad
+	source_x86_64 = posh-linux-amd64-75d0c69daadd43931a781b36896744a530efff3b769606b9a4cb7e20ab6e7b8b::https://github.com/JanDeDobbeleer/oh-my-posh/releases/download/v32.1.0/posh-linux-amd64
+	sha256sums_x86_64 = 75d0c69daadd43931a781b36896744a530efff3b769606b9a4cb7e20ab6e7b8b
+	source_armv7h = posh-linux-arm-a14aab46480b6211426aef8d37c9a06cc4cc734c338d53997794c0313644de64::https://github.com/JanDeDobbeleer/oh-my-posh/releases/download/v32.1.0/posh-linux-arm
+	sha256sums_armv7h = a14aab46480b6211426aef8d37c9a06cc4cc734c338d53997794c0313644de64
+	source_aarch64 = posh-linux-arm64-a5ce4076c52f5ef8dd30a56f620efe9f7ac35522c03bc1dbfda6f75b23e03827::https://github.com/JanDeDobbeleer/oh-my-posh/releases/download/v32.1.0/posh-linux-arm64
+	sha256sums_aarch64 = a5ce4076c52f5ef8dd30a56f620efe9f7ac35522c03bc1dbfda6f75b23e03827
+
+pkgname = oh-my-posh-bin

@@ -1,0 +1,14 @@
+pkgbase = bgpq4
+	pkgdesc = BGP filtering automation tool based on IRR data
+	pkgver = 1.16
+	pkgrel = 1
+	url = https://github.com/bgp/bgpq4
+	arch = x86_64
+	arch = aarch64
+	license = BSD
+	makedepends = python-markdown
+	depends = glibc
+	source = 1.16.tar.gz::https://github.com/bgp/bgpq4/archive/1.16.tar.gz
+	sha512sums = 57cb2e1cafada488c85ba8f8103f9bee66ab339ee9c9d5571d240080f44d794b40e75a6bfddcdb096a61d54d7f814b0f5f7ac34aa92ba6ec0b989285dc9c9422
+
+pkgname = bgpq4

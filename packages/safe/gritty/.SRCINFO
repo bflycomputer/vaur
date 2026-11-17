@@ -1,0 +1,26 @@
+pkgbase = gritty
+	pkgdesc = Web Terminal Emulator.
+	pkgver = 10.2.1
+	pkgrel = 1
+	url = https://github.com/cloudcmd/gritty
+	changelog = changelog.md
+	arch = x86_64
+	license = MIT
+	makedepends = npm
+	makedepends = jq
+	depends = glibc
+	depends = libgcc
+	depends = libstdc++
+	depends = nodejs
+	depends = python
+	provides = gritty
+	replaces = nodejs-gritty
+	noextract = gritty-10.2.1.tgz
+	options = !strip
+	options = emptydirs
+	options = staticlibs
+	options = zipman
+	source = gritty-10.2.1.tgz::https://registry.npmjs.org/gritty/-/gritty-10.2.1.tgz
+	b2sums = bed4e05dfc593ac08cbde6dadf2feae0bbb41f183e709f5f556c4f72e5bfc008bea711bd2cda2a0a61547b23594aad9dca1ac8277851b13931f489f841b345df
+
+pkgname = gritty

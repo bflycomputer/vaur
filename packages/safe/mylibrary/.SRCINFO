@@ -1,0 +1,25 @@
+pkgbase = mylibrary
+	pkgdesc = Home librarian
+	pkgver = 5.1
+	pkgrel = 2
+	url = https://github.com/ProfessorNavigator/mylibrary
+	arch = x86_64
+	license = GPL-3.0-only
+	makedepends = cmake
+	makedepends = pkgconf
+	makedepends = gcc
+	makedepends = doxygen
+	makedepends = qt6-tools
+	depends = qt6-base
+	depends = icu
+	depends = libgcrypt
+	depends = poppler
+	depends = djvulibre
+	depends = libarchive
+	depends = imagemagick
+	depends = libudb
+	provides = mylibrary
+	source = https://github.com/ProfessorNavigator/mylibrary/archive/refs/tags/v5.1.tar.gz
+	sha256sums = 67c267548e2b8940ea76b6267c90c1c54c1efa6ca992cafd027d4d96529728db
+
+pkgname = mylibrary

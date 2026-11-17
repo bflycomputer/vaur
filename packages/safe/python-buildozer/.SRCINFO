@@ -1,0 +1,27 @@
+pkgbase = python-buildozer
+	pkgdesc = Generic Python packager for Android / iOS and Desktop
+	pkgver = 1.6.0
+	pkgrel = 1
+	url = https://github.com/kivy/buildozer
+	arch = any
+	license = MIT
+	makedepends = cmake
+	makedepends = libusb
+	makedepends = python-build
+	makedepends = python-installer
+	makedepends = python-setuptools
+	depends = python
+	depends = python-colorama
+	depends = python-pexpect
+	depends = python-virtualenv
+	depends = python-packaging
+	depends = python-sh
+	optdepends = python-paramiko: remote builds
+	provides = buildozer
+	provides = python-buildozer
+	conflicts = buildozer
+	options = !emptydirs
+	source = buildozer-1.6.0.tar.gz::https://github.com/kivy/buildozer/archive/1.6.0.tar.gz
+	sha256sums = 43ccfefdced4bc0a5abe1dd40335d86830bce66d04ce8bbd91fe12760b80ec69
+
+pkgname = python-buildozer

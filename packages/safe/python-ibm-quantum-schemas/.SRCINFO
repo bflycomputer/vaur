@@ -1,0 +1,23 @@
+pkgbase = python-ibm-quantum-schemas
+	pkgdesc = IBM Quantum API Schemas
+	pkgver = 0.13.20261016
+	pkgrel = 1
+	url = https://github.com/Qiskit/ibm-quantum-schemas
+	arch = any
+	license = Apache-2.0
+	checkdepends = python-pytest
+	makedepends = git
+	makedepends = python-build
+	makedepends = python-installer
+	makedepends = python-setuptools
+	makedepends = python-setuptools-scm
+	depends = python-numpy
+	depends = python-pybase64
+	depends = python-pydantic
+	depends = python-qiskit
+	depends = python-qiskit-qasm3-import
+	depends = python-samplomatic
+	source = ibm-quantum-schemas::git+https://github.com/Qiskit/ibm-quantum-schemas.git#tag=0.13.20261016
+	b2sums = 0fbc0058426d22f06c76cac62fe6400665ee023a535dfe5c7f164ab4a8a294d1d1d8d9e2fb279e5faa7537fb9259bdfb6d895aa649ac89456b64bda42849b349
+
+pkgname = python-ibm-quantum-schemas

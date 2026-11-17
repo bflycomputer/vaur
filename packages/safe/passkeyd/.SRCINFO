@@ -1,0 +1,21 @@
+pkgbase = passkeyd
+	pkgdesc = A WebAuthn authenticator
+	pkgver = 1.9.3
+	pkgrel = 3
+	url = https://github.com/bjn7/passkeyd
+	install = passkeyd.install
+	arch = x86_64
+	license = GPL3
+	depends = tpm2-tss
+	depends = systemd
+	depends = libxcrypt
+	depends = libxcrypt-compat
+	conflicts = openrc
+	conflicts = runit
+	options = !debug
+	backup = etc/passkeyd.conf
+	backup = usr/share/passkeyd/theme.conf
+	source = passkeyd-1.9.3-3.tar.gz::https://github.com/bjn7/passkeyd/releases/download/v1.9.3/passkeyd-x86_64-unknown-linux-gnu.tar.gz
+	sha256sums = b17ea2e876065a90cb00622be0254322bffe11a5b441903e4791c31fa4b460ae
+
+pkgname = passkeyd

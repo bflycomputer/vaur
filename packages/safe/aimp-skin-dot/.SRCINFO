@@ -1,0 +1,17 @@
+pkgbase = aimp-skin-dot
+	pkgdesc = AIMP skin: DOT 2013-09-02 (by ZeoN7)
+	pkgver = 20261014
+	pkgrel = 1
+	url = https://github.com/badcast/aimpskins
+	arch = any
+	license = custom
+	groups = AIMP_Skins
+	makedepends = libarchive
+	depends = aimp
+	noextract = aimp-skin-dot-370.archive
+	options = !strip
+	options = !debug
+	source = aimp-skin-dot-370.archive::https://aimp.ru/?do=catalog.download&id=370
+	sha256sums = SKIP
+
+pkgname = aimp-skin-dot

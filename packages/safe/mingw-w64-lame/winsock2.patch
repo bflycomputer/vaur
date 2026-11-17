@@ -1,0 +1,29 @@
+--- lame/configure.ac	2026-07-10 20:25:38.000000000 +0200
++++ patched/configure.ac	2026-07-19 22:53:01.273048691 +0200
+@@ -424,6 +424,15 @@
+ 	fi
+ fi
+ 
++dnl Check if we are on a mingw-w64 system, which needs libws2_32
++if test $ac_cv_func_socket = no; then
++    AC_CHECK_HEADERS(winsock2.h)
++    if test "${ac_cv_header_winsock2_h}" = "yes"; then
++        LIBS="$LIBS -lws2_32"
++        SOCKETFUNCTION=YES
++    fi
++fi
++
+ dnl Initialize configuration variables for the Makefile
+ CFLAGS=${CFLAGS}
+ CONFIG_DEFS=${CONFIG_DEFS}
+--- lame/frontend/rtp.c	2011-05-07 18:05:17.000000000 +0200
++++ patched/frontend/rtp.c	2022-07-25 09:48:28.020000713 +0200
+@@ -159,7 +159,7 @@
+ 
+ #else
+ 
+-#include <Winsock2.h>
++#include <winsock2.h>
+ #ifndef IP_MULTICAST_TTL
+ #define IP_MULTICAST_TTL 3
+ #endif

@@ -1,0 +1,29 @@
+[Unit]
+Description=SGLang LLM Server (%i)
+Wants=network-online.target
+After=network.target network-online.target
+
+[Service]
+Type=simple
+User=sglang
+Group=sglang
+WorkingDirectory=/var/lib/sglang
+Environment=HOME=/var/lib/sglang
+Environment=HF_HOME=/var/lib/sglang
+Environment=CUDA_HOME=/opt/cuda
+EnvironmentFile=-/etc/sglang/sglang.conf
+EnvironmentFile=-/etc/sglang/sglang.env
+EnvironmentFile=-/etc/sglang/%i.conf
+EnvironmentFile=-/etc/sglang/%i.env
+ExecStart=/usr/bin/python -m sglang.launch_server --host 127.0.0.1 --sleep-on-idle $SGLANG_OPTS $SGLANG_ARGS
+TimeoutStartSec=infinity
+Restart=on-failure
+RestartSec=3
+StateDirectory=sglang
+NoNewPrivileges=yes
+PrivateTmp=yes
+ProtectSystem=full
+ProtectHome=yes
+
+[Install]
+WantedBy=multi-user.target

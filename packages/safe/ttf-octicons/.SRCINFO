@@ -1,0 +1,18 @@
+pkgbase = ttf-octicons
+	pkgdesc = A scalable set of icons handcrafted with <3 by GitHub
+	pkgver = 19.33.0
+	pkgrel = 1
+	url = https://octicons.github.com/
+	install = ttf-octicons.install
+	arch = any
+	license = MIT
+	makedepends = git
+	makedepends = npm
+	makedepends = nodejs>=16.0.0
+	depends = fontconfig
+	depends = xorg-font-util
+	depends = xorg-mkfontscale
+	source = ttf-octicons_v19.33.0.tar.gz::https://github.com/primer/octicons/archive/v19.33.0.tar.gz
+	sha256sums = f7886a6f46e73e53823421f4069183879849592df6c8085a68b924f10bac3256
+
+pkgname = ttf-octicons

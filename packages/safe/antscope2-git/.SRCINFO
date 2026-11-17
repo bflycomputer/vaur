@@ -1,0 +1,29 @@
+pkgbase = antscope2-git
+	pkgdesc = Control and graphing software for RigExpert antenna and cable analyzers (AA/AA-N/AA-BT series, and third-party NanoVNA devices) - git version, tracking a patched branch pending upstream review
+	pkgver = 2.0.3.r0.g0000000
+	pkgrel = 1
+	epoch = 0
+	url = https://github.com/rigexpert/AntScope2
+	arch = x86_64
+	arch = i686
+	license = MIT
+	license = GPL-3.0-or-later
+	makedepends = git
+	makedepends = desktop-file-utils
+	depends = qt6-base
+	depends = qt6-serialport
+	depends = qt6-connectivity
+	depends = libusb
+	optdepends = bluez: for Bluetooth-connected RigExpert AA-BT analyzers
+	provides = antscope2
+	conflicts = antscope2
+	source = antscope2-git::git+https://github.com/dc0sk/AntScope2.git#branch=linux-packaging
+	source = linux-fixed-system-data-path.patch
+	source = 66-rigexpert.rules
+	source = antscope2.desktop
+	sha256sums = SKIP
+	sha256sums = e2e99afcc8da7c1d6ddf8c61356838489841242694c03b38fd872d76c3806db0
+	sha256sums = c51f359050265216e6728a429dfaa84c7afe498c2f6625b5709b56a79627a7c8
+	sha256sums = 131a376137f36f1eb394d5bd5e1d2897bc0148b92e9d7f52d9a1d37bd967b6d4
+
+pkgname = antscope2-git

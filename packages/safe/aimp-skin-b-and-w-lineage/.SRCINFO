@@ -1,0 +1,17 @@
+pkgbase = aimp-skin-b-and-w-lineage
+	pkgdesc = AIMP skin: B&W Lineage v1.1 (by San4o)
+	pkgver = 20261014
+	pkgrel = 1
+	url = https://github.com/badcast/aimpskins
+	arch = any
+	license = custom
+	groups = AIMP_Skins
+	makedepends = libarchive
+	depends = aimp
+	noextract = aimp-skin-b-and-w-lineage-140.archive
+	options = !strip
+	options = !debug
+	source = aimp-skin-b-and-w-lineage-140.archive::https://aimp.ru/?do=catalog.download&id=140
+	sha256sums = SKIP
+
+pkgname = aimp-skin-b-and-w-lineage

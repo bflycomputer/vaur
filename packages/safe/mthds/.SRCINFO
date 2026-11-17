@@ -1,0 +1,22 @@
+pkgbase = mthds
+	pkgdesc = CLI and SDK for methods — reusable workflows for AI coding agents
+	pkgver = 0.36.0
+	pkgrel = 1
+	url = https://mthds.ai/
+	arch = x86_64
+	license = MIT
+	makedepends = npm
+	makedepends = jq
+	depends = nodejs
+	depends = python
+	provides = mthds
+	replaces = nodejs-mthds
+	noextract = mthds-0.36.0.tgz
+	options = !strip
+	options = emptydirs
+	options = staticlibs
+	options = zipman
+	source = mthds-0.36.0.tgz::https://registry.npmjs.org/mthds/-/mthds-0.36.0.tgz
+	b2sums = 3a88c4f8c1bc472170940097ac3705595aa6e1b0609892fc80dc4c1e9361fa82a9d5083458cffde617fc192efe3ec0fe9ce1d096ff31f809ee2f93e9089bb322
+
+pkgname = mthds

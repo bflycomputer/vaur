@@ -1,0 +1,17 @@
+pkgbase = aimp-skin-ex-black
+	pkgdesc = AIMP skin: eX-Black v1.54 (by Braindefender)
+	pkgver = 20261014
+	pkgrel = 1
+	url = https://github.com/badcast/aimpskins
+	arch = any
+	license = custom
+	groups = AIMP_Skins
+	makedepends = libarchive
+	depends = aimp
+	noextract = aimp-skin-ex-black-713.archive
+	options = !strip
+	options = !debug
+	source = aimp-skin-ex-black-713.archive::https://aimp.ru/?do=catalog.download&id=713
+	sha256sums = SKIP
+
+pkgname = aimp-skin-ex-black

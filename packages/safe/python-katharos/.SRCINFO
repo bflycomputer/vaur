@@ -1,0 +1,16 @@
+pkgbase = python-katharos
+	pkgdesc = A functional programming and concurrency library for Python
+	pkgver = 1.7.0
+	pkgrel = 1
+	url = https://github.com/kamalfarahani/katharos
+	arch = any
+	license = MIT
+	makedepends = python-setuptools
+	makedepends = python-wheel
+	makedepends = python-build
+	makedepends = python-installer
+	depends = python
+	source = katharos-1.7.0.tar.gz::https://github.com/kamalfarahani/katharos/archive/refs/tags/v1.7.0.tar.gz
+	sha256sums = a9be2677d48706a5dcda9ec25f01883f14c74fa3d8419d2baf65f774dcfaf947
+
+pkgname = python-katharos

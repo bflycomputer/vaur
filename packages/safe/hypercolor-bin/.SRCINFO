@@ -1,0 +1,27 @@
+pkgbase = hypercolor-bin
+	pkgdesc = Open-source RGB lighting orchestration engine for Linux
+	pkgver = 0.9.0
+	pkgrel = 1
+	url = https://github.com/hyperb1iss/hypercolor
+	install = hypercolor.install
+	arch = x86_64
+	arch = aarch64
+	license = Apache-2.0
+	depends = dbus
+	depends = systemd
+	depends = gcc-libs
+	depends = glibc
+	depends = gtk3
+	depends = webkit2gtk-4.1
+	depends = libappindicator-gtk3
+	depends = libayatana-appindicator
+	optdepends = libusb: USB device support
+	optdepends = i2c-tools: SMBus/I2C RGB memory module support
+	provides = hypercolor
+	conflicts = hypercolor
+	source_x86_64 = https://github.com/hyperb1iss/hypercolor/releases/download/v0.9.0/hypercolor-0.9.0-linux-amd64.tar.gz
+	sha256sums_x86_64 = 6ffd46d98317c1a2782a718635c1540dad2e77ac455676e49cf82c3787f9824b
+	source_aarch64 = https://github.com/hyperb1iss/hypercolor/releases/download/v0.9.0/hypercolor-0.9.0-linux-arm64.tar.gz
+	sha256sums_aarch64 = 5a77e8b59ed9d89ddac9a534b41dd7e940e7c183471bebd7f76ef8797cf80756
+
+pkgname = hypercolor-bin

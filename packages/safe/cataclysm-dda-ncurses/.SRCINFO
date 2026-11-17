@@ -1,0 +1,23 @@
+pkgbase = cataclysm-dda-ncurses
+	pkgdesc = A post-apocalyptic roguelike (ncurses only)
+	pkgver = 0.I
+	pkgrel = 2
+	url = https://cataclysmdda.org/
+	arch = x86_64
+	license = CC-BY-SA-3.0
+	makedepends = astyle
+	depends = ncurses
+	depends = libbacktrace
+	depends = gettext
+	depends = zlib
+	depends = glibc
+	depends = libgcc
+	depends = libstdc++
+	provides = cataclysm-dda
+	conflicts = cataclysm-dda
+	conflicts = cataclysm-dda-git
+	conflicts = cataclysm-dda-ncurses-bin
+	source = cataclysm-dda-ncurses-0.I.tar.gz::https://github.com/CleverRaven/Cataclysm-DDA/archive/0.I.tar.gz
+	sha256sums = 1e4a6e1f70d805d01c97c71294eb45aad47f56f1e895fa783127e20298ee3249
+
+pkgname = cataclysm-dda-ncurses

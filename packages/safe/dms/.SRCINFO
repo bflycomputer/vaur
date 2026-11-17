@@ -1,0 +1,18 @@
+pkgbase = dms
+	pkgdesc = UPnP DLNA Digital Media Server
+	pkgver = 1.8.0
+	pkgrel = 1
+	url = https://github.com/anacrolix/dms/
+	arch = x86_64
+	arch = i686
+	arch = arm
+	arch = armv6h
+	arch = armv7h
+	arch = aarch64
+	license = BSD
+	makedepends = go
+	depends = glibc
+	source = dms-1.8.0.tar.gz::https://github.com/anacrolix/dms/archive/v1.8.0.tar.gz
+	sha256sums = a536c7b73eef88264732360bd508a7cfa0cb3a8a8bd1883e424bc7401f3fdb35
+
+pkgname = dms

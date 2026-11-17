@@ -1,0 +1,26 @@
+pkgbase = imfile-git
+	pkgdesc = A full-featured download manager.Forked from motrix.
+	pkgver = 2.3.5.r0.g08497ff
+	pkgrel = 1
+	url = https://imfile.org/
+	arch = aarch64
+	arch = armv7h
+	arch = x86_64
+	license = MIT
+	makedepends = npm
+	makedepends = git
+	makedepends = pnpm
+	makedepends = nvm
+	makedepends = jq
+	depends = electron43
+	depends = aria2
+	provides = motrix
+	provides = imfile=2.3.5
+	conflicts = imfile
+	conflicts = motrix
+	source = imfile.git::git+https://github.com/imfile-io/imfile-desktop.git
+	source = imfile.sh
+	sha256sums = SKIP
+	sha256sums = dfcd6603d29c7b8d88e019b517a2e5c1a7b5ab905a0961a8b81adfa508b258b8
+
+pkgname = imfile-git

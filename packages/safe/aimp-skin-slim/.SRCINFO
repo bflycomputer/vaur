@@ -1,0 +1,17 @@
+pkgbase = aimp-skin-slim
+	pkgdesc = AIMP skin: Slim 2013-12-20 (by Dead)
+	pkgver = 20261014
+	pkgrel = 1
+	url = https://github.com/badcast/aimpskins
+	arch = any
+	license = custom
+	groups = AIMP_Skins
+	makedepends = libarchive
+	depends = aimp
+	noextract = aimp-skin-slim-482.archive
+	options = !strip
+	options = !debug
+	source = aimp-skin-slim-482.archive::https://aimp.ru/?do=catalog.download&id=482
+	sha256sums = SKIP
+
+pkgname = aimp-skin-slim

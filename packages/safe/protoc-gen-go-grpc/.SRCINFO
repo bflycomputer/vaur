@@ -1,0 +1,17 @@
+pkgbase = protoc-gen-go-grpc
+	pkgdesc = gRPC bindings generator for Go language
+	pkgver = 1.6.2
+	pkgrel = 1
+	epoch = 1
+	url = https://github.com/grpc/grpc-go
+	arch = aarch64
+	arch = i686
+	arch = x86_64
+	license = Apache-2.0
+	makedepends = go
+	depends = glibc
+	depends = protoc-gen-go
+	source = https://github.com/grpc/grpc-go/archive/refs/tags/cmd/protoc-gen-go-grpc/v1.6.2/grpc-go-cmd-protoc-gen-go-grpc-v1.6.2.tar.gz
+	sha256sums = a5f284c76292c8f4460aa57d0dfe81ee44f4670082a575f43324523ec6ef15e7
+
+pkgname = protoc-gen-go-grpc

@@ -1,0 +1,32 @@
+pkgbase = kerminal
+	pkgdesc = Modern Terminal Emulator & SSH Manager
+	pkgver = 2.7.3
+	pkgrel = 1
+	url = https://github.com/klpod221/kerminal
+	arch = x86_64
+	license = MIT
+	makedepends = rust
+	makedepends = cargo
+	makedepends = nodejs>=20
+	makedepends = npm
+	makedepends = webkit2gtk-4.1
+	makedepends = gtk3
+	makedepends = glib2
+	makedepends = cairo
+	makedepends = libsoup3
+	makedepends = gdk-pixbuf2
+	depends = glibc
+	depends = gcc-libs
+	depends = glib2
+	depends = gtk3
+	depends = cairo
+	depends = webkit2gtk-4.1
+	depends = libsoup3
+	depends = gdk-pixbuf2
+	depends = hicolor-icon-theme
+	source = git+https://github.com/klpod221/kerminal.git#tag=v2.7.3
+	source = kerminal.desktop
+	sha256sums = 17bc14c04381af6f8366e3456a828904918c7850a02459f6deeeb7edd299644a
+	sha256sums = 2012d68d4a1a7672497eaad7db0d398356e230e588344038d7151d4eeee9d3f6
+
+pkgname = kerminal

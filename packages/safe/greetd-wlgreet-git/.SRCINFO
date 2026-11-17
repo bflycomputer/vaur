@@ -1,0 +1,17 @@
+pkgbase = greetd-wlgreet-git
+	pkgdesc = Wayland greeter for greetd
+	pkgver = 0.5.0.r0.ge4a7d1f
+	pkgrel = 1
+	url = https://git.sr.ht/~kennylevinsen/wlgreet
+	arch = x86_64
+	license = GPL-3.0-only
+	makedepends = git
+	makedepends = rust
+	depends = glibc
+	depends = libgcc
+	provides = greetd-wlgreet=0.5.0.r0.ge4a7d1f
+	conflicts = greetd-wlgreet
+	source = git+https://git.sr.ht/~kennylevinsen/wlgreet
+	sha256sums = SKIP
+
+pkgname = greetd-wlgreet-git

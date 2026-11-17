@@ -1,0 +1,16 @@
+pkgbase = git-orchard
+	pkgdesc = A command-line utility for managing git-subtrees.
+	pkgver = 1.7.0
+	pkgrel = 1
+	url = https://github.com/jmelahman/git-orchard
+	arch = i686
+	arch = x86_64
+	arch = aarch64
+	license = MIT
+	makedepends = go
+	makedepends = git
+	depends = glibc
+	source = git-orchard::git+https://github.com/jmelahman/git-orchard.git#commit=095bda1bf9f6dd8656f6fa4bd213ff9e3ab73ee1
+	md5sums = SKIP
+
+pkgname = git-orchard

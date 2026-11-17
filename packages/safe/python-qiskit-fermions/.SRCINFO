@@ -1,0 +1,31 @@
+pkgbase = python-qiskit-fermions
+	pkgdesc = A toolkit for working with fermionic systems
+	pkgver = 0.3.1
+	pkgrel = 1
+	url = https://github.com/Qiskit/qiskit-fermions
+	arch = x86_64
+	license = Apache-2.0
+	checkdepends = python-sybil
+	checkdepends = python-highspy
+	checkdepends = python-pylatexenc
+	checkdepends = python-pytest-subtests
+	checkdepends = python-rustworkx
+	makedepends = cargo
+	makedepends = clang
+	makedepends = cmake
+	makedepends = git
+	makedepends = python-build
+	makedepends = python-installer
+	makedepends = python-setuptools
+	makedepends = python-setuptools-rust
+	depends = python-qiskit
+	depends = python-scipy
+	depends = python-stevedore
+	depends = python-typing_extensions
+	optdepends = python-ffsim: required for ansatz gates of the circuit library
+	optdepends = python-pyomo: support for optimization modeling
+	provides = libqiskit_fermions_cext.so
+	source = qiskit-fermions::git+https://github.com/Qiskit/qiskit-fermions#tag=0.3.1
+	b2sums = b78251c8a855c93651f906835ac1788e0c80c85bf8dc62ff8ecb022dffe2b57f431b923c9245c7b8e731575ec10aa9bdb1bdf1cf4a7deca694fa4241dc94eb09
+
+pkgname = python-qiskit-fermions

@@ -1,0 +1,29 @@
+pkgbase = iraf-bin
+	pkgdesc = IRAF - Image Reduction and Analysis Facility
+	pkgver = 2.18.2
+	pkgrel = 1
+	url = https://github.com/iraf-community/iraf
+	arch = x86_64
+	license = custom
+	noextract = iraf_2.18.2-4_amd64.deb
+	noextract = iraf-noao_2.18.2-4_amd64.deb
+	options = !debug
+	source = https://deb.debian.org/debian/pool/main/i/iraf/iraf_2.18.2-4_amd64.deb
+	source = https://deb.debian.org/debian/pool/main/i/iraf/iraf-noao_2.18.2-4_amd64.deb
+	sha256sums = fd253133de6a1107683494eedcb8d69447e122a59b72e46115146474e4bc9426
+	sha256sums = 950d9c79375558a0d4ca16179b48da9ad447dbffaa791097c3a2358889b8c5f7
+
+pkgname = iraf-bin
+	depends = glibc
+	depends = readline
+	depends = sh
+	optdepends = iraf-noao: IRAF NOAO data reduction package
+	optdepends = ds9: Image display tool for astronomy
+	optdepends = xgterm: Terminal emulator to work with IRAF
+	provides = iraf
+	conflicts = iraf
+
+pkgname = iraf-noao-bin
+	depends = iraf
+	provides = iraf-noao
+	conflicts = iraf-noao

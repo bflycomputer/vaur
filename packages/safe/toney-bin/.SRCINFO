@@ -1,0 +1,17 @@
+pkgbase = toney-bin
+	pkgdesc = Fast, lightweight, terminal-based note-taking app for the modern developer.
+	pkgver = 2.2.7
+	pkgrel = 1
+	url = https://github.com/SourcewareLab/Toney
+	arch = x86_64
+	arch = aarch64
+	license = MIT
+	depends = glibc
+	provides = toney
+	conflicts = toney
+	source_x86_64 = https://github.com/SourcewareLab/Toney/releases/download/v2.2.7/toney_2.2.7_linux_amd64.tar.gz
+	sha256sums_x86_64 = 5e249feaa8933d999979621db03f4c7646b876054ec81b9f167429c57f52f956
+	source_aarch64 = https://github.com/SourcewareLab/Toney/releases/download/v2.2.7/toney_2.2.7_linux_arm64.tar.gz
+	sha256sums_aarch64 = f758d1f5e697bcc2578d3ddb6397eb16d3353088bde505171cfdb8e63e8c4f32
+
+pkgname = toney-bin

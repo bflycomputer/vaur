@@ -1,0 +1,19 @@
+pkgbase = openrgb-plugin-effects-git
+	pkgdesc = Effects plugin for OpenRGB
+	pkgver = 1.1.0
+	pkgrel = 1
+	url = https://gitlab.com/OpenRGBDevelopers/OpenRGBEffectsPlugin
+	arch = any
+	license = GPL-2.0-only
+	makedepends = git
+	depends = qt6-tools
+	depends = qt6-5compat
+	depends = openrgb
+	depends = openal
+	depends = libpipewire
+	provides = openrgb-plugin-effects
+	conflicts = openrgb-plugin-effects
+	source = git+https://gitlab.com/OpenRGBDevelopers/OpenRGBEffectsPlugin.git
+	sha256sums = SKIP
+
+pkgname = openrgb-plugin-effects-git

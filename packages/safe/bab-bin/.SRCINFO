@@ -1,0 +1,22 @@
+pkgbase = bab-bin
+	pkgdesc = Task runner for defining project commands in YAML
+	pkgver = 0.8.2
+	pkgrel = 1
+	url = https://github.com/bab-sh/bab
+	license = MIT
+	optdepends = bash-completion: for bash completions
+	optdepends = zsh: for zsh completions
+	optdepends = fish: for fish completions
+	conflicts = bab
+	provides = bab
+	arch = aarch64
+	source_aarch64 = bab-bin_0.8.2_aarch64.tar.gz::https://github.com/bab-sh/bab/releases/download/v0.8.2/bab_0.8.2_Linux_arm64.tar.gz
+	sha256sums_aarch64 = c8546ca5a290b21afa7f4840f9531efb161ecb34f36dda5b5bf6c6ee9cd01f02
+	arch = armv7h
+	source_armv7h = bab-bin_0.8.2_armv7h.tar.gz::https://github.com/bab-sh/bab/releases/download/v0.8.2/bab_0.8.2_Linux_armv7.tar.gz
+	sha256sums_armv7h = a5ca5623154452a9b9fcb2c2c8eae5162955c80a3972d8e21c982b88b09e937f
+	arch = x86_64
+	source_x86_64 = bab-bin_0.8.2_x86_64.tar.gz::https://github.com/bab-sh/bab/releases/download/v0.8.2/bab_0.8.2_Linux_x86_64.tar.gz
+	sha256sums_x86_64 = 5522d423b01cd10d41a7f675777b2b74c6ce2df8c47df198287c9b3326b0df29
+	
+pkgname = bab-bin

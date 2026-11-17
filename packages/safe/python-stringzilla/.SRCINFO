@@ -1,0 +1,17 @@
+pkgbase = python-stringzilla
+	pkgdesc = SIMD-accelerated string search, sort, hashes, fingerprints, & edit distances
+	pkgver = 5.1.2
+	pkgrel = 1
+	url = https://github.com/ashvardanian/StringZilla
+	arch = x86_64
+	license = Apache-2.0
+	makedepends = python-build
+	makedepends = python-installer
+	makedepends = python-setuptools
+	makedepends = python-wheel
+	depends = glibc
+	depends = python
+	source = StringZilla-5.1.2.tar.gz::https://github.com/ashvardanian/StringZilla/archive/refs/tags/v5.1.2.tar.gz
+	sha512sums = 9ccf58e020e1fa2f81b90a958c079d7d9a5c71cb23e0c7d025b8045c4736d82dd0a191982d0f27a51bc57094cb18fa2fed7aa6d044830a99d8e6aea7fe70fb1d
+
+pkgname = python-stringzilla

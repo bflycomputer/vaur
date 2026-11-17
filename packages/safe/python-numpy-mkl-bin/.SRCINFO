@@ -1,0 +1,15 @@
+pkgbase = python-numpy-mkl-bin
+	pkgdesc = Scientific tools for Python - with Intel MKL - prebuilt binaries from Anaconda
+	pkgver = 2.3.5
+	pkgrel = 1
+	url = https://numpy.org
+	arch = x86_64
+	license = BSD-3-Clause
+	makedepends = jq
+	depends = python-mkl-service
+	provides = python-numpy=2.3.5
+	conflicts = python-numpy
+	source = https://repo.anaconda.com/pkgs/main/linux-64/numpy-base-2.3.5-py314h5cadfd5_0.tar.bz2
+	sha256sums = b96a601bdc7d27b394af69214735eae5112bf6c630dee22a31a778bcae587c41
+
+pkgname = python-numpy-mkl-bin

@@ -1,0 +1,20 @@
+pkgbase = sherpa
+	pkgdesc = A particle physics package for Monte Carlo simulation of collider events.
+	pkgver = 3.0.4
+	pkgrel = 1
+	url = https://sherpa-team.gitlab.io/
+	arch = x86_64
+	arch = i686
+	license = GPL3
+	depends = lhapdf
+	depends = fastjet
+	depends = hepmc
+	depends = openmpi
+	depends = openloops
+	depends = rivet
+	depends = root
+	depends = pythia8
+	source = https://gitlab.com/sherpa-team/sherpa/-/archive/v3.0.4/sherpa-v3.0.4.tar.gz
+	md5sums = d27fd1c773878556bd5d61e01ab2e10f
+
+pkgname = sherpa

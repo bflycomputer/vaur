@@ -1,0 +1,17 @@
+pkgbase = resticprofile
+	pkgdesc = Configuration profiles manager and scheduler for restic backup
+	pkgver = 0.34.0
+	pkgrel = 2
+	url = https://github.com/creativeprojects/resticprofile
+	arch = x86_64
+	arch = aarch64
+	license = GPL-3.0-only
+	makedepends = go
+	makedepends = git
+	depends = glibc
+	depends = restic
+	options = !lto
+	source = git+https://github.com/creativeprojects/resticprofile.git#tag=v0.34.0
+	sha256sums = bf2e71f73df7dc564a6a560381712aa7dd03c84bb3a98081d949ecff1a28bc12
+
+pkgname = resticprofile

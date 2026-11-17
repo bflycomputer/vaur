@@ -1,0 +1,18 @@
+pkgbase = mingw-w64-protobuf
+	pkgdesc = Protocol Buffers - Google's data interchange format (mingw-w64)
+	pkgver = 36.1
+	pkgrel = 1
+	url = https://developers.google.com/protocol-buffers/
+	arch = any
+	license = BSD
+	makedepends = mingw-w64-cmake
+	makedepends = protobuf
+	depends = mingw-w64-zlib
+	depends = mingw-w64-abseil-cpp
+	options = !strip
+	options = !buildflags
+	options = staticlibs
+	source = https://github.com/protocolbuffers/protobuf/releases/download/v36.1/protobuf-36.1.tar.gz
+	sha256sums = dc74fa582f559cbd31614ddfefb4868f43c919d7184bde514bb47f90c6025eb8
+
+pkgname = mingw-w64-protobuf

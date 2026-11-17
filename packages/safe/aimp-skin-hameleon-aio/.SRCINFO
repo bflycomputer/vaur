@@ -1,0 +1,17 @@
+pkgbase = aimp-skin-hameleon-aio
+	pkgdesc = AIMP skin: Hameleon AIO 2013-10-29 (by NITROGEN)
+	pkgver = 20261014
+	pkgrel = 1
+	url = https://github.com/badcast/aimpskins
+	arch = any
+	license = custom
+	groups = AIMP_Skins
+	makedepends = libarchive
+	depends = aimp
+	noextract = aimp-skin-hameleon-aio-422.archive
+	options = !strip
+	options = !debug
+	source = aimp-skin-hameleon-aio-422.archive::https://aimp.ru/?do=catalog.download&id=422
+	sha256sums = SKIP
+
+pkgname = aimp-skin-hameleon-aio

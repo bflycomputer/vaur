@@ -1,0 +1,32 @@
+pkgbase = wayle-git
+	pkgdesc = A configurable desktop shell for Wayland compositors
+	pkgver = 0.1.0.r0.ga1a31cf
+	pkgrel = 1
+	url = https://github.com/wayle-rs/wayle
+	arch = x86_64
+	license = MIT
+	makedepends = clang
+	makedepends = git
+	makedepends = rust
+	depends = gtk4
+	depends = gtk4-layer-shell
+	depends = gtksourceview5
+	depends = libpulse
+	depends = fftw
+	depends = libpipewire
+	optdepends = upower: battery module
+	optdepends = networkmanager: network module
+	optdepends = bluez: bluetooth module
+	optdepends = power-profiles-daemon: power profiles module
+	optdepends = swww: wallpaper rendering
+	optdepends = matugen: Material You color extraction
+	optdepends = wallust: color extraction
+	optdepends = python-pywal: color extraction
+	provides = wayle=0.1.0.r0.ga1a31cf
+	conflicts = wayle
+	conflicts = wayle-bin
+	options = !lto
+	source = wayle::git+https://github.com/wayle-rs/wayle.git
+	sha256sums = SKIP
+
+pkgname = wayle-git

@@ -1,0 +1,27 @@
+pkgbase = meowrch-settings
+	pkgdesc = System optimization settings for Meowrch
+	pkgver = 3.1.6
+	pkgrel = 1
+	url = https://github.com/meowrch/meowrch-settings
+	install = meowrch-settings.install
+	arch = any
+	license = MIT
+	depends = iw
+	depends = systemd
+	depends = zram-generator
+	depends = pipewire
+	depends = earlyoom
+	depends = pciutils
+	depends = systemd
+	depends = cachyos-ananicy-rules
+	depends = ananicy-cpp
+	optdepends = nvidia-utils: for NVIDIA GPU optimizations
+	optdepends = amd-ucode: for AMD CPU microcode
+	optdepends = intel-ucode: for Intel CPU microcode
+	optdepends = hdparm: for HDD performance optimizations
+	provides = cachyos-settings
+	conflicts = cachyos-settings
+	source = https://github.com/meowrch/meowrch-settings/archive/refs/tags/v3.1.6.tar.gz
+	sha256sums = 9138e1cc575dfa8547549c61d77a665c5f246b2fcb44994c774d41bae73cfd65
+
+pkgname = meowrch-settings

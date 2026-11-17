@@ -1,0 +1,17 @@
+pkgbase = oinkoin-bin
+	pkgdesc = An offline Privacy focused expense tracker
+	pkgver = 1.16.3
+	pkgrel = 1
+	url = https://github.com/emavgl/oinkoin
+	arch = x86_64
+	license = GPL-3.0-or-later
+	depends = sqlite
+	depends = gtk3
+	depends = glib2
+	provides = oinkoin
+	conflicts = oinkoin
+	options = !strip
+	source = piggybank-1.16.3+7159-linux.AppImage::https://github.com/emavgl/oinkoin/releases/download/1.16.3/piggybank-1.16.3+7159-linux.AppImage
+	sha256sums = 963e246ffe5574c6ad868d9d7402940627da1759b52dde57356ad7a2e49195d0
+
+pkgname = oinkoin-bin

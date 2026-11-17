@@ -1,0 +1,16 @@
+pkgbase = mint-l-theme
+	pkgdesc = A collection of legacy mint themes.
+	pkgver = 2.0.10
+	pkgrel = 1
+	url = https://github.com/linuxmint/mint-l-theme
+	arch = any
+	license = GPL-3.0-or-later
+	makedepends = python
+	makedepends = python-libsass
+	depends = ttf-ubuntu-font-family
+	optdepends = mint-l-icons
+	options = !strip
+	source = mint-l-theme_2.0.10.tar.xz::http://packages.linuxmint.com/pool/main/m/mint-l-theme/mint-l-theme_2.0.10.tar.xz
+	sha256sums = e3c2b69ee1469d5dd6f6e3b23c7f004b196400b5bed86e6a90ac9274b4b37262
+
+pkgname = mint-l-theme

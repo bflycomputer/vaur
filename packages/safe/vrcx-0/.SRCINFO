@@ -1,0 +1,26 @@
+pkgbase = vrcx-0
+	pkgdesc = Fast, lightweight VRCX implementation built with Tauri and Rust
+	pkgver = 2.34.0
+	pkgrel = 1
+	url = https://github.com/Map1en/VRCX-0
+	arch = x86_64
+	license = GPL-3.0-only
+	license = MIT
+	makedepends = clang
+	makedepends = cmake
+	makedepends = git
+	makedepends = nodejs
+	makedepends = npm>=11.5.0
+	makedepends = rust
+	depends = glibc
+	depends = gtk3
+	depends = libayatana-appindicator
+	depends = librsvg
+	depends = openssl
+	depends = webkit2gtk-4.1
+	depends = xdotool
+	options = !lto
+	source = VRCX-0-2.34.0.tar.gz::https://github.com/Map1en/VRCX-0/archive/refs/tags/v2.34.0.tar.gz
+	sha256sums = 101950ec16816a38bcb8287548ec77c1868a50a25e592105bfb5bb1e073f82be
+
+pkgname = vrcx-0

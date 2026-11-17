@@ -1,0 +1,23 @@
+pkgbase = koharu-bin
+	pkgdesc = Manga translation tools
+	pkgver = 0.83.5
+	pkgrel = 1
+	url = https://github.com/koharu-rs/koharu
+	arch = x86_64
+	license = GPL-3.0
+	makedepends = libarchive
+	depends = gtk3
+	depends = gdk-pixbuf2
+	depends = glib2
+	depends = fontconfig
+	depends = openssl
+	depends = gcc-libs
+	optdepends = llama.cpp: local LLM
+	optdepends = stable-diffusion.cpp: local image impainting
+	provides = koharu
+	conflicts = koharu
+	options = !debug
+	source = koharu-0.83.5.deb::https://github.com/mayocream/koharu/releases/download/0.83.5/koharu_0.83.5_amd64.deb
+	sha256sums = e4151e59994ceaa31468c9d4b6456dc8287c096887e493dac9c06dbef0a444c2
+
+pkgname = koharu-bin

@@ -1,0 +1,35 @@
+pkgbase = perl-app-cpm
+	pkgdesc = a fast CPAN module installer
+	pkgver = v1.1.6
+	pkgrel = 1
+	epoch = 1
+	url = https://metacpan.org/dist/App-cpm
+	arch = any
+	license = Artistic-1.0-Perl OR GPL-1.0-or-later
+	makedepends = perl-module-build-tiny>=0.053
+	depends = perl-command-runner>=v1.0.0
+	depends = perl-cpan-02packages-search>=v1.0.0
+	depends = perl-cpan-distnameinfo
+	depends = perl-darwin-initobjc>=v1.0.0
+	depends = perl-extutils-config
+	depends = perl-extutils-helpers
+	depends = perl-extutils-install>=2.20
+	depends = perl-extutils-installpaths>=0.002
+	depends = perl-file-copy-recursive
+	depends = perl-file-pushd
+	depends = perl-file-which
+	depends = perl-http-tinyish>=0.12
+	depends = perl-ipc-run3
+	depends = perl-module-cpanfile
+	depends = perl-module-cpmfile>=v1.0.0
+	depends = perl-parallel-pipes>=v1.0.0
+	depends = perl-parse-localdistribution>=0.20
+	depends = perl-proc-forksafe>=v1.0.0
+	depends = perl-yaml-pp
+	depends = perl>=5.24.0
+	optdepends = perl-carton
+	options = !emptydirs
+	source = https://cpan.metacpan.org/authors/id/S/SK/SKAJI/App-cpm-v1.1.6.tar.gz
+	sha256sums = c78f0ce4bb7770fff95334956bfd63a9cab537d4cca4bdb1d1844990ad601fa8
+
+pkgname = perl-app-cpm

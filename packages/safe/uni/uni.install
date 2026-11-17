@@ -1,0 +1,15 @@
+# shellcheck shell=bash
+# -*- sh -*-
+
+post_install() {
+  cat <<__EOT__
+»  NB: dmenu and vim users can find relevant scripts in
+»      	/usr/share/doc/uni/
+__EOT__
+}
+
+post_upgrade() {
+  post_install "$@"
+}
+
+# eof

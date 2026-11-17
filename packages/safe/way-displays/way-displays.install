@@ -1,0 +1,46 @@
+all_off="$(tput sgr0)"
+bold="${all_off}$(tput bold)"
+red="${bold}$(tput setaf 1)"
+green="${bold}$(tput setaf 2)" # PR
+yellow="${bold}$(tput setaf 3)" # title
+blue="${bold}$(tput setaf 4)" # section
+magenta="${bold}$(tput setaf 5)" # issue
+cyan="${bold}$(tput setaf 6)" # person
+
+# Colored makepkg-like functions
+note() {
+    printf "${blue}==>${yellow} NOTE:${all_off} ${1}\n"
+}
+
+plain() {
+    printf "${1}\n"
+}
+
+green() {
+    printf "${green}${1}${all_off}\n"
+}
+
+yello() {
+    printf "${yellow}${1}${all_off}\n"
+}
+
+blue() {
+    printf "${blue}${1}${all_off}\n"
+}
+
+magen() {
+    printf "${magenta}${1}${all_off}\n"
+}
+
+post_install() {
+    yello "1.15.0"
+    blue  " Bug Fixes:"
+	plain "  ${magenta}fix:${all_off} ignore stale pid files when starting the server by ${cyan}@jolars${all_off} in ${green}#287${all_off}"
+	plain "  ${magenta}fix:${all_off} add missing libgen.h include in src/yaml/unmarshal.c by ${cyan}@Human0d${all_off} in ${green}#288${all_off}"
+	plain "  ${magenta}ci:${all_off} include-what-you-use 0.26->0.27 by ${cyan}@alex-courtis${all_off} in ${green}#289${all_off}"
+}
+
+post_upgrade() {
+    post_install
+}
+

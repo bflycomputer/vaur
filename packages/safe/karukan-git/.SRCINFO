@@ -1,0 +1,26 @@
+pkgbase = karukan-git
+	pkgdesc = Japanese Input Method System for Linux, Neural Kana-Kanji Conversion Engine + fcitx5 IME
+	pkgver = 0.1.0.r103.g4ed2450
+	pkgrel = 1
+	url = https://github.com/togatoga/karukan
+	arch = x86_64
+	license = MIT OR Apache-2.0
+	makedepends = cmake
+	makedepends = extra-cmake-modules
+	makedepends = rust
+	makedepends = libxkbcommon
+	makedepends = clang
+	makedepends = git
+	depends = fcitx5
+	depends = oniguruma
+	depends = libgomp
+	depends = hicolor-icon-theme
+	depends = ca-certificates
+	optdepends = fcitx5-configtool: GUI configuration tool
+	provides = karukan
+	conflicts = karukan
+	options = !lto
+	source = git+https://github.com/togatoga/karukan.git
+	b2sums = SKIP
+
+pkgname = karukan-git

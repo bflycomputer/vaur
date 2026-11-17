@@ -1,0 +1,14 @@
+pkgbase = lalrpop
+	pkgdesc = LR(1) parser generator for Rust
+	pkgver = 0.23.0
+	pkgrel = 1
+	url = https://github.com/lalrpop/lalrpop
+	arch = x86_64
+	license = Apache
+	license = MIT
+	makedepends = cargo
+	depends = gcc-libs
+	source = lalrpop-0.23.0.tar.gz::https://github.com/lalrpop/lalrpop/archive/0.23.0.tar.gz
+	sha256sums = b428115dfd75e35072cdef4309c03785f7e13f2dd67cb96532ad4ca8d9f2c91b
+
+pkgname = lalrpop

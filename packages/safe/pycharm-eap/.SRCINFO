@@ -1,0 +1,26 @@
+pkgbase = pycharm-eap
+	pkgdesc = Powerful Python and Django IDE, Early Access Program (EAP) build. Professional edition.
+	pkgver = 263.7307.206_2026.3
+	pkgrel = 1
+	url = https://www.jetbrains.com/pycharm/nextversion/
+	arch = any
+	license = custom
+	makedepends = python-setuptools
+	makedepends = cython
+	optdepends = ipython: For enhanced interactive Python shell inside Pycharm
+	optdepends = openssh: For deployment and remote connections
+	optdepends = python-setuptools: Packages manager for Python, for project interpreter
+	optdepends = python-coverage: For support code coverage measurement for Python
+	optdepends = docker-machine: For support docker inside Pycharm
+	optdepends = docker-compose: For support docker inside Pycharm
+	optdepends = vagrant: For support virtualized development environments
+	optdepends = python-pytest: For support testing inside Pycharm with Python
+	optdepends = python-tox: Python environments for testing tool with Python
+	optdepends = jupyter-notebook: For support Jupyter Notebook
+	options = !strip
+	source = https://download.jetbrains.com/python/pycharm-2026.3.tar.gz
+	source = pycharm-eap.desktop
+	sha256sums = 70d448ee1aa2a60234a6135b7ef9af6403fb691c26446113d587ccee06f6b813
+	sha256sums = b76e9b0a64a62d0775b4fa98313f6cbc2c3a2306da3715cb1f855dea5736ece0
+
+pkgname = pycharm-eap

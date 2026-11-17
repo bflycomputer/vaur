@@ -1,0 +1,14 @@
+pkgbase = nceplibs-ip
+	pkgdesc = Fortran 90 subprograms to be used for interpolating between nearly all grids used at NCEP
+	pkgver = 5.4.1
+	pkgrel = 1
+	url = https://github.com/NOAA-EMC/NCEPLIBS-ip
+	arch = x86_64
+	license = LGPL-3.0-only
+	makedepends = gcc-fortran
+	makedepends = cmake
+	depends = lapack
+	source = NCEPLIBS-ip-5.4.1.tar.gz::https://github.com/NOAA-EMC/NCEPLIBS-ip/archive/refs/tags/v5.4.1.tar.gz
+	sha256sums = c80eab0a28a081a90051257490e4fc801a90f66cb9e2435119379649b4289577
+
+pkgname = nceplibs-ip

@@ -1,0 +1,12 @@
+Index: src/bareos/core/cmake/distname.sh
+===================================================================
+--- src.orig/bareos.orig/core/cmake/distname.sh
++++ src/bareos/core/cmake/distname.sh
+@@ -181,6 +181,7 @@ else
+       elif test -f /etc/arch-release
+       then
+          PLATFORM=archlinux
++         DISTVER="Arch Linux"
+       elif test "$CYGWIN" = yes
+       then
+          PLATFORM=cygwin

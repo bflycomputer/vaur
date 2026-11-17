@@ -1,0 +1,15 @@
+pkgbase = pypy3-pip
+	pkgdesc = The PyPA recommended tool for installing Python packages
+	pkgver = 26.3
+	pkgrel = 1
+	url = https://pip.pypa.io
+	arch = any
+	license = MIT
+	makedepends = pypy3-build
+	makedepends = pypy3-installer
+	makedepends = pypy3-flit-core
+	depends = pypy3
+	source = https://pypi.org/packages/source/p/pip/pip-26.3.tar.gz
+	sha512sums = 0acc2d13845f5ad164db491d26c00b0f9f30e211ea2d735ccd3017b67e1daa2d7c42f75376fcc5a061f2d0591bdd7b484a9f08cd063e5ce471e76cea659ff566
+
+pkgname = pypy3-pip

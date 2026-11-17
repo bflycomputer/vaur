@@ -1,0 +1,22 @@
+pkgbase = gnhf
+	pkgdesc = Before I go to bed, I tell my agents: good night, have fun
+	pkgver = 0.1.52
+	pkgrel = 1
+	url = https://github.com/kunchenguid/gnhf
+	arch = x86_64
+	license = MIT
+	makedepends = npm
+	makedepends = jq
+	depends = glibc
+	depends = nodejs
+	provides = gnhf
+	replaces = nodejs-gnhf
+	noextract = gnhf-0.1.52.tgz
+	options = !strip
+	options = emptydirs
+	options = staticlibs
+	options = zipman
+	source = gnhf-0.1.52.tgz::https://registry.npmjs.org/gnhf/-/gnhf-0.1.52.tgz
+	b2sums = 65b90f001256c57296fc70d0b0936f768daff91420fe136c6be1541bd95eef3139684fb6054cb6c7c969322e612daed4faa05f9fd8a7d79e27afb0382b8e07fa
+
+pkgname = gnhf

@@ -1,0 +1,39 @@
+pkgbase = electron40-bin
+	pkgdesc = Build cross platform desktop apps with web technologies — prebuilt
+	pkgver = 40.10.6
+	pkgrel = 1
+	url = https://electronjs.org
+	arch = aarch64
+	arch = armv7h
+	arch = x86_64
+	license = MIT
+	license = LicenseRef-custom
+	depends = alsa-lib
+	depends = gtk3
+	depends = nss
+	optdepends = kde-cli-tools: file deletion support (kioclient5)
+	optdepends = pipewire: WebRTC desktop sharing under Wayland
+	optdepends = qt6-base: enable Qt6 with --enable-features=AllowQt
+	optdepends = gtk4: for --gtk-version=4 (GTK4 IME might work better on Wayland)
+	optdepends = trash-cli: file deletion support (trash-put)
+	optdepends = xdg-utils: open URLs with desktop's default (xdg-email, xdg-open)
+	provides = electron40=40.10.6
+	conflicts = electron40
+	noextract = electron40-chromedriver-40.10.6-x86_64.zip
+	noextract = electron40-40.10.6-x86_64.zip
+	source = electron40.sh
+	sha256sums = ac1e26684ffbfc7ac0993c55b9299003f6b9efea25b755b1d260bea4db440157
+	source_aarch64 = electron40-chromedriver-40.10.6-aarch64.zip::https://github.com/electron/electron/releases/download/v40.10.6/chromedriver-v40.10.6-linux-arm64.zip
+	source_aarch64 = electron40-40.10.6-aarch64.zip::https://github.com/electron/electron/releases/download/v40.10.6/electron-v40.10.6-linux-arm64.zip
+	sha256sums_aarch64 = 0eac08833bc87edde2abd5133d6215f644b2c58729430bf259d3e53752b60f64
+	sha256sums_aarch64 = f67089ad542f80685f8af369d9f0317948e34f0a3a0b50bee85f9c125ce99bd2
+	source_armv7h = electron40-chromedriver-40.10.6-armv7h.zip::https://github.com/electron/electron/releases/download/v40.10.6/chromedriver-v40.10.6-linux-armv7l.zip
+	source_armv7h = electron40-40.10.6-armv7h.zip::https://github.com/electron/electron/releases/download/v40.10.6/electron-v40.10.6-linux-armv7l.zip
+	sha256sums_armv7h = 683eff0bc1044775b0793e0905d766bf20ef3e0dbe17eb001f95e16ce2acd5c6
+	sha256sums_armv7h = 8cf7740943ce67162de75b46188d0ba1cb86074f02ccf0ff109b434a05b8e0c2
+	source_x86_64 = electron40-chromedriver-40.10.6-x86_64.zip::https://github.com/electron/electron/releases/download/v40.10.6/chromedriver-v40.10.6-linux-x64.zip
+	source_x86_64 = electron40-40.10.6-x86_64.zip::https://github.com/electron/electron/releases/download/v40.10.6/electron-v40.10.6-linux-x64.zip
+	sha256sums_x86_64 = 006120992214316ff3b484f83e1477bbdf76e1330e08c526a769e5e8c1125893
+	sha256sums_x86_64 = da36f45ca25374ada825997c0bbdeb6a2cea31de4d9326d348529f137d3c3069
+
+pkgname = electron40-bin

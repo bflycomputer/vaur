@@ -1,0 +1,26 @@
+pkgbase = omikuji-git
+	pkgdesc = Qt/QML based wine apps launcher for Linux (development version)
+	pkgver = r0.0.0
+	pkgrel = 1
+	url = https://github.com/omikuji-launcher/omikuji
+	arch = x86_64
+	license = GPL-3.0-or-later
+	makedepends = rust
+	makedepends = cargo
+	makedepends = pkgconf
+	makedepends = cmake
+	makedepends = git
+	makedepends = qt6-shadertools
+	makedepends = qt6-tools
+	makedepends = protobuf
+	depends = qt6-base
+	depends = qt6-declarative
+	depends = qt6-svg
+	provides = omikuji
+	conflicts = omikuji
+	options = !lto
+	options = !strip
+	source = omikuji::git+https://github.com/omikuji-launcher/omikuji.git
+	sha256sums = SKIP
+
+pkgname = omikuji-git

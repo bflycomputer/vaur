@@ -1,0 +1,16 @@
+pkgbase = rohc
+	pkgdesc = RObust Header Compression (ROHC) library
+	pkgver = 2.3.1
+	pkgrel = 3
+	url = https://rohc-lib.org
+	arch = x86_64
+	arch = aarch64
+	license = LGPL2.1
+	makedepends = libpcap
+	makedepends = cmocka
+	depends = glibc
+	provides = librohc.so=3-64
+	source = git+https://github.com/didier-barvaux/rohc.git#commit=8d00cde3bc79740f15ed1062269ae046c8558702
+	sha256sums = 984b8fcb50d2779a88b60d0e609719c445fdb12a8b2d7ed173d1e7b12d8876f6
+
+pkgname = rohc

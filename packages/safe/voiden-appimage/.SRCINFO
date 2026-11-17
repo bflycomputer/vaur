@@ -1,0 +1,15 @@
+pkgbase = voiden-appimage
+	pkgdesc = Voiden API Client
+	pkgver = 2.3.4
+	pkgrel = 1
+	url = https://voiden.md
+	arch = x86_64
+	license = Apache-2.0
+	depends = fuse2
+	conflicts = voiden-beta-appimage
+	options = !strip
+	options = !debug
+	source = https://voiden.md/api/download/stable/linux/x64/Voiden-2.3.4.AppImage
+	sha256sums = 6a7b4ede42b97874ad6215c89280917f52899b6ffccbbfc4d96c286ee63b136e
+
+pkgname = voiden-appimage

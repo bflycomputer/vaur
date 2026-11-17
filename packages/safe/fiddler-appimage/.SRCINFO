@@ -1,0 +1,18 @@
+pkgbase = fiddler-appimage
+	pkgdesc = The free web debugging proxy by Telerik
+	pkgver = 7.8.0
+	pkgrel = 1
+	url = https://www.telerik.com/fiddler
+	arch = x86_64
+	license = custom
+	makedepends = zlib
+	makedepends = fuse2
+	conflicts = fiddler-everywhere
+	noextract = fiddler-appimage-7.8.0.AppImage
+	options = !strip
+	source = fiddler-appimage-7.8.0.AppImage::https://downloads.getfiddler.com/linux/fiddler-everywhere-7.8.0.AppImage
+	source = fiddler.sh
+	sha256sums = e2855f4ac34a3560057754776150aae6c229a253ed1cc23d2ec4c0cbf8911629
+	sha256sums = 6cd281632814cba5d51c29e8a67d4920498c6e99b31709aa94cf5f83000db7c0
+
+pkgname = fiddler-appimage

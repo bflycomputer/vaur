@@ -1,0 +1,14 @@
+pkgbase = thunderbird-extension-cardbook
+	pkgdesc = A new Thunderbird address book based on the CardDAV and vCard standards
+	pkgver = 120.0
+	pkgrel = 1
+	url = https://gitlab.com/cardbook/cardbook
+	arch = any
+	license = MPL-2.0
+	depends = thunderbird
+	conflicts = thunderbird<128
+	conflicts = thunderbird>=163
+	source = https://gitlab.com/cardbook/cardbook/-/archive/8133d3e0d222991995f2b072435d2b2ffd24ad09/cardbook-120.0.tar.gz
+	sha256sums = 7611fe3286f8107a76e5fd1e478abe6e6d4b33c3abf6743cfe2555f2b3b96659
+
+pkgname = thunderbird-extension-cardbook

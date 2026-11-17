@@ -1,0 +1,12 @@
+pkgbase = unionfs-fuse
+	pkgdesc = A user space unionfs implementation
+	pkgver = 3.7
+	pkgrel = 1
+	url = https://github.com/rpodgorny/unionfs-fuse
+	arch = x86_64
+	license = BSD
+	depends = fuse3
+	source = unionfs-fuse-3.7.tar.gz::https://github.com/rpodgorny/unionfs-fuse/archive/v3.7.tar.gz
+	sha256sums = 026f5302279110ceb7465e5c9e863cd0319ea0dc32ad253d162cf9db0f5e9a81
+
+pkgname = unionfs-fuse

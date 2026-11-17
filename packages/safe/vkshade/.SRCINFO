@@ -1,0 +1,24 @@
+pkgbase = vkshade
+	pkgdesc = A ReShade-compatible Vulkan post-processing layer
+	pkgver = 0.1.0
+	pkgrel = 1
+	url = https://github.com/ralgar/vkShade
+	arch = x86_64
+	license = BSD-2-Clause
+	makedepends = git
+	makedepends = glm
+	makedepends = meson
+	makedepends = ninja
+	makedepends = vulkan-headers
+	makedepends = vulkan-utility-libraries
+	depends = libx11
+	depends = libxcb
+	depends = libxi
+	depends = libxkbcommon
+	depends = spdlog
+	depends = wayland
+	optdepends = reshade-shaders-git
+	source = vkshade-0.1.0.tar.gz::https://github.com/ralgar/vkShade/archive/refs/tags/v0.1.0.tar.gz
+	sha256sums = afbd489aafa4ea432094e0421899ec2ade1257de5de1f19d4594f0487dabeccc
+
+pkgname = vkshade

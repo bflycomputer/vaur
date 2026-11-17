@@ -1,0 +1,13 @@
+pkgbase = jaguar
+	pkgdesc = Tool to develop Toit programs for the ESP32
+	pkgver = 1.73.0
+	pkgrel = 1
+	url = https://github.com/toitlang/jaguar
+	arch = x86_64
+	license = MIT
+	makedepends = go
+	depends = gcc-libs
+	source = jaguar-1.73.0.tar.gz::https://github.com/toitlang/jaguar/archive/refs/tags/v1.73.0.tar.gz
+	sha256sums = 1bdc3171854c9fadb8c70e6809fd88faa90e1c0cd25cdeef1e331e87c3cde3ba
+
+pkgname = jaguar

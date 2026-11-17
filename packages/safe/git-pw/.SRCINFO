@@ -1,0 +1,23 @@
+pkgbase = git-pw
+	pkgdesc = A tool for integrating Git with Patchwork, the web-based patch tracking system
+	pkgver = 2.9.0
+	pkgrel = 1
+	url = https://github.com/getpatchwork/git-pw
+	arch = any
+	license = MIT
+	makedepends = python-setuptools
+	makedepends = python-build
+	makedepends = python-wheel
+	makedepends = python-installer
+	depends = git
+	depends = python
+	depends = python-requests
+	depends = python-click
+	depends = python-pbr
+	depends = python-arrow
+	depends = python-tabulate
+	depends = python-yaml
+	source = git-pw::git+https://github.com/getpatchwork/git-pw.git#tag=2.9.0
+	sha256sums = cfa745063032d6df03766075a6d1cd533b34dce519a66f0597c0b74161cc7d4c
+
+pkgname = git-pw

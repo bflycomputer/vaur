@@ -1,0 +1,19 @@
+pkgbase = blend2d
+	pkgdesc = A high-performance 2D vector graphics engine written in C++
+	pkgver = 0.21.2
+	pkgrel = 1
+	url = https://blend2d.com
+	arch = aarch64
+	arch = armv7h
+	arch = i686
+	arch = x86_64
+	license = Zlib
+	makedepends = clang
+	makedepends = cmake>=3.19
+	depends = glibc
+	provides = libblend2d.so
+	source = blend2d-0.21.2.tar.gz::https://blend2d.com/download/blend2d-0.21.2.tar.gz
+	sha256sums = 234ba57a64153c96885a6271f15fdcf6c594ac8cb03adaad19abb8d3b2b533fa
+	b2sums = 284c819c87abcba340d2ff9b3f9ca3103270ccddeeb081b18f1381d33d7ae114d43cecd1f4b8fc99ffae9750b973b6d4b45f9be344122218fb6f5e093b1ebf32
+
+pkgname = blend2d

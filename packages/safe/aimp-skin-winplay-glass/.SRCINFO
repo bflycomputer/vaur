@@ -1,0 +1,17 @@
+pkgbase = aimp-skin-winplay-glass
+	pkgdesc = AIMP skin: WinPlay Glass v2.9 (by memo-se)
+	pkgver = 20261014
+	pkgrel = 1
+	url = https://github.com/badcast/aimpskins
+	arch = any
+	license = custom
+	groups = AIMP_Skins
+	makedepends = libarchive
+	depends = aimp
+	noextract = aimp-skin-winplay-glass-438.archive
+	options = !strip
+	options = !debug
+	source = aimp-skin-winplay-glass-438.archive::https://aimp.ru/?do=catalog.download&id=438
+	sha256sums = SKIP
+
+pkgname = aimp-skin-winplay-glass

@@ -1,0 +1,16 @@
+pkgbase = mingw-w64-pystring
+	pkgdesc = C++ functions matching the interface and behavior of python string methods with std::string (mingw-w64)
+	pkgver = 1.2.0
+	pkgrel = 1
+	url = https://github.com/imageworks/pystring
+	arch = any
+	license = BSD-3-Clause
+	makedepends = mingw-w64-cmake
+	depends = mingw-w64-crt
+	options = !strip
+	options = !buildflags
+	options = staticlibs
+	source = pystring-1.2.0.tar.gz::https://github.com/imageworks/pystring/archive/v1.2.0.tar.gz
+	sha256sums = 020a603a757ba1e429f4b1ea6feb3afbe0fb34bcafa355032e1f1b8a0019d198
+
+pkgname = mingw-w64-pystring

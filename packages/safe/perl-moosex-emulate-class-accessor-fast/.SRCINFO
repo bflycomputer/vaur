@@ -1,0 +1,18 @@
+pkgbase = perl-moosex-emulate-class-accessor-fast
+	pkgdesc = Emulate Class::Accessor::Fast behavior using Moose attributes
+	pkgver = 0.009032
+	pkgrel = 2
+	url = https://metacpan.org/dist/MooseX-Emulate-Class-Accessor-Fast
+	arch = any
+	license = Artistic-1.0-Perl OR GPL-1.0-or-later
+	checkdepends = perl-test-exception
+	checkdepends = perl-test-simple
+	makedepends = perl-extutils-makemaker
+	depends = perl
+	depends = perl-moose>=0.84
+	depends = perl-namespace-clean
+	options = !emptydirs
+	source = https://cpan.metacpan.org/authors/id/H/HA/HAARG/MooseX-Emulate-Class-Accessor-Fast-0.009032.tar.gz
+	sha256sums = 82eeb7ef1f0d25418ae406ea26912b241428d4b2ab9510d5e9deb3f72c187994
+
+pkgname = perl-moosex-emulate-class-accessor-fast

@@ -1,0 +1,14 @@
+pkgbase = meowtd
+	pkgdesc = send cute MOTDs to your (girl|enby|boy)friends' computers
+	pkgver = 0.3.1
+	pkgrel = 1
+	url = https://git.koi.rip/koi/meowtd
+	arch = x86_64
+	arch = aarch64
+	license = Apache-2.0
+	makedepends = zig
+	depends = libssh2
+	source = meowtd-0.3.1::git+https://git.koi.rip/koi/meowtd.git#tag=v0.3.1
+	sha256sums = 27bb63543d4e78a04aecedaf4f3177c24926a70976af34ee1f4889f7037a8d6b
+
+pkgname = meowtd

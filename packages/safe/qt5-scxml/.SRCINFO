@@ -1,0 +1,17 @@
+pkgbase = qt5-scxml
+	pkgdesc = Static and runtime integration of SCXML models into Qt code
+	pkgver = 5.15.19
+	pkgrel = 1
+	url = https://www.qt.io
+	arch = x86_64
+	groups = qt5
+	license = GPL3
+	license = LGPL3
+	license = FDL
+	license = custom
+	makedepends = git
+	depends = qt5-declarative
+	source = kde-qtscxml::git+https://invent.kde.org/qt/qt/qtscxml#commit=edc6f0dd5e806cced1937b2b853717f588e14fd2
+	sha256sums = 2a8e5caf1555556c49bb87e0c16221285137a9f3fdbfc9d716596283d48c68ea
+
+pkgname = qt5-scxml

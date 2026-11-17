@@ -1,0 +1,22 @@
+pkgbase = r-data.table
+	pkgdesc = Extension of ‘data.frame’
+	pkgver = 1.18.6.1
+	pkgrel = 1
+	url = https://cran.r-project.org/package=data.table
+	arch = i686
+	arch = x86_64
+	license = MPL-2.0
+	depends = r>=3.4.0
+	depends = zlib
+	optdepends = r-bit64>=4.0.0
+	optdepends = r-bit>=4.0.4
+	optdepends = r-knitr
+	optdepends = r-r.utils>=2.13.0
+	optdepends = r-rmarkdown
+	optdepends = r-xts
+	optdepends = r-yaml
+	optdepends = r-zoo>=1.8.1
+	source = https://cran.r-project.org/src/contrib/data.table_1.18.6.1.tar.gz
+	b2sums = f6766201deae2bcd398f4355daf8e0daa125b776453de978d1274b632fe3dc740a5eb8671446418b14357db10dc35c2b86edfdb69963f9ce10225f6394936e76
+
+pkgname = r-data.table

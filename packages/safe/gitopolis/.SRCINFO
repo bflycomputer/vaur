@@ -1,0 +1,20 @@
+pkgbase = gitopolis
+	pkgdesc = CLI tool to manage multiple git repositories
+	pkgver = 1.17.2
+	pkgrel = 1
+	url = https://github.com/timabell/gitopolis
+	arch = x86_64
+	license = AGPL-3.0-only
+	checkdepends = git
+	makedepends = cargo
+	depends = gcc-libs
+	depends = glibc
+	depends = libgit2
+	depends = libgit2.so
+	depends = openssl
+	depends = libcrypto.so
+	depends = libssl.so
+	source = https://github.com/timabell/gitopolis/archive/v1.17.2/gitopolis-1.17.2.tar.gz
+	sha256sums = 6fac7b69de953f0407d5cfc7f6f6cea1aa0c021767c0b08f6f2e9c256695a869
+
+pkgname = gitopolis

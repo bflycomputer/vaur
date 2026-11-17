@@ -1,0 +1,21 @@
+pkgbase = fish-hydro-git
+	pkgdesc = Ultra-pure, lag-free fish shell prompt with async git status (development version)
+	pkgver = r140.gf130b55
+	pkgrel = 1
+	url = https://github.com/jorgebucaran/hydro
+	arch = any
+	groups = fish-plugins
+	license = MIT
+	makedepends = findutils
+	makedepends = git
+	depends = fish
+	provides = fish-hydro
+	provides = fish-prompt
+	conflicts = fish-hydro
+	replaces = hydro-git
+	options = !strip
+	source = fish-hydro::git+https://github.com/jorgebucaran/hydro.git?signed
+	validpgpkeys = CA88B7CBEDCEE375F2376C53E54BA3C0E646DB30
+	sha256sums = SKIP
+
+pkgname = fish-hydro-git

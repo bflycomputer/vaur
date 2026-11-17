@@ -1,0 +1,17 @@
+pkgbase = flightcore
+	pkgdesc = Northstar installer, updater, and launcher
+	pkgver = 3.2.2
+	pkgrel = 1
+	url = https://github.com/R2NorthstarTools/FlightCore
+	arch = x86_64
+	license = MIT
+	makedepends = cargo
+	makedepends = npm
+	depends = bzip2
+	depends = hicolor-icon-theme
+	depends = webkit2gtk-4.1
+	options = !lto
+	source = flightcore-3.2.2.tar.gz::https://github.com/R2NorthstarTools/FlightCore/archive/refs/tags/v3.2.2.tar.gz
+	sha256sums = 723163ce55f20cb81240e5276b8f3985cac0582d86acf51f6b4bdbbe71d77762
+
+pkgname = flightcore

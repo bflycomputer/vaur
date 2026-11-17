@@ -1,0 +1,27 @@
+pkgbase = r-terra
+	pkgdesc = Spatial Data Analysis
+	pkgver = 1.9.50
+	pkgrel = 1
+	url = https://cran.r-project.org/package=terra
+	arch = x86_64
+	license = GPL-3.0-or-later
+	checkdepends = r-tinytest
+	depends = r-rcpp
+	depends = gdal
+	depends = geos
+	depends = proj
+	optdepends = r-deldir
+	optdepends = r-future
+	optdepends = r-future.apply
+	optdepends = r-htmlwidgets
+	optdepends = r-igraph
+	optdepends = r-leaflet
+	optdepends = r-ncdf4
+	optdepends = r-sf
+	optdepends = r-tinytest
+	optdepends = r-xml
+	source = https://cran.r-project.org/src/contrib/terra_1.9-50.tar.gz
+	md5sums = e9eb3ad3d15afc7e1f872fb7f50ced94
+	b2sums = 5e2edb27f6d833e5bb885be82aa1b9b92f5ec980139ceeb19b3b20272e5860f10677eb797a4564c90af12dea20ac586b045a601991199a0d965b2e60ae8e5dab
+
+pkgname = r-terra

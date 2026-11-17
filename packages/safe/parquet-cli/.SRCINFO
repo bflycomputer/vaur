@@ -1,0 +1,15 @@
+pkgbase = parquet-cli
+	pkgdesc = Java based command line tools that aid in the inspection of the Parquet files
+	pkgver = 1.18.1
+	pkgrel = 1
+	url = https://github.com/apache/parquet-mr
+	arch = any
+	license = Apache
+	makedepends = maven
+	makedepends = java-environment>=8
+	makedepends = java-environment<25
+	depends = java-runtime>=8
+	source = https://www.apache.org/dyn/mirrors/mirrors.cgi?action=download&filename=parquet/apache-parquet-1.18.1/apache-parquet-1.18.1.tar.gz
+	sha256sums = 00749b92878b287134c89f6433ffcb9e5973387467390b5d3fb8bbeb29d8ba01
+
+pkgname = parquet-cli

@@ -1,0 +1,24 @@
+pkgbase = sing-box-ref1nd
+	pkgdesc = The universal proxy platform.
+	pkgver = 1.14.4
+	pkgrel = 1
+	url = https://github.com/reF1nd/sing-box
+	arch = x86_64
+	arch = aarch64
+	license = LicenseRef-sing-box
+	makedepends = go
+	makedepends = clang
+	makedepends = lld
+	depends = glibc
+	depends = libgcc
+	provides = sing-box
+	conflicts = sing-box-git
+	conflicts = sing-box-alpha
+	conflicts = sing-box-beta
+	conflicts = sing-box-ref1nd-git
+	options = !debug
+	backup = etc/sing-box/config.json
+	source = sing-box-1.14.4-reF1nd.tar.gz::https://github.com/reF1nd/sing-box/archive/refs/tags/v1.14.4-reF1nd.tar.gz
+	sha256sums = 50d8688711a606a0de75d3e2e602f01e7d01921171feca5cabeeabcb706f01e2
+
+pkgname = sing-box-ref1nd

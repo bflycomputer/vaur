@@ -1,0 +1,16 @@
+pkgbase = pj-bin
+	pkgdesc = Project Finder CLI
+	pkgver = 1.14.0
+	pkgrel = 1
+	url = https://github.com/josephschmitt/pj
+	arch = x86_64
+	arch = aarch64
+	license = MIT
+	provides = pj
+	conflicts = pj
+	source_x86_64 = pj-x86_64-1.14.0.tzst::https://github.com/josephschmitt/pj/releases/download/v1.14.0/pj_1.14.0_linux_amd64.pkg.tar.zst
+	sha256sums_x86_64 = 5b4da34ca17b7cac456106486246957b7e0b1c35fa4ada4037577b08aa5caef4
+	source_aarch64 = pj-aarch64-1.14.0.tzst::https://github.com/josephschmitt/pj/releases/download/v1.14.0/pj_1.14.0_linux_arm64.pkg.tar.zst
+	sha256sums_aarch64 = 447d20ec852331311711cbaac9545c04e45d7641e868ee848ee2639ff48121fb
+
+pkgname = pj-bin

@@ -1,0 +1,19 @@
+pkgbase = python-types-pyserial
+	pkgdesc = Typing stubs for pyserial
+	pkgver = 3.5.0.20261030
+	pkgrel = 1
+	url = https://pypi.org/project/types_pyserial
+	arch = any
+	license = Apache
+	makedepends = python-build
+	makedepends = python-installer
+	makedepends = python-wheel
+	makedepends = python-setuptools
+	makedepends = python-typing_extensions
+	depends = python
+	source = python-types-pyserial-3.5.0.20261030.tar.gz::https://files.pythonhosted.org/packages/73/54/3e46467007f7d5d9f37965c3aed5be4ee09bbb9b9233058c8e4ef4e0d953/types_pyserial-3.5.0.20261030.tar.gz
+	source = grep-return-type.patch
+	sha256sums = 121ba5a8020063f1e0722417502f7f35b6b589b343045284eba94cc7cf43435f
+	sha256sums = 1101e12d68179e99636f5dcb2f73c99dc1d2c7b466365d0e6f2f08edc181e66e
+
+pkgname = python-types-pyserial

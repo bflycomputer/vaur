@@ -1,0 +1,24 @@
+pkgbase = pastelock
+	pkgdesc = Encrypted clipboard manager with login, scrollable history and text/image paste storage
+	pkgver = 0.3.1
+	pkgrel = 1
+	url = https://gitlab.com/E-Gamma-102/pastelock
+	arch = any
+	license = custom
+	depends = python
+	depends = tk
+	depends = python-darkdetect
+	depends = python-packaging
+	depends = python-pillow
+	depends = python-pynput
+	depends = python-pyperclip
+	depends = python-requests
+	depends = python-screeninfo
+	depends = python-evdev
+	depends = python-xlib
+	depends = python-customtkinter
+	depends = python-ctkmessagebox
+	source = pastelock-0.3.1.tar.gz::https://gitlab.com/E-Gamma-102/pastelock/-/archive/v0.3.1/pastelock-v0.3.1.tar.gz
+	sha256sums = 4744930ce3871121eb58b7da484f6ea42007985a4302c83151237963ee886a2a
+
+pkgname = pastelock

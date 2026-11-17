@@ -1,0 +1,17 @@
+pkgbase = qspeakers
+	pkgdesc = DIY speaker design software
+	pkgver = 1.8.5
+	pkgrel = 1
+	url = http://brouits.free.fr/qspeakers/
+	install = qspeakers.install
+	arch = i686
+	arch = x86_64
+	arch = aarch64
+	license = GPL3
+	makedepends = qt6-tools
+	depends = qt6-charts
+	conflicts = qspeakers-svn
+	source = qspeakers-1.8.5.tar.gz::https://github.com/be1/qspeakers/archive/refs/tags/1.8.5.tar.gz
+	sha256sums = c9c5dca9e380a7c1507a9e0c7a14212e170d82f697d6fba640bda867b54cd373
+
+pkgname = qspeakers

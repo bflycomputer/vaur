@@ -1,0 +1,25 @@
+pkgbase = freeshow-bin
+	pkgdesc = FreeShow is a free and open-source, user-friendly presenter software.
+	pkgver = 1.6.7
+	pkgrel = 1
+	url = https://github.com/ChurchApps/FreeShow
+	install = freeshow-bin.install
+	arch = x86_64
+	license = GNU Lesser General Public License v3.0
+	depends = gtk3
+	depends = libnotify
+	depends = nss
+	depends = libxss
+	depends = libxtst
+	depends = xdg-utils
+	depends = at-spi2-core
+	depends = util-linux-libs
+	depends = libsecret
+	optdepends = libappindicator-gtk3
+	provides = freeshow
+	conflicts = freeshow
+	conflicts = freeshow-git
+	source_x86_64 = freeshow-bin-1.6.7.deb::https://github.com/ChurchApps/FreeShow/releases/download/v1.6.7/freeshow-1.6.7-amd64.deb
+	sha256sums_x86_64 = b060639665c7df1f3bfafa76259272cb3c336fb05923f8c377f61ed5e4e8f02e
+
+pkgname = freeshow-bin

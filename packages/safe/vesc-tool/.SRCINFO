@@ -1,0 +1,31 @@
+pkgbase = vesc-tool
+	pkgdesc = VESC ESC graphical configuration tool
+	pkgver = 7.00
+	pkgrel = 1
+	url = https://vesc-project.com/vesc_tool
+	arch = i686
+	arch = x86_64
+	arch = aarch64
+	arch = armv7h
+	arch = armv6h
+	license = GPL3
+	makedepends = git
+	makedepends = mold
+	depends = qt5-base
+	depends = qt5-connectivity
+	depends = qt5-quickcontrols2
+	depends = qt5-quickcontrols
+	depends = qt5-graphicaleffects
+	depends = qt5-serialport
+	depends = qt5-location
+	depends = qt5-gamepad
+	depends = qt5-serialbus
+	depends = qt5-svg
+	conflicts = vesc_tool-git
+	options = !debug
+	source = vesc-tool::git+https://github.com/vedderb/vesc_tool.git#branch=release_7_00
+	source = vesc-tool.desktop
+	sha256sums = SKIP
+	sha256sums = 03d9bf65f8273d1b5e6f945b93a51719833179b8d20f83d839dc7f7422ef5080
+
+pkgname = vesc-tool

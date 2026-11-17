@@ -1,0 +1,20 @@
+pkgbase = python-vttlib
+	pkgdesc = Dump, merge and compile Visual TrueType data in UFO3 with FontTools
+	pkgver = 0.12.1
+	pkgrel = 1
+	url = https://github.com/daltonmaag/vttLib
+	arch = any
+	license = MIT
+	makedepends = python-build
+	makedepends = python-installer
+	makedepends = python-wheel
+	makedepends = python-setuptools-scm
+	depends = python
+	depends = python-fonttools
+	depends = python-fs
+	depends = python-pyparsing
+	depends = python-ufolib2
+	source = https://files.pythonhosted.org/packages/source/v/vttLib/vttlib-0.12.1.tar.gz
+	sha256sums = 5af62dd2f41c0dcab90e36059f19de3699d74dd4a411c73a48cb6b8cb2ce5b26
+
+pkgname = python-vttlib

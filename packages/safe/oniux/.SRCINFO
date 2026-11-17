@@ -1,0 +1,19 @@
+pkgbase = oniux
+	pkgdesc = Isolate applications over Tor using Linux namespaces
+	pkgver = 0.15.0
+	pkgrel = 1
+	url = https://gitlab.torproject.org/tpo/core/oniux
+	arch = x86_64
+	license = MIT OR Apache-2.0
+	makedepends = cargo
+	makedepends = git
+	depends = glibc
+	depends = libgcc
+	depends = sqlite
+	depends = zstd
+	source = git+https://gitlab.torproject.org/tpo/core/oniux.git#tag=v0.15.0?signed
+	validpgpkeys = 772628464C6E8F56DBB5ACEC4CBE96203A1A78A7
+	validpgpkeys = 1C1BC007A9F607AA8152C040BEA7B180B1491921
+	b2sums = f7ef85853b60e8903ab27c869b4ef3509971c433ee72393ae05fbccd84865aa2894ebd172e47df1c43ade2b5e73bbacd8dc68cde3e88f26923ef0e5415747279
+
+pkgname = oniux

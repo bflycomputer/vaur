@@ -1,0 +1,17 @@
+pkgbase = python-ftfy
+	pkgdesc = Fixes mojibake and other problems with Unicode, after the fact
+	pkgver = 6.3.1
+	pkgrel = 3
+	url = https://ftfy.readthedocs.io
+	arch = any
+	license = Apache-2.0
+	checkdepends = python-pytest
+	makedepends = python-build
+	makedepends = python-hatchling
+	makedepends = python-installer
+	depends = python
+	depends = python-wcwidth
+	source = ftfy-6.3.1.tar.gz::https://files.pythonhosted.org/packages/source/f/ftfy/ftfy-6.3.1.tar.gz
+	sha256sums = 9b3c3d90f84fb267fe64d375a07b7f8912d817cf86009ae134aa03e1819506ec
+
+pkgname = python-ftfy

@@ -1,0 +1,24 @@
+pkgbase = ccl-git
+	pkgdesc = The Clozure Common Lisp implementation
+	pkgver = 1.13.21.gda7138ef
+	pkgrel = 2
+	epoch = 2
+	url = https://github.com/Clozure/ccl
+	arch = x86_64
+	license = Apache-2.0
+	makedepends = git
+	depends = bash
+	depends = glibc
+	optdepends = java-environment: for using example file jfli.jar
+	provides = common-lisp
+	provides = cl-asdf
+	provides = ccl
+	conflicts = ccl-bin
+	conflicts = ccl
+	noextract = linuxx86.tar.gz
+	source = git+https://github.com/Clozure/ccl.git
+	source = https://github.com/Clozure/ccl/releases/download/v1.12/linuxx86.tar.gz
+	sha256sums = SKIP
+	sha256sums = 7fbdb04fb1b19f0307c517aa5ee329cb4a21ecc0a43afd1b77531e4594638796
+
+pkgname = ccl-git

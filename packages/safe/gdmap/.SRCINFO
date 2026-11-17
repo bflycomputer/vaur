@@ -1,0 +1,20 @@
+pkgbase = gdmap
+	pkgdesc = Tool to inspect the used space of folders
+	pkgver = 1.4.0
+	pkgrel = 1
+	url = https://gitlab.com/sjohannes/gdmap
+	arch = x86_64
+	license = GPL-2.0-or-later
+	makedepends = meson
+	makedepends = ninja
+	makedepends = gettext
+	depends = libxml2
+	depends = glibc
+	depends = cairo
+	depends = glib2
+	depends = gdk-pixbuf2
+	depends = gtk3
+	source = https://gitlab.com/sjohannes/gdmap/-/archive/v1.4.0/gdmap-v1.4.0.tar.gz
+	b2sums = 033472fde37e4287bdb7d182e79cac7813b532dfa387f4c868a28edcd74c17c12351b3a093c1c020ddceeeb9c46991aec5117462f5abfb10ee35f8aed59ab1d7
+
+pkgname = gdmap

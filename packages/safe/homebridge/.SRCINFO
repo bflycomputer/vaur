@@ -1,0 +1,19 @@
+pkgbase = homebridge
+	pkgdesc = HomeKit support for the impatient
+	pkgver = 2.5.0
+	pkgrel = 1
+	url = https://github.com/homebridge/homebridge
+	arch = any
+	license = Apache
+	makedepends = npm
+	makedepends = jq
+	depends = nodejs
+	optdepends = homebridge-config-ui-x: for web-based management tool
+	noextract = homebridge-2.5.0.tgz
+	options = !emptydirs
+	options = !strip
+	source = https://registry.npmjs.org/homebridge/-/homebridge-2.5.0.tgz
+	sha512sums = eae4f350596d09945f100cc0fee18fd06dbdee3108dd601523061d6e5ef9294d7f19cd09dac2fef5ebb51ac8923664a6618ec120b5cbdf5321090442a922d462
+	b2sums = 80701ab51182847ae164f517383b4f567c04514dab3919cd6b95fa13c01421f469e069b15a5de8d93b0da1906f544195a06ffc1a0ff5434504c660c040475e06
+
+pkgname = homebridge

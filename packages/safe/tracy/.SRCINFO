@@ -1,0 +1,27 @@
+pkgbase = tracy
+	pkgdesc = Real-time, nanosecond resolution frame profiler
+	pkgver = 0.15.0
+	pkgrel = 2
+	url = https://github.com/wolfpld/tracy
+	arch = i686
+	arch = x86_64
+	license = BSD-3-Clause
+	makedepends = wayland-protocols
+	makedepends = pkgconf
+	makedepends = git
+	makedepends = cmake
+	depends = wayland
+	depends = libglvnd
+	depends = libxkbcommon
+	depends = freetype2
+	depends = dbus
+	depends = hicolor-icon-theme
+	depends = pugixml
+	optdepends = xdg-desktop-portal: file dialogs
+	provides = tracy
+	conflicts = tracy
+	options = !lto
+	source = git+https://github.com/wolfpld/tracy#tag=v0.15.0
+	sha256sums = SKIP
+
+pkgname = tracy

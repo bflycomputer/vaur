@@ -1,0 +1,23 @@
+pkgbase = letmein
+	pkgdesc = Authenticating port knocker
+	pkgver = 12.6.2
+	pkgrel = 1
+	url = https://github.com/mbuesch/letmein
+	install = letmein.install
+	arch = i686
+	arch = x86_64
+	arch = armv7h
+	arch = aarch64
+	license = Apache-2.0
+	license = MIT
+	makedepends = cargo
+	makedepends = mold
+	depends = glibc
+	depends = libgcc
+	depends = nftables
+	backup = etc/letmein.conf
+	backup = etc/letmeind.conf
+	source = letmein-12.6.2.tar.gz::https://github.com/mbuesch/letmein/archive/letmein-12.6.2.tar.gz
+	sha256sums = 244a737d88e29b1f3c119ebc3dca7a4ea143ecbbdc4c02ea5dfc05568c061840
+
+pkgname = letmein

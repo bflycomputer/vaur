@@ -1,0 +1,23 @@
+pkgbase = voltius-bin
+	pkgdesc = Local-first SSH/SFTP/Serial client with E2EE sync, plugins, and no account required (prebuilt binary)
+	pkgver = 0.75.1
+	pkgrel = 1
+	url = https://github.com/VoltiusApp/voltius
+	arch = x86_64
+	arch = aarch64
+	license = AGPL3
+	makedepends = dpkg
+	depends = webkit2gtk-4.1
+	depends = gtk3
+	depends = libappindicator-gtk3
+	depends = librsvg
+	depends = libsecret
+	depends = hicolor-icon-theme
+	provides = voltius
+	conflicts = voltius
+	source_x86_64 = voltius-bin-0.75.1.deb::https://github.com/VoltiusApp/voltius/releases/download/v0.75.1/Voltius_0.75.1_amd64.deb
+	sha256sums_x86_64 = 59fcf7ad2d7f03dade322e25b948e393b9b0d06337722f9f425087b800d57c65
+	source_aarch64 = voltius-bin-0.75.1.deb::https://github.com/VoltiusApp/voltius/releases/download/v0.75.1/Voltius_0.75.1_arm64.deb
+	sha256sums_aarch64 = 59fcf7ad2d7f03dade322e25b948e393b9b0d06337722f9f425087b800d57c65
+
+pkgname = voltius-bin

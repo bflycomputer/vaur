@@ -1,0 +1,21 @@
+pkgbase = python-google-crc32c
+	pkgdesc = Wraps Google's crc32c library into a Python wrapper
+	pkgver = 1.9.0
+	pkgrel = 1
+	url = https://github.com/googleapis/google-cloud-python/tree/main/packages/google-crc32c
+	arch = x86_64
+	license = Apache-2.0
+	checkdepends = python-pytest
+	makedepends = python-build
+	makedepends = python-installer
+	makedepends = python-setuptools
+	makedepends = python-wheel
+	depends = glibc
+	depends = python
+	depends = google-crc32c
+	source = https://files.pythonhosted.org/packages/source/g/google_crc32c/google_crc32c-1.9.0.tar.gz
+	source = fix-pyproject-toml.patch
+	sha256sums = 7b8c84c3d159ab6817fe3f74e6e6cef099c3f95dcec3abc0d8afb1404642efbe
+	sha256sums = 543ddd6ea3e976d96930fa9cd5b3d993410fd230fdbc2c541c732997b9582509
+
+pkgname = python-google-crc32c

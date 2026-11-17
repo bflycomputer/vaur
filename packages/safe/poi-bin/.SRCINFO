@@ -1,0 +1,16 @@
+pkgbase = poi-bin
+	pkgdesc = Scalable KanColle browser and tool
+	pkgver = 12.0.1
+	pkgrel = 1
+	url = https://github.com/poooi/poi/
+	arch = x86_64
+	license = MIT
+	depends = nss
+	depends = gtk3
+	provides = poi
+	conflicts = poi
+	options = !strip
+	source = https://github.com/poooi/poi/releases/download/v12.0.1/poi_12.0.1_amd64.deb
+	sha256sums = d2b7f0d738ead04b13af90cf52f2830ead6cb8435cd9cd7a8d6d9d2f028126ee
+
+pkgname = poi-bin

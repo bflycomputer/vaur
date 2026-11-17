@@ -1,0 +1,301 @@
+pkgbase = bareos
+	pkgdesc = Bareos - Backup Archiving Recovery Open Sourced
+	pkgver = 25.0.1
+	pkgrel = 2
+	url = http://www.bareos.org
+	arch = aarch64
+	arch = armv7h
+	arch = i686
+	arch = x86_64
+	groups = bareos
+	license = AGPL3
+	makedepends = cmake
+	makedepends = gcc
+	makedepends = glusterfs
+	makedepends = jansson
+	makedepends = libmariadbclient
+	makedepends = lsb-release
+	makedepends = pam_wrapper
+	makedepends = postgresql
+	makedepends = python
+	makedepends = python-build
+	makedepends = python-installer
+	makedepends = python-setuptools
+	makedepends = qt5-base
+	makedepends = quilt
+	makedepends = rpcsvc-proto
+	source = bareos-25.0.1.tar.gz::https://github.com/bareos/bareos/archive/refs/tags/Release/25.0.1.tar.gz
+	source = bareos.sysusers
+	source = bareos.tmpfiles
+	source = distver.patch
+	source = logspam.patch
+	source = version.patch
+	source = sqlspam.patch
+	source = systemd-runtime-dir.patch
+	source = httpd.patch
+	source = series
+	b2sums = e2926ca032e3d0c688e75af7cc5ed379072197481fff7b493fd2bc9eba7d53600ccbfc4cb3069295e0dcdf7ad64f8a102a92a5e766a8a77d452620eba02a3b6f
+	b2sums = f95c952248fff9eb1f0a9455c950e20c56ed59e9cb8751a211c939f5c19017a815902b6c099fe9692b581ed4b7a9f7947eacfa1f2e4560b6f82eaab1eb05d062
+	b2sums = 393bf780c1501e658576368d58472ac15d150e4c91c9d143896fdc01e61aeeba1710acf5321b206dcacfe84cb7734f5885ab285856c66db677d5b9dbce2eecf2
+	b2sums = eeefd311a0a8325f3f6a5bc6bcae44f13ae1beedf290ff623bb7e984f80cc2c918cdb622124f1b3cce83abe9ff6b26efaf3ddc05e127e3cd7e332d8bbe6055fa
+	b2sums = c470dc721f7111480b0028dfad9bee271c5f14ced02c13b6a08bb1f0cd3359f1ee4d63c6b8768232d6b3e591f04cc63108f247ca193082ffc9743c9b8bfdf6c0
+	b2sums = 4ed99ef3fd98a4765a40e80728544ac2c10d8233772b0ce18f83f78c9d75557bd82a0d97fc07e2628203f8ed58bf90191072434a5d16c7b4d395cb0262d8ce18
+	b2sums = 765533b931b1c31f16bca9978987a00a92aaab19f1b6821d841b32e2150901b83345819eb5b7218ca28d18f46b26c59d14460514294c7e56f4ee0a417a4da2f1
+	b2sums = 17cc783cfe2c1b9d1f038234cf3b027031d20955920b72cad836ae33c9a11895d90043ca3df640c92afc954a787971c749847e21ee503f655b4ce293971f5949
+	b2sums = 79c4a33a747344126a0b932717111c94a7758a0fa54d216c3970d41101d408f1b1466ab0536a47bcedec232dc5869c155340c352db15ac83a1b381bec46a275b
+	b2sums = ec131503be4862c0c3803046013baf294070d8138a3cb1ee6205f286e08950929a45fa7cdd45ebb5afdb0db631457e3369725ef93441959dbc2ec2cce2e46cba
+
+pkgname = bareos-bconsole
+	pkgdesc = Bareos - Backup Archiving Recovery Open Sourced - Admin Tool (CLI)
+	groups = bareos
+	groups = bareos-client
+	depends = bareos-common=25.0.1
+	depends = jansson
+	depends = readline
+	backup = etc/bareos/bconsole.conf
+
+pkgname = bareos-common
+	pkgdesc = Bareos - Backup Archiving Recovery Open Sourced - Common files
+	install = bareos-common.install
+	depends = acl
+	depends = bash
+	depends = jansson
+	depends = libcap
+	depends = lzo
+	depends = openssl
+	depends = zlib
+
+pkgname = bareos-contrib-director-python-plugins
+	pkgdesc = Bareos - Backup Archiving Recovery Open Sourced - Backup Archiving Recovery Open Sourced - contributed Director plugins
+	depends = bareos-common=25.0.1
+	depends = bareos-director-python-plugin=25.0.1
+
+pkgname = bareos-contrib-filedaemon-python-plugins
+	pkgdesc = Bareos - Backup Archiving Recovery Open Sourced - Backup Archiving Recovery Open Sourced - contributed File Daemon plugins
+	depends = bareos-common=25.0.1
+	depends = bareos-filedaemon-python-plugin=25.0.1
+
+pkgname = bareos-contrib-tools
+	pkgdesc = Bareos - Backup Archiving Recovery Open Sourced - Backup Archiving Recovery Open Sourced - contributed tools
+	arch = any
+	depends = bareos-filedaemon=25.0.1
+	depends = python-bareos=25.0.1
+
+pkgname = bareos-database-common
+	pkgdesc = Bareos - Backup Archiving Recovery Open Sourced - Backup Archiving Recovery Open Sourced - common catalog files
+	depends = bareos-common=25.0.1
+	depends = bareos-database-postgresql=25.0.1
+	depends = bash
+	depends = jansson
+	depends = libcap
+	depends = lzo
+	depends = openssl
+	depends = zlib
+
+pkgname = bareos-database-postgresql
+	pkgdesc = Bareos - Backup Archiving Recovery Open Sourced - Libs and tools for postgresql catalog
+	depends = bareos-database-common=25.0.1
+	depends = postgresql-libs
+	provides = bareos-database=25.0.1
+
+pkgname = bareos-database-tools
+	pkgdesc = Bareos - Backup Archiving Recovery Open Sourced - CLI tools with database dpendencies (dbcheck, bscan)
+	depends = bareos-database-common=25.0.1
+	depends = jansson
+	depends = openssl
+
+pkgname = bareos-devel
+	pkgdesc = Bareos - Backup Archiving Recovery Open Sourced - Devel headers
+	arch = any
+
+pkgname = bareos-director
+	pkgdesc = Bareos - Backup Archiving Recovery Open Sourced - Director daemon
+	depends = bareos-common=25.0.1
+	depends = bash
+	depends = jansson
+	depends = openssl
+
+pkgname = bareos-director-python-plugins-common
+	pkgdesc = Bareos - Backup Archiving Recovery Open Sourced - This package contains the common files for the python 2 and python 3 director plugins
+	arch = any
+	depends = bareos-director=25.0.1
+
+pkgname = bareos-director-python3-plugin
+	pkgdesc = Bareos - Backup Archiving Recovery Open Sourced - Python plugin for director daemon
+	depends = bareos-director-python-plugins-common=25.0.1
+	depends = bareos-director=25.0.1
+	depends = jansson
+	depends = libcap
+	depends = lzo
+	depends = python
+	conflicts = bareos-director-python-plugin
+
+pkgname = bareos-filedaemon
+	pkgdesc = Bareos - Backup Archiving Recovery Open Sourced - File daemon
+	groups = bareos
+	groups = bareos-client
+	depends = bareos-common=25.0.1
+	depends = gcc-libs
+	depends = jansson
+	depends = xxhash
+	depends = zlib
+
+pkgname = bareos-filedaemon-glusterfs-plugin
+	pkgdesc = Bareos - Backup Archiving Recovery Open Sourced - GlusterFS plugin for Bareos File daemon
+	depends = bareos-filedaemon=25.0.1
+	depends = glusterfs
+
+pkgname = bareos-filedaemon-ldap-python-plugin
+	pkgdesc = Bareos - Backup Archiving Recovery Open Sourced - LDAP Python plugin for Bareos File daemon
+	arch = any
+	depends = bareos-filedaemon-python3-plugin=25.0.1
+	depends = bareos-filedaemon=25.0.1
+	depends = python-ldap
+
+pkgname = bareos-filedaemon-libcloud-python-plugin
+	pkgdesc = Bareos - Backup Archiving Recovery Open Sourced - Libcloud Python plugin for Bareos File daemon
+	arch = any
+	depends = bareos-filedaemon=25.0.1
+	depends = python-apache-libcloud
+
+pkgname = bareos-filedaemon-mariabackup-python-plugin
+	pkgdesc = Bareos - Backup Archiving Recovery Open Sourced - MariaBackup plugin for Bareos File daemon
+	arch = any
+	depends = bareos-filedaemon=25.0.1
+	depends = mariadb
+
+pkgname = bareos-filedaemon-percona-xtrabackup-python-plugin
+	pkgdesc = Bareos - Backup Archiving Recovery Open Sourced - XtraBackup plugin for Bareos File daemon
+	arch = any
+	depends = bareos-filedaemon=25.0.1
+	depends = xtrabackup
+
+pkgname = bareos-filedaemon-postgresql-python-plugin
+	pkgdesc = Bareos - Backup Archiving Recovery Open Sourced - PostgreSQL plugin for Bareos File daemon
+	arch = any
+	depends = bareos-filedaemon=25.0.1
+	depends = postgresql
+
+pkgname = bareos-filedaemon-python-plugins-common
+	pkgdesc = Bareos - Backup Archiving Recovery Open Sourced - This package contains the common files for the python 2 and python 3 filedaemon plugins
+	arch = any
+	depends = bareos-filedaemon=25.0.1
+
+pkgname = bareos-filedaemon-python3-plugin
+	pkgdesc = Bareos - Backup Archiving Recovery Open Sourced - Python plugin for file daemon
+	depends = bareos-filedaemon-python-plugins-common=25.0.1
+	depends = bareos-filedaemon=25.0.1
+	depends = jansson
+	depends = libcap
+	depends = lzo
+	depends = python
+	conflicts = bareos-filedaemon-python-plugin
+
+pkgname = bareos-storage
+	pkgdesc = Bareos - Backup Archiving Recovery Open Sourced - Storage daemon
+	depends = bareos-common=25.0.1
+	depends = jansson
+	depends = libcap
+	depends = lzo
+	depends = openssl
+	depends = zlib
+
+pkgname = bareos-storage-droplet
+	pkgdesc = Bareos - Backup Archiving Recovery Open Sourced - Droplet support for storage daemon
+	depends = bareos-storage=25.0.1
+
+pkgname = bareos-storage-fifo
+	pkgdesc = Bareos - Backup Archiving Recovery Open Sourced - FIFO support for storage daemon
+	depends = bareos-storage=25.0.1
+	depends = jansson
+	depends = libcap
+	depends = lzo
+	depends = openssl
+	depends = zlib
+
+pkgname = bareos-storage-glusterfs
+	pkgdesc = Bareos - Backup Archiving Recovery Open Sourced - GlusterFS support for storage daemon
+	depends = bareos-storage=25.0.1
+	depends = glusterfs
+
+pkgname = bareos-storage-python-plugins-common
+	pkgdesc = Bareos - Backup Archiving Recovery Open Sourced - This package contains the common files for the python 2 and python 3 storage plugins
+	arch = any
+	depends = bareos-storage=25.0.1
+
+pkgname = bareos-storage-python3-plugin
+	pkgdesc = Bareos - Backup Archiving Recovery Open Sourced - Python plugin for storage daemon
+	depends = bareos-storage-python-plugins-common=25.0.1
+	depends = bareos-storage=25.0.1
+	depends = jansson
+	depends = libcap
+	depends = lzo
+	depends = python
+	conflicts = bareos-storage-python-plugin
+
+pkgname = bareos-storage-tape
+	pkgdesc = Bareos - Backup Archiving Recovery Open Sourced - Tape support for storage daemon
+	depends = bareos-storage=25.0.1
+	depends = bash
+	depends = jansson
+	depends = libcap
+	depends = lzo
+	depends = mtx
+	depends = openssl
+	depends = zlib
+	backup = etc/bareos/mtx-changer.conf
+
+pkgname = bareos-tools
+	pkgdesc = Bareos - Backup Archiving Recovery Open Sourced - CLI tools (bcopy, bextract, bls, bregeq, bwild, bregex)
+	depends = bareos-common=25.0.1
+	depends = glibc
+
+pkgname = bareos-traymonitor
+	pkgdesc = Bareos - Backup Archiving Recovery Open Sourced - This package contains the tray monitor (QT based)
+	groups = bareos
+	groups = bareos-client
+	depends = bareos-common=25.0.1
+	backup = etc/bareos/tray-monitor.d/monitor/bareos-mon.conf
+
+pkgname = bareos-vmware-plugin
+	pkgdesc = Bareos - Backup Archiving Recovery Open Sourced - Bareos VMware plugin
+	arch = any
+	depends = bareos-vadp-dumper=25.0.1
+	depends = bareos-common=25.0.1
+	optdepends = bareos-filedaemon-python3-plugin=25.0.1
+
+pkgname = bareos-webui
+	pkgdesc = Bareos - Backup Archiving Recovery Open Sourced - Webui (Bareos web administration)
+	arch = any
+	depends = jansson
+	optdepends = bareos-webui-apache
+	optdepends = bareos-webui-nginx
+	backup = etc/bareos-webui/directors.ini
+	backup = etc/bareos-webui/configuration.ini
+	backup = etc/bareos/bareos-dir.d/console/admin.conf.example
+	backup = etc/bareos/bareos-dir.d/profile/webui-admin.conf
+
+pkgname = bareos-webui-apache
+	pkgdesc = Bareos - Backup Archiving Recovery Open Sourced - Webui Apache
+	arch = any
+	depends = apache
+	depends = php
+	depends = php-apache
+	depends = php-fpm
+	depends = php-pgsql
+	backup = etc/httpd/conf/extra/bareos-webui.conf
+
+pkgname = bareos-webui-nginx
+	pkgdesc = Bareos - Backup Archiving Recovery Open Sourced - Webui nginx
+	arch = any
+	depends = nginx
+	depends = php
+	depends = php-fpm
+	depends = php-pgsql
+	backup = etc/nginx/bareos-webui.conf
+
+pkgname = python-bareos
+	pkgdesc = Bareos - Backup Archiving Recovery Open Sourced - python-bareos is a Python module to access a backup system.
+	depends = jansson
+	depends = python
+	depends = python-sslpsk

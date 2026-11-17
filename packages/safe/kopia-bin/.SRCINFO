@@ -1,0 +1,20 @@
+pkgbase = kopia-bin
+	pkgdesc = A cross-platform backup-tool with encryption, deduplication, compression and cloud support.
+	pkgver = 0.23.1
+	pkgrel = 1
+	url = https://github.com/kopia/kopia/
+	arch = x86_64
+	arch = aarch64
+	arch = armv7h
+	license = APACHE
+	optdepends = fuse3: Needed to mount Kopia snapshots on local filesystem
+	provides = kopia
+	conflicts = kopia
+	source_x86_64 = https://github.com/kopia/kopia/releases/download/v0.23.1/kopia_0.23.1_linux_amd64.deb
+	sha256sums_x86_64 = 3998c96b2db3410880ec8f6723f3c127248915896c22e6b882b352693230253a
+	source_aarch64 = https://github.com/kopia/kopia/releases/download/v0.23.1/kopia_0.23.1_linux_arm64.deb
+	sha256sums_aarch64 = 9503237e323062136273b2e8e133b5e459ab60d762be14c5df2e09276bc8bea3
+	source_armv7h = https://github.com/kopia/kopia/releases/download/v0.23.1/kopia_0.23.1_linux_armhf.deb
+	sha256sums_armv7h = 8c23fd9a8cceead7c5a86c5c6d05067d3350ccd76d6cfeb54ab91642bcd71b60
+
+pkgname = kopia-bin

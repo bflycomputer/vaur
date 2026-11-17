@@ -1,0 +1,17 @@
+pkgbase = vvdec
+	pkgdesc = Fraunhofer versatile video decoder
+	pkgver = 3.2.1
+	pkgrel = 1
+	url = https://www.hhi.fraunhofer.de/en/departments/vca/technologies-and-solutions/h266-vvc/fraunhofer-versatile-video-decoder-vvdec.html
+	arch = i686
+	arch = x86_64
+	license = BSD-3-Clause-Clear
+	makedepends = cmake
+	depends = glibc
+	depends = libgcc
+	depends = libstdc++
+	provides = libvvdec.so
+	source = vvdec-3.2.1-src.tar.gz::https://github.com/fraunhoferhhi/vvdec/archive/refs/tags/v3.2.1.tar.gz
+	sha256sums = 5c334557a33cd93e981b84ba0e77126ef970a38e2481b67f0475db40f75379b8
+
+pkgname = vvdec

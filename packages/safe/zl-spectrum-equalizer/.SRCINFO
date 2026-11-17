@@ -1,0 +1,63 @@
+pkgbase = zl-spectrum-equalizer
+	pkgdesc = Spectrum equalizer plugin by ZL Audio
+	pkgver = 0.0.3
+	pkgrel = 1
+	url = https://zl-audio.github.io/plugins/zlspeceq/
+	arch = x86_64
+	groups = zl-audio
+	groups = pro-audio
+	license = AGPL-3.0
+	makedepends = git
+	makedepends = cmake
+	makedepends = at-spi2-core
+	makedepends = cairo
+	makedepends = gtk3
+	makedepends = gdk-pixbuf2
+	makedepends = glib2
+	makedepends = harfbuzz
+	makedepends = pango
+	makedepends = libsoup3
+	depends = expat
+	depends = freetype2
+	depends = fontconfig
+	depends = nlopt
+	depends = highway
+	depends = zlib
+	depends = bzip2
+	depends = libpng
+	depends = brotli
+	depends = alsa-lib
+	source = git+https://github.com/ZL-Audio/ZLSpectrumEqualizer#tag=0.0.3
+	source = git+https://github.com/ZL-Audio/JUCE#tag=176e410
+	source = git+https://github.com/ZL-Audio/zldsp_fft.git#tag=0215d7e
+	sha256sums = 8503e23bc20ca65bfec9cff51439e1fa3780eb75e8f0c4bcd0818ec0a75e058d
+	sha256sums = ac62a6e5d36059845cf2ad61b1004b5e2b358604d303894c8ea237269c0d22bd
+	sha256sums = 471edb86c89d5dc9fd60cb75e2768bfe86b34f7c072f0c9dd5f4c4f18b2e5671
+
+pkgname = zl-spectrum-equalizer-vst3
+	pkgdesc = Spectrum equalizer plugin by ZL Audio (VST3 version)
+	groups = zl-audio
+	groups = pro-audio
+	groups = vst3-plugins
+	replaces = zl-equalizer-vst
+
+pkgname = zl-spectrum-equalizer-lv2
+	pkgdesc = Spectrum equalizer plugin by ZL Audio (LV2 version)
+	groups = zl-audio
+	groups = pro-audio
+	groups = lv2-plugins
+
+pkgname = zl-spectrum-equalizer
+	pkgdesc = Spectrum equalizer plugin by ZL Audio (metapackage that requires all plugin formats)
+	depends = expat
+	depends = freetype2
+	depends = fontconfig
+	depends = nlopt
+	depends = highway
+	depends = zlib
+	depends = bzip2
+	depends = libpng
+	depends = brotli
+	depends = alsa-lib
+	depends = zl-spectrum-equalizer-vst3
+	depends = zl-spectrum-equalizer-lv2

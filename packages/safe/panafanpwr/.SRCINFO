@@ -1,0 +1,17 @@
+pkgbase = panafanpwr
+	pkgdesc = Panasonic CF-series laptop power and fan control
+	pkgver = 0.3.3
+	pkgrel = 1
+	url = https://sr.ht/~szern/panafanpwr/
+	install = panafanpwr.install
+	arch = x86_64
+	license = GPL-3.0-or-later
+	depends = python
+	depends = python-jeepney
+	depends = power-profiles-daemon
+	depends = acpi_call
+	backup = etc/panafanpwrd.conf
+	source = panafanpwr-0.3.3.tar.gz::https://git.sr.ht/~szern/panafanpwr/archive/v0.3.3.tar.gz
+	sha256sums = 21a6143ff259e8c01eaf95bf6edec39b711f9a04cdb9eb7cca08cca5257241ed
+
+pkgname = panafanpwr

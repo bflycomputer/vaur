@@ -1,0 +1,19 @@
+pkgbase = packager
+	pkgdesc = Turn a local .deb or .rpm into a pacman package
+	pkgver = 0.2.0
+	pkgrel = 1
+	url = https://github.com/barscn/packager
+	arch = x86_64
+	arch = aarch64
+	license = MIT
+	makedepends = cargo
+	depends = glibc
+	depends = gcc-libs
+	depends = pkgfile
+	depends = binutils
+	depends = libarchive
+	options = !lto
+	source = packager-0.2.0.tar.gz::https://github.com/barscn/packager/archive/refs/tags/v0.2.0.tar.gz
+	sha256sums = 8fa38f794e051576df7633f1c43732986069e0ff1a3ba69fa0011bcc4493da1d
+
+pkgname = packager

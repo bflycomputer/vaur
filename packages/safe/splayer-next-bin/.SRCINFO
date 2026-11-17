@@ -1,0 +1,25 @@
+pkgbase = splayer-next-bin
+	pkgdesc = A modern cross-platform music player built with Electron, Vue 3, and TypeScript
+	pkgver = 1.2.0
+	pkgrel = 1
+	url = https://github.com/SPlayer-Dev/SPlayer-Next
+	arch = x86_64
+	license = AGPL-3.0-only
+	depends = gtk3
+	depends = libnotify
+	depends = nss
+	depends = libxss
+	depends = libxtst
+	depends = xdg-utils
+	depends = at-spi2-core
+	depends = libsecret
+	provides = splayer-next
+	conflicts = splayer-next
+	replaces = splayer-next
+	options = !debug
+	source = https://github.com/SPlayer-Dev/SPlayer-Next/releases/download/v1.2.0/splayer-next-1.2.0-x64.pacman
+	source = https://raw.githubusercontent.com/SPlayer-Dev/SPlayer-Next/v1.2.0/LICENSE
+	sha256sums = 5b9ae8ea51c0856cf87ace79fb958a4288b6ff7cee5562012d4129b987cef1e1
+	sha256sums = 76a97c878c9c7a8321bb395c2b44d3fe2f8d81314d219b20138ed0e2dddd5182
+
+pkgname = splayer-next-bin

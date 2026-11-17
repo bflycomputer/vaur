@@ -1,0 +1,24 @@
+pkgbase = nwchem
+	pkgdesc = Ab initio computational chemistry software package
+	pkgver = 7.3.1
+	pkgrel = 1
+	url = https://nwchemgit.github.io
+	install = nwchem.install
+	arch = x86_64
+	license = ECL
+	makedepends = gcc-fortran
+	makedepends = tcsh
+	makedepends = bc
+	makedepends = inetutils
+	depends = python
+	depends = openmpi
+	depends = scalapack
+	depends = libxcrypt
+	source = nwchem-7.3.1.tar.gz::https://github.com/nwchemgit/nwchem/archive/v7.3.1-release.tar.gz
+	source = config.sh
+	source = nwchemrc
+	sha256sums = 394d1cef35350896ef16e365b073055239b1294cc21b4cc6bae27b401cc8f1d4
+	sha256sums = 66bdc0f583566fa5450cb0752eaf4dd58343f99600cac5d7c85fac39fd2c7174
+	sha256sums = d63fdfc44a8f44419748e029d031c91716635ac4f062cd835014cde04677b90f
+
+pkgname = nwchem

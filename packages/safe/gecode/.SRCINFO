@@ -1,0 +1,20 @@
+pkgbase = gecode
+	pkgdesc = Generic Constraint Development Environment
+	pkgver = 6.4.0
+	pkgrel = 1
+	url = https://github.com/Gecode/gecode
+	arch = x86_64
+	license = MIT
+	makedepends = cmake
+	makedepends = git
+	depends = glibc
+	depends = libgcc
+	depends = libglvnd
+	depends = libstdc++
+	depends = mpfr
+	depends = qt6-base
+	depends = sh
+	source = git+https://github.com/Gecode/gecode.git#tag=release-6.4.0
+	sha256sums = 35dba607fb1eaef558a730c91786b1af76fba8fa065dce999de61bfdd5960b9a
+
+pkgname = gecode

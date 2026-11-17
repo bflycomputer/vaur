@@ -1,0 +1,34 @@
+pkgbase = python-torchaudio-rocm
+	pkgdesc = Data manipulation and transformation for audio signal processing, powered by PyTorch (with ROCm/HIP support)
+	pkgver = 2.11.1
+	pkgrel = 1
+	url = https://github.com/pytorch/audio
+	arch = x86_64
+	license = BSD
+	makedepends = cmake
+	makedepends = ninja
+	makedepends = python-setuptools
+	makedepends = boost
+	makedepends = rocm-hip-sdk
+	makedepends = rocm-toolchain
+	depends = python
+	depends = python-pytorch-rocm
+	depends = bzip2
+	depends = xz
+	depends = opencore-amr
+	depends = lame
+	depends = libogg
+	depends = libFLAC.so
+	depends = libvorbis
+	depends = opus
+	depends = opusfile
+	depends = zlib
+	optdepends = python-kaldi-io
+	provides = python-torchaudio
+	provides = python-torchaudio=2.11.1
+	conflicts = python-torchaudio-git
+	conflicts = python-torchaudio
+	source = https://github.com/pytorch/audio/archive/refs/tags/v2.11.1.tar.gz
+	sha256sums = 594db84c91cb795a13853d1ee457d0f874dd95838b6f029eaaf518fb3838cdf5
+
+pkgname = python-torchaudio-rocm

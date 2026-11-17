@@ -1,0 +1,26 @@
+pkgbase = gale-bin
+	pkgdesc = Lightweight Thunderstore client
+	pkgver = 1.23.3
+	pkgrel = 1
+	url = https://github.com/Kesomannen/gale
+	arch = x86_64
+	license = GPL-3.0-or-later
+	depends = cairo
+	depends = desktop-file-utils
+	depends = gdk-pixbuf2
+	depends = glib2
+	depends = gtk3
+	depends = hicolor-icon-theme
+	depends = libsoup3
+	depends = openssl
+	depends = pango
+	depends = webkit2gtk-4.1
+	depends = xdg-utils
+	options = !strip
+	options = !emptydirs
+	source_x86_64 = https://github.com/Kesomannen/gale/releases/download/1.23.3/gale_1.23.3_amd64.deb
+	source_x86_64 = webkit-disable-compositing.patch
+	sha256sums_x86_64 = 83489744fc1f893cf3b8db73b8a47e905d16401641d4da74da0b4c3413f3d3d9
+	sha256sums_x86_64 = SKIP
+
+pkgname = gale-bin

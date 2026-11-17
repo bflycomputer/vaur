@@ -1,0 +1,26 @@
+pkgbase = tlclient
+	pkgdesc = A remote desktop application
+	pkgver = 4.20.0
+	pkgrel = 0
+	url = https://www.cendio.com/thinlinc/download
+	arch = x86_64
+	arch = armv7h
+	license = custom:cendio
+	depends = python
+	depends = python-gobject
+	depends = openssh
+	depends = libx11
+	depends = alsa-lib
+	depends = zlib
+	optdepends = cups: required for remote printing
+	optdepends = python-ldap: auth against ldap
+	source = tlclient.desktop
+	source = tlclient.png
+	sha256sums = caa7417fa2f6a530bef2c6ca05f4c8a219ec85add7884fbb7368c0bf18be2988
+	sha256sums = e0cd5d5b6d752672cc207ad098fe2882268d92c3958adf38d571481e1910c5ef
+	source_x86_64 = https://www.cendio.com/downloads/clients/tl-4.20.0-4284-client-linux-dynamic-x86_64.tar.gz
+	sha256sums_x86_64 = 8aad4e505c8c670616a84239ef34b08f5443879399f2a36ef249e97ba1db75ea
+	source_armv7h = https://www.cendio.com/downloads/clients/tl-4.20.0-4284-client-linux-dynamic-armhf.tar.gz
+	sha256sums_armv7h = c106e3af111d518cb93aed6e94ea35b248cc625b5cc536000d326bb39cdc5316
+
+pkgname = tlclient

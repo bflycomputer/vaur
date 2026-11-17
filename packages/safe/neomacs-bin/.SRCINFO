@@ -1,0 +1,21 @@
+pkgbase = neomacs-bin
+	pkgdesc = GPU powered Emacs written in Rust with a modern display engine (prebuilt binary)
+	pkgver = 0.0.20
+	pkgrel = 1
+	url = https://github.com/eval-exec/neomacs
+	arch = x86_64
+	license = GPL-3.0-or-later
+	depends = fontconfig
+	depends = freetype2
+	depends = gcc-libs
+	depends = glib2
+	depends = ncurses
+	depends = zlib
+	optdepends = gstreamer: for video playback support
+	optdepends = gst-plugins-base-libs: for video playback plugins
+	provides = neomacs
+	conflicts = neomacs
+	source = neomacs-bin-0.0.20.tar.gz::https://github.com/eval-exec/neomacs/releases/download/v0.0.20/neomacs-0.0.20-x86_64-unknown-linux-gnu.tar.gz
+	sha256sums = 8c19781b4907e57d29d19ac142c28a4a8e400b43f8a4db1e83835e0c35e1447b
+
+pkgname = neomacs-bin

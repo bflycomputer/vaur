@@ -1,0 +1,23 @@
+pkgbase = yutto
+	pkgdesc = 一个可爱且任性的 B 站视频下载器
+	pkgver = 2.3.1
+	pkgrel = 1
+	url = https://github.com/yutto-dev/yutto
+	arch = any
+	license = GPL-3.0-only
+	makedepends = python-build
+	makedepends = python-installer
+	makedepends = python-wheel
+	makedepends = python-maturin
+	depends = python-biliass
+	depends = python-typing_extensions
+	depends = python-dict2xml
+	depends = python-pydantic
+	depends = python-returns
+	depends = python-segno
+	depends = python-websockets
+	depends = ffmpeg
+	source = https://pypi.io/packages/source/y/yutto/yutto-2.3.1.tar.gz
+	sha256sums = c1f6558feea22412151d86ef3c415fcc4a6c03dc270171eca2916b5e25ca9bce
+
+pkgname = yutto

@@ -1,0 +1,18 @@
+pkgbase = terramate
+	pkgdesc = Terramate is a tool for managing multiple Terraform stacks that comes with support for change detection and code generation.
+	pkgver = 0.17.3
+	pkgrel = 1
+	url = https://github.com/terramate-io/terramate
+	arch = x86_64
+	license = MPL-2
+	makedepends = go>=1.21
+	makedepends = git
+	makedepends = gzip
+	makedepends = tar
+	makedepends = gcc
+	provides = terramate
+	conflicts = terramate-bin
+	source = terramate-v0.17.3.tar.gz::https://github.com/terramate-io/terramate/archive/v0.17.3.tar.gz
+	sha256sums = b783e10d2045401fa42187b58a759d8dd75035ef9811befe9c4a4f788bddf61e
+
+pkgname = terramate

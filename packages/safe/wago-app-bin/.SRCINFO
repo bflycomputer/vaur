@@ -1,0 +1,20 @@
+pkgbase = wago-app-bin
+	pkgdesc = Wago App built from DEB release
+	pkgver = 3.0.0
+	pkgrel = 1
+	arch = x86_64
+	license = custom:Wago-License
+	depends = gtk3
+	depends = libnotify
+	depends = nss
+	depends = libxss
+	depends = libxtst
+	depends = xdg-utils
+	depends = at-spi2-core
+	depends = util-linux-libs
+	depends = libsecret
+	optdepends = libappindicator-gtk3
+	source = WagoApp_3.0.0.deb::https://cdn.wago.io/wagoapp/WagoApp_3.0.0.deb
+	sha512sums = b00d089867db77e77e895542b8e9b5cea1ebb63e5bdf1cbf74a8f62c14cc9c2ac48880d8b79b5a7181f5b8946f16f6347529596748f2a22837126905683c6cc0
+
+pkgname = wago-app-bin

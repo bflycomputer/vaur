@@ -1,0 +1,17 @@
+pkgbase = etr-bin
+	pkgdesc = ETR - ECMP Traceroute
+	pkgver = 1.4.0
+	pkgrel = 1
+	url = https://github.com/tkjaer/etr
+	install = etr.install
+	arch = x86_64
+	license = MIT
+	makedepends = patchelf
+	depends = libpcap
+	provides = etr
+	conflicts = etr
+	options = !debug
+	source = etr-1.4.0::https://github.com/tkjaer/etr/releases/download/v1.4.0/etr-linux-amd64
+	sha256sums = 1dc4609fe9e744501adc29d81e26b567966cf8bc16b2718fb5719c89c0c21354
+
+pkgname = etr-bin

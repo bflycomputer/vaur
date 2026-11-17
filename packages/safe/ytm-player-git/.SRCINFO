@@ -1,0 +1,36 @@
+pkgbase = ytm-player-git
+	pkgver = 2.2.0
+	pkgrel = 1
+	pkgdesc = A full-featured YouTube Music TUI client with vim-style navigation
+	url = https://ytm-player.com
+	arch = any
+	license = MIT
+	depends = mpv
+	depends = python
+	depends = python-aiosqlite
+	depends = python-click
+	depends = python-dbus-fast>=5
+	depends = python-mpv
+	depends = python-packaging
+	depends = python-pillow
+	depends = python-pycryptodomex
+	depends = python-secretstorage>=3.3
+	depends = python-textual>=7.0
+	depends = python-textual<9.0
+	depends = python-ytmusicapi
+	depends = yt-dlp
+	makedepends = git
+	makedepends = python-build
+	makedepends = python-installer
+	makedepends = python-hatchling
+	optdepends = python-anyascii: lyrics transliteration to ASCII
+	optdepends = python-pylast: Last.fm scrobbling
+	optdepends = python-pypresence: Discord Rich Presence
+	optdepends = python-spotipy: Spotify playlist import (AUR)
+	optdepends = python-thefuzz: Spotify import fuzzy matching (AUR)
+	provides = ytm-player
+	conflicts = ytm-player
+	source = git+https://github.com/peternaame-boop/ytm-player.git
+	sha256sums = SKIP
+
+pkgname = ytm-player-git

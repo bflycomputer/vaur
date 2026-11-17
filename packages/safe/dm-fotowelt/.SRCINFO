@@ -1,0 +1,27 @@
+pkgbase = dm-fotowelt
+	pkgdesc = an offline client for creating photobooks, greeting cards, posters and more, uploading and ordering them at foto.dm.de, previously known as fotoparadies.de
+	pkgver = 8.1.3
+	pkgrel = 2
+	url = https://www.fotoparadies.de/
+	install = dm-fotowelt.install
+	arch = i686
+	arch = x86_64
+	license = custom:eula
+	makedepends = p7zip
+	makedepends = xdg-utils
+	depends = libx11
+	depends = libjpeg.so
+	depends = curl
+	depends = wget
+	depends = snappy
+	depends = libxcrypt-compat
+	conflicts = cewe-fotowelt
+	conflicts = cewe-fotobuch
+	conflicts = cewe-fotoservice
+	conflicts = cewe-monlivrephoto-fnac
+	conflicts = cewe-monlivrephoto-fr
+	options = !strip
+	source = https://dls.photoprintit.com/download/Data/1320-de_DE/hps/setup_dm_Foto_by_CEWE.tgz
+	sha256sums = 542e350be7a9df788e2ed7f4e1633e7b192f413efeef394d739222815ff13be2
+
+pkgname = dm-fotowelt

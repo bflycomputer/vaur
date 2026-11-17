@@ -1,0 +1,17 @@
+pkgbase = python-requests-pkcs12
+	pkgdesc = Adds PKCS#12 support to python-requests
+	pkgver = 1.27
+	pkgrel = 2
+	url = https://github.com/m-click/requests_pkcs12
+	arch = any
+	license = ISC
+	makedepends = python-build
+	makedepends = python-installer
+	makedepends = python-setuptools
+	makedepends = python-wheel
+	depends = python-requests
+	depends = python-cryptography
+	source = python-requests-pkcs12-1.27.tar.gz::https://files.pythonhosted.org/packages/source/r/requests_pkcs12/requests_pkcs12-1.27.tar.gz
+	sha512sums = c15ae672538770ccb41dadfd8db137bd71c237cc2ffd359769d2748f752daeb06b995b7f0ebeaa8d00e68017d1a3d1fdfedb5850b4e1dd112d7920a2a019f766
+
+pkgname = python-requests-pkcs12

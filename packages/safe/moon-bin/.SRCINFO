@@ -1,0 +1,18 @@
+pkgbase = moon-bin
+	pkgdesc = Task runner and repo management tool for the web ecosystem
+	pkgver = 2.6.5
+	pkgrel = 1
+	url = https://github.com/moonrepo/moon
+	arch = x86_64
+	arch = aarch64
+	license = MIT
+	depends = glibc
+	depends = libgcc
+	provides = moon
+	conflicts = moon
+	source_x86_64 = moon-2.6.5-x86_64.tar.xz::https://github.com/moonrepo/moon/releases/download/v2.6.5/moon_cli-x86_64-unknown-linux-gnu.tar.xz
+	sha256sums_x86_64 = 29b4bae3242c7bb65232227ae21a9996dba2d2d21871fe5bb946cbc88695ef20
+	source_aarch64 = moon-2.6.5-aarch64.tar.xz::https://github.com/moonrepo/moon/releases/download/v2.6.5/moon_cli-aarch64-unknown-linux-gnu.tar.xz
+	sha256sums_aarch64 = dda511d98cf46496b5231b04604e27fe969168a6755e745834a07014c4f7c984
+
+pkgname = moon-bin

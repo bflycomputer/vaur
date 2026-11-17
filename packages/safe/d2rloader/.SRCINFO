@@ -1,0 +1,24 @@
+pkgbase = d2rloader
+	pkgdesc = Cross-platform Diablo 2 Resurrected Loader written in Python/Qt
+	pkgver = 1.7.1
+	pkgrel = 1
+	url = https://github.com/sh4nks/d2rloader
+	arch = any
+	license = MIT
+	makedepends = python-hatch
+	makedepends = python-installer
+	depends = pyside6
+	depends = python-psutil
+	depends = python-pydantic
+	depends = python-unidecode
+	depends = python-loguru
+	depends = python-pluggy
+	depends = umu-launcher
+	depends = wmctrl
+	optdepends = gamemode: use gamemode to run D2R instances
+	provides = d2rloader
+	conflicts = d2rloader
+	source = d2rloader-1.7.1.tar.gz::https://github.com/sh4nks/d2rloader/archive/v1.7.1.tar.gz
+	sha256sums = 154383378fec3f57dd80cf3864c6e84c3baac41fd3b9f9dabfb3ae97f1cc8d50
+
+pkgname = d2rloader

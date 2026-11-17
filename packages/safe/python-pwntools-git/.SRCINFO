@@ -1,0 +1,36 @@
+pkgbase = python-pwntools-git
+	pkgdesc = A CTF framework and exploit development library
+	pkgver = 4.15.0.r144.g4c39ca92
+	pkgrel = 1
+	url = https://github.com/Gallopsled/pwntools
+	arch = any
+	license = BSD-2-Clause AND GPL-2.0-or-later AND GPL-3.0-or-later AND MIT
+	makedepends = git
+	makedepends = python-build
+	makedepends = python-installer
+	depends = python
+	depends = python-capstone
+	depends = python-colored-traceback
+	depends = python-intervaltree
+	depends = python-mako
+	depends = python-packaging
+	depends = python-paramiko
+	depends = python-psutil
+	depends = python-pyelftools
+	depends = python-pygments
+	depends = python-pyserial
+	depends = python-pysocks
+	depends = python-requests
+	depends = python-rpyc
+	depends = python-sortedcontainers
+	depends = python-unicorn
+	depends = python-zstandard
+	depends = ropgadget
+	optdepends = gdb: binary debugging
+	optdepends = python-dateutil: Android build date fallback parsing
+	provides = python-pwntools
+	conflicts = python-pwntools
+	source = python-pwntools-git::git+https://github.com/Gallopsled/pwntools.git#branch=dev
+	sha256sums = SKIP
+
+pkgname = python-pwntools-git

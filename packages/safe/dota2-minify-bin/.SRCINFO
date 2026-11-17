@@ -1,0 +1,21 @@
+pkgbase = dota2-minify-bin
+	pkgdesc = Dota 2 Mod Patcher & Toolkit — prebuilt binary
+	pkgver = 2
+	pkgrel = 1
+	url = https://github.com/Egezenn/dota2-minify
+	arch = x86_64
+	license = GPL-3.0-or-later
+	makedepends = 7zip
+	makedepends = icoutils
+	depends = freetype2
+	depends = fontconfig
+	depends = hicolor-icon-theme
+	optdepends = chromium: open the web UI in a standalone app window (any Chromium-based browser works)
+	provides = dota2-minify
+	conflicts = dota2-minify
+	conflicts = dota2-minify-rc-bin
+	noextract = dota2-minify-bin-2.zip
+	source = dota2-minify-bin-2.zip::https://github.com/Egezenn/dota2-minify/releases/download/Minify-v2/Minify-v2-linux.zip
+	sha256sums = 7968db46be30a5c1a5cad122fdf6d836bd28ccf3dfb10a201128b02d8716e529
+
+pkgname = dota2-minify-bin

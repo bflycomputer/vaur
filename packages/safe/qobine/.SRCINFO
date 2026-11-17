@@ -1,0 +1,27 @@
+pkgbase = qobine
+	pkgdesc = High resolution audio player backed by Qobuz. Formaly known as qobuz-player
+	pkgver = 2026.11.03
+	pkgrel = 1
+	url = https://github.com/SofusA/qobine
+	arch = x86_64
+	license = GPL-3.0
+	makedepends = protobuf
+	makedepends = cargo
+	makedepends = nodejs
+	makedepends = npm
+	makedepends = sqlx-cli
+	depends = alsa-lib
+	depends = gtk4
+	depends = libadwaita
+	depends = webkitgtk-6.0
+	depends = pango
+	depends = gdk-pixbuf2
+	depends = graphene
+	optdepends = ttf-font-nerd: glyph support
+	conflicts = qobine-git
+	replaces = qobuz-player
+	options = !lto
+	source = qobine-2026-11-03-1.tar.gz::https://github.com/SofusA/qobine/archive/refs/tags/v2026-11-03-1.tar.gz
+	sha256sums = 16e0e4da3b1e38af5bbab9e504a4af6774fc535016970f57690cd23753ef7745
+
+pkgname = qobine

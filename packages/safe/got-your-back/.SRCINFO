@@ -1,0 +1,21 @@
+pkgbase = got-your-back
+	pkgdesc = A command line tool for backing up Gmail messages. Known as GYB.
+	pkgver = 1.97
+	pkgrel = 1
+	url = https://github.com/GAM-team/got-your-back
+	arch = any
+	license = Apache-2.0
+	depends = bash
+	depends = python>=3.13
+	depends = python-httplib2>=0.17.0
+	depends = python-google-api-python-client>=2.0
+	depends = python-google-auth>=1.11.2
+	depends = python-google-auth-httplib2
+	depends = python-google-auth-oauthlib>=0.4.1
+	depends = python-packaging>=25.0
+	provides = gyb
+	conflicts = python-gyb-git
+	source = got-your-back-1.97.tar.gz::https://github.com/GAM-team/got-your-back/archive/refs/tags/v1.97.tar.gz
+	sha256sums = 853050ff6e2dde4f71585c4256b730f7c50404f04ce083895634d91155fcb4a1
+
+pkgname = got-your-back

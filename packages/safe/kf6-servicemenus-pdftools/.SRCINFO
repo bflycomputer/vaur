@@ -1,0 +1,24 @@
+pkgbase = kf6-servicemenus-pdftools
+	pkgdesc = KDE service menus for PDF file processing
+	pkgver = 3
+	pkgrel = 1
+	url = https://github.com/marco-mania/kf6-servicemenus-pdftools
+	arch = any
+	license = GPL
+	depends = dolphin
+	depends = kdialog
+	depends = ghostscript
+	depends = texlive-bin
+	depends = poppler
+	depends = cups
+	depends = texlive-binextra
+	depends = texlive-latexrecommended
+	optdepends = pdf2djvu
+	conflicts = kde-servicemenus-imagetools
+	conflicts = kf5-servicemenus-imagetools
+	replaces = kde-servicemenu-imagetools
+	replaces = kf5-servicemenus-pdf
+	source = https://github.com/marco-mania/kf6-servicemenus-pdftools/archive/refs/tags/v3.tar.gz
+	sha256sums = 34e84a29937675895abbf6916ff4c44b10aca51115853d99556d8c4089f16079
+
+pkgname = kf6-servicemenus-pdftools

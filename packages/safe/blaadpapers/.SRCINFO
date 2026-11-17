@@ -1,0 +1,25 @@
+pkgbase = blaadpapers
+	pkgdesc = Fast & clean wallpaper manager
+	pkgver = 0.5.1
+	pkgrel = 1
+	url = https://github.com/Blaadick/BlaadPapers
+	arch = x86_64
+	license = GPL-3.0-or-later
+	makedepends = cmake
+	makedepends = ninja
+	makedepends = imageinfo
+	depends = qt6-base
+	depends = qt6-declarative
+	depends = qt6-svg
+	depends = qt6-imageformats
+	depends = curl
+	depends = yyjson
+	depends = libvips
+	depends = ffmpeg
+	depends = mpvpaper
+	depends = bstyle
+	conflicts = blaadpapers-git
+	source = blaadpapers-0.5.1.tar.gz::https://github.com/Blaadick/BlaadPapers/archive/refs/tags/v0.5.1.tar.gz
+	sha512sums = 993d981d50ad13014bef7b40f05deaef852ed68e007bf80b6bcb0ea249f29157279866a0e71febfc473ad937488140cc004e885571bbff49d8842880b9c3d138
+
+pkgname = blaadpapers

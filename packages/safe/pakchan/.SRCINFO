@@ -1,0 +1,23 @@
+pkgbase = pakchan
+	pkgdesc = GTK4 package manager for Manjaro/Arch with real changelogs for Pacman, AUR, Flatpak, and Snap
+	pkgver = 2.1.2
+	pkgrel = 1
+	url = https://github.com/dodog/pakchan
+	arch = any
+	license = MIT
+	depends = python
+	depends = python-gobject
+	depends = gtk4
+	depends = libadwaita>=1.5
+	depends = pacman-contrib
+	depends = polkit
+	optdepends = yay: AUR install and update detection
+	optdepends = paru: AUR install and update detection (alternative to yay)
+	optdepends = git: AUR PKGBUILD review and git-based changelog fallback
+	optdepends = flatpak: Flatpak search, install and update detection
+	optdepends = snapd: Snap support
+	optdepends = vte4: embedded terminal for update output
+	source = pakchan-2.1.2.tar.gz::https://github.com/dodog/pakchan/archive/refs/tags/v2.1.2.tar.gz
+	sha256sums = 40cb747cf60b01204c6c7ff99656be622f49c9e85581ee20bb44b6394127c2b1
+
+pkgname = pakchan

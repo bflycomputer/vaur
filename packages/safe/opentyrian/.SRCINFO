@@ -1,0 +1,18 @@
+pkgbase = opentyrian
+	pkgdesc = Open Source port of the classic DOS shoot-em-up Tyrian
+	pkgver = 2.1.20260913
+	pkgrel = 1
+	url = https://github.com/opentyrian/opentyrian
+	arch = i686
+	arch = x86_64
+	license = GPL-2.0-or-later
+	depends = sdl2
+	depends = sdl2_net
+	optdepends = hicolor-icon-theme: .desktop file icons
+	provides = tyrian
+	source = opentyrian-2.1.20260913.tar.gz::https://github.com/opentyrian/opentyrian/archive/refs/tags/v2.1.20260913.tar.gz
+	source = http://camanis.net/tyrian/tyrian21.zip
+	sha256sums = dbcd96383d4fa571137242c36bd7eca054cf5a08a9bf2eec15ef230d6e60680d
+	sha256sums = 7790d09a2a3addcd33c66ef063d5900eb81cc9c342f4807eb8356364dd1d9277
+
+pkgname = opentyrian

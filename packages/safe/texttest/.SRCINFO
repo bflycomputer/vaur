@@ -1,0 +1,26 @@
+pkgbase = texttest
+	pkgdesc = A tool for text-based functional testing
+	pkgver = 4.4.5
+	pkgrel = 1
+	url = https://github.com/texttest/texttest
+	arch = any
+	license = LGPL-2.1-or-later
+	makedepends = python-build
+	makedepends = python-installer
+	makedepends = python-setuptools
+	makedepends = python-wheel
+	depends = gdk-pixbuf2
+	depends = glib2
+	depends = gtk3
+	depends = pango
+	depends = python
+	depends = python-certifi
+	depends = python-gobject
+	depends = python-matplotlib
+	depends = python-pillow
+	depends = python-psutil
+	optdepends = python-boto: for Amazon EC2 support
+	source = texttest-5c69626ecf1491f431eb9874b84e0cd700d7eef9.tar.gz::https://github.com/texttest/texttest/archive/5c69626ecf1491f431eb9874b84e0cd700d7eef9.tar.gz
+	sha256sums = 61492e34a6a67ecd4128b0b3d88fcb070bf73feb2e8c841901f7cda07d65ab96
+
+pkgname = texttest

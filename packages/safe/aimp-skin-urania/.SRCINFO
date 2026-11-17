@@ -1,0 +1,17 @@
+pkgbase = aimp-skin-urania
+	pkgdesc = AIMP skin: Urania v1.1 (by Zigar)
+	pkgver = 20261014
+	pkgrel = 1
+	url = https://github.com/badcast/aimpskins
+	arch = any
+	license = custom
+	groups = AIMP_Skins
+	makedepends = libarchive
+	depends = aimp
+	noextract = aimp-skin-urania-762.archive
+	options = !strip
+	options = !debug
+	source = aimp-skin-urania-762.archive::https://aimp.ru/?do=catalog.download&id=762
+	sha256sums = SKIP
+
+pkgname = aimp-skin-urania

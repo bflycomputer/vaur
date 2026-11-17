@@ -1,0 +1,17 @@
+pkgbase = easydocker-bin
+	pkgdesc = A TUI for Docker inspired by lazydocker and k9s while leveraging beautiful graphics from BubbleTea
+	pkgver = 1.2.0
+	pkgrel = 1
+	url = https://github.com/joao-zanutto/easydocker
+	arch = x86_64
+	arch = aarch64
+	license = MIT
+	provides = easydocker
+	conflicts = easydocker
+	options = !strip
+	source_x86_64 = easydocker-x86_64-1.2.0.tgz::https://github.com/joao-zanutto/easydocker/releases/download/v1.2.0/easydocker_v1.2.0_linux_amd64.tar.gz
+	sha256sums_x86_64 = acd6c2fffe5137edc76ebb500fea2922e413e27e97282d8f896581b7816c4e64
+	source_aarch64 = easydocker-aarch64-1.2.0.tgz::https://github.com/joao-zanutto/easydocker/releases/download/v1.2.0/easydocker_v1.2.0_linux_arm64.tar.gz
+	sha256sums_aarch64 = 0d7c022338d99342573f870fc912320ab191ad24bb1c7a39745205c8b1b5fc7a
+
+pkgname = easydocker-bin

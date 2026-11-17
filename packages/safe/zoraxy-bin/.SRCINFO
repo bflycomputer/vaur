@@ -1,0 +1,24 @@
+pkgbase = zoraxy-bin
+	pkgdesc = A general purpose HTTP reverse proxy and forwarding tool. Now written in Go!
+	pkgver = 3.3.5
+	pkgrel = 1
+	url = https://zoraxy.aroz.org/
+	arch = aarch64
+	arch = armv7h
+	arch = i686
+	arch = x86_64
+	license = AGPL-3.0-only
+	provides = zoraxy=3.3.5
+	conflicts = zoraxy
+	source = zoraxy.service
+	sha256sums = 1f93b8f03e2e1e368f67663e98730818e6e01e7a603ffd3b66872caf32e2b696
+	source_aarch64 = zoraxy-3.3.5-aarch64::https://github.com/tobychui/zoraxy/releases/download/v3.3.5/zoraxy_linux_arm64
+	sha256sums_aarch64 = 8d5056081880fc1432ef9679d1d4bff6146cdad77a7908d1f9304a528fffff0b
+	source_armv7h = zoraxy-3.3.5-armv7h::https://github.com/tobychui/zoraxy/releases/download/v3.3.5/zoraxy_linux_arm
+	sha256sums_armv7h = 1ab89f378881919c3ae35c715d92e2cccb96b5f08c4e445cf8702e0388d6ac37
+	source_i686 = zoraxy-3.3.5-i686::https://github.com/tobychui/zoraxy/releases/download/v3.3.5/zoraxy_linux_386
+	sha256sums_i686 = babcd9423f6878f76e16edf299d9664c2f7e11ed8a35e4a8485d3408fdf0cb88
+	source_x86_64 = zoraxy-3.3.5-x86_64::https://github.com/tobychui/zoraxy/releases/download/v3.3.5/zoraxy_linux_amd64
+	sha256sums_x86_64 = 41b066f6f521a7b991af87dbdda41f6c5dae9708015f77e3d0db95787ec0f24e
+
+pkgname = zoraxy-bin

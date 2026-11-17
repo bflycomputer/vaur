@@ -1,0 +1,21 @@
+pkgbase = android-riscv64-vmaf
+	pkgdesc = Perceptual video quality assessment algorithm based on multi-method fusion (Android riscv64)
+	pkgver = 3.2.1
+	pkgrel = 1
+	url = https://github.com/Netflix/vmaf/
+	arch = any
+	groups = android-vmaf
+	license = BSD
+	makedepends = android-meson
+	makedepends = nasm
+	depends = android-ndk
+	options = !strip
+	options = !buildflags
+	options = staticlibs
+	options = !emptydirs
+	source = https://github.com/Netflix/vmaf/archive/v3.2.1/vmaf-3.2.1.tar.gz
+	source = 0001-Fix-fseeko-errors.patch
+	md5sums = ff76dae88cab6fe3b83d9a47c6d78594
+	md5sums = 579e3a81ab53b903a6e78ad0606f747a
+
+pkgname = android-riscv64-vmaf

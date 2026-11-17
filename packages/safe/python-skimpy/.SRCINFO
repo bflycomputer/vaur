@@ -1,0 +1,27 @@
+pkgbase = python-skimpy
+	pkgdesc = A light weight tool for creating summary statistics from dataframes
+	pkgver = 0.0.22
+	pkgrel = 1
+	url = https://github.com/aeturrell/skimpy
+	arch = any
+	license = MIT
+	checkdepends = python-pytest
+	checkdepends = python-polars
+	makedepends = python-build
+	makedepends = python-installer
+	makedepends = python-poetry-core
+	depends = python-click
+	depends = python-ipykernel
+	depends = python-pandas-stubs
+	depends = python-pandas
+	depends = python-polars
+	depends = python-pygments
+	depends = python-rich
+	depends = python-typeguard
+	depends = python-pyarrow
+	depends = python-duckdb
+	optdepends = python-polars: for polars data frame support
+	source = skimpy-0.0.22.tar.gz::https://github.com/aeturrell/skimpy/archive/v0.0.22.tar.gz
+	sha512sums = c6cd3613e0e751b1458f6184c4bad9a74446297e527436b4b5e51ca412f407ea901897786c8aa2f6e6120a5e2522b4a3874cbf49fdbd3173da83de88c7ca916f
+
+pkgname = python-skimpy

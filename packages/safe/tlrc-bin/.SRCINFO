@@ -1,0 +1,15 @@
+pkgbase = tlrc-bin
+	pkgdesc = Official tldr client written in Rust
+	pkgver = 1.13.1
+	pkgrel = 1
+	url = https://github.com/tldr-pages/tlrc
+	arch = x86_64
+	license = MIT
+	depends = glibc
+	depends = libgcc
+	provides = tldr
+	conflicts = tldr
+	source = https://github.com/tldr-pages/tlrc/releases/download/v1.13.1/tlrc-v1.13.1-x86_64-unknown-linux-gnu.tar.gz
+	b2sums = fcf6a86d7e855f38e8c9329d8df6effdf35bd7e635971f000b0c9067c0a32efc5bc50c0fa214795c0de35b657f5bd92b8b97a10fc6e39538753cbd55af9c9567
+
+pkgname = tlrc-bin

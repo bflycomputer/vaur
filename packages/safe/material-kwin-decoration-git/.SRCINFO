@@ -1,0 +1,25 @@
+pkgbase = material-kwin-decoration-git
+	pkgdesc = Material-ish window decoration for KWin, with LIM (Locally Integrated Menu) support
+	pkgver = r836.c7cff8f
+	pkgrel = 3
+	url = https://github.com/guiodic/material-decoration
+	arch = x86_64
+	license = GPL-2.0-or-later
+	makedepends = cmake
+	makedepends = extra-cmake-modules
+	makedepends = git
+	makedepends = vulkan-headers
+	makedepends = plasma-wayland-protocols>=1.15.0
+	depends = kwin
+	depends = wayland
+	optdepends = plasma-x11-session: for X11 support
+	optdepends = appmenu-gtk-module: gtk app support (X11)
+	optdepends = appmenu-gtk-module-wayland: gtk app support (Wayland)
+	optdepends = kwin-minimize2tray-git: Minimize to tray on Close long press
+	optdepends = kwin-effects-better-blur-dx: strongly recommended on Wayland if you set Titlebar Opacity < 100%
+	provides = material-kwin-decoration
+	conflicts = material-kwin-decoration
+	source = material-kwin-decoration::git+https://github.com/guiodic/material-decoration.git
+	sha256sums = SKIP
+
+pkgname = material-kwin-decoration-git

@@ -1,0 +1,37 @@
+pkgbase = maigret
+	pkgdesc = Collect a dossier on a person by username from thousands of sites
+	pkgver = 0.6.6
+	pkgrel = 1
+	url = https://github.com/soxoj/maigret
+	arch = any
+	license = MIT
+	makedepends = python-build
+	makedepends = python-installer
+	makedepends = python-poetry-core
+	makedepends = python-wheel
+	depends = python
+	depends = python-aiodns
+	depends = python-aiohttp
+	depends = python-aiohttp-socks
+	depends = python-alive-progress
+	depends = python-asgiref
+	depends = python-cloudscraper
+	depends = python-colorama
+	depends = python-curl_cffi
+	depends = python-dateutil
+	depends = python-flask
+	depends = python-jinja
+	depends = python-mock
+	depends = python-networkx
+	depends = python-pycountry
+	depends = python-python-socks
+	depends = python-pyvis
+	depends = python-requests
+	depends = python-werkzeug
+	depends = python-xhtml2pdf
+	depends = python-xmind
+	depends = socid-extractor>=0.1.0
+	source = https://files.pythonhosted.org/packages/source/m/maigret/maigret-0.6.6.tar.gz
+	sha256sums = 8a364955d6272ac7a7c719fba59b4218fb23839f343a776ff783ed2c432f21b8
+
+pkgname = maigret

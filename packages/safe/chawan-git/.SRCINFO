@@ -1,0 +1,24 @@
+pkgbase = chawan-git
+	pkgdesc = Web browser for your terminal
+	pkgver = r4690.1bac916
+	pkgrel = 1
+	url = https://git.sr.ht/~bptato/chawan
+	arch = aarch64
+	arch = i686
+	arch = x86_64
+	license = Unlicense
+	makedepends = git
+	makedepends = nim>=2.0.0
+	depends = brotli
+	depends = glibc
+	depends = libgcc
+	depends = libssh2
+	depends = openssl
+	depends = sh
+	provides = chawan
+	conflicts = chawan
+	options = !debug
+	source = chawan::git+https://git.sr.ht/~bptato/chawan
+	b2sums = SKIP
+
+pkgname = chawan-git

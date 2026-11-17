@@ -1,0 +1,17 @@
+pkgbase = alacritty-use-theme-git
+	pkgdesc = ::Rolling release:: A Small utility to switch the selected theme used by alacritty terminal.
+	pkgver = r18.ffd401b
+	pkgrel = 1
+	url = https://github.com/alacritty-use-theme/alacritty-use-theme
+	arch = x86_64
+	groups = alacritty-use-theme
+	license = GPL-1.0-or-later
+	makedepends = git
+	depends = alacritty>=0.13.0
+	depends = go-yq
+	provides = alacritty-use-theme
+	conflicts = alacritty-use-theme
+	source = alacritty-use-theme-git::git+https://github.com/alacritty-use-theme/alacritty-use-theme.git
+	sha256sums = SKIP
+
+pkgname = alacritty-use-theme-git

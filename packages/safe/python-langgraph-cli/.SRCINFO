@@ -1,0 +1,27 @@
+pkgbase = python-langgraph-cli
+	pkgdesc = CLI for interacting with LangGraph API.
+	pkgver = 0.4.43
+	pkgrel = 1
+	url = https://github.com/langchain-ai/langgraph/tree/main/libs/cli
+	arch = any
+	license = MIT
+	checkdepends = python-pytest
+	checkdepends = python-pytest-asyncio
+	checkdepends = python-pytest-mock
+	checkdepends = python-msgspec
+	checkdepends = python-requests
+	makedepends = python-hatchling
+	makedepends = python-build
+	makedepends = python-installer
+	depends = python
+	depends = python-click
+	depends = python-httpx
+	depends = python-langgraph-sdk
+	depends = python-pathspec
+	depends = python-dotenv
+	optdepends = python-langgraph-api: inmem
+	optdepends = python-langgraph-runtime-inmem: inmem
+	source = langgraph-cli-0.4.43.tar.gz::https://github.com/langchain-ai/langgraph/archive/refs/tags/cli==0.4.43.tar.gz
+	sha256sums = 9eeee2cd1e6efd278c2111f08077f41bde13587c62dcc4b575188c6d15307890
+
+pkgname = python-langgraph-cli

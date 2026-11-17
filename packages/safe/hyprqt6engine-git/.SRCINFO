@@ -1,0 +1,20 @@
+pkgbase = hyprqt6engine-git
+	pkgdesc = QT6 Theme Provider for Hyprland
+	pkgver = 0.1.0.r8.g0021cc2
+	pkgrel = 1
+	url = https://github.com/hyprwm/hyprqt6engine
+	arch = x86_64
+	arch = aarch64
+	license = BSD-3-Clause
+	makedepends = cmake
+	makedepends = git
+	makedepends = ninja
+	depends = hyprlang-git
+	depends = hyprutils-git
+	depends = qt6-base
+	provides = hyprqt6engine=0.1.0
+	conflicts = hyprqt6engine
+	source = hyprqt6engine::git+https://github.com/hyprwm/hyprqt6engine.git
+	sha256sums = SKIP
+
+pkgname = hyprqt6engine-git

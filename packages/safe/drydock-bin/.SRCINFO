@@ -1,0 +1,24 @@
+pkgbase = drydock-bin
+	pkgdesc = A live TUI dashboard for a fleet of git repos
+	pkgver = 1.4.0
+	pkgrel = 1
+	url = https://github.com/yetidevworks/drydock
+	arch = x86_64
+	arch = aarch64
+	license = MIT
+	depends = glibc
+	depends = libgcc
+	depends = git
+	provides = drydock
+	conflicts = drydock
+	options = !strip
+	source = README-1.4.0.md::https://raw.githubusercontent.com/yetidevworks/drydock/v1.4.0/README.md
+	source = LICENSE-1.4.0::https://raw.githubusercontent.com/yetidevworks/drydock/v1.4.0/LICENSE
+	sha256sums = e21da394f0b3babffa87e9af976a2876c6b6239bc4705eb4397e26b8889e9c96
+	sha256sums = c13c90e64ceabc5dfe6450da43bb2479cd026feed99338bff3391677c65e1c6a
+	source_x86_64 = drydock-x86_64-1.4.0.tgz::https://github.com/yetidevworks/drydock/releases/download/v1.4.0/drydock-linux-x86_64.tar.gz
+	sha256sums_x86_64 = e3799fce539950e6b773f8b5d85bbed5663b02e12784e3a82cc20d865ce1cdaa
+	source_aarch64 = drydock-aarch64-1.4.0.tgz::https://github.com/yetidevworks/drydock/releases/download/v1.4.0/drydock-linux-aarch64.tar.gz
+	sha256sums_aarch64 = e4136b05a92bbbd44d6e93adf1aff1f597b36227773cfe3a4697064850c3a487
+
+pkgname = drydock-bin

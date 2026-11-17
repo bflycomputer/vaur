@@ -1,0 +1,21 @@
+pkgbase = ai-jail
+	pkgdesc = Sandbox wrapper for AI coding agents
+	pkgver = 3.4.1
+	pkgrel = 1
+	url = https://github.com/akitaonrails/ai-jail
+	arch = x86_64
+	arch = aarch64
+	license = GPL-3.0-only
+	makedepends = cargo
+	depends = bubblewrap
+	depends = glibc
+	depends = gcc-libs
+	optdepends = mise: language version management inside the sandbox
+	optdepends = docker: Docker socket passthrough for sandboxed agents
+	conflicts = ai-jail-bin
+	options = !debug
+	options = !lto
+	source = ai-jail-3.4.1.tar.gz::https://github.com/akitaonrails/ai-jail/archive/refs/tags/v3.4.1.tar.gz
+	sha256sums = 871cf1c38d54c9ec7b9311201e5bedeed2d8aa98d61c852a87f5c3c60db8945a
+
+pkgname = ai-jail

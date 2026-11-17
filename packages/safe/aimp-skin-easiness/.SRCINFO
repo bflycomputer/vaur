@@ -1,0 +1,17 @@
+pkgbase = aimp-skin-easiness
+	pkgdesc = AIMP skin: Easiness 2013-12-11 (by VladShip)
+	pkgver = 20261014
+	pkgrel = 1
+	url = https://github.com/badcast/aimpskins
+	arch = any
+	license = custom
+	groups = AIMP_Skins
+	makedepends = libarchive
+	depends = aimp
+	noextract = aimp-skin-easiness-464.archive
+	options = !strip
+	options = !debug
+	source = aimp-skin-easiness-464.archive::https://aimp.ru/?do=catalog.download&id=464
+	sha256sums = SKIP
+
+pkgname = aimp-skin-easiness

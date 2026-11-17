@@ -1,0 +1,22 @@
+pkgbase = python-alpaca-py
+	pkgdesc = The Official Python SDK for Alpaca APIs
+	pkgver = 0.44.0
+	pkgrel = 1
+	url = https://github.com/alpacahq/alpaca-py
+	arch = any
+	license = Apache-2.0
+	makedepends = python-build
+	makedepends = python-installer
+	makedepends = python-wheel
+	makedepends = python-poetry
+	makedepends = python-poetry-dynamic-versioning
+	makedepends = cython
+	depends = python-msgpack
+	depends = python-pandas
+	depends = python-pydantic
+	depends = python-requests
+	depends = python-websockets
+	source = https://github.com/alpacahq/alpaca-py/archive/refs/tags/v0.44.0.tar.gz
+	sha256sums = d21976aed40087dd1b3d89416ea85c01776ee16168d930069e8e0b1be5c5e4a8
+
+pkgname = python-alpaca-py

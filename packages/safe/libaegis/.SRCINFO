@@ -1,0 +1,18 @@
+pkgbase = libaegis
+	pkgdesc = Portable C implementations of the AEGIS family of high-performance authenticated encryption algorithms.
+	pkgver = 0.10.1
+	pkgrel = 1
+	url = https://github.com/aegis-aead/libaegis.git
+	arch = i686
+	arch = x86_64
+	arch = aarch64
+	license = MIT
+	makedepends = cmake
+	makedepends = git
+	provides = libaegis
+	conflicts = libaegis
+	options = !lto
+	source = git+https://github.com/aegis-aead/libaegis.git#commit=45fcfd7af184e54064200a5dd1b78094a780773c?signed/
+	sha256sums = a3c1f12c82ab1c72c9111139a6f7e95201a4260b253408e2e33d0ec1c13fa481
+
+pkgname = libaegis

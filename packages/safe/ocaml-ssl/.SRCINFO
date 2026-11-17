@@ -1,0 +1,21 @@
+pkgbase = ocaml-ssl
+	pkgdesc = OCaml SSL Library
+	pkgver = 0.8.0
+	pkgrel = 1
+	url = https://github.com/savonet/ocaml-ssl
+	arch = x86_64
+	license = custom
+	makedepends = bubblewrap
+	makedepends = dune
+	makedepends = ocaml-findlib
+	depends = ocaml
+	depends = openssl
+	options = !libtool
+	options = !strip
+	options = zipman
+	options = !makeflags
+	options = staticlibs
+	source = https://github.com/savonet/ocaml-ssl/archive/refs/tags/v0.8.0.tar.gz
+	sha256sums = b9c45ae1fea3c6d6a247eb6231e6a96b24c0db2d28167aaab93873426b139f3e
+
+pkgname = ocaml-ssl

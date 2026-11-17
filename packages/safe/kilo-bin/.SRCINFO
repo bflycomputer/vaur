@@ -1,0 +1,20 @@
+pkgbase = kilo-bin
+	pkgdesc = The AI coding agent built for the terminal.
+	pkgver = 7.8.27
+	pkgrel = 1
+	url = https://github.com/Kilo-Org/kilocode
+	arch = aarch64
+	arch = x86_64
+	license = MIT
+	license = LGPL-2.0-or-later
+	depends = ripgrep
+	provides = kilo
+	conflicts = kilo
+	options = !debug
+	options = !strip
+	source_aarch64 = kilo-bin_7.8.27_aarch64.tar.gz::https://github.com/Kilo-Org/kilocode/releases/download/v7.8.27/kilo-linux-arm64.tar.gz
+	sha256sums_aarch64 = 65491b899f62b07beafb3ce89b88b987a03197c88563afbf976d38fb78df5ff6
+	source_x86_64 = kilo-bin_7.8.27_x86_64.tar.gz::https://github.com/Kilo-Org/kilocode/releases/download/v7.8.27/kilo-linux-x64.tar.gz
+	sha256sums_x86_64 = 4c08aa46dd87453a329f48b0f00d34d0fa7b8f0ac910fe8937814d4e8582de08
+
+pkgname = kilo-bin

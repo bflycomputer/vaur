@@ -1,0 +1,29 @@
+pkgbase = btcd
+	pkgdesc = btcd an alternative full node Bitcoin implementation written in Go and btcwallet a secure Bitcoin wallet daemon written in Go
+	pkgver = 0.27.0
+	pkgrel = 1
+	url = https://github.com/btcsuite
+	arch = i686
+	arch = x86_64
+	groups = btcsuite
+	license = ISC
+	makedepends = git
+	makedepends = go
+	provides = btcd
+	provides = btcwallet
+	conflicts = btcd
+	options = !emptydirs
+	source = git+https://github.com/btcsuite/btcd#tag=v0.27.0
+	source = git+https://github.com/btcsuite/btcwallet#tag=v0.18.0
+	sha256sums = c94b07bd4d25cff09f8334288f1f069e0201b31e3803a88552859f83b094ddad
+	sha256sums = 04ef29c47ce0d249effab1089c06b248c231ac925e384b5c95739088cf0033be
+
+pkgname = btcd
+	pkgdesc = An alternative full node Bitcoin implementation written in Go
+	provides = btcd
+	conflicts = btcd
+
+pkgname = btcwallet
+	pkgdesc = Secure Bitcoin wallet daemon written in Go
+	provides = btcwallet
+	conflicts = btcwallet

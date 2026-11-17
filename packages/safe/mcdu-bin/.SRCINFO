@@ -1,0 +1,19 @@
+pkgbase = mcdu-bin
+	pkgdesc = Modern disk usage analyzer with TUI and developer cleanup tools
+	pkgver = 0.6.0
+	pkgrel = 1
+	url = https://github.com/mikalv/mcdu
+	arch = x86_64
+	license = MIT
+	depends = glibc
+	depends = libgcc
+	provides = mcdu
+	conflicts = mcdu
+	source = README-0.6.0.md::https://raw.githubusercontent.com/mikalv/mcdu/v0.6.0/README.md
+	source = LICENSE-0.6.0::https://raw.githubusercontent.com/mikalv/mcdu/v0.6.0/LICENSE
+	sha256sums = 93afb7ad95f95406c9b8ff27eb50b73eda819ff59b51a0f6c2ac25469e714f4f
+	sha256sums = bd1361bc699c139a98fab81ba56f92692c7b407c2bbe041c30557f36fd8ecf5a
+	source_x86_64 = mcdu-x86_64-0.6.0.tgz::https://github.com/mikalv/mcdu/releases/download/v0.6.0/mcdu-linux-x86_64-gnu.tar.gz
+	sha256sums_x86_64 = e0d785390d0a210cb9ca07456ffb084714c73ad6c1d823447bfa4d1d18887008
+
+pkgname = mcdu-bin

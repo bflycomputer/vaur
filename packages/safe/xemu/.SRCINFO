@@ -1,0 +1,57 @@
+pkgbase = xemu
+	pkgdesc = Original Xbox emulator (fork of XQEMU)
+	pkgver = 0.8.139
+	pkgrel = 1
+	url = https://xemu.app/
+	install = xemu.install
+	arch = x86_64
+	license = GPL-2.0-only AND LGPL-2.1-only AND LicenseRef-QEMUDistributionLicense
+	makedepends = cmake
+	makedepends = curl
+	makedepends = git
+	makedepends = glib2
+	makedepends = glu
+	makedepends = libatomic
+	makedepends = libepoxy
+	makedepends = libgcc
+	makedepends = libpcap
+	makedepends = libsamplerate
+	makedepends = libslirp
+	makedepends = libstdc++
+	makedepends = libusb
+	makedepends = meson
+	makedepends = nlohmann-json
+	makedepends = python-distlib
+	makedepends = python-yaml
+	makedepends = tomlplusplus>=3.1
+	makedepends = vulkan-headers
+	makedepends = vulkan-icd-loader
+	makedepends = xxhash>=0.8
+	makedepends = zlib
+	depends = glibc
+	depends = glslang
+	depends = hicolor-icon-theme
+	depends = sdl3>=3.4
+	optdepends = fancy-mouse-boot-rom: first-stage xbox bootrom
+	optdepends = zenity: file open dialog fallback
+	source = xemu::git+https://github.com/xemu-project/xemu.git#tag=v0.8.139
+	b2sums = b2f8fd1b06f82826628c877c857716b2d63b09a3cf13662f7d628edbe0753fb6913f1e0e15d57aa49961c498cfc4b0532f0bbab7738e763e9da84b4eaf3432f7
+
+pkgname = xemu
+	depends = glibc
+	depends = glslang
+	depends = hicolor-icon-theme
+	depends = sdl3>=3.4
+	depends = libatomic.so
+	depends = libcurl.so
+	depends = libepoxy.so
+	depends = libgcc_s.so
+	depends = libglib-2.0.so
+	depends = libpcap.so
+	depends = libsamplerate.so
+	depends = libslirp.so
+	depends = libstdc++.so
+	depends = libtomlplusplus.so
+	depends = libusb-1.0.so
+	depends = libxxhash.so
+	depends = libz.so

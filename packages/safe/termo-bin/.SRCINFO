@@ -1,0 +1,23 @@
+pkgbase = termo-bin
+	pkgdesc = A terminal built from the ground up to run coding agents and your own local agents
+	pkgver = 0.31.0
+	pkgrel = 1
+	url = https://www.termo.im/
+	arch = x86_64
+	license = MIT
+	depends = glibc
+	depends = libgcc
+	depends = libsoup3
+	depends = gtk3
+	depends = gdk-pixbuf2
+	depends = webkit2gtk-4.1
+	depends = dbus
+	depends = cairo
+	depends = hicolor-icon-theme
+	provides = termo
+	conflicts = termo
+	options = !strip
+	source_x86_64 = termo-x86_64-0.31.0.deb::https://github.com/nicoriff/termo-releases/releases/download/v0.31.0/Termo_0.31.0_amd64.deb
+	sha256sums_x86_64 = cb0fd67ec1a4292d59be6dfecad990173ce33be8759dace7637d24186889aece
+
+pkgname = termo-bin

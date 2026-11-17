@@ -1,0 +1,16 @@
+pkgbase = stackandconquer
+	pkgdesc = A challenging tower conquest board game.
+	pkgver = 0.12.0
+	pkgrel = 1
+	url = https://codeberg.org/ElTh0r0/stackandconquer/
+	arch = x86_64
+	license = GPL-3.0-or-later
+	makedepends = cmake
+	makedepends = qt6-tools
+	depends = qt6-declarative
+	depends = qt6-svg
+	depends = hicolor-icon-theme
+	source = stackandconquer-0.12.0.tar.gz::https://codeberg.org/ElTh0r0/stackandconquer/archive/v0.12.0.tar.gz
+	sha256sums = b2eee1d710c754d10d8bbcaaa4e136fc364cda40070aeedc1e0fc6c198055237
+
+pkgname = stackandconquer

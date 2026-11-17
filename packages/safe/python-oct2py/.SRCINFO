@@ -1,0 +1,24 @@
+pkgbase = python-oct2py
+	pkgdesc = Python to GNU Octave bridge --> run m-files from python
+	pkgver = 6.1.1
+	pkgrel = 1
+	url = http://github.com/blink1073/oct2py
+	arch = any
+	license = MIT
+	checkdepends = python-pytest-timeout
+	checkdepends = octave-signal
+	checkdepends = python-pandas
+	checkdepends = python-flaky
+	checkdepends = python-matplotlib
+	checkdepends = gnuplot
+	makedepends = python-build
+	makedepends = python-installer
+	makedepends = python-poetry-core
+	depends = python-scipy
+	depends = jupyter-octave_kernel
+	depends = python-pydantic-settings
+	optdepends = python-pandas: for Pandas DataFrames and Series support
+	source = oct2py-6.1.1.tar.gz::http://github.com/blink1073/oct2py/archive/v6.1.1.tar.gz
+	b2sums = 4ec98bfc5b1f3f6ecdc2cf8eeef30d70f199e141b78656e05ab571f77aeace1c5ba03e7f6da0383606174c7dcc0efeee9ad635245fd5166e42d493654f9c6b1b
+
+pkgname = python-oct2py

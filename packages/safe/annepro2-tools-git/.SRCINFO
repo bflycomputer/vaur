@@ -1,0 +1,17 @@
+pkgbase = annepro2-tools-git
+	pkgdesc = Alternative firmware update tool for the Anne Pro 2 keyboard
+	pkgver = r57.a13b82c
+	pkgrel = 2
+	url = https://github.com/OpenAnnePro/AnnePro2-Tools
+	arch = x86_64
+	license = GPL-2.0-or-later
+	makedepends = cargo
+	makedepends = git
+	depends = libusb
+	provides = annepro2-tools
+	conflicts = annepro2-tools
+	options = !lto
+	source = annepro2-tools::git+https://github.com/OpenAnnePro/AnnePro2-Tools.git
+	md5sums = SKIP
+
+pkgname = annepro2-tools-git

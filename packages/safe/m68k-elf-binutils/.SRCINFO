@@ -1,0 +1,20 @@
+pkgbase = m68k-elf-binutils
+	pkgdesc = A set of programs to assemble and manipulate binary and object files (m68k-elf)
+	pkgver = 2.46.1
+	pkgrel = 1
+	url = http://www.gnu.org/software/binutils/
+	arch = i686
+	arch = x86_64
+	license = GPL
+	depends = glibc>=2.23
+	depends = zlib
+	options = staticlibs
+	options = !distcc
+	options = !ccache
+	source = https://ftp.gnu.org/gnu/binutils/binutils-2.46.1.tar.xz
+	source = https://ftp.gnu.org/gnu/binutils/binutils-2.46.1.tar.xz.sig
+	validpgpkeys = 5EF3A41171BB77E6110ED2D01F3D03348DB1A3E2
+	sha256sums = SKIP
+	sha256sums = SKIP
+
+pkgname = m68k-elf-binutils

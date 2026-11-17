@@ -1,0 +1,18 @@
+pkgbase = honggfuzz-git
+	pkgdesc = Security oriented, feedback-driven, evolutionary, easy-to-use fuzzer
+	pkgver = 2.6.r104.gcf8b66a4
+	pkgrel = 1
+	url = https://honggfuzz.dev
+	arch = x86_64
+	license = Apache-2.0
+	makedepends = git
+	depends = binutils
+	depends = libunwind
+	provides = honggfuzz
+	conflicts = honggfuzz
+	source = honggfuzz-git::git+https://github.com/google/honggfuzz.git
+	source = missing-true-macro.patch
+	sha256sums = SKIP
+	sha256sums = f9ff919cad42f553c4391b26e1e91ace00f3e5cd879ea63a5c0376a0a363358a
+
+pkgname = honggfuzz-git

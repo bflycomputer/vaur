@@ -1,0 +1,24 @@
+pkgbase = emptyclip
+	pkgdesc = A top-down shooter action RPG
+	pkgver = 2.0.4
+	pkgrel = 1
+	url = https://empty-clip.gitlab.io
+	arch = i686
+	arch = x86_64
+	license = GPL3
+	makedepends = cmake
+	depends = gcc-libs
+	depends = sdl3
+	depends = openal
+	depends = libvorbis
+	depends = libogg
+	depends = libwebp
+	depends = freetype2
+	depends = sqlite
+	depends = zlib
+	source = https://gitlab.com/jazztickets/uploads/-/raw/main/emptyclip-2.0.4-8007fb22-src.tar.gz
+	source = fix.patch
+	sha256sums = f7cc69a963a5ca4fd0ee276cff8ac61d5b91bc543dc5de7d09e699fc6d7f6f3f
+	sha256sums = 0d9e8eaec2f9a584a90f79e4e72d88bfd313b15fe0a0b8e9a8cf8e82297794d5
+
+pkgname = emptyclip

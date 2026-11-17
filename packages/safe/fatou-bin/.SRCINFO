@@ -1,0 +1,18 @@
+pkgbase = fatou-bin
+	pkgdesc = A language server, formatter, and linter for Julia
+	pkgver = 0.26.1
+	pkgrel = 1
+	url = https://github.com/jolars/fatou
+	arch = x86_64
+	arch = aarch64
+	license = MIT
+	depends = gcc-libs
+	provides = fatou
+	conflicts = fatou
+	options = !strip
+	source_x86_64 = fatou-0.26.1-x86_64-unknown-linux-gnu.tar.gz::https://github.com/jolars/fatou/releases/download/v0.26.1/fatou-x86_64-unknown-linux-gnu.tar.gz
+	sha256sums_x86_64 = a53c468022dfd8124badfdb8bb6ca6dab8037d0178cb45115cd4505e3ad0706e
+	source_aarch64 = fatou-0.26.1-aarch64-unknown-linux-gnu.tar.gz::https://github.com/jolars/fatou/releases/download/v0.26.1/fatou-aarch64-unknown-linux-gnu.tar.gz
+	sha256sums_aarch64 = 62daba78ba7e17dec6cc325132eb271eeb509d6ccacfcad31ec8bd5433e4c4af
+
+pkgname = fatou-bin

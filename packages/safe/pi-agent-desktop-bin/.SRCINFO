@@ -1,0 +1,20 @@
+pkgbase = pi-agent-desktop-bin
+	pkgdesc = Desktop UI for browsing sessions and working with the pi coding agent (prebuilt binary)
+	pkgver = 0.8.6
+	pkgrel = 1
+	url = https://github.com/abcwyc/pi-agent-desktop
+	arch = x86_64
+	license = MIT
+	depends = gtk3
+	depends = webkit2gtk-4.1
+	depends = nodejs>=22.19.0
+	depends = npm
+	provides = pi-agent-desktop
+	conflicts = pi-agent-desktop
+	options = !strip
+	source = Pi_Agent_0.8.6_amd64.deb::https://github.com/abcwyc/pi-agent-desktop/releases/download/v0.8.6/Pi.Agent_0.8.6_amd64.deb
+	source = LICENSE
+	sha256sums = 469a2f813e8e71c819d9775c91f1125982a9d0f7011408baef0b14398927e350
+	sha256sums = 19cee3b1b8fd9b42f9515366bc1a7dfaaf22fcb006234ebb85ff2f6f8c52eb2b
+
+pkgname = pi-agent-desktop-bin

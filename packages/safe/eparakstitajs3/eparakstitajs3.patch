@@ -1,0 +1,34 @@
+diff --color --unified --recursive --text usr/share/applications/eparakstitajs3.desktop.orig usr/share/applications/eparakstitajs3.desktop
+--- usr/share/applications/eparakstitajs3.desktop.orig	2026-08-11 21:48:49.512450328 +0300
++++ usr/share/applications/eparakstitajs3.desktop	2026-08-11 21:50:33.002450328 +0300
+@@ -4,7 +4,7 @@
+ Icon=/usr/share/eparakstitajs3/eparakstitajs3.xpm
+ Type=Application
+ Categories=Application;Viewer;
+-Exec=/usr/bin/eparakstitajs3 %F
++Exec=env "PATH=$PATH:/usr/bin:/usr/lib/eparakstitajs3/bin" /usr/bin/eparakstitajs3 %F
+ MimeType=application/pdf;application/lv.eme.edoc;application/vnd.etsi.asic-e+zip;
+ StartupWMClass=lv.euso.signanywhere.SignAnywhere
+ 
+diff --color --unified --recursive --text usr/share/nautilus-python/extensions/eparakstitajs3-ctx-menu-nautilus41.py.orig usr/share/nautilus-python/extensions/eparakstitajs3-ctx-menu-nautilus41.py
+--- usr/share/nautilus-python/extensions/eparakstitajs3-ctx-menu-nautilus41.py.orig	2026-08-11 21:52:37.948450328 +0300
++++ usr/share/nautilus-python/extensions/eparakstitajs3-ctx-menu-nautilus41.py	2026-08-11 21:56:47.851450328 +0300
+@@ -31,13 +31,16 @@
+ 
+    def open_eparakstitajs(self, menu, command, files):
+       #print "menu_activate_cb", command
+-      bash_string=["eparakstitajs3", command]
++      bash_string = ["/usr/bin/eparakstitajs3", command]
+       for file in files:
+          path = self.get_file_path(file)
+          if path is None:
+             return
+          bash_string.append(path)
+-      subprocess.Popen(bash_string)
++      modified_env = os.environ.copy()
++      modified_env['PATH'] = '/usr/lib/eparakstitajs3/bin:' + \
++         modified_env['PATH']
++      subprocess.Popen(bash_string, env=modified_env)
+     
+    def dir_count(self, files):
+       dirCount = 0

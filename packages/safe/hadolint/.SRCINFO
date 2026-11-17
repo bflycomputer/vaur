@@ -1,0 +1,17 @@
+pkgbase = hadolint
+	pkgdesc = Dockerfile linter, validate inline bash, written in Haskell
+	pkgver = 2.15.1
+	pkgrel = 1
+	url = https://github.com/hadolint/hadolint/
+	arch = x86_64
+	license = GPL-3.0-only
+	makedepends = stack
+	depends = gmp
+	conflicts = hadolint-bin
+	conflicts = hadolint-git
+	source = https://hackage.haskell.org/packages/archive/hadolint/2.15.1/hadolint-2.15.1.tar.gz
+	source = stack.yaml
+	sha256sums = 53a210184be82bd273fb298c0887a84e7d6c1d08fcdfc376373235c0c786bb27
+	sha256sums = fa3f37928916ca63f95065a3fc2cc9743e9c04e43944c7ed77fb429a1a758297
+
+pkgname = hadolint

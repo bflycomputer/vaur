@@ -1,0 +1,24 @@
+pkgbase = nbping-bin
+	pkgdesc = 🏎 Nping mean NB Ping, A Ping Tool in Rust with Real-Time Data and Visualizations
+	pkgver = 0.7.1
+	pkgrel = 1
+	url = https://github.com/hanshuaikang/nbping
+	arch = x86_64
+	arch = aarch64
+	license = MIT
+	depends = glibc
+	provides = nbping
+	conflicts = nbping
+	conflicts = nbping
+	options = !strip
+	options = !lto
+	source = LICENSE-0.7.1::https://raw.githubusercontent.com/hanshuaikang/nbping/v0.7.1/LICENSE
+	source = README-0.7.1.md::https://raw.githubusercontent.com/hanshuaikang/nbping/v0.7.1/README.md
+	sha256sums = 1c199714e88b5705a123cbfd82ea01ebb9278a97187e4cc038e8885489f14a79
+	sha256sums = c96ea617ff1e5e9951044830ec4b2ea8ab61735b3c4303464ba14b3a3d47668f
+	source_x86_64 = https://github.com/hanshuaikang/nbping/releases/download/v0.7.1/nbping-x86_64-unknown-linux-gnu.tar.gz
+	sha256sums_x86_64 = 3254fa2d3f89c5c92feafb9d4ad4b1ef698fff1e82e052edee8d04e4e3e4531c
+	source_aarch64 = https://github.com/hanshuaikang/nbping/releases/download/v0.7.1/nbping-aarch64-unknown-linux-gnu.tar.gz
+	sha256sums_aarch64 = 921fcd71354304640e89ce843a2017c9589ec7c6513fcdb0def394a40cffd9a2
+
+pkgname = nbping-bin

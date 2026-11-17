@@ -1,0 +1,13 @@
+pkgbase = nix-user-chroot
+	pkgdesc = Run and install nix as user without root permissions.
+	pkgver = 2.1.1
+	pkgrel = 2
+	url = https://github.com/nix-community/nix-user-chroot
+	arch = x86_64
+	license = MIT
+	checkdepends = busybox
+	makedepends = cargo
+	source = nix-user-chroot-2.1.1.tar.gz::https://github.com/nix-community/nix-user-chroot/archive/refs/tags/2.1.1.tar.gz
+	sha512sums = c50aec043dfd2ebdbc0b859893a721645793a381fd5b79fb29d0c501991b661c2726431ddf82566fbc2da90b380f23c49f35e9d2d981d409895d814692fb2aa2
+
+pkgname = nix-user-chroot

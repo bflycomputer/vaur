@@ -1,0 +1,17 @@
+pkgbase = mercury
+	pkgdesc = The mercury language compiler.
+	pkgver = 22.01.9
+	pkgrel = 1
+	url = http://www.mercurylang.org/
+	arch = i686
+	arch = x86_64
+	license = GPL
+	makedepends = flex
+	makedepends = bison
+	depends = gcc
+	depends = make
+	options = staticlibs
+	source = http://dl.mercurylang.org/release/mercury-srcdist-22.01.9.tar.xz
+	b2sums = 9b7c5eff278e9d9e9cbebe0e3ae47ebba610865a9a65d3489b511f9cf3603cf01ed88ce6a8fa2ca2b66fda37316a6d1549097e22ab74a023832f6c68e6c1afee
+
+pkgname = mercury

@@ -1,0 +1,24 @@
+pkgbase = python-conda-package-streaming
+	pkgdesc = An efficient library to read from new and old format .conda and .tar.bz2 conda packages
+	pkgver = 0.13.0
+	pkgrel = 1
+	url = https://github.com/conda/conda-package-streaming
+	arch = x86_64
+	license = BSD-3-Clause
+	checkdepends = python-pytest
+	checkdepends = python-pytest-cov
+	checkdepends = python-pytest-mock
+	checkdepends = python-boto3
+	checkdepends = python-bottle
+	makedepends = python-build
+	makedepends = python-installer
+	makedepends = python-flit-core
+	makedepends = python-setuptools
+	makedepends = python-wheel
+	depends = python
+	depends = python-requests
+	depends = python-zstandard
+	source = conda-package-streaming-0.13.0.tar.gz::https://github.com/conda/conda-package-streaming/archive/refs/tags/v0.13.0.tar.gz
+	sha512sums = 44269e5489de77efe72f925dac4622450ee3a5837274b1dbb462657d3c002078441524f8fd51f44cb73ae2e6e4af205ce3b76e392f97ccb97eb091ba93ad836e
+
+pkgname = python-conda-package-streaming

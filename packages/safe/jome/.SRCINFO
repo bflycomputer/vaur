@@ -1,0 +1,16 @@
+pkgbase = jome
+	pkgdesc = Keyboard centric emoji picker desktop application
+	pkgver = 1.5.0
+	pkgrel = 1
+	url = https://github.com/eepp/jome
+	arch = i686
+	arch = x86_64
+	license = MIT
+	makedepends = qt5-base
+	makedepends = cmake>=3.30.0
+	makedepends = boost>=1.70.0
+	depends = qt5-base
+	source = https://github.com/eepp/jome/releases/download/v1.5.0/jome-1.5.0.tar.gz
+	sha1sums = 216170d6fc1519309dc4d7c7e8451e8aa9d6d100
+
+pkgname = jome

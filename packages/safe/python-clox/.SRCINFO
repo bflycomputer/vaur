@@ -1,0 +1,24 @@
+pkgbase = python-clox
+	pkgdesc = A Geeky Clock for Terminal Enthusiasts
+	pkgver = 1.7
+	pkgrel = 1
+	url = https://github.com/sepandhaghighi/clox
+	arch = any
+	license = MIT
+	makedepends = python-setuptools
+	makedepends = python-wheel
+	makedepends = python-build
+	makedepends = python-installer
+	makedepends = python-pydocstyle
+	makedepends = bandit
+	makedepends = vulture
+	depends = python
+	depends = python-pytz
+	depends = python-art
+	depends = python-pytz
+	depends = python-jdatetime
+	depends = python-jalali-core
+	source = https://files.pythonhosted.org/packages/source/c/clox/clox-1.7.tar.gz
+	sha256sums = a967d30bdb03f30769919141c71cbad13fdeb1d829da80752b52983de980653d
+
+pkgname = python-clox

@@ -1,0 +1,19 @@
+pkgbase = topgrade-bin
+	pkgdesc = Upgrade all the things
+	pkgver = 17.16.0
+	pkgrel = 1
+	url = https://github.com/topgrade-rs/topgrade
+	arch = x86_64
+	arch = aarch64
+	arch = armv7h
+	license = GPL3
+	provides = topgrade
+	conflicts = topgrade
+	source_x86_64 = topgrade_x86_64-17.16.0.tar.gz::https://github.com/topgrade-rs/topgrade/releases/download/v17.16.0/topgrade-v17.16.0-x86_64-unknown-linux-musl.tar.gz
+	b2sums_x86_64 = fcbfef7e20bd939b723ef856d019a9f12b39db84d2cbd1aedb33fbd5dbaac46ff7fdba21fc48e4d4ea21ef0ce1709f17cf0b993491253d737ceec7b357177083
+	source_aarch64 = topgrade_aarch64-17.16.0.tar.gz::https://github.com/topgrade-rs/topgrade/releases/download/v17.16.0/topgrade-v17.16.0-aarch64-unknown-linux-musl.tar.gz
+	b2sums_aarch64 = 1b4b9587e4a071efa25a8455d68432facdb406e93b8ff89b79d13311a93f9287fbe4682321af91498a5c4e9c8c6e4539b6fb90b999421fc0a66331c914c22a26
+	source_armv7h = topgrade_armv7h-17.16.0.tar.gz::https://github.com/topgrade-rs/topgrade/releases/download/v17.16.0/topgrade-v17.16.0-armv7-unknown-linux-gnueabihf.tar.gz
+	b2sums_armv7h = 058c7b3d0a71b4974b4a7416ea47f5d2fc1b95e3250a2747efca62b0f614400d23e2feca2a7031aa08d97e2681234f3bdc23b33931d876293aab23dfbad499a5
+
+pkgname = topgrade-bin

@@ -1,0 +1,22 @@
+pkgbase = kwybars-git
+	pkgdesc = Desktop audio visualizer for Wayland that renders real-time audio bars on screen (latest git)
+	pkgver = 0.3.0.r0.g0000000
+	pkgrel = 1
+	url = https://github.com/naurissteins/Kwybars
+	arch = x86_64
+	license = GPL-3.0-or-later
+	makedepends = cargo
+	makedepends = clang
+	makedepends = git
+	depends = gcc-libs
+	depends = glibc
+	depends = pipewire
+	provides = kwybars
+	conflicts = kwybars
+	conflicts = kwybars-bin
+	options = !debug
+	options = !lto
+	source = git+https://github.com/naurissteins/Kwybars.git
+	sha256sums = SKIP
+
+pkgname = kwybars-git

@@ -1,0 +1,14 @@
+pkgbase = libmpq
+	pkgdesc = A C library for reading and creating Blizzard MPQ archives
+	pkgver = 0.8.1
+	pkgrel = 1
+	url = https://libmpq.org/
+	arch = x86_64
+	license = LGPL-2.1-or-later
+	depends = bzip2
+	depends = xz
+	depends = zlib
+	source = https://github.com/mbroemme/libmpq/releases/download/v0.8.1/libmpq-0.8.1.tar.gz
+	sha256sums = 19d6a9a6cee300c308b2fcbca98641f222a5bf9bc5dd4294b095e7b1962bbded
+
+pkgname = libmpq

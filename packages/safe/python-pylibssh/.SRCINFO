@@ -1,0 +1,20 @@
+pkgbase = python-pylibssh
+	pkgdesc = Python bindings specific to Ansible use case for libssh
+	pkgver = 1.4.0
+	pkgrel = 1
+	url = https://github.com/ansible/pylibssh
+	arch = x86_64
+	license = LGPL-2.1
+	makedepends = cython
+	makedepends = python-build
+	makedepends = python-expandvars
+	makedepends = python-installer
+	makedepends = python-setuptools
+	makedepends = python-setuptools-scm
+	makedepends = python-toml
+	makedepends = python-wheel
+	depends = libssh
+	source = pylibssh-1.4.0.tar.gz::https://github.com/ansible/pylibssh/archive/v1.4.0.tar.gz
+	sha512sums = 21b2a14d4b4f7d6aeb29c73a1cefda54d90f435376a65ca84b43d56c11a238d2049704868847abde75d29798e97891c830e8e476214f2dc4355573ef890d2949
+
+pkgname = python-pylibssh

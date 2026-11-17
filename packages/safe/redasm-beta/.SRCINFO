@@ -1,0 +1,35 @@
+pkgbase = redasm-beta
+	pkgdesc = The Open Source Disassembler (beta version)
+	pkgver = 4.0.0.beta3
+	pkgrel = 1
+	url = https://redasm.dev
+	arch = x86_64
+	license = GPL-3.0-or-later
+	makedepends = git
+	makedepends = cmake
+	depends = qt6-base
+	depends = sqlite
+	optdepends = miniz
+	optdepends = zydis
+	optdepends = capstone>=6.0.0
+	provides = redasm
+	conflicts = redasm
+	conflicts = redasm-git
+	source = workspace.tar.gz::https://github.com/redasm-dev/workspace/archive/refs/tags/v4.0.0-beta3.tar.gz
+	source = core.tar.gz::https://github.com/redasm-dev/core/archive/refs/tags/v4.0.0-beta3.tar.gz
+	source = redasm.tar.gz::https://github.com/redasm-dev/redasm/archive/refs/tags/v4.0.0-beta3.tar.gz
+	source = loaders.tar.gz::https://github.com/redasm-dev/loaders/archive/refs/tags/v4.0.0-beta3.tar.gz
+	source = processors.tar.gz::https://github.com/redasm-dev/processors/archive/refs/tags/v4.0.0-beta3.tar.gz
+	source = analyzers.tar.gz::https://github.com/redasm-dev/analyzers/archive/refs/tags/v4.0.0-beta3.tar.gz
+	source = commands.tar.gz::https://github.com/redasm-dev/commands/archive/refs/tags/v4.0.0-beta3.tar.gz
+	source = kb.tar.gz::https://github.com/redasm-dev/kb/archive/refs/tags/v4.0.0-beta3.tar.gz
+	sha256sums = e73162a6887485282e5c29cb855de49452c8d2ad1c1ed7d11e1565866344991a
+	sha256sums = fba793c18136ba659061f5413f3a18e466d30eebbeba53781fc3f4c863bb3cd3
+	sha256sums = e9d8a64cd536b2ebb4ace6c591a3566b2eb54845203dec29f3ecf81ae6c32ff2
+	sha256sums = a5c4ecb8712cf46b88d18ff6806e88c94661e4c74ff971a0a166849064269329
+	sha256sums = caaa7b0247760e4c9cbc45a5ff48c70f2aa3e075e14f0a71194ae64afb10b4ca
+	sha256sums = 2971d8da3fe6c65cc1cbac00dcfdb3a43cd710946a23d45f8fc0b8a0c833e269
+	sha256sums = 5f6a37d8e03c97267df3491b56db9d56a58a0bf7e649c8300a69d3c4f0e7a3c8
+	sha256sums = e82f878f4caba462f2ecc82d206f5c8c7d5723e5d6781b266adb04ecde0df914
+
+pkgname = redasm-beta

@@ -1,0 +1,19 @@
+pkgbase = lib32-libmikmod
+	pkgdesc = Module player library supporting many formats, including MOD, S3M, IT and XM (32-bit)
+	pkgver = 3.3.13
+	pkgrel = 1
+	url = https://mikmod.sourceforge.net
+	arch = x86_64
+	license = LGPL-2.0-or-later
+	makedepends = cmake
+	makedepends = git
+	makedepends = lib32-alsa-lib
+	makedepends = lib32-libpulse
+	makedepends = ninja
+	depends = lib32-glibc
+	depends = libmikmod
+	provides = libmikmod.so
+	source = git+https://git.code.sf.net/p/mikmod/mikmod#tag=libmikmod-3.3.13
+	b2sums = 4a5001249655eae7b6a93c4d3a79de93ae58b702bc3fa7ebc5fa16d8006b749f4eeb365fdcf0ea8fa0d47affa1932f99a31e9bfdaab516b0e1d5ee873cc3c5c6
+
+pkgname = lib32-libmikmod

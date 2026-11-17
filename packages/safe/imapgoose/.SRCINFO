@@ -1,0 +1,14 @@
+pkgbase = imapgoose
+	pkgdesc = Keep local Maildir directories synchronised with an IMAP server
+	pkgver = 0.5.5
+	pkgrel = 1
+	url = https://git.sr.ht/~whynothugo/ImapGoose
+	arch = x86_64
+	license = ISC
+	checkdepends = dovecot
+	makedepends = go
+	makedepends = golangci-lint
+	source = https://git.sr.ht/~whynothugo/ImapGoose/archive/v0.5.5.tar.gz
+	sha256sums = 9f87ecdde549a64b10eedfa8e37fb939edf69d67b14acc889a70f5432568557e
+
+pkgname = imapgoose

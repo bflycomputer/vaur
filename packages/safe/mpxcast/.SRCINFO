@@ -1,0 +1,24 @@
+pkgbase = mpxcast
+	pkgdesc = FM radio streaming server for RTL-SDR USB receivers
+	pkgver = 1.1.0
+	pkgrel = 1
+	url = https://github.com/krzemin/mpxcast
+	arch = x86_64
+	arch = aarch64
+	arch = armv7h
+	license = GPL-2.0-or-later
+	makedepends = cmake
+	depends = libmicrohttpd
+	depends = liquid-dsp
+	depends = rtl-sdr
+	backup = etc/conf.d/mpxcast
+	source = mpxcast-1.1.0.tar.gz::https://github.com/krzemin/mpxcast/archive/refs/tags/v1.1.0.tar.gz
+	source = mpxcast.service
+	source = mpxcast.conf
+	source = mpxcast.sysusers
+	sha256sums = 73471c99ae0aa5fdaa4e84040dde60d38efcd9cdd2e5bc925de0bd2c77b70445
+	sha256sums = SKIP
+	sha256sums = SKIP
+	sha256sums = SKIP
+
+pkgname = mpxcast

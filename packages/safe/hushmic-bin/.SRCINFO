@@ -1,0 +1,21 @@
+pkgbase = hushmic-bin
+	pkgdesc = Real-time microphone noise suppression as a virtual mic (DPDFNet via PipeWire) — prebuilt binary
+	pkgver = 0.11.0
+	pkgrel = 1
+	url = https://github.com/Fovty/hushmic
+	arch = x86_64
+	license = MIT OR Apache-2.0
+	depends = pipewire
+	depends = pipewire-pulse
+	depends = wireplumber
+	depends = glibc
+	depends = gcc-libs
+	depends = hicolor-icon-theme
+	provides = hushmic=0.11.0
+	conflicts = hushmic
+	options = !strip
+	options = !debug
+	source = https://github.com/Fovty/hushmic/releases/download/v0.11.0/hushmic-0.11.0-x86_64.tar.gz
+	sha256sums = 9a8c91551c32584536d277b23ba91d8f03b55f41c93957e03248716a989fda53
+
+pkgname = hushmic-bin

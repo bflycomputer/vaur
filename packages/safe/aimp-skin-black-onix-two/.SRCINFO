@@ -1,0 +1,17 @@
+pkgbase = aimp-skin-black-onix-two
+	pkgdesc = AIMP skin: Black Onix Two 2016-10-01 (by Braindefender)
+	pkgver = 20261014
+	pkgrel = 1
+	url = https://github.com/badcast/aimpskins
+	arch = any
+	license = custom
+	groups = AIMP_Skins
+	makedepends = libarchive
+	depends = aimp
+	noextract = aimp-skin-black-onix-two-706.archive
+	options = !strip
+	options = !debug
+	source = aimp-skin-black-onix-two-706.archive::https://aimp.ru/?do=catalog.download&id=706
+	sha256sums = SKIP
+
+pkgname = aimp-skin-black-onix-two

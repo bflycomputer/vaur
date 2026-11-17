@@ -1,0 +1,27 @@
+pkgbase = genoffice-bin
+	pkgdesc = Free, open-source AI office suite: docs, sheets, slides, PDF and markdown editors
+	pkgver = 0.12.600
+	pkgrel = 1
+	url = https://github.com/genspark-ai/genoffice
+	arch = x86_64
+	license = Apache-2.0
+	depends = alsa-lib
+	depends = at-spi2-core
+	depends = gtk3
+	depends = libcups
+	depends = libnotify
+	depends = libsecret
+	depends = libxss
+	depends = libxtst
+	depends = nodejs
+	depends = nss
+	depends = util-linux-libs
+	depends = xdg-utils
+	optdepends = libappindicator: tray icon support
+	provides = genoffice
+	conflicts = genoffice
+	options = !debug
+	source = https://github.com/genspark-ai/genoffice/releases/download/v0.12.600/genoffice_0.12.600_amd64.deb
+	sha256sums = 124be568c97a8fcf611735b63c04dec4c0e1b280a61db33e1a2fccd988a9b0fe
+
+pkgname = genoffice-bin

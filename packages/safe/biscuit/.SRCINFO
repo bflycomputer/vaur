@@ -1,0 +1,17 @@
+pkgbase = biscuit
+	pkgdesc = A browser where you can organize your apps
+	pkgver = 2.2.1
+	pkgrel = 1
+	url = https://eatbiscuit.com/
+	arch = x86_64
+	license = Apache
+	depends = gtk3
+	depends = libxss
+	depends = libindicator-gtk2
+	depends = nss
+	depends = dbus-glib
+	depends = libdbusmenu-gtk2
+	source = https://github.com/agata/dl.biscuit/releases/download/2.2.1/Biscuit-2.2.1.AppImage
+	sha256sums = 2b2fbe2cd3084eee9a8e0602b26b065f6873f6070fca14108d8916942cebea12
+
+pkgname = biscuit

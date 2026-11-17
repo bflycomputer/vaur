@@ -1,0 +1,27 @@
+pkgbase = librw-git
+	pkgdesc = A re-implementation of the RenderWare Graphics engine
+	pkgver = r572.1499b96
+	pkgrel = 1
+	url = https://github.com/aap/librw
+	arch = aarch64
+	arch = armv7h
+	arch = i486
+	arch = i686
+	arch = pentium4
+	arch = x86_64
+	license = MIT
+	makedepends = cmake
+	makedepends = git
+	makedepends = libstdc++
+	depends = glfw>=3.3.7
+	depends = glibc
+	provides = librw=572.1499b96
+	conflicts = librw
+	conflicts = rankwidth
+	source = librw::git+https://github.com/aap/librw.git
+	b2sums = SKIP
+
+pkgname = librw-git
+	depends = glfw>=3.3.7
+	depends = glibc
+	depends = libstdc++.so

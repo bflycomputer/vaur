@@ -1,0 +1,20 @@
+pkgbase = fast-jump-bin
+	pkgdesc = A blazing-fast directory jumper written in Rust
+	pkgver = 0.1.1
+	pkgrel = 1
+	url = https://github.com/Kandarp05/fast-jump
+	arch = x86_64
+	license = MIT
+	depends = glibc
+	depends = libgcc
+	provides = fj
+	conflicts = fj
+	options = !strip
+	source = README-0.1.1.md::https://raw.githubusercontent.com/Kandarp05/fast-jump/v0.1.1/README.md
+	source = LICENSE
+	sha256sums = 1eb9abee35fe49c4bf52f8e3e11f279c533c24ff1b5e145f7688fea256d88d4a
+	sha256sums = 002c2696d92b5c8cf956c11072baa58eaf9f6ade995c031ea635c6a1ee342ad1
+	source_x86_64 = fj-x86_64-0.1.1.tgz::https://github.com/Kandarp05/fast-jump/releases/download/v0.1.1/fj-x86_64-unknown-linux-gnu.tar.gz
+	sha256sums_x86_64 = 0768bb8430b6547c16514c54a9bb3f8bb467d8f0a87ad2f777c043444fe15580
+
+pkgname = fast-jump-bin

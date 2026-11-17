@@ -1,0 +1,17 @@
+pkgbase = aimp-skin-mi-sk
+	pkgdesc = AIMP skin: MI-SK 2013-12-04 (by Zigar)
+	pkgver = 20261014
+	pkgrel = 1
+	url = https://github.com/badcast/aimpskins
+	arch = any
+	license = custom
+	groups = AIMP_Skins
+	makedepends = libarchive
+	depends = aimp
+	noextract = aimp-skin-mi-sk-458.archive
+	options = !strip
+	options = !debug
+	source = aimp-skin-mi-sk-458.archive::https://aimp.ru/?do=catalog.download&id=458
+	sha256sums = SKIP
+
+pkgname = aimp-skin-mi-sk

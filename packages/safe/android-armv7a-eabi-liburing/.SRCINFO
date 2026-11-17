@@ -1,0 +1,21 @@
+pkgbase = android-armv7a-eabi-liburing
+	pkgdesc = Linux-native io_uring I/O access library (Android armv7a-eabi)
+	pkgver = 2.13
+	pkgrel = 1
+	url = https://git.kernel.dk/cgit/liburing
+	arch = any
+	groups = android-liburing
+	license = (GPL-2.0-only WITH Linux-syscall-note) OR MIT
+	license = LGPL-2.0-or-later
+	license = MIT
+	makedepends = android-configure
+	makedepends = patchelf
+	depends = android-ndk
+	options = !strip
+	options = !buildflags
+	options = staticlibs
+	options = !emptydirs
+	source = https://github.com/axboe/liburing/archive/refs/tags/liburing-2.13.tar.gz
+	md5sums = 21d7689dea164fd797c177ee61bdafe1
+
+pkgname = android-armv7a-eabi-liburing

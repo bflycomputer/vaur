@@ -1,0 +1,26 @@
+pkgbase = crt-bin
+	pkgdesc = GPU-accelerated terminal emulator with CSS theming and visual effects
+	pkgver = 0.1.9
+	pkgrel = 1
+	url = https://github.com/colliery-io/crt
+	arch = x86_64
+	arch = aarch64
+	license = MIT
+	license = Apache-2.0
+	depends = fontconfig
+	depends = freetype2
+	depends = libxkbcommon
+	depends = wayland
+	depends = libx11
+	depends = vulkan-icd-loader
+	depends = hicolor-icon-theme
+	optdepends = vulkan-driver: for Vulkan rendering backend
+	provides = crt
+	conflicts = crt
+	conflicts = crt-git
+	source_x86_64 = crt-0.1.9-linux-x86_64.tar.gz::https://github.com/colliery-io/crt/releases/download/v0.1.9/crt-0.1.9-linux-x86_64.tar.gz
+	sha256sums_x86_64 = 41d90d6ee970ddc50440899b9a070b0aa28737481768ae7f393d8928601fa280
+	source_aarch64 = crt-0.1.9-linux-aarch64.tar.gz::https://github.com/colliery-io/crt/releases/download/v0.1.9/crt-0.1.9-linux-aarch64.tar.gz
+	sha256sums_aarch64 = 1c2a519c7c5fff97fd7f024cd6553b908ae98ae12f7b455ead7891af54322552
+
+pkgname = crt-bin

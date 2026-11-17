@@ -1,0 +1,12 @@
+--- a/indra/cmake/00-Common.cmake
++++ b/indra/cmake/00-Common.cmake
+@@ -213,7 +213,8 @@
+       add_compile_options(-fsanitize=thread)
+       add_link_options(-fsanitize=thread)
+     endif()
+-  else()
++  elseif(NOT CMAKE_CXX_FLAGS MATCHES "_FORTIFY_SOURCE")
++    # Distributions like Arch already set _FORTIFY_SOURCE in CXXFLAGS; defining it again fails with -Werror
+     add_compile_definitions($<$<CONFIG:Release>:_FORTIFY_SOURCE=2>)
+   endif()
+ 

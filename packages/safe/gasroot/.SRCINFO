@@ -1,0 +1,15 @@
+pkgbase = gasroot
+	pkgdesc = A graphical, simple alternative to sudo and doas
+	pkgver = 1.0.2
+	pkgrel = 1
+	url = https://codeberg.org/maandree/gasroot
+	arch = x86_64
+	license = custom:ISC
+	makedepends = libenv
+	makedepends = gtk2
+	depends = libenv
+	depends = gtk2
+	source = gasroot-1.0.2.tar.gz::https://codeberg.org/maandree/gasroot/archive/1.0.2.tar.gz
+	sha256sums = f7ff56d4ac63636f73f48a687376f566b9c09b04bf1bf3c81223810f1001d13c
+
+pkgname = gasroot

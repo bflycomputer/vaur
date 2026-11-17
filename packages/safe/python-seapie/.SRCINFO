@@ -1,0 +1,22 @@
+pkgbase = python-seapie
+	pkgdesc = A breakpoint should just mean >>>
+	pkgver = 4.0.1
+	pkgrel = 1
+	url = https://github.com/hirsimaki-markus/seapie
+	arch = any
+	license = Unlicense
+	makedepends = python-setuptools
+	makedepends = python-wheel
+	makedepends = python-build
+	makedepends = python-installer
+	depends = python
+	noextract = seapie-4.0.1-py3-none-any.whl
+	options = !strip
+	source = https://files.pythonhosted.org/packages/87/10/7743d4ed05486cc1eb969855c0813a8363a7dce284545717a25826df7921/seapie-4.0.1-py3-none-any.whl
+	source = README-4.0.1.md::https://raw.githubusercontent.com/hirsimaki-markus/seapie/master/readme.md
+	source = LICENSE-4.0.1::https://raw.githubusercontent.com/hirsimaki-markus/seapie/master/unlicense.txt
+	sha256sums = b90372becb2893b6be4b6a50bec06551d09d36f3f5f479c4e213507e34494f20
+	sha256sums = 8a5be2e6bae87458180c428f53cde221ca32656d5b908c155ca78239a582c405
+	sha256sums = 82058ba64ea12a831178ec239f9bf9b4a5868ed05c28ec32c023a8eb9bf9b907
+
+pkgname = python-seapie

@@ -1,0 +1,22 @@
+pkgbase = mementodb
+	pkgdesc = A complex, easy-to-use and customizable solution for database management
+	pkgver = 3.11.1
+	pkgrel = 1
+	url = https://mementodatabase.com
+	arch = x86_64
+	license = LicenseRef-MementoDBInc
+	depends = alsa-lib
+	depends = glibc
+	depends = java-runtime
+	depends = libx11
+	depends = libxext
+	depends = libxi
+	depends = libxrender
+	depends = libxtst
+	depends = zlib
+	options = !docs
+	options = !strip
+	source = https://download.mementodb.com/mementodb-3.11.1-linux.deb
+	sha256sums = d02a4b91a1cc6d0d40be74c092860c43bb39be022b966f801cf528410d61eb7c
+
+pkgname = mementodb

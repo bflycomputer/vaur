@@ -1,0 +1,17 @@
+pkgbase = cudatext-qt6-bin
+	pkgdesc = Cross-platform text editor, written in Lazarus. Qt6 edition.
+	pkgver = 1.239.1.0
+	pkgrel = 0
+	url = https://cudatext.github.io
+	arch = x86_64
+	license = MPL2
+	makedepends = gendesk
+	depends = qt6pas
+	depends = python
+	provides = cudatext
+	conflicts = cudatext
+	options = !strip
+	source = https://sourceforge.net/projects/cudatext/files/release/1.239.1.0/cudatext-linux-qt6-amd64-1.239.1.0.tar.xz
+	sha256sums = f543ad8665095aa0cb65fe0e4ed874b3188f5ae0091c05dfc65c8efc28981ada
+
+pkgname = cudatext-qt6-bin

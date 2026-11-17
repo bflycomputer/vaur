@@ -1,0 +1,23 @@
+pkgbase = ghex-git
+	pkgdesc = a hex editor for the GNOME desktop
+	pkgver = 50.0.r30.g177101c0
+	pkgrel = 1
+	url = https://gitlab.gnome.org/GNOME/ghex
+	arch = x86_64
+	arch = aarch64
+	license = GPL-2.0-or-later
+	makedepends = itstool
+	makedepends = git
+	makedepends = gobject-introspection
+	makedepends = meson
+	makedepends = ninja
+	makedepends = pkgconf
+	depends = gtk4
+	depends = libadwaita
+	provides = ghex
+	conflicts = ghex
+	options = !lto
+	source = git+https://gitlab.gnome.org/GNOME/ghex.git
+	sha256sums = SKIP
+
+pkgname = ghex-git

@@ -1,0 +1,14 @@
+pkgbase = concord-git
+	pkgdesc = A Discord API wrapper library made in C (dev branch)
+	pkgver = v3.0.0.r30.g2498dd2e
+	pkgrel = 1
+	url = https://github.com/Cogmasters/concord
+	arch = any
+	license = MIT
+	makedepends = git
+	depends = curl
+	options = !lto
+	source = concord-git::git+https://github.com/Cogmasters/concord.git#branch=dev
+	md5sums = SKIP
+
+pkgname = concord-git

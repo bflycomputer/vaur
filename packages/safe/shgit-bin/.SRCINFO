@@ -1,0 +1,14 @@
+pkgbase = shgit-bin
+	pkgdesc = A shell-based git client
+	pkgver = 1.0.0
+	pkgrel = 1
+	url = https://github.com/0byte-coding/shgit
+	arch = x86_64
+	license = MIT
+	depends = git
+	provides = shgit
+	conflicts = shgit
+	source = shgit-bin-1.0.0.tar.gz::https://github.com/0byte-coding/shgit/releases/download/v1.0.0/shgit-x86_64-linux-gnu.tar.gz
+	sha256sums = 50225eee117aa52c28899cbb676e765aadfb689ab7dcb4db8c8d77c4aa63ced5
+
+pkgname = shgit-bin

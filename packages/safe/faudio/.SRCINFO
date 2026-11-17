@@ -1,0 +1,14 @@
+pkgbase = faudio
+	pkgdesc = XAudio2 reimplementation
+	pkgver = 26.11
+	pkgrel = 1
+	url = https://github.com/FNA-XNA/FAudio
+	arch = aarch64
+	arch = x86_64
+	license = Zlib
+	makedepends = cmake
+	depends = sdl3
+	source = https://github.com/FNA-XNA/FAudio/archive/26.11/faudio-26.11.tar.gz
+	sha512sums = 1a4120b14ad245f1340a06278012964b78255e3eaf10773c5f11f875b97204291d1c00c911aee90a9792992ccf8ab28b3b5bbd9a1d70b5630124e66beb898452
+
+pkgname = faudio

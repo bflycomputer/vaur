@@ -1,0 +1,15 @@
+pkgbase = tmuxai-bin
+	pkgdesc = AI-Powered, Non-Intrusive Terminal Assistant for tmux (binary release)
+	pkgver = 2.5.0
+	pkgrel = 1
+	url = https://github.com/alvinunreal/tmuxai
+	arch = x86_64
+	license = Apache-2.0
+	depends = tmux
+	provides = tmuxai
+	conflicts = tmuxai
+	conflicts = tmuxai-git
+	source = https://github.com/alvinunreal/tmuxai/releases/download/v2.5.0/tmuxai_Linux_amd64.tar.gz
+	sha256sums = 55f2cbd08c0fb5c3cffeb7b41bd0674b10963aeddc7594c3d0e44cff2477ddc6
+
+pkgname = tmuxai-bin

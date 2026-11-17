@@ -1,0 +1,19 @@
+pkgbase = jquake
+	pkgdesc = Free software that helps you monitor real-time shaking events in Japan
+	pkgver = 1.8.5
+	pkgrel = 8
+	url = https://jquake.net/en/
+	install = jquake.install
+	arch = any
+	license = Apache
+	depends = java-runtime
+	optdepends = pipewire-alsa: sound output on PipeWire systems
+	optdepends = pulseaudio-alsa: sound output on PulseAudio systems
+	source = https://fleneindre.github.io/downloads/JQuake_1.8.5_linux.zip
+	source = jquake.desktop
+	source = jquake.sh
+	md5sums = 2c42a9dd8d5cb3597e5dcd5986ccf370
+	md5sums = SKIP
+	md5sums = SKIP
+
+pkgname = jquake

@@ -1,0 +1,15 @@
+pkgbase = pla-util
+	pkgdesc = A power line adapter utility for Linux
+	pkgver = 3.0.0
+	pkgrel = 2
+	url = https://github.com/serock/pla-util
+	arch = x86_64
+	license = GPL-3.0-or-later
+	depends = glibc
+	depends = libgcc
+	depends = libpcap
+	depends = gcc-ada
+	source = pla-util-3.0.0.tar.gz::https://github.com/serock/pla-util/archive/refs/tags/3.0.0.tar.gz
+	b2sums = 92fb26ce38eb2d5a7af484aabf80f1a1b1ae7d77af64c599743fa863e7c7749e7f4146fddb566026e58643313570c698326adb7a34eb9622c98c0bfa0feb434e
+
+pkgname = pla-util

@@ -1,0 +1,24 @@
+pkgbase = escrcpy-bin
+	pkgdesc = Display and control your Android device graphically with scrcpy.使用图形化的 Scrcpy 显示和控制您的 Android 设备
+	pkgver = 3.3.1
+	pkgrel = 1
+	url = https://escrcpy.viarotel.eu.org/
+	arch = aarch64
+	arch = x86_64
+	license = Apache-2.0
+	makedepends = asar
+	depends = electron42
+	depends = gnirehtet
+	depends = scrcpy
+	depends = android-tools
+	depends = nodejs
+	provides = escrcpy=3.3.1
+	conflicts = escrcpy
+	source = escrcpy.sh
+	sha256sums = cebedc3391cbab6d43f37fbf3a87ddaad16597cb5ea487a4d55b1f478d810082
+	source_aarch64 = escrcpy-3.3.1-aarch64.deb::https://github.com/viarotel-org/escrcpy/releases/download/v3.3.1/Escrcpy-3.3.1-linux-arm64.deb
+	sha256sums_aarch64 = 860ff15dde861ff17e696f10b7d10b8cac3c77bf1e59a88c2641a97a7f06b5be
+	source_x86_64 = escrcpy-3.3.1-x86_64.deb::https://github.com/viarotel-org/escrcpy/releases/download/v3.3.1/Escrcpy-3.3.1-linux-amd64.deb
+	sha256sums_x86_64 = 218ea7d8961d2823c6dc36ac7445af7bed72e129333e4241c38dd2027d904a0a
+
+pkgname = escrcpy-bin

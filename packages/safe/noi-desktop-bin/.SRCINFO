@@ -1,0 +1,14 @@
+pkgbase = noi-desktop-bin
+	pkgdesc = Power Your World with AI - Explore, Extend, Empower.(Prebuilt version)
+	pkgver = 1.1.0
+	pkgrel = 1
+	url = https://noi.nofwl.com/
+	arch = x86_64
+	license = LicenseRef-custom
+	depends = electron39
+	provides = noi-desktop=1.1.0
+	conflicts = noi-desktop
+	source = noi-desktop-1.1.0.rpm::https://github.com/lencx/Noi/releases/download/v1.1.0/noi-1.1.0-1.x86_64.rpm
+	sha256sums = b564638b3af8858d787bd511da902a27221946276d693bf4401fceec910b48da
+
+pkgname = noi-desktop-bin

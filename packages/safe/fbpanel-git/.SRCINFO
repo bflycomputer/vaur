@@ -1,0 +1,19 @@
+pkgbase = fbpanel-git
+	pkgdesc = NetWM compliant desktop panel (git)
+	pkgver = 102.bc8bcfe
+	pkgrel = 2
+	url = https://github.com/akozlins/fbpanel
+	arch = i686
+	arch = x86_64
+	license = GPL
+	makedepends = cmake
+	makedepends = gdk-pixbuf-xlib
+	depends = gtk2
+	provides = fbpanel
+	provides = fbpanel-svn
+	conflicts = fbpanel
+	conflicts = fbpanel-svn
+	source = git+https://github.com/akozlins/fbpanel.git
+	sha512sums = SKIP
+
+pkgname = fbpanel-git

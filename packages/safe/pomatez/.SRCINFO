@@ -1,0 +1,22 @@
+pkgbase = pomatez
+	pkgdesc = Stay Focused. Take a Break.
+	pkgver = 1.11.0
+	pkgrel = 1
+	url = https://zidoro.github.io/pomatez/
+	arch = x86_64
+	license = MIT
+	makedepends = tar
+	depends = gtk3
+	depends = libnotify
+	depends = nss
+	depends = libxss
+	depends = libxtst
+	depends = xdg-utils
+	depends = at-spi2-core
+	depends = util-linux-libs
+	depends = libappindicator-gtk3
+	depends = libsecret
+	source = https://github.com/zidoro/pomatez/releases/download/v1.11.0/Pomatez-v1.11.0-linux-amd64.deb
+	sha512sums = 0bb664d02ac5afcf714d2549d8faa5d8d9c016daa1e0c441164870d8ffa96038f0125fd18e9f46e902135bec7af0d3fef696c31659ec195ae51bf6661500c72e
+
+pkgname = pomatez

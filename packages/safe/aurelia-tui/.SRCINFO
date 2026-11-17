@@ -1,0 +1,17 @@
+pkgbase = aurelia-tui
+	pkgdesc = Terminal UI for the Aurelia Steam CLI - browse, install, update, and launch Steam games
+	pkgver = 0.1.4
+	pkgrel = 1
+	url = https://github.com/Drackrath/Aurelia-TUI
+	arch = x86_64
+	arch = aarch64
+	license = GPL-3.0-only
+	makedepends = cargo
+	depends = gcc-libs
+	depends = glibc
+	depends = openssl
+	depends = aurelia>=0.1.40
+	source = aurelia-tui-0.1.4.tar.gz::https://github.com/Drackrath/Aurelia-TUI/archive/refs/tags/v0.1.4.tar.gz
+	sha256sums = b48555d45192b7e23f10b4917d5494beba0d884684f0e062943edd65272a82f0
+
+pkgname = aurelia-tui

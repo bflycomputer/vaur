@@ -1,0 +1,19 @@
+pkgbase = python-fints
+	pkgdesc = Minimal pure-python FinTS (formerly known as HBCI) implementation
+	pkgver = 5.0.0
+	pkgrel = 1
+	url = https://github.com/raphaelm/python-fints
+	arch = any
+	license = LGPL
+	checkdepends = python-pytest
+	checkdepends = python-pytest-mock
+	makedepends = python-setuptools
+	depends = python
+	depends = python-mt-940
+	depends = python-bleach
+	depends = python-sepaxml
+	depends = python-requests
+	source = python-fints-5.0.0.tar.gz::https://github.com/raphaelm/python-fints/archive/v5.0.0.tar.gz
+	sha512sums = a8a9a025158e8afee67d7f973fdb66712e056328279e1f375a0739c49c3d482e011d1915da45f390cdd09fa372d47253f8f746c000d1072a18dea9f6876e184b
+
+pkgname = python-fints

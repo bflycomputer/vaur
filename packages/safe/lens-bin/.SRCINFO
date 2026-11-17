@@ -1,0 +1,21 @@
+pkgbase = lens-bin
+	pkgdesc = The Kubernetes IDE
+	pkgver = 2026.9.181013
+	pkgrel = 1
+	url = https://lenshq.io
+	arch = x86_64
+	license = LicenseRef-Custom
+	depends = gtk3
+	depends = libxss
+	depends = nss
+	provides = lens
+	conflicts = lens
+	options = !debug
+	options = !strip
+	options = !emptydirs
+	source = lens-2026.9.181013.x86_64.AppImage::https://api.k8slens.dev/binaries/Lens-2026.9.181013-latest.x86_64.AppImage
+	source = lens.desktop
+	b2sums = 5887f05feeeb2d8be7c45577682d56b951d9a702a7f94217459b8bf4e3bc516166fe3f65512a2a1d9e147d1f2ac5fc052293bed18ed07a0edb4c9aaf1bca4578
+	b2sums = 7c5afc77c4e921f198139efeb168a16c6208fe0df1267a224ce62bde160d22ec68467f57a560742307ff2bf4e6b5d0bcbf07062b82f1fabcd95e7368d9d02477
+
+pkgname = lens-bin

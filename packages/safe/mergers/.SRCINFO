@@ -1,0 +1,15 @@
+pkgbase = mergers
+	pkgdesc = A visual diff and merge tool written in Rust with GTK4
+	pkgver = 0.8.3
+	pkgrel = 1
+	url = https://github.com/joske/mergers
+	arch = x86_64
+	arch = aarch64
+	license = GPL-2.0-only
+	makedepends = rustup
+	depends = gtk4
+	depends = gtksourceview5
+	source = mergers-0.8.3.tar.gz::https://github.com/joske/mergers/archive/refs/tags/v0.8.3.tar.gz
+	sha256sums = c2b07e30146c869c66af25c521877457beb96878dcfda82a2f6ae77ca7f1787f
+
+pkgname = mergers

@@ -1,0 +1,25 @@
+pkgbase = rift-bin
+	pkgdesc = The RIFT Intel Fusion Tool, for Eve Online
+	pkgver = 6.1.4
+	pkgrel = 1
+	url = https://riftforeve.online/
+	arch = x86_64
+	license = custom
+	depends = alsa-lib
+	depends = freetype2
+	depends = gcc-libs
+	depends = glibc
+	depends = libx11
+	depends = libxext
+	depends = libxi
+	depends = libxrender
+	depends = libxtst
+	depends = zlib
+	optdepends = wayland: native Wayland rendering
+	optdepends = xorg-xwayland: X11 fallback on Wayland sessions
+	provides = rift
+	conflicts = rift
+	source = https://riftforeve.online/download/debian/rift_6.1.4_amd64.deb
+	sha256sums = a593d5a6118ea6f08b3d09ff1e8b77307d061f067373360b09cf86126711f449
+
+pkgname = rift-bin

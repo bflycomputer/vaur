@@ -1,0 +1,26 @@
+pkgbase = python-pyzotero-git
+	pkgdesc = A Python wrapper for the Zotero API
+	pkgver = 1.16.0.r0.g5d9307d
+	pkgrel = 1
+	url = https://github.com/urschrei/pyzotero
+	arch = any
+	license = BlueOak-1.0.0
+	makedepends = git
+	makedepends = python-build
+	makedepends = python-installer
+	makedepends = python-setuptools-scm
+	makedepends = python-toml
+	makedepends = python-uv-build
+	makedepends = python-wheel
+	depends = python
+	depends = python-bibtexparser
+	depends = python-click
+	depends = python-feedparser
+	depends = python-httpx2
+	depends = python-whenever-git
+	provides = python-pyzotero
+	conflicts = python-pyzotero
+	source = python-pyzotero::git+https://github.com/urschrei/pyzotero.git
+	sha512sums = SKIP
+
+pkgname = python-pyzotero-git

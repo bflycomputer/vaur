@@ -1,0 +1,25 @@
+pkgbase = python-exa-py
+	pkgdesc = Python SDK for Exa API.
+	pkgver = 2.28.0
+	pkgrel = 1
+	url = https://github.com/exa-labs/exa-py
+	arch = any
+	license = MIT
+	checkdepends = python-pytest
+	checkdepends = python-pytest-asyncio
+	checkdepends = python-pytest-mock
+	makedepends = python-poetry-core
+	makedepends = python-build
+	makedepends = python-installer
+	depends = python
+	depends = python-requests
+	depends = python-typing_extensions
+	depends = python-openai
+	depends = python-pydantic
+	depends = python-httpx
+	depends = python-httpcore
+	depends = python-dotenv
+	source = exa-py-2.28.0.tar.gz::https://github.com/exa-labs/exa-py/archive/refs/tags/v2.28.0.tar.gz
+	sha256sums = 1df2016ab4a697bf6257099e5de60b5501b06aebc83eda98c3b470240e656cf7
+
+pkgname = python-exa-py

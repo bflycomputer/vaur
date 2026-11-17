@@ -1,0 +1,28 @@
+pkgbase = letos
+	pkgdesc = Database manager for SQLite (formerly sqlitestudio)
+	pkgver = 4.0.4
+	pkgrel = 1
+	url = https://letos.org
+	arch = x86_64
+	license = GPL-3.0-or-later AND LicenseRef-custom
+	makedepends = qt6-wayland
+	makedepends = python
+	makedepends = tcl
+	depends = glibc
+	depends = qt6-base
+	depends = qt6-declarative
+	depends = qt6-tools
+	depends = hicolor-icon-theme
+	depends = sqlite
+	source = letos-4.0.4.tar.gz::https://github.com/pawelsalawa/letos/archive/4.0.4.tar.gz
+	b2sums = ee8a6bcb858be8a2ab03ee80b333eeefea611d0423f4e5a5b053fde8ad7c09d9ee854b4c395094d9ff26f6246eedb048c2af4932da63705a2ff4b5da31ede48e
+
+pkgname = letos
+	replaces = sqlitestudio
+
+pkgname = letos-plugins
+	pkgdesc = Official plugins for letos (formerly sqlitestudio)
+	depends = letos
+	depends = python
+	depends = tcl
+	replaces = sqlitestudio-plugins

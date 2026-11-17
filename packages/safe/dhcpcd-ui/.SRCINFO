@@ -1,0 +1,17 @@
+pkgbase = dhcpcd-ui
+	pkgdesc = dhcpcd Monitor in GTK+
+	pkgver = 0.8.0
+	pkgrel = 1
+	url = http://roy.marples.name/projects/dhcpcd-ui
+	arch = i686
+	arch = x86_64
+	license = BSD-2-Clause
+	makedepends = python-cairosvg
+	makedepends = python-xcffib
+	depends = gtk2
+	depends = libnotify
+	depends = hicolor-icon-theme
+	source = https://github.com/NetworkConfiguration/dhcpcd-ui/releases/download/v0.8.0/dhcpcd-ui-0.8.0.tar.xz
+	md5sums = c85a624c08a63b6a4ded16723a7ebdfa
+
+pkgname = dhcpcd-ui

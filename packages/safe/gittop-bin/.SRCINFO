@@ -1,0 +1,20 @@
+pkgbase = gittop-bin
+	pkgdesc = A lightweight GitHub notifications client. Why spin up a browser just to check your GitHub notifications?
+	pkgver = 0.5.3
+	pkgrel = 1
+	url = https://github.com/AmarBego/GitTop
+	install = gittop.install
+	arch = x86_64
+	arch = aarch64
+	license = AGPL-3.0-only
+	depends = gcc-libs
+	provides = gittop
+	conflicts = gittop
+	options = !strip
+	options = !debug
+	source_x86_64 = gittop-0.5.3-linux-gnu-x86_64.tar.gz::https://github.com/AmarBego/GitTop/releases/download/v0.5.3/gittop-0.5.3-linux-gnu-x86_64.tar.gz
+	sha256sums_x86_64 = ee4e9c89f9a48262f1e6b0f09ea74bb59d6288c831ecbdb944c4ea30aaa69cda
+	source_aarch64 = gittop-0.5.3-linux-gnu-aarch64.tar.gz::https://github.com/AmarBego/GitTop/releases/download/v0.5.3/gittop-0.5.3-linux-gnu-aarch64.tar.gz
+	sha256sums_aarch64 = c325126dd539b158f7b6f1f43752fb99b9d702b3e56e9b05d9c4dc56f5b4f1a2
+
+pkgname = gittop-bin

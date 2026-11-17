@@ -1,0 +1,29 @@
+pkgbase = rr-multilib
+	pkgdesc = Record and Replay framework: lightweight recording and deterministic debugging
+	pkgver = 5.10.0
+	pkgrel = 1
+	url = http://rr-project.org/
+	arch = i686
+	arch = x86_64
+	license = custom
+	makedepends = git
+	makedepends = cmake
+	makedepends = ninja
+	makedepends = patch
+	makedepends = pkg-config
+	depends = gdb
+	depends = capnproto
+	depends = gcc-libs
+	depends = glibc
+	depends = perf
+	depends = zlib
+	depends = lib32-gcc-libs
+	optdepends = python: for rr-collect-symbols.py
+	optdepends = bash: for signal-rr-recording.sh
+	provides = rr=5.10.0
+	conflicts = rr
+	options = !strip
+	source = rr-5.10.0.tar.gz::https://github.com/rr-debugger/rr/archive/5.10.0.tar.gz
+	sha256sums = af6677b51bcb034f60b47177a5ed9290605360e6a4a7d7e11365702c4f8cd296
+
+pkgname = rr-multilib

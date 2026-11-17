@@ -1,0 +1,22 @@
+pkgbase = grumpy-irc-git
+	pkgdesc = Modern, yet oldschool IRC client with distributed core, written in C++
+	pkgver = v1.0.0.alpha.r327.ge39e71f
+	pkgrel = 1
+	url = https://github.com/grumpy-irc/grumpy
+	arch = i686
+	arch = x86_64
+	license = LGPL3
+	makedepends = ninja
+	makedepends = cmake
+	makedepends = git
+	depends = qt6-base
+	depends = qt6-declarative
+	depends = qt6-multimedia
+	provides = grump-irc
+	provides = libircclient
+	conflicts = grumpy-irc
+	conflicts = libircclient
+	source = grumpy-irc::git+https://github.com/grumpy-irc/grumpy
+	sha256sums = SKIP
+
+pkgname = grumpy-irc-git

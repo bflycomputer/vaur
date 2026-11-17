@@ -1,0 +1,16 @@
+pkgbase = tcpulse-bin
+	pkgdesc = A TCP/UDP load generator that provides fine-grained, flow-level control in Go
+	pkgver = 0.9.0
+	pkgrel = 1
+	url = https://github.com/yuuki/tcpulse
+	arch = x86_64
+	arch = aarch64
+	license = Apache-2.0
+	provides = tcpulse
+	conflicts = tcpulse
+	source_x86_64 = tcpulse-x86_64-0.9.0.tgz::https://github.com/yuuki/tcpulse/releases/download/v0.9.0/tcpulse_0.9.0_linux_amd64.tar.gz
+	sha256sums_x86_64 = 459f42f53bf2015959b51f204e3ea5dc39ca8ff201876dbeacb26eaecc7ecf40
+	source_aarch64 = tcpulse-aarch64-0.9.0.tgz::https://github.com/yuuki/tcpulse/releases/download/v0.9.0/tcpulse_0.9.0_linux_arm64.tar.gz
+	sha256sums_aarch64 = 6b2f56cf9b1219ba16a956a8b54b251fdc8c4729becb2bedfab4e05a15e02a74
+
+pkgname = tcpulse-bin

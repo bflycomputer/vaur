@@ -1,0 +1,17 @@
+pkgbase = neoglogg
+	pkgdesc = Fast and smart log explorer, an improved and updated version of glogg.
+	pkgver = 1.3
+	pkgrel = 1
+	url = https://github.com/nekromoff/neoglogg
+	arch = x86_64
+	license = GPL-3.0-or-later
+	makedepends = git
+	makedepends = boost
+	depends = qt6-base
+	depends = qt6-5compat
+	depends = boost-libs
+	depends = hicolor-icon-theme
+	source = git+https://github.com/nekromoff/neoglogg.git#tag=v1.3
+	sha512sums = b2e0e9a0efa02e861a6ba569e541bb04f746ff5c91e2992b7fcb3e656682d42a91c694272ab59e5407bc8e54dffbacf85254fd7540286c44f8602b10b1c8b1f0
+
+pkgname = neoglogg

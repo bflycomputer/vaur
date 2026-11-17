@@ -1,0 +1,15 @@
+pkgbase = arch-native-client
+	pkgdesc = Client-side tools for arch-native: package list sync and repo upgrade helper
+	pkgver = 1.4.0
+	pkgrel = 1
+	url = https://github.com/adelmonte/arch-native
+	install = arch-native-client.install
+	arch = any
+	license = GPL-3.0-or-later
+	depends = rsync
+	depends = pacman
+	depends = python
+	source = arch-native-client-1.4.0.tar.gz::https://github.com/adelmonte/arch-native/archive/refs/tags/arch-native-client-v1.4.0.tar.gz
+	sha256sums = 4f513589331aa9bc474758a8559fc76867e9e6389d7fc4f7ccd9d03bad1068c0
+
+pkgname = arch-native-client

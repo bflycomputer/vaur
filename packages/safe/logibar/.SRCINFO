@@ -1,0 +1,19 @@
+pkgbase = logibar
+	pkgdesc = Waybar widgets and daemons for monitoring Logitech wireless peripheral battery levels
+	pkgver = 0.9.0
+	pkgrel = 1
+	url = https://github.com/mryll/logibar
+	install = logibar.install
+	arch = any
+	license = MIT
+	depends = bash
+	depends = waybar
+	depends = python
+	depends = python-hidapi
+	optdepends = ttf-jetbrains-mono-nerd: monospace font the tooltip pins by default (--tooltip-font)
+	provides = waybar-logitech-battery
+	conflicts = waybar-logitech-battery
+	source = logibar-0.9.0.tar.gz::https://github.com/mryll/logibar/archive/refs/tags/v0.9.0.tar.gz
+	sha256sums = f5e92979a0d5b94eb5324e409a7297a013208e1e0bcfac3d12eda8f89ec8400f
+
+pkgname = logibar

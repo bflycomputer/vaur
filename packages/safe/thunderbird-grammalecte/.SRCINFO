@@ -1,0 +1,14 @@
+pkgbase = thunderbird-grammalecte
+	pkgdesc = Thunderbird Grammalecte plugin (orthographe et grammaire en langue française)
+	pkgver = 2.3.0
+	pkgrel = 1
+	url = https://grammalecte.net/
+	arch = any
+	groups = office
+	license = GPL-3.0-only
+	depends = thunderbird>=78
+	noextract = -2.3.0.xpi
+	source = thunderbird-grammalecte-2.3.0.xpi::https://addons.thunderbird.net/thunderbird/downloads/file/1043463/grammalecte_fr_for_thunderbird-2.3.0-tb.xpi
+	sha256sums = 0caa8b843482f39576962b7b3586d3b274e0cc64f5eb0e1e299c571aed68f560
+
+pkgname = thunderbird-grammalecte

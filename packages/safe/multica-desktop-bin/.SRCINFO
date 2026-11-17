@@ -1,0 +1,18 @@
+pkgbase = multica-desktop-bin
+	pkgdesc = The open-source managed agents platform. Turn coding agents into real teammates — assign tasks, track progress, compound skills - Desktop GUI
+	pkgver = 0.10.0
+	pkgrel = 1
+	url = https://github.com/multica-ai/multica
+	arch = x86_64
+	arch = aarch64
+	license = MIT
+	depends = fuse2
+	provides = multica-desktop
+	conflicts = multica-desktop
+	noextract = multica-desktop-0.10.0-linux-x86_64.AppImage
+	options = !strip
+	options = !debug
+	source = multica-desktop-0.10.0-linux-x86_64.AppImage::https://github.com/multica-ai/multica/releases/download/v0.10.0/multica-desktop-0.10.0-linux-x86_64.AppImage
+	sha256sums = 69c8d4c9eaaa8e2d16fa32c762a05205f4381001b9e2a2de1675676efe3282b6
+
+pkgname = multica-desktop-bin

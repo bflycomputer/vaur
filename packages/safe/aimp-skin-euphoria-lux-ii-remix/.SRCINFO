@@ -1,0 +1,17 @@
+pkgbase = aimp-skin-euphoria-lux-ii-remix
+	pkgdesc = AIMP skin: Euphoria Lux II Remix v1.2 (by AngelAG)
+	pkgver = 20261014
+	pkgrel = 1
+	url = https://github.com/badcast/aimpskins
+	arch = any
+	license = custom
+	groups = AIMP_Skins
+	makedepends = libarchive
+	depends = aimp
+	noextract = aimp-skin-euphoria-lux-ii-remix-183.archive
+	options = !strip
+	options = !debug
+	source = aimp-skin-euphoria-lux-ii-remix-183.archive::https://aimp.ru/?do=catalog.download&id=183
+	sha256sums = SKIP
+
+pkgname = aimp-skin-euphoria-lux-ii-remix

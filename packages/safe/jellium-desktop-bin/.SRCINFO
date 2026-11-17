@@ -1,0 +1,25 @@
+pkgbase = jellium-desktop-bin
+	pkgdesc = An unofficial desktop client for Jellyfin
+	pkgver = 0.r1191.09de0a6
+	pkgrel = 1
+	epoch = 1
+	url = https://github.com/andrewrabert/jellium-desktop
+	arch = x86_64
+	license = GPL-2.0-only
+	depends = glibc
+	depends = gcc-libs
+	depends = libglvnd
+	depends = mesa
+	depends = vulkan-icd-loader
+	depends = libpulse
+	depends = hicolor-icon-theme
+	provides = jellyfin-desktop
+	provides = jellium-desktop
+	conflicts = jellyfin-desktop
+	conflicts = jellyfin-media-player
+	conflicts = jellium-desktop
+	options = !strip
+	source = jellium-desktop-bin-0.r1191.09de0a6-x86_64.zip::https://nightly.link/andrewrabert/jellium-desktop/workflows/build-linux-appimage/main/linux-appimage-x86_64.zip
+	sha256sums = SKIP
+
+pkgname = jellium-desktop-bin

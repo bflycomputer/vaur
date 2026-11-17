@@ -1,0 +1,20 @@
+pkgbase = osmium
+	pkgdesc = A globally distributed community messaging and voice/video platform
+	pkgver = 0.1.1
+	pkgrel = 1
+	url = https://osmium.chat/
+	arch = x86_64
+	license = custom
+	depends = alsa-lib
+	depends = gtk3
+	depends = libnotify
+	depends = libxss
+	depends = nspr
+	depends = nss
+	optdepends = libpulse: Pulseaudio support
+	optdepends = xdg-utils: Open files
+	options = !strip
+	source = https://updater.osmium.chat/Osmium-0.1.1-x64.tar.gz
+	sha512sums = fa863ea04308e0f3b3fbabff9a09b779b6cb3a095d3efd014387a2b257f73ada48e3dca3b00862a23eed19adc2932fab2212ab3d8fd54afd1efa782e3546ae88
+
+pkgname = osmium

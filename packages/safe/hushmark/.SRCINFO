@@ -1,0 +1,20 @@
+pkgbase = hushmark
+	pkgdesc = Calm, minimalist Markdown reader
+	pkgver = 0.3.2
+	pkgrel = 1
+	url = https://github.com/SoleSoul/hushmark
+	arch = x86_64
+	license = GPL-3.0-or-later
+	checkdepends = desktop-file-utils
+	makedepends = rust
+	makedepends = npm
+	makedepends = pkgconf
+	depends = webkit2gtk-4.1
+	depends = gtk3
+	depends = libsoup3
+	depends = xdg-utils
+	depends = hicolor-icon-theme
+	source = hushmark-0.3.2.tar.gz::https://github.com/SoleSoul/hushmark/archive/refs/tags/v0.3.2.tar.gz
+	sha256sums = f8491f87a514d62b1e05095ed01c94ae7b5e4f5fa859ecd09a0ac34d112b680e
+
+pkgname = hushmark

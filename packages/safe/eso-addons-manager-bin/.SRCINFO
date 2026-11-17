@@ -1,0 +1,21 @@
+pkgbase = eso-addons-manager-bin
+	pkgdesc = Cross platform addon manager for the Elder Scrolls Online
+	pkgver = 0.4.23
+	pkgrel = 1
+	url = https://github.com/arviceblot/eso-addons
+	arch = x86_64
+	license = MIT
+	depends = glibc
+	depends = fuse2
+	depends = hicolor-icon-theme
+	depends = zlib
+	provides = eso-addons-manager
+	conflicts = eso-addons-manager
+	noextract = eso-addon-manager-v0.4.23-x86_64.AppImage
+	options = !strip
+	source = eso-addon-manager-v0.4.23-x86_64.AppImage::https://github.com/arviceblot/eso-addons/releases/download/v0.4.23/eso-addon-manager-v0.4.23-x86_64.AppImage
+	source = LICENSE-0.4.23::https://raw.githubusercontent.com/arviceblot/eso-addons/refs/tags/v0.4.23/LICENSE
+	sha256sums = daf3a9b1fced9fd923e51f788aa5abd1c3ba2021a2d05ee5be2f73b73c3a4a2d
+	sha256sums = 8e53babd1d2c750bcee57c8489cbb58602541f7bc1f4077cec919234246f6ea9
+
+pkgname = eso-addons-manager-bin

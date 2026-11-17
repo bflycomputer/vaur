@@ -1,0 +1,16 @@
+pkgbase = xrock
+	pkgdesc = The low level tools for rockchip SOC with maskrom and loader mode support.
+	pkgver = 1.1.2
+	pkgrel = 7
+	url = https://github.com/xboot/xrock
+	arch = x86_64
+	license = MIT
+	makedepends = git
+	makedepends = gcc
+	depends = glibc
+	depends = libusb
+	conflicts = xrock
+	source = xrock::git+https://github.com/xboot/xrock.git#tag=v1.1.2
+	sha256sums = 31d49fe7dfbb8748a52c93869e63d02247b4f3a8a02a56a4a690c835bba22bda
+
+pkgname = xrock

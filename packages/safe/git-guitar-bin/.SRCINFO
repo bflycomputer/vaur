@@ -1,0 +1,20 @@
+pkgbase = git-guitar-bin
+	pkgdesc = A terminal based git client with fast topological & chronological graph rendering - Pre-Build binary
+	pkgver = 1.0.4
+	pkgrel = 1
+	url = https://github.com/asinglebit/guitar
+	arch = x86_64
+	license = GPL-3.0-or-later
+	depends = git
+	provides = guitar
+	conflicts = git-guitar
+	conflicts = git-guitar-git
+	replaces = guitar-tui-bin
+	source = guitar-1.0.4::https://github.com/asinglebit/guitar/releases/download/v1.0.4/guitar-linux
+	source = LICENSE::https://raw.githubusercontent.com/asinglebit/guitar/refs/tags/v1.0.4/LICENSE
+	source = README.md::https://raw.githubusercontent.com/asinglebit/guitar/refs/tags/v1.0.4/README.md
+	sha256sums = 6489f6af6cfab35d20f312df1af1a1b3722625fb0f64b70f15eceb4a1a12ecaf
+	sha256sums = 36874402d076b70d59c8a9db16bf8c9ca55a5b5b3cfc3906cd9fd390a679a608
+	sha256sums = d9805161249305936dbe223ceec608d6d6ebd47c5a56f0106e928b9808848af0
+
+pkgname = git-guitar-bin

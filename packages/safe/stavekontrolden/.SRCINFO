@@ -1,0 +1,27 @@
+pkgbase = stavekontrolden
+	pkgdesc = Danish dictionaries; for use with multiple programs
+	pkgver = 2.9.164
+	pkgrel = 1
+	url = https://stavekontrolden.dk/
+	arch = any
+	license = GPL-3.0-only AND (GPL-2.0-only AND LGPL-2.1-only AND MPL-1.1)
+	makedepends = libarchive
+	makedepends = coreutils
+	makedepends = findutils
+	optdepends = hunspell: the spell checking libraries and apps
+	optdepends = hyphen: for use of hyphenation rules
+	optdepends = libmythes: for use of thesaurus dictionary
+	provides = libreoffice-extension-da_dk
+	provides = openoffice-extension-da_dk
+	provides = hunspell-da
+	provides = hyphen-da
+	provides = mythes-da
+	conflicts = libreoffice-extension-da_dk
+	conflicts = openoffice-extension-da_dk
+	conflicts = hunspell-da
+	conflicts = hyphen-da
+	conflicts = mythes-da
+	source = https://stavekontrolden.dk/dictionaries/da_DK/da_DK-2.9.164.oxt
+	b2sums = 6140032508f0fd2997ed5551f19b69628a32190002fe28e3f7bc8f17369ae3bf9a7993b10020d7c3766b3d8a28d1ae7ec8bed4da4017ab66886776c58f54c1a1
+
+pkgname = stavekontrolden

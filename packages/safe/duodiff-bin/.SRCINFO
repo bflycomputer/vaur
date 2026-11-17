@@ -1,0 +1,19 @@
+pkgbase = duodiff-bin
+	pkgdesc = A cross-platform TUI directory comparison tool
+	pkgver = 0.15.1
+	pkgrel = 1
+	url = https://github.com/akunzai/duodiff
+	arch = x86_64
+	arch = aarch64
+	license = MIT
+	depends = glibc
+	depends = libgcc
+	provides = duodiff
+	conflicts = duodiff
+	options = !strip
+	source_x86_64 = duodiff-x86_64-0.15.1.tgz::https://github.com/akunzai/duodiff/releases/download/v0.15.1/duodiff-v0.15.1-x86_64-unknown-linux-gnu.tar.gz
+	sha256sums_x86_64 = a8cb5445b0ce5e480bb7d0c36920065eb496bd80c87acc70724f54c18f473161
+	source_aarch64 = duodiff-aarch64-0.15.1.tgz::https://github.com/akunzai/duodiff/releases/download/v0.15.1/duodiff-v0.15.1-aarch64-unknown-linux-gnu.tar.gz
+	sha256sums_aarch64 = 922317b19c94a7366b26a6d5e466fe44f4ba06bda3ff36b7a6b0481d4664f075
+
+pkgname = duodiff-bin

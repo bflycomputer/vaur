@@ -1,0 +1,23 @@
+pkgbase = precice
+	pkgdesc = A Coupling Library for Partitioned Multi-Physics Simulations on Massively Parallel Systems
+	pkgver = 3.5.0
+	pkgrel = 1
+	url = https://precice.org
+	arch = x86_64
+	license = LGPL-3.0-or-later
+	makedepends = cmake
+	makedepends = eigen
+	makedepends = gcc-fortran
+	depends = boost
+	depends = boost-libs
+	depends = libxml2
+	depends = openmpi
+	depends = petsc
+	depends = python-numpy
+	optdepends = man-db: manual pages for precice-tools
+	optdepends = git: for Git Revision Info support
+	conflicts = petsc-complex
+	source = precice-3.5.0.tar.gz::https://github.com/precice/precice/archive/v3.5.0.tar.gz
+	sha512sums = b633485ce8e49cf6d7adffc24e0f58e7aede0e1f81f81d5c0af870d5fe4a7c3f2c878c011bb359671857e0ff507f2f296677ff47826066c11bcb0ea5173ea2ab
+
+pkgname = precice

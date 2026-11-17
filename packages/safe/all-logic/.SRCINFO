@@ -1,0 +1,33 @@
+pkgbase = all-logic
+	pkgdesc = ALL LOGIC is an unofficial multi-vendor logic analyzer host
+	pkgver = 1.4.0
+	pkgrel = 3
+	url = https://github.com/Doukeyi-X/ALL-LOGIC
+	arch = x86_64
+	license = GPL-3.0-only
+	makedepends = boost
+	makedepends = boost-libs
+	makedepends = cmake
+	makedepends = git
+	makedepends = qt6-tools
+	makedepends = ninja
+	makedepends = pkgconf
+	makedepends = vulkan-headers
+	depends = hicolor-icon-theme
+	depends = glib2
+	depends = glibc
+	depends = libgcc
+	depends = libstdc++
+	depends = libusb
+	depends = libz.so
+	depends = qt6-base
+	depends = fftw
+	depends = python
+	provides = all-logic
+	provides = dsview
+	conflicts = all-logic
+	conflicts = dsview
+	source = all-logic::git+https://github.com/Doukeyi-X/ALL-LOGIC.git#tag=v1.4.0
+	sha256sums = b7d043385acf6486affb3e9a0cbda270efa541a51938c2e96ee2ea57c42f6383
+
+pkgname = all-logic

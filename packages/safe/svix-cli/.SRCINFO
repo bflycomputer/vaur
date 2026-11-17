@@ -1,0 +1,16 @@
+pkgbase = svix-cli
+	pkgdesc = The Svix CLI (webhooks as a service)
+	pkgver = 1.99.0
+	pkgrel = 1
+	url = https://www.svix.com
+	arch = i686
+	arch = x86_64
+	arch = armv6h
+	arch = armv7h
+	license = MIT
+	makedepends = cargo
+	options = !lto
+	source = https://github.com/svix/svix-webhooks/archive/refs/tags/v1.99.0.tar.gz
+	sha256sums = 88774110a533ced45374b632379e203bd1cf537068127149d6bb5f63476469d4
+
+pkgname = svix-cli

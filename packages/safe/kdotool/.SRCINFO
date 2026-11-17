@@ -1,0 +1,15 @@
+pkgbase = kdotool
+	pkgdesc = A xdotool clone for KDE Wayland
+	pkgver = 0.3.0
+	pkgrel = 1
+	url = https://github.com/jinliu/kdotool/
+	arch = x86_64
+	license = Apache-2.0
+	makedepends = cargo
+	depends = dbus
+	depends = glibc
+	depends = libgcc
+	source = https://github.com/jinliu/kdotool/archive/v0.3.0/kdotool-0.3.0.tar.gz
+	sha256sums = 78e969941b1861aad849cad9bff7c34d34268912bf8042d5b3e9fbebcbb96f6d
+
+pkgname = kdotool

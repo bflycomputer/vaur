@@ -1,0 +1,15 @@
+pkgbase = sjasmplus-z00m128
+	pkgdesc = SjASMplus is a Z80 cross-assembler
+	pkgver = 1.24.0
+	pkgrel = 1
+	url = https://github.com/z00m128/sjasmplus
+	arch = x86_64
+	license = BSD
+	makedepends = lua
+	makedepends = cmake
+	source = https://github.com/z00m128/sjasmplus/releases/download/v1.24.0/sjasmplus-1.24.0-src.tar.xz
+	sha256sums = 0b5013f07e8d8505f9e296529655668b6fdf0268625c19e883b0fff484e209f1
+
+pkgname = sjasmplus-z00m128
+	depends = lua
+	conflicts = sjasmplus

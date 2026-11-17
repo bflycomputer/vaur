@@ -1,0 +1,22 @@
+pkgbase = wgtunnel-bin
+	pkgdesc = An advanced, open-source client for WireGuard and AmneziaWG.
+	pkgver = 2.4.1
+	pkgrel = 1
+	url = https://wgtunnel.com
+	install = wgtunnel-bin.install
+	arch = x86_64
+	license = MIT
+	depends = gtk3
+	depends = gcc-libs
+	depends = freetype2
+	depends = fontconfig
+	optdepends = systemd: enables automatic daemon startup and management
+	provides = wgtunnel=2.4.1
+	conflicts = wgtunnel
+	conflicts = wgtunnel-git
+	options = !strip
+	options = !emptydirs
+	source = wgtunnel-2.4.1-linux-x64.pacman::https://github.com/wgtunnel/desktop/releases/download/v2.4.1/wgtunnel-2.4.1-linux-x64.pacman
+	sha256sums = 60a6fd06ecbef4d9711f17eea93595525dbf67aacb342b67d5ced5c8b7146884
+
+pkgname = wgtunnel-bin

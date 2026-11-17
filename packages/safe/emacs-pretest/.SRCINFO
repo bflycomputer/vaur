@@ -1,0 +1,26 @@
+pkgbase = emacs-pretest
+	pkgdesc = The extensible, customizable, self-documenting real-time display editor. Pretest version
+	pkgver = 31.0
+	pkgrel = 0.90
+	url = http://www.gnu.org/software/emacs/emacs.html
+	arch = x86_64
+	license = GPL3
+	depends = gpm
+	depends = gtk3
+	depends = jansson
+	depends = giflib
+	depends = libotf
+	depends = libgccjit
+	depends = tree-sitter
+	provides = emacs
+	provides = emacs-nativecomp
+	conflicts = emacs-nox
+	source = https://alpha.gnu.org/gnu/emacs/pretest/emacs-31.0.90.tar.xz
+	source = https://alpha.gnu.org/gnu/emacs/pretest/emacs-31.0.90.tar.xz.sig
+	source = nemacs
+	validpgpkeys = 8DC2487E51ABDD90B5C4753F0F56D0553B6D411B
+	b2sums = cb7cf526a5e1efa2843af9e46b16953966a509457e88b87e3568bef9c39e4e05ae302fc880096d1b85e217f68f8cb1cbf4c5086c8387e08a382b76bd31793e6d
+	b2sums = SKIP
+	b2sums = 58e028b439d3c7cf03ea0be617b429a2c54e7aa1b8ca32b5ed489214daaa71e22c323de9662761ad2ce4de58e21dbe45ce6ce198f402686828574f8043d053d0
+
+pkgname = emacs-pretest

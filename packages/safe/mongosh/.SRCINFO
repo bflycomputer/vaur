@@ -1,0 +1,15 @@
+pkgbase = mongosh
+	pkgdesc = Rich Node.js REPL for interacting with MongoDB instances.
+	pkgver = 2.14.2
+	pkgrel = 1
+	url = https://github.com/mongodb-js/mongosh
+	arch = x86_64
+	license = Apache
+	makedepends = npm
+	depends = nodejs
+	depends = krb5
+	optdepends = libmongocrypt: session encryption support
+	source = https://github.com/mongodb-js/mongosh/archive/refs/tags/v2.14.2.tar.gz
+	sha256sums = e39ca58de9a80d43c8811a3218642c41f0f9245c306e8ae44163ed6ababfb295
+
+pkgname = mongosh

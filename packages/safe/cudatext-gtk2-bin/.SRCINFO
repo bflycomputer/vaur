@@ -1,0 +1,16 @@
+pkgbase = cudatext-gtk2-bin
+	pkgdesc = Cross-platform text editor, written in Lazarus
+	pkgver = 1.239.1.0
+	pkgrel = 1
+	url = https://cudatext.github.io
+	arch = x86_64
+	license = MPL2
+	depends = gtk2
+	depends = python
+	provides = cudatext
+	conflicts = cudatext
+	options = !strip
+	source = https://sourceforge.net/projects/cudatext/files/release/1.239.1.0/cudatext_1.239.1.0-1_gtk2_amd64.deb
+	sha256sums = 3a90c97f517b4c9f53211d57e1e696605d41af26c2230e77d673cff2718de1fe
+
+pkgname = cudatext-gtk2-bin

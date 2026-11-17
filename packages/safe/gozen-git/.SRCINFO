@@ -1,0 +1,29 @@
+pkgbase = gozen-git
+	pkgdesc = A minimalistic video editor (git)
+	pkgver = 20261002
+	pkgrel = 1
+	url = https://github.com/VoylinsGamedevJourney/GoZen
+	arch = x86_64
+	license = GPL3
+	makedepends = git
+	makedepends = scons
+	makedepends = python
+	makedepends = gcc
+	makedepends = pkgconf
+	makedepends = unzip
+	makedepends = wget
+	makedepends = ffmpeg>=6.1
+	depends = ffmpeg>=6.1
+	optdepends = x264: for H.264 encoding support via FFmpeg
+	optdepends = x265: for H.265/HEVC encoding support via FFmpeg
+	conflicts = gozen
+	conflicts = gozen-bin
+	options = !debug
+	source = git+https://github.com/VoylinsGamedevJourney/GoZen.git
+	source = godot-editor-4.7.2-stable.zip::https://github.com/godotengine/godot-builds/releases/download/4.7.2-stable/Godot_v4.7.2-stable_linux.x86_64.zip
+	source = godot-templates-4.7.2-stable.tpz::https://github.com/godotengine/godot-builds/releases/download/4.7.2-stable/Godot_v4.7.2-stable_export_templates.tpz
+	sha256sums = SKIP
+	sha256sums = SKIP
+	sha256sums = SKIP
+
+pkgname = gozen-git

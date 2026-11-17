@@ -1,0 +1,24 @@
+pkgbase = libastal-river-git
+	pkgdesc = a library and cli tool for getting status information of the river wayland compositor.
+	pkgver = r860.433ef2e
+	pkgrel = 2
+	url = https://github.com/Aylur/astal
+	arch = x86_64
+	groups = libastal
+	license = LGPL-2.1-only
+	makedepends = meson
+	makedepends = git
+	makedepends = gobject-introspection
+	makedepends = vala
+	makedepends = wl-vapi-gen
+	depends = glib2
+	depends = glibc
+	depends = wayland
+	depends = libastal-wl
+	provides = astal-river
+	provides = libastal-river
+	provides = libastal-river.so=0-64
+	source = git+https://github.com/Aylur/astal.git
+	sha256sums = SKIP
+
+pkgname = libastal-river-git

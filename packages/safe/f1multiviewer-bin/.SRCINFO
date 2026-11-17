@@ -1,0 +1,22 @@
+pkgbase = f1multiviewer-bin
+	pkgdesc = Unofficial motorsports desktop client
+	pkgver = 2.16.1
+	pkgrel = 1
+	url = https://multiviewer.app
+	install = f1multiviewer-bin.install
+	arch = x86_64
+	license = unknown
+	makedepends = asar
+	depends = nss
+	depends = alsa-lib
+	depends = gtk3
+	depends = at-spi2-core
+	depends = xdg-utils
+	provides = f1multiviewer
+	conflicts = f1multiviewer
+	source = https://releases.multiviewer.app/v/2.16.1/1/WcUNYPS4SxcavmPzmsSw6kx6eiFRxIli/MultiViewer-linux-x64-2.16.1.zip
+	source = f1multiviewer.desktop
+	sha256sums = c93956c169e4828557f4ed48603fb8d759f0091687314f255a43ffa550b8a95c
+	sha256sums = 00dd9ca8d94a729b80125f6f9ee2287ccd3f86975338c5ce1d12575130d73a6a
+
+pkgname = f1multiviewer-bin

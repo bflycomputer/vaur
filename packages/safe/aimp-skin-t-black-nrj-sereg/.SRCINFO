@@ -1,0 +1,17 @@
+pkgbase = aimp-skin-t-black-nrj-sereg
+	pkgdesc = AIMP skin: T-Black NRJ SeReG@ 2012-06-21 (by SeReG@)
+	pkgver = 20261014
+	pkgrel = 1
+	url = https://github.com/badcast/aimpskins
+	arch = any
+	license = custom
+	groups = AIMP_Skins
+	makedepends = libarchive
+	depends = aimp
+	noextract = aimp-skin-t-black-nrj-sereg-315.archive
+	options = !strip
+	options = !debug
+	source = aimp-skin-t-black-nrj-sereg-315.archive::https://aimp.ru/?do=catalog.download&id=315
+	sha256sums = SKIP
+
+pkgname = aimp-skin-t-black-nrj-sereg

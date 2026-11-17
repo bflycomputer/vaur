@@ -1,0 +1,42 @@
+pkgbase = lapack-git
+	pkgdesc = Linear Algebra PACKage
+	pkgver = 3.12.1.r141.gc0c64400d
+	pkgrel = 1
+	url = https://www.netlib.org/lapack/
+	arch = i686
+	arch = x86_64
+	license = LicenseRef-lapack
+	makedepends = git
+	makedepends = gcc-fortran
+	makedepends = cmake
+	makedepends = python
+	source = git+https://github.com/Reference-LAPACK/lapack.git
+	sha256sums = SKIP
+
+pkgname = lapack-git
+	depends = glibc
+	depends = libgcc
+	depends = libgfortran
+	depends = blas
+	provides = lapack=3.12.1.r141.gc0c64400d
+	provides = lapack-manpages
+	conflicts = lapack
+	conflicts = lapack-manpages
+
+pkgname = blas-git
+	pkgdesc = Basic linear algebra subprograms
+	url = https://www.netlib.org/blas/
+	depends = glibc
+	depends = libgfortran
+	provides = blas=3.12.1.r141.gc0c64400d
+	provides = cblas=3.12.1.r141.gc0c64400d
+	conflicts = blas
+	conflicts = cblas
+
+pkgname = lapacke-git
+	pkgdesc = C Interface to LAPACK
+	url = https://www.netlib.org/lapack/lapacke.html
+	depends = glibc
+	depends = lapack
+	provides = lapacke=3.12.1.r141.gc0c64400d
+	conflicts = lapacke

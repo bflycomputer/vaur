@@ -1,0 +1,9 @@
+
+Release 8.13.0
+==============
+
+   * Ability to pass configuration file through opened file descriptor
+     ('$NNCPCFG=FD:0' for example to read it from stdin).
+
+   * Removed excess requirement of having area's private key to send to
+     it.

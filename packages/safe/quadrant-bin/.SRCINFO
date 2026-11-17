@@ -1,0 +1,22 @@
+pkgbase = quadrant-bin
+	pkgdesc = An easy way to manage your Minecraft modpacks, written in React and Rust. (Prebuilt version)
+	pkgver = 26.11.2
+	pkgrel = 1
+	url = https://usequadrant.dev/
+	arch = aarch64
+	arch = x86_64
+	license = MPL-2.0
+	depends = gtk3
+	depends = gdk-pixbuf2
+	depends = webkit2gtk-4.1
+	depends = libappindicator
+	depends = libsecret
+	provides = quadrant=26.11.2
+	conflicts = quadrant
+	options = !strip
+	source_aarch64 = quadrant-26.11.2-aarch64.rpm::https://github.com/QuadrantMC/quadrant/releases/download/v26.11.2-stable/Quadrant-26.11.2-stable-1.aarch64.rpm
+	sha256sums_aarch64 = 74e7318b568f147bf46637bc27a80c3417bceb6ab074ea6e0a85b17b58ea796e
+	source_x86_64 = quadrant-26.11.2-x86_64.rpm::https://github.com/QuadrantMC/quadrant/releases/download/v26.11.2-stable/Quadrant-26.11.2-stable-1.x86_64.rpm
+	sha256sums_x86_64 = 970dce98b72bdbea5de0ec903eeafbe3195085aa24934406be72afb2a787ff06
+
+pkgname = quadrant-bin

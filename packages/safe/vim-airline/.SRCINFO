@@ -1,0 +1,15 @@
+pkgbase = vim-airline
+	pkgdesc = Status line, written in Vimscript
+	pkgver = 0.12
+	pkgrel = 1
+	url = https://github.com/vim-airline/vim-airline
+	arch = any
+	groups = vim-plugins
+	license = MIT
+	depends = vim-plugin-runtime
+	optdepends = powerline-fonts: patched fonts for airline symbols
+	optdepends = vim-airline-themes: additional themes
+	source = vim-airline-0.12.tar.gz::https://github.com/vim-airline/vim-airline/archive/v0.12/vim-airline-0.12.tar.gz
+	sha256sums = 8a1987c53523ac4c51e5c4fc7b587572bb97ac10896dc87cb55636b9630c08f4
+
+pkgname = vim-airline

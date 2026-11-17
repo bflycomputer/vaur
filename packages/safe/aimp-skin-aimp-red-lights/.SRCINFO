@@ -1,0 +1,17 @@
+pkgbase = aimp-skin-aimp-red-lights
+	pkgdesc = AIMP skin: AIMP Red Lights v1.6 (by Tarik)
+	pkgver = 20261014
+	pkgrel = 1
+	url = https://github.com/badcast/aimpskins
+	arch = any
+	license = custom
+	groups = AIMP_Skins
+	makedepends = libarchive
+	depends = aimp
+	noextract = aimp-skin-aimp-red-lights-100.archive
+	options = !strip
+	options = !debug
+	source = aimp-skin-aimp-red-lights-100.archive::https://aimp.ru/?do=catalog.download&id=100
+	sha256sums = SKIP
+
+pkgname = aimp-skin-aimp-red-lights

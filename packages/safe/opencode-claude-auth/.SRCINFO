@@ -1,0 +1,17 @@
+pkgbase = opencode-claude-auth
+	pkgdesc = Claude Code credential bridge plugin for opencode
+	pkgver = 3.0.0
+	pkgrel = 1
+	url = https://github.com/griffinmartin/opencode-claude-auth
+	install = opencode-claude-auth.install
+	arch = any
+	license = MIT
+	makedepends = npm
+	depends = opencode>=2.0
+	optdepends = claude-code: This plugin reads credentials from official CLI
+	conflicts = opencode-claude-auth-debug
+	options = !debug
+	source = opencode-claude-auth-3.0.0.tar.gz::https://github.com/griffinmartin/opencode-claude-auth/archive/refs/tags/v3.0.0.tar.gz
+	sha256sums = ce3e3d55a15ec0f01122453a4205be0e9fd95a9cc2b9ce855ff0092b144d5427
+
+pkgname = opencode-claude-auth

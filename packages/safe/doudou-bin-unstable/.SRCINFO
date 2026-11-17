@@ -1,0 +1,19 @@
+pkgbase = doudou-bin-unstable
+	pkgdesc = Deprecated - install doudou-unstable instead
+	pkgver = 23.0.0
+	pkgrel = 2
+	url = https://openlyst.ink
+	install = doudou-bin-unstable.install
+	arch = x86_64
+	arch = aarch64
+	license = GPL3
+	depends = gtk3
+	provides = doudou
+	conflicts = doudou
+	options = !strip
+	source_x86_64 = doudou-bin-unstable-23.0.0-x86_64.zip::https://gitlab.com/Openlyst/doudou/-/releases/nightly/downloads/doudou-linux-x64-23.0.0-2026-10-04.zip
+	sha256sums_x86_64 = SKIP
+	source_aarch64 = doudou-bin-unstable-23.0.0-aarch64.zip::https://gitlab.com/Openlyst/doudou/-/releases/nightly/downloads/doudou-linux-arm64-23.0.0-2026-10-04.zip
+	sha256sums_aarch64 = SKIP
+
+pkgname = doudou-bin-unstable

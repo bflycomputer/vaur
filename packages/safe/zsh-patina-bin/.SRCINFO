@@ -1,0 +1,23 @@
+pkgbase = zsh-patina-bin
+	pkgdesc = A blazingly fast Zsh syntax highlighter
+	pkgver = 1.11.0
+	pkgrel = 1
+	url = https://github.com/michel-kraemer/zsh-patina
+	arch = x86_64
+	arch = aarch64
+	arch = armv7h
+	arch = i686
+	license = MIT
+	depends = libgcc
+	provides = zsh-patina
+	conflicts = zsh-patina
+	source_x86_64 = https://github.com/michel-kraemer/zsh-patina/releases/download/1.11.0/zsh-patina-v1.11.0-x86_64-unknown-linux-gnu.tar.gz
+	sha256sums_x86_64 = ca08de211f60aaaf80d3b440526a5b9e225e3a567a9952c4ad70aef427de620d
+	source_aarch64 = https://github.com/michel-kraemer/zsh-patina/releases/download/1.11.0/zsh-patina-v1.11.0-x86_64-unknown-linux-gnu.tar.gz
+	sha256sums_aarch64 = a93996194289eee9594ff81d88aee7903efa6d8e80d14a798f83774ce586df47
+	source_armv7h = https://github.com/michel-kraemer/zsh-patina/releases/download/1.11.0/zsh-patina-v1.11.0-arm-unknown-linux-gnueabihf.tar.gz
+	sha256sums_armv7h = 2cb576f154c7d5619cd2b76bf6e503cfe3c56ecf6d37f4a7498c387690c33bce
+	source_i686 = https://github.com/michel-kraemer/zsh-patina/releases/download/1.11.0/zsh-patina-v1.11.0-x86_64-unknown-linux-gnu.tar.gz
+	sha256sums_i686 = d7b18cc8e5db3fe0c2904875a5efffe3a97e1e35287cdde58dc55f9aba9b13d6
+
+pkgname = zsh-patina-bin

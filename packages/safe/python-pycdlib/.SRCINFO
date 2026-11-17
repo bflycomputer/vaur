@@ -1,0 +1,16 @@
+pkgbase = python-pycdlib
+	pkgdesc = Python library to read and write ISOs
+	pkgver = 1.22.0
+	pkgrel = 1
+	url = https://github.com/clalancette/pycdlib
+	arch = any
+	license = LGPL-2.1-or-later
+	makedepends = python-build
+	makedepends = python-installer
+	makedepends = python-setuptools
+	makedepends = python-wheel
+	depends = python
+	source = python-pycdlib-1.22.0.tar.gz::https://github.com/clalancette/pycdlib/archive/v1.22.0.tar.gz
+	sha512sums = 40349ea7ead315f404ae097073c44bd6e516fa119c5ba37bb3824dc97bda52cc35eac876c0a943809b44aec2a819aea9448ca1d12a3fb8078468633e351436ea
+
+pkgname = python-pycdlib

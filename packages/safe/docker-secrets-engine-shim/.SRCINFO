@@ -1,0 +1,21 @@
+pkgbase = docker-secrets-engine-shim
+	pkgdesc = Unofficial Docker Secrets Engine implementation, via docker-credential-helpers
+	pkgver = 0.4.0
+	pkgrel = 1
+	url = https://github.com/chadsr/docker-secrets-engine-shim
+	install = docker-secrets-engine-shim.install
+	arch = x86_64
+	arch = aarch64
+	license = MIT
+	makedepends = go
+	depends = docker
+	depends = glibc
+	optdepends = docker-credential-pass: credential helper using pass
+	optdepends = docker-credential-secretservice: credential helper using D-Bus secret service
+	provides = docker-secrets-engine
+	conflicts = docker-secrets-engine
+	conflicts = docker-secrets-engine-bin
+	source = docker-secrets-engine-shim-0.4.0.tar.gz::https://github.com/chadsr/docker-secrets-engine-shim/archive/refs/tags/v0.4.0.tar.gz
+	b2sums = 0f925901d5b8722045ef34e24218f19bdc78bfb06403ff1d6584f480f86a9ead73fdea41cd5f01e9200e9b57a760a608e1a214360eb9d94ee5cd8fa615f2984a
+
+pkgname = docker-secrets-engine-shim

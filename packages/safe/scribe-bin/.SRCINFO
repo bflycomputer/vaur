@@ -1,0 +1,29 @@
+pkgbase = scribe-bin
+	pkgdesc = A native GNOME Markdown editor that renders your document as you type (upstream binary)
+	pkgver = 0.3.45
+	pkgrel = 1
+	url = https://github.com/gnacho/scribe
+	arch = x86_64
+	license = AGPL-3.0-or-later
+	depends = cairo
+	depends = enchant
+	depends = gdk-pixbuf2
+	depends = glib2
+	depends = glibc>=2.34
+	depends = graphene
+	depends = gtk4>=4.14
+	depends = gtksourceview5>=5.10
+	depends = hicolor-icon-theme
+	depends = libadwaita>=1.5
+	depends = libgcc
+	depends = pango
+	provides = scribe=0.3.45
+	conflicts = scribe
+	conflicts = scribe-git
+	noextract = scribe_0.3.45-1_amd64.deb
+	options = !strip
+	options = !debug
+	source = https://github.com/gnacho/scribe/releases/download/v0.3.45/scribe_0.3.45-1_amd64.deb
+	sha256sums = 823ba58239f5f3afd673c2cfdaf268f6b31a51354f17205a08c203d04343b715
+
+pkgname = scribe-bin

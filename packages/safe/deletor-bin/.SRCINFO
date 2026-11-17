@@ -1,0 +1,23 @@
+pkgbase = deletor-bin
+	pkgdesc = Manage and delete files efficiently with an interactive TUI and scriptable CLI
+	pkgver = 2.0.0
+	pkgrel = 1
+	url = https://github.com/pashkov256/deletor
+	arch = x86_64
+	arch = i686
+	arch = aarch64
+	license = MIT
+	provides = deletor
+	conflicts = deletor
+	source = LICENSE-2.0.0::https://raw.githubusercontent.com/pashkov256/deletor/2.0.0/LICENSE
+	source = README-2.0.0.md::https://raw.githubusercontent.com/pashkov256/deletor/2.0.0/README.md
+	sha256sums = 94358cdafa825e27dbac87bafb10fe4805fcec387d8c587554fe6fcb85bb14e0
+	sha256sums = e00a7f42fd4cfb1696698598ea0b20976d41e1c8d48c54d80892d2944c34c667
+	source_x86_64 = deletor-x86_64-2.0.0::https://github.com/pashkov256/deletor/releases/download/2.0.0/deletor-v2.0.0-linux-amd64
+	sha256sums_x86_64 = f2b68d76f2490ad35172c7513e7626445b7302b02db19fb2e6507874883ba199
+	source_i686 = deletor-i686-2.0.0::https://github.com/pashkov256/deletor/releases/download/2.0.0/deletor-v2.0.0-linux-386
+	sha256sums_i686 = b28f06c46422a452050f02338aaeafdc2423b02d61e9c222de58b87908188dab
+	source_aarch64 = deletor-aarch64-2.0.0::https://github.com/pashkov256/deletor/releases/download/2.0.0/deletor-v2.0.0-linux-arm64
+	sha256sums_aarch64 = da6eb67f5f7de05ab9cd688067f3c4fc8945ffdc266017cf62735bdd8e9b5dc7
+
+pkgname = deletor-bin

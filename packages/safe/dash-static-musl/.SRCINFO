@@ -1,0 +1,20 @@
+pkgbase = dash-static-musl
+	pkgdesc = A POSIX compliant shell that aims to be as small as possible
+	pkgver = 0.5.13.5
+	pkgrel = 3
+	url = http://gondor.apana.org.au/~herbert/dash/
+	install = dash.install
+	arch = x86_64
+	arch = aarch64
+	license = BSD
+	makedepends = musl
+	makedepends = gcc
+	makedepends = make
+	optdepends = dashbinsh
+	provides = dash
+	conflicts = dash
+	source = http://gondor.apana.org.au/~herbert/dash/files/dash-0.5.13.5.tar.gz
+	sha512sums = ae326c110713a9da6b7afb977ca6fd931793b03011f0a7aa2c42e873f116ed09448deea9ef5ca4515fe3afe24e210e0aaa580f7de89934edda9cf31ee44c94dd
+	b2sums = cef313ea867c45393b4739b71ff5320ca365cb15b3a7772c7c1a9cf2a2663a2c7b86cfe49d12076144152364e6411a7c5a8bbfd74f20400416c9cee9351eb049
+
+pkgname = dash-static-musl

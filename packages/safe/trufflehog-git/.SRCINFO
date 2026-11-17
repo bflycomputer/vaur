@@ -1,0 +1,18 @@
+pkgbase = trufflehog-git
+	pkgdesc = Secrets scanner for repositories
+	pkgver = 3.99.9.r3.g32e87f4f3
+	pkgrel = 1
+	url = https://trufflesecurity.com/trufflehog
+	arch = x86_64
+	arch = aarch64
+	license = AGPL-3.0-only
+	makedepends = git
+	makedepends = go>=1.26.0
+	depends = glibc
+	provides = trufflehog=3.99.9.r3.g32e87f4f3
+	conflicts = trufflehog
+	conflicts = trufflehog-debug
+	source = git+https://github.com/trufflesecurity/trufflehog
+	b2sums = SKIP
+
+pkgname = trufflehog-git

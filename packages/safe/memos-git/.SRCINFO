@@ -1,0 +1,30 @@
+pkgbase = memos-git
+	pkgdesc = Privacy-first, lightweight note-taking service (git version)
+	pkgver = r4947.063fafb
+	pkgrel = 1
+	epoch = 1
+	url = https://github.com/usememos/memos
+	install = memos-git.install
+	arch = x86_64
+	arch = aarch64
+	license = MIT
+	makedepends = git
+	makedepends = go
+	makedepends = nodejs>=24
+	makedepends = pnpm
+	depends = glibc
+	provides = memos
+	conflicts = memos
+	backup = etc/memos.conf
+	source = memos::git+https://github.com/usememos/memos.git
+	source = memos.service
+	source = memos-sysusers.conf
+	source = memos-tmpfiles.conf
+	source = memos.conf
+	sha256sums = SKIP
+	sha256sums = 0c7d5102f95e7348c4791e2c919b3664c1124469c5174349c81153894affe2dd
+	sha256sums = eaf0d053c5673176c730085493db4d63b15e212e101fc02c9f9236f8f91abf20
+	sha256sums = ed17b9db8aadd8518a3da01e45b5445a819bdb0f7ccd8bc1acc9f52cc02964fc
+	sha256sums = 0e0b2a4e83ecb837055a59ee19c869586b2c74abeaa3b7a43fff95c19bd34e4d
+
+pkgname = memos-git

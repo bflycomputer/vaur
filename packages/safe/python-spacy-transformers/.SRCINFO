@@ -1,0 +1,22 @@
+pkgbase = python-spacy-transformers
+	pkgdesc = Use pretrained transformers like BERT, XLNet and GPT-2 in spaCy
+	pkgver = 2.0.3
+	pkgrel = 1
+	url = https://github.com/explosion/spacy-transformers
+	arch = x86_64
+	arch = aarch64
+	license = MIT
+	makedepends = cython
+	makedepends = python-pip
+	makedepends = python-wheel
+	makedepends = python-setuptools
+	depends = python-spacy
+	depends = python-transformers
+	depends = python-pytorch
+	depends = python-srsly
+	depends = python-spacy-alignments
+	depends = python-numpy
+	source = spacy-transformers-2.0.3.tar.gz::https://github.com/explosion/spacy-transformers/archive/refs/tags/release-v2.0.3.tar.gz
+	sha256sums = 15aba60c0a0000173513fc2bbc4df449fdd421694f16fb093357235f216ff6c2
+
+pkgname = python-spacy-transformers

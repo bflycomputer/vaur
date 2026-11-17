@@ -1,0 +1,17 @@
+pkgbase = aimp-skin-element
+	pkgdesc = AIMP skin: Element 3.0 (by Henrique Oliveira)
+	pkgver = 20261014
+	pkgrel = 1
+	url = https://github.com/badcast/aimpskins
+	arch = any
+	license = custom
+	groups = AIMP_Skins
+	makedepends = libarchive
+	depends = aimp
+	noextract = aimp-skin-element-377.archive
+	options = !strip
+	options = !debug
+	source = aimp-skin-element-377.archive::https://aimp.ru/?do=catalog.download&id=377
+	sha256sums = SKIP
+
+pkgname = aimp-skin-element

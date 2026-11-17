@@ -1,0 +1,17 @@
+pkgbase = ferp
+	pkgdesc = A GNU grep clone written in Fortran
+	pkgver = 0.10.1
+	pkgrel = 1
+	url = https://github.com/FortranGoingOnForty/ferp
+	arch = x86_64
+	arch = aarch64
+	license = MIT
+	makedepends = gcc-fortran
+	makedepends = clang
+	depends = glibc
+	depends = gcc-libs
+	depends = pcre2
+	source = ferp-0.10.1.tar.gz::https://github.com/FortranGoingOnForty/ferp/archive/refs/tags/v0.10.1.tar.gz
+	sha256sums = 69dd4dbb31c234aab9f33f2731099d62eddba3a15343c03e7ecc2ee748e27d6f
+
+pkgname = ferp

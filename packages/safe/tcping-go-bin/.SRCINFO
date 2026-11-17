@@ -1,0 +1,14 @@
+pkgbase = tcping-go-bin
+	pkgdesc = Ping TCP ports. Inspired by Linux's ping utility. Written in Go
+	pkgver = 2.8.0
+	pkgrel = 1
+	url = https://github.com/pouriyajamshidi/tcping
+	arch = x86_64
+	license = MIT
+	provides = tcping
+	provides = tcping-go
+	conflicts = tcping-go-git
+	source = tcping-go-bin-2.8.0.tar.gz::https://github.com/pouriyajamshidi/tcping/releases/download/v2.8.0/tcping-linux-amd64-dynamic.tar.gz
+	sha256sums = 13bb55ad630fc6dc29afe9a70da7948ada22871552d10600220bdc06e254fb47
+
+pkgname = tcping-go-bin

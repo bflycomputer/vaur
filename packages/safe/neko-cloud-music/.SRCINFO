@@ -1,0 +1,17 @@
+pkgbase = neko-cloud-music
+	pkgdesc = NekoMusic: Free High-Quality Cloud Music
+	pkgver = 2026.528.24
+	pkgrel = 1
+	url = https://github.com/FantasyNetworkCN/NekoMusicForPc
+	arch = x86_64
+	arch = aarch64
+	license = AGPL-3.0-or-later
+	makedepends = cmake
+	makedepends = ninja
+	depends = qt6-base
+	depends = qt6-multimedia
+	depends = qt6-svg
+	source = neko-cloud-music-8b8a6bd49d4ac737ae8ac55279ce95ea4394fe0f.tar.gz::https://github.com/FantasyNetworkCN/NekoMusicForPc/archive/8b8a6bd49d4ac737ae8ac55279ce95ea4394fe0f.tar.gz
+	sha256sums = SKIP
+
+pkgname = neko-cloud-music

@@ -1,0 +1,41 @@
+pkgbase = m68k-elf-toolchain
+	pkgdesc = A complete gcc/binutils/newlib toolchain for m68k-elf
+	pkgver = 20261104
+	pkgrel = 1
+	url = https://www.gnu.org
+	arch = x86_64
+	license = GPL-3.0-or-later
+	license = LGPL-3.0-or-later
+	license = GPL-2.0-or-later
+	license = BSD-3-Clause
+	license = custom
+	makedepends = git
+	depends = bash
+	depends = zlib
+	depends = zstd
+	depends = gmp
+	depends = mpfr
+	depends = libmpc
+	depends = libisl
+	depends = expat
+	depends = ncurses
+	depends = readline
+	depends = python
+	depends = xz
+	depends = xxhash
+	conflicts = m68k-elf-gcc
+	conflicts = m68k-elf-binutils
+	conflicts = m68k-elf-newlib
+	conflicts = m68k-elf-gdb
+	options = !strip
+	options = !debug
+	options = !lto
+	options = staticlibs
+	source = git+https://sourceware.org/git/binutils-gdb.git#commit=cd679f551a3961ba3ac17a8f9e48d86323207b7c
+	source = git+https://gcc.gnu.org/git/gcc.git#commit=096da3d6e3814aeab097a091efb66908f1789821
+	source = git+https://sourceware.org/git/newlib-cygwin.git#commit=b097f95233d26da7af6887798297d1efadb75370
+	sha256sums = SKIP
+	sha256sums = SKIP
+	sha256sums = SKIP
+
+pkgname = m68k-elf-toolchain

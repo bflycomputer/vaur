@@ -1,0 +1,26 @@
+pkgbase = edmarketconnector
+	pkgdesc = Downloads commodity market and other station data from the game Elite: Dangerous for use with all popular online and offline trading tools
+	pkgver = 6.1.2
+	pkgrel = 1
+	url = https://github.com/EDCD/EDMarketConnector
+	arch = x86_64
+	license = GPL2
+	depends = tk
+	depends = python-certifi
+	depends = python-requests
+	depends = python-watchdog
+	depends = python-semantic-version
+	depends = python-psutil
+	depends = python-tomli-w
+	provides = edmarketconnector
+	conflicts = edmarketconnector
+	source = https://github.com/EDCD/EDMarketConnector/releases/download/Release%2F6.1.2/EDMarketConnector-release-6.1.2.tar.gz
+	source = edmarketconnector.sh
+	source = edmarketconnector.desktop
+	source = edmarketconnector.svg
+	sha256sums = 468137ecff042d2af948b070b767489b91ede84b766a003d2177dc7c06926b8f
+	sha256sums = 9a78ba9acb74e3d8c5a2a051cb058e113437dd786f6e8ed863398f4176a3b8a7
+	sha256sums = 204d4fb3d8d6b907d618d581fa32559d5270f16c65e8818ffcf836a554c5e3d3
+	sha256sums = 91f7fdd2f960bdaec07bfa6611d03b74d7be5f561b5b36363473db3c41b6c518
+
+pkgname = edmarketconnector

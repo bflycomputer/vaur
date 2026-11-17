@@ -1,0 +1,18 @@
+pkgbase = binaryobjectscanner
+	pkgdesc = A scanner for identifying protection mechanisms in binary files (CLI: ProtectionScan)
+	pkgver = 3.6.0
+	pkgrel = 2
+	url = https://github.com/SabreTools/BinaryObjectScanner
+	arch = x86_64
+	license = MIT
+	makedepends = dotnet-sdk
+	depends = dotnet-runtime
+	provides = protectionscan
+	conflicts = binaryobjectscanner-git
+	conflicts = protectionscan
+	options = !strip
+	options = !debug
+	source = binaryobjectscanner-3.6.0.tar.gz::https://github.com/SabreTools/BinaryObjectScanner/archive/refs/tags/3.6.0.tar.gz
+	sha256sums = a64ce69349385d44bcfb62431957b2ffdca8bb301644feb711681d6b3ffd4296
+
+pkgname = binaryobjectscanner

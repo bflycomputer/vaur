@@ -1,0 +1,15 @@
+pkgbase = perl-net-cups
+	pkgdesc = Common Unix Printing System Interface
+	pkgver = 0.65
+	pkgrel = 1
+	url = https://metacpan.org/dist/Net-CUPS
+	arch = x86_64
+	license = Artistic-1.0-Perl OR GPL-1.0-or-later
+	depends = perl
+	depends = libcups
+	depends = libcupsfilters
+	options = !emptydirs
+	source = perl-net-cups-0.65.tar.gz::https://cpan.metacpan.org/authors/id/N/NI/NINE/Net-CUPS-0.65.tar.gz
+	sha256sums = 36e592b3d7beb1190e1703c7784f20622a37a7f119ff560f270678e5791b4d94
+
+pkgname = perl-net-cups

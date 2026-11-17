@@ -1,0 +1,37 @@
+pkgbase = oddity-bin
+	pkgdesc = Native Linux launcher for Neverness To Everness
+	pkgver = 0.1.2
+	pkgrel = 1
+	url = https://github.com/LaT-SKY/Oddity
+	install = oddity-bin.install
+	arch = x86_64
+	license = GPL-3.0-or-later
+	depends = nss
+	depends = libxss
+	depends = libxtst
+	depends = libdrm
+	depends = mesa
+	depends = libcups
+	depends = gtk3
+	depends = libudev.so=1-64
+	depends = libpulse
+	depends = alsa-lib
+	depends = librsvg
+	depends = libsecret
+	depends = hicolor-icon-theme
+	depends = desktop-file-utils
+	depends = xdg-utils
+	optdepends = umu-launcher: run the game through Proton
+	optdepends = gamemode: optimize game processes in Game Mode
+	optdepends = mangohud: show the optional performance overlay
+	optdepends = gamescope: control game window, resolution and frame rate
+	optdepends = polkit: authorize system GameMode CPU and GPU configuration
+	optdepends = xdg-desktop-portal: request idle and suspend inhibition
+	provides = oddity
+	conflicts = oddity
+	options = !strip
+	options = !debug
+	source_x86_64 = oddity-0.1.2-linux-x86_64.tar.gz::https://github.com/LaT-SKY/Oddity/releases/download/oddity-v0.1.2/oddity-0.1.2-linux-x86_64.tar.gz
+	sha256sums_x86_64 = d58c56ba3ceb2796611b16646f8100707ec5fc4a7516420a8607def12b5b0639
+
+pkgname = oddity-bin

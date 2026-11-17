@@ -1,0 +1,15 @@
+pkgbase = ccd-nav
+	pkgdesc = Recursive cd - find and jump into nested directories instantly
+	pkgver = 0.2.0
+	pkgrel = 1
+	url = https://github.com/doodek/ccd
+	arch = x86_64
+	arch = aarch64
+	license = MIT
+	makedepends = cargo
+	provides = ccd
+	conflicts = ccd
+	source = ccd-0.2.0.tar.gz::https://github.com/doodek/ccd/archive/v0.2.0.tar.gz
+	sha256sums = 80a83ba8c283665d2351f096dbad8a88f9d71460e14a4a2abaee82b93b682fe0
+
+pkgname = ccd-nav

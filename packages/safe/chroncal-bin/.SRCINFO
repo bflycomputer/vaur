@@ -1,0 +1,22 @@
+pkgbase = chroncal-bin
+	pkgdesc = Terminal-first calendar, todo, and journal manager
+	pkgver = 0.17.5
+	pkgrel = 1
+	url = https://github.com/DouglasdeMoura/chroncal
+	license = MIT
+	conflicts = chroncal
+	provides = chroncal
+	arch = aarch64
+	source_aarch64 = chroncal-bin_0.17.5_aarch64.tar.gz::https://github.com/DouglasdeMoura/chroncal/releases/download/v0.17.5/chroncal_0.17.5_linux_arm64.tar.gz
+	sha256sums_aarch64 = 0c5477098e880844a16700cd2bf8d25506267960be545cbd045c0285e0b6da65
+	arch = armv7h
+	source_armv7h = chroncal-bin_0.17.5_armv7h.tar.gz::https://github.com/DouglasdeMoura/chroncal/releases/download/v0.17.5/chroncal_0.17.5_linux_armv7.tar.gz
+	sha256sums_armv7h = 6bd4f0b136f29e502e6b94b4aac0c5898035d169ba0a6781d1227249d881f9c5
+	arch = i686
+	source_i686 = chroncal-bin_0.17.5_i686.tar.gz::https://github.com/DouglasdeMoura/chroncal/releases/download/v0.17.5/chroncal_0.17.5_linux_386.tar.gz
+	sha256sums_i686 = e0ae4de4be83ccf82f2dbdeac352e6be27214ae595dfe59729583750988017fe
+	arch = x86_64
+	source_x86_64 = chroncal-bin_0.17.5_x86_64.tar.gz::https://github.com/DouglasdeMoura/chroncal/releases/download/v0.17.5/chroncal_0.17.5_linux_amd64.tar.gz
+	sha256sums_x86_64 = 47535730c489476d558f34c8355cb6b4cdec6fd27df9636f6aecb5c9feb7df5b
+	
+pkgname = chroncal-bin

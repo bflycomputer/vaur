@@ -1,0 +1,16 @@
+pkgbase = sq-bin
+	pkgdesc = sq data wrangler
+	pkgver = 0.55.0
+	pkgrel = 1
+	url = https://sq.io
+	license = MIT
+	conflicts = sq
+	provides = sq
+	arch = aarch64
+	source_aarch64 = https://github.com/neilotoole/sq/releases/download/v${pkgver}/sq-${pkgver}-linux-arm64.tar.gz
+	sha256sums_aarch64 = 3a99e6b1ac6f2802ce620de453259b5fc9946f52c4b8ae13e93e0c9f2722dfcc
+	arch = x86_64
+	source_x86_64 = https://github.com/neilotoole/sq/releases/download/v${pkgver}/sq-${pkgver}-linux-amd64.tar.gz
+	sha256sums_x86_64 = 38d6bb91c0fafd15f99f4d84f5792804d5b44041696f929bdee1bd5ed76e4a28
+	
+pkgname = sq-bin

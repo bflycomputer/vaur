@@ -1,0 +1,20 @@
+pkgbase = dftd4
+	pkgdesc = A Generally Applicable Atomic-Charge Dependent London Dispersion Correction
+	pkgver = 4.3.1
+	pkgrel = 1
+	url = https://github.com/dftd4/dftd4
+	arch = x86_64
+	license = LGPL-3.0
+	makedepends = asciidoctor
+	makedepends = gcc-fortran
+	makedepends = git
+	makedepends = meson
+	makedepends = ninja
+	makedepends = python-cffi
+	makedepends = python-setuptools
+	depends = blas
+	depends = lapack
+	source = dftd4-4.3.1.tar.gz::https://github.com/dftd4/dftd4/archive/refs/tags/v4.3.1.tar.gz
+	sha256sums = 01651dd3df06f0875ed4e710ee82f7dcb621edb262d6d22068dea818b915f5da
+
+pkgname = dftd4

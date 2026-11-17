@@ -1,0 +1,26 @@
+pkgbase = delineate
+	pkgdesc = View and edit graphs
+	pkgver = 0.1.2
+	pkgrel = 1
+	url = https://github.com/SeaDve/Delineate
+	arch = x86_64
+	license = GPL-3.0-or-later
+	makedepends = git
+	makedepends = meson
+	makedepends = rust
+	depends = graphene
+	depends = glib2
+	depends = gdk-pixbuf2
+	depends = gtk4
+	depends = gtksourceview5
+	depends = hicolor-icon-theme
+	depends = dconf
+	depends = glibc
+	depends = gcc-libs
+	depends = libadwaita
+	depends = webkitgtk-6.0
+	options = !lto
+	source = git+https://github.com/SeaDve/Delineate.git#tag=v0.1.2
+	sha256sums = 5ea8a08ee1aeec5078e9a90d909e268a8e90a358024da8c510f5aea77cc19c76
+
+pkgname = delineate

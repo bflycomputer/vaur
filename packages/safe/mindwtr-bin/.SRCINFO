@@ -1,0 +1,17 @@
+pkgbase = mindwtr-bin
+	pkgdesc = A complete Getting Things Done (GTD) productivity system - Mind Like Water
+	pkgver = 1.3.8
+	pkgrel = 1
+	url = https://github.com/dongdongbh/Mindwtr
+	arch = x86_64
+	license = AGPL3
+	depends = webkit2gtk-4.1
+	depends = gtk3
+	depends = libappindicator-gtk3
+	optdepends = evolution-data-server: GNOME system calendar integration
+	provides = mindwtr
+	conflicts = mindwtr
+	source_x86_64 = https://github.com/dongdongbh/Mindwtr/releases/download/v1.3.8/mindwtr_1.3.8_amd64.deb
+	sha256sums_x86_64 = c60522e596b4c27ee4ac974cc54f7f4d08113f197885f00ed256a9dba770acac
+
+pkgname = mindwtr-bin

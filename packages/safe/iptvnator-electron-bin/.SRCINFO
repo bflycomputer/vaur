@@ -1,0 +1,27 @@
+pkgbase = iptvnator-electron-bin
+	pkgdesc = Cross-platform IPTV player application with multiple features, such as support of m3u and m3u8 playlists, favorites, TV guide, TV archive/catchup and more.
+	pkgver = 0.25.0
+	pkgrel = 1
+	url = https://4gray.github.io/iptvnator/
+	arch = aarch64
+	arch = armv7h
+	arch = x86_64
+	license = MIT
+	depends = electron43
+	depends = mpv
+	provides = iptvnator=0.25.0
+	conflicts = iptvnator
+	source = LICENSE-0.25.0.md::https://raw.githubusercontent.com/4gray/iptvnator/v0.25.0/LICENSE.md
+	source = iptvnator-electron.js
+	source = iptvnator-electron.sh
+	sha256sums = b60916d2da44b630140f8e933e5edff88c27285bce1a3d7d7cf2877e3ebf08c6
+	sha256sums = 562897be8a17076176f8d985c0d7bc1c685f2e7c9b3a932339ce015963243627
+	sha256sums = ace275e253744ca62d2572776df26b947f3c89616239985003126db635fc300e
+	source_aarch64 = iptvnator-electron-0.25.0-aarch64.deb::https://github.com/4gray/iptvnator/releases/download/v0.25.0/iptvnator-0.25.0-linux-arm64.deb
+	sha256sums_aarch64 = dc65f6b95e01d06d17e45dc6434a38a9d9ba4d1588234cc2a3d59f60087477d4
+	source_armv7h = iptvnator-electron-0.25.0-armv7h.deb::https://github.com/4gray/iptvnator/releases/download/v0.25.0/iptvnator-0.25.0-linux-armv7l.deb
+	sha256sums_armv7h = 143af70a1e9fa998dd977fa07b5c56a8952c767a493efddcff0f356ca24f738d
+	source_x86_64 = iptvnator-electron-0.25.0-x86_64.deb::https://github.com/4gray/iptvnator/releases/download/v0.25.0/iptvnator-0.25.0-linux-amd64.deb
+	sha256sums_x86_64 = 2d07bbdbaad76c16f1a357d29492af86099578bd81af89cd6e414992cd18ba49
+
+pkgname = iptvnator-electron-bin

@@ -1,0 +1,12 @@
+pkgbase = oopz
+	pkgdesc = OOPZ desktop client - third-party Electron package for the free online voice platform
+	pkgver = 1.0.0
+	pkgrel = 1
+	url = https://git.pysio.online/pysio/linux_oopz
+	arch = x86_64
+	license = LicenseRef-proprietary
+	depends = electron39
+	source = oopz::git+https://git.pysio.online/pysio/linux_oopz.git#commit=415970ea116c94eddde56f269fa3ea86b0534d75
+	sha256sums = 44c29660e4cdd48d8251e63bd07bd106b2589620a90a92f817cd662451e3f037
+
+pkgname = oopz

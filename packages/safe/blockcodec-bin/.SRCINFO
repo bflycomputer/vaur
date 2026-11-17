@@ -1,0 +1,15 @@
+pkgbase = blockcodec-bin
+	pkgdesc = Lossless audio codec with a SPARK-proved block decoder, per-block CRCs and fast seeking
+	pkgver = 0.1.1
+	pkgrel = 1
+	url = https://github.com/Jbsco/codec-study
+	arch = x86_64
+	license = MIT
+	license = CC-BY-4.0
+	depends = glibc
+	provides = blockcodec
+	conflicts = blockcodec
+	source = blockcodec-0.1.1.tar.gz::https://github.com/Jbsco/codec-study/releases/download/v0.1.1/blockcodec-v0.1.1-linux-x86_64.tar.gz
+	sha256sums = 0b2060575c46e7886444595b2d1f7aef893250044d037d0aa1ebe532207700bb
+
+pkgname = blockcodec-bin

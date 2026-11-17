@@ -1,0 +1,18 @@
+pkgbase = twitter-media-downloader-bin
+	pkgdesc = A tool to download media from Twitter (pre-built binary)
+	pkgver = 1.15.0
+	pkgrel = 1
+	url = https://github.com/mmpx12/twitter-media-downloader
+	arch = x86_64
+	arch = aarch64
+	license = unknown
+	depends = glibc
+	provides = twitter-media-downloader
+	conflicts = twitter-media-downloader
+	conflicts = twitter-media-downloader-git
+	source_x86_64 = https://github.com/mmpx12/twitter-media-downloader/releases/download/v1.15.0/twitter-media-downloader-v1.15.0-linux-amd64.tar.gz
+	sha256sums_x86_64 = 3c3469764a9c7d27954e944d5ae6a06324615ea2ef5a26b2f9a34c58d3262eba
+	source_aarch64 = https://github.com/mmpx12/twitter-media-downloader/releases/download/v1.15.0/twitter-media-downloader-v1.15.0-linux-arm64.tar.gz
+	sha256sums_aarch64 = fc1db9299092b74700ee76400fc0ce5714eef262dc6e2f3944934bc1d1ca49d0
+
+pkgname = twitter-media-downloader-bin

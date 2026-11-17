@@ -1,0 +1,21 @@
+pkgbase = compendium
+	pkgdesc = A user-friendly strace for x86 Linux with HTML reports
+	pkgver = 0.2.1
+	pkgrel = 1
+	url = https://crates.io/crates/compendium
+	arch = aarch64
+	arch = i686
+	arch = x86_64
+	license = MIT
+	makedepends = cargo
+	makedepends = cargo-auditable
+	makedepends = bpf
+	makedepends = clang
+	depends = libgcc
+	depends = libbpf
+	source = compendium-0.2.1.tar.gz::https://static.crates.io/crates/compendium/0.2.1/download
+	source = dynamic-linking.patch
+	sha512sums = def2d458410718934f12b123717ce196a4b37f52d94e41b2abad2522ce5b80b06a7c94ceabbcb5edcb53619152dbc9f51268d8757f001c3c3887651681b7e4eb
+	sha512sums = cd0213a05271d5cb93afcd3b1e0bdda52d6eea16664add9b9e287f480646ec18384ddc4843151916d9116caa7f119acc8bdace4082e95eb12681c885ae064624
+
+pkgname = compendium

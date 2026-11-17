@@ -1,0 +1,25 @@
+pkgbase = android-aarch64-librsvg
+	pkgdesc = SVG rendering library (Android aarch64)
+	pkgver = 2.61.3
+	pkgrel = 1
+	url = https://wiki.gnome.org/Projects/LibRsvg
+	arch = any
+	groups = android-librsvg
+	license = LGPL-2.1-or-later
+	makedepends = android-meson
+	makedepends = android-rust
+	depends = android-aarch64-cairo
+	depends = android-aarch64-freetype2
+	depends = android-aarch64-gdk-pixbuf2
+	depends = android-aarch64-glib2
+	depends = android-aarch64-harfbuzz
+	depends = android-aarch64-libxml2
+	depends = android-aarch64-pango
+	options = !strip
+	options = !buildflags
+	options = staticlibs
+	options = !emptydirs
+	source = https://gitlab.gnome.org/GNOME/librsvg/-/archive/2.61.3/librsvg-2.61.3.tar.bz2
+	md5sums = 657ad5b49f91564b77f99a9458ade171
+
+pkgname = android-aarch64-librsvg

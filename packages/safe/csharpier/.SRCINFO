@@ -1,0 +1,15 @@
+pkgbase = csharpier
+	pkgdesc = An opinionated code formatter for C#
+	pkgver = 1.4.0
+	pkgrel = 1
+	url = https://csharpier.com
+	arch = x86_64
+	license = MIT
+	makedepends = dotnet-sdk-10.0
+	depends = aspnet-runtime-10.0
+	options = !strip
+	options = !debug
+	source = csharpier-1.4.0.tar.gz::https://github.com/belav/csharpier/archive/refs/tags/1.4.0.tar.gz
+	b2sums = 7fe0c48f6f92891b52239020c707156778e957791811081eb6a658d58a02731a82d763459f9a6c8628838391299d71aa9997f02113e548d882b11e2aab896b81
+
+pkgname = csharpier

@@ -1,0 +1,20 @@
+pkgbase = turso
+	pkgdesc = An in-process SQL database, compatible with SQLite.
+	pkgver = 0.8.3
+	pkgrel = 1
+	url = https://github.com/tursodatabase/turso
+	arch = x86_64
+	arch = aarch64
+	license = MIT
+	makedepends = cargo
+	makedepends = libaegis
+	makedepends = libgit2
+	makedepends = mimalloc
+	makedepends = simsimd
+	depends = glibc
+	depends = libgcc
+	options = !lto
+	source = turso-0.8.3.tar.gz::https://github.com/tursodatabase/turso/releases/download/v0.8.3/source.tar.gz
+	sha256sums = 5a47bee73c66be9abccc92ae03d1ca519e5d706b48a2bad8945147bb388ef84c
+
+pkgname = turso

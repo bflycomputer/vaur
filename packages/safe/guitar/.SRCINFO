@@ -1,0 +1,25 @@
+pkgbase = guitar
+	pkgdesc = Open source Git GUI Client
+	pkgver = 1.4.1
+	pkgrel = 1
+	url = https://soramimi.github.io/Guitar/
+	arch = x86_64
+	arch = i686
+	arch = armv7h
+	arch = aarch64
+	license = GPL-2.0-only
+	makedepends = qt6-tools
+	makedepends = ruby
+	depends = git
+	depends = glibc
+	depends = hicolor-icon-theme
+	depends = libgcc
+	depends = libstdc++
+	depends = openssl
+	depends = qt6-base
+	depends = qt6-svg
+	depends = zlib
+	source = guitar-1.4.1.tar.gz::https://github.com/soramimi/Guitar/archive/v1.4.1.tar.gz
+	sha256sums = 892d4123337adda4e8fe27223bb953373c198a115a91acc6f08ea5fd9bd974f6
+
+pkgname = guitar

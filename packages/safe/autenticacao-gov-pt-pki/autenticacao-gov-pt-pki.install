@@ -1,0 +1,14 @@
+set -e
+
+post_upgrade() {
+	post_install
+}
+
+post_install() {
+	trust extract-compat
+}
+
+pre_remove() {
+	trust extract-compat
+}
+

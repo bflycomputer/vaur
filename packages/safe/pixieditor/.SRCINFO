@@ -1,0 +1,28 @@
+pkgbase = pixieditor
+	pkgdesc = All-in-one solution for 2D image editing
+	pkgver = 2.1.0.23
+	pkgrel = 1
+	url = https://pixieditor.net
+	arch = aarch64
+	arch = x86_64
+	license = LGPL-3.0-or-later
+	makedepends = dotnet-sdk-8.0-bin
+	makedepends = git
+	depends = dotnet-runtime-8.0
+	depends = ffmpeg
+	depends = hicolor-icon-theme
+	depends = xdg-utils
+	options = !strip
+	options = !debug
+	source = PixiEditor::git+https://github.com/PixiEditor/PixiEditor.git#tag=2.1.0.23
+	source = PixiEditor-PixiDocks::git+https://github.com/PixiEditor/PixiDocks.git
+	source = PixiEditor-PixiParser::git+https://github.com/PixiEditor/PixiParser.git
+	source = PixiEditor-Drawie::git+https://github.com/PixiEditor/Drawie.git
+	source = PixiEditor-ColorPicker::git+https://github.com/PixiEditor/ColorPicker.git
+	b2sums = bcfc0db42413fa56494a4a92cd483a8d34166118a6b0a672fd308c1bea5eea83b5594454015506df8ad78c608b7b234c82692b0d174f5929d468c3c2f89b19cd
+	b2sums = SKIP
+	b2sums = SKIP
+	b2sums = SKIP
+	b2sums = SKIP
+
+pkgname = pixieditor

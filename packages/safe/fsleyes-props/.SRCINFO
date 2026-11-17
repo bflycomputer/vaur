@@ -1,0 +1,22 @@
+pkgbase = fsleyes-props
+	pkgdesc = The fsleyes-props project is an event programming framework, which includes the ability for automatic CLI generation and, optionally, automatic GUI generation (if wxPython is present). It is used by FSLeyes.
+	pkgver = 1.13.0
+	pkgrel = 1
+	url = https://fsl.fmrib.ox.ac.uk/fsl/fslwiki/FSLeyes
+	arch = any
+	license = Apache
+	makedepends = python-six
+	makedepends = python-numpy
+	makedepends = python-matplotlib
+	makedepends = python-deprecation
+	makedepends = python-wxpython
+	makedepends = fslpy>=3.27.0
+	makedepends = fsleyes-widgets>=0.17.0
+	makedepends = python-build
+	makedepends = python-installer
+	makedepends = python-wheel
+	depends = python
+	source = https://git.fmrib.ox.ac.uk/fsl/fsleyes/props/-/archive/1.13.0/props-1.13.0.tar.gz
+	sha256sums = 9c3a0f2bcf11986925f0ec927c351934a3a529ed56b1b4cbf7db63ddb9889572
+
+pkgname = fsleyes-props

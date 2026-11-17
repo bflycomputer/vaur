@@ -1,0 +1,19 @@
+pkgbase = kftray-appimage
+	pkgdesc = kubectl port forward manager, with support for UDP and proxy connections through k8s clusters
+	pkgver = 0.34.0
+	pkgrel = 1
+	url = https://github.com/aslafy-z/aur-packages
+	arch = x86_64
+	arch = aarch64
+	license = GPL-3.0-only
+	depends = hicolor-icon-theme
+	provides = kftray
+	conflicts = kftray
+	options = !strip
+	options = !debug
+	source_x86_64 = kftray-0.34.0.AppImage::https://github.com/hcavarsan/kftray/releases/download/v0.34.0/kftray_0.34.0_amd64.AppImage
+	sha256sums_x86_64 = dd0f276edcbf384a17f514f361f51cef7aa18cbf521d4bef9239edd53b024e41
+	source_aarch64 = kftray-0.34.0.AppImage::https://github.com/hcavarsan/kftray/releases/download/v0.34.0/kftray_0.34.0_aarch64.AppImage
+	sha256sums_aarch64 = f4efffb4705696f9c6bfe495939e74df3d75ebc70815a6bb99dd2053812a58ce
+
+pkgname = kftray-appimage

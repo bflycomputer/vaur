@@ -1,0 +1,18 @@
+pkgbase = tailor-cli
+	pkgdesc = CLI for controlling tailor-daemon (part of tuxedo-rs)
+	pkgver = 0.3.2
+	pkgrel = 1
+	url = https://github.com/AaronErhardt/tuxedo-rs
+	arch = x86_64
+	groups = tuxedo-rs
+	license = GPL-2.0-or-later
+	makedepends = git
+	makedepends = cargo
+	depends = glibc
+	depends = libgcc
+	depends = tailord=0.3.0
+	provides = tailor-cli
+	source = tailor-cli::git+https://github.com/AaronErhardt/tuxedo-rs#tag=tailor-v0.3.2
+	sha256sums = 50ceaa0040abfd515c7b2532f6969bb5b6392fb4dc71c6e63016e453a6294970
+
+pkgname = tailor-cli

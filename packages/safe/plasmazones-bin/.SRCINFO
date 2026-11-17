@@ -1,0 +1,30 @@
+pkgbase = plasmazones-bin
+	pkgdesc = Window snapping, tiling and scrolling for KDE Plasma (binary)
+	pkgver = 3.5.5
+	pkgrel = 1
+	url = https://github.com/fuddlesworth/PlasmaZones
+	install = plasmazones.install
+	arch = x86_64
+	license = GPL-3.0-or-later
+	license = LGPL-2.1-or-later
+	depends = qt6-base
+	depends = qt6-declarative
+	depends = qt6-shadertools
+	depends = qt6-svg
+	depends = kconfig
+	depends = kconfigwidgets
+	depends = kirigami
+	depends = kcmutils
+	depends = kglobalaccel
+	depends = kcolorscheme
+	depends = qt6-wayland
+	depends = kwin>=6.7.0
+	optdepends = plasma-activities: activity-based layouts
+	optdepends = hwdata: readable GPU names in the rendering device picker
+	provides = plasmazones
+	conflicts = plasmazones
+	conflicts = plasmazones-git
+	source = plasmazones-bin-3.5.5-1.tar.gz::https://github.com/fuddlesworth/PlasmaZones/releases/download/v3.5.5/plasmazones-3.5.5-linux-x86_64.tar.gz
+	sha256sums = 58a7d027a6d7c3938df516fcf4313aab7801448d74cbf02da7135024daabf77b
+
+pkgname = plasmazones-bin

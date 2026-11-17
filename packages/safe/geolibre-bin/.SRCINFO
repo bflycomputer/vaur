@@ -1,0 +1,20 @@
+pkgbase = geolibre-bin
+	pkgdesc = Lightweight, cloud-native GIS platform for visualizing and analyzing geospatial data
+	pkgver = 3.8.0
+	pkgrel = 1
+	url = https://geolibre.app/
+	arch = x86_64
+	license = MIT
+	depends = webkit2gtk-4.1
+	depends = gtk3
+	depends = libayatana-appindicator
+	optdepends = xdotool: global keyboard shortcuts
+	provides = geolibre
+	conflicts = geolibre
+	noextract = geolibre-bin-3.8.0.deb
+	options = !strip
+	options = !debug
+	source = geolibre-bin-3.8.0.deb::https://github.com/opengeos/GeoLibre/releases/download/v3.8.0/GeoLibre.Desktop_3.8.0_amd64.deb
+	sha256sums = 8a57695b768b6ad972bb9e3b91420c709e155d66d7956f6e63606d0466c78c80
+
+pkgname = geolibre-bin

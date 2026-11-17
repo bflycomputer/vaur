@@ -1,0 +1,15 @@
+pkgbase = joystickwake
+	pkgdesc = A joystick-aware screen waker
+	pkgver = 1.0
+	pkgrel = 1
+	url = https://codeberg.org/forestix/joystickwake
+	arch = any
+	license = MIT
+	makedepends = python-setuptools
+	depends = python
+	depends = python-pyudev
+	conflicts = joystickwake
+	source = https://codeberg.org/forestix/joystickwake/archive/v1.0.tar.gz
+	sha256sums = 828a44b40ce979ce630b06d80b10cd25c2ded2c46954c7dc1eb1b6bcd0b81dde
+
+pkgname = joystickwake

@@ -1,0 +1,18 @@
+pkgbase = httptoolkit
+	pkgdesc = Beautiful, cross-platform & open-source HTTP(S) proxy, analyzer and client.
+	pkgver = 1.27.4
+	pkgrel = 1
+	epoch = 1
+	url = https://httptoolkit.com/
+	arch = x86_64
+	license = AGPL-3.0-or-later
+	makedepends = git
+	makedepends = npm
+	depends = electron42
+	depends = python
+	source = httptoolkit-1.27.4.tar.gz::https://github.com/httptoolkit/httptoolkit-desktop/archive/refs/tags/v1.27.4.tar.gz
+	source = httptoolkit.desktop
+	sha256sums = 02647a25d60ba6fcfd983d64c684f733e297051e68e94eb3d33fbc8739e97dc3
+	sha256sums = e8a8fd3ce7983753d3c990402c079a7876aad9b08e1822b5494ce4abdfc1a544
+
+pkgname = httptoolkit

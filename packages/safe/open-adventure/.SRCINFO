@@ -1,0 +1,17 @@
+pkgbase = open-adventure
+	pkgdesc = Port of the 'Colossal Cave Adventure' text-based adventure game
+	pkgver = 1.21
+	pkgrel = 1
+	url = http://www.catb.org/~esr/open-adventure/
+	arch = i686
+	arch = x86_64
+	license = BSD
+	makedepends = python
+	makedepends = python-yaml
+	makedepends = asciidoc
+	makedepends = libedit
+	conflicts = advent
+	source = https://gitlab.com/esr/open-adventure/-/archive/1.21/open-adventure-1.21.tar.bz2
+	sha256sums = 8ddff48254f868999957bef5f9a1606140d8cacae4a4d87f676fd819876e57c6
+
+pkgname = open-adventure

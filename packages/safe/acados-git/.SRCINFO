@@ -1,0 +1,20 @@
+pkgbase = acados-git
+	pkgdesc = Fast and embedded solvers for nonlinear optimal control
+	pkgver = 0.6.0.r55.gf186f2a
+	pkgrel = 2
+	url = https://github.com/acados/acados
+	arch = i686
+	arch = x86_64
+	license = BSD-2-Clause
+	makedepends = git
+	makedepends = cmake
+	optdepends = casadi
+	optdepends = coin-or-qpoases
+	optdepends = osqp
+	optdepends = blasfeo
+	optdepends = hpipm
+	provides = acados
+	source = git+https://github.com/acados/acados
+	sha256sums = SKIP
+
+pkgname = acados-git

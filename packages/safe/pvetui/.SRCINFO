@@ -1,0 +1,19 @@
+pkgbase = pvetui
+	pkgdesc = A terminal user interface (TUI) for Proxmox VE
+	pkgver = 1.4.5
+	pkgrel = 1
+	url = https://github.com/devnullvoid/pvetui
+	arch = aarch64
+	arch = x86_64
+	license = MIT
+	makedepends = git
+	makedepends = go
+	depends = glibc
+	optdepends = kitty: Better terminal support
+	optdepends = alacritty: Better terminal support
+	conflicts = pvetui-bin
+	conflicts = pvetui-git
+	source = pvetui-1.4.5.tar.gz::https://github.com/devnullvoid/pvetui/archive/v1.4.5.tar.gz
+	sha256sums = 9d9c5ff1c1916c0b554f67dc766b3ac87897190b5ea95ca99b3f4a122419b5e5
+
+pkgname = pvetui

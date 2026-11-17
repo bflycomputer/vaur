@@ -1,0 +1,22 @@
+pkgbase = wayscriber-configurator
+	pkgdesc = GUI configurator for wayscriber (GTK4/libadwaita)
+	pkgver = 0.9.31
+	pkgrel = 1
+	url = https://wayscriber.com
+	arch = x86_64
+	arch = aarch64
+	license = MIT
+	makedepends = cargo
+	depends = cairo
+	depends = wayland
+	depends = pango
+	depends = gtk4
+	depends = libadwaita>=1.4
+	depends = gcc-libs
+	depends = glibc
+	depends = libxkbcommon
+	optdepends = wayscriber: integrate with the running daemon and CLI
+	source = wayscriber-0.9.31.tar.gz::https://github.com/devmobasa/wayscriber/archive/refs/tags/v0.9.31.tar.gz
+	sha256sums = 9fefedc78d3b56e0b0d2cebc54800fba78f3d93342556ba09a6c06a0276af1a6
+
+pkgname = wayscriber-configurator

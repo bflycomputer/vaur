@@ -1,0 +1,22 @@
+pkgbase = ghidra-mcp
+	pkgdesc = Production-ready Model Context Protocol server for Ghidra reverse engineering platform
+	pkgver = 6.0.0
+	pkgrel = 2
+	url = https://github.com/bethington/ghidra-mcp
+	install = ghidra-mcp.install
+	arch = any
+	license = Apache-2.0
+	makedepends = maven
+	makedepends = java-environment=21
+	makedepends = python-build
+	makedepends = python-installer
+	makedepends = python-hatchling
+	depends = ghidra=12.1.2
+	depends = python
+	depends = python-mcp
+	provides = ghidra-mcp
+	conflicts = ghidra-mcp-git
+	source = ghidra-mcp-6.0.0.tar.gz::https://github.com/bethington/ghidra-mcp/archive/refs/tags/v6.0.0.tar.gz
+	sha256sums = 2f62806b7a5e139d791c9d55e04893d68981be2fcc7fd987fa93a391a0956c0f
+
+pkgname = ghidra-mcp

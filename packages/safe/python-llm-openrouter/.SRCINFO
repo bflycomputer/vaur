@@ -1,0 +1,22 @@
+pkgbase = python-llm-openrouter
+	pkgdesc = LLM plugin for models hosted by OpenRouter
+	pkgver = 0.6
+	pkgrel = 1
+	url = https://github.com/simonw/llm-openrouter
+	arch = any
+	license = Apache-2.0
+	checkdepends = python-inline-snapshot
+	checkdepends = python-pytest
+	checkdepends = python-pytest-recording
+	makedepends = python-build
+	makedepends = python-installer
+	makedepends = python-setuptools
+	depends = python
+	depends = python-click
+	depends = python-httpx
+	depends = python-llm
+	depends = python-pydantic
+	source = llm-openrouter-0.6.tar.gz::https://github.com/simonw/llm-openrouter/archive/0.6.tar.gz
+	sha512sums = 3596a45405dc7604273b400eb06546a72cc49e33630a6443f158b883694907886a05bda812f097ae22376325abc10bd900eb0e41b18aadfd0e4cddc61ef092c2
+
+pkgname = python-llm-openrouter

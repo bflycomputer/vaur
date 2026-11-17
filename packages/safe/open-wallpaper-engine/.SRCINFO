@@ -1,0 +1,45 @@
+pkgbase = open-wallpaper-engine
+	pkgdesc = Open source scene renderer, mostly for linux.
+	pkgver = 0.3.3
+	pkgrel = 1
+	url = https://github.com/waywallen/open-wallpaper-engine
+	arch = x86_64
+	license = GPL-2.0-only
+	makedepends = lito
+	makedepends = cmake>4.3.1
+	makedepends = ninja
+	makedepends = git
+	makedepends = clang>=22
+	makedepends = lld
+	makedepends = llvm
+	makedepends = eigen
+	makedepends = vulkan-headers
+	makedepends = waywallen-display
+	depends = libgcc
+	depends = libstdc++
+	depends = glibc
+	depends = lz4
+	depends = freetype2
+	depends = ffmpeg
+	depends = vulkan-icd-loader
+	depends = libglvnd
+	depends = waywallen>=0.5.0
+	depends = cef
+	depends = glslang
+	depends = fontconfig
+	depends = quickjs-ng
+	depends = glfw
+	depends = wayland
+	options = !lto
+	source = git+https://github.com/waywallen/open-wallpaper-engine.git#tag=v0.3.3
+	source = git+https://github.com/hypengw/wavsen.git#commit=92f37f4748a17a36f946e64c8a4a0880cc9fbe23
+	source = git+https://github.com/vecren/vrento.git#commit=550e3c1f44ccafc064eb6b4b0b320764f5b65692
+	source = git+https://github.com/vecren/vectext.git#commit=36fc965d8cb418f9dc17d31683dc268dabb52cb2
+	source = 0001-lito-Use-system-cef.patch
+	sha256sums = ed5704d45ccf8cf6551bf33acb0d2b36b1af384090ce94ecffcf1c1a37019be5
+	sha256sums = b745db138636443c8fcdf08f3265580369d1fa3eafa64e5c0821b05a7070056c
+	sha256sums = fabb2fa38be16ff0f8facc1779249ce64bf5a9e05f4848082c27be8b16be0ef0
+	sha256sums = d710ad4ce7b565c8a07042f5e054545ffe732013919637fa824603d86eaad293
+	sha256sums = 3629af4ae0b17d055fa869f3613f9dc975e4c5e084fa9fc0e993f2f27d812212
+
+pkgname = open-wallpaper-engine

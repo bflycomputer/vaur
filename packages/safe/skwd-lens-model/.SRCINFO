@@ -1,0 +1,17 @@
+pkgbase = skwd-lens-model
+	pkgdesc = Default SigLIP 2 semantic model pack for Skwd Lens
+	pkgver = 1.0.0
+	pkgrel = 2
+	url = https://github.com/liixini/skwd-lens
+	arch = x86_64
+	license = Apache-2.0
+	license = CC-BY-4.0
+	license = MIT
+	depends = gcc-libs
+	depends = glibc
+	options = !strip
+	options = !debug
+	source = skwd-lens-model-1.0.0.tar.xz::https://github.com/liixini/skwd-lens-model/releases/download/v1.0.0/skwd-lens-model-1.0.0.tar.xz
+	sha256sums = fcaabfe14ed4ce26eb50662f8155420439834f30313a80d41edb516ca2e2a0da
+
+pkgname = skwd-lens-model

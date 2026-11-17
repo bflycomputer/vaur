@@ -1,0 +1,17 @@
+pkgbase = needle-cli
+	pkgdesc = TUI that highlights the GitHub PRs that need you
+	pkgver = 0.15.0
+	pkgrel = 1
+	url = https://github.com/cesarferreira/needle
+	arch = x86_64
+	arch = aarch64
+	license = MIT
+	makedepends = rust
+	depends = glibc
+	depends = gcc-libs
+	provides = needle
+	conflicts = needle
+	source = needle-0.15.0.crate::https://crates.io/api/v1/crates/needle-cli/0.15.0/download
+	sha256sums = 883e5b2f22e6e1c6efbe4d915bdb18ae5dc6c6e04c318ab048ca535af593f2fe
+
+pkgname = needle-cli

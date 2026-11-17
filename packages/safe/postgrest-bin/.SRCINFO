@@ -1,0 +1,15 @@
+pkgbase = postgrest-bin
+	pkgdesc = Serve a RESTful API from any Postgres database
+	pkgver = 16.3
+	pkgrel = 1
+	url = https://github.com/PostgREST/postgrest
+	arch = x86_64
+	license = MIT
+	depends = postgresql-libs>=13
+	provides = postgrest
+	provides = postgrest-bin
+	conflicts = postgrest
+	source = https://github.com/PostgREST/postgrest/releases/download/v16.3/postgrest-v16.3-linux-static-x86-64.tar.xz
+	sha512sums = d181ca8f3d41f147451b14f73aa14fa252c58fa24948d1220706e172f2850543fd8992dfd78791503609457f814a691fd583c6bb0eb4b14a20a6bd2a6b12e8aa
+
+pkgname = postgrest-bin

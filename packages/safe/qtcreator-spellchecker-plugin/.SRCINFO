@@ -1,0 +1,17 @@
+pkgbase = qtcreator-spellchecker-plugin
+	pkgdesc = Spell Checker plugin for the Qt Creator IDE
+	pkgver = 3.12.1
+	pkgrel = 1
+	url = https://github.com/CJCombrink/SpellChecker-Plugin
+	arch = x86_64
+	groups = qt
+	license = LGPL-3.0-only
+	license = GPL-3.0-only
+	makedepends = cmake
+	makedepends = qtcreator-devel>=19.0.0
+	depends = qtcreator>=19.0.0
+	depends = hunspell
+	source = qtcreator-spellchecker-plugin-3.12.1.tar.gzr::https://github.com/CJCombrink/SpellChecker-Plugin/archive/v3.12.1.tar.gz
+	sha256sums = 1a26f8cafc9e5e41e95608adf094b3c18572f9de0255b1f54822fb588c46fdda
+
+pkgname = qtcreator-spellchecker-plugin

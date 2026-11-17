@@ -1,0 +1,21 @@
+pkgbase = picolisp
+	pkgdesc = Fast and tiny 64-bit Lisp interpreter: OO, dynamic and functional (database, prolog, coroutines).
+	pkgver = 26.6
+	pkgrel = 2
+	url = https://picolisp.com
+	arch = x86_64
+	license = MIT
+	makedepends = git
+	makedepends = clang
+	makedepends = llvm
+	makedepends = make
+	depends = glibc
+	depends = bash
+	depends = openssl
+	depends = libffi
+	depends = readline
+	depends = ncurses
+	source = https://software-lab.de/picoLisp-26.6.tgz
+	sha256sums = 2642d28908fa7a69d8bf49519396df85f922781d1c41d8eaceca77bb457ab712
+
+pkgname = picolisp

@@ -1,0 +1,20 @@
+pkgbase = courier-maildrop-minimal
+	pkgdesc = Mail delivery agent with filtering abilities
+	pkgver = 4.0.5
+	pkgrel = 1
+	url = https://www.courier-mta.org/maildrop/
+	arch = x86_64
+	license = GPL3
+	depends = courier-unicode
+	depends = libidn2
+	depends = pcre2
+	optdepends = courier-authlib: for LDAP, MySQL or PostgreSQL based mail authentication
+	conflicts = courier-maildrop
+	conflicts = courier-mta
+	source = https://downloads.sourceforge.net/project/courier/maildrop/4.0.5/maildrop-4.0.5.tar.bz2
+	source = https://downloads.sourceforge.net/project/courier/maildrop/4.0.5/maildrop-4.0.5.tar.bz2.sig
+	validpgpkeys = 6EA6428B24FF7A696EF9A4838A60F828A23652E2
+	sha512sums = cb78fc43faed0dbcdde04f5b438dadad1200530ca22920e5792c46bfc6cda872c5d5efadd06c67acddc18dea226b73dcd24f26276a6b9e7390a0a1d12704c885
+	sha512sums = SKIP
+
+pkgname = courier-maildrop-minimal

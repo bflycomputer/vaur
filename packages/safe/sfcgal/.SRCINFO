@@ -1,0 +1,24 @@
+pkgbase = sfcgal
+	pkgdesc = Wrapper around the CGAL library that intents to implement 2D and 3D operations on OGC standards models
+	pkgver = 2.3.0
+	pkgrel = 2
+	url = https://gitlab.com/Oslandia/SFCGAL
+	arch = i686
+	arch = x86_64
+	license = GPLv2+
+	makedepends = git
+	makedepends = cmake
+	makedepends = boost
+	depends = cgal
+	depends = boost-libs
+	depends = gmp
+	depends = mpfr
+	depends = openscenegraph
+	depends = eigen
+	provides = sfcgal
+	source = https://gitlab.com/Oslandia/sfcgal/-/archive/v2.3.0/SFCGAL-v2.3.0.tar.gz
+	source = fix_boos189.patch::https://gitlab.com/sfcgal/SFCGAL/-/merge_requests/539.patch
+	sha256sums = 5f6aa1838e5ae31523ebf410cde0240b7a88d7e062b7ffff945e4fae2aaba0fa
+	sha256sums = c65259a0d4916083fa8b0a5ab57f6d7f781d5a9739b25a8c254f5ae4edd2cc98
+
+pkgname = sfcgal

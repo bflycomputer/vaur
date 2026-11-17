@@ -1,0 +1,20 @@
+pkgbase = aceround-apply-bin
+	pkgdesc = AceRound Auto Apply — AI job applications on company career sites, in your own browser, with every step visible
+	pkgver = 0.3.11
+	pkgrel = 1
+	url = https://www.aceround.app/auto-apply
+	install = aceround-apply-bin.install
+	arch = x86_64
+	license = LicenseRef-proprietary
+	depends = webkit2gtk-4.1
+	depends = gtk3
+	depends = libayatana-appindicator
+	provides = aceround-apply
+	conflicts = aceround-apply
+	noextract = aceround-apply-0.3.11-amd64.deb
+	options = !strip
+	options = !debug
+	source = aceround-apply-0.3.11-amd64.deb::https://dl.aceround.app/apply/aceround-apply-0.3.11-amd64.deb
+	sha256sums = d0a377aa834cf48c91182fdf12e32215631984b78e693553e08b6e62aeff5aee
+
+pkgname = aceround-apply-bin

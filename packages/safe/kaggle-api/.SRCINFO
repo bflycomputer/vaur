@@ -1,0 +1,26 @@
+pkgbase = kaggle-api
+	pkgdesc = Kaggle API CLI
+	pkgver = 2.2.5
+	pkgrel = 1
+	url = https://github.com/Kaggle/kaggle-api
+	arch = any
+	license = Apache
+	makedepends = python-build
+	makedepends = python-installer
+	makedepends = python-wheel
+	makedepends = python-setuptools
+	makedepends = python-hatchling
+	depends = python
+	depends = python-urllib3
+	depends = python-dateutil
+	depends = python-requests
+	depends = python-tqdm
+	depends = python-slugify
+	depends = python-bleach
+	depends = python-protobuf
+	depends = python-packaging
+	depends = python-kagglesdk
+	source = https://files.pythonhosted.org/packages/source/k/kaggle/kaggle-2.2.5.tar.gz
+	sha256sums = edb4298fbfddbdfcf020072a8971bd335e247191ebb4ab70ee4c6d30f6ecb9fa
+
+pkgname = kaggle-api

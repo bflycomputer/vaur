@@ -1,0 +1,31 @@
+pkgbase = yacreader-poppler
+	pkgdesc = Comic reader for cross-platform reading and managing your digital comic collection, using poppler for PDF
+	pkgver = 10.4.0
+	pkgrel = 1
+	url = https://github.com/YACReader/yacreader
+	arch = x86_64
+	license = GPL-3.0-only
+	makedepends = cmake
+	makedepends = git
+	makedepends = qt6-tools
+	makedepends = vulkan-headers
+	depends = glibc
+	depends = hicolor-icon-theme
+	depends = libgcc
+	depends = libstdc++
+	depends = libunarr
+	depends = poppler-qt6
+	depends = qt6-5compat
+	depends = qt6-base
+	depends = qt6-declarative
+	depends = qt6-speech
+	depends = qt6-svg
+	optdepends = libspeechd: text-to-speech plugin
+	optdepends = qt6-imageformats: Support for extra image formats
+	optdepends = qrencode: YACReaderLibrary server info qr codes
+	provides = yacreader
+	conflicts = yacreader
+	source = git+https://github.com/YACReader/yacreader.git#tag=10.4.0
+	sha256sums = 6e90e967ab0c8607867eb147b14ae5d8380ad0ca600374e9bd67170b3c9383f4
+
+pkgname = yacreader-poppler

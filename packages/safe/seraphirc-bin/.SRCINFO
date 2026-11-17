@@ -1,0 +1,23 @@
+pkgbase = seraphirc-bin
+	pkgdesc = Modern desktop IRC client built with Go and Wails (prebuilt binary)
+	pkgver = 6.0.30
+	pkgrel = 1
+	url = https://www.seraphirc.chat/
+	arch = x86_64
+	license = custom
+	depends = desktop-file-utils
+	depends = gnome-keyring
+	depends = gst-libav
+	depends = gst-plugins-base
+	depends = gst-plugins-good
+	depends = gtk4
+	depends = hicolor-icon-theme
+	depends = libsecret
+	depends = webkitgtk-6.0
+	provides = seraphirc
+	conflicts = seraphirc
+	options = !strip
+	source = seraphirc_6.0.30_amd64.deb::https://github.com/seraphirc/seraphirc-download/releases/download/v6.0.30/seraphirc_6.0.30_amd64.deb
+	sha256sums = c0c55ffa27483abd43d5635de188d640c8bf4202a78ef611e11d14fa63025f06
+
+pkgname = seraphirc-bin

@@ -1,0 +1,18 @@
+pkgbase = python-django-ipware
+	pkgdesc = A Django application to retrieve clients IP address
+	pkgver = 8.0.0
+	pkgrel = 1
+	url = https://github.com/un33k/django-ipware
+	arch = any
+	license = MIT
+	makedepends = python-build
+	makedepends = python-installer
+	makedepends = python-setuptools
+	makedepends = python-wheel
+	depends = python
+	depends = python-django
+	depends = python-ipware
+	source = https://github.com/un33k/django-ipware/archive/refs/tags/v8.0.0.tar.gz
+	sha256sums = 39c722fd977367a916d430880b6fbdf4407533ecfaf43b10d6ec6e32473dddc6
+
+pkgname = python-django-ipware

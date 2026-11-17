@@ -1,0 +1,16 @@
+pkgbase = evcxr_jupyter
+	pkgdesc = A Jupyter Kernel for the Rust programming language.
+	pkgver = 0.22.0
+	pkgrel = 2
+	url = https://github.com/google/evcxr/tree/main/evcxr_jupyter
+	arch = x86_64
+	license = Apache
+	makedepends = cargo
+	makedepends = cmake
+	depends = rust
+	depends = jupyter-notebook
+	options = !lto
+	source = 0.22.0.tar.gz::https://static.crates.io/crates/evcxr_jupyter/evcxr_jupyter-0.22.0.crate
+	sha256sums = 3ce0d7b3058f68a9673df4f1266b641942fea0ec131881d095306e509a382764
+
+pkgname = evcxr_jupyter

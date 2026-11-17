@@ -1,0 +1,23 @@
+pkgbase = coova-chilli-arch
+	pkgdesc = An open-source software access controller
+	pkgver = 1.9
+	pkgrel = 1
+	url = https://coova.github.io/
+	install = chilli.install
+	arch = x86_64
+	license = GPL-2.0-or-later
+	makedepends = gengetopt
+	depends = curl
+	depends = libpcap
+	depends = openssl
+	optdepends = python: for chilli helper scripts
+	provides = coova-chilli
+	conflicts = coova-chilli
+	replaces = coova-chilli
+	backup = etc/chilli.conf
+	source = coova-chilli-arch-1.9.tar.gz::https://github.com/coova/coova-chilli/archive/1.9.tar.gz
+	source = chilli.service
+	sha256sums = 78b58189a3f031ab7b6346fe814bd64337940fe1fdbb7e45e32a32f146e7d421
+	sha256sums = f93473100b7c09898f2450cdddc1a2f9cd2317fb5943f7dd4962c4fde2ba8865
+
+pkgname = coova-chilli-arch

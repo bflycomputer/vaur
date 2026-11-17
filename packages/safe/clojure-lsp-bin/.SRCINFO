@@ -1,0 +1,20 @@
+pkgbase = clojure-lsp-bin
+	pkgdesc = Language Server (LSP) for Clojure
+	pkgver = 2026.10.15_11.42.38
+	pkgrel = 1
+	epoch = 2
+	url = https://github.com/clojure-lsp/clojure-lsp
+	arch = x86_64
+	arch = aarch64
+	license = MIT
+	depends = gcc-libs
+	depends = zlib
+	provides = clojure-lsp
+	conflicts = clojure-lsp
+	options = !debug
+	source_x86_64 = clojure-lsp-bin-2026.10.15_11.42.38-native-static-linux-amd64.zip::https://github.com/clojure-lsp/clojure-lsp/releases/download/2026.10.15-11.42.38/clojure-lsp-native-static-linux-amd64.zip
+	sha256sums_x86_64 = 81fa5cc4aeef09fd14e94b9913d3e46a47c32f39096d60c49b27f3609912c44a
+	source_aarch64 = clojure-lsp-bin-2026.10.15_11.42.38-native-linux-aarch64.zip::https://github.com/clojure-lsp/clojure-lsp/releases/download/2026.10.15-11.42.38/clojure-lsp-native-linux-aarch64.zip
+	sha256sums_aarch64 = 232ac0cd191070a3b7b5532135ec9f97217b82324de7e97da0b1bf81353a3c94
+
+pkgname = clojure-lsp-bin

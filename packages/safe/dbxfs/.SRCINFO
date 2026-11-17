@@ -1,0 +1,25 @@
+pkgbase = dbxfs
+	pkgdesc = User-space file system for Dropbox
+	pkgver = 2.1.2
+	pkgrel = 1
+	url = https://thelig.ht/code/dbxfs
+	arch = x86_64
+	license = GPL-3.0-or-later
+	makedepends = python-build
+	makedepends = python-installer
+	makedepends = python-setuptools
+	makedepends = python-wheel
+	depends = fuse2
+	depends = python-block_tracing
+	depends = python-dropbox
+	depends = python-platformdirs
+	depends = python-privy
+	depends = python-psutil
+	depends = python-sentry_sdk
+	depends = python-userspacefs
+	source = https://files.pythonhosted.org/packages/source/d/dbxfs/dbxfs-2.1.2.tar.gz
+	source = update-check.patch
+	sha256sums = 8ee5586a4d1b13d6ac1dae81b2a5fb34f877f092302df565ae7ca99488d112d3
+	sha256sums = b00af1f372b4f420d4e2cb8bf446e5e654db74aeee32636e008cab537968c755
+
+pkgname = dbxfs

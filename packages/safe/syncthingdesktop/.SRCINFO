@@ -1,0 +1,20 @@
+pkgbase = syncthingdesktop
+	pkgdesc = Unnofficial Syncthing desktop application
+	pkgver = 1.0.8
+	pkgrel = 1
+	url = https://gitlab.com/linuxbombay/syncthingdesktop
+	arch = x86_64
+	arch = aarch64
+	license = GPL
+	makedepends = unzip
+	depends = libelectron-electron-meta
+	depends = libelectron>=2025.1
+	depends = nss
+	depends = gtk3
+	depends = libxss
+	depends = git
+	depends = syncthing
+	source = https://gitlab.com/linuxbombay/syncthingdesktop/application/-/archive/1.0.8/application-1.0.8.tar.bz2
+	sha256sums = 7883895d9b13351e6bf9ec38fd32401a7187b6d9ae5a2ab0fd342bda0b100018
+
+pkgname = syncthingdesktop

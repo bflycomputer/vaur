@@ -1,0 +1,30 @@
+pkgbase = dbdelve-bin
+	pkgdesc = A modern and performant database client for PostgreSQL, MySQL and SQLite
+	pkgver = 0.7.3
+	pkgrel = 1
+	url = https://github.com/ShayanAbbas1/dbdelve
+	arch = x86_64
+	arch = aarch64
+	license = MIT
+	license = OFL-1.1
+	depends = glibc
+	depends = gcc-libs
+	depends = hicolor-icon-theme
+	depends = libxcb
+	depends = libxkbcommon
+	depends = libxkbcommon-x11
+	depends = libglvnd
+	depends = vulkan-icd-loader
+	depends = wayland
+	optdepends = org.freedesktop.secrets: store database passwords in a Secret Service keyring
+	optdepends = xdg-desktop-portal: file export dialogs
+	provides = dbdelve=0.7.3
+	conflicts = dbdelve
+	options = !strip
+	options = !debug
+	source_x86_64 = https://github.com/ShayanAbbas1/dbdelve/releases/download/v0.7.3/dbdelve-0.7.3-linux-x86_64.tar.gz
+	sha256sums_x86_64 = 5c58bbdaa18d1ac00a5d4022e7f4b513f4d3bc90539097ee8b052608edd53df2
+	source_aarch64 = https://github.com/ShayanAbbas1/dbdelve/releases/download/v0.7.3/dbdelve-0.7.3-linux-aarch64.tar.gz
+	sha256sums_aarch64 = 68128c303c3d628825a7c4d5824d8997d759445b2698625da7e83e7504d7386c
+
+pkgname = dbdelve-bin

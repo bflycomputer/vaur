@@ -1,0 +1,22 @@
+pkgbase = lua-periphery
+	pkgdesc = A Lua library for peripheral I/O (GPIO, LED, PWM, SPI, I2C, MMIO, Serial) in Linux.
+	pkgver = 2.5.0
+	pkgrel = 1
+	url = https://github.com/vsergeev/lua-periphery
+	arch = x86_64
+	license = MIT
+	makedepends = lua
+	makedepends = lua51
+	makedepends = lua52
+	makedepends = lua53
+	makedepends = git
+	source = git+https://github.com/vsergeev/lua-periphery.git#commit=e91d515ebbf04bd4cfc10a3f4c7e1f12736350af
+	md5sums = SKIP
+
+pkgname = lua-periphery
+
+pkgname = lua51-periphery
+
+pkgname = lua52-periphery
+
+pkgname = lua53-periphery

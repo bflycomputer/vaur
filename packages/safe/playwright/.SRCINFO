@@ -1,0 +1,23 @@
+pkgbase = playwright
+	pkgdesc = Node.js library to automate Chromium, Firefox and WebKit with a single API
+	pkgver = 1.65.1
+	pkgrel = 1
+	url = https://playwright.dev
+	install = playwright.install
+	arch = any
+	license = Apache-2.0
+	makedepends = npm
+	depends = nodejs>=20
+	depends = bash
+	optdepends = flite-voices-extra: extra Flite voice libraries for bundled WebKit
+	optdepends = icu74: ICU 74 ABI required by the downloaded WebKit payload; system ICU 78 is not sufficient
+	optdepends = libxml2-legacy: libxml2.so.2 ABI required by the downloaded WebKit payload
+	conflicts = python-playwright
+	noextract = playwright-1.65.1.tgz
+	noextract = playwright-core-1.65.1.tgz
+	source = playwright-1.65.1.tgz::https://registry.npmjs.org/playwright/-/playwright-1.65.1.tgz
+	source = playwright-core-1.65.1.tgz::https://registry.npmjs.org/playwright-core/-/playwright-core-1.65.1.tgz
+	sha512sums = bc9d45ba83ab37038a1d421512f4adde34f52fec238c3a7087022cb4ab5fbd387c5c81b8146e1b205baf35d3318bcd4b19f02152051995e54568e2d8e1121453
+	sha512sums = 86a3e9cfb6e548c3f1595768784d728814b35ec2a254e77693e9230af994cb00f618f3b60ddf477dc5a7abd34dd061db3590c5819f497c116bf97e7f04ba34ab
+
+pkgname = playwright

@@ -1,0 +1,15 @@
+pkgbase = ravedude
+	pkgdesc = avrdude wrapper for embedded rust development
+	pkgver = 0.2.2
+	pkgrel = 1
+	url = https://github.com/Rahix/avr-hal/tree/main/ravedude
+	arch = x86_64
+	arch = aarch64
+	license = MIT OR Apache-2.0
+	makedepends = git
+	makedepends = cargo
+	depends = avrdude
+	source = git+https://github.com/Rahix/avr-hal#tag=ravedude-0.2.2
+	sha512sums = 118659e4f1b349e0b4316b5b39bfc6809216bc4458533b4186c258900000797b678e81c091c5dbf3a4d6d10bbe2014435b42c9fbb71902d155a8206213c77fd9
+
+pkgname = ravedude

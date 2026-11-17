@@ -1,0 +1,20 @@
+pkgbase = android-aarch64-openexr
+	pkgdesc = A high dynamic-range image file format library (Android aarch64)
+	pkgver = 3.4.4
+	pkgrel = 1
+	url = https://www.openexr.com/
+	arch = any
+	groups = android-openexr
+	license = BSD-3-Clause
+	makedepends = android-cmake
+	depends = android-aarch64-imath
+	depends = android-aarch64-libdeflate
+	depends = android-aarch64-openjph
+	options = !strip
+	options = !buildflags
+	options = staticlibs
+	options = !emptydirs
+	source = https://github.com/openexr/openexr/archive/v3.4.4/openexr-3.4.4.tar.gz
+	md5sums = ad8587c4a64bf423c387734e85d17432
+
+pkgname = android-aarch64-openexr

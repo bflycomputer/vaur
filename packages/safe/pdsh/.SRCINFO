@@ -1,0 +1,16 @@
+pkgbase = pdsh
+	pkgdesc = Parallel Distributed Shell
+	pkgver = 2.36
+	pkgrel = 1
+	url = https://github.com/chaos/pdsh
+	arch = i686
+	arch = x86_64
+	license = GPL
+	makedepends = autoconf
+	depends = openssh
+	optdepends = perl: required by the dshbak utility
+	options = libtool
+	source = https://github.com/chaos/pdsh/releases/download/pdsh-2.36/pdsh-2.36.tar.gz
+	md5sums = 1785e2d111f88d4099e1352fe375ad88
+
+pkgname = pdsh

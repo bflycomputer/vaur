@@ -1,0 +1,17 @@
+pkgbase = mihomosh
+	pkgdesc = A CLI Toolkit for Mihomo
+	pkgver = 2.3.2
+	pkgrel = 1
+	url = https://github.com/SamuNatsu/mihomosh
+	arch = x86_64
+	license = GPL3
+	makedepends = cargo
+	makedepends = rust
+	makedepends = base-devel
+	makedepends = pkg-config
+	depends = openssl
+	options = !lto
+	source = git+https://github.com/SamuNatsu/mihomosh.git#tag=v2.3.2
+	sha256sums = 5c71a6147d8b62eb3bd0de62e991847296cf0a58b5165cfeab3b8acb0b7e592c
+
+pkgname = mihomosh

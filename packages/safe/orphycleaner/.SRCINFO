@@ -1,0 +1,23 @@
+pkgbase = orphycleaner
+	pkgdesc = GUI tool to find and clean up orphaned and unused app folders in your home directory
+	pkgver = 2.0.1
+	pkgrel = 1
+	url = https://github.com/dodog/orphycleaner
+	install = orphycleaner.install
+	arch = x86_64
+	arch = aarch64
+	license = AGPL-3.0-only
+	depends = python
+	depends = python-gobject
+	depends = gtk4
+	depends = libadwaita
+	depends = glib2
+	depends = hicolor-icon-theme
+	optdepends = yay: description lookups for AUR packages
+	optdepends = paru: description lookups for AUR packages
+	optdepends = flatpak: detect and describe Flatpak-related folders
+	optdepends = xdg-utils: "Open Folder" action (xdg-open)
+	source = orphycleaner-2.0.1.tar.gz::https://github.com/dodog/orphycleaner/archive/refs/tags/v2.0.1.tar.gz
+	sha256sums = 2b5a1df2bce7dccde03f3f38cbd0dba975bfa0df6b80c39455aac6f4771ff3bd
+
+pkgname = orphycleaner

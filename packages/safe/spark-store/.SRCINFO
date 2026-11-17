@@ -1,0 +1,35 @@
+pkgbase = spark-store
+	pkgdesc = A community powered app store.
+	pkgver = 5.3.1
+	pkgrel = 1
+	url = https://www.spark-app.store/
+	install = spark-store.install
+	arch = x86_64
+	arch = aarch64
+	license = GPL3
+	depends = nss
+	depends = libxss
+	depends = libxtst
+	depends = at-spi2-core
+	depends = desktop-file-utils
+	depends = libsecret
+	depends = xdg-utils
+	depends = lsb-release
+	depends = shared-mime-info
+	depends = libnotify
+	depends = util-linux
+	depends = polkit
+	depends = aria2
+	depends = zenity
+	depends = amber-package-manager>=1.2.2
+	depends = flatpak
+	depends = qt5-base
+	depends = gtk3
+	options = !strip
+	options = !debug
+	source_x86_64 = https://www.gitlink.org.cn/shenmo7192/spark-store/releases/download/5.3.1/spark-store_5.3.1_amd64.deb
+	sha256sums_x86_64 = b3dce8008a429535b2ef1491f14915b6490c0274a4d3c5804b6fed543d170212
+	source_aarch64 = https://www.gitlink.org.cn/shenmo7192/spark-store/releases/download/5.3.1/spark-store_5.3.1_arm64.deb
+	sha256sums_aarch64 = e3b095a4b4481e7ed7a267c57116b9a9e4bf2d23039899c149eada1c326d91e3
+
+pkgname = spark-store

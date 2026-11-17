@@ -1,0 +1,14 @@
+pkgbase = kpatch
+	pkgdesc = Live kernel patching
+	pkgver = 0.9.11
+	pkgrel = 1
+	url = https://github.com/dynup/kpatch
+	arch = i686
+	arch = x86_64
+	license = GPL2
+	depends = bash
+	depends = libelf
+	source = kpatch-0.9.11.tar.gz::https://github.com/dynup/kpatch/archive/v0.9.11.tar.gz
+	sha512sums = b43b096a392ab3b42a9fa0ce9f896a6a6405cec52c0bc371d1d8741f6efdfec0ec9efc1fd3786cd332f34968436f6c2e44ab944283d9e0f1f666cb468211e925
+
+pkgname = kpatch

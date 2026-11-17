@@ -1,0 +1,17 @@
+pkgbase = mpx-bin
+	pkgdesc = Transparent terminal multiplexer
+	pkgver = 0.1.4
+	pkgrel = 1
+	url = https://github.com/capocasa/mpx
+	arch = x86_64
+	arch = aarch64
+	license = Unlincense
+	provides = mpx
+	conflicts = mpx
+	options = !strip
+	source_x86_64 = mpx-x86_64-0.1.4.tgz::https://github.com/capocasa/mpx/releases/download/0.1.4/mpx-linux-amd64.tar.gz
+	sha256sums_x86_64 = dcba69bdef61eacc8d889ca0946a54d2550032aa267804b818392199e54d381d
+	source_aarch64 = mpx-aarch64-0.1.4.tgz::https://github.com/capocasa/mpx/releases/download/0.1.4/mpx-linux-arm64.tar.gz
+	sha256sums_aarch64 = 1acf5b2252e3f48ccddcaa21efda184ea86416ddd187c9bd16e98f9690af5fd6
+
+pkgname = mpx-bin

@@ -1,0 +1,14 @@
+pkgbase = ggshield
+	pkgdesc = Protect your secrets with GitGuardian.
+	pkgver = 1.53.0
+	pkgrel = 1
+	url = https://github.com/GitGuardian/ggshield
+	arch = any
+	license = MIT
+	depends = python
+	depends = git
+	options = !debug
+	source = https://github.com/GitGuardian/ggshield/releases/download/v1.53.0/ggshield_1.53.0-1_amd64.deb
+	sha256sums = a485e45606c91856144291072877506478939f730d10c81e26c95008f4684e17
+
+pkgname = ggshield

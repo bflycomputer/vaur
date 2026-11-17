@@ -1,0 +1,17 @@
+pkgbase = cudatext-qt5-bin
+	pkgdesc = Cross-platform text editor, written in Lazarus. Qt5 edition.
+	pkgver = 1.239.1.0
+	pkgrel = 0
+	url = https://cudatext.github.io
+	arch = x86_64
+	license = MPL2
+	makedepends = gendesk
+	depends = qt5pas
+	depends = python
+	provides = cudatext
+	conflicts = cudatext
+	options = !strip
+	source = https://sourceforge.net/projects/cudatext/files/release/1.239.1.0/cudatext-linux-qt5-amd64-1.239.1.0.tar.xz
+	sha256sums = 8039ff70a25ee3674233e0105821dc78d5b2fc1968b8b6aa7a9c6e3f43b4f404
+
+pkgname = cudatext-qt5-bin

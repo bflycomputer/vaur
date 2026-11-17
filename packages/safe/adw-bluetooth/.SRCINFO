@@ -1,0 +1,24 @@
+pkgbase = adw-bluetooth
+	pkgdesc = GNOME Inspired LibAdwaita Bluetooth Applet
+	pkgver = 1.2.0
+	pkgrel = 1
+	url = https://github.com/ezratweaver/adw-bluetooth/
+	arch = x86_64
+	license = GPL-3.0
+	makedepends = blueprint-compiler
+	makedepends = git
+	makedepends = go
+	makedepends = meson
+	makedepends = typescript
+	depends = bluez
+	depends = bluez-obex
+	depends = dconf
+	depends = gjs
+	depends = glib2
+	depends = gtk4
+	depends = hicolor-icon-theme
+	depends = libadwaita
+	source = https://github.com/ezratweaver/adw-bluetooth/archive/refs/tags/1.2.0.tar.gz
+	b2sums = 272c8eb7ef4b8d1f8f227a9274d13f2f26651fba9e7f83c4563c0e70e38fc65f9a0a722661b39d1ba4b654ccce836c70c921b72b647a1bd1cab665bfad58716f
+
+pkgname = adw-bluetooth

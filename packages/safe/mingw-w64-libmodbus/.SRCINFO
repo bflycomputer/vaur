@@ -1,0 +1,16 @@
+pkgbase = mingw-w64-libmodbus
+	pkgdesc = A Modbus library for Linux, Mac OS X, FreeBSD, QNX and Win32 (mingw-w64)
+	pkgver = 3.2.0
+	pkgrel = 1
+	url = https://libmodbus.org/
+	arch = any
+	license = LGPL-2.1-or-later
+	makedepends = mingw-w64-configure
+	depends = mingw-w64-crt
+	options = !strip
+	options = !buildflags
+	options = staticlibs
+	source = https://github.com/stephane/libmodbus/releases/download/v3.2.0/libmodbus-3.2.0.tar.gz
+	sha256sums = 72239f319b9b8483e3d393c5a60865d734fcff18a8abbb2486e389834a2f6ef1
+
+pkgname = mingw-w64-libmodbus

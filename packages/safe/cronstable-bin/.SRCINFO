@@ -1,0 +1,27 @@
+pkgbase = cronstable-bin
+	pkgdesc = A modern, container-friendly, optionally-distributed, fault-tolerant, highly available, leader-electing, highly configurable, precompiled, multi-architecture, portable, security-hardened, production-ready cron replacement
+	pkgver = 1.2.76
+	pkgrel = 1
+	url = https://github.com/ptweezy/cronstable
+	arch = i686
+	arch = x86_64
+	arch = aarch64
+	license = MIT
+	makedepends = git
+	depends = glibc
+	depends = zlib
+	provides = cronstable
+	conflicts = cronstable
+	options = !strip
+	source = LICENSE-1.2.76::https://raw.githubusercontent.com/ptweezy/cronstable/1.2.76/LICENSE
+	source = README-1.2.76.md::https://raw.githubusercontent.com/ptweezy/cronstable/1.2.76/README.md
+	sha256sums = 0bd06e55daf021493fd9448c09781eb71276cf34f5c732a1f3e556dc1ee8c11d
+	sha256sums = 20817828c875a63119bd61e0730bd3dcaa960a1b668040155868425fbbe0d0c2
+	source_i686 = cronstable-i686-1.2.76::https://github.com/ptweezy/cronstable/releases/download/1.2.76/cronstable-linux-i686
+	sha256sums_i686 = eb9d3727226f7567e86f42d8d5ceb5c1b9d86d21e3f60b4b38382be93c473449
+	source_x86_64 = cronstable-x86_64-1.2.76::https://github.com/ptweezy/cronstable/releases/download/1.2.76/cronstable-linux-amd64
+	sha256sums_x86_64 = 455bf868899ca75eefbdfc1673f41092d4dfe8fb89e6ef7f63c45e181b89d14f
+	source_aarch64 = cronstable-aarch64-1.2.76::https://github.com/ptweezy/cronstable/releases/download/1.2.76/cronstable-linux-arm64
+	sha256sums_aarch64 = c79541de9834d0b8f04182a40d9c4eedf65f37b4301c9fdf66a30fffe350bc3f
+
+pkgname = cronstable-bin

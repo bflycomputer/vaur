@@ -1,0 +1,25 @@
+pkgbase = python-fenics-basix
+	pkgdesc = Basix Python interface
+	pkgver = 0.11.0
+	pkgrel = 1
+	url = https://github.com/FEniCS/basix
+	arch = x86_64
+	license = MIT
+	checkdepends = python-pytest
+	checkdepends = python-fenics-ufl
+	checkdepends = python-matplotlib
+	checkdepends = python-numba
+	checkdepends = python-scipy
+	checkdepends = python-sympy
+	makedepends = python-build
+	makedepends = python-installer
+	makedepends = python-scikit-build-core
+	makedepends = python-wheel
+	makedepends = nanobind
+	depends = basix
+	depends = python-numpy
+	optdepends = python-numba: for Numba helper function support
+	source = basix-0.11.0.tar.gz::https://github.com/FEniCS/basix/archive/v0.11.0.tar.gz
+	sha512sums = 2822efa94b43ce5e933861a596fd3ac251bb9e3622aada30890880d4096e119a1c992b5be8700741817b5d40e6d3786519c2f72180a085b4fa9b2bb8a2b5bf45
+
+pkgname = python-fenics-basix

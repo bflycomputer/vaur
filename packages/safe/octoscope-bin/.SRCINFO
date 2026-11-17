@@ -1,0 +1,17 @@
+pkgbase = octoscope-bin
+	pkgdesc = Terminal dashboard for GitHub
+	pkgver = 0.41.2
+	pkgrel = 1
+	url = https://github.com/gfazioli/octoscope
+	arch = x86_64
+	arch = aarch64
+	license = MIT
+	provides = octoscope
+	conflicts = octoscope
+	options = !strip
+	source_x86_64 = octoscope-x86_64-0.41.2.tgz::https://github.com/gfazioli/octoscope/releases/download/v0.41.2/octoscope_0.41.2_Linux_x86_64.tar.gz
+	sha256sums_x86_64 = 0d05c2d8a6a698854d97e4b29dcb3518aa5ede3e42f16e469144f22fab66d85b
+	source_aarch64 = octoscope-aarch64-0.41.2.tgz::https://github.com/gfazioli/octoscope/releases/download/v0.41.2/octoscope_0.41.2_Linux_arm64.tar.gz
+	sha256sums_aarch64 = a0a5ff7fd0c7bd1e87231e762fbd2b98f1bbceed145b991fa013f392d512758a
+
+pkgname = octoscope-bin

@@ -1,0 +1,19 @@
+pkgbase = android-armv7a-eabi-libdvdread
+	pkgdesc = Library for reading DVD video disks (Android armv7a-eabi)
+	pkgver = 7.0.1
+	pkgrel = 1
+	url = https://www.videolan.org/developers/libdvdnav.html
+	arch = any
+	license = GPL-2.0-or-later
+	makedepends = android-meson
+	makedepends = ninja
+	depends = android-ndk
+	optdepends = android-armv7a-eabi-libdvdcss: Decoding encrypted DVDs
+	options = !strip
+	options = !buildflags
+	options = staticlibs
+	options = !emptydirs
+	source = https://code.videolan.org/videolan/libdvdread/-/archive/7.0.1/libdvdread-7.0.1.tar.bz2
+	md5sums = 120e9ead9f59e2031d05e6a61ffea8ec
+
+pkgname = android-armv7a-eabi-libdvdread

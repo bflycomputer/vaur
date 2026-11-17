@@ -1,0 +1,19 @@
+pkgbase = lolcat++-bin
+	pkgdesc = A lolcat reimplementation in C++ -- BLAZINGLY FAST
+	pkgver = 2.6.0
+	pkgrel = 1
+	url = https://github.com/lolcatpp/lolcatpp
+	arch = x86_64
+	license = BSD-3-Clause
+	provides = lolcat++
+	provides = lolcat
+	conflicts = lolcat++
+	conflicts = lolcat
+	conflicts = lolcat-c
+	conflicts = lolcat-rs
+	source = lolcat++-2.6.0-x86_64::https://github.com/lolcatpp/lolcatpp/releases/download/v2.6.0/lolcat-linux-amd64
+	source = LICENSE-2.6.0::https://github.com/lolcatpp/lolcatpp/raw/v2.6.0/LICENSE
+	sha256sums = 7d014805f6309c593c9796d05798ca2ab79eae2f48f8a95abc7a9a13efc17f8c
+	sha256sums = acb93081ed46c3ac2a45091a6d2a0b522921f884e47bb2d090dbeee4767c7b85
+
+pkgname = lolcat++-bin

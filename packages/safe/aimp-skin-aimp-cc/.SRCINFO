@@ -1,0 +1,17 @@
+pkgbase = aimp-skin-aimp-cc
+	pkgdesc = AIMP skin: AIMP-CC v1.86 (by McClaud)
+	pkgver = 20261014
+	pkgrel = 1
+	url = https://github.com/badcast/aimpskins
+	arch = any
+	license = custom
+	groups = AIMP_Skins
+	makedepends = libarchive
+	depends = aimp
+	noextract = aimp-skin-aimp-cc-646.archive
+	options = !strip
+	options = !debug
+	source = aimp-skin-aimp-cc-646.archive::https://aimp.ru/?do=catalog.download&id=646
+	sha256sums = SKIP
+
+pkgname = aimp-skin-aimp-cc

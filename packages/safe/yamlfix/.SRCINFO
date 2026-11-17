@@ -1,0 +1,19 @@
+pkgbase = yamlfix
+	pkgdesc = A simple, opinionated yaml formatter that keeps your comments!
+	pkgver = 1.19.1
+	pkgrel = 1
+	url = https://github.com/lyz-code/yamlfix
+	arch = any
+	license = GPL-3.0-or-later
+	makedepends = python-build
+	makedepends = python-installer
+	makedepends = python-pdm-backend
+	makedepends = python-wheel
+	depends = python
+	depends = python-click
+	depends = python-maison
+	depends = python-ruyaml
+	source = yamlfix-v1.19.1.tar.gz::https://github.com/lyz-code/yamlfix/archive/refs/tags/1.19.1.tar.gz
+	sha512sums = dead4fc7e324a0c769e14b017676f951a9975cbd69db4264b44053eecb5618dd057e2a5201c7e360e54a30c52df635c9acd0258ab019f58339afb90b5efba770
+
+pkgname = yamlfix

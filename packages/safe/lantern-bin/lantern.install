@@ -1,0 +1,11 @@
+function post_install() {
+    /usr/lib/lantern/lanternd install --log-level=info
+}
+
+function post_upgrade() {
+    post_install
+}
+
+function pre_remove() {
+    /usr/lib/lantern/lanternd uninstall
+}

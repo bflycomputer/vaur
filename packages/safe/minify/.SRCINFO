@@ -1,0 +1,17 @@
+pkgbase = minify
+	pkgdesc = Minifier CLI for HTML, CSS, JS, JSON, SVG and XML
+	pkgver = 2.24.25
+	pkgrel = 1
+	url = https://github.com/tdewolff/minify
+	arch = x86_64
+	arch = aarch64
+	arch = armv7h
+	license = MIT
+	makedepends = go
+	depends = glibc
+	optdepends = bash-completion: command-line autocomplete with bash
+	options = !lto
+	source = https://github.com/tdewolff/minify/archive/v2.24.25.tar.gz
+	sha256sums = 900bc080ae8a7da38eb6f78259392479abbf0a0ca8d81addd2230ff6dbbc9520
+
+pkgname = minify

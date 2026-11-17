@@ -1,0 +1,26 @@
+pkgbase = ddd
+	pkgdesc = A graphical front-end for command-line debuggers such as GDB, JDB, pydb, perl debugger...
+	pkgver = 3.4.1
+	pkgrel = 2
+	url = http://www.gnu.org/software/ddd/
+	arch = x86_64
+	license = GPL-3.0-or-later
+	license = LGPL-3.0-or-later
+	depends = gcc-libs
+	depends = openmotif
+	depends = libxaw
+	depends = libxt
+	depends = libxft
+	depends = libxmu
+	depends = fontconfig
+	depends = glibc
+	depends = libx11
+	depends = libxpm
+	depends = ncurses
+	optdepends = gdb: to use the Gnu debugger
+	optdepends = java-runtime-openjdk: to use the Java debugger
+	optdepends = perl: to use the Perl debugger
+	source = https://ftp.gnu.org/gnu/ddd/ddd-3.4.1.tar.gz
+	sha256sums = b87517a6c3f9611566347e283a2cf931fa369919b553536a2235e63402f4ee89
+
+pkgname = ddd

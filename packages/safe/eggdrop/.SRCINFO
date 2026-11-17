@@ -1,0 +1,20 @@
+pkgbase = eggdrop
+	pkgdesc = World's most popular Internet Relay Chat (IRC) bot
+	pkgver = 1.10.2
+	pkgrel = 2
+	url = https://www.eggheads.org
+	arch = x86_64
+	license = GPL-2.0-or-later
+	depends = bash
+	depends = glibc
+	depends = openssl
+	depends = python
+	depends = tcl
+	depends = zlib
+	source = https://github.com/eggheads/eggdrop/releases/download/v1.10.2/eggdrop-1.10.2.tar.gz
+	source = https://github.com/eggheads/eggdrop/releases/download/v1.10.2/eggdrop-1.10.2.tar.gz.asc
+	validpgpkeys = E01C240484DE7DBE190FE141E7667DE1D1A39AFF
+	b2sums = fc75ce6727927a1809358a67d2930893bf01aa021b2e85c4fce5f3c05a7dcb51b209d99393cfb7864d4acf7ee89240374427475e4caf32b5eb06b07b790eb426
+	b2sums = SKIP
+
+pkgname = eggdrop

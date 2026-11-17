@@ -1,0 +1,21 @@
+pkgbase = katana-bin
+	pkgdesc = A next-generation crawling and spidering framework
+	pkgver = 1.8.0
+	pkgrel = 1
+	url = https://github.com/projectdiscovery/katana
+	arch = x86_64
+	arch = i686
+	arch = aarch64
+	license = MIT
+	depends = glibc
+	provides = katana
+	conflicts = katana
+	options = !strip
+	source_x86_64 = https://github.com/projectdiscovery/katana/releases/download/v1.8.0/katana_1.8.0_linux_amd64.zip
+	sha256sums_x86_64 = cb027ae99d0757061b70c07a15c7a80f62c5a535ab52c4a329f80c4b0a7309d2
+	source_i686 = https://github.com/projectdiscovery/katana/releases/download/v1.8.0/katana_1.8.0_linux_386.zip
+	sha256sums_i686 = 342adc440481a0b562121857d80bc5c8fbc8d1d21a57ddf593e6ba884078c8f6
+	source_aarch64 = https://github.com/projectdiscovery/katana/releases/download/v1.8.0/katana_1.8.0_linux_arm64.zip
+	sha256sums_aarch64 = 80e269210727a855511ffac8dfb01297b2344742acec71a35e8ba4a67a90f0f2
+
+pkgname = katana-bin

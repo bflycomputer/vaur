@@ -1,0 +1,20 @@
+pkgbase = python-nameparser
+	pkgdesc = A simple Python module for parsing human names into their individual components
+	pkgver = 2.8.0
+	pkgrel = 1
+	url = https://github.com/derek73/python-nameparser
+	arch = any
+	license = LGPL-2.1-or-later
+	checkdepends = python-pytest
+	checkdepends = python-pytest-xdist
+	checkdepends = python-pytest-timeout
+	checkdepends = python-hypothesis
+	makedepends = python-build
+	makedepends = python-installer
+	makedepends = python-wheel
+	makedepends = python-setuptools
+	depends = python
+	source = python-nameparser-2.8.0.tar.gz::https://github.com/derek73/python-nameparser/archive/v2.8.0.tar.gz
+	sha512sums = b47d9a336eee93e2cf538c0f31fbdcbc6b39369585825f879226305cb328eea1430ecd23994ff9a5478769b00930f882d66c3784a216edeb062cd8381280f489
+
+pkgname = python-nameparser

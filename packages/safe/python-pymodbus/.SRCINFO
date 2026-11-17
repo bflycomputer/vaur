@@ -1,0 +1,22 @@
+pkgbase = python-pymodbus
+	pkgdesc = A fully featured modbus protocol stack in python
+	pkgver = 3.16.2
+	pkgrel = 1
+	url = https://github.com/pymodbus-dev/pymodbus
+	arch = any
+	license = LicenseRef-Custom
+	makedepends = python-build
+	makedepends = python-installer
+	makedepends = python-wheel
+	makedepends = python-setuptools
+	depends = python
+	optdepends = python-pygments
+	optdepends = python-pyserial
+	optdepends = python-prompt_toolkit
+	optdepends = python-click
+	optdepends = python-aiohttp
+	optdepends = python-typer
+	source = v3.16.2.tar.gz::https://github.com/pymodbus-dev/pymodbus/archive/refs/tags/v3.16.2.tar.gz
+	sha256sums = f624c9fc6d5a5ba63eb82bac2f8c7bb6049aa1ddd2b6c0a76d1c8c140ed5c97e
+
+pkgname = python-pymodbus

@@ -1,0 +1,19 @@
+pkgbase = icebg-git
+	pkgdesc = Lightweight Wayland Wallpaper Setter
+	pkgver = r4.g4b3c42f
+	pkgrel = 1
+	url = https://github.com/HaruNashii/Icebg
+	arch = x86_64
+	license = MIT
+	makedepends = git
+	makedepends = rust
+	makedepends = cargo
+	depends = libgcc
+	provides = icebg
+	conflicts = icebg-git
+	conflicts = icebg
+	options = !debug
+	source = git+https://github.com/HaruNashii/Icebg.git
+	sha256sums = SKIP
+
+pkgname = icebg-git

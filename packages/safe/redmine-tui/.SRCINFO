@@ -1,0 +1,14 @@
+pkgbase = redmine-tui
+	pkgdesc = Terminal UI for Redmine: kanban board, time logging, status updates
+	pkgver = 2.0.0
+	pkgrel = 1
+	url = https://github.com/omertahaoztop/redmine-tui
+	arch = x86_64
+	arch = aarch64
+	license = MIT
+	makedepends = go
+	depends = glibc
+	source = redmine-tui-2.0.0.tar.gz::https://github.com/omertahaoztop/redmine-tui/archive/refs/tags/v2.0.0.tar.gz
+	sha256sums = b23bd4b2231e16f02938a2232ae53ce71868691729ff8ac12c727df322413d36
+
+pkgname = redmine-tui

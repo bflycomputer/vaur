@@ -1,0 +1,19 @@
+pkgbase = clj-kondo-bin
+	pkgdesc = A minimal and opinionated linter for Clojure code that sparks joy.
+	pkgver = 2026.10.26
+	pkgrel = 1
+	url = https://github.com/borkdude/clj-kondo
+	arch = x86_64
+	arch = aarch64
+	license = EPL
+	depends = gcc-libs
+	depends = zlib
+	provides = clj-kondo
+	conflicts = clj-kondo
+	options = !debug
+	source_x86_64 = clj-kondo-bin-2026.10.26-linux-static-amd64.zip::https://github.com/borkdude/clj-kondo/releases/download/v2026.10.26/clj-kondo-2026.10.26-linux-static-amd64.zip
+	sha256sums_x86_64 = cb56971158407311d469e2a639347efb19b9cc34f07ed9d9b3013fb975cba0a3
+	source_aarch64 = clj-kondo-bin-2026.10.26-linux-aarch64.zip::https://github.com/borkdude/clj-kondo/releases/download/v2026.10.26/clj-kondo-2026.10.26-linux-aarch64.zip
+	sha256sums_aarch64 = 8825e6bcdc443d222dd86d0167fea7e59342446f31de591e089a04b029fbf352
+
+pkgname = clj-kondo-bin

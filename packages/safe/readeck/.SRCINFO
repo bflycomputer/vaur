@@ -1,0 +1,23 @@
+pkgbase = readeck
+	pkgdesc = Readeck is a simple web application that lets you save the precious readable content of web pages you like and want to keep forever.
+	pkgver = 0.23.5
+	pkgrel = 1
+	url = https://readeck.org
+	arch = i686
+	arch = pentium4
+	arch = x86_64
+	arch = arm
+	arch = armv7h
+	arch = armv6h
+	arch = aarch64
+	license = AGPLv3-only
+	makedepends = go
+	makedepends = npm
+	depends = glibc
+	optdepends = postgresql: for using PostgreSQL instead of SQLite
+	provides = readeck
+	conflicts = readeck
+	source = readeck-0.23.5.tar.gz::https://codeberg.org/readeck/readeck/archive/0.23.5.tar.gz
+	sha256sums = 698ae6925efda031de36b34572c6b59474df52d2cac5e1d5947e862adebb833c
+
+pkgname = readeck

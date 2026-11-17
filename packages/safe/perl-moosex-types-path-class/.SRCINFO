@@ -1,0 +1,25 @@
+pkgbase = perl-moosex-types-path-class
+	pkgdesc = A Path::Class type library for Moose
+	pkgver = 0.09
+	pkgrel = 2
+	url = https://metacpan.org/release/ETHER/MooseX-Types-Path-Class-0.09
+	arch = any
+	license = Artistic-1.0-Perl OR GPL-1.0-or-later
+	checkdepends = perl-module-metadata
+	checkdepends = perl-moose
+	checkdepends = perl-pathtools
+	checkdepends = perl-test-needs
+	checkdepends = perl-test-simple
+	checkdepends = perl>=5.6.0
+	makedepends = perl-module-build-tiny>=0.034
+	depends = perl-if
+	depends = perl-moosex-types
+	depends = perl-path-class>=0.16
+	depends = perl>=5.6.0
+	optdepends = perl-cpan-meta
+	optdepends = perl-moosex-getopt
+	options = !emptydirs
+	source = https://cpan.metacpan.org/authors/id/E/ET/ETHER/MooseX-Types-Path-Class-0.09.tar.gz
+	sha256sums = e784bab53698ae95a709a8663306145ffec55668df6cf31615333523fbe7ef7e
+
+pkgname = perl-moosex-types-path-class

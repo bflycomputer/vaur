@@ -1,0 +1,25 @@
+pkgbase = tail-tray
+	pkgdesc = Tailscale tray menu and UI for the KDE Plasma Desktop
+	pkgver = 0.2.36
+	pkgrel = 1
+	url = https://github.com/SneWs/tail-tray
+	arch = x86_64
+	arch = aarch64
+	license = GPL-3.0-or-later
+	makedepends = cmake
+	makedepends = extra-cmake-modules
+	makedepends = qt6-tools
+	makedepends = git
+	depends = libgcc
+	depends = libstdc++
+	depends = glibc
+	depends = tailscale
+	depends = qt6-base
+	depends = hicolor-icon-theme
+	depends = knotifications
+	optdepends = davfs2: to access Tail drives
+	options = strip
+	source = git+https://github.com/SneWs/tail-tray#tag=v0.2.36
+	sha512sums = e8c69b0adc7f4b829beebb388a588d17b1b6dbf714277769263282544c564fbb2784669ae65cc823c772ee9f96e6bee3d8ae63dd5797e5b8e1984087c72e4f2b
+
+pkgname = tail-tray

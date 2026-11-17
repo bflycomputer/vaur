@@ -1,0 +1,16 @@
+pkgbase = vkd3d-proton-bin
+	pkgdesc = Direct3D 12 to Vulkan translation library (Windows DLL binary files)
+	pkgver = 3.1
+	pkgrel = 1
+	url = https://github.com/HansKristian-Work/vkd3d-proton
+	arch = x86_64
+	license = LGPL
+	depends = vulkan-icd-loader
+	optdepends = lib32-vulkan-icd-loader: 32-bit Windows application support
+	provides = vkd3d-proton
+	conflicts = vkd3d-proton
+	options = !strip
+	source = https://github.com/HansKristian-Work/vkd3d-proton/releases/download/v3.1/vkd3d-proton-3.1.tar.zst
+	sha256sums = b85ea8219b71093a3924913dd7aae6172333dc0c069983ed510816d67f02120b
+
+pkgname = vkd3d-proton-bin

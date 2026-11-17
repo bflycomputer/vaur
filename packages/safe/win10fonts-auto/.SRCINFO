@@ -1,0 +1,11 @@
+pkgbase = win10fonts-auto
+	pkgdesc = replacement for broken ttf-ms-win10/11-fonts pkgs. saw this in a comment section of said pkgs and said why not make a pkgbuild.
+	pkgver = 0.2
+	pkgrel = 1
+	arch = any
+	license = custom
+	depends = 7zip
+	source = https://archive.org/download/windows-10-22h2-en-us/Windows%2010%2022H2%20x86%20en-us.iso
+	sha256sums = 764427989289fa221fb80b0f8f1c3411ad2e05761daa683a67da1a4100dbe1d8
+
+pkgname = win10fonts-auto

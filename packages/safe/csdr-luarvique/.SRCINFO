@@ -1,0 +1,21 @@
+pkgbase = csdr-luarvique
+	pkgdesc = A simple DSP library and command-line tool for Software Defined Radio.
+	pkgver = 0.18.43
+	pkgrel = 1
+	url = https://github.com/luarvique/csdr
+	arch = i686
+	arch = x86_64
+	arch = aarch64
+	license = GPL-3.0-or-later
+	makedepends = git
+	makedepends = cmake
+	depends = gcc-libs
+	depends = libsamplerate
+	depends = fftw
+	provides = csdr
+	provides = libcsdr++.so=0.18-64
+	conflicts = csdr
+	source = csdr-luarvique::git+https://github.com/luarvique/csdr.git#tag=0.18.43
+	md5sums = 206e916532e76ddf029ef684c8d6e37b
+
+pkgname = csdr-luarvique

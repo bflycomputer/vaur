@@ -1,0 +1,20 @@
+pkgbase = clk-sdl
+	pkgdesc = a latency hating emulator for 8 and 16 bit platforms(sdl version)
+	pkgver = 2026_07_23
+	pkgrel = 1
+	url = https://github.com/TomHarte/CLK
+	install = clk.install
+	arch = x86_64
+	license = MIT
+	makedepends = cmake
+	depends = sdl2
+	depends = zlib
+	depends = libglvnd
+	provides = clksignal
+	conflicts = clk-qt
+	conflicts = clk-qt-git
+	conflicts = clk-sdl-git
+	source = https://github.com/TomHarte/CLK/archive/refs/tags/2026-07-23.tar.gz
+	sha256sums = 0ec02eb98e7183402d0d4adfaa93f962904242e3f410f33f09f227a3632531b3
+
+pkgname = clk-sdl

@@ -1,0 +1,14 @@
+pkgbase = unraid-usb-creator-bin
+	pkgdesc = A tool to create bootable USB drives for Unraid
+	pkgver = 1.1.0
+	pkgrel = 1
+	url = https://unraid.net
+	arch = x86_64
+	license = custom
+	depends = fuse2
+	provides = unraid-usb-creator
+	options = !strip
+	source = https://github.com/unraid/usb-creator-next/releases/download/v1.1.0/unraid-usb-creator-1.1.0.appimage
+	sha256sums = 348fd23203aece27ef8e1b4ae0fcbdea56ee23fbaf24ed0d88caf6ccdb4d4949
+
+pkgname = unraid-usb-creator-bin

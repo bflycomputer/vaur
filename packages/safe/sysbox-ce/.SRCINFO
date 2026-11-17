@@ -1,0 +1,41 @@
+pkgbase = sysbox-ce
+	pkgdesc = Container runtime with VM-like isolation (run Systemd, Docker, K8s in containers)
+	pkgver = 0.7.1
+	pkgrel = 1
+	epoch = 2
+	url = https://github.com/nestybox/sysbox
+	install = install.sh
+	arch = x86_64
+	arch = aarch64
+	license = Apache-2.0
+	makedepends = git
+	makedepends = go
+	makedepends = protobuf
+	makedepends = protoc-gen-go-grpc
+	makedepends = lsb-release
+	makedepends = inetutils
+	depends = rsync
+	depends = fuse2
+	optdepends = shiftfs: For uid-mapping on very old kernels without idmapped-mounts
+	source = git+https://github.com/nestybox/sysbox.git#tag=v0.7.1
+	source = git+https://github.com/nestybox/dockerfiles.git#commit=c05538c1e33baf9d49695a9007e87462115d31da
+	source = git+https://github.com/nestybox/sysbox-fs.git#commit=c3d2ebc65102e32e74e383675f03b45556326888
+	source = git+https://github.com/nestybox/fuse.git#commit=5ce319439091b08f33b149cb2482039f1b0a24fe
+	source = git+https://github.com/nestybox/sysbox-ipc.git#commit=f05151f4b4c1df63d7fd241577ca032905c1bd0e
+	source = git+https://github.com/nestybox/sysbox-libs.git#commit=cacac19395528afa42b467a980b05d8d1c6d646c
+	source = git+https://github.com/nestybox/sysbox-mgr.git#commit=2d45af01bcfd8641e6641f76104c6003bf501cd7
+	source = git+https://github.com/nestybox/sysbox-pkgr.git#commit=b8403a90017795f42f02d5b2e1b6752d02ce4b57
+	source = git+https://github.com/nestybox/sysbox-runc.git#commit=081856cc5d17e7095f066b08d0eca6bb0b515c47
+	source = Honor-SOURCE_DATE_EPOCH-for-reproducible-builds.patch
+	sha256sums = 481aea0544efe8b3cb6dac6149e7ec15818e04bf147451e5c6a84dccc9761b2b
+	sha256sums = b0de3f8c452d7bf4ea17368794a9db440bdc23a9a04e1f97e6c13ecf4c0c55c3
+	sha256sums = 67301826664d5e2005e177e918416a3386bea4710f4eafb4e98f24fcd1b48021
+	sha256sums = b2070599fd5181520ca6069940de16938f54e8d554c2d88fed06214a75ba0bf2
+	sha256sums = 7f7e3e0f9acac2ea6ff2d9702fc4006f679cf005cf8abf2dbbb447c133b8455e
+	sha256sums = d82f23514e8124cec708c668b8d032676d5dd084e96caa8bad297b54701b8e1c
+	sha256sums = 95007069e2c73becac2401934de43e825f817a4fa190a5cdbeee7c320aeccf1e
+	sha256sums = 0ec269e7dd554fc94fd40af22ebb058c44fdc2fbff0ada72386d176cc89552d4
+	sha256sums = 9674f68d2f2f00816ed36fe4ace8fd0f41b65644b698175c829f058d78edafa8
+	sha256sums = 5264ed0c448868083a9f1bedc2846d744c9ea90e58f8555c50bbc155008512e5
+
+pkgname = sysbox-ce

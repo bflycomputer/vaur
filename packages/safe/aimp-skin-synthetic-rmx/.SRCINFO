@@ -1,0 +1,17 @@
+pkgbase = aimp-skin-synthetic-rmx
+	pkgdesc = AIMP skin: Synthetic RMX 2013-12-17 (by AngelAG)
+	pkgver = 20261014
+	pkgrel = 1
+	url = https://github.com/badcast/aimpskins
+	arch = any
+	license = custom
+	groups = AIMP_Skins
+	makedepends = libarchive
+	depends = aimp
+	noextract = aimp-skin-synthetic-rmx-474.archive
+	options = !strip
+	options = !debug
+	source = aimp-skin-synthetic-rmx-474.archive::https://aimp.ru/?do=catalog.download&id=474
+	sha256sums = SKIP
+
+pkgname = aimp-skin-synthetic-rmx

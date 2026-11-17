@@ -1,0 +1,28 @@
+pkgbase = google-webdesigner
+	pkgdesc = Create engaging, interactive HTML5-based designs and motion graphics that can run on any device.
+	pkgver = 16.4.0.0711
+	pkgrel = 2
+	url = https://webdesigner.withgoogle.com
+	install = google-webdesigner.install
+	arch = x86_64
+	license = custom:webdesigner
+	depends = gtk2
+	depends = libudev0-shim
+	depends = gcc-libs
+	depends = gdk-pixbuf2
+	depends = glibc
+	depends = glib2
+	depends = ca-certificates
+	depends = ttf-liberation
+	depends = libappindicator-gtk2
+	depends = nss
+	depends = libstdc++5
+	depends = wget
+	depends = xdg-utils
+	provides = google-webdesigner=16.4.0.0711
+	options = !emptydirs
+	options = !strip
+	source_x86_64 = google-webdesigner_current_amd64.deb::https://dl.google.com/linux/direct/google-webdesigner_current_amd64.deb
+	sha256sums_x86_64 = 154816624589b6c7793a1850d0906cc877e2ad90862605049ec336feb1794807
+
+pkgname = google-webdesigner

@@ -1,0 +1,15 @@
+pkgbase = age-plugin-keystore
+	pkgdesc = org.freedesktop.secrets plugin for age
+	pkgver = 1.2.0
+	pkgrel = 1
+	url = https://github.com/arouene/age-plugin-keystore
+	arch = x86_64
+	license = MIT
+	makedepends = go
+	depends = glibc
+	optdepends = age: for use with age
+	optdepends = rage-encryption: for use with rage
+	source = age-plugin-keystore-1.2.0.tar.gz::https://github.com/arouene/age-plugin-keystore/archive/v1.2.0.tar.gz
+	sha256sums = eaba6ecc71e5c94bf9c9e77718da94c07c532c9812abeba2a6b2cece5dc57d65
+
+pkgname = age-plugin-keystore

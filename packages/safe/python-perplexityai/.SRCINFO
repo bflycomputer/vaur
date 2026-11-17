@@ -1,0 +1,22 @@
+pkgbase = python-perplexityai
+	pkgdesc = The official Python library for the Perplexity API
+	pkgver = 0.41.0
+	pkgrel = 1
+	url = https://github.com/perplexityai/perplexity-py
+	arch = any
+	license = Apache
+	makedepends = python-build
+	makedepends = python-installer
+	makedepends = python-wheel
+	makedepends = python-hatchling
+	makedepends = python-hatch-fancy-pypi-readme
+	depends = python-httpx
+	depends = python-pydantic
+	depends = python-typing_extensions
+	depends = python-anyio
+	depends = python-distro
+	depends = python-sniffio
+	source = python-perplexityai-0.41.0.tar.gz::https://files.pythonhosted.org/packages/source/p/perplexityai/perplexityai-0.41.0.tar.gz
+	sha256sums = cba175b8ec9a8f006d19aec1a1e991c1b972f9bea4ae24373671c35721732f3c
+
+pkgname = python-perplexityai

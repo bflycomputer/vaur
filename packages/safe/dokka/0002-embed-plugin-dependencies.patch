@@ -1,0 +1,12 @@
+--- runners/cli/build.gradle.kts.bak	2023-11-22 17:57:41.923139585 +0100
++++ runners/cli/build.gradle.kts	2023-11-22 18:04:46.718648023 +0100
+@@ -18,7 +18,9 @@
+ 
+ dependencies {
+     implementation(projects.core)
++    implementation(projects.subprojects.analysisKotlinApi)
+     implementation(libs.kotlinx.cli)
++    implementation(libs.kotlinx.html)
+ 
+     testImplementation(kotlin("test"))
+ }

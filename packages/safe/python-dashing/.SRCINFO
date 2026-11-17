@@ -1,0 +1,20 @@
+pkgbase = python-dashing
+	pkgdesc = Terminal dashboards for Python
+	pkgver = 0.2.0
+	pkgrel = 1
+	url = https://github.com/FedericoCeratto/dashing
+	arch = any
+	license = LGPL-3.0-or-later
+	makedepends = python-setuptools
+	makedepends = python-wheel
+	makedepends = python-build
+	makedepends = python-installer
+	depends = python
+	depends = python-blessed
+	provides = dashing
+	conflicts = python-python-dashing
+	replaces = python-python-dashing
+	source = https://files.pythonhosted.org/packages/source/d/dashing/dashing-0.2.0.tar.gz
+	sha256sums = aeb56020ea2ae170a09498ff23f9c30cc76c02b83de3467e1262112578abbd9b
+
+pkgname = python-dashing

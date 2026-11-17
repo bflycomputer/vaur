@@ -1,0 +1,21 @@
+pkgbase = rmpv-git
+	pkgdesc = Lightweight CLI frontend for mpv integrating yt-dlp and MPD tools, supporting local playback and YouTube streaming
+	pkgver = r34.6578a3c
+	pkgrel = 2
+	url = https://github.com/Trifalic47/rmpv
+	install = rmpv.install
+	arch = any
+	license = MIT
+	makedepends = git
+	depends = mpv
+	depends = yt-dlp
+	depends = mpc
+	depends = mpd
+	depends = rofi
+	optdepends = rmpc: for rmpc integration support
+	provides = rmpv
+	conflicts = rmpv
+	source = rmpv-git::git+https://github.com/Trifalic47/rmpv.git
+	sha256sums = SKIP
+
+pkgname = rmpv-git

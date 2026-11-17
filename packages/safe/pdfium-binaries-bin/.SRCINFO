@@ -1,0 +1,22 @@
+pkgbase = pdfium-binaries-bin
+	pkgdesc = PDFium binaries built with scripts from pdfium-binaries
+	pkgver = 7749
+	pkgrel = 1
+	url = https://github.com/bblanchon/pdfium-binaries
+	arch = x86_64
+	license = Apache
+	makedepends = git
+	makedepends = ninja
+	makedepends = cmake
+	makedepends = pkgconf
+	makedepends = python
+	makedepends = procps-ng
+	makedepends = lsb-release
+	provides = libpdfium
+	conflicts = libpdfium-nojs
+	conflicts = pdfium-binaries-v8
+	conflicts = pdfium-binaries-v8-bin
+	source = https://github.com/bblanchon/pdfium-binaries/releases/download/chromium%2F7749/pdfium-linux-x64.tgz
+	sha512sums = 554ea37e4c7819a7727777c9592b650659047c3c3272d787229fa1510993a1571ae1bd0daf3ee9945761e94b6d5659ac2822d92418d0f1433c755bcf592fb21f
+
+pkgname = pdfium-binaries-bin

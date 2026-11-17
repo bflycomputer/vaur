@@ -1,0 +1,17 @@
+pkgbase = zur
+	pkgdesc = An AUR helper written in Zig
+	pkgver = 0.9.2
+	pkgrel = 1
+	url = https://github.com/hspak/zur
+	arch = x86_64
+	license = MIT
+	makedepends = zig
+	makedepends = git
+	depends = pacman
+	provides = zur
+	conflicts = zur
+	conflicts = zur-git
+	source = https://github.com/hspak/zur/archive/refs/tags/0.9.2.tar.gz
+	sha256sums = 94344c98e5508dc3256e05d5771de052d6113aa3f0465df2770775f9c8b73822
+
+pkgname = zur

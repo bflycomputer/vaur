@@ -1,0 +1,17 @@
+pkgbase = aimp-skin-metro
+	pkgdesc = AIMP skin: Metro v1.6 (by jaredi)
+	pkgver = 20261014
+	pkgrel = 1
+	url = https://github.com/badcast/aimpskins
+	arch = any
+	license = custom
+	groups = AIMP_Skins
+	makedepends = libarchive
+	depends = aimp
+	noextract = aimp-skin-metro-408.archive
+	options = !strip
+	options = !debug
+	source = aimp-skin-metro-408.archive::https://aimp.ru/?do=catalog.download&id=408
+	sha256sums = SKIP
+
+pkgname = aimp-skin-metro

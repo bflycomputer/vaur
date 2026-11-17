@@ -1,0 +1,17 @@
+pkgbase = tizen-cli
+	pkgdesc = Lightweight CLI to build, install, and launch Tizen applications without Tizen Studio
+	pkgver = 1.1.0
+	pkgrel = 4
+	url = https://github.com/Twilight0/tizen-cli
+	arch = any
+	license = GPL-3.0-only
+	makedepends = npm
+	depends = nodejs
+	provides = tizenjs
+	provides = tizen.js
+	conflicts = tizenjs
+	conflicts = tizen.js
+	source = tizen-cli-1.1.0-4.tar.gz::https://github.com/Twilight0/tizen-cli/archive/5044c0519d5e4a39b40f4a4735c35b202b9b2a7a.tar.gz
+	sha256sums = 0aabe6d6cc4c69476e9c6627d0419977f22821abd87863d2a69193bc7b4008cf
+
+pkgname = tizen-cli

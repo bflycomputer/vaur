@@ -1,0 +1,20 @@
+pkgbase = python-requirements-detector
+	pkgdesc = Python tool to find and list requirements of a Python project
+	pkgver = 1.6.0
+	pkgrel = 2
+	url = https://github.com/prospector-dev/requirements-detector
+	arch = any
+	license = MIT
+	checkdepends = python-pytest
+	checkdepends = python-pytest-benchmark
+	makedepends = python-build
+	makedepends = python-installer
+	makedepends = python-poetry-core
+	makedepends = python-wheel
+	depends = python-astroid
+	depends = python-packaging
+	depends = python-semver
+	source = requirements-detector-1.6.0.tar.gz::https://github.com/prospector-dev/requirements-detector/archive/refs/tags/1.6.0.tar.gz
+	sha256sums = f874aa6113a9f7218329afc28caa49ff9842cdb4f3ea0a5d13723d0945ed92cb
+
+pkgname = python-requirements-detector

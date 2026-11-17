@@ -1,0 +1,20 @@
+pkgbase = sillytavern
+	pkgdesc = Locally installed user interface for LLMs, image generation, and TTS voice models
+	pkgver = 1.19.0
+	pkgrel = 1
+	url = https://github.com/SillyTavern/SillyTavern
+	install = sillytavern.install
+	arch = x86_64
+	arch = armv7h
+	arch = aarch64
+	license = AGPL-3.0-only
+	makedepends = npm
+	makedepends = jq
+	depends = nodejs
+	conflicts = sillytavern-git
+	options = !strip
+	options = !debug
+	source = sillytavern-1.19.0.tar.gz::https://github.com/SillyTavern/SillyTavern/archive/refs/tags/1.19.0.tar.gz
+	b2sums = 660a9261df8dcb9ae7823b9ed666b36c9e6219a46c1004d9efe94a0036efd97d34c178f7929f8d6f05b8e53d71716c22752b35371aa3b232ef3b8a6bb40600d1
+
+pkgname = sillytavern

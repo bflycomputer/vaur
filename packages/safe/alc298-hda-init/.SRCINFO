@@ -1,0 +1,17 @@
+pkgbase = alc298-hda-init
+	pkgdesc = Initialize the Realtek ALC298 codec using hda-verb
+	pkgver = 1.0.2
+	pkgrel = 1
+	url = https://github.com/yorukai/arch-repo/tree/master/alc298-hda-init
+	install = alc298-hda-init.install
+	arch = x86_64
+	license = MIT
+	depends = alsa-utils
+	source = alc298-hda-init.sh
+	source = alc298-hda-init.service
+	source = LICENSE
+	sha256sums = 45308e28bd4da7531219199027ceed3e3c1afb88d61243817d6f913c1105f0ee
+	sha256sums = 44467bbee04f9a55d07117526f368835fdcdcadf088026a43a0c63d0c20163a6
+	sha256sums = 48514bb345dc9819b16dd5084e2e1bbebe0e9c791c32af1efde1aa7cc6b3afed
+
+pkgname = alc298-hda-init

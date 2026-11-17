@@ -1,0 +1,17 @@
+pkgbase = aimp-skin-reflex
+	pkgdesc = AIMP skin: Reflex v2.4 (by Sergio7786)
+	pkgver = 20261014
+	pkgrel = 1
+	url = https://github.com/badcast/aimpskins
+	arch = any
+	license = custom
+	groups = AIMP_Skins
+	makedepends = libarchive
+	depends = aimp
+	noextract = aimp-skin-reflex-536.archive
+	options = !strip
+	options = !debug
+	source = aimp-skin-reflex-536.archive::https://aimp.ru/?do=catalog.download&id=536
+	sha256sums = SKIP
+
+pkgname = aimp-skin-reflex

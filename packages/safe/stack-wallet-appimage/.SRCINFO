@@ -1,0 +1,14 @@
+pkgbase = stack-wallet-appimage
+	pkgdesc = Stack Wallet is a fully open source cryptocurrency wallet.
+	pkgver = 2.7.1
+	pkgrel = 1
+	url = https://stackwallet.com/
+	arch = x86_64
+	depends = fuse2
+	provides = stack-wallet
+	conflicts = stack-wallet
+	options = !strip
+	source = https://github.com/cypherstack/stack_wallet/releases/download/build_316/sw-v2.7.1-linux.AppImage
+	sha512sums = 1b86ef1a9d7dd4a8f0860bea9aaf8628840495be70da5ef4c2aca65d27b73be78d25d3b0b8fc3064ec5966457e516f9e9594db3b632ee57ec7fe52c7ea73ca5e
+
+pkgname = stack-wallet-appimage

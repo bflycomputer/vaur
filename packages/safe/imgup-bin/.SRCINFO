@@ -1,0 +1,17 @@
+pkgbase = imgup-bin
+	pkgdesc = Upload images via APIs
+	pkgver = 4.1.0
+	pkgrel = 1
+	url = https://github.com/deadnews/imgup
+	arch = x86_64
+	arch = aarch64
+	license = MIT
+	provides = imgup
+	conflicts = imgup
+	options = !strip
+	source_x86_64 = imgup-x86_64-unknown-linux-gnu.tar.gz::https://github.com/deadnews/imgup/releases/download/v4.1.0/imgup-x86_64-unknown-linux-gnu.tar.gz
+	sha256sums_x86_64 = eb265406f4b9415aed99089196aa7e1817b66634f4ffff5a8e564c720fe660cf
+	source_aarch64 = imgup-aarch64-unknown-linux-gnu.tar.gz::https://github.com/deadnews/imgup/releases/download/v4.1.0/imgup-aarch64-unknown-linux-gnu.tar.gz
+	sha256sums_aarch64 = 43cc4ffa4a9190dd25a79892bd99d4be68b27b1dfe8b31255a22bcd846d5e753
+
+pkgname = imgup-bin

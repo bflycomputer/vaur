@@ -1,0 +1,20 @@
+pkgbase = python-zxing-cpp
+	pkgdesc = Python bindings for zxing-cpp
+	pkgver = 3.1.1
+	pkgrel = 2
+	url = https://github.com/zxing-cpp/zxing-cpp
+	arch = x86_64
+	arch = aarch64
+	license = Apache-2.0
+	makedepends = cmake
+	makedepends = nanobind
+	makedepends = python-build
+	makedepends = python-installer
+	makedepends = python-scikit-build-core
+	makedepends = python-wheel
+	depends = python
+	depends = zxing-cpp
+	source = https://github.com/zxing-cpp/zxing-cpp/releases/download/v3.1.1/zxing-cpp-3.1.1.tar.gz
+	sha256sums = c3c02c29c0b519de7bd4e25b376e606e87f0761befd1282815642a2246613d14
+
+pkgname = python-zxing-cpp

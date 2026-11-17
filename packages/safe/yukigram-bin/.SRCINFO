@@ -1,0 +1,27 @@
+pkgbase = yukigram-bin
+	pkgdesc = Unofficial patch-based Telegram Desktop fork — minus the bullshit, plus the features
+	pkgver = 7.3.5.1
+	pkgrel = 1
+	url = https://github.com/yukigram/yukigram
+	install = yukigram-bin.install
+	arch = x86_64
+	license = GPL-3.0-or-later WITH sqlitestudio-OpenSSL-exception
+	depends = glibc
+	depends = fontconfig
+	depends = glib2
+	depends = hicolor-icon-theme
+	depends = freetype2
+	depends = pango
+	depends = cairo
+	optdepends = geoclue: geoinformation support
+	optdepends = crow-translate: translation provider
+	optdepends = webkit2gtk-4.1: embedded browser features provided by webkit2gtk-4.1
+	optdepends = webkitgtk-6.0: embedded browser features provided by webkitgtk-6.0 (Wayland only)
+	optdepends = xdg-desktop-portal: desktop integration
+	provides = yukigram-desktop
+	conflicts = yukigram-desktop
+	noextract = yukigram-bin-7.3.5.1.tar.gz
+	source = yukigram-bin-7.3.5.1.tar.gz::https://github.com/yukigram/yukigram/releases/download/v7.3.5.1/binary-x86_64.tar.gz
+	sha256sums = c5a3f13053fc57d0fdbaa90a793e07820a6def9f85502d2f37b5efd4ae19ac7d
+
+pkgname = yukigram-bin

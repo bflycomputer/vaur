@@ -1,0 +1,22 @@
+pkgbase = zlist-bin
+	pkgdesc = A modern ls alternative written in Zig
+	pkgver = 0.1.17
+	pkgrel = 1
+	url = https://github.com/here-Leslie-Lau/zlist
+	arch = x86_64
+	arch = aarch64
+	license = MIT
+	depends = glibc
+	provides = zl
+	conflicts = zlist
+	options = !strip
+	source = README-0.1.17.md::https://raw.githubusercontent.com/here-Leslie-Lau/zlist/v0.1.17/README.md
+	source = LICENSE-0.1.17::https://raw.githubusercontent.com/here-Leslie-Lau/zlist/v0.1.17/LICENSE
+	sha256sums = fb219f19a0ee2a0415838ec6c650e2a7d709db4d21d609a68565369ba023d955
+	sha256sums = 0cc8677757eeadbb8743f51a8a5302af7af538ea75c0b8e1b301d277d0280c08
+	source_x86_64 = zl-x86_64-0.1.17.tgz::https://github.com/here-Leslie-Lau/zlist/releases/download/v0.1.17/zl-x86_64-linux-gnu.tar.gz
+	sha256sums_x86_64 = eeb5837eb353990d744077ded5fbd6f7a4ee18ed8154a6bbfa58539cc7be2970
+	source_aarch64 = zl-aarch64-0.1.17.tgz::https://github.com/here-Leslie-Lau/zlist/releases/download/v0.1.17/zl-aarch64-linux-gnu.tar.gz
+	sha256sums_aarch64 = d060aea2320d7c831e70ac296762a8f4f150033ad93f50b0effeaca6dcd1bf4b
+
+pkgname = zlist-bin

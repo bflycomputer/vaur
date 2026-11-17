@@ -1,0 +1,23 @@
+pkgbase = zurvivalremastered-bin
+	pkgdesc = Zurvival Remastered - Game about a survival in a zombie apocalypse.
+	pkgver = 2.0.329
+	pkgrel = 3
+	url = https://github.com/klodskateam/zurvival-remastered
+	arch = x86_64
+	license = GPL-3.0-only
+	makedepends = unzip
+	depends = glibc
+	depends = libx11
+	depends = libxext
+	depends = libxrender
+	depends = libxrandr
+	depends = libxi
+	depends = vulkan-driver
+	source = https://github.com/klodskateam/zurvival-remastered/releases/download/v2.0.5-Demo-prerelease02/zurvivalremastered_prerelease_329_linux.zip
+	source = zurvivalremastered.desktop
+	source = zurvivalremastered.png
+	sha256sums = 3039abdd1c0c2d67bede11e760a949155b072852a9aa1068eb180cf382e37f0b
+	sha256sums = cabe3f7c08ef672c69856e61fb62da7233c17972ca27d5d86974820ee854008f
+	sha256sums = dc9a8132dcab5eadb525c3597e8eba10761d7cc0c3474dab7ffe6359e55158ed
+
+pkgname = zurvivalremastered-bin

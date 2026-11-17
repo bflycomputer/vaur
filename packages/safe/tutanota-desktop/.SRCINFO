@@ -1,0 +1,29 @@
+pkgbase = tutanota-desktop
+	pkgdesc = The desktop client for Tutanota, the secure e-mail service.
+	pkgver = 368.261109.0
+	pkgrel = 1
+	url = https://tuta.com/secure-email
+	arch = x86_64
+	license = GPL-3.0-or-later
+	makedepends = cargo
+	makedepends = emscripten
+	makedepends = git
+	makedepends = nvm
+	makedepends = python
+	makedepends = rust-wasm
+	depends = alsa-lib
+	depends = gtk3
+	depends = libsecret
+	depends = nss
+	source = git+https://github.com/tutao/tutanota.git#tag=tutanota-desktop-release-368.261109.0
+	source = git+https://github.com/P-H-C/phc-winner-argon2.git
+	source = git+https://github.com/open-quantum-safe/liboqs.git
+	source = git+https://github.com/tutao/Signal-FTS5-Extension.git
+	source = tutanota-desktop.desktop
+	sha256sums = 2c1bdc81066e9c5485882cbec3b7e82d13acd0f2e32d58606e59a3b4fb30f501
+	sha256sums = SKIP
+	sha256sums = SKIP
+	sha256sums = SKIP
+	sha256sums = 0f0484542e7da28c40e3d7acde2ecd455e3276d3ad8acd0c538c37b26d092a34
+
+pkgname = tutanota-desktop

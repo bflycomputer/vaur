@@ -1,0 +1,18 @@
+pkgbase = transcribe.cpp
+	pkgdesc = C/C++ speech-to-text inference library and CLI based on ggml
+	pkgver = 0.2.3
+	pkgrel = 1
+	url = https://github.com/handy-computer/transcribe.cpp
+	arch = x86_64
+	arch = aarch64
+	license = MIT
+	makedepends = cmake
+	makedepends = ninja
+	depends = gcc-libs
+	depends = glibc
+	optdepends = ffmpeg: convert audio to 16 kHz mono WAV
+	optdepends = sox: convert audio to 16 kHz mono WAV
+	source = transcribe.cpp-0.2.3.tar.gz::https://github.com/handy-computer/transcribe.cpp/archive/refs/tags/v0.2.3.tar.gz
+	sha256sums = 1cc81c908b9814c414ff9643fd44893ecc7dafe860f650ea475a16506628e474
+
+pkgname = transcribe.cpp

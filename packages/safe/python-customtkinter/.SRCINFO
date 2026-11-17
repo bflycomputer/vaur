@@ -1,0 +1,23 @@
+pkgbase = python-customtkinter
+	pkgdesc = A modern and customizable python UI-library based on Tkinter
+	pkgver = 6.0.0
+	pkgrel = 1
+	url = https://github.com/TomSchimansky/CustomTkinter
+	arch = any
+	license = MIT
+	makedepends = python-build
+	makedepends = python-installer
+	makedepends = python-setuptools
+	makedepends = python-wheel
+	depends = python
+	depends = python-darkdetect
+	depends = python-packaging
+	depends = python-pillow
+	depends = python-typing_extensions
+	depends = tk
+	provides = python-customtkinter
+	conflicts = python-customtkinter-git
+	source = python-customtkinter-6.0.0.tar.gz::https://github.com/TomSchimansky/CustomTkinter/archive/refs/tags/v6.0.0.tar.gz
+	sha512sums = eba15d66a8988958c6d6805f18260c11aeaa77d6f440d89a40fb9b0d61a656e3bc748e43b414b891be1ae42a9fc6eea3d5ee32e07ce952a1a3f66dea06b83199
+
+pkgname = python-customtkinter

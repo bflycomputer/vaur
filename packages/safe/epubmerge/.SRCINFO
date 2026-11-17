@@ -1,0 +1,17 @@
+pkgbase = epubmerge
+	pkgdesc = A tool for merging multiple epub files into one.
+	pkgver = 3.3.0
+	pkgrel = 1
+	url = https://github.com/JimmXinu/EpubMerge
+	arch = any
+	license = GPL-3.0-or-later
+	makedepends = python-build
+	makedepends = python-installer
+	makedepends = python-setuptools
+	makedepends = python-wheel
+	depends = python
+	depends = python-six
+	source = epubmerge-v3.3.0.tar.gz::https://github.com/JimmXinu/EpubMerge/archive/refs/tags/v3.3.0.tar.gz
+	sha512sums = 50a9250f27bd3fffdf09b2ea53ce50b1d43ca13a2354aeda643b91bd905c0cd46ce3bbf98c99a9eba3e2df8dc06519dbdaefd9e276309ca3781927f8d899afc3
+
+pkgname = epubmerge

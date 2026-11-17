@@ -1,0 +1,17 @@
+pkgbase = aimp-skin-mirillis-splash-x
+	pkgdesc = AIMP skin: Mirillis Splash x v3.5 (by memo-se)
+	pkgver = 20261014
+	pkgrel = 1
+	url = https://github.com/badcast/aimpskins
+	arch = any
+	license = custom
+	groups = AIMP_Skins
+	makedepends = libarchive
+	depends = aimp
+	noextract = aimp-skin-mirillis-splash-x-1078.archive
+	options = !strip
+	options = !debug
+	source = aimp-skin-mirillis-splash-x-1078.archive::https://aimp.ru/?do=catalog.download&id=1078
+	sha256sums = SKIP
+
+pkgname = aimp-skin-mirillis-splash-x

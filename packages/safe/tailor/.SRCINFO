@@ -1,0 +1,21 @@
+pkgbase = tailor
+	pkgdesc = Create bootable drives
+	pkgver = 1.2.0
+	pkgrel = 1
+	url = https://altlinux.space/alt-gnome/Tailor/
+	arch = x86_64
+	license = GPL-3.0-or-later
+	makedepends = blueprint-compiler
+	makedepends = git
+	makedepends = meson
+	makedepends = vala
+	depends = gtk4
+	depends = libadwaita
+	depends = libgee
+	depends = libosinfo
+	depends = libsoup3
+	depends = udisks2
+	source = git+https://altlinux.space/alt-gnome/Tailor.git#tag=v1.2.0
+	sha256sums = 731b959bfb59e8275903bf16cc12759c700d6a81736d4572d5af374cf6985cef
+
+pkgname = tailor

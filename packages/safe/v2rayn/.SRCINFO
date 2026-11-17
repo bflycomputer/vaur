@@ -1,0 +1,37 @@
+pkgbase = v2rayn
+	pkgdesc = A GUI client for Windows, Linux and macOS, support Xray and sing-box and others
+	pkgver = 7.25.6
+	pkgrel = 1
+	url = https://github.com/2dust/v2rayN
+	install = v2rayn.install
+	arch = aarch64
+	arch = x86_64
+	license = GPL-3.0-only
+	makedepends = dotnet-sdk=10.0
+	makedepends = gendesk
+	makedepends = git
+	depends = bash
+	depends = dotnet-runtime=10.0
+	depends = fontconfig
+	depends = glibc
+	depends = libgcc
+	depends = libstdc++
+	depends = xray
+	source = git+https://github.com/2dust/v2rayN#tag=7.25.6
+	source = git+https://github.com/2dust/GlobalHotKeys.git
+	source = git+https://github.com/Loyalsoldier/geoip.git#branch=release
+	source = git+https://github.com/Loyalsoldier/v2ray-rules-dat.git#branch=release
+	source = git+https://github.com/MetaCubeX/meta-rules-dat.git#branch=release
+	source = sing-box-rules-geoip::git+https://github.com/2dust/sing-box-rules.git#branch=rule-set-geoip
+	source = sing-box-rules-geosite::git+https://github.com/2dust/sing-box-rules.git#branch=rule-set-geosite
+	source = v2rayn.sh
+	sha256sums = a565a06c8a239ad59ef5e62d4eaedc6883ec16bde67dcc4860af35716aab2b7c
+	sha256sums = SKIP
+	sha256sums = SKIP
+	sha256sums = SKIP
+	sha256sums = SKIP
+	sha256sums = SKIP
+	sha256sums = SKIP
+	sha256sums = 0fd5ed368fc6f51f6a8d2507c7cf598edbede076245d5661b06fe4394a6f1390
+
+pkgname = v2rayn

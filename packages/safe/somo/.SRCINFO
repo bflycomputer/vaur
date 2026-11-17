@@ -1,0 +1,20 @@
+pkgbase = somo
+	pkgdesc = A human-friendly alternative to netstat for socket and port monitoring
+	pkgver = 1.4.0
+	pkgrel = 1
+	url = https://github.com/theopfr/somo
+	arch = x86_64
+	license = MIT
+	makedepends = cargo
+	depends = glibc
+	depends = libgcc
+	provides = somo
+	conflicts = somo-git
+	conflicts = somo-bin
+	options = !debug
+	options = !lto
+	options = !strip
+	source = somo-1.4.0.tgz::https://github.com/theopfr/somo/archive/v1.4.0.tar.gz
+	sha256sums = b084d1617055f39f17e3ae08fe1fdba023b43f8f928c8edf53af0f8ce8a2b14a
+
+pkgname = somo

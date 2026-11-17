@@ -1,0 +1,22 @@
+post_install() {
+  printf '%s\n' \
+    '' \
+    'Finish setting up your Vapor or VGUI2 theme:' \
+    '' \
+    '  1. Open System Settings > Colors & Themes > Application Style.' \
+    '  2. Open GNOME/GTK Application Style. This controls the appearance' \
+    '     of applications that use a separate theme setting.' \
+    '  3. Choose Vapor to match Vapor, or VGUI2Classic to match VGUI2,' \
+    '     then click Apply.' \
+    '  4. Save your work and close your applications.' \
+    '  5. Open the application menu, choose Log Out, then log back in.' \
+    '' \
+    '  Logging out lets supported applications load the matching colors.' \
+    '  Do this again whenever you switch between Vapor and VGUI2.' \
+    '  If your preferred theme is already selected, start at step 4.' \
+    ''
+}
+
+post_upgrade() {
+  post_install
+}

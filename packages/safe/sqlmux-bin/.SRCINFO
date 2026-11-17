@@ -1,0 +1,17 @@
+pkgbase = sqlmux-bin
+	pkgdesc = A tmux-style terminal database client with vim keys
+	pkgver = 0.10.0
+	pkgrel = 1
+	url = https://github.com/kackerx/sqlmux
+	arch = x86_64
+	arch = aarch64
+	license = MIT
+	provides = sqlmux
+	conflicts = sqlmux
+	options = !strip
+	source_x86_64 = sqlmux-x86_64-0.10.0.tgz::https://github.com/kackerx/sqlmux/releases/download/v0.10.0/sqlmux_0.10.0_linux_amd64.tar.gz
+	sha256sums_x86_64 = 344c0903cdf69b7890bae44837d413d5a1e762d72ccb27555e7151c7e4af566d
+	source_aarch64 = sqlmux-aarch64-0.10.0.tgz::https://github.com/kackerx/sqlmux/releases/download/v0.10.0/sqlmux_0.10.0_linux_arm64.tar.gz
+	sha256sums_aarch64 = 95f0f2cad8e5f17cba7d9e0b70d92b6de9922ac345e02fd5f80e999840552a1c
+
+pkgname = sqlmux-bin

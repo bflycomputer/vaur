@@ -1,0 +1,16 @@
+pkgbase = epub-tools-bin
+	pkgdesc = Command line utilities for working with epub files. Packaged upstream binaries.
+	pkgver = 4.0
+	pkgrel = 1
+	url = https://codeberg.org/dinofp/epub-tools
+	arch = x86_64
+	license = ISC
+	depends = glibc
+	depends = gmp
+	depends = zlib
+	provides = epub-tools
+	conflicts = epub-tools
+	source = https://codeberg.org/dinofp/epub-tools/releases/download/4.0/epub-tools-4.0-linux.tar.gz
+	sha256sums = ded9d262722925d54339abe839ffea35a3599351455f63c761d24c41474700da
+
+pkgname = epub-tools-bin

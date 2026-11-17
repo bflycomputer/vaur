@@ -1,0 +1,17 @@
+pkgbase = hydrus-docs
+	pkgdesc = Danbooru-like image tagging and searching system for the desktop (documentation)
+	pkgver = 695
+	pkgrel = 1
+	url = http://hydrusnetwork.github.io/hydrus/
+	arch = any
+	license = WTFPL
+	makedepends = git
+	makedepends = mkdocs>=1.3.0
+	makedepends = mkdocs-material
+	makedepends = python-regex
+	makedepends = python-pymdown-extensions>=9.4
+	options = !strip
+	source = hydrus::git+https://github.com/hydrusnetwork/hydrus.git#commit=b34e7402205ac29a761137c3d2c0ca63ccde18fd
+	sha256sums = SKIP
+
+pkgname = hydrus-docs

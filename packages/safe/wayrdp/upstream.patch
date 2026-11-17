@@ -1,0 +1,1093 @@
+diff --git a/Makefile b/Makefile
+index e684108..cb6539e 100644
+--- a/Makefile
++++ b/Makefile
+@@ -28,8 +28,13 @@ PROTO_HDRS  := $(patsubst %,$(GEN)/%-client-protocol.h,$(PROTO_NAMES))
+ PROTO_SRCS  := $(patsubst %,$(GEN)/%-protocol.c,$(PROTO_NAMES))
+ PROTO_OBJS  := $(PROTO_SRCS:.c=.o)
+ 
+-DEPS    := wayland-client xkbcommon freerdp3 freerdp-server3 winpr3 libpipewire-0.3
+-CFLAGS  += -std=c11 -Wall -Wextra -O2 -I$(GEN) -Isrc $(shell pkg-config --cflags $(DEPS))
++DEPS    := wayland-client xkbcommon freerdp3 freerdp-server3 winpr3 libpipewire-0.3 libcrypto
++CFLAGS  ?= -O2
++CFLAGS  += -std=c11 -Wall -Wextra
++# Dependency headers go in as system headers: FreeRDP/WinPR mark parts of their
++# own API deprecated inside their own headers, and a -Werror build should not
++# fail on declarations the project does not even call.
++CPPFLAGS += -I$(GEN) -Isrc $(patsubst -I%,-isystem %,$(shell pkg-config --cflags $(DEPS)))
+ LDLIBS  += $(shell pkg-config --libs $(DEPS))
+ 
+ .PHONY: all clean protocols
+@@ -41,16 +46,16 @@ protocols: $(PROTO_HDRS) $(PROTO_SRCS)
+ # has no way to know that from the .c alone.
+ $(BUILD)/%.o: src/%.c | $(PROTO_HDRS)
+ 	@mkdir -p $(@D)
+-	$(CC) $(CFLAGS) -c $< -o $@
++	$(CC) $(CPPFLAGS) $(CFLAGS) -c $< -o $@
+ 
+ $(BUILD)/wayrdp-probe: $(BUILD)/probe.o $(BUILD)/wayland.o $(PROTO_OBJS)
+-	$(CC) $^ $(LDLIBS) -o $@
++	$(CC) $(CFLAGS) $(LDFLAGS) $^ $(LDLIBS) -o $@
+ 
+-$(BUILD)/wayrdp: $(BUILD)/main.o $(BUILD)/rdp.o $(BUILD)/config.o $(BUILD)/audio.o $(BUILD)/wayland.o $(PROTO_OBJS)
+-	$(CC) $^ $(LDLIBS) -o $@
++$(BUILD)/wayrdp: $(BUILD)/main.o $(BUILD)/rdp.o $(BUILD)/config.o $(BUILD)/password.o $(BUILD)/audio.o $(BUILD)/wayland.o $(PROTO_OBJS)
++	$(CC) $(CFLAGS) $(LDFLAGS) $^ $(LDLIBS) -o $@
+ 
+ $(GEN)/%-protocol.o: $(GEN)/%-protocol.c
+-	$(CC) $(CFLAGS) -c $< -o $@
++	$(CC) $(CPPFLAGS) $(CFLAGS) -c $< -o $@
+ 
+ define proto_rule
+ $(GEN)/$(1)-client-protocol.h: $(2)
+diff --git a/README.md b/README.md
+index 3f7f5d7..03b4ff8 100644
+--- a/README.md
++++ b/README.md
+@@ -4,10 +4,9 @@
+ shares the desktop session that is already running: an RDP client sees the same
+ screen as the local user and can control it with a remote keyboard and pointer.
+ 
+-The project was originally written for wfkit, a Wayfire-based desktop, but the
+-server is not tied to Wayfire APIs. It uses standard Wayland and wlroots
+-protocols for capture and input, FreeRDP 3 for the RDP transport and RemoteFX
+-encoding, and PipeWire for bidirectional audio.
++The server uses standard Wayland and wlroots protocols for capture and input,
++FreeRDP 3 for the RDP transport and RemoteFX encoding, and PipeWire for
++bidirectional audio. It is not tied to a particular desktop shell.
+ 
+ > [!IMPORTANT]
+ > `wayrdp` is an early, working implementation rather than a security-audited
+@@ -47,7 +46,8 @@ The core remote-desktop path is implemented and usable:
+ - keyboard-layout discovery through XKB environment variables or
+   `systemd-localed` configuration;
+ - TLS transport with an automatically generated self-signed certificate;
+-- username and password validation;
++- username and password validation, from either a plaintext secret or a salted
++  scrypt hash;
+ - desktop audio sent to the RDP client;
+ - client microphone exposed as a PipeWire source;
+ - sequential reconnects, with one active client at a time;
+@@ -60,7 +60,6 @@ The following are not implemented yet:
+ - concurrent clients;
+ - desktop scaling or a client-selected resolution;
+ - per-window capture;
+-- packaging and a systemd unit in this repository;
+ - an automated test suite.
+ 
+ The first `wl_output` announced by the compositor is served at its native
+@@ -105,6 +104,19 @@ RDP set-1 keyboard scancodes are translated to Linux evdev key codes. Extended
+ keys are mapped explicitly, and modifier state is sent separately because the
+ virtual-keyboard protocol does not derive it automatically.
+ 
++## Performance
++
++The RemoteFX encoder is created with threading disabled on purpose. FreeRDP's
++default WinPR thread pool spawns one worker per available CPU and, measured on a
++1080p output, contends badly enough that turning it off dropped the server's CPU
++roughly four times for the same frame rate. A single encoder thread is both
++cheaper and no slower here.
++
++The pixel repack into the BGRX32 mirror is likewise format-specialised: the
++compositor offers a single pixel format for the whole session, so the byte order
++and the 24- to 32-bit expansion are decided once per rectangle instead of being
++re-tested for every pixel.
++
+ ## Protocols and libraries
+ 
+ | Purpose | Interface or library | Role |
+@@ -157,6 +169,7 @@ freerdp3
+ freerdp-server3
+ winpr3
+ libpipewire-0.3
++libcrypto
+ ```
+ 
+ It also needs the staging XML files from `wayland-protocols`, the unstable XML
+@@ -174,6 +187,25 @@ Linux:
+ On another distribution, install equivalent development packages and adjust
+ `STAGING` and `WLR` in the Makefile if those files live elsewhere.
+ 
++## Arch Linux package
++
++An AUR package definition named `wayrdp` is available in the root
++[`PKGBUILD`](PKGBUILD). To build and install it locally from the project root:
++
++```bash
++sudo pacman -S --needed base-devel
++makepkg --syncdeps --install
++```
++
++It installs both `wayrdp` and `wayrdp-probe` under `/usr/bin`, a
++`wayrdp.service` user unit, and documentation and licenses under `/usr/share`.
++The package currently uses a fixed upstream commit and the supplied patch;
++additional local source edits are not included in this build. In the source
++checkout, `makepkg` uses `build/makepkg` to protect the project's `src/` directory.
++
++After installation, create the [per-user configuration](#configuration) and run
++`wayrdp --check` inside the Wayland session before starting the server.
++
+ ## Building on Arch Linux
+ 
+ Install the toolchain and dependencies:
+@@ -247,7 +279,9 @@ port = 3389
+ bind = 127.0.0.1
+ 
+ username = danilo
+-password = replace-this-with-a-strong-password
++
++# Printed by: wayrdp --hash-password
++password_hash = scrypt$ln=15,r=8,p=1$c2FsdA==$a2V5
+ ```
+ 
+ | Key | Required | Default | Description |
+@@ -255,11 +289,37 @@ password = replace-this-with-a-strong-password
+ | `port` | No | `3389` | TCP port from 1 through 65535 |
+ | `bind` | No | `0.0.0.0` | Address passed to the FreeRDP listener |
+ | `username` | Yes | None | RDP login name |
+-| `password` | Yes | None | RDP password, stored as plain text in this file |
++| `password_hash` | Yes* | None | Salted scrypt hash, as printed by `wayrdp --hash-password` |
++| `password` | Yes* | None | Plaintext password, kept for compatibility; ignored when a hash is present |
++| `state_dir` | No | `~/.local/share/wayrdp` | Directory holding the TLS certificate and key |
++| `cert` | No | `<state_dir>/tls.crt` | Certificate path, overriding `state_dir` for that file |
++| `key` | No | `<state_dir>/tls.key` | Private key path, overriding `state_dir` for that file |
++
++A shared `state_dir` or an explicit `cert`/`key` pair lets more than one account
++serve the same machine under one certificate. Generate the pair once, make it
++readable by the group those accounts share, and no re-issue is needed: an
++existing certificate is reused as is, never regenerated or re-permissioned.
+ 
+ Blank lines, surrounding whitespace and comments beginning with `#` are
+-accepted. Unknown keys are ignored. The server refuses to listen unless both a
+-username and a non-empty password are configured.
++accepted. Unknown keys are ignored. The server refuses to listen unless a
++username and either a non-empty `password` or a valid `password_hash` are
++configured.
++
++### Hashing the password
++
++The server only has to verify a password, never recover it, so it needs a hash,
++not the secret itself. Generate one from a terminal:
++
++```bash
++wayrdp --hash-password
++```
++
++It reads the password without echo and prints a self-describing scrypt string to
++put after `password_hash =`. (It also accepts the password on standard input, so
++a panel can pipe it instead of prompting.) Every run uses a fresh random salt,
++so hashing the same password twice yields different values. A leaked
++configuration file then yields no usable secret, and there is no key to protect
++the way reversible encryption would need.
+ 
+ ## Checking compatibility
+ 
+@@ -330,6 +390,23 @@ one long-lived compositor.
+ Stop the server with `Ctrl+C`, `SIGINT` or `SIGTERM`. After a client disconnects,
+ the listener remains available for the next client.
+ 
++The Arch package also includes a systemd user unit. After configuring the server,
++import the session environment and enable it from a terminal in that session:
++
++```bash
++systemctl --user import-environment WAYLAND_DISPLAY XDG_RUNTIME_DIR
++systemctl --user enable --now wayrdp.service
++```
++
++Autostart uses `graphical-session.target`. If the compositor does not activate
++that target, its session startup must import the display environment and start
++the enabled unit.
++
++An existing `~/.config/systemd/user/wayrdp.service` overrides the packaged unit.
++If it hardcodes `/usr/local/bin/wayrdp`, change it to `ExecStart=wayrdp` and run
++`systemctl --user daemon-reload`. Local installations under `/usr/local/bin`
++take precedence over the packaged binary under `/usr/bin`.
++
+ Connect with an RDP client to the host and configured port, supply the configured
+ username and password, and verify the self-signed certificate fingerprint on
+ the first connection. The client window is resized to the selected output's
+@@ -415,8 +492,9 @@ before deployment:
+ - The private key is set to mode `0600`. Clients must validate and remember the
+   certificate fingerprint themselves.
+ - The configured password is compared without returning at the first mismatched
+-  byte, but it is stored in plain text. Protect the configuration file with mode
+-  `0600` and protect the user account that owns it.
++  byte. Prefer `password_hash`, a salted scrypt value, so the file holds no
++  recoverable secret; a plaintext `password` is still accepted for compatibility
++  and should be protected with mode `0600`.
+ - There is no brute-force throttling, account lockout, external identity provider
+   or security audit.
+ 
+@@ -432,6 +510,7 @@ Do not expose the server directly to the public internet in its current form.
+ └── src/
+     ├── main.c       Process lifecycle, readiness check and signal handling
+     ├── config.c     Config parsing, validation and TLS certificate creation
++    ├── password.c   Salted scrypt hashing and verification
+     ├── wayland.c    Output capture, shared memory and virtual input
+     ├── rdp.c        FreeRDP listener, authentication, RemoteFX and channels
+     ├── audio.c      PipeWire streams and synchronized ring buffers
+diff --git a/src/config.c b/src/config.c
+index 1b89d53..4c074e8 100644
+--- a/src/config.c
++++ b/src/config.c
+@@ -21,7 +21,7 @@ static void trim(char *s) {
+         s[--n] = 0;
+ }
+ 
+-static void state_dir(char *out, size_t size) {
++static void default_state_dir(char *out, size_t size) {
+     const char *home = getenv("HOME");
+     snprintf(out, size, "%s/.local/share/wayrdp", home ? home : "/tmp");
+ }
+@@ -31,10 +31,10 @@ bool wr_config_load(struct wr_config *cfg, const char **error) {
+     cfg->port = 3389;
+     snprintf(cfg->bind_address, sizeof(cfg->bind_address), "0.0.0.0");
+ 
+-    char dir[512];
+-    state_dir(dir, sizeof(dir));
+-    snprintf(cfg->cert_path, sizeof(cfg->cert_path), "%s/tls.crt", dir);
+-    snprintf(cfg->key_path, sizeof(cfg->key_path), "%s/tls.key", dir);
++    bool custom_state = false, custom_cert = false, custom_key = false;
++    default_state_dir(cfg->state_dir, sizeof(cfg->state_dir));
++    snprintf(cfg->cert_path, sizeof(cfg->cert_path), "%s/tls.crt", cfg->state_dir);
++    snprintf(cfg->key_path, sizeof(cfg->key_path), "%s/tls.key", cfg->state_dir);
+ 
+     const char *explicit_path = getenv("WAYRDP_CONFIG");
+     if (explicit_path) {
+@@ -77,10 +77,28 @@ bool wr_config_load(struct wr_config *cfg, const char **error) {
+             snprintf(cfg->username, sizeof(cfg->username), "%s", value);
+         else if (!strcmp(key, "password"))
+             snprintf(cfg->password, sizeof(cfg->password), "%s", value);
++        else if (!strcmp(key, "password_hash"))
++            snprintf(cfg->password_hash, sizeof(cfg->password_hash), "%s", value);
+         else if (!strcmp(key, "bind"))
+             snprintf(cfg->bind_address, sizeof(cfg->bind_address), "%s", value);
++        else if (!strcmp(key, "state_dir")) {
++            snprintf(cfg->state_dir, sizeof(cfg->state_dir), "%s", value);
++            custom_state = true;
++        } else if (!strcmp(key, "cert")) {
++            snprintf(cfg->cert_path, sizeof(cfg->cert_path), "%s", value);
++            custom_cert = true;
++        } else if (!strcmp(key, "key")) {
++            snprintf(cfg->key_path, sizeof(cfg->key_path), "%s", value);
++            custom_key = true;
++        }
+     }
+     fclose(f);
++
++    // A custom state directory relocates both files unless each was named.
++    if (custom_state) {
++        if (!custom_cert) snprintf(cfg->cert_path, sizeof(cfg->cert_path), "%s/tls.crt", cfg->state_dir);
++        if (!custom_key) snprintf(cfg->key_path, sizeof(cfg->key_path), "%s/tls.key", cfg->state_dir);
++    }
+     return true;
+ }
+ 
+@@ -94,7 +112,14 @@ bool wr_config_usable(const struct wr_config *cfg, const char **why) {
+         return false;
+     }
+     // A server anyone can walk into is worse than one that will not start.
+-    if (!cfg->password[0]) {
++    // Either the secret or a hash of it satisfies the requirement; a malformed
++    // hash is treated as no credential so a typo cannot silently open the port.
++    if (cfg->password_hash[0]) {
++        if (!wr_password_is_hash(cfg->password_hash)) {
++            *why = "password_hash is not a supported scrypt value";
++            return false;
++        }
++    } else if (!cfg->password[0]) {
+         *why = "no password set";
+         return false;
+     }
+@@ -109,10 +134,9 @@ static bool file_exists(const char *path) {
+ bool wr_config_ensure_certificate(struct wr_config *cfg, const char **error) {
+     if (file_exists(cfg->cert_path) && file_exists(cfg->key_path)) return true;
+ 
+-    char dir[512];
+-    state_dir(dir, sizeof(dir));
+-    if (mkdir(dir, 0700) != 0 && errno != EEXIST) {
+-        *error = "could not create ~/.local/share/wayrdp";
++    // Create the state directory in case a relocated one does not exist yet.
++    if (mkdir(cfg->state_dir, 0700) != 0 && errno != EEXIST) {
++        *error = "could not create the wayrdp state directory";
+         return false;
+     }
+ 
+diff --git a/src/config.h b/src/config.h
+index 5767bda..b4fd96b 100644
+--- a/src/config.h
++++ b/src/config.h
+@@ -1,18 +1,27 @@
+-// config.h — port, username and password, as the panel writes them.
++// config.h — port, username and credential, as the panel writes them.
+ 
+ #ifndef WAYRDP_CONFIG_H
+ #define WAYRDP_CONFIG_H
+ 
+ #include <stdbool.h>
+ 
++#include "password.h"
++
+ #define WR_MAX_FIELD 128
+ 
+ struct wr_config {
+     int port;
+     char username[WR_MAX_FIELD];
++    // The panel may write either the secret itself, or (preferred) a scrypt
++    // hash of it. The hash wins when both are present.
+     char password[WR_MAX_FIELD];
++    char password_hash[WR_PASSWORD_ENCODED_MAX];
+     char bind_address[WR_MAX_FIELD];
+ 
++    // Where the TLS certificate and key live. `state_dir` defaults to
++    // ~/.local/share/wayrdp; `cert` and `key` override the two files directly,
++    // so a shared, group-readable pair can serve several invocations.
++    char state_dir[256];
+     char cert_path[512];
+     char key_path[512];
+     char path[512];                 // where this was read from
+diff --git a/src/main.c b/src/main.c
+index 00a884a..3025767 100644
+--- a/src/main.c
++++ b/src/main.c
+@@ -5,9 +5,14 @@
+ #include <stdio.h>
+ #include <stdlib.h>
+ #include <string.h>
++#include <termios.h>
++#include <unistd.h>
++
++#include <openssl/crypto.h>
+ 
+ #include "audio.h"
+ #include "config.h"
++#include "password.h"
+ #include "rdp.h"
+ #include "wayland.h"
+ 
+@@ -16,26 +21,81 @@ static volatile bool running = true;
+ static void on_signal(int sig) { (void)sig; running = false; }
+ 
+ static void usage(const char *argv0) {
+-    printf("usage: %s [--check]\n"
++    printf("usage: %s [--check] [--hash-password]\n"
+            "\n"
+            "Serves the Wayland session it is started in over RDP. Port, username\n"
+-           "and password come from ~/.config/wayrdp/wayrdp.conf, which the wfkit\n"
+-           "panel writes.\n"
++           "and credential come from ~/.config/wayrdp/wayrdp.conf.\n"
+            "\n"
+-           "  --check   report whether this compositor and this configuration can\n"
+-           "            serve, and exit without listening\n", argv0);
++           "  --check           report whether this compositor and this configuration\n"
++           "                    can serve, and exit without listening\n"
++           "  --hash-password   read a password from stdin and print the value to\n"
++           "                    store as password_hash in the configuration\n", argv0);
++}
++
++// Reads one line of secret, without echo on a terminal, so it can also be piped
++// from the panel.
++static bool read_password(char *out, size_t capacity) {
++    bool tty = isatty(STDIN_FILENO) == 1;
++    struct termios saved;
++    if (tty) {
++        if (tcgetattr(STDIN_FILENO, &saved) != 0) return false;
++        struct termios hidden = saved;
++        hidden.c_lflag &= ~(tcflag_t)ECHO;
++        if (tcsetattr(STDIN_FILENO, TCSAFLUSH, &hidden) != 0) return false;
++        fprintf(stderr, "Password: ");
++        fflush(stderr);
++    }
++
++    bool read = fgets(out, (int)capacity, stdin) != NULL;
++
++    if (tty) {
++        tcsetattr(STDIN_FILENO, TCSAFLUSH, &saved);
++        fprintf(stderr, "\n");
++    }
++    if (!read) return false;
++
++    size_t n = strlen(out);
++    while (n && (out[n - 1] == '\n' || out[n - 1] == '\r')) out[--n] = 0;
++    return n > 0;
++}
++
++static int hash_password(void) {
++    char password[WR_MAX_FIELD];
++    char encoded[WR_PASSWORD_ENCODED_MAX];
++    if (!read_password(password, sizeof(password))) {
++        fprintf(stderr, "wayrdp: could not read a password\n");
++        return 1;
++    }
++    bool ok = wr_password_hash(password, encoded, sizeof(encoded));
++    OPENSSL_cleanse(password, sizeof(password));
++    if (!ok) {
++        fprintf(stderr, "wayrdp: could not hash the password\n");
++        return 1;
++    }
++    printf("%s\n", encoded);
++    return 0;
+ }
+ 
+ int main(int argc, char **argv) {
+     setvbuf(stdout, NULL, _IOLBF, 0);
+     bool check_only = false;
++    bool hash_only = false;
+ 
+     for (int i = 1; i < argc; i++) {
+         if (!strcmp(argv[i], "--check")) check_only = true;
++        else if (!strcmp(argv[i], "--hash-password")) hash_only = true;
+         else if (!strcmp(argv[i], "-h") || !strcmp(argv[i], "--help")) { usage(argv[0]); return 0; }
+         else { fprintf(stderr, "wayrdp: unknown argument '%s'\n", argv[i]); return 1; }
+     }
+ 
++    if (hash_only) {
++        if (check_only) {
++            fprintf(stderr, "wayrdp: --check and --hash-password are mutually exclusive\n");
++            return 1;
++        }
++        return hash_password();
++    }
++
+     const char *error = NULL;
+ 
+     struct wr_config config;
+@@ -74,8 +134,8 @@ int main(int argc, char **argv) {
+     // Refusing to start is the right answer to a half-filled form: a desktop
+     // listening with no password is worse than one that is not listening.
+     if (!usable) {
+-        fprintf(stderr, "wayrdp: not starting -- %s. Set it in the panel, "
+-                        "or in %s\n", why, config.path);
++        fprintf(stderr, "wayrdp: not starting -- %s. Set it in %s\n",
++                why, config.path);
+         wr_audio_close(audio);
+         wr_close(wayland);
+         return 1;
+diff --git a/src/password.c b/src/password.c
+new file mode 100644
+index 0000000..7369131
+--- /dev/null
++++ b/src/password.c
+@@ -0,0 +1,156 @@
++// password.c — scrypt hashing for the configured RDP password.
++//
++// The server only ever has to *check* a password, never recover it, so the
++// config stores a salted scrypt hash instead of the password itself. A leaked
++// file then yields no usable secret, and there is no key to protect — which is
++// what makes hashing a better fit here than reversible encryption.
++
++#define _GNU_SOURCE
++#include <stdint.h>
++#include <stdio.h>
++#include <string.h>
++
++#include <openssl/crypto.h>
++#include <openssl/evp.h>
++#include <openssl/rand.h>
++
++#include "password.h"
++
++// N = 2^15 with r = 8 is 32 MiB of work, one thread: expensive enough to make
++// guessing slow, cheap enough to pay once per connection.
++#define WR_SCRYPT_LN 15
++#define WR_SCRYPT_R 8
++#define WR_SCRYPT_P 1
++#define WR_SCRYPT_KEY 32
++#define WR_SCRYPT_SALT 16
++#define WR_SCRYPT_MAXMEM (64u * 1024u * 1024u)
++#define WR_SCRYPT_SCHEME "scrypt"
++
++static const char b64_alphabet[] =
++    "ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789+/";
++
++// Encoded length of `len` bytes, including '=' padding.
++static size_t b64_length(size_t len) {
++    return 4 * ((len + 2) / 3);
++}
++
++static void b64_encode(const unsigned char *in, size_t len, char *out) {
++    size_t o = 0;
++    for (size_t i = 0; i < len; i += 3) {
++        unsigned int v = (unsigned int)in[i] << 16;
++        if (i + 1 < len) v |= (unsigned int)in[i + 1] << 8;
++        if (i + 2 < len) v |= (unsigned int)in[i + 2];
++        out[o++] = b64_alphabet[(v >> 18) & 0x3F];
++        out[o++] = b64_alphabet[(v >> 12) & 0x3F];
++        out[o++] = (i + 1 < len) ? b64_alphabet[(v >> 6) & 0x3F] : '=';
++        out[o++] = (i + 2 < len) ? b64_alphabet[v & 0x3F] : '=';
++    }
++    out[o] = 0;
++}
++
++static int b64_value(char c) {
++    if (c >= 'A' && c <= 'Z') return c - 'A';
++    if (c >= 'a' && c <= 'z') return c - 'a' + 26;
++    if (c >= '0' && c <= '9') return c - '0' + 52;
++    if (c == '+') return 62;
++    if (c == '/') return 63;
++    return -1;
++}
++
++// Decodes exactly `expected` bytes; any other length or a stray character fails.
++static bool b64_decode(const char *in, unsigned char *out, size_t expected) {
++    size_t len = strlen(in);
++    if (len != b64_length(expected)) return false;
++
++    size_t produced = 0;
++    for (size_t i = 0; i < len; i += 4) {
++        int a = b64_value(in[i]);
++        int b = b64_value(in[i + 1]);
++        int c = in[i + 2] == '=' ? -2 : b64_value(in[i + 2]);
++        int d = in[i + 3] == '=' ? -2 : b64_value(in[i + 3]);
++        if (a < 0 || b < 0 || c == -1 || d == -1) return false;
++        if (c == -2 && d != -2) return false;   // '=' only terminates the tail
++
++        unsigned int v = ((unsigned int)a << 18) | ((unsigned int)b << 12);
++        if (c >= 0) v |= (unsigned int)c << 6;
++        if (d >= 0) v |= (unsigned int)d;
++
++        out[produced++] = (v >> 16) & 0xFF;
++        if (produced < expected) out[produced++] = (v >> 8) & 0xFF;
++        if (produced < expected) out[produced++] = v & 0xFF;
++    }
++    return produced == expected;
++}
++
++static bool derive(const char *password, size_t password_len,
++                   const unsigned char *salt, size_t salt_len,
++                   unsigned int ln, unsigned int r, unsigned int p,
++                   unsigned char *key, size_t key_len) {
++    // Reject anything but this build's parameters: a tampered config should not
++    // be able to ask for an unbounded work factor, or a shift past the type.
++    if (ln != WR_SCRYPT_LN || r != WR_SCRYPT_R || p != WR_SCRYPT_P) return false;
++    if (salt_len != WR_SCRYPT_SALT || key_len != WR_SCRYPT_KEY) return false;
++    return EVP_PBE_scrypt(password, password_len, salt, salt_len,
++                          (uint64_t)1 << ln, r, p, WR_SCRYPT_MAXMEM,
++                          key, key_len) == 1;
++}
++
++bool wr_password_hash(const char *password, char *out, size_t capacity) {
++    if (!password || !out) return false;
++
++    unsigned char salt[WR_SCRYPT_SALT];
++    unsigned char key[WR_SCRYPT_KEY];
++    if (RAND_bytes(salt, sizeof(salt)) != 1) return false;
++    if (!derive(password, strlen(password), salt, sizeof(salt),
++                WR_SCRYPT_LN, WR_SCRYPT_R, WR_SCRYPT_P, key, sizeof(key))) {
++        OPENSSL_cleanse(key, sizeof(key));
++        return false;
++    }
++
++    char salt_b64[b64_length(WR_SCRYPT_SALT) + 1];
++    char key_b64[b64_length(WR_SCRYPT_KEY) + 1];
++    b64_encode(salt, sizeof(salt), salt_b64);
++    b64_encode(key, sizeof(key), key_b64);
++
++    int written = snprintf(out, capacity, "%s$ln=%d,r=%d,p=%d$%s$%s",
++                           WR_SCRYPT_SCHEME, WR_SCRYPT_LN, WR_SCRYPT_R, WR_SCRYPT_P,
++                           salt_b64, key_b64);
++    OPENSSL_cleanse(key, sizeof(key));
++    return written > 0 && (size_t)written < capacity;
++}
++
++bool wr_password_is_hash(const char *encoded) {
++    return encoded && strncmp(encoded, WR_SCRYPT_SCHEME "$", strlen(WR_SCRYPT_SCHEME) + 1) == 0;
++}
++
++bool wr_password_verify(const char *given, size_t given_len, const char *encoded) {
++    if (!given || !encoded || strlen(encoded) >= WR_PASSWORD_ENCODED_MAX) return false;
++
++    // Parse a private copy: the tokenizer writes terminators.
++    char copy[WR_PASSWORD_ENCODED_MAX];
++    snprintf(copy, sizeof(copy), "%s", encoded);
++
++    char *save = NULL;
++    char *scheme = strtok_r(copy, "$", &save);
++    char *params = strtok_r(NULL, "$", &save);
++    char *salt_b64 = strtok_r(NULL, "$", &save);
++    char *key_b64 = strtok_r(NULL, "$", &save);
++    bool trailing = strtok_r(NULL, "$", &save) != NULL;
++    if (!scheme || !params || !salt_b64 || !key_b64 || trailing) return false;
++    if (strcmp(scheme, WR_SCRYPT_SCHEME) != 0) return false;
++
++    unsigned int ln = 0, r = 0, p = 0;
++    if (sscanf(params, "ln=%u,r=%u,p=%u", &ln, &r, &p) != 3) return false;
++
++    unsigned char salt[WR_SCRYPT_SALT];
++    unsigned char expected[WR_SCRYPT_KEY];
++    if (!b64_decode(salt_b64, salt, sizeof(salt))) return false;
++    if (!b64_decode(key_b64, expected, sizeof(expected))) return false;
++
++    unsigned char derived[WR_SCRYPT_KEY];
++    bool ok = derive(given, given_len, salt, sizeof(salt), ln, r, p,
++                     derived, sizeof(derived)) &&
++              CRYPTO_memcmp(derived, expected, sizeof(expected)) == 0;
++    OPENSSL_cleanse(derived, sizeof(derived));
++    return ok;
++}
+diff --git a/src/password.h b/src/password.h
+new file mode 100644
+index 0000000..b0f00c5
+--- /dev/null
++++ b/src/password.h
+@@ -0,0 +1,25 @@
++// password.h — salted scrypt credentials, so the config never holds the secret.
++
++#ifndef WAYRDP_PASSWORD_H
++#define WAYRDP_PASSWORD_H
++
++#include <stdbool.h>
++#include <stddef.h>
++
++// Longest encoded hash this build writes or accepts.
++#define WR_PASSWORD_ENCODED_MAX 256
++
++// Derives a fresh scrypt hash of `password`, encoded as
++// "scrypt$ln=..,r=..,p=..$<salt>$<key>" into `out`. False when the platform
++// RNG or the KDF fails, which callers must treat as "no credential written".
++bool wr_password_hash(const char *password, char *out, size_t capacity);
++
++// True when `encoded` carries this build's scrypt scheme, so a config error can
++// be reported instead of silently refusing every login.
++bool wr_password_is_hash(const char *encoded);
++
++// Verifies a client-supplied password against an encoded hash. The given length
++// is explicit because the RDP identity string carries no terminator.
++bool wr_password_verify(const char *given, size_t given_len, const char *encoded);
++
++#endif
+diff --git a/src/rdp.c b/src/rdp.c
+index 6604691..6073f72 100644
+--- a/src/rdp.c
++++ b/src/rdp.c
+@@ -38,6 +38,7 @@
+ #include <winpr/wtsapi.h>
+ 
+ #include "audio.h"
++#include "password.h"
+ #include "rdp.h"
+ 
+ struct wr_server {
+@@ -183,6 +184,15 @@ static bool equal_secret(const char *given, UINT32 given_len, const char *expect
+     return diff == 0;
+ }
+ 
++// A configured hash wins over a stored secret, so a config that carries both
++// migrates on its own and a plaintext one keeps working until it is rewritten.
++static bool password_matches(const struct wr_config *config,
++                             const char *given, size_t given_len) {
++    if (config->password_hash[0])
++        return wr_password_verify(given, given_len, config->password_hash);
++    return equal_secret(given, (UINT32)given_len, config->password);
++}
++
+ // Fires once the tunnel is up. With NLA the identity is filled in and this is
+ // the check; with a plain TLS tunnel -- which is what this server offers --
+ // it fires *before* the client has sent anything, and the identity is empty.
+@@ -207,7 +217,7 @@ static BOOL peer_logon(freerdp_peer *peer, const SEC_WINNT_AUTH_IDENTITY *identi
+     }
+ 
+     bool ok = equal_secret(user, user_len, s->config.username) &&
+-              equal_secret(password, password_len, s->config.password);
++              password_matches(&s->config, password, password_len);
+ 
+     fprintf(stderr, "wayrdp: %s for '%.*s' from %s\n",
+             ok ? "login accepted" : "login refused",
+@@ -224,20 +234,61 @@ static BOOL peer_logon(freerdp_peer *peer, const SEC_WINNT_AUTH_IDENTITY *identi
+ // The compositor hands over BG24 and RemoteFX wants BGRX32, so the conversion
+ // has to happen somewhere. Doing it per damaged rectangle rather than per frame
+ // is what keeps a blinking cursor from costing a full-screen repack.
++//
++// The format is chosen once per rectangle and the byte order is resolved by a
++// tight loop: the compositor offers a single format for the whole session, so
++// this runs millions of times per frame and must not re-decide per pixel. The
++// old version called wr_read_rgb -- a function in another translation unit, so
++// never inlined -- for every pixel, with a switch inside it.
+ static void mirror_rect(struct wr_server *s, const struct wr_frame *f,
+                         int32_t x, int32_t y, int32_t width, int32_t height) {
++    const int bpp = f->bytes_per_pixel;
++    const size_t src_stride = f->stride;
++    const size_t dst_stride = (size_t)f->width * 4;
++
++    // On the wire BGR888/XRGB8888/ARGB8888 are already B,G,R in memory, which
++    // is what RemoteFX wants; those copy straight across. XBGR/ABGR8888 are
++    // R,G,B and need the red and blue halves exchanged.
++    const bool mem_bgr = wr_format_is_bgr(f->format);
++
+     for (int32_t row = 0; row < height; row++) {
+-        const uint8_t *src = f->pixels + (size_t)(y + row) * f->stride
+-                           + (size_t)x * f->bytes_per_pixel;
+-        uint8_t *dst = s->mirror + (size_t)(y + row) * (size_t)f->width * 4
++        const uint8_t *src = f->pixels + (size_t)(y + row) * src_stride
++                           + (size_t)x * (size_t)bpp;
++        uint8_t *dst = s->mirror + (size_t)(y + row) * dst_stride
+                      + (size_t)x * 4;
+-        for (int32_t col = 0; col < width; col++) {
+-            uint8_t rgb[3];
+-            wr_read_rgb(src + (size_t)col * f->bytes_per_pixel, f->format, rgb);
+-            dst[col * 4 + 0] = rgb[2];   // B
+-            dst[col * 4 + 1] = rgb[1];   // G
+-            dst[col * 4 + 2] = rgb[0];   // R
+-            dst[col * 4 + 3] = 0xFF;
++
++        if (bpp == 4) {
++            for (int32_t col = 0; col < width; col++) {
++                uint32_t px;
++                memcpy(&px, src, sizeof(px));
++                if (!mem_bgr)
++                    px = (px & 0xFF00FF00u) | ((px & 0x000000FFu) << 16)
++                       | ((px & 0x00FF0000u) >> 16);
++                px |= 0xFF000000u;              // RemoteFX ignores this byte
++                memcpy(dst, &px, sizeof(px));
++                src += 4;
++                dst += 4;
++            }
++        } else if (mem_bgr) {
++            for (int32_t col = 0; col < width; col++) {
++                uint32_t px = 0xFF000000u
++                            | (uint32_t)src[0]
++                            | ((uint32_t)src[1] << 8)
++                            | ((uint32_t)src[2] << 16);
++                memcpy(dst, &px, sizeof(px));
++                src += 3;
++                dst += 4;
++            }
++        } else {
++            for (int32_t col = 0; col < width; col++) {
++                uint32_t px = 0xFF000000u
++                            | (uint32_t)src[2]
++                            | ((uint32_t)src[1] << 8)
++                            | ((uint32_t)src[0] << 16);
++                memcpy(dst, &px, sizeof(px));
++                src += 3;
++                dst += 4;
++            }
+         }
+     }
+ }
+@@ -268,12 +319,17 @@ static bool send_frame(struct wr_server *s, const struct wr_frame *f, bool full)
+         s->mirror_width = f->width;
+         s->mirror_height = f->height;
+         full = true;    // a resized mirror holds nothing the client has seen
++        // The encoder is sized to the same resolution: a changed output needs a
++        // fresh context or rfx_compose_message refuses the frame.
++        if (!rfx_context_reset(s->rfx, f->width, f->height)) return false;
+     }
+ 
+     RFX_RECT rects[WR_MAX_DAMAGE];
+     size_t count = 0;
+ 
+-    if (full || f->damage_overflowed || f->damage_count == 0) {
++    if (!full && !f->damage_overflowed && f->damage_count == 0)
++        return true;    // the frame carries no damage: nothing changed
++    if (full || f->damage_overflowed) {
+         mirror_rect(s, f, 0, 0, (int32_t)f->width, (int32_t)f->height);
+         rects[count++] = (RFX_RECT){ 0, 0, (UINT16)f->width, (UINT16)f->height };
+     } else {
+@@ -665,7 +721,7 @@ static BOOL peer_post_connect(freerdp_peer *peer) {
+ 
+         bool ok = user && password &&
+                   equal_secret(user, (UINT32)strlen(user), s->config.username) &&
+-                  equal_secret(password, (UINT32)strlen(password), s->config.password);
++                  password_matches(&s->config, password, strlen(password));
+ 
+         fprintf(stderr, "wayrdp: %s for '%s' from %s\n",
+                 ok ? "login accepted" : "login refused",
+@@ -699,7 +755,7 @@ static BOOL peer_activate(freerdp_peer *peer) {
+ 
+     uint32_t width = wr_width(s->wayland), height = wr_height(s->wayland);
+     if (!s->rfx) {
+-        s->rfx = rfx_context_new(TRUE);
++        s->rfx = rfx_context_new_ex(TRUE, THREADING_FLAGS_DISABLE_THREADS);
+         s->stream = Stream_New(NULL, 4 * 1024 * 1024);
+         if (!s->rfx || !s->stream) {
+             fprintf(stderr, "wayrdp: could not create the RemoteFX encoder\n");
+@@ -915,7 +971,11 @@ bool wr_server_run(struct wr_server *s, const volatile bool *running) {
+                           s->vcm, s->peer_activated))
+             drop_peer(s);
+ 
+-        wr_dispatch_pending(s->wayland);
++        // A dispatch error means the compositor connection is gone. Stop here so
++        // systemd restarts the unit against the current compositor, instead of
++        // polling a dead socket forever while clients see a blank screen.
++        if (!wr_dispatch_pending(s->wayland))
++            return false;
+ 
+         if (s->peer_activated) {
+             open_microphone(s);
+@@ -925,6 +985,8 @@ bool wr_server_run(struct wr_server *s, const volatile bool *running) {
+             const struct wr_frame *f = wr_capture_frame(s->wayland, 16);
+             if (f && !send_frame(s, f, false))
+                 drop_peer(s);
++            if (wr_fatal(s->wayland))
++                return false;
+         }
+     }
+     return true;
+diff --git a/src/wayland.c b/src/wayland.c
+index 083d907..368ad6c 100644
+--- a/src/wayland.c
++++ b/src/wayland.c
+@@ -31,6 +31,7 @@ struct wr_wayland {
+     struct wl_shm *shm;
+     struct wl_seat *seat;
+     struct wl_output *output;
++    uint32_t output_name;            // registry name, to notice its removal
+ 
+     struct ext_output_image_capture_source_manager_v1 *sources;
+     struct ext_image_copy_capture_manager_v1 *capture_manager;
+@@ -39,6 +40,7 @@ struct wr_wayland {
+     struct zwp_virtual_keyboard_manager_v1 *keyboard_manager;
+ 
+     struct ext_image_copy_capture_session_v1 *session;
++    struct ext_image_capture_source_v1 *source;
+     struct zwlr_virtual_pointer_v1 *pointer;
+     struct zwp_virtual_keyboard_v1 *keyboard;
+ 
+@@ -47,6 +49,11 @@ struct wr_wayland {
+     int bpp;
+     bool have_size, have_format, session_done, session_stopped;
+ 
++    // Earliest monotonic time a failed capture rebuild may be attempted again.
++    // Without it the frame loop retries every call, which is a busy loop when
++    // the compositor has gone away rather than merely stopped the session.
++    int64_t reopen_retry_at_ms;
++
+     // The capture buffer is allocated once and reused: a new wl_buffer per
+     // frame would mean a new pool and an mmap per frame at 60Hz.
+     struct wl_buffer *buffer;
+@@ -101,10 +108,17 @@ void wr_read_rgb(const uint8_t *p, uint32_t format, uint8_t out[3]) {
+     }
+ }
+ 
+-static uint32_t now_ms(void) {
++bool wr_format_is_bgr(uint32_t format) {
++    return format == WL_SHM_FORMAT_RGB888 ||
++           format == WL_SHM_FORMAT_XRGB8888 ||
++           format == WL_SHM_FORMAT_ARGB8888;
++}
++
++// Monotonic milliseconds; only differences are meaningful.
++static int64_t now_ms(void) {
+     struct timespec ts;
+     clock_gettime(CLOCK_MONOTONIC, &ts);
+-    return (uint32_t)(ts.tv_sec * 1000 + ts.tv_nsec / 1000000);
++    return (int64_t)ts.tv_sec * 1000 + ts.tv_nsec / 1000000;
+ }
+ 
+ static int anonymous_shm(size_t size) {
+@@ -222,8 +236,10 @@ static void on_global(void *data, struct wl_registry *registry, uint32_t name,
+         w->shm = wl_registry_bind(registry, name, &wl_shm_interface, 1);
+     else if (!strcmp(interface, wl_seat_interface.name) && !w->seat)
+         w->seat = wl_registry_bind(registry, name, &wl_seat_interface, 1);
+-    else if (!strcmp(interface, wl_output_interface.name) && !w->output)
++    else if (!strcmp(interface, wl_output_interface.name) && !w->output) {
+         w->output = wl_registry_bind(registry, name, &wl_output_interface, 1);
++        w->output_name = name;
++    }
+     else if (!strcmp(interface, ext_output_image_capture_source_manager_v1_interface.name))
+         w->sources = wl_registry_bind(registry, name,
+             &ext_output_image_capture_source_manager_v1_interface, 1);
+@@ -241,8 +257,22 @@ static void on_global(void *data, struct wl_registry *registry, uint32_t name,
+             &zwp_virtual_keyboard_manager_v1_interface, 1);
+ }
+ 
+-static void on_global_remove(void *d, struct wl_registry *r, uint32_t n) {
+-    (void)d; (void)r; (void)n;
++// Defined with the capture code below; the registry callbacks need it first.
++static void capture_teardown(struct wr_wayland *w);
++
++static void on_global_remove(void *data, struct wl_registry *registry, uint32_t name) {
++    struct wr_wayland *w = data;
++    (void)registry;
++    if (!w->output || name != w->output_name) return;
++
++    // The output the capture was built on is gone. Drop the source, the session
++    // and the buffer, then let the next announced output rebuild them: keeping
++    // the dead object would make every later capture answer nothing while the
++    // server still looked healthy.
++    capture_teardown(w);
++    wl_output_destroy(w->output);
++    w->output = NULL;
++    w->output_name = 0;
+ }
+ 
+ static const struct wl_registry_listener registry_listener = {
+@@ -328,7 +358,7 @@ fail:
+ 
+ void wr_close(struct wr_wayland *w) {
+     if (!w) return;
+-    if (w->pixels) munmap(w->pixels, w->size);
++    capture_teardown(w);
+     if (w->display) wl_display_disconnect(w->display);
+     free(w);
+ }
+@@ -336,26 +366,81 @@ void wr_close(struct wr_wayland *w) {
+ int wr_fd(const struct wr_wayland *w) { return wl_display_get_fd(w->display); }
+ bool wr_flush(struct wr_wayland *w) { return wl_display_flush(w->display) >= 0; }
+ bool wr_dispatch_pending(struct wr_wayland *w) {
++    // Dispatching alone never reads the socket, so a single unread Wayland
++    // message -- a stray reply to a capture frame that was already destroyed, a
++    // seat or output update -- leaves the display fd readable forever. The
++    // server's poll then returns at once on every turn and spins a core with no
++    // client connected. Read whatever has arrived, without blocking, and then
++    // dispatch it: this is the read half of the loop, not just the dispatch.
++    while (wl_display_prepare_read(w->display) != 0) {
++        if (wl_display_dispatch_pending(w->display) < 0) return false;
++    }
++
++    if (wl_display_flush(w->display) < 0 && errno != EAGAIN) {
++        wl_display_cancel_read(w->display);
++        return false;
++    }
++
++    struct pollfd pfd = { .fd = wl_display_get_fd(w->display), .events = POLLIN };
++    if (poll(&pfd, 1, 0) > 0) {
++        if (wl_display_read_events(w->display) < 0) return false;
++    } else {
++        wl_display_cancel_read(w->display);
++    }
++
+     return wl_display_dispatch_pending(w->display) >= 0;
+ }
+ 
++// True once the Wayland connection is broken for good. A dead socket cannot be
++// recovered on this display object, so the caller should stop and let its
++// supervisor start a fresh process that reconnects to whatever compositor is
++// current -- the alternative is a process that keeps serving nothing.
++bool wr_fatal(const struct wr_wayland *w) {
++    return wl_display_get_error(w->display) != 0;
++}
++
+ uint32_t wr_width(const struct wr_wayland *w)  { return w->width; }
+ uint32_t wr_height(const struct wr_wayland *w) { return w->height; }
+ 
+ // --- capture ---------------------------------------------------------------
+ 
+-bool wr_capture_open(struct wr_wayland *w, const char **error) {
++// Release everything a capture owns. Safe to call when nothing was opened, and
++// used both on a normal close and when the compositor drops the output.
++static void capture_teardown(struct wr_wayland *w) {
++    if (w->pixels) { munmap(w->pixels, w->size); w->pixels = NULL; }
++    if (w->buffer) { wl_buffer_destroy(w->buffer); w->buffer = NULL; }
++    if (w->session) {
++        ext_image_copy_capture_session_v1_destroy(w->session);
++        w->session = NULL;
++    }
++    if (w->source) {
++        ext_image_capture_source_v1_destroy(w->source);
++        w->source = NULL;
++    }
++    w->size = 0;
++    w->have_size = w->have_format = false;
++    w->session_done = w->session_stopped = false;
++    w->frame.pixels = NULL;
++}
++
++// Build a capture session on the current output and negotiate size and format.
++static bool start_capture_session(struct wr_wayland *w, const char **error) {
+     if (!w->sources || !w->capture_manager) {
+         *error = "compositor does not offer ext-image-copy-capture "
+                  "(on Wayfire, add copy-capture to core/plugins)";
+         return false;
+     }
++    if (!w->output) {
++        *error = "no output to capture";
++        return false;
++    }
+ 
+-    struct ext_image_capture_source_v1 *source =
+-        ext_output_image_capture_source_manager_v1_create_source(w->sources, w->output);
++    w->have_size = w->have_format = false;
++    w->session_done = w->session_stopped = false;
+ 
++    w->source = ext_output_image_capture_source_manager_v1_create_source(w->sources, w->output);
+     w->session = ext_image_copy_capture_manager_v1_create_session(
+-        w->capture_manager, source, 0);
++        w->capture_manager, w->source, 0);
+     ext_image_copy_capture_session_v1_add_listener(w->session, &session_listener, w);
+ 
+     if (!pump(w, &w->session_done, &w->session_stopped, 5000)) {
+@@ -374,7 +459,7 @@ bool wr_capture_open(struct wr_wayland *w, const char **error) {
+     if (fd < 0) { *error = "could not allocate shared memory"; return false; }
+ 
+     w->pixels = mmap(NULL, w->size, PROT_READ | PROT_WRITE, MAP_SHARED, fd, 0);
+-    if (w->pixels == MAP_FAILED) { close(fd); *error = "could not map the frame buffer"; return false; }
++    if (w->pixels == MAP_FAILED) { close(fd); w->pixels = NULL; *error = "could not map the frame buffer"; return false; }
+ 
+     struct wl_shm_pool *pool = wl_shm_create_pool(w->shm, fd, (int32_t)w->size);
+     w->buffer = wl_shm_pool_create_buffer(pool, 0, (int32_t)w->width, (int32_t)w->height,
+@@ -391,7 +476,39 @@ bool wr_capture_open(struct wr_wayland *w, const char **error) {
+     return true;
+ }
+ 
++bool wr_capture_open(struct wr_wayland *w, const char **error) {
++    return start_capture_session(w, error);
++}
++
++// Rebuild a capture session that the compositor stopped or whose output was
++// replaced. Called from the streaming path, so a lock or an output change costs
++// one rebuild instead of a permanently blank screen.
++static bool capture_reopen(struct wr_wayland *w) {
++    const char *error = NULL;
++    capture_teardown(w);
++    if (!start_capture_session(w, &error)) {
++        capture_teardown(w);
++        // A rebuild can fail for a moment (a locked session, an output being
++        // reconfigured). Wait before the next attempt so the frame loop does
++        // not spin, and report once per attempt rather than once per frame.
++        w->reopen_retry_at_ms = now_ms() + 500;
++        fprintf(stderr, "wayrdp: capture session not restarted: %s\n", error);
++        return false;
++    }
++    w->reopen_retry_at_ms = 0;
++    fprintf(stderr, "wayrdp: capture session restarted, %ux%u\n", w->width, w->height);
++    return true;
++}
++
+ const struct wr_frame *wr_capture_frame(struct wr_wayland *w, int timeout_ms) {
++    // A stopped session or a replaced output leaves the old capture dead. Rebuild
++    // it here instead of polling a session that will never answer again. A failed
++    // rebuild sets a short cooldown so the next frame call cannot hot-loop.
++    if (!w->session || w->session_stopped) {
++        if (now_ms() < w->reopen_retry_at_ms) return NULL;
++        if (!capture_reopen(w)) return NULL;
++    }
++
+     w->frame_ready = w->frame_failed = false;
+     w->frame.damage_count = 0;
+     w->frame.damage_overflowed = false;
+@@ -460,7 +577,7 @@ static const struct zwlr_screencopy_frame_v1_listener now_listener = {
+ };
+ 
+ const struct wr_frame *wr_capture_now(struct wr_wayland *w, int timeout_ms) {
+-    if (!w->screencopy) return NULL;
++    if (!w->screencopy || !w->output) return NULL;
+ 
+     w->now_ready = w->now_failed = w->now_described = false;
+ 
+diff --git a/src/wayland.h b/src/wayland.h
+index 1f1b383..0c801be 100644
+--- a/src/wayland.h
++++ b/src/wayland.h
+@@ -36,6 +36,10 @@ struct wr_frame {
+ // encoder needs the same answer the probe does, and two copies drift.
+ void wr_read_rgb(const uint8_t *pixel, uint32_t format, uint8_t out[3]);
+ 
++// True when the format's bytes are already B,G,R in memory (as RemoteFX wants),
++// so the RDP side can skip exchanging the red and blue halves when it repacks.
++bool wr_format_is_bgr(uint32_t format);
++
+ struct wr_wayland;
+ 
+ // Connect, bind, and say plainly which piece is missing when one is: each is a
+@@ -48,6 +52,9 @@ int wr_fd(const struct wr_wayland *w);
+ bool wr_flush(struct wr_wayland *w);
+ bool wr_dispatch_pending(struct wr_wayland *w);
+ 
++// The Wayland connection is broken beyond recovery; stop and reconnect.
++bool wr_fatal(const struct wr_wayland *w);
++
+ // --- capture ---------------------------------------------------------------
+ 
+ // Negotiates size and format. Fails if the compositor offers no format this

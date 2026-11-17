@@ -1,0 +1,32 @@
+pkgbase = omarchy-flux
+	pkgdesc = Connect an Omarchy computer to your phone with Flux for Android
+	pkgver = 0.19.1
+	pkgrel = 1
+	url = https://github.com/bjarneo/flux
+	install = omarchy-flux.install
+	arch = x86_64
+	arch = aarch64
+	license = MIT
+	makedepends = go>=1.27.1
+	makedepends = cmake
+	makedepends = ninja
+	makedepends = git
+	depends = qt6-base>=6.6
+	depends = qt6-declarative>=6.6
+	depends = qt6-svg
+	depends = qt6-wayland
+	depends = ttf-font-nerd
+	depends = wl-clipboard
+	depends = pipewire
+	depends = avahi
+	depends = xdg-utils
+	optdepends = quickshell: the flux plugin for omarchy-shell
+	optdepends = ffmpeg: the phone as webcam
+	optdepends = v4l2loopback-dkms: the phone as webcam
+	optdepends = mpv: the phone screen mirror
+	optdepends = wtype: the phone keyboard
+	optdepends = gpu-screen-recorder: the remote desktop on the phone
+	source = omarchy-flux-0.19.1.tar.gz::https://github.com/bjarneo/flux/archive/refs/tags/v0.19.1.tar.gz
+	sha256sums = e69d52f930b5737c0052bcfe55822873da60f5499fb6810f57b993b6609db144
+
+pkgname = omarchy-flux

@@ -1,0 +1,20 @@
+pkgbase = robin-cli-tool
+	pkgdesc = A CLI tool to run scripts for any project
+	pkgver = 1.4.1
+	pkgrel = 1
+	url = https://github.com/cesarferreira/robin
+	arch = x86_64
+	arch = aarch64
+	license = MIT
+	makedepends = rust
+	makedepends = pkgconf
+	makedepends = openssl
+	depends = glibc
+	depends = gcc-libs
+	depends = openssl
+	provides = robin
+	conflicts = robin
+	source = robin-1.4.1.crate::https://crates.io/api/v1/crates/robin_cli_tool/1.4.1/download
+	sha256sums = d2e2894f4a77cc30c582a36b5a57271466d25febed2f9b0fe6c33b91c438b803
+
+pkgname = robin-cli-tool

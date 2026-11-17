@@ -1,0 +1,21 @@
+pkgbase = r-timechange
+	pkgdesc = Efficient Manipulation of Date-Times
+	pkgver = 0.4.0
+	pkgrel = 1
+	url = https://cran.r-project.org/package=timechange
+	arch = x86_64
+	license = GPL-3.0-or-later
+	checkdepends = r-testthat
+	makedepends = r-cpp11
+	depends = cctz
+	depends = r
+	optdepends = r-knitr
+	optdepends = r-testthat
+	source = https://cran.r-project.org/src/contrib/timechange_0.4.0.tar.gz
+	source = system-cctz.patch
+	md5sums = 4cabacecbed68e3beb00e47d42fc9fca
+	md5sums = 0111def4195dc0497273ed1c287e1906
+	b2sums = d037c1d8872583fe33b8f36b86d33ddac29fbb95114a6717e9dcb510d0be0595cb60ac1cbd75a04e08e62d1a907a8ab71e07b31c9b71fce4640902e3d10ed1ac
+	b2sums = b3178081cb18390b88fc540fe5ea29393336b03bb51b582c281c5dee371d7b419f3dec7acd02f850f853bad3fc2bbe2173eb9c8526a28abde5d030f7b95feb15
+
+pkgname = r-timechange

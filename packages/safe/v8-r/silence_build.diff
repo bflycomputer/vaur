@@ -1,0 +1,22 @@
+diff --git a/BUILD.gn b/BUILD.gn
+index 66fd5ba389f..fc833d80b7b 100644
+--- a/BUILD.gn
++++ b/BUILD.gn
+@@ -1700,6 +1700,8 @@ config("toolchain") {
+     # on non-standard-layout types is implementation defined (rather than UB),
+     # and our supported compilers have the expected reasonable behaviour.
+     "-Wno-invalid-offsetof",
++    "-Wno-deprecated",
++    "-Wno-ctad-maybe-unsupported",
+   ]
+ 
+   if (!is_clang) {
+@@ -1761,7 +1767,7 @@ config("strict_warnings") {
+     }
+     cflags += [
+       "-Wmissing-field-initializers",
+-      "-Wunnecessary-virtual-specifier",
++      # "-Wunnecessary-virtual-specifier",
+     ]
+   }
+ }

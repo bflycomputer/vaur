@@ -1,0 +1,20 @@
+pkgbase = libsub
+	pkgdesc = a small C++ library to read and write subtitles in a few different formats (currently STL, SubRip and DCP)
+	pkgver = 1.6.63
+	pkgrel = 1
+	url = https://carlh.net/libsub
+	arch = i686
+	arch = x86_64
+	license = GPL-2.0-or-later
+	makedepends = python
+	makedepends = boost>=1.91.0
+	makedepends = openssl
+	makedepends = git
+	depends = boost-libs>=1.91.0
+	depends = fmt
+	provides = libsub
+	conflicts = libsub
+	source = libsub-1.6.63::git+https://git.carlh.net/git/libsub.git#tag=v1.6.63
+	sha256sums = 1d84baa8bfb492dd6849b1a5e1f37d3a65e9eb17ab7dcf24264c7fa819ec2f6e
+
+pkgname = libsub

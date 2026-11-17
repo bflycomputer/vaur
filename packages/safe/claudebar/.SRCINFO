@@ -1,0 +1,20 @@
+pkgbase = claudebar
+	pkgdesc = Waybar widget displaying Claude AI subscription usage with colored progress bars
+	pkgver = 0.10.8
+	pkgrel = 1
+	url = https://github.com/mryll/claudebar
+	arch = any
+	license = MIT
+	depends = bash
+	depends = waybar
+	depends = curl
+	depends = jq
+	optdepends = libnotify: desktop notifications on auth expiry
+	optdepends = otf-font-awesome: Claude brand icon (Font Awesome >= 7.2.0)
+	optdepends = ttf-jetbrains-mono-nerd: monospace font the tooltip pins by default (--tooltip-font)
+	provides = waybar-claude-usage
+	conflicts = waybar-claude-usage
+	source = claudebar-0.10.8.tar.gz::https://github.com/mryll/claudebar/archive/refs/tags/v0.10.8.tar.gz
+	sha256sums = d577bdfbe15f6c5056631a6793f01b49ef42a990521af9e258d074849339829d
+
+pkgname = claudebar

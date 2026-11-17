@@ -1,0 +1,22 @@
+pkgbase = ocaml-sqlite3
+	pkgdesc = SQLite3 bindings for OCaml
+	pkgver = 5.4.2
+	pkgrel = 1
+	url = https://mmottl.github.io/sqlite3-ocaml/
+	arch = x86_64
+	license = MIT
+	makedepends = dune
+	makedepends = ocaml-csexp
+	makedepends = ocaml-findlib
+	depends = ocaml
+	depends = ocaml-stdio
+	depends = sqlite>=3
+	provides = sqlite3-ocaml
+	conflicts = sqlite3-ocaml
+	replaces = sqlite3-ocaml
+	options = !strip
+	options = staticlibs
+	source = https://github.com/mmottl/sqlite3-ocaml/releases/download/5.4.2/sqlite3-5.4.2.tbz
+	sha256sums = 32f68f078f4beaed51ebc279fef46145205fd98cf6c79fe955218601f202621c
+
+pkgname = ocaml-sqlite3

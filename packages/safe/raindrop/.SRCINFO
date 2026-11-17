@@ -1,0 +1,17 @@
+pkgbase = raindrop
+	pkgdesc = All-in-one bookmark manager
+	pkgver = 5.7.9
+	pkgrel = 1
+	url = https://raindrop.io
+	arch = x86_64
+	arch = aarch64
+	license = MIT
+	provides = raindrop
+	source_x86_64 = raindrop-amd64.deb::https://github.com/raindropio/desktop/releases/download/v5.7.9/Raindrop-amd64.deb
+	source_x86_64 = raindrop.desktop
+	sha256sums_x86_64 = 66520ba8b3a25b92495550a61c0511267c2305c6d2fb07718f2371a6a4753e4e
+	sha256sums_x86_64 = SKIP
+	sha256sums_aarch64 = b3c0cef4a8be5aea2a870b208e70246d5579ecdd571dcc4cc2bec579f22620eb
+	sha256sums_aarch64 = SKIP
+
+pkgname = raindrop

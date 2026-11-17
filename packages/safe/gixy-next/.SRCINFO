@@ -1,0 +1,27 @@
+pkgbase = gixy-next
+	pkgdesc = Nginx configuration static analyzer
+	pkgver = 0.12.0
+	pkgrel = 1
+	url = https://gixy.io
+	arch = any
+	license = MPL-2.0
+	checkdepends = python-pytest
+	makedepends = python-build
+	makedepends = python-installer
+	makedepends = python-setuptools
+	makedepends = python-wheel
+	depends = crossplane-gixy
+	depends = python
+	depends = python-configargparse
+	depends = python-jinja
+	depends = python-tldextract
+	optdepends = python-requests: ReDoS checks via external API
+	conflicts = gixy
+	conflicts = gixy-git
+	conflicts = gixy-ng
+	conflicts = gixy-ng-git
+	source = Gixy-Next-0.12.0.tar.gz::https://github.com/MegaManSec/gixy-next/archive/refs/tags/v0.12.0.tar.gz
+	sha512sums = 37b8be8d2f22ebc22d717440851300146d30bf7844673aa2b1a1d99b91d212d598a82dc0f4d1ecd1c48bb6134a9eb960f3e96c54dfa09adbe26f749d5188c4b1
+	b2sums = e3d9cc330ed0b2562d579b7a47f01f4863dad75d4a54b4ac46fe7c1db8ad26e298289e4a1b797bcb086110c15ad15748a963a9585d87439d38b81db24065c6e6
+
+pkgname = gixy-next

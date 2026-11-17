@@ -1,0 +1,19 @@
+pkgbase = lgtv-remote
+	pkgdesc = Desktop remote control for LG webOS TVs
+	pkgver = 0.5.1
+	pkgrel = 1
+	url = https://github.com/Zharkan/lgtv-remote
+	arch = any
+	license = MIT
+	makedepends = python-build
+	makedepends = python-installer
+	makedepends = python-hatchling
+	depends = python
+	depends = pyside6
+	depends = python-qasync
+	depends = python-aiohttp
+	depends = python-aiowebostv
+	source = lgtv-remote-0.5.1.tar.gz::https://github.com/Zharkan/lgtv-remote/archive/v0.5.1.tar.gz
+	sha256sums = 927892df7f6bfb721e478abce9fd7b70e119eaef3327a44b2aaab569a66ed8b3
+
+pkgname = lgtv-remote

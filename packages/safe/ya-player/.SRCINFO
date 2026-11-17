@@ -1,0 +1,18 @@
+pkgbase = ya-player
+	pkgdesc = Yandex Music player
+	pkgver = 0.8.6
+	pkgrel = 1
+	url = https://github.com/bdrazhzhov/ya-player
+	arch = x86_64
+	license = BSD-2-Clause
+	makedepends = patchelf
+	depends = gstreamer
+	depends = gst-plugins-base-libs
+	depends = gst-plugins-good
+	depends = gst-plugins-bad
+	depends = libsoup3
+	depends = webkit2gtk-4.1
+	source = https://github.com/bdrazhzhov/ya-player/releases/download/v0.8.6/ya-player-v0.8.6.tar.xz
+	sha256sums = 73d2d3c13e5f8d5b7668a0526cfce902b2da08b155903dbd44b44771545ab73e
+
+pkgname = ya-player

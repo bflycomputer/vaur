@@ -1,0 +1,20 @@
+pkgbase = cine
+	pkgdesc = Video Player for Linux
+	pkgver = 1.8.8
+	pkgrel = 1
+	url = https://github.com/diegopvlk/Cine
+	arch = any
+	license = GPL-3.0-or-later
+	checkdepends = appstream
+	checkdepends = desktop-file-utils
+	makedepends = blueprint-compiler
+	makedepends = meson
+	depends = gtk4
+	depends = libadwaita
+	depends = mpv
+	depends = python-gobject
+	depends = python-mpv
+	source = Cine-1.8.8.tar.gz::https://github.com/diegopvlk/Cine/archive/refs/tags/v1.8.8.tar.gz
+	sha256sums = 49ffde93a9c5f596f07611c3e1cfe7458dd8017eff9a61fb22b367e7ad5ab82a
+
+pkgname = cine

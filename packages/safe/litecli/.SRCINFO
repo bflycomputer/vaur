@@ -1,0 +1,26 @@
+pkgbase = litecli
+	pkgdesc = A command-line client for SQLite databases that has auto-completion and syntax highlighting.
+	pkgver = 1.17.1
+	pkgrel = 2
+	url = https://github.com/dbcli/litecli
+	arch = any
+	license = BSD
+	makedepends = python-build
+	makedepends = python-installer
+	makedepends = python-wheel
+	makedepends = python-setuptools
+	makedepends = python-setuptools-scm
+	depends = python
+	depends = python-click
+	depends = python-pygments
+	depends = python-prompt_toolkit
+	depends = python-sqlparse
+	depends = python-configobj
+	depends = python-cli_helpers
+	optdepends = python-llm: enable LLM/AI special commands
+	provides = litecli
+	conflicts = litecli-git
+	source = https://files.pythonhosted.org/packages/source/l/litecli/litecli-1.17.1.tar.gz
+	md5sums = ca99ef9fd89aede668a984c6ac6b5259
+
+pkgname = litecli

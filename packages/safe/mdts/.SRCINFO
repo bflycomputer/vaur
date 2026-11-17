@@ -1,0 +1,22 @@
+pkgbase = mdts
+	pkgdesc = A local markdown preview server
+	pkgver = 0.21.3
+	pkgrel = 1
+	url = https://github.com/unhappychoice/mdts
+	arch = x86_64
+	license = MIT
+	makedepends = npm
+	makedepends = jq
+	depends = bash
+	depends = nodejs
+	depends = java-runtime
+	provides = mdts
+	noextract = mdts-0.21.3.tgz
+	options = !strip
+	options = emptydirs
+	options = staticlibs
+	options = zipman
+	source = mdts-0.21.3.tgz::https://registry.npmjs.org/mdts/-/mdts-0.21.3.tgz
+	b2sums = c98e7dcbfeb3df86c56b40c2e63b7fda5e7c6e8c62dfca9e0a96ad89213f75a0f75938cd1431a3f70b77dc20a8963b4e9497500292258818c3b2423d4c83fe91
+
+pkgname = mdts

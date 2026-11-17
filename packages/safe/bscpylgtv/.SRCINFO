@@ -1,0 +1,18 @@
+pkgbase = bscpylgtv
+	pkgdesc = Library to control webOS based LG TV devices
+	pkgver = 0.5.5
+	pkgrel = 1
+	url = https://github.com/chros73/bscpylgtv
+	arch = x86_64
+	license = MIT
+	makedepends = python-build
+	makedepends = python-installer
+	makedepends = python-wheel
+	depends = python
+	depends = python-numpy
+	depends = python-websockets
+	depends = python-sqlitedict
+	source = bscpylgtv-0.5.5.tar.gz::https://github.com/chros73/bscpylgtv/archive/refs/tags/v0.5.5.tar.gz
+	b2sums = f152923bd6d0589a88d80140cd9c7376a3e913d99c3719c92057878dae10be36bcb7710a395bc58b37073f5ab18293ab2bdb7a00d64ecaddf51a7e1c325af507
+
+pkgname = bscpylgtv

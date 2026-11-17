@@ -1,0 +1,27 @@
+pkgbase = powder-toy-beta
+	pkgdesc = Desktop version of the classic falling sand physics sandbox, simulates air pressure, velocity & heat! - Beta branch
+	pkgver = 100.0.398
+	pkgrel = 2
+	url = https://powdertoy.co.uk/
+	install = powder-toy-beta.install
+	arch = x86_64
+	arch = i686
+	license = GPL3
+	makedepends = meson
+	makedepends = ninja
+	depends = glibc
+	depends = libx11
+	depends = sdl2
+	depends = luajit
+	depends = fftw
+	depends = zlib
+	depends = libpng
+	depends = curl
+	depends = jsoncpp
+	depends = hicolor-icon-theme
+	provides = powder-toy
+	conflicts = powder-toy
+	source = powder-toy-beta-100.0.398.tar.gz::https://github.com/The-Powder-Toy/The-Powder-Toy/archive/refs/tags/v100.0.398b.tar.gz
+	sha256sums = 6f567328c9dfdb8313f5eb98d5aaf78cbec2080916fac1f86b553b2272bcc183
+
+pkgname = powder-toy-beta

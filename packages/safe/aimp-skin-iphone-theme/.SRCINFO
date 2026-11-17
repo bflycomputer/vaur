@@ -1,0 +1,17 @@
+pkgbase = aimp-skin-iphone-theme
+	pkgdesc = AIMP skin: iPhone theme 2009-12-28 (by RadioRec)
+	pkgver = 20261014
+	pkgrel = 1
+	url = https://github.com/badcast/aimpskins
+	arch = any
+	license = custom
+	groups = AIMP_Skins
+	makedepends = libarchive
+	depends = aimp
+	noextract = aimp-skin-iphone-theme-8.archive
+	options = !strip
+	options = !debug
+	source = aimp-skin-iphone-theme-8.archive::https://aimp.ru/?do=catalog.download&id=8
+	sha256sums = SKIP
+
+pkgname = aimp-skin-iphone-theme

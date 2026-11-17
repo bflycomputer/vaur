@@ -1,0 +1,13 @@
+pkgbase = nextcloud-app-user-usage-report
+	pkgdesc = Provides a command which generates a report about all the users and their usage.
+	pkgver = 6.0.0
+	pkgrel = 1
+	url = https://github.com/nextcloud/user_usage_report
+	arch = any
+	license = AGPL-3.0-or-later
+	makedepends = yq
+	makedepends = rsync
+	source = user_usage_report-6.0.0.tar.gz::https://github.com/nextcloud/user_usage_report/archive/v6.0.0.tar.gz
+	sha512sums = 0fe3e12a52c2346829bf6a287501051d11761a810a64af10c4f7a6dc844478c177b657043c1ad8a7306a55f1ac963ab746ddfd33a1caf81e0a2008459cc8d9c6
+
+pkgname = nextcloud-app-user-usage-report

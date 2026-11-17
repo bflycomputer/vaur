@@ -1,0 +1,17 @@
+pkgbase = mdmost-bin
+	pkgdesc = Like less but for Markdown
+	pkgver = 0.8.0
+	pkgrel = 1
+	url = https://github.com/oetiker/mdmost
+	arch = x86_64
+	arch = aarch64
+	license = MIT
+	provides = mdmost
+	conflicts = mdmost
+	options = !strip
+	source_x86_64 = mdmost-x86_64-0.8.0.tgz::https://github.com/oetiker/mdmost/releases/download/v0.8.0/mdmost-0.8.0-x86_64-unknown-linux-musl.tar.gz
+	sha256sums_x86_64 = 98669b5113fa3a83d2dbcb703355a5a5ec3f315032bc52c8e123bf9ab5724761
+	source_aarch64 = mdmost-aarch64-0.8.0.tgz::https://github.com/oetiker/mdmost/releases/download/v0.8.0/mdmost-0.8.0-aarch64-unknown-linux-musl.tar.gz
+	sha256sums_aarch64 = b0e3e86e9b17a36182ef703cc37a2d400300f08c095bab9de7953ad59a31ef95
+
+pkgname = mdmost-bin

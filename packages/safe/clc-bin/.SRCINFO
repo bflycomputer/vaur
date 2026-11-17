@@ -1,0 +1,17 @@
+pkgbase = clc-bin
+	pkgdesc = A command-line tool for converting between configuration file formats
+	pkgver = 0.4.0
+	pkgrel = 1
+	url = https://github.com/alchemy/clc
+	arch = x86_64
+	arch = aarch64
+	license = MIT
+	provides = clc
+	conflicts = clc
+	options = !debug
+	source_x86_64 = clc-bin-0.4.0-x86_64::https://github.com/alchemy/clc/releases/download/v0.4.0/clc-linux-amd64
+	sha256sums_x86_64 = 6fb7321d0971a9a5d86004aa1616b37cf4f6cd731590a5a5ea3cb4550fadeb73
+	source_aarch64 = clc-bin-0.4.0-aarch64::https://github.com/alchemy/clc/releases/download/v0.4.0/clc-linux-arm64
+	sha256sums_aarch64 = dd9462915361de550499c8ea65f624a17dcde08457bbeb3baa73c132f302be7e
+
+pkgname = clc-bin

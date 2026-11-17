@@ -1,0 +1,23 @@
+pkgbase = rime-flypy
+	pkgver = 20251211
+	pkgrel = 2
+	url = http://flypy.cc/
+	arch = x86_64
+	license = unknown
+	makedepends = libime
+	makedepends = librime
+	makedepends = python
+	makedepends = rime-prelude
+	source = rime-flypy-20251211.tar.gz::https://github.com/cubercsl/rime-flypy/archive/v20251211.tar.gz
+	sha256sums = fffefd4b6161178cbe836c6c4bfc4fffac1fe791880e8dab7fe4c264252854fb
+
+pkgname = rime-flypy
+	pkgdesc = 小鹤音形 rime 挂接文件
+	install = rime-flypy.install
+	optdepends = ibus-rime: input support
+	optdepends = fcitx-rime: input support
+	optdepends = fcitx5-rime: input support
+
+pkgname = fcitx5-flypy
+	pkgdesc = 小鹤音形 fcitx5 码表
+	depends = fcitx5-chinese-addons

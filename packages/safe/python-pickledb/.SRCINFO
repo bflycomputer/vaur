@@ -1,0 +1,23 @@
+pkgbase = python-pickledb
+	pkgdesc = A Lightweight, simple and fast Python key-value store with asynchronous support
+	pkgver = 1.6
+	pkgrel = 2
+	url = https://patx.github.io/pickledb/
+	arch = any
+	license = BSD-3-Clause
+	checkdepends = python-aiosqlite
+	checkdepends = python-pytest
+	checkdepends = python-pytest-asyncio
+	makedepends = git
+	makedepends = python-build
+	makedepends = python-flit-core
+	makedepends = python-installer
+	makedepends = python-wheel
+	depends = python
+	depends = python-aiofiles
+	depends = python-orjson
+	optdepends = python-aiosqlite: Alternative backend to orjson
+	source = git+https://github.com/patx/pickledb.git#tag=v1.6
+	sha256sums = 35404eb52818f11e601573d6562678612a912a11f608423c392d80a7804dcc3d
+
+pkgname = python-pickledb

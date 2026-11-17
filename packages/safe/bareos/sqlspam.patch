@@ -1,0 +1,14 @@
+Index: src/bareos/core/src/dird/ua_prune.cc
+===================================================================
+--- src.orig/bareos/core/src/dird/ua_prune.cc
++++ src/bareos/core/src/dird/ua_prune.cc
+@@ -560,7 +560,9 @@ bool PruneFiles(UaContext* ua, ClientRes
+ 
+ static void DropTempTables(UaContext* ua)
+ {
++  ua->db->SqlQuery("SET client_min_messages = warning");
+   ua->db->SqlQuery(BareosDb::SQL_QUERY::drop_deltabs);
++  ua->db->SqlQuery("SET client_min_messages = notice");
+ }
+ 
+ static bool CreateTempTables(UaContext* ua)

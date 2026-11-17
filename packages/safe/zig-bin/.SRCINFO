@@ -1,0 +1,27 @@
+pkgbase = zig-bin
+	pkgdesc = a general-purpose programming language and toolchain for maintaining robust, optimal, and reusable software
+	pkgver = 0.17.1
+	pkgrel = 1
+	url = https://ziglang.org/
+	arch = x86_64
+	arch = pentium4
+	arch = aarch64
+	arch = armv7h
+	arch = riscv64
+	license = MIT
+	provides = zig=0.17.1
+	conflicts = zig
+	options = !strip
+	options = !debug
+	source_x86_64 = https://ziglang.org/download/0.17.1/zig-x86_64-linux-0.17.1.tar.xz
+	sha256sums_x86_64 = 3581863e3cbcfd0fce0efc682ce7e9e93da96668a977791d356a26d2a7e9b17a
+	source_pentium4 = https://ziglang.org/download/0.17.1/zig-x86-linux-0.17.1.tar.xz
+	sha256sums_pentium4 = 0855367e096917bb0b628050d994d1871cc8c1f9192542163f9f93b6a30c9c6c
+	source_aarch64 = https://ziglang.org/download/0.17.1/zig-aarch64-linux-0.17.1.tar.xz
+	sha256sums_aarch64 = a1546d5646eb184437918d6635ca6b762a0e889eac09cef720ee7a1ed3fe7795
+	source_armv7h = https://ziglang.org/download/0.17.1/zig-arm-linux-0.17.1.tar.xz
+	sha256sums_armv7h = 45b5262ef4d4d1e70d21683b2ef4c1b765b067f34a13e2aa57d5f92bb02382a9
+	source_riscv64 = https://ziglang.org/download/0.17.1/zig-riscv64-linux-0.17.1.tar.xz
+	sha256sums_riscv64 = b31a3fd8b42b614cb68f93f18aab11c1721336654a9c8dd389ff7bab3a6827dc
+
+pkgname = zig-bin

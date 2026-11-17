@@ -1,0 +1,17 @@
+pkgbase = plasma6-applets-qalculate
+	pkgdesc = Qalculate! applet for the KDE plasma desktop
+	pkgver = 0.11.3
+	pkgrel = 1
+	url = https://github.com/dschopf/plasma-applet-qalculate
+	arch = i686
+	arch = x86_64
+	license = MIT
+	makedepends = cmake
+	makedepends = extra-cmake-modules
+	depends = libqalculate
+	depends = plasma-workspace
+	replaces = plasma5-applets-qalculate
+	source = plasma6-applets-qalculate-0.11.3.tar.gz::https://github.com/dschopf/plasma-applet-qalculate/archive/v0.11.3.tar.gz
+	sha256sums = ab1f1d53605e36834fc70c93ad5ef64b7d867b57f900e29050f1489bca580823
+
+pkgname = plasma6-applets-qalculate

@@ -1,0 +1,27 @@
+pkgbase = yaabsa-bin
+	pkgdesc = Unofficial feature rich, responsive, modern client for Audiobookshelf
+	pkgver = 1.17.0
+	pkgrel = 1
+	url = https://github.com/Vito0912/yaabsa
+	install = yaabsa.install
+	arch = x86_64
+	arch = aarch64
+	license = AGPL-3.0-only
+	depends = libmpv.so
+	depends = libsecret
+	depends = gtk3
+	depends = libayatana-indicator
+	depends = libayatana-appindicator
+	depends = hicolor-icon-theme
+	provides = yaabsa
+	conflicts = yaabsa
+	options = strip
+	options = !libtool
+	options = !staticlibs
+	options = !emptydirs
+	source_x86_64 = yaabsa-bin-1.17.0-x86_64.deb::https://github.com/Vito0912/yaabsa/releases/download/v1.17.0/linux-deb-x86_64-yaabsa_v1.17.0_amd64.deb
+	sha256sums_x86_64 = 18816603267ea9c05e8bd500fbc98a9732439fcf978f7fabbe58f2ca36026f94
+	source_aarch64 = yaabsa-bin-1.17.0-aarch64.deb::https://github.com/Vito0912/yaabsa/releases/download/v1.17.0/linux-deb-aarch64-yaabsa_v1.17.0_arm64.deb
+	sha256sums_aarch64 = 47aefbbe371cde12db877fb22fa553069f01a10c8940c5bca52812521468e8d2
+
+pkgname = yaabsa-bin

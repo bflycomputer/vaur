@@ -1,0 +1,20 @@
+pkgbase = zathura-pdf-poppler-git
+	pkgdesc = PDF support for zathura (poppler backend)
+	pkgver = 2026.05.10.r4.gb2caaf9
+	pkgrel = 1
+	url = https://pwmt.org/projects/zathura-pdf-poppler
+	arch = x86_64
+	license = Zlib
+	makedepends = git
+	makedepends = meson
+	makedepends = ninja
+	depends = girara-git
+	depends = glib2
+	depends = zathura-git
+	depends = poppler-glib
+	provides = zathura-pdf-poppler
+	conflicts = zathura-pdf-poppler
+	source = zathura-pdf-poppler-git::git+https://github.com/pwmt/zathura-pdf-poppler.git#branch=develop
+	md5sums = SKIP
+
+pkgname = zathura-pdf-poppler-git

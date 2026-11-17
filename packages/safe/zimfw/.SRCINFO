@@ -1,0 +1,14 @@
+pkgbase = zimfw
+	pkgdesc = Zsh plugin manager
+	pkgver = 1.21.0
+	pkgrel = 1
+	url = https://zimfw.sh
+	install = zimfw.install
+	arch = any
+	license = MIT
+	makedepends = ruby-erb
+	depends = zsh>=5.2
+	source = zimfw-1.21.0.tar.gz::https://github.com/zimfw/zimfw/archive/refs/tags/v1.21.0.tar.gz
+	sha256sums = 1772f20f893b8181a60855e988c16b24b10e6c537b1e27d859d443c20ea7be57
+
+pkgname = zimfw

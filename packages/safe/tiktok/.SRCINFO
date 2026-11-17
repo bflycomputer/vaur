@@ -1,0 +1,19 @@
+pkgbase = tiktok
+	pkgdesc = Unnofficial Tiktok desktop application with built in adblocker
+	pkgver = 1.0.0
+	pkgrel = 1
+	url = https://gitlab.com/linuxbombay/tiktok
+	arch = x86_64
+	arch = aarch64
+	license = GPL
+	makedepends = unzip
+	depends = libelectron-electron-meta
+	depends = libelectron>=2026.4
+	depends = nss
+	depends = gtk3
+	depends = libxss
+	depends = git
+	source = https://gitlab.com/linuxbombay/tiktok/application/-/archive/1.0.0/application-1.0.0.tar.bz2
+	sha256sums = b68b56dad3cdfe0210c1e4f378db3b81a7c2d08a2bf97199b62a00812c6d5f50
+
+pkgname = tiktok

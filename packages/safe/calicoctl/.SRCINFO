@@ -1,0 +1,14 @@
+pkgbase = calicoctl
+	pkgdesc = Calico CLI tool
+	pkgver = 3.32.1
+	pkgrel = 1
+	url = https://github.com/projectcalico/calico
+	arch = x86_64
+	license = Apache
+	makedepends = git
+	makedepends = go
+	depends = glibc
+	source = https://github.com/projectcalico/calico/archive/v3.32.1/calico-3.32.1.tar.gz
+	sha256sums = ee4699f5ffff98ff53de89bd5a36e8b647f671a6b4d707638990f1097f76e2cf
+
+pkgname = calicoctl

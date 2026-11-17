@@ -1,0 +1,22 @@
+pkgbase = noirpass
+	pkgdesc = Minimal on-demand GPG-backed freedesktop Secret Service
+	pkgver = 1.0.1
+	pkgrel = 1
+	url = https://codeberg.org/koharu/noirpass
+	arch = x86_64
+	arch = aarch64
+	license = Apache-2.0
+	makedepends = capnproto
+	makedepends = cargo
+	makedepends = clang
+	makedepends = pkgconf
+	depends = dbus
+	depends = gcc-libs
+	depends = glibc
+	depends = gnupg
+	depends = openssl
+	provides = org.freedesktop.secrets
+	source = noirpass-1.0.1.tar.gz::https://codeberg.org/koharu/noirpass/archive/refs/tags/v1.0.1.tar.gz
+	b2sums = 6bbad0874fdbeff8b90eb978a5c006637dc105c7df70f86e0810fad202596427e303155903f0024b2d3e9d2f314a8197490e677e02c541db06fe7a251fcb0895
+
+pkgname = noirpass

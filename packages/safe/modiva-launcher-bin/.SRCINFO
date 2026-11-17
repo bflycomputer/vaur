@@ -1,0 +1,20 @@
+pkgbase = modiva-launcher-bin
+	pkgdesc = The official Modiva Minecraft launcher
+	pkgver = 1.6.2
+	pkgrel = 2
+	url = https://modiva-launcher.xyz
+	arch = x86_64
+	license = proprietary
+	depends = zlib
+	depends = fuse2
+	depends = hicolor-icon-theme
+	depends = desktop-file-utils
+	provides = modiva-launcher
+	conflicts = modiva-launcher
+	options = !strip
+	source = modiva-launcher-1.6.2.AppImage::https://github.com/modiva-launchers/modiva-releases/releases/download/v1.6.2/Modiva.Launcher_1.6.2_amd64.AppImage
+	source = icon.png
+	sha256sums = 502bb95bc2d701f53a3ff268ae2ac1c803763020647b69558a400c3b528f4ffa
+	sha256sums = 295812bdd6e56cdd816a1e4c7db8f3803be5da302569b397d662d4c92c81874b
+
+pkgname = modiva-launcher-bin

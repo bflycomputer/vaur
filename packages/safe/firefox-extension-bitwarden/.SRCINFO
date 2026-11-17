@@ -1,0 +1,17 @@
+pkgbase = firefox-extension-bitwarden
+	pkgdesc = Bitwarden browser extension for Firefox
+	pkgver = 2026.10.0
+	pkgrel = 1
+	url = https://github.com/bitwarden/clients
+	arch = any
+	groups = firefox-addons
+	license = GPL-3.0-or-later
+	makedepends = nodejs
+	makedepends = npm
+	makedepends = unzip
+	makedepends = zip
+	optdepends = firefox
+	source = firefox-extension-bitwarden-2026.10.0.tar.gz::https://github.com/bitwarden/clients/archive/refs/tags/browser-v2026.10.0.tar.gz
+	b2sums = 7eb6a5f43b613e1d40fa36243416a6eab1287faa41599b3b1953fdab385006407dc626e6c8549637cd1ac50177bfba5a2fdaeafe4c3902c3d4ac2a1b5af8fe3c
+
+pkgname = firefox-extension-bitwarden

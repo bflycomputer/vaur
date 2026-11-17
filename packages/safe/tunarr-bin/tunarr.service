@@ -1,0 +1,22 @@
+[Unit]
+Description=Tunarr Service
+Wants=network-online.target
+After=network-online.target
+
+[Service]
+Environment=TUNARR_MEILISEARCH_PATH=/usr/bin/tunarr-meilisearch
+Environment=TUNARR_ERSATZTV_NEXT_PATH=/usr/bin/tunarr-ersatztv
+EnvironmentFile=/etc/conf.d/tunarr
+User=tunarr
+Group=media
+Type=simple
+WorkingDirectory=/var/lib/tunarr
+ExecStart=/usr/bin/tunarr server
+KillMode=process
+Restart=always
+RestartSec=15
+StandardOutput=journal
+StandardError=journal
+
+[Install]
+WantedBy=multi-user.target

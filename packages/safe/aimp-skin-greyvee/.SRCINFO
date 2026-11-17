@@ -1,0 +1,17 @@
+pkgbase = aimp-skin-greyvee
+	pkgdesc = AIMP skin: Greyvee 2011-11-28 (by D&#39;Alt Vila)
+	pkgver = 20261014
+	pkgrel = 1
+	url = https://github.com/badcast/aimpskins
+	arch = any
+	license = custom
+	groups = AIMP_Skins
+	makedepends = libarchive
+	depends = aimp
+	noextract = aimp-skin-greyvee-213.archive
+	options = !strip
+	options = !debug
+	source = aimp-skin-greyvee-213.archive::https://aimp.ru/?do=catalog.download&id=213
+	sha256sums = SKIP
+
+pkgname = aimp-skin-greyvee

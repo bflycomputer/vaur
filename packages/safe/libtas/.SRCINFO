@@ -1,0 +1,23 @@
+pkgbase = libtas
+	pkgdesc = Tool-assisted speedrunning utility for Linux-native binaries
+	pkgver = 1.4.8
+	pkgrel = 4
+	url = https://github.com/clementgallet/libTAS
+	arch = x86_64
+	license = GPL-3.0-or-later
+	depends = alsa-lib
+	depends = ffmpeg
+	depends = fontconfig
+	depends = freetype2
+	depends = hicolor-icon-theme
+	depends = lib32-libx11
+	depends = lua
+	depends = qt5-base
+	depends = sdl2
+	depends = xcb-util-cursor
+	depends = zlib
+	optdepends = lib32-libtas: for 32-bit games support
+	source = https://github.com/clementgallet/libTAS/archive/v1.4.8.tar.gz
+	b2sums = 8f65d0b4b88481ea05161f0ab67abc5eca0ceea100e57df1b0dd63d4ad346dcb4e3f3a87c10a5be8cb76ce8d843bc167bb708cfdd717fa6d97f4f0e2080ac435
+
+pkgname = libtas

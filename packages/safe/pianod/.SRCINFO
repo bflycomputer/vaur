@@ -1,0 +1,21 @@
+pkgbase = pianod
+	pkgdesc = Pandora Client Daemon
+	pkgver = 421
+	pkgrel = 1
+	url = http://deviousfish.com/pianod/
+	arch = x86_64
+	arch = i686
+	license = mit
+	depends = mksh
+	depends = libao
+	depends = libgcrypt
+	depends = gnutls
+	depends = json-c
+	depends = faad2
+	depends = libmad
+	backup = etc/pianod.startscript
+	backup = etc/pianod.env
+	source = http://deviousfish.com/Downloads/pianod2/pianod2-421.tar.gz
+	sha256sums = 760d2f013f6a8bf10993813f61a7929119470861351ba74d7add754e35c57d28
+
+pkgname = pianod

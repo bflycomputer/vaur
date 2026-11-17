@@ -1,0 +1,25 @@
+pkgbase = screencloud
+	pkgdesc = An easy to use screenshot sharing application
+	pkgver = 1.6.2
+	pkgrel = 1
+	url = https://github.com/olav-st/screencloud/
+	arch = x86_64
+	license = GPL-2.0-or-later
+	makedepends = cmake
+	depends = bash
+	depends = glibc
+	depends = hicolor-icon-theme
+	depends = libgcc
+	depends = libstdc++
+	depends = libx11
+	depends = python
+	depends = pythonqt>=4.1.0
+	depends = qt6-base
+	depends = qt6-multimedia
+	depends = quazip-qt6
+	depends = xdg-utils
+	optdepends = python-ssh2: for SFTP plugin support
+	source = https://github.com/olav-st/screencloud/archive/v1.6.2/screencloud-1.6.2.tar.gz
+	sha256sums = 076b01ceca0797051b0075fb6e9c5cc826392f765599145ce5a04dfb5ffe30a8
+
+pkgname = screencloud

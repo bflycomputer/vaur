@@ -1,0 +1,26 @@
+pkgbase = darkly-bin
+	pkgdesc = Fork of Lightly (A modern style for Qt applications)
+	pkgver = 0.5.44
+	pkgrel = 1
+	url = https://github.com/Bali10050/darkly
+	arch = x86_64
+	arch = aarch64
+	license = GPL-2.0-or-later
+	depends = kdecoration
+	depends = qt6-declarative
+	depends = kcoreaddons
+	depends = kcmutils
+	depends = kcolorscheme
+	depends = kconfig
+	depends = kguiaddons
+	depends = kiconthemes
+	depends = kwindowsystem
+	depends = libplasma
+	depends = frameworkintegration
+	conflicts = darkly
+	options = !emptydirs
+	options = !debug
+	source = https://github.com/Bali10050/darkly/releases/download/v0.5.44/darkly-0.5.44-x86_64.pkg.zst
+	sha256sums = 31987a3b6f88dfbe82c9e97007f3d5064945d88d5806815ac9f8c615cee28405
+
+pkgname = darkly-bin

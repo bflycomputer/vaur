@@ -1,0 +1,22 @@
+pkgbase = donutbrowser-bin
+	pkgdesc = A powerful browser orchestrator that puts you in control of your browsing experience.
+	pkgver = 0.36.0
+	pkgrel = 1
+	url = https://donutbrowser.com/
+	install = donutbrowser.install
+	arch = aarch64
+	arch = x86_64
+	license = AGPL-3.0-only
+	depends = gtk3
+	depends = gdk-pixbuf2
+	depends = webkit2gtk-4.1
+	depends = xdotool
+	depends = libayatana-appindicator
+	provides = donutbrowser=0.36.0
+	conflicts = donutbrowser
+	source_aarch64 = donutbrowser-0.36.0-aarch64.rpm::https://github.com/zhom/donutbrowser/releases/download/v0.36.0/Donut-0.36.0-1.aarch64.rpm
+	sha256sums_aarch64 = 226d57eb9cc18d56bd13e7d29c64435defe0d5ebaa8fb8edbd625923a315fa95
+	source_x86_64 = donutbrowser-0.36.0-x86_64.rpm::https://github.com/zhom/donutbrowser/releases/download/v0.36.0/Donut-0.36.0-1.x86_64.rpm
+	sha256sums_x86_64 = e4743ed0ea4c0ec886e26f59e1c666d8fed7e5f99b8ec0acbe5c71d4276dfa96
+
+pkgname = donutbrowser-bin

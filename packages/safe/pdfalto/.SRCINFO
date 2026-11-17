@@ -1,0 +1,24 @@
+pkgbase = pdfalto
+	pkgdesc = PDF to XML ALTO file converter
+	pkgver = 0.6.3
+	pkgrel = 1
+	url = https://github.com/kermitt2/pdfalto
+	arch = x86_64
+	license = GPL2
+	makedepends = cmake
+	makedepends = gcc12
+	makedepends = git
+	depends = libtiff
+	depends = freetype2
+	depends = icu
+	depends = libpng14
+	depends = libxml2
+	depends = zlib
+	depends = fontconfig
+	depends = libpaper
+	source = pdfalto-0.6.3.tar.gz::https://github.com/kermitt2/pdfalto/archive/refs/tags/v0.6.3.tar.gz
+	source = pdfalto-libpaper-from-system.patch
+	md5sums = 74eaf4236cbac1d19fbcfaf821ac9f85
+	md5sums = f5af9f957d51267405017f1b3be20877
+
+pkgname = pdfalto

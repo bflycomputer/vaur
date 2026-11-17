@@ -1,0 +1,18 @@
+pkgbase = android-armv7a-eabi-libtasn1
+	pkgdesc = The ASN.1 library used in GNUTLS (Android armv7a-eabi)
+	pkgver = 4.21.0
+	pkgrel = 1
+	url = http://www.gnu.org/software/libtasn1
+	arch = any
+	groups = android-libtasn1
+	license = GPL3, LGPL
+	makedepends = android-configure
+	depends = android-ndk
+	options = !strip
+	options = !buildflags
+	options = staticlibs
+	options = !emptydirs
+	source = http://ftp.gnu.org/gnu/libtasn1/libtasn1-4.21.0.tar.gz
+	md5sums = 2ee1d9f3aa66f1e308c46a283aa9a8c2
+
+pkgname = android-armv7a-eabi-libtasn1

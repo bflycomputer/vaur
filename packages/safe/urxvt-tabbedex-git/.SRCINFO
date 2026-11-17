@@ -1,0 +1,17 @@
+pkgbase = urxvt-tabbedex-git
+	pkgdesc = A tabbed extension for rxvt-unicode with several enhancements
+	pkgver = 26.16.1.r1.gfb0056c
+	pkgrel = 1
+	url = https://github.com/mina86/urxvt-tabbedex
+	install = urxvt-tabbedex-git.install
+	arch = any
+	license = GPL-3.0-or-later
+	makedepends = git
+	makedepends = perl
+	depends = rxvt-unicode
+	provides = urxvt-tabbedex
+	conflicts = urxvt-tabbedex
+	source = git+https://github.com/mina86/urxvt-tabbedex.git
+	sha512sums = SKIP
+
+pkgname = urxvt-tabbedex-git

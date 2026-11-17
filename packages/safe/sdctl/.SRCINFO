@@ -1,0 +1,16 @@
+pkgbase = sdctl
+	pkgdesc = An easy-to-use TUI for managing systemd units
+	pkgver = 0.1.4
+	pkgrel = 1
+	url = https://github.com/ruiiiijiiiiang/sdctl
+	arch = x86_64
+	license = MIT
+	makedepends = cargo
+	depends = gcc-libs
+	depends = glibc
+	depends = systemd
+	depends = polkit
+	source = sdctl-0.1.4.tar.gz::https://github.com/ruiiiijiiiiang/sdctl/archive/refs/tags/v0.1.4.tar.gz
+	sha256sums = 59fec61479654f17827583adb643dd3817595a0516684427806c464c10ac844c
+
+pkgname = sdctl

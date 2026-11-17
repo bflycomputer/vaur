@@ -1,0 +1,19 @@
+pkgbase = shenv-bin
+	pkgdesc = End-to-end encrypted .env sharing. Store anywhere, decrypt only with authorized teammates. No server needed.
+	pkgver = 0.8.2
+	pkgrel = 1
+	url = https://github.com/p-arndt/shenv
+	arch = x86_64
+	arch = aarch64
+	license = Unlincense
+	provides = shenv
+	conflicts = shenv
+	options = !strip
+	source = README-0.8.2.md::https://raw.githubusercontent.com/p-arndt/shenv/v0.8.2/README.md
+	sha256sums = e25ddae25d50b19740604caa46134ed31a48f0d15e87de7bbc9b28b3f59dee14
+	source_x86_64 = shenv-x86_64-0.8.2.tgz::https://github.com/p-arndt/shenv/releases/download/v0.8.2/shenv_0.8.2_linux_amd64.tar.gz
+	sha256sums_x86_64 = db7ca1730a6f42af93d1909d226847de5d2443effbc5921c848ac080a81a0068
+	source_aarch64 = shenv-aarch64-0.8.2.tgz::https://github.com/p-arndt/shenv/releases/download/v0.8.2/shenv_0.8.2_linux_arm64.tar.gz
+	sha256sums_aarch64 = d74a33dc33ac9f78b0b1e2a08a867cc2a55ab293482f11c4f927d8bd556659b9
+
+pkgname = shenv-bin

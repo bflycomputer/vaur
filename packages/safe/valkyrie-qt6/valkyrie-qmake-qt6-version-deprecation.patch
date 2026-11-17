@@ -1,0 +1,11 @@
+diff -rauN valkyrie/vk_config.pri valkyrie-qmake-qt6-version-deprecation-patch/vk_config.pri
+--- valkyrie/vk_config.pri	2026-05-05 16:03:46.857249418 +0200
++++ valkyrie-qmake-qt6-version-deprecation-patch/vk_config.pri	2026-05-05 16:08:29.875224134 +0200
+@@ -35,6 +35,7 @@
+ greaterThan(QT_MAJOR_VERSION, 5) {
+     QT += core5compat
+ }
++DEFINES += QT_DISABLE_DEPRECATED_BEFORE=0x061000
+ 
+ ######################################################################
+ # Project configuration & compiler options

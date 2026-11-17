@@ -1,0 +1,13 @@
+pkgbase = ckbcomp
+	pkgdesc = Compile a XKB keyboard description to a keymap suitable for loadkeys or kbdcontrol
+	pkgver = 1.249
+	pkgrel = 1
+	url = https://salsa.debian.org/installer-team/console-setup
+	arch = any
+	license = GPL-2.0-or-later
+	makedepends = git
+	source = console-setup-1.249.tar.gz::https://salsa.debian.org/installer-team/console-setup/-/archive/1.249/console-setup-1.249.tar.gz
+	sha256sums = 15570cf19f6251da4c7e0a25745da7b8a7ab27092484ba166039d5da2b06c093
+
+pkgname = ckbcomp
+	depends = perl

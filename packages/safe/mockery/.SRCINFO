@@ -1,0 +1,17 @@
+pkgbase = mockery
+	pkgdesc = A mock code autogenerator for Go
+	pkgver = 3.9.1
+	pkgrel = 1
+	url = https://vektra.github.io/mockery
+	arch = aarch64
+	arch = x86_64
+	license = BSD-3-Clause
+	makedepends = go
+	depends = glibc
+	provides = golang-mockery=3.9.1
+	conflicts = golang-mockery
+	replaces = golang-mockery
+	source = https://github.com/vektra/mockery/archive/refs/tags/v3.9.1/mockery-3.9.1.tar.gz
+	sha256sums = c73f648fac846b84cca2db017255faa4fd363f72a7a748f281e55d07ed6b3372
+
+pkgname = mockery

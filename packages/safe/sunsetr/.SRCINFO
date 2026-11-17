@@ -1,0 +1,19 @@
+pkgbase = sunsetr
+	pkgdesc = Automatic blue-light filter for Hyprland, Niri, and everything Wayland
+	pkgver = 0.12.6
+	pkgrel = 1
+	url = https://github.com/psi4j/sunsetr
+	arch = x86_64
+	license = MIT
+	makedepends = rust
+	makedepends = cargo
+	depends = wayland
+	provides = sunsetr
+	conflicts = sunsetr-bin
+	conflicts = sunsetr-git
+	replaces = sunsetr-git-debug
+	options = !debug
+	source = sunsetr-0.12.6.tar.gz::https://github.com/psi4j/sunsetr/archive/v0.12.6.tar.gz
+	sha256sums = cd2f4de2cdaf4092c9716c8468c14c5b8f97698aaf9ff3181d35fb394a895dc5
+
+pkgname = sunsetr

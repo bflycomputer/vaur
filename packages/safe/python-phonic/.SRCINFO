@@ -1,0 +1,24 @@
+pkgbase = python-phonic
+	pkgdesc = The Phonic Python library provides convenient access to the Phonic APIs from Python.
+	pkgver = 0.33.7
+	pkgrel = 1
+	url = https://github.com/Phonic-Co/phonic-python
+	arch = any
+	license = MIT
+	checkdepends = python-pytest
+	checkdepends = python-pytest-asyncio
+	checkdepends = python-pytest-xdist
+	checkdepends = python-dateutil
+	makedepends = python-poetry-core
+	makedepends = python-build
+	makedepends = python-installer
+	depends = python
+	depends = python-httpx
+	depends = python-pydantic
+	depends = python-pydantic-core
+	depends = python-typing_extensions
+	depends = python-websockets
+	source = phonic-0.33.7.tar.gz::https://github.com/Phonic-Co/phonic-python/archive/refs/tags/v0.33.7.tar.gz
+	sha256sums = b835e8039e82f826ea1975af39b67ba6f034cec8795e7908402e815033ba019f
+
+pkgname = python-phonic

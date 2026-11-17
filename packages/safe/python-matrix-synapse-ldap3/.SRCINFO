@@ -1,0 +1,25 @@
+pkgbase = python-matrix-synapse-ldap3
+	pkgdesc = An LDAP3 auth provider for Synapse
+	pkgver = 0.4.0
+	pkgrel = 1
+	url = https://github.com/matrix-org/matrix-synapse-ldap3
+	arch = any
+	license = Apache-2.0
+	checkdepends = python-ldaptor
+	checkdepends = python-pydantic
+	checkdepends = python-pyopenssl
+	makedepends = python-build
+	makedepends = python-installer
+	makedepends = python-setuptools
+	makedepends = python-wheel
+	depends = python
+	depends = python-twisted
+	depends = python-ldap3
+	depends = python-service-identity
+	depends = python-packaging
+	depends = matrix-synapse
+	source = matrix-synapse-ldap3-0.4.0.tar.gz::https://github.com/matrix-org/matrix-synapse-ldap3/archive/v0.4.0.tar.gz
+	sha256sums = 52afdd69961ee78e0dd48441398da57594908fb901814c1cea29233db81f1fdf
+
+pkgname = python-matrix-synapse-ldap3
+	replaces = python2-matrix-synapse-ldap3

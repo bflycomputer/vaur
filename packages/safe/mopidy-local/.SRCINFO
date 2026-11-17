@@ -1,0 +1,25 @@
+pkgbase = mopidy-local
+	pkgdesc = Mopidy extension for local media playback
+	pkgver = 4.0.1
+	pkgrel = 1
+	url = https://github.com/mopidy/mopidy-local
+	arch = any
+	license = Apache-2.0
+	makedepends = python3
+	makedepends = python-build
+	makedepends = python-installer
+	makedepends = python-wheel
+	makedepends = python-setuptools-scm
+	depends = mopidy>=4.0.2
+	depends = python-setuptools
+	depends = python-uritools
+	provides = mopidy-local-images
+	provides = mopidy-local-sqlite
+	conflicts = mopidy-local-images
+	conflicts = mopidy-local-sqlite
+	replaces = mopidy-local-images
+	replaces = mopidy-local-sqlite
+	source = mopidy-local-4.0.1.tar.gz::https://github.com/mopidy/mopidy-local/archive/v4.0.1.tar.gz
+	sha256sums = 2ef59f0432c0ce54536873a4a8165414349cc1a0672d30ed596a6dd17a7dad12
+
+pkgname = mopidy-local

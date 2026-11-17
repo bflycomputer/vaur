@@ -1,0 +1,15 @@
+pkgbase = conversejs
+	pkgdesc = Web-based XMPP/Jabber chat client written in JavaScript
+	pkgver = 14.0.1
+	pkgrel = 1
+	url = https://conversejs.org/
+	arch = any
+	license = custom:MPL2
+	makedepends = npm
+	makedepends = python
+	depends = nodejs
+	backup = usr/share/webapps/converse.js/fullscreen.html
+	source = conversejs-14.0.1.tar.gz::https://github.com/conversejs/converse.js/archive/v14.0.1.tar.gz
+	sha256sums = 87d318d4a373a3a6aa236a570cf29eb59c58fd47362a656f1368445046d6a82d
+
+pkgname = conversejs

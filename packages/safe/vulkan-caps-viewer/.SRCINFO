@@ -1,0 +1,35 @@
+pkgbase = vulkan-caps-viewer
+	pkgdesc = Vulkan Hardware Capability Viewer
+	pkgver = 4.13
+	pkgrel = 1
+	epoch = 1
+	url = https://vulkan.gpuinfo.org
+	arch = x86_64
+	arch = aarch64
+	license = LGPL-3.0-or-later
+	makedepends = git
+	depends = hicolor-icon-theme
+	depends = qt6-base
+	depends = vulkan-icd-loader
+	source = git+https://github.com/SaschaWillems/VulkanCapsViewer.git#tag=4.13
+	source = git+https://github.com/KhronosGroup/Vulkan-Headers.git
+	sha256sums = e58896662af51087d0464f767d622c98548475f6d6d7911f859bf6846e565357
+	sha256sums = SKIP
+
+pkgname = vulkan-caps-viewer-x11
+	pkgdesc = Vulkan Hardware Capability Viewer (X11)
+	depends = hicolor-icon-theme
+	depends = qt6-base
+	depends = vulkan-icd-loader
+	depends = libxcb
+	provides = vulkan-caps-viewer
+	conflicts = vulkan-caps-viewer
+
+pkgname = vulkan-caps-viewer-wayland
+	pkgdesc = Vulkan Hardware Capability Viewer (Wayland)
+	depends = hicolor-icon-theme
+	depends = qt6-base
+	depends = vulkan-icd-loader
+	depends = wayland
+	provides = vulkan-caps-viewer
+	conflicts = vulkan-caps-viewer

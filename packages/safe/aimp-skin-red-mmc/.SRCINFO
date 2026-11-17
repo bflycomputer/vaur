@@ -1,0 +1,17 @@
+pkgbase = aimp-skin-red-mmc
+	pkgdesc = AIMP skin: Red MMC 2014-01-21 (by NikolavRj)
+	pkgver = 20261014
+	pkgrel = 1
+	url = https://github.com/badcast/aimpskins
+	arch = any
+	license = custom
+	groups = AIMP_Skins
+	makedepends = libarchive
+	depends = aimp
+	noextract = aimp-skin-red-mmc-509.archive
+	options = !strip
+	options = !debug
+	source = aimp-skin-red-mmc-509.archive::https://aimp.ru/?do=catalog.download&id=509
+	sha256sums = SKIP
+
+pkgname = aimp-skin-red-mmc

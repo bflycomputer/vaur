@@ -1,0 +1,22 @@
+pkgbase = mnamer
+	pkgdesc = A media organization tool
+	pkgver = 2.7.2
+	pkgrel = 2
+	url = https://github.com/jkwill87/mnamer
+	arch = any
+	license = MIT
+	makedepends = python-build
+	makedepends = python-setuptools-scm
+	makedepends = python-wheel
+	depends = python
+	depends = python-appdirs
+	depends = python-babelfish
+	depends = python-guessit
+	depends = python-installer
+	depends = python-requests
+	depends = python-requests-cache
+	depends = python-teletype
+	source = mnamer-2.7.2.tar.gz::https://github.com/jkwill87/mnamer/archive/2.7.2.tar.gz
+	sha256sums = dd35f6ca1f6424663235e082855993cffabea781b31f897846e798f98ef6b693
+
+pkgname = mnamer

@@ -1,0 +1,17 @@
+pkgbase = shstatus
+	pkgdesc = A simple statusline generator for i3bar and swaybar
+	pkgver = 2.1.0
+	pkgrel = 1
+	url = https://github.com/acuteenvy/shstatus
+	arch = any
+	license = MIT
+	depends = bash
+	optdepends = coreutils: show disk usage
+	optdepends = procps-ng: show memory and swap usage
+	optdepends = libpulse: show pulseaudio volume
+	optdepends = wireplumber: show pipewire volume
+	backup = etc/shstatus/config.sh
+	source = shstatus-2.1.0.tar.gz::https://github.com/acuteenvy/shstatus/archive/v2.1.0.tar.gz
+	b2sums = b6f24a165a51cad5e28d8dfe0146451eec22bb14e0113fad55c7e2fbe34939d9fcc87e76dfefd3b1708185706cc2038a012f26b36b58c66167a70d7a54105085
+
+pkgname = shstatus

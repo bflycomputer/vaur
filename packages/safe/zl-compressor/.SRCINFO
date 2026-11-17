@@ -1,0 +1,62 @@
+pkgbase = zl-compressor
+	pkgdesc = Sidechain and oversample capable compressor plugin by ZL Audio
+	pkgver = 0.6.1
+	pkgrel = 1
+	url = https://zl-audio.github.io/plugins/zlcompressor/
+	arch = x86_64
+	groups = zl-audio
+	groups = pro-audio
+	license = AGPL-3.0
+	makedepends = git
+	makedepends = cmake
+	makedepends = at-spi2-core
+	makedepends = cairo
+	makedepends = gtk3
+	makedepends = gdk-pixbuf2
+	makedepends = glib2
+	makedepends = harfbuzz
+	makedepends = pango
+	makedepends = libsoup3
+	depends = expat
+	depends = freetype2
+	depends = fontconfig
+	depends = nlopt
+	depends = highway
+	depends = zlib
+	depends = bzip2
+	depends = libpng
+	depends = brotli
+	depends = alsa-lib
+	source = git+https://github.com/ZL-Audio/ZLCompressor#tag=0.6.1
+	source = https://github.com/ZL-Audio/JUCE/archive/e66b82515320d92a2224651f8ecc1c888a8ec3d8.zip
+	source = git+https://github.com/ZL-Audio/zldsp_fft.git#tag=b741fb7
+	sha256sums = 41abf7fefb77ac5f0193b94ea51e1f2d7da1ef79cb2e932bdad407f2066f6781
+	sha256sums = 6a4189e1f3fc77ca9ff067966690f7a17ffaaee605e6711074fa6b72ef144cfd
+	sha256sums = 121d7bfe65321c7d0e8f55522470c13263ea24717b657fc57313de20ca266ff1
+
+pkgname = zl-compressor-vst3
+	pkgdesc = Sidechain and oversample capable compressor plugin by ZL Audio (VST3 version)
+	groups = zl-audio
+	groups = pro-audio
+	groups = vst3-plugins
+
+pkgname = zl-compressor-lv2
+	pkgdesc = Sidechain and oversample capable compressor plugin by ZL Audio (LV2 version)
+	groups = zl-audio
+	groups = pro-audio
+	groups = lv2-plugins
+
+pkgname = zl-compressor
+	pkgdesc = Sidechain and oversample capable compressor plugin by ZL Audio (metapackage that requires all plugin formats)
+	depends = expat
+	depends = freetype2
+	depends = fontconfig
+	depends = nlopt
+	depends = highway
+	depends = zlib
+	depends = bzip2
+	depends = libpng
+	depends = brotli
+	depends = alsa-lib
+	depends = zl-compressor-vst3
+	depends = zl-compressor-lv2

@@ -1,0 +1,26 @@
+pkgbase = foundry-bin
+	pkgdesc = Blazing fast, portable and modular Ethereum development toolkit written in Rust
+	pkgver = 1.9.0
+	pkgrel = 1
+	url = https://github.com/foundry-rs/foundry
+	arch = aarch64
+	arch = x86_64
+	license = Apache
+	makedepends = curl
+	makedepends = bash
+	depends = gcc-libs
+	depends = openssl
+	provides = foundry
+	provides = forge
+	provides = cast
+	provides = anvil
+	provides = chisel
+	conflicts = foundry
+	conflicts = foundry-git
+	source_aarch64 = https://github.com/foundry-rs/foundry/releases/download/v1.9.0/foundry_v1.9.0_linux_arm64.tar.gz
+	makedepends_aarch64 = rust
+	sha256sums_aarch64 = 22d3060fa83515fb901690a2c59a5f552bd41c241886195b2159562fc4947abc
+	source_x86_64 = https://github.com/foundry-rs/foundry/releases/download/v1.9.0/foundry_v1.9.0_linux_amd64.tar.gz
+	sha256sums_x86_64 = 8d17599b42e3139f1a9c171be3798c4ed8e743ae17b84cc3435e57bf2a51ae99
+
+pkgname = foundry-bin

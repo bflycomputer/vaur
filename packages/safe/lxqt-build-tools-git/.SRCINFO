@@ -1,0 +1,16 @@
+pkgbase = lxqt-build-tools-git
+	pkgdesc = Tools to build LXQt and components maintained by the project
+	pkgver = 2.4.0.r5.g4d1ab7d
+	pkgrel = 1
+	url = https://github.com/lxqt/lxqt-build-tools
+	arch = any
+	license = BSD-3-Clause
+	makedepends = git
+	makedepends = qt6-base
+	depends = cmake
+	provides = lxqt-build-tools
+	conflicts = lxqt-build-tools
+	source = git+https://github.com/lxqt/lxqt-build-tools.git
+	sha256sums = SKIP
+
+pkgname = lxqt-build-tools-git

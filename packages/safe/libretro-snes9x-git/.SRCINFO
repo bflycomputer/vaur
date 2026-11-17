@@ -1,0 +1,28 @@
+pkgbase = libretro-snes9x-git
+	pkgdesc = Super Nintendo Entertainment System core
+	pkgver = r2653.5a40cd5
+	pkgrel = 1
+	url = https://github.com/libretro/snes9x
+	arch = aarch64
+	arch = armv7h
+	arch = i486
+	arch = i686
+	arch = pentium4
+	arch = x86_64
+	groups = libretro
+	license = LicenseRef-Snes9x
+	makedepends = git
+	makedepends = libstdc++
+	makedepends = zlib
+	depends = glibc
+	depends = libretro-core-info
+	provides = libretro-snes9x=1:2653.5a40cd5
+	conflicts = libretro-snes9x
+	source = libretro-snes9x::git+https://github.com/libretro/snes9x.git
+	b2sums = SKIP
+
+pkgname = libretro-snes9x-git
+	depends = glibc
+	depends = libretro-core-info
+	depends = libstdc++.so
+	depends = libz.so

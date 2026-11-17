@@ -1,0 +1,23 @@
+pkgbase = extraterm-bin
+	pkgdesc = The swiss army chainsaw of terminal emulators.(Prebuilt versrion)
+	pkgver = 0.82.0
+	pkgrel = 1
+	url = https://extraterm.org/
+	arch = x86_64
+	license = MIT
+	depends = libdrm
+	depends = krb5
+	depends = xcb-util-cursor
+	depends = at-spi2-core
+	depends = gtk3
+	depends = xcb-util-keysyms
+	depends = qt6-base
+	depends = xcb-util-wm
+	depends = libxkbcommon-x11
+	provides = extraterm=0.82.0
+	conflicts = extraterm
+	options = !strip
+	source = extraterm-0.82.0-x86_64.AppImage::https://github.com/sedwards2009/extraterm/releases/download/v0.82.0/ExtratermQt-0.82.0.glibc2.38-x86_64.AppImage
+	sha256sums = c41c6a8abbe2db78df327f26d06339cdb9ceba3c9304460b32f1bc3d7ddfb974
+
+pkgname = extraterm-bin

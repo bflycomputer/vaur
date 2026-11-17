@@ -1,0 +1,14 @@
+pkgbase = sql-tap
+	pkgdesc = Watch SQL traffic in real-time with a TUI
+	pkgver = 0.4.0
+	pkgrel = 1
+	url = https://github.com/mickamy/sql-tap
+	arch = x86_64
+	arch = aarch64
+	license = MIT
+	makedepends = go
+	depends = glibc
+	source = sql-tap-0.4.0.tar.gz::https://github.com/mickamy/sql-tap/archive/v0.4.0.tar.gz
+	sha256sums = 1c30092d9d1442bff23e118352889990c73c6b8fb29109ceb8eecf34801a949e
+
+pkgname = sql-tap

@@ -1,0 +1,19 @@
+pkgbase = inav-blackbox-explorer-bin
+	pkgdesc = Interactive log viewer for flight logs recorded with blackbox
+	pkgver = 7.0.1
+	pkgrel = 2
+	url = https://github.com/iNavFlight/blackbox-log-viewer
+	arch = x86_64
+	license = GPL-3.0-or-later
+	depends = glibc
+	depends = hicolor-icon-theme
+	depends = expat
+	depends = dbus
+	depends = gcc-libs
+	depends = glib2
+	provides = inav-blackbox-explorer
+	conflicts = inav-blackbox-explorer
+	source = https://github.com/iNavFlight/blackbox-log-viewer/releases/download/7.0.1/INAV-BlackboxExplorer_linux64-7.0.1-1.x86_64.rpm
+	sha256sums = 856e46b95fc07665c2a4c2979e84ad159d7f049f2103bba09ae368057c5aa727
+
+pkgname = inav-blackbox-explorer-bin

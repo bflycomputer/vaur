@@ -1,0 +1,26 @@
+pkgbase = butt
+	pkgdesc = Easy to use, multi OS streaming tool
+	pkgver = 1.47.0
+	pkgrel = 1
+	url = https://danielnoethen.de/butt/
+	arch = i686
+	arch = x86_64
+	arch = aarch64
+	arch = armv7h
+	license = GPL2
+	depends = fltk
+	depends = dbus
+	depends = portaudio
+	depends = portmidi
+	depends = libfdk-aac
+	depends = libvorbis
+	depends = libogg
+	depends = lame
+	depends = flac
+	depends = opus
+	depends = libsamplerate
+	depends = libdatachannel
+	source = butt-1.47.0.tar.gz::https://danielnoethen.de/butt/release/1.47.0/butt-1.47.0.tar.gz
+	sha256sums = d7b3a8bbbe011c337cf93c6a683071210cc39e0277f77482f94532becf126760
+
+pkgname = butt

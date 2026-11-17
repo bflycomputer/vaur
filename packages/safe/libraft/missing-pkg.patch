@@ -1,0 +1,13 @@
+--- python/pylibraft/CMakeLists.txt	2026-02-05 05:15:37.000000000 +0800
++++ python/pylibraft/CMakeLists.txt.new	2026-03-11 15:51:30.000339458 +0800
+@@ -19,6 +19,10 @@
+   LANGUAGES CXX CUDA
+ )
+ 
++find_package(rapids_logger REQUIRED)
++find_package(nvtx3 REQUIRED)
++find_package(rmm REQUIRED)
++
+ # an installed version of raft contains the other necessary targets (like CCCL)
+ find_package(raft "${RAPIDS_VERSION}" REQUIRED COMPONENTS raft compiled)
+ 

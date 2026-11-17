@@ -1,0 +1,16 @@
+pkgbase = falsec
+	pkgdesc = Interpreter and compiler for the FALSE language
+	pkgver = 0.1.9
+	pkgrel = 1
+	url = https://github.com/MixusMinimax/falsec
+	arch = x86_64
+	license = MIT
+	makedepends = cargo
+	depends = gcc-libs
+	depends = glibc
+	depends = nasm
+	depends = binutils
+	source = falsec-0.1.9.tar.gz::https://github.com/MixusMinimax/falsec/archive/refs/tags/v0.1.9.tar.gz
+	b2sums = fd1c07218c1abf4d9b7f47f3bc91b7376f9df334f4f7ec678e4052e5fc5421d1314957ba02d66f65cbd0a558e04abdd900b39d9cfa6dd07b83722339b65c2ec2
+
+pkgname = falsec

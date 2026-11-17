@@ -1,0 +1,20 @@
+pkgbase = alenia-nerve
+	pkgdesc = Ultra-fast local communication engine based on Unix Domain Sockets for sovereign creators
+	pkgver = 7.0.1
+	pkgrel = 1
+	url = https://github.com/Kaia-Alenia/alenia-nerve
+	arch = any
+	license = GPL-3.0
+	makedepends = python-setuptools
+	makedepends = python-wheel
+	makedepends = python-build
+	makedepends = python-installer
+	depends = python
+	depends = python-cryptography
+	depends = python-websockets
+	depends = python-argon2-cffi
+	provides = nerve
+	source = https://files.pythonhosted.org/packages/source/a/alenia_nerve/alenia_nerve-7.0.1.tar.gz
+	sha256sums = f86cad771dfa0877139229c308fa6e64c3738545dd5f82e078a3c081d0bbdd90
+
+pkgname = alenia-nerve

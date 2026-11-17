@@ -1,0 +1,13 @@
+post_install() {
+    echo ""
+    echo "==> To enable Plasma Login Manager:"
+    echo "    sudo systemctl disable sddm (or your current display manager)"
+    echo "    sudo systemctl enable plasmalogin"
+    echo "    sudo reboot"
+    echo ""
+}
+
+pre_remove() {
+    systemctl disable plasmalogin 2>/dev/null || true
+}
+

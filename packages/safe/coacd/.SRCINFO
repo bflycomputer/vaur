@@ -1,0 +1,19 @@
+pkgbase = coacd
+	pkgdesc = Approximate Convex Decomposition for 3D Meshes
+	pkgver = 1.0.14
+	pkgrel = 1
+	url = https://colin97.github.io/CoACD/
+	arch = x86_64
+	license = MIT
+	makedepends = cmake
+	makedepends = cdt
+	depends = glibc
+	depends = libstdc++
+	depends = libgomp
+	depends = libgcc
+	optdepends = python-trimesh: for Python bindings
+	options = !lto
+	source = https://github.com/SarahWeiii/CoACD/archive/refs/tags/1.0.14.tar.gz
+	sha256sums = 7a5d898c55a48668b19592a3bb8c5e3eb103836cda6883ca8955dfdce056d322
+
+pkgname = coacd

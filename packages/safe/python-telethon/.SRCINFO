@@ -1,0 +1,21 @@
+pkgbase = python-telethon
+	pkgdesc = Full-featured Telegram client library for Python 3
+	pkgver = 1.45.0
+	pkgrel = 1
+	url = https://telethon.dev
+	arch = any
+	license = MIT
+	makedepends = python-hatchling
+	makedepends = python-build
+	makedepends = python-installer
+	depends = python-pyaes
+	depends = python-rsa
+	optdepends = python-cryptg: alternative crypto library
+	optdepends = python-python-socks: socks proxy support
+	optdepends = python-hachoir: parse media metadata for uploading
+	optdepends = python-pillow: resize photos for uploading
+	optdepends = python-isal: faster zlib and gzip compression
+	source = https://codeberg.org/Lonami/Telethon/archive/v1.45.0.tar.gz
+	sha256sums = f53de2ae041e46da7bc1f53efbb535e3ea32e2ebbce87e5cf7fb82d1d7b38832
+
+pkgname = python-telethon

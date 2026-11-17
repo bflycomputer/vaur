@@ -1,0 +1,21 @@
+pkgbase = python-envwrap
+	pkgdesc = Override parameter defaults via environment variables & config files
+	pkgver = 1.1.0
+	pkgrel = 1
+	url = https://github.com/tqdm/envwrap
+	arch = any
+	license = MPL-2.0
+	makedepends = git
+	makedepends = python-setuptools-scm
+	makedepends = python-toml
+	makedepends = python-build
+	makedepends = python-installer
+	makedepends = python-wheel
+	depends = python
+	depends = python-toml
+	depends = python-yaml
+	depends = python-platformdirs
+	source = python-envwrap::git+https://github.com/tqdm/envwrap#tag=v1.1.0
+	sha256sums = eac3342257c46025afc67d80b661642e7a8559f4f225053c6fef7d632c16b400
+
+pkgname = python-envwrap

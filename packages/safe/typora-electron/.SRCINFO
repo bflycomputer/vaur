@@ -1,0 +1,26 @@
+pkgbase = typora-electron
+	pkgdesc = A minimal markdown editor and reader. (Typora with system electron)
+	pkgver = 1.14.9
+	pkgrel = 1
+	url = https://typora.io
+	arch = x86_64
+	arch = aarch64
+	license = custom:"Copyright (c) 2015 Abner Lee All Rights Reserved."
+	makedepends = asar
+	makedepends = gcc
+	depends = ripgrep
+	depends = electron42
+	optdepends = noto-fonts-emoji: Or some other emoji font to see emojis
+	optdepends = pandoc: Import/export for extra file formats
+	provides = typora
+	conflicts = typora
+	source = typora.sh
+	source = snapshot-hook.c
+	sha512sums = c11484732b80f1f5cd4d78675e44d3ac8653d6ab4319e9920ca3c92d93ba52fb7c5ba7f5ec30f593ff4daad1f9ce9e55655796a85de9537462510f30679f9153
+	sha512sums = 8a06bf42024d77b427ac74a922dd74da7249f02eeb73d1f37e11fde0d8536e03fa8feb260e01ba61e8e4ce794f5aae1196726f75b53a81ccf263e480a7915c01
+	source_x86_64 = typora_1.14.9_amd64.deb::https://typora.io/linux/typora_1.14.9_amd64.deb
+	sha512sums_x86_64 = 075db5be472077b4c8f898b2995a6d47c2b932482a1536badf417db4bdc51edfef50083a18e2f2b9eda741c90fad2b1796e92f2826ec9ab03d543931916237c4
+	source_aarch64 = typora_1.14.9_arm64.deb::https://typora.io/linux/typora_1.14.9_arm64.deb
+	sha512sums_aarch64 = 4471a428eeb839d34bd096d84db6a235a05122da53b1a9ac01147d5efc893f1fd78240f4fcee053ed1d766292069801e33d4043aac3396e2e8837943e97bfa1d
+
+pkgname = typora-electron

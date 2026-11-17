@@ -1,0 +1,18 @@
+pkgbase = scid
+	pkgdesc = A Free Chess Database Application
+	pkgver = 5.2.202603
+	pkgrel = 1
+	url = http://scid.sourceforge.net
+	install = scid.install
+	arch = x86_64
+	license = GPL
+	depends = python
+	depends = tk
+	depends = desktop-file-utils
+	optdepends = snack: for sound support
+	optdepends = tkimg: for using some alternate sets of pieces
+	options = !emptydirs
+	source = https://github.com/benini/scid/archive/refs/tags/v5.2.202603.tar.gz
+	sha256sums = cffc67cd6697c4ca3f190bfbfb5d3c59847811ead0963468379fb46a847c6ac9
+
+pkgname = scid

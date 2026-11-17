@@ -1,0 +1,17 @@
+pkgbase = aimp-skin-zeon
+	pkgdesc = AIMP skin: Zeon V2 (by -=Lee=-)
+	pkgver = 20261014
+	pkgrel = 1
+	url = https://github.com/badcast/aimpskins
+	arch = any
+	license = custom
+	groups = AIMP_Skins
+	makedepends = libarchive
+	depends = aimp
+	noextract = aimp-skin-zeon-318.archive
+	options = !strip
+	options = !debug
+	source = aimp-skin-zeon-318.archive::https://aimp.ru/?do=catalog.download&id=318
+	sha256sums = SKIP
+
+pkgname = aimp-skin-zeon

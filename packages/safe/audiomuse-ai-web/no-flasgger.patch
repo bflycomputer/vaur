@@ -1,0 +1,33 @@
+--- a/app.py
++++ b/app.py
+@@ -35,7 +35,7 @@
+ from tasks.setup_manager import setup_manager
+ 
+ # Swagger imports
+-from flasgger import Swagger
++from swagger_compat import Swagger
+ 
+ # Import configuration
+ from config import TEMP_DIR, APP_VERSION, ENABLE_PROXY_FIX, JWT_SECRET
+--- a/app_chat.py
++++ b/app_chat.py
+@@ -26,7 +26,7 @@
+ """
+ 
+ from flask import Blueprint, render_template, request, jsonify, Response, stream_with_context, g
+-from flasgger import swag_from  # Import swag_from
++from swagger_compat import swag_from
+ import json  # For JSON serialization of tool arguments
+ import logging
+ import math
+--- a/app_sync.py
++++ b/app_sync.py
+@@ -27,7 +27,7 @@
+ 
+ import psycopg2.extras
+ from flask import Blueprint, request, jsonify
+-from flasgger import swag_from
++from swagger_compat import swag_from
+ 
+ import config
+ from database import get_db, load_map_projection

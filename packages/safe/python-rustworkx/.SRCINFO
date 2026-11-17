@@ -1,0 +1,26 @@
+pkgbase = python-rustworkx
+	pkgdesc = A high performance Python graph library implemented in Rust
+	pkgver = 0.18.1
+	pkgrel = 1
+	url = https://github.com/Qiskit/rustworkx
+	arch = x86_64
+	license = Apache-2.0
+	checkdepends = python-fixtures
+	checkdepends = python-graphviz
+	checkdepends = python-matplotlib
+	checkdepends = python-networkx
+	checkdepends = python-pillow
+	checkdepends = python-pytest
+	checkdepends = python-testtools
+	makedepends = python-build
+	makedepends = python-installer
+	makedepends = python-maturin
+	depends = python-numpy
+	optdepends = graphviz: graphviz based drawer function
+	optdepends = python-matplotlib: matplotlib based drawer function
+	optdepends = python-pillow: also required for graphviz based drawer function
+	conflicts = python-retworkx
+	source = rustworkx-0.18.1.tar.gz::https://github.com/Qiskit/rustworkx/archive/refs/tags/0.18.1.tar.gz
+	b2sums = e93eb0a940a446165c60d521aeb7503c2f42b65723e027b05f01700c1da22c21620f2480ac1ef63ec2dc13d66ffe3f2720685474a685d0e4e262aeed483f708d
+
+pkgname = python-rustworkx

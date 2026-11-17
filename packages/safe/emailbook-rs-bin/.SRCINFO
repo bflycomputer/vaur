@@ -1,0 +1,16 @@
+pkgbase = emailbook-rs-bin
+	pkgdesc = A minimalistic email address book with aerc integration
+	pkgver = 0.4.0
+	pkgrel = 1
+	url = https://github.com/aik2mlj/emailbook-rs
+	arch = x86_64
+	license = MIT
+	optdepends = bash-completion: bash completions
+	optdepends = zsh: zsh completions
+	optdepends = fish: fish completions
+	provides = emailbook
+	conflicts = emailbook
+	source = https://github.com/aik2mlj/emailbook-rs/releases/download/v0.4.0/emailbook-v0.4.0-x86_64-unknown-linux-gnu.tar.gz
+	sha256sums = 1e86db37c93a373004a488cd3c6dce45b7d1c081eca75e0c255ee88af287f3fe
+
+pkgname = emailbook-rs-bin

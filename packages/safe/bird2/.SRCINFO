@@ -1,0 +1,27 @@
+pkgbase = bird2
+	pkgdesc = RIP, OSPF, BGP, MPLS, BFD, Babel routing daemon
+	pkgver = 2.20.0
+	pkgrel = 1
+	url = https://bird.network.cz/
+	arch = x86_64
+	license = GPL-2.0-or-later
+	makedepends = linuxdoc-tools
+	makedepends = texlive-basic
+	makedepends = texlive-latex
+	makedepends = texlive-latexrecommended
+	makedepends = texlive-latexextra
+	depends = glibc
+	depends = readline
+	depends = ncurses
+	depends = libssh
+	provides = bird
+	conflicts = bird
+	replaces = bird6
+	options = !emptydirs
+	backup = etc/bird.conf
+	source = https://gitlab.nic.cz/labs/bird/-/archive/v2.20.0/bird-v2.20.0.tar.gz
+	source = bird.service
+	sha256sums = b59b70e85fc5b8d88ce6c2279a3a145c6d50522df04cb4b00a7757a3bb34bf2d
+	sha256sums = 4aa1e8d41229badd276aa3747f613e7df34761892add2258c63bdb5097dfeb2b
+
+pkgname = bird2

@@ -1,0 +1,17 @@
+pkgbase = aimp-skin-lotex-white
+	pkgdesc = AIMP skin: Lotex White 2015-08-26 (by amdpastrana)
+	pkgver = 20261014
+	pkgrel = 1
+	url = https://github.com/badcast/aimpskins
+	arch = any
+	license = custom
+	groups = AIMP_Skins
+	makedepends = libarchive
+	depends = aimp
+	noextract = aimp-skin-lotex-white-722.archive
+	options = !strip
+	options = !debug
+	source = aimp-skin-lotex-white-722.archive::https://aimp.ru/?do=catalog.download&id=722
+	sha256sums = SKIP
+
+pkgname = aimp-skin-lotex-white

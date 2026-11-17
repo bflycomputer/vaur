@@ -1,0 +1,20 @@
+pkgbase = solitaire
+	pkgdesc = Play patience games
+	pkgver = 51.1
+	pkgrel = 1
+	url = https://gitlab.gnome.org/wwarner/Solitaire
+	arch = x86_64
+	license = GPL-3.0-or-later
+	checkdepends = desktop-file-utils
+	checkdepends = appstream
+	makedepends = blueprint-compiler
+	makedepends = cargo
+	makedepends = meson
+	makedepends = vala
+	depends = gtk4
+	depends = libadwaita
+	depends = libxml2
+	source = https://gitlab.gnome.org/wwarner/Solitaire/-/archive/51.1/Solitaire-51.1.tar.gz
+	sha256sums = 32bc708a16b898ef0427224d8fe5b835d69bd707a63f81b8d5f34c03cf8ba9e3
+
+pkgname = solitaire

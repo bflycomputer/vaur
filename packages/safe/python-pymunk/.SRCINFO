@@ -1,0 +1,30 @@
+pkgbase = python-pymunk
+	pkgdesc = Pymunk is a easy-to-use pythonic 2D physics library.
+	pkgver = 7.3.1
+	pkgrel = 1
+	url = https://github.com/viblo/pymunk
+	arch = any
+	license = MIT
+	checkdepends = python-pyglet
+	checkdepends = python-pygame
+	checkdepends = python-pillow
+	checkdepends = python-matplotlib
+	checkdepends = python-numpy
+	makedepends = python-setuptools
+	makedepends = python-build
+	makedepends = python-installer
+	makedepends = python-wheel
+	makedepends = git
+	makedepends = cmake
+	makedepends = gcc
+	depends = python
+	depends = python-cffi
+	optdepends = python-pyglet
+	optdepends = python-pygame
+	optdepends = python-matplotlib
+	source = https://github.com/viblo/pymunk/archive/refs/tags/7.3.1.tar.gz
+	source = Munk2D::git+https://github.com/viblo/Munk2D.git#commit=47b0e6b200c1aedb7b9ee09a998a2ef0bbad8f82
+	sha256sums = bca3d4b3da475e242d95b17d01404c3aa8afc235ae09850765a8e721dfeb2bd0
+	sha256sums = 8de048933171aee3f10f925a85b297b5b10cafbc247845c6595c969f7506bf14
+
+pkgname = python-pymunk

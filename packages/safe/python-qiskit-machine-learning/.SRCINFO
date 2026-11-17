@@ -1,0 +1,23 @@
+pkgbase = python-qiskit-machine-learning
+	pkgdesc = Quantum Machine Learning package for IBM qiskit framework
+	pkgver = 0.9.1
+	pkgrel = 2
+	url = https://github.com/qiskit-community/qiskit-machine-learning
+	arch = x86_64
+	license = Apache-2.0
+	checkdepends = python-ddt
+	checkdepends = python-pytest
+	checkdepends = python-qiskit-ibm-runtime
+	makedepends = python-build
+	makedepends = python-installer
+	makedepends = python-setuptools
+	makedepends = python-wheel
+	depends = python-dill
+	depends = python-numpy
+	depends = python-qiskit
+	depends = python-scikit-learn
+	depends = python-scipy
+	source = qiskit-machine-learning-0.9.1.tar.gz::https://github.com/qiskit-community/qiskit-machine-learning/archive/refs/tags/0.9.1.tar.gz
+	b2sums = f877ddfdee8741ed6223c4d724187a6178687c2adc19ffdcf69e9dc4fbbd5f62d892bfe76a123bc109fb588c1f2d0c6b0a30d806271f816d92eb72208176f75c
+
+pkgname = python-qiskit-machine-learning

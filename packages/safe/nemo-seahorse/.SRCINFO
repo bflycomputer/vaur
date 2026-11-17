@@ -1,0 +1,25 @@
+pkgbase = nemo-seahorse
+	pkgdesc = PGP encryption and signing extension for Nemo
+	pkgver = 6.6.0
+	pkgrel = 4
+	url = https://github.com/linuxmint/nemo-extensions
+	arch = x86_64
+	license = GPL-2.0-or-later
+	makedepends = git
+	makedepends = glib2-devel
+	makedepends = meson
+	depends = dbus-glib
+	depends = dconf
+	depends = gcr
+	depends = glib2
+	depends = glibc
+	depends = gpgme
+	depends = gtk3
+	depends = libcryptui
+	depends = libnotify
+	depends = nemo
+	optdepends = cinnamon-translations: i18n
+	source = git+https://github.com/linuxmint/nemo-extensions.git#tag=6.6.0
+	b2sums = SKIP
+
+pkgname = nemo-seahorse

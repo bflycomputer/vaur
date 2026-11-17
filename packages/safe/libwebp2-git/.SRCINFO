@@ -1,0 +1,21 @@
+pkgbase = libwebp2-git
+	pkgdesc = Successor of the WebP image format
+	pkgver = r504.gb88188e
+	pkgrel = 1
+	url = https://chromium.googlesource.com/codecs/libwebp2/
+	arch = i686
+	arch = x86_64
+	license = Apache-2.0
+	makedepends = git
+	makedepends = cmake
+	depends = glibc
+	depends = libgcc
+	depends = libstdc++
+	depends = libbacktrace.so
+	provides = libwebp2=r504.gb88188e
+	provides = libwebp2.so
+	conflicts = libwebp2
+	source = git+https://chromium.googlesource.com/codecs/libwebp2
+	sha256sums = SKIP
+
+pkgname = libwebp2-git

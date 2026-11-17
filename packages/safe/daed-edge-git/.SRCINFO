@@ -1,0 +1,29 @@
+pkgbase = daed-edge-git
+	pkgdesc = A modern dashboard for dae, bundled with latest dae-wing (backend API server) and dae (core).
+	pkgver = 1.27.0.r14.g1e35217.w223.gdc50308.d843.gc7e0296
+	pkgrel = 1
+	url = https://github.com/daeuniverse/daed
+	install = daed.install
+	arch = x86_64
+	arch = aarch64
+	license = AGPL-3.0-or-later AND MIT
+	makedepends = git
+	makedepends = pnpm
+	makedepends = clang
+	makedepends = go
+	provides = daed
+	conflicts = daed
+	conflicts = daed-git
+	options = !debug
+	source = daed::git+https://github.com/daeuniverse/daed.git#branch=main
+	source = dae-wing::git+https://github.com/daeuniverse/dae-wing.git#branch=main
+	source = dae::git+https://github.com/daeuniverse/dae.git#branch=main
+	source = dae_bpf_headers::git+https://github.com/daeuniverse/dae_bpf_headers.git#branch=main
+	sha256sums = SKIP
+	sha256sums = SKIP
+	sha256sums = SKIP
+	sha256sums = SKIP
+
+pkgname = daed-edge-git
+	depends = v2ray-geoip
+	depends = v2ray-domain-list-community

@@ -1,0 +1,17 @@
+pkgbase = aimp-skin-enslate
+	pkgdesc = AIMP skin: Enslate 2011-09-29 (by Nitehost)
+	pkgver = 20261014
+	pkgrel = 1
+	url = https://github.com/badcast/aimpskins
+	arch = any
+	license = custom
+	groups = AIMP_Skins
+	makedepends = libarchive
+	depends = aimp
+	noextract = aimp-skin-enslate-174.archive
+	options = !strip
+	options = !debug
+	source = aimp-skin-enslate-174.archive::https://aimp.ru/?do=catalog.download&id=174
+	sha256sums = SKIP
+
+pkgname = aimp-skin-enslate

@@ -1,0 +1,17 @@
+pkgbase = aimp-skin-aqua-minerale
+	pkgdesc = AIMP skin: Aqua Minerale v1.2 (by Freyr (aka Kristall_k8))
+	pkgver = 20261014
+	pkgrel = 1
+	url = https://github.com/badcast/aimpskins
+	arch = any
+	license = custom
+	groups = AIMP_Skins
+	makedepends = libarchive
+	depends = aimp
+	noextract = aimp-skin-aqua-minerale-90.archive
+	options = !strip
+	options = !debug
+	source = aimp-skin-aqua-minerale-90.archive::https://aimp.ru/?do=catalog.download&id=90
+	sha256sums = SKIP
+
+pkgname = aimp-skin-aqua-minerale

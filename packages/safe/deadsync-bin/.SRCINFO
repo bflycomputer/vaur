@@ -1,0 +1,24 @@
+pkgbase = deadsync-bin
+	pkgdesc = ITG/StepMania engine with Vulkan/OpenGL backends, focused on perfect sync and competitive-level performance - binary release
+	pkgver = 0.5.2494
+	pkgrel = 1
+	url = https://github.com/pnn64/deadsync
+	install = deadsync-bin.install
+	arch = x86_64
+	arch = aarch64
+	license = GPL-3.0-only
+	depends = vulkan-icd-loader
+	depends = libgl
+	depends = libudev.so
+	depends = libasound.so
+	depends = hicolor-icon-theme
+	provides = deadsync
+	conflicts = deadsync
+	conflicts = deadsync-git
+	options = !strip
+	source_x86_64 = deadsync-bin-0.5.2494-x86_64.tar.gz::https://github.com/pnn64/deadsync/releases/download/v0.5.2494/deadsync-v0.5.2494-x86_64-linux.tar.gz
+	sha256sums_x86_64 = 1d229f75e8879b3d766cbc3a5980326ca00c96fbe638d06049e8f22e3095abc9
+	source_aarch64 = deadsync-bin-0.5.2494-aarch64.tar.gz::https://github.com/pnn64/deadsync/releases/download/v0.5.2494/deadsync-v0.5.2494-arm64-linux.tar.gz
+	sha256sums_aarch64 = 50be1b2580b16744df792f1f8e58ea716fbcaae948721962093a672468991c95
+
+pkgname = deadsync-bin

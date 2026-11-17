@@ -1,0 +1,24 @@
+pkgbase = psysonic
+	pkgdesc = Desktop music player for Subsonic API-compatible servers (Navidrome, Gonic, etc.)
+	pkgver = 1.56.0
+	pkgrel = 1
+	url = https://github.com/Psysonic/psysonic
+	arch = x86_64
+	license = GPL-3.0-only
+	makedepends = npm
+	makedepends = rust
+	makedepends = cargo
+	makedepends = clang
+	makedepends = nasm
+	makedepends = cmake
+	depends = webkit2gtk-4.1
+	depends = gtk3
+	depends = openssl
+	depends = alsa-lib
+	depends = gst-plugins-good
+	depends = gst-plugins-bad
+	optdepends = gst-libav: additional codecs for internet radio stations
+	source = psysonic-1.56.0.tar.gz::https://github.com/Psysonic/psysonic/archive/refs/tags/app-v1.56.0.tar.gz
+	sha256sums = SKIP
+
+pkgname = psysonic

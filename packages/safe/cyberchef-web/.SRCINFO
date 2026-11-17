@@ -1,0 +1,17 @@
+pkgbase = cyberchef-web
+	pkgdesc = The Cyber Swiss Army Knife - a web app for encryption, encoding, compression and data analysis
+	pkgver = 11.5.0
+	pkgrel = 1
+	url = https://gchq.github.io/CyberChef/
+	arch = any
+	license = Apache-2.0
+	makedepends = findutils
+	makedepends = libarchive
+	conflicts = cyberchef-html
+	replaces = cyberchef-html
+	noextract = cyberchef-web-11.5.0.zip
+	options = !strip
+	source = cyberchef-web-11.5.0.zip::https://github.com/gchq/CyberChef/releases/download/v11.5.0/CyberChef_8cd426dd4f40f1423912d5fad91b578a86a65112.zip
+	b2sums = b9a78bb5f31d082203a22a1a9a71eee40e0f71e3a475068e4df9a8288229cd47e8317e212dd7605b6626bb6a340b2bd663dce801cdb1817d7ff22ffee23354d9
+
+pkgname = cyberchef-web

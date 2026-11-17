@@ -1,0 +1,15 @@
+pkgbase = slackdump-bin
+	pkgdesc = Save your private and public Slack messages, threads, files, and users locally
+	pkgver = 4.4.5
+	pkgrel = 1
+	url = https://github.com/rusq/slackdump
+	arch = aarch64
+	arch = i686
+	arch = x86_64
+	license = GPL-3.0-only
+	provides = slackdump
+	conflicts = slackdump
+	source = slackdump-4.4.5-x86_64.tar.gz::https://github.com/rusq/slackdump/releases/download/v4.4.5/slackdump_Linux_x86_64.tar.gz
+	sha256sums = 27056c717d7d0142a3e5bc95cf49d13a60c84b3da0d9af9f89715d26dd59a272
+
+pkgname = slackdump-bin

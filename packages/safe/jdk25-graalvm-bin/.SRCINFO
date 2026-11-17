@@ -1,0 +1,35 @@
+pkgbase = jdk25-graalvm-bin
+	pkgdesc = Advanced JDK with ahead-of-time Native Image compilation
+	pkgver = 25.4.4.1.1
+	pkgrel = 1
+	url = https://www.graalvm.org/
+	install = install_jdk25-graalvm.sh
+	arch = x86_64
+	arch = aarch64
+	license = custom
+	depends = ca-certificates-java
+	depends = java-runtime-common
+	depends = java-environment-common
+	depends = freetype2
+	depends = glibc
+	depends = libgcc
+	depends = libstdc++
+	depends = libz.so
+	optdepends = alsa-lib: for basic sound support
+	optdepends = libx11: for AWT support
+	optdepends = libxext: for AWT support
+	optdepends = libxi: for AWT support
+	optdepends = libxrender: for AWT support
+	optdepends = libxtst: for AWT support
+	provides = java-runtime=25
+	provides = java-runtime-headless=25
+	provides = java-environment=25
+	options = staticlibs
+	options = !debug
+	options = !strip
+	source_x86_64 = https://gds.oracle.com/download/graal/25i4/archive/graalvm-jdk-25i4-25.0.4.1.1_linux-x64_bin.tar.gz
+	sha256sums_x86_64 = 4fcc632cfc68e98f49f9316f8a3588bafe4f5289f120104e2d290a75cf33e28e
+	source_aarch64 = https://gds.oracle.com/download/graal/25i4/archive/graalvm-jdk-25i4-25.0.4.1.1_linux-aarch64_bin.tar.gz
+	sha256sums_aarch64 = 780d5784d3db9bbcff77775c4d026e4a0e21a041ba9dba7c59135949ea5234a4
+
+pkgname = jdk25-graalvm-bin

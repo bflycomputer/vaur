@@ -1,0 +1,19 @@
+pkgbase = crql-anina
+	pkgdesc = Free VST3 and CLAP spectral resonance suppression by CRQL
+	pkgver = 1.1.1
+	pkgrel = 1
+	url = https://crql.works/anina
+	arch = x86_64
+	groups = pro-audio
+	groups = vst3-plugins
+	groups = clap-plugins
+	license = custom:proprietary
+	depends = alsa-lib
+	depends = fontconfig
+	depends = freetype2
+	depends = gcc-libs
+	depends = glibc
+	source = crql-anina-1.1.1.zip::https://api.crql.works/download/anina/linux/1.1.1
+	sha256sums = 9342b7115cc59a05c5a8de64467171f4241e37b5c4abc54502a79d3c96645d67
+
+pkgname = crql-anina

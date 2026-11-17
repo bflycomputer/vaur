@@ -1,0 +1,24 @@
+pkgbase = kf6-servicemenus-imagetools
+	pkgdesc = KDE service menus for image file processing
+	pkgver = 8
+	pkgrel = 1
+	url = https://github.com/marco-mania/kf6-servicemenus-imagetools
+	arch = any
+	license = GPL
+	depends = dolphin
+	depends = kdialog
+	depends = libnotify
+	depends = imagemagick
+	depends = perl-image-exiftool
+	depends = pngquant
+	depends = jpegoptim
+	depends = oxipng
+	optdepends = libjxl
+	conflicts = kde-servicemenus-imagetools
+	conflicts = kf5-servicemenus-imagetools
+	replaces = kde-servicemenus-imagetools
+	replaces = kf5-servicemenus-imagetools
+	source = https://github.com/marco-mania/kf6-servicemenus-imagetools/archive/refs/tags/v8.tar.gz
+	sha256sums = 86ef0385e8fb1b5eaccbe0be3dd327bdf518fac293b3383b20405aca2d653c7a
+
+pkgname = kf6-servicemenus-imagetools

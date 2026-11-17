@@ -1,0 +1,27 @@
+pkgbase = sable-bin
+	pkgdesc = A Matrix client
+	pkgver = 26.11.1
+	pkgrel = 1
+	url = https://git.sable.moe/SableClient/sable-next
+	arch = x86_64
+	license = AGPL-3.0-or-later
+	depends = alsa-lib
+	depends = gtk3
+	depends = nss
+	depends = libnotify
+	depends = libxss
+	depends = libxtst
+	depends = at-spi2-core
+	depends = util-linux-libs
+	depends = xdg-utils
+	depends = hicolor-icon-theme
+	depends = desktop-file-utils
+	provides = sable=26.11.1
+	conflicts = sable
+	options = !strip
+	options = !debug
+	noextract = sable-bin-26.11.1-amd64.deb
+	source_x86_64 = sable-bin-26.11.1-amd64.deb::https://git.sable.moe/SableClient/sable-next/releases/download/v26.11.1/sable-26.11.1-amd64.deb
+	sha256sums_x86_64 = 3637ee5601430f113e29bbf2b353fbda560224d50c4d121a82e06a2441b18c3d
+
+pkgname = sable-bin

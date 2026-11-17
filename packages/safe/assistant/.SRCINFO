@@ -1,0 +1,18 @@
+pkgbase = assistant
+	pkgdesc = Secure remote access to computers over a local network or over the Internet.
+	pkgver = 7.0.0
+	pkgrel = 1
+	url = https://xn--80akicokc0aablc.xn--p1ai/
+	install = assistant.install
+	arch = x86_64
+	license = custom:SAFIB LTD
+	depends = bash
+	depends = desktop-file-utils
+	depends = gtk2
+	depends = hicolor-icon-theme
+	depends = v4l-utils
+	options = !strip
+	source = assistant-7.0.0.deb::https://lk3.xn--80akicokc0aablc.xn--p1ai/WebApi/Platforms/Download/1514
+	md5sums = c89ea1d270e42879b1cf7539be41d5bc
+
+pkgname = assistant

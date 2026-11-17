@@ -1,0 +1,20 @@
+pkgbase = ruffle-bin
+	pkgdesc = A Flash Player emulator written in Rust
+	pkgver = 0.7.1
+	pkgrel = 1
+	url = https://ruffle.rs/
+	arch = x86_64
+	arch = aarch64
+	license = Apache
+	license = MIT
+	depends = zlib
+	depends = libxcb
+	depends = alsa-lib
+	provides = ruffle
+	conflicts = ruffle
+	source_x86_64 = ruffle-0.7.1-linux-x86_64.tgz::https://github.com/ruffle-rs/ruffle/releases/download/v0.7.1/ruffle-0.7.1-linux-x86_64.tar.gz
+	sha256sums_x86_64 = 67950dfdde643f9087ae478eb3637fe52e0deefc79bdb55fe43cd69dab9fdd99
+	source_aarch64 = ruffle-0.7.1-linux-aarch64.tgz::https://github.com/ruffle-rs/ruffle/releases/download/v0.7.1/ruffle-0.7.1-linux-aarch64.tar.gz
+	sha256sums_aarch64 = 36b222a53062709772c8dcd454fdd1dafa67ab743497e38a0a5d2ed8c0a6597f
+
+pkgname = ruffle-bin

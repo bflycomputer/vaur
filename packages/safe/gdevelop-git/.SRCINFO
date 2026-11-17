@@ -1,0 +1,24 @@
+pkgbase = gdevelop-git
+	pkgdesc = A full-featured, open source game engine, allowing to create HTML5 with powerful visual scripting.
+	pkgver = v5.6.273.r11.g04119d2
+	pkgrel = 1
+	url = https://gdevelop.io
+	arch = x86_64
+	arch = armv7l
+	arch = arm64
+	license = MIT
+	makedepends = npm
+	makedepends = git
+	makedepends = clang
+	depends = electron41
+	provides = gdevelop=v5.6.273.r11.g04119d2
+	conflicts = gdevelop-bin
+	conflicts = gdevelop
+	source = gdevelop::git+https://github.com/4ian/GDevelop.git
+	source = emsdk::git+https://github.com/emscripten-core/emsdk.git
+	source = gdevelop.desktop
+	sha256sums = SKIP
+	sha256sums = SKIP
+	sha256sums = 64fb52411e4fbc00237c589424d520d26e42199ed9a7b7e64d9dd375c6904e5c
+
+pkgname = gdevelop-git

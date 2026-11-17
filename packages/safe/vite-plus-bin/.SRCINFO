@@ -1,0 +1,22 @@
+pkgbase = vite-plus-bin
+	pkgdesc = The Unified Toolchain for the Web
+	pkgver = 1.3.0
+	pkgrel = 1
+	url = https://viteplus.dev
+	arch = x86_64
+	license = MIT
+	makedepends = npm
+	depends = glibc
+	depends = libgcc
+	provides = vite-plus=1.3.0
+	conflicts = vite-plus
+	options = !strip
+	options = !debug
+	source = package.json
+	source = package-lock.json
+	source = https://registry.npmjs.org/@voidzero-dev/vite-plus-cli-linux-x64-gnu/-/vite-plus-cli-linux-x64-gnu-1.3.0.tgz
+	sha256sums = baa96b9ea69bfdb902e5ececaadb34e3ec72a2e809ec1fbe22f1dbd3ee84dabb
+	sha256sums = 7b0d1d0ed22e2babbd5e7eb8fbd45dd409a186ed0a99c9a5e1d31f44d7c1c513
+	sha256sums = 79b114bcccf3f7a090fd0cfdfec6f75bc9f12cf5c329aa0f17e74945fc4945bd
+
+pkgname = vite-plus-bin

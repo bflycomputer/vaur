@@ -1,0 +1,47 @@
+pkgbase = zed-preview-bin
+	pkgdesc = A high-performance, multiplayer code editor from the creators of Atom and Tree-sitter
+	pkgver = 1.29.1
+	pkgrel = 1
+	url = https://zed.dev
+	arch = x86_64
+	arch = aarch64
+	license = GPL-3.0-or-later
+	license = AGPL-3.0-or-later
+	license = Apache-2.0
+	depends = alsa-lib
+	depends = libasound.so
+	depends = curl
+	depends = fontconfig
+	depends = glibc
+	depends = libgcc
+	depends = libgcc_s.so
+	depends = libstdc++
+	depends = libstdc++.so
+	depends = libxcb
+	depends = libxkbcommon
+	depends = libxkbcommon-x11
+	depends = nodejs>=18
+	depends = netcat
+	depends = npm
+	depends = openssl
+	depends = sqlite
+	depends = vulkan-driver
+	depends = vulkan-icd-loader
+	depends = vulkan-tools
+	depends = wayland
+	depends = zlib
+	depends = libz.so
+	depends = zstd
+	optdepends = clang: improved C/C++ language support
+	optdepends = eslint: improved Javascript language support
+	optdepends = pyright: improved Python language support
+	optdepends = rust-analyzer: improved Rust language support
+	optdepends = org.freedesktop.secrets: to keep you logged into your Zed account
+	provides = zed=1.29.1
+	conflicts = zed
+	source_x86_64 = zed-preview-bin-1.29.1.tar.gz::https://zed.dev/api/releases/preview/1.29.1/zed-linux-x86_64.tar.gz
+	sha256sums_x86_64 = a806f4069e9e79c682b015e91d97afd4b502c8ff8fc6ed8d1b9df352a2488b35
+	source_aarch64 = zed-preview-bin-1.29.1.tar.gz::https://zed.dev/api/releases/preview/1.29.1/zed-linux-aarch64.tar.gz
+	sha256sums_aarch64 = 2b3d199bb66e2525ba073ff2d579353dbce4f3e4a5f2d6e91eb83b30743b91ef
+
+pkgname = zed-preview-bin

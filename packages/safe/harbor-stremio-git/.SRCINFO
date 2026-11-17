@@ -1,0 +1,33 @@
+pkgbase = harbor-stremio-git
+	pkgdesc = A Stremio client built for adventure
+	pkgver = 0.9.117.r770.g9cdf1d5c
+	pkgrel = 1
+	url = https://github.com/harborstremio/harbor
+	arch = x86_64
+	license = MIT
+	makedepends = cargo
+	makedepends = git
+	makedepends = libarchive
+	makedepends = nodejs
+	makedepends = pnpm
+	makedepends = pkgconf
+	makedepends = rust
+	depends = ffmpeg
+	depends = gst-libav
+	depends = gst-plugins-bad
+	depends = gst-plugins-good
+	depends = gtk3
+	depends = libayatana-appindicator
+	depends = mpv
+	depends = webkit2gtk-4.1
+	depends = yt-dlp
+	provides = harbor-stremio
+	provides = harbor
+	conflicts = harbor-stremio
+	conflicts = harbor
+	conflicts = harbor-stremio-bin
+	options = !lto
+	source = harbor::git+https://github.com/harborstremio/harbor.git#branch=beta-branch
+	sha256sums = SKIP
+
+pkgname = harbor-stremio-git

@@ -1,0 +1,16 @@
+pkgbase = cwtch
+	pkgdesc = UI for Privacy Preserving Infrastructure for Asynchronous, Decentralized and Metadata Resistant Applications
+	pkgver = 1.16.3
+	pkgrel = 1
+	url = https://cwtch.im/
+	arch = x86_64
+	license = MIT
+	makedepends = flutter
+	makedepends = ninja
+	depends = cwtch-autobindings
+	conflicts = cwtch-bin
+	conflicts = cwtch-git
+	source = cwtch-ui-v1.16.3.tar.gz::https://git.openprivacy.ca/api/v1/repos/cwtch.im/cwtch-ui/archive/v1.16.3.tar.gz
+	sha512sums = 447fd26cf5a7f51d6cae94cdde1627a5193639d16761cf2c864af8318333105a35deb8ec08ae078f5d1532567dfa2bec05c55d2d1e8b64ce4c722ef268da36c3
+
+pkgname = cwtch

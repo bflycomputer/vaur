@@ -1,0 +1,15 @@
+pkgbase = go-sqlcmd
+	pkgdesc = CLI for SQL Server and Azure SQL
+	pkgver = 1.10.0
+	pkgrel = 1
+	url = https://github.com/microsoft/go-sqlcmd
+	arch = x86_64
+	license = MIT
+	makedepends = go
+	depends = glibc
+	replaces = golang-sqlcmd
+	options = !lto
+	source = go-sqlcmd-1.10.0.tar.gz::https://github.com/microsoft/go-sqlcmd/archive/refs/tags/v1.10.0.tar.gz
+	b2sums = ea6b3c93776122cc8eb391e2bbe67a31aaa869b09ac008f63d9516883963e34a630fc592f90260193c76df354f532a7f95eb60cee34f428c50a43aaea6c67a0e
+
+pkgname = go-sqlcmd

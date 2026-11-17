@@ -1,0 +1,13 @@
+pkgbase = krandom
+	pkgdesc = Keccak-based userspace pseudorandom number generator
+	pkgver = 2.0.3
+	pkgrel = 1
+	url = https://codeberg.org/maandree/krandom
+	arch = i686
+	arch = x86_64
+	license = custom:ISC
+	makedepends = libkeccak
+	source = krandom-2.0.3.tar.gz::https://codeberg.org/maandree/krandom/archive/2.0.3.tar.gz
+	sha256sums = 39e8d1501240f1dd7acb89cc5de7dc6250aa9e3374cb9e917694a4a9d33f4e71
+
+pkgname = krandom

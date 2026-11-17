@@ -1,0 +1,21 @@
+pkgbase = tod-bin
+	pkgdesc = A tiny unofficial Todoist client
+	pkgver = 0.19.0
+	pkgrel = 1
+	url = https://github.com/alanvardy/tod
+	arch = x86_64
+	arch = aarch64
+	license = MIT
+	depends = glibc
+	provides = tod
+	conflicts = tod
+	source = LICENSE-0.19.0::https://raw.githubusercontent.com/alanvardy/tod/v0.19.0/LICENSE
+	source = README-0.19.0.md::https://raw.githubusercontent.com/alanvardy/tod/v0.19.0/README.md
+	sha256sums = 997fcdc2b5ac6d4724a6d083b93cfe868db504521af5f93d61350cce8e3a5d12
+	sha256sums = 8ad05545bc6baa0c1f6fbc056b39b527c9e63ce2479af82398a9b7d8dfd1cc46
+	source_x86_64 = tod-x86_64-0.19.0.tar.gz::https://github.com/alanvardy/tod/releases/download/v0.19.0/tod-0.19.0-linux-amd64.tar.gz
+	sha256sums_x86_64 = 0fcfeee1cc0efb97c50ee812e06c7d432b65d8b00f5b00e3457f790e4e63446d
+	source_aarch64 = tod-aarch64-0.19.0.tar.gz::https://github.com/alanvardy/tod/releases/download/v0.19.0/tod-0.19.0-linux-arm64.tar.gz
+	sha256sums_aarch64 = 5822e1d7428896e5172b604bada68522153a864ea99d5ab961ad6d16f399e7bd
+
+pkgname = tod-bin

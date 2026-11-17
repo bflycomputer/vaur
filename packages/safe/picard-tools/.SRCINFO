@@ -1,0 +1,15 @@
+pkgbase = picard-tools
+	pkgdesc = set of tools for working with next generation sequencing data in the BAM format
+	pkgver = 3.5.0
+	pkgrel = 1
+	url = https://github.com/broadinstitute/picard
+	arch = any
+	license = MIT
+	makedepends = ant
+	makedepends = git
+	makedepends = java-environment=17
+	depends = java-runtime=17
+	source = git+https://github.com/broadinstitute/picard.git#tag=3.5.0
+	sha256sums = 0babd6f1ba3adb1b9c0526c18257a0a281da443c29be92a3cc11789d015c9f36
+
+pkgname = picard-tools

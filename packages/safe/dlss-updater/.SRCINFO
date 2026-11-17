@@ -1,0 +1,37 @@
+pkgbase = dlss-updater
+	pkgdesc = DLSS, XeSS, DirectStorage, FSR, and Streamline DLL updater for games
+	pkgver = 5.2.0
+	pkgrel = 2
+	url = https://github.com/Recol/DLSS-Updater
+	arch = any
+	license = AGPL-3.0-only
+	checkdepends = appstream
+	checkdepends = desktop-file-utils
+	makedepends = git
+	makedepends = python-build
+	makedepends = python-hatchling
+	makedepends = python-installer
+	makedepends = python-wheel
+	depends = python-aiofiles
+	depends = python-aiohttp
+	depends = python-aiosqlite
+	depends = python-anyio
+	depends = python-flet
+	depends = python-msgpack
+	depends = python-msgspec
+	depends = python-niquests
+	depends = python-packaging
+	depends = python-pefile
+	depends = python-pillow
+	depends = python-platformdirs
+	depends = python-psutil
+	depends = python-rapidfuzz
+	depends = python-tomli-w
+	depends = python-uvloop
+	optdepends = python-nvidia-ml-py: NVML GPU detection
+	source = git+https://github.com/Recol/DLSS-Updater.git#commit=73cf72210cc6c98dd373264999ebd426f60dfeac
+	source = dlss-updater.sh
+	sha256sums = 43b782cc06be298f1456043fb6e49ef57ec43fc6826ceb88eb9ccb3871b6da83
+	sha256sums = aa0987dad55ebd75d146dac0790e5028a3fb2ba2b065eebbe13ca07cad00c49a
+
+pkgname = dlss-updater

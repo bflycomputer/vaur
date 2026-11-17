@@ -1,0 +1,46 @@
+pkgname='linuxtoys-bin'
+pkgver='7.10.4'
+pkgrel=1
+arch=('x86_64')
+depends=(bash git jq curl wget zenity appstream archlinux-appstream-data python python-gobject python-requests gtk3 vte3 sudo util-linux adwaita-icon-theme xapp-symbolic-icons webp-pixbuf-loader shared-mime-info)
+makedepends=(rust cargo maturin python pkgconf patchelf gtk3)
+conflicts=(linuxtoys)
+provides=("linuxtoys=$pkgver")
+source=("https://github.com/psygreg/linuxtoys/releases/download/${pkgver}/linuxtoys-${pkgver}.tar.xz")
+sha256sums=('93dd41395f8e09c6efab6dfb09ec9ad2912a9d4e894994b0aedd730c2751a605')
+options=(!lto)
+
+build() {
+    cd "${srcdir}/linuxtoys-${pkgver}"
+    mkdir -p target/wheels/catalog
+    (cd src/catalog-rs && maturin build --release --locked --out ../../target/wheels/catalog)
+    cargo build --release --locked --manifest-path src/gui-rs/Cargo.toml
+    rm -rf wheel-unpack-catalog
+    python -m zipfile -e "$(find target/wheels/catalog -maxdepth 1 -type f -name '*.whl' -print -quit)" wheel-unpack-catalog
+    test -n "$(find wheel-unpack-catalog -type f -name '_catalog_rs*.so' -print -quit)"
+    test -f target/release/liblinuxtoys_gui.so
+}
+
+package() {
+    mkdir -p ${pkgdir}/usr
+    cp -rf ${srcdir}/linuxtoys-${pkgver}/usr/* ${pkgdir}/usr/
+    catalog_extension="$(find "${srcdir}/linuxtoys-${pkgver}/wheel-unpack-catalog" -type f -name '_catalog_rs*.so' -print -quit)"
+    gui_library="${srcdir}/linuxtoys-${pkgver}/target/release/liblinuxtoys_gui.so"
+    test -n "$catalog_extension"
+    test -f "$gui_library"
+    install -Dm755 "$catalog_extension" "${pkgdir}/usr/share/linuxtoys/app/$(basename "$catalog_extension")"
+    install -Dm755 "$gui_library" "${pkgdir}/usr/share/linuxtoys/app/liblinuxtoys_gui.so"
+    test -f "${pkgdir}/usr/share/linuxtoys/app/_catalog_rs.abi3.so"
+    test -f "${pkgdir}/usr/share/linuxtoys/app/liblinuxtoys_gui.so"
+    find "${pkgdir}/usr/share/linuxtoys" -type d -name '__pycache__' -prune -exec rm -rf {} +
+    find "${pkgdir}/usr/share/linuxtoys" -type f \( -name '*.pyc' -o -name '*.pyo' \) -delete
+    
+    # Ensure Python modules and assets are readable by ordinary users.
+    find "${pkgdir}/usr/share/linuxtoys" -type d -exec chmod 755 {} +
+    find "${pkgdir}/usr/share/linuxtoys" -type f -exec chmod a+r {} +
+
+    # Set proper permissions for executable files
+    chmod +x "${pkgdir}/usr/bin/linuxtoys"
+    chmod +x "${pkgdir}/usr/share/linuxtoys/linuxtoys.py"
+    find "${pkgdir}/usr/share/linuxtoys/scripts/" -name "*.sh" -exec chmod +x {} \;
+}

@@ -1,0 +1,19 @@
+pkgbase = onionscan-bin
+	pkgdesc = Tool to scan onion services
+	pkgver = 0.2.6
+	pkgrel = 1
+	url = https://github.com/nao1215/onionscan
+	arch = x86_64
+	arch = aarch64
+	license = MIT
+	provides = onionscan
+	conflicts = onionscan
+	options = !strip
+	source = onionscan-0.2.6-checksums.txt::https://github.com/nao1215/onionscan/releases/download/v0.2.6/checksums.txt
+	sha256sums = b39d3620819032124d89a81a038586019634ef8d53b3cd416681f9e5f2758c3e
+	source_x86_64 = onionscan-0.2.6-x86_64.tgz::https://github.com/nao1215/onionscan/releases/download/v0.2.6/onionscan_0.2.6_linux_amd64.tar.gz
+	sha256sums_x86_64 = 53520abdfa1c1e220625d005c9dfcfd7aafdb6657bb2c1ee95cd516221eb4088
+	source_aarch64 = onionscan-0.2.6-aarch64.tgz::https://github.com/nao1215/onionscan/releases/download/v0.2.6/onionscan_0.2.6_linux_arm64.tar.gz
+	sha256sums_aarch64 = dd76f564ecfd7d0e8659b2528daa982e156caf9c2d73520880cfa7dcca1ce21e
+
+pkgname = onionscan-bin

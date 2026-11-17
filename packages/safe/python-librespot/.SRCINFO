@@ -1,0 +1,23 @@
+pkgbase = python-librespot
+	pkgdesc = Open Source Spotify Client
+	pkgver = 0.0.10
+	pkgrel = 1
+	url = https://github.com/kokarare1212/librespot-python
+	arch = any
+	license = Apache-2.0
+	makedepends = python-build
+	makedepends = python-installer
+	makedepends = python-wheel
+	makedepends = python-setuptools
+	depends = python
+	depends = python-defusedxml
+	depends = python-protobuf
+	depends = python-pycryptodomex
+	depends = python-pyogg
+	depends = python-requests
+	depends = python-websocket-client
+	depends = python-zeroconf
+	source = python-librespot-0.0.10.tar.gz::https://github.com/kokarare1212/librespot-python/archive/v0.0.10.tar.gz
+	sha256sums = 781f9d4d9b01e27d59a0794061a6f82cb34f0ec14b1225a8010b471ebdc9709f
+
+pkgname = python-librespot

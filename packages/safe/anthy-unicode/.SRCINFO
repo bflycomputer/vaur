@@ -1,0 +1,15 @@
+pkgbase = anthy-unicode
+	pkgdesc = Hiragana text to Kana Kanji mixed text Japanese input method
+	pkgver = 1.0.0.20260213
+	pkgrel = 2
+	url = https://github.com/fujiwarat/anthy-unicode
+	arch = x86_64
+	license = LGPL-2.1-or-later
+	license = GPL-2.0-only
+	makedepends = emacs
+	provides = anthy
+	conflicts = anthy
+	source = https://github.com/fujiwarat/anthy-unicode/releases/download/1.0.0.20260213/anthy-unicode-1.0.0.20260213.tar.gz
+	sha512sums = fcb7651c3d1cfa389fc1d25606c088528154e659668af92908c202b5cf936f81fc28b616f3bc764be4835a8016c347c1a7e0a14691bd1a7697bac3df842d694e
+
+pkgname = anthy-unicode

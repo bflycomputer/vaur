@@ -1,0 +1,30 @@
+pkgbase = tsm-app
+	pkgdesc = TradeSkillMaster Desktop App for Linux - auction data downloader for WoW under Wine/Lutris/Steam
+	pkgver = 2.0.2
+	pkgrel = 1
+	url = https://github.com/exceptionptr/tsm-app-linux
+	arch = x86_64
+	license = MIT
+	makedepends = python-build
+	makedepends = python-installer
+	makedepends = python-hatchling
+	makedepends = python-hatch-vcs
+	makedepends = python-pip
+	makedepends = git
+	depends = python>=3.11
+	depends = pyside6
+	depends = python-aiohttp
+	depends = python-pydantic
+	depends = python-aiosqlite
+	depends = python-keyring
+	depends = python-structlog
+	depends = python-tomli-w
+	depends = python-yaml
+	depends = python-anyio
+	depends = python-attrs
+	depends = python-tenacity
+	depends = python-tzlocal
+	source = tsm-app-2.0.2.tar.gz::https://github.com/exceptionptr/tsm-app-linux/archive/refs/tags/v2.0.2.tar.gz
+	sha256sums = c34602ce401899b043c01f1b4f477a44086ed8c1de186144dd34aecf774e68a8
+
+pkgname = tsm-app

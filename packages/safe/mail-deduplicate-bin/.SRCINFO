@@ -1,0 +1,24 @@
+pkgbase = mail-deduplicate-bin
+	pkgdesc = CLI to deduplicate mails from mail boxes
+	pkgver = 9.6.0
+	pkgrel = 1
+	url = https://github.com/kdeldycke/mail-deduplicate
+	arch = x86_64
+	arch = aarch64
+	license = GPL-2.0-or-later
+	depends = glibc
+	provides = mdedup
+	conflicts = mail-deduplicate
+	options = !strip
+	source = LICENSE-9.6.0::https://raw.githubusercontent.com/kdeldycke/mail-deduplicate/v9.6.0/license
+	source = README-9.6.0.md::https://raw.githubusercontent.com/kdeldycke/mail-deduplicate/v9.6.0/readme.md
+	source = CHANGELOG-9.6.0.md::https://raw.githubusercontent.com/kdeldycke/mail-deduplicate/v9.6.0/changelog.md
+	sha256sums = 8177f97513213526df2cf6184d8ff986c675afb514d4e68a404010521b880643
+	sha256sums = c25019e1a51096a8dff4eb096f1d78d1edd750e053b870d9fd3b71b46b06b6d2
+	sha256sums = d5c495fb97b9fc02f59a0c75f6f513cfb3e86220435f80174652929fa7140939
+	source_x86_64 = mdedup-9.6.0::https://github.com/kdeldycke/mail-deduplicate/releases/download/v9.6.0/mdedup-linux-x64.bin
+	sha256sums_x86_64 = 8964564c8246fb3721f9356ddd28da01169f6179db1726c7e50e55b921527440
+	source_aarch64 = mdedup-9.6.0::https://github.com/kdeldycke/mail-deduplicate/releases/download/v9.6.0/mdedup-linux-arm64.bin
+	sha256sums_aarch64 = 8964564c8246fb3721f9356ddd28da01169f6179db1726c7e50e55b921527440
+
+pkgname = mail-deduplicate-bin

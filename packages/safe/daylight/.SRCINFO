@@ -1,0 +1,15 @@
+pkgbase = daylight
+	pkgdesc = a command-line program for tracking sunrise and sunset times
+	pkgver = 1.3.0
+	pkgrel = 1
+	url = https://github.com/jbreckmckye/daylight
+	arch = i686
+	arch = x86_64
+	arch = aarch64
+	license = GPL-3.0-only
+	makedepends = go
+	depends = glibc
+	source = daylight-1.3.0.tar.gz::https://github.com/jbreckmckye/daylight/archive/refs/tags/v1.3.0.tar.gz
+	b2sums = fd06fd95f036ae2c986f41149b1f5a2d21935a9f64680460b33daee08b1ef781a8ff6c60afacc73be2c629c221075842bfa4d1335293fccb93ba3b3c3253a427
+
+pkgname = daylight

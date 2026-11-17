@@ -1,0 +1,20 @@
+pkgbase = opencpn-plugin-climatology
+	pkgdesc = Climatology plugin for OpenCPN
+	pkgver = 1.6.35.0
+	pkgrel = 1
+	url = https://opencpn.org/OpenCPN/plugins/climatology.html
+	arch = x86_64
+	arch = aarch64
+	license = GPL3
+	makedepends = cmake
+	depends = opencpn
+	source = opencpn-plugin-climatology-1.6.35.0.tar.gz::https://github.com/rgleason/climatology_pi/archive/refs/tags/v1.6.35.0.tar.gz
+	source = opencpn-plugin-climatology-1.6.35.0-opencpnlibs.tar.gz::https://github.com/OpenCPN/opencpn-libs/archive/6a5616930143528470442e376349ccc2be7800b4.tar.gz
+	source = opencpn-plugin-climatology-1.6.35.0-data.tar.gz::https://github.com/seandepagnier/climatology_pi_data/archive/006120320bde2c1ad8da10a911cdf2b0f3bffe0d.tar.gz
+	source = stdint.patch
+	b2sums = 52c131cb48071146684fbc3067cc75e180c3a2ad747cfc97986ff5cbee41c9afaf9cb463e8b9298d7801617f659f55c6375dd09a9a42f0c247131686a0518358
+	b2sums = ef0c05e6a55dda4fdec5020a4868aa55442d55748de211127473753ea4f72920fc52dbbfcb1a99b571a0321cc86f2ce7d1168b5e1d0a54470aaa3690d648d788
+	b2sums = 48672347a2b384f9b68ce6b7397702bc050244408a843fbd7b9478c67105133034608d96ce502f65b5a52492c5359ca9f518718de8f7fd4f0d893f9344caa0ae
+	b2sums = 5e2554dc67a86bb530b5987ec4b311a2b561a035c6920d4db8e4036d0b99234553871e9a2dde194ce0274296fecb1d0738465f3419f73b887674a232c7ee2932
+
+pkgname = opencpn-plugin-climatology

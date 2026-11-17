@@ -1,0 +1,17 @@
+pkgbase = motrix-bin
+	pkgdesc = A full-featured download manager (binary version)
+	pkgver = 2.4.1
+	pkgrel = 1
+	url = https://github.com/agalwood/Motrix
+	changelog = changelog.md
+	arch = x86_64
+	license = MIT
+	depends = gtk3
+	depends = libxcb
+	depends = nss
+	conflicts = motrix
+	conflicts = motrix-git
+	source = https://github.com/agalwood/Motrix/releases/download/v2.4.1/Motrix_2.4.1_amd64.deb
+	sha512sums = 16d3527e3a132250b25b057c513d56958b50edbb633be9b798b3fa674f08b42c93639bbbe1437321ec4e9ba53e23fc49812235feeb95a711a832c280c7113d5f
+
+pkgname = motrix-bin

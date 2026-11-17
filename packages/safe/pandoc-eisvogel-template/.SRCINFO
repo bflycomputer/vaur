@@ -1,0 +1,16 @@
+pkgbase = pandoc-eisvogel-template
+	pkgdesc = A clean pandoc LaTeX template to convert your markdown files to PDF or LaTeX.
+	pkgver = 3.4.0
+	pkgrel = 1
+	url = https://github.com/Wandmalfarbe/pandoc-latex-template
+	arch = any
+	license = BSD-3-Clause
+	makedepends = bash
+	makedepends = git
+	makedepends = tar
+	makedepends = zip
+	depends = pandoc
+	source = git+https://github.com/Wandmalfarbe/pandoc-latex-template#tag=v3.4.0
+	sha512sums = 707045d3f54eaabf0ae2edad7efaf5c0cc85a22906c8519fc3b80bb5c025a8dee81abf30e2a10fe29f2b4ca88b0186742a51558b1642b7b6ca0dee7b93204ea1
+
+pkgname = pandoc-eisvogel-template

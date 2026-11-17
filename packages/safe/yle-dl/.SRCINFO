@@ -1,0 +1,19 @@
+pkgbase = yle-dl
+	pkgdesc = Download video and audio from YLE Areena.
+	pkgver = 20260520
+	pkgrel = 1
+	url = http://aajanki.github.io/yle-dl/
+	arch = any
+	license = GPL3
+	makedepends = python-setuptools
+	depends = ffmpeg
+	depends = python-configargparse>=0.13.0
+	depends = python-lxml
+	depends = python-requests
+	optdepends = wget: for some rare streams
+	optdepends = python-xattr
+	optdepends = python-psutil
+	source = yle-dl-20260520.tar.gz::https://github.com/aajanki/yle-dl/archive/refs/tags/releases/20260520.tar.gz
+	sha256sums = 75facbf1092a0d1f6504be1c2f4441c9708548f78601aeb0c8df4bed1020c003
+
+pkgname = yle-dl

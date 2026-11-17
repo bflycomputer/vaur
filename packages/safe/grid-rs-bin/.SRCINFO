@@ -1,0 +1,21 @@
+pkgbase = grid-rs-bin
+	pkgdesc = AI-native TUI spreadsheet written in Rust
+	pkgver = 0.2.0
+	pkgrel = 1
+	url = https://github.com/isene/grid
+	arch = x86_64
+	arch = aarch64
+	license = Unlicense
+	depends = glibc
+	depends = libgcc
+	provides = grid
+	conflicts = grid-rs
+	options = !strip
+	source = README-0.2.0.md::https://raw.githubusercontent.com/isene/grid/v0.2.0/README.md
+	sha256sums = a4393bfe113ed39edc4be572362bd2b01673f88ced4874918a41de0b79496c93
+	source_x86_64 = grid-x86_64-0.2.0::https://github.com/isene/grid/releases/download/v0.2.0/grid-linux-x86_64
+	sha256sums_x86_64 = ca79efda370278a3dd7e5085d3501bd5a6f861b27a9a4d70c5f13a98b819b82e
+	source_aarch64 = grid-aarch64-0.2.0::https://github.com/isene/grid/releases/download/v0.2.0/grid-linux-aarch64
+	sha256sums_aarch64 = 012ace42734aa9e6a2f5b5ea19881ec793d59d461868767ce7154c3ff8ae9583
+
+pkgname = grid-rs-bin

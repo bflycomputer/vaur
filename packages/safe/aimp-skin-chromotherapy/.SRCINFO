@@ -1,0 +1,17 @@
+pkgbase = aimp-skin-chromotherapy
+	pkgdesc = AIMP skin: Chromotherapy 2014-12-11 (by Henrique Oliveira)
+	pkgver = 20261014
+	pkgrel = 1
+	url = https://github.com/badcast/aimpskins
+	arch = any
+	license = custom
+	groups = AIMP_Skins
+	makedepends = libarchive
+	depends = aimp
+	noextract = aimp-skin-chromotherapy-626.archive
+	options = !strip
+	options = !debug
+	source = aimp-skin-chromotherapy-626.archive::https://aimp.ru/?do=catalog.download&id=626
+	sha256sums = SKIP
+
+pkgname = aimp-skin-chromotherapy

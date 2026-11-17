@@ -1,0 +1,27 @@
+pkgbase = ferdium-electron
+	pkgdesc = A messaging browser that allows you to combine your favorite messaging services into one application (git build from latest release) - System-wide Electron edition
+	pkgver = 7.2.3
+	pkgrel = 1
+	url = https://ferdium.org/
+	arch = x86_64
+	arch = i686
+	arch = armv7h
+	arch = aarch64
+	license = Apache-2.0
+	makedepends = git
+	makedepends = python
+	makedepends = jq
+	makedepends = asar
+	makedepends = nodejs
+	makedepends = corepack
+	depends = electron43
+	provides = ferdium
+	conflicts = ferdium
+	source = ferdium-electron-7.2.3.tar.gz::https://github.com/ferdium/ferdium-app/archive/v7.2.3.tar.gz
+	source = ferdium-recipes-7.2.3.tar.gz::https://github.com/ferdium/ferdium-recipes/archive/bc708f6aad02fc43168e976d1d65678eaf96f21b.tar.gz
+	source = ferdium.desktop
+	sha256sums = ba266a71335c5e5a29d4a06990b1f8a279238a68fc2d077bb32d5e7ea790b3d5
+	sha256sums = 8d2ddde9a1dda7a4656f5eb2c3deb9a4f536b7893c20521e0b47cf9080358b18
+	sha256sums = d6e129220ed947cb5fa205211dabc6311a3d9c92434b6bc8deb2fae802c0b0d0
+
+pkgname = ferdium-electron

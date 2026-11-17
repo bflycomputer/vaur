@@ -1,0 +1,17 @@
+pkgbase = minisign-git
+	pkgdesc = A dead simple tool to sign files and verify signatures.
+	pkgver = 0.12.r55.g41006b4
+	pkgrel = 1
+	epoch = 1
+	url = https://jedisct1.github.io/minisign/
+	arch = x86_64
+	license = ISC
+	makedepends = git
+	makedepends = zig
+	depends = glibc
+	provides = minisign
+	conflicts = minisign
+	source = git+https://github.com/jedisct1/minisign
+	sha256sums = SKIP
+
+pkgname = minisign-git

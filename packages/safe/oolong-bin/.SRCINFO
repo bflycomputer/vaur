@@ -1,0 +1,17 @@
+pkgbase = oolong-bin
+	pkgdesc = 🍵 Simple ephemeral chat in your terminal
+	pkgver = 1.2.1
+	pkgrel = 1
+	url = https://github.com/dicedatalore/oolong
+	arch = x86_64
+	arch = aarch64
+	license = MIT
+	provides = oolong
+	conflicts = oolong
+	options = !strip
+	source_x86_64 = oolong-x86_64-1.2.1.tgz::https://github.com/dicedatalore/oolong/releases/download/v1.2.1/oolong_1.2.1_linux_amd64.tar.gz
+	sha256sums_x86_64 = d27fa20ca888789daf8ff178eea7f1ac8817a03c31bf085686786bd7bfc777dd
+	source_aarch64 = oolong-aarch64-1.2.1.tgz::https://github.com/dicedatalore/oolong/releases/download/v1.2.1/oolong_1.2.1_linux_arm64.tar.gz
+	sha256sums_aarch64 = c72479e9cb1900221401752678e0347254dac62be9afa77260690655855948f0
+
+pkgname = oolong-bin

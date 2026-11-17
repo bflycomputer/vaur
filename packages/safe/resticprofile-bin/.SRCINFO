@@ -1,0 +1,23 @@
+pkgbase = resticprofile-bin
+	pkgdesc = Configuration profiles for restic backup. Pre-compiled
+	pkgver = 0.34.0
+	pkgrel = 1
+	url = https://github.com/creativeprojects/resticprofile
+	arch = x86_64
+	arch = aarch64
+	arch = armv6h
+	arch = armv7h
+	license = GPL3
+	depends = restic
+	provides = resticprofile
+	conflicts = resticprofile
+	source_x86_64 = https://github.com/creativeprojects/resticprofile/releases/download/v0.34.0/resticprofile_0.34.0_linux_amd64.tar.gz
+	sha256sums_x86_64 = 98466d26d2a602b45105ab21dd7fffdfadb14e27a053a603649d8a7cf754d6d2
+	source_aarch64 = https://github.com/creativeprojects/resticprofile/releases/download/v0.34.0/resticprofile_0.34.0_linux_arm64.tar.gz
+	sha256sums_aarch64 = 49942c1d5e46e87d6f96aa671a175663443c7d5c9d19ecdad6429171971f6f99
+	source_armv6h = https://github.com/creativeprojects/resticprofile/releases/download/v0.34.0/resticprofile_0.34.0_linux_armv6.tar.gz
+	sha256sums_armv6h = 2cdd752702304ad1dc4df59aa54f3047ef387e11417d58372f4ccb28fb5ac82d
+	source_armv7h = https://github.com/creativeprojects/resticprofile/releases/download/v0.34.0/resticprofile_0.34.0_linux_armv7.tar.gz
+	sha256sums_armv7h = ac4529874dc10cd8c977e593942ec88fdc6c1ac584aa232dfa6d5b2deddeb501
+
+pkgname = resticprofile-bin

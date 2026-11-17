@@ -1,0 +1,19 @@
+pkgbase = repos-bin
+	pkgdesc = Interactive CLI tool for managing multiple git repositories
+	pkgver = 1.1.1
+	pkgrel = 1
+	url = https://github.com/epilande/repos
+	arch = x86_64
+	license = MIT
+	depends = glibc
+	provides = repos
+	conflicts = repos
+	options = !strip
+	source = LICENSE-1.1.1::https://raw.githubusercontent.com/epilande/repos/v1.1.1/LICENSE
+	source = README-1.1.1.md::https://raw.githubusercontent.com/epilande/repos/v1.1.1/README.md
+	sha256sums = 4968aae2669870a43427f40882b344a5d7ce9f7a5f44e4bc5b64d8c45e97d0a8
+	sha256sums = b49b27fe1279ba636800a13470cbc189d96a3def7bf5273414bee36a1bd36483
+	source_x86_64 = repos-x86_64-1.1.1::https://github.com/epilande/repos/releases/download/v1.1.1/repos-linux-x64
+	sha256sums_x86_64 = 85628f24fc6120bb1895d09131dd3a43fcb55ae9d73cdb869bd8b8d20cd1b96c
+
+pkgname = repos-bin

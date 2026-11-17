@@ -1,0 +1,16 @@
+pkgbase = spin2cpp
+	pkgdesc = Tool to convert Parallax Propeller Spin code to PASM, C++ or C
+	pkgver = 7.7.3
+	pkgrel = 1
+	url = https://github.com/totalspectrum/spin2cpp
+	arch = x86_64
+	arch = i686
+	license = MIT
+	optdepends = tcl
+	optdepends = tk
+	provides = spin2cpp
+	conflicts = spin2cpp-git
+	source = https://github.com/totalspectrum/spin2cpp/archive/v7.7.3.tar.gz
+	sha256sums = 1828bf0b17e43e4e5845ea0b1c999e9bcf3a1c426fee0bc8c5fe209d26d25e0c
+
+pkgname = spin2cpp

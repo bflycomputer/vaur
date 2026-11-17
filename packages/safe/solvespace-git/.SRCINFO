@@ -1,0 +1,18 @@
+pkgbase = solvespace-git
+	pkgdesc = Parametric 2D/3D CAD
+	pkgver = r2194.3e5873e6
+	pkgrel = 1
+	url = https://solvespace.com
+	arch = x86_64
+	license = GPL3
+	makedepends = cmake
+	makedepends = git
+	makedepends = openmp
+	depends = gtkmm3
+	depends = libspnav
+	provides = solvespace
+	conflicts = solvespace
+	source = git+https://github.com/solvespace/solvespace.git
+	sha256sums = SKIP
+
+pkgname = solvespace-git

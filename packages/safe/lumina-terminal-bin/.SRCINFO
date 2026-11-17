@@ -1,0 +1,22 @@
+pkgbase = lumina-terminal-bin
+	pkgdesc = A modern, cross-platform terminal emulator built with Tauri, React, and Xterm.js
+	pkgver = 0.4.2
+	pkgrel = 1
+	url = https://github.com/iewnfod/lumina-terminal
+	arch = x86_64
+	arch = aarch64
+	license = MPL-2.0
+	depends = webkit2gtk-4.1
+	depends = gtk3
+	depends = libayatana-appindicator
+	depends = hicolor-icon-theme
+	optdepends = xdg-utils: open files/URLs from the terminal
+	provides = lumina-terminal=0.4.2
+	conflicts = lumina-terminal
+	noextract = lumina-terminal-bin-0.4.2-*.deb
+	source_x86_64 = lumina-terminal-bin-0.4.2-amd64.deb::https://github.com/iewnfod/lumina-terminal/releases/download/v0.4.2/Lumina.Terminal_0.4.2_amd64.deb
+	sha256sums_x86_64 = e96bdacd65cdd50f49d7177ec198379057ccd3f747aaf19b1714093d2bde4430
+	source_aarch64 = lumina-terminal-bin-0.4.2-arm64.deb::https://github.com/iewnfod/lumina-terminal/releases/download/v0.4.2/Lumina.Terminal_0.4.2_arm64.deb
+	sha256sums_aarch64 = 057f997ccafafea6ec7c07926c145651bc95edf801c9cdd8e0a8f43855dcefa3
+
+pkgname = lumina-terminal-bin

@@ -1,0 +1,25 @@
+pkgbase = pdf-metadata-editor-bin
+	pkgdesc = A simple, cross-platform desktop application for viewing and editing PDF metadata
+	pkgver = 4.4.2
+	pkgrel = 1
+	url = https://github.com/zaro/pdf-metadata-editor
+	arch = x86_64
+	arch = aarch64
+	license = MIT
+	depends = alsa-lib
+	depends = gtk3
+	depends = libx11
+	depends = libxext
+	depends = libxi
+	depends = libxrender
+	depends = libxtst
+	depends = xdg-utils
+	depends = hicolor-icon-theme
+	provides = pdf-metadata-editor
+	conflicts = pdf-metadata-editor
+	source_x86_64 = https://github.com/zaro/pdf-metadata-editor/releases/download/v4.4.2/pdf-metadata-editor_4.4.2-1_amd64.deb
+	sha512sums_x86_64 = 72fbd7a04d3946060b21b27570b133ff2cb215cbb8ce421ebfbc572fa74eb2c81bfee44f0a7271d4850fda9a39ded17261c0c8cd2ad69dc23ccfec9625f3c249
+	source_aarch64 = https://github.com/zaro/pdf-metadata-editor/releases/download/v4.4.2/pdf-metadata-editor_4.4.2-1_arm64.deb
+	sha512sums_aarch64 = bd004c109aad821d7068fe8fbd84cc8bdb626567feea6dae6a0e3048a050ad26ece1b8a6c44b9598fd0baa8e4c2197246e587cf1f0e9b3d9448a2f0fb531eaf1
+
+pkgname = pdf-metadata-editor-bin

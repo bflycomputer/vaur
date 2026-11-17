@@ -1,0 +1,21 @@
+pkgbase = tributary-bin
+	pkgdesc = A high-performance, Rhythmbox-style media manager (Pre-compiled Binary)
+	pkgver = 0.7.2
+	pkgrel = 1
+	url = https://github.com/jm2/tributary
+	arch = x86_64
+	license = GPL-3.0-or-later
+	depends = gtk4
+	depends = libadwaita
+	depends = gstreamer
+	depends = gst-plugins-good
+	depends = gst-plugins-bad
+	depends = gst-plugins-ugly
+	depends = gst-libav
+	depends = dbus
+	provides = tributary
+	conflicts = tributary
+	source = tributary-bin-0.7.2.pkg.tar.zst::https://github.com/jm2/tributary/releases/download/v0.7.2/tributary-x86_64.pkg.tar.zst
+	sha256sums = 4ec5d3a61415967522d83795295d2d2675d389c8b765abbdbb979b2b88d738c0
+
+pkgname = tributary-bin

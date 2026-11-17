@@ -1,0 +1,20 @@
+pkgbase = stacer
+	pkgdesc = Linux System Optimizer and Monitoring
+	pkgver = 1.8.0
+	pkgrel = 1
+	url = https://stacer.quentium.fr/
+	arch = i686
+	arch = x86_64
+	arch = aarch64
+	arch = riscv64
+	license = GPL-3.0-or-later
+	makedepends = cmake
+	makedepends = qt6-tools
+	depends = qt6-base
+	depends = qt6-charts
+	depends = qt6-svg
+	depends = hicolor-icon-theme
+	source = stacer-1.8.0.tar.gz::https://github.com/QuentiumYT/Stacer/archive/v1.8.0.tar.gz
+	sha256sums = e8b01263e599a3d69a11fdd56585cd6e03fb6961d30d35da508aa67943ef2250
+
+pkgname = stacer

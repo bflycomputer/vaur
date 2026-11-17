@@ -1,0 +1,18 @@
+pkgbase = python-multimethod
+	pkgdesc = Multiple argument dispatching
+	pkgver = 2.0.2
+	pkgrel = 2
+	epoch = 1
+	url = https://github.com/coady/multimethod
+	arch = any
+	license = Apache-2.0
+	checkdepends = python-pytest
+	makedepends = python-build
+	makedepends = python-installer
+	makedepends = python-setuptools
+	makedepends = python-wheel
+	depends = python
+	source = multimethod-2.0.2.tar.gz::https://github.com/coady/multimethod/archive/refs/tags/v2.0.2.tar.gz
+	b2sums = 57f804f0bc2171b20b9e5840e5f7da5f72dd3b476a38b1cb84dc7bbd2914bfe1e7265ef76a1429338c4e55e0479edb2720f3c813acb22c930469a86076065f2b
+
+pkgname = python-multimethod

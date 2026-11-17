@@ -1,0 +1,18 @@
+pkgbase = agy-quota
+	pkgdesc = Antigravity Multi-Account Token, Quota & Tier Bulk Checker
+	pkgver = 1.2.1
+	pkgrel = 1
+	url = https://github.com/zyekhabdul/agy-quota
+	arch = any
+	license = MIT
+	makedepends = python-setuptools
+	makedepends = python-build
+	makedepends = python-installer
+	makedepends = python-wheel
+	depends = python
+	depends = python-cryptography
+	depends = python-rich
+	source = agy-quota-1.2.1.tar.gz::https://github.com/zyekhabdul/agy-quota/archive/refs/tags/v1.2.1.tar.gz
+	sha256sums = 67629a73dedee450a4b829b82248faf14933930cbf5239e2b9265eaad282409a
+
+pkgname = agy-quota

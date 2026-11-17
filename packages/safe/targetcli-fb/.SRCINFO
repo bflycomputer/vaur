@@ -1,0 +1,21 @@
+pkgbase = targetcli-fb
+	pkgdesc = free branch of the targetcli LIO administration shell (iSCSI + Co)
+	pkgver = 3.0.2
+	pkgrel = 1
+	url = https://github.com/open-iscsi/targetcli-fb
+	arch = any
+	license = Apache-2.0
+	makedepends = python-build
+	makedepends = python-hatch-vcs
+	makedepends = python-hatchling
+	makedepends = python-installer
+	makedepends = python-wheel
+	depends = python
+	depends = python-rtslib-fb
+	depends = python-configshell-fb
+	depends = python-gobject
+	provides = targetcli
+	source = targetcli-fb-3.0.2.tar.gz::https://github.com/open-iscsi/targetcli-fb/archive/v3.0.2.tar.gz
+	sha512sums = 9b7dbf2a924f3811895efa366ea69d846422da9a9e6d470c11d3eb0e04a41b6b9102999aadf98889a04cfac78fe01f5f4969a74088e3c8a12a86d1dad9b29a51
+
+pkgname = targetcli-fb

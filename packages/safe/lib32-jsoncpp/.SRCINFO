@@ -1,0 +1,19 @@
+pkgbase = lib32-jsoncpp
+	pkgdesc = C++ library for interacting with JSON (32-bit)
+	pkgver = 1.9.8
+	pkgrel = 2
+	url = https://github.com/open-source-parsers/jsoncpp
+	arch = x86_64
+	license = MIT
+	license = custom:Public_Domain
+	makedepends = meson
+	depends = jsoncpp>=1.9.8
+	depends = lib32-gcc-libs
+	depends = lib32-glibc
+	provides = libjsoncpp.so
+	options = staticlibs
+	source = https://github.com/open-source-parsers/jsoncpp/archive/refs/tags/1.9.8/jsoncpp-1.9.8.tar.gz
+	sha512sums = 849957d9c87edc1d375698a9ea2709b7304cabc2b05ba180dc09f68653e32316e1ae4fe0108ab63ec7b56d255ccbc6ccf8715cf8396c1438edda775bec74b05b
+	b2sums = 5af250cf6d641cc7d8c4897222cc97ccdcf110db0858abf11656835e91eb1976ee82c2cdf26e0b244aa914e2b2d8ca796a9642419f6d567bbd234a6b02bf82ff
+
+pkgname = lib32-jsoncpp

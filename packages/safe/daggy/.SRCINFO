@@ -1,0 +1,15 @@
+pkgbase = daggy
+	pkgdesc = Run multiple commands on remote servers simultaneously and save output locally
+	pkgver = 2.2.4
+	pkgrel = 1
+	url = https://daggy.gitbook.io/docs
+	arch = x86_64
+	license = MIT
+	makedepends = cmake
+	depends = qt6-base
+	depends = yaml-cpp
+	depends = libssh2
+	source = daggy-2.2.4.tar.gz::https://github.com/synacker/daggy/archive/v2.2.4.tar.gz
+	sha256sums = 66a81b3b4d560102d00d858d4ad31a051b9e28981e341fd05ae301c12099d1fd
+
+pkgname = daggy

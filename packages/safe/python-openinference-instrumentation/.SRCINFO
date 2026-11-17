@@ -1,0 +1,25 @@
+pkgbase = python-openinference-instrumentation
+	pkgdesc = OpenInference instrumentation utilities.
+	pkgver = 0.1.77
+	pkgrel = 1
+	url = https://github.com/Arize-ai/openinference/tree/main/python/openinference-instrumentation
+	arch = any
+	license = Apache-2.0
+	checkdepends = python-pytest
+	checkdepends = python-jsonschema
+	checkdepends = python-openai
+	checkdepends = python-pydantic
+	checkdepends = python-pytest-asyncio
+	checkdepends = python-pytest-recording
+	makedepends = python-hatchling
+	makedepends = python-build
+	makedepends = python-installer
+	depends = python
+	depends = python-opentelemetry-api
+	depends = python-opentelemetry-sdk
+	depends = python-openinference-semantic-conventions
+	depends = python-wrapt
+	source = openinference-instrumentation-0.1.77.tar.gz::https://github.com/Arize-ai/openinference/archive/refs/tags/python-openinference-instrumentation-v0.1.77.tar.gz
+	sha256sums = b25510a3fa610389e78f705be4683b41b10ee42333f04a54b3d6f7f7cbe8b548
+
+pkgname = python-openinference-instrumentation

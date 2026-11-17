@@ -1,0 +1,45 @@
+# Maintainer: brokenpip3 <brokenpip3[at]gmail[dot]com>
+# https://github.com/brokenpip3/my-pkgbuilds
+# Prior Maintainer: Brian Atkinson <brian@atkinson.mn>
+# Prior Maintainer: David Birks <david@birks.dev>
+
+pkgname=conftest
+pkgver=0.71.1
+pkgrel=1
+pkgdesc='A utility to help you write tests against structured configuration data'
+arch=(x86_64)
+url='https://github.com/open-policy-agent/conftest'
+license=(Apache)
+makedepends=('go')
+source=("$pkgname-$pkgver.tar.gz::https://github.com/open-policy-agent/conftest/archive/v$pkgver.tar.gz")
+sha512sums=('dc41bfb008b93c9a88d9ba0b069ac3f226e8bad34eed6c964b3060bce14c40b40ad8fc6e9896257e63eb897426cce1fc87842a3a4f2ae98dce83e6ac28f66d90')
+
+build() {
+  cd "$pkgname-$pkgver"
+
+  export CGO_CPPFLAGS="${CPPFLAGS}"
+  export CGO_CFLAGS="${CFLAGS}"
+  export CGO_CXXFLAGS="${CXXFLAGS}"
+  export CGO_LDFLAGS="${LDFLAGS}"
+  export GOFLAGS="-buildmode=pie -trimpath -ldflags=-linkmode=external -modcacherw"
+
+  go build \
+  -ldflags "-X github.com/open-policy-agent/conftest/internal/commands.version=$pkgver" \
+  -o conftest \
+  .
+
+  mkdir completion
+  ./conftest completion bash > completion/conftest
+  ./conftest completion zsh > completion/_conftest
+}
+
+check() {
+  cd "$pkgname-$pkgver"
+  make test
+}
+
+package() {
+  install -Dm 755 "$srcdir/$pkgname-$pkgver/$pkgname" "$pkgdir/usr/bin/$pkgname"
+  install -vDm 644 "$srcdir/$pkgname-$pkgver/completion/conftest" -t "$pkgdir/usr/share/bash-completion/completions/"
+  install -vDm 644 "$srcdir/$pkgname-$pkgver/completion/_conftest" -t "$pkgdir/usr/share/zsh/site-functions/"
+}

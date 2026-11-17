@@ -1,0 +1,19 @@
+pkgbase = xled-bin
+	pkgdesc = sed and awk for tabular data — regex transforms over Excel-style ranges on CSV/DSV.
+	pkgver = 0.13.1
+	pkgrel = 1
+	url = https://github.com/excelano/xled
+	arch = x86_64
+	arch = aarch64
+	license = MIT
+	depends = glibc
+	depends = libgcc
+	provides = xled
+	conflicts = xled
+	options = !strip
+	source_x86_64 = xled-x86_64-0.13.1.txz::https://github.com/excelano/xled/releases/download/v0.13.1/xled-x86_64-unknown-linux-gnu.tar.xz
+	sha256sums_x86_64 = 228444fdc1a13e326206ec498de532ec07131f2ee301291003d0f727e7a4e42a
+	source_aarch64 = xled-aarch64-0.13.1.txz::https://github.com/excelano/xled/releases/download/v0.13.1/xled-aarch64-unknown-linux-gnu.tar.xz
+	sha256sums_aarch64 = bcacf81919eaccd1015ef4f8dda798ad2f59a6c41ac0652783d6c174d112d3c6
+
+pkgname = xled-bin

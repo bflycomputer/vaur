@@ -1,0 +1,14 @@
+pkgbase = gnome-shell-extension-tiling-assistant
+	pkgdesc = A GNOME Shell extension which adds a Windows-like snap assist to the GNOME desktop
+	pkgver = 56
+	pkgrel = 1
+	url = https://github.com/ubuntu/Tiling-Assistant
+	install = tiling-assistant.install
+	arch = any
+	license = GPL-2.0-or-later
+	makedepends = git
+	depends = gnome-shell
+	source = git+https://github.com/ubuntu/Tiling-Assistant.git#tag=v56
+	sha256sums = 3e5f44e2296cb378b96074948cac46e04599c0e6dfa5ee81619228dbeb178dd4
+
+pkgname = gnome-shell-extension-tiling-assistant

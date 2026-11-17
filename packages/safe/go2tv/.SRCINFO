@@ -1,0 +1,24 @@
+pkgbase = go2tv
+	pkgdesc = Cast media files to Smart TVs and Chromecast devices
+	pkgver = 2.9.0
+	pkgrel = 1
+	url = https://github.com/alexballas/go2tv
+	arch = x86_64
+	license = MIT
+	makedepends = go
+	makedepends = pkg-config
+	makedepends = libxcursor
+	makedepends = libxrandr
+	makedepends = libxinerama
+	makedepends = libxi
+	makedepends = libxkbcommon
+	depends = glibc
+	depends = libx11
+	depends = libglvnd
+	depends = libpipewire
+	depends = wayland
+	optdepends = ffmpeg: transcoding support
+	source = https://github.com/alexballas/go2tv/archive/v2.9.0/go2tv-2.9.0.tar.gz
+	sha256sums = 058d1c948f649d0f30e047061e3d7f6d909c3fe6cf003339918b8b077c9d1b55
+
+pkgname = go2tv

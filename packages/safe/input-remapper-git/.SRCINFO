@@ -1,0 +1,27 @@
+pkgbase = input-remapper-git
+	pkgdesc = A tool to change and program the mapping of your input device buttons.
+	pkgver = 2.2.1.r16.g54b7784b
+	pkgrel = 1
+	url = https://github.com/sezanzeb/input-remapper/
+	arch = any
+	license = GPL-3.0-or-later
+	makedepends = git
+	makedepends = python-pip
+	depends = gtk3
+	depends = gtksourceview4
+	depends = python-cairo
+	depends = python-evdev
+	depends = python-gobject
+	depends = python-packaging
+	depends = python-psutil
+	depends = python-pydantic
+	depends = python-dasbus
+	depends = libayatana-appindicator
+	optdepends = xorg-xmodmap: symbol names matching the keyboard layout
+	provides = input-remapper
+	conflicts = input-remapper
+	conflicts = key-mapper
+	source = input-remapper::git+https://github.com/sezanzeb/input-remapper.git
+	sha256sums = SKIP
+
+pkgname = input-remapper-git

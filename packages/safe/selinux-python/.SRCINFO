@@ -1,0 +1,28 @@
+pkgbase = selinux-python
+	pkgdesc = SELinux python tools and libraries
+	pkgver = 3.11
+	pkgrel = 1
+	url = https://github.com/SELinuxProject/selinux/wiki
+	arch = i686
+	arch = x86_64
+	arch = aarch64
+	groups = selinux
+	license = GPL2
+	makedepends = python-build
+	makedepends = python-pip
+	makedepends = python-setuptools
+	depends = python
+	depends = python-audit
+	depends = libsemanage>=3.11
+	depends = setools>=4.4.0
+	provides = sepolgen=3.11-1
+	conflicts = sepolgen<2.7
+	conflicts = policycoreutils<2.7
+	source = https://github.com/SELinuxProject/selinux/releases/download/3.11/selinux-python-3.11.tar.gz
+	source = https://github.com/SELinuxProject/selinux/releases/download/3.11/selinux-python-3.11.tar.gz.asc
+	validpgpkeys = 63191CE94183098689CAB8DB7EF137EC935B0EAF
+	validpgpkeys = 68D21823342A13683AEB3E4EFB4C685B5DC1C13E
+	sha256sums = f854d7fe67981d80c612067e97c1804f641a9dfcca2d38baeb3efe52b7875398
+	sha256sums = SKIP
+
+pkgname = selinux-python

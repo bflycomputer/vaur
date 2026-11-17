@@ -1,0 +1,26 @@
+pkgbase = apart-gtk
+	pkgdesc = Linux GUI for cloning & restoring disk partitions to & from compressed image files.
+	pkgver = 0.30
+	pkgrel = 1
+	url = https://github.com/alexheretic/apart-gtk
+	arch = x86_64
+	license = GPL3
+	makedepends = cargo
+	depends = python
+	depends = python-setuptools
+	depends = python-gobject
+	depends = python-yaml
+	depends = python-pyzmq
+	depends = python-humanize
+	depends = gtk3
+	depends = partclone
+	depends = zeromq
+	depends = zstd
+	optdepends = polkit: to run as non-root user
+	optdepends = pigz: adds compression option
+	optdepends = lz4: adds compression option
+	options = !lto
+	source = apart-gtk-0.30.tar.gz::https://github.com/alexheretic/apart-gtk/archive/refs/tags/v0.30.tar.gz
+	sha256sums = 14981073744d29faadfba31bc0b5cac294a39c6a40f21fecb9f2c69e1f26f8c1
+
+pkgname = apart-gtk

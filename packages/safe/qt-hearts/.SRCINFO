@@ -1,0 +1,17 @@
+pkgbase = qt-hearts
+	pkgdesc = Classic hearts card game
+	pkgver = 1.0.5
+	pkgrel = 1
+	url = https://github.com/adelmonte/qt-hearts
+	arch = x86_64
+	license = GPL-3.0-or-later
+	makedepends = cmake
+	makedepends = qt6-tools
+	depends = qt6-base
+	depends = qt6-svg
+	depends = qt6-multimedia
+	depends = qt6-declarative
+	source = qt-hearts-1.0.5.tar.gz::https://github.com/adelmonte/qt-hearts/archive/v1.0.5.tar.gz
+	sha256sums = ced1d3e88e105150b906525c2f8294d2d74528628a0677755e55cd179cc43660
+
+pkgname = qt-hearts

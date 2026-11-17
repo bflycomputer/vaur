@@ -1,0 +1,22 @@
+pkgbase = colout
+	pkgdesc = Color text streams with a polished command line interface
+	pkgver = 1.1
+	pkgrel = 1
+	url = https://github.com/nojhan/colout
+	arch = any
+	license = GPL-3.0
+	makedepends = python-setuptools
+	makedepends = python-wheel
+	makedepends = python-build
+	makedepends = python-installer
+	makedepends = python-hatchling
+	depends = bash
+	depends = python-babel
+	depends = python-pygments
+	provides = colout
+	conflicts = python-colout
+	replaces = python-colout
+	source = colout-1.1.tar.gz::https://github.com/nojhan/colout/archive/refs/tags/v1.1.tar.gz
+	sha256sums = 6d13793207b27a5175592818140a83d748e5604b6d6aa63f8f7865cf1d481eee
+
+pkgname = colout

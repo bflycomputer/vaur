@@ -1,0 +1,23 @@
+pkgbase = capistrano
+	pkgdesc = A remote server automation and deployment tool written in Ruby
+	pkgver = 3.20.0
+	pkgrel = 1
+	url = https://capistranorb.com
+	arch = any
+	license = MIT
+	checkdepends = ruby-bundler
+	checkdepends = ruby-cucumber
+	checkdepends = ruby-mocha
+	checkdepends = ruby-rspec
+	makedepends = ruby-rdoc
+	makedepends = rubygems
+	depends = ruby
+	depends = ruby-airbrussh
+	depends = ruby-i18n
+	depends = ruby-rake
+	depends = ruby-sshkit
+	options = !emptydirs
+	source = https://github.com/capistrano/capistrano/archive/v3.20.0/capistrano-3.20.0.tar.gz
+	sha256sums = 1e944f031094f130851bfa3e3a9dcf86921840e5fa107b12aefce199976d279b
+
+pkgname = capistrano

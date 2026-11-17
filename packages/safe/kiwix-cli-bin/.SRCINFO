@@ -1,0 +1,14 @@
+pkgbase = kiwix-cli-bin
+	pkgdesc = Browse a self-hosted Kiwix server from the command line
+	pkgver = 0.2.0
+	pkgrel = 1
+	url = https://github.com/joey5403/kiwix-cli
+	arch = x86_64
+	license = MIT
+	depends = gcc-libs
+	provides = kiwix-cli
+	conflicts = kiwix-cli
+	source = https://github.com/joey5403/kiwix-cli/releases/download/v0.2.0/kiwix-cli-0.2.0-linux-x86_64.tar.gz
+	sha256sums = 7bf98fd352891d7dfbe526ed298f3d6e79ec1392e848e59544472b45bd03ebc5
+
+pkgname = kiwix-cli-bin

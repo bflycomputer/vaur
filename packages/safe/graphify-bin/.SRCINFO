@@ -1,0 +1,21 @@
+pkgbase = graphify-bin
+	pkgdesc = AI coding assistant skill - turn any folder into a queryable knowledge graph
+	pkgver = 0.9.111
+	pkgrel = 1
+	url = https://graphify.net
+	arch = x86_64
+	arch = aarch64
+	license = MIT
+	makedepends = python-build
+	makedepends = python-installer
+	makedepends = python-wheel
+	makedepends = python-setuptools
+	depends = python>=3.10
+	depends = python
+	depends = python-pip
+	provides = graphify
+	conflicts = graphifyy
+	source = https://files.pythonhosted.org/packages/source/g/graphifyy/graphifyy-0.9.111.tar.gz
+	sha256sums = 54e945ae1b2876c61264dfc706372da96c95df267032ad291349e64401cc4bb0
+
+pkgname = graphify-bin

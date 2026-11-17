@@ -1,0 +1,17 @@
+pkgbase = gnome-shell-extension-bing-wallpaper
+	pkgdesc = Changes your wallpaper daily to the bing.com background image
+	pkgver = 54
+	pkgrel = 1
+	url = https://github.com/neffo/bing-wallpaper-gnome-extension
+	arch = any
+	license = GPL-3.0-or-later
+	makedepends = glib2
+	makedepends = gettext
+	makedepends = intltool
+	makedepends = jq
+	makedepends = git
+	depends = gnome-shell>=40.0
+	source = git+https://github.com/neffo/bing-wallpaper-gnome-extension.git#tag=v54
+	b2sums = 1f616b432507016b75f240208042d8e536923860617b0fff5c2a19b6b13174fde275e6d022d57f771eb205ffdcd18491d614c8c85b8a5cf555ba8f01e31365d1
+
+pkgname = gnome-shell-extension-bing-wallpaper

@@ -1,0 +1,17 @@
+pkgbase = aimp-skin-winclassic
+	pkgdesc = AIMP skin: WinClassic v1.3 (by Iv_)
+	pkgver = 20261014
+	pkgrel = 1
+	url = https://github.com/badcast/aimpskins
+	arch = any
+	license = custom
+	groups = AIMP_Skins
+	makedepends = libarchive
+	depends = aimp
+	noextract = aimp-skin-winclassic-149.archive
+	options = !strip
+	options = !debug
+	source = aimp-skin-winclassic-149.archive::https://aimp.ru/?do=catalog.download&id=149
+	sha256sums = SKIP
+
+pkgname = aimp-skin-winclassic

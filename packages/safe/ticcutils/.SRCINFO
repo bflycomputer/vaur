@@ -1,0 +1,20 @@
+pkgbase = ticcutils
+	pkgdesc = Common library with functions for tools developed at Tilburg Centre for Cognition and Communication (Tilburg University) and Centre for Language and Speech Technology (Radboud University Nijmegen)
+	pkgver = 0.38
+	pkgrel = 0
+	url = https://github.com/LanguageMachines/ticcutils
+	arch = i686
+	arch = x86_64
+	license = GPL
+	makedepends = libtool
+	makedepends = autoconf
+	makedepends = autoconf-archive
+	depends = gcc-libs
+	depends = libxml2
+	depends = bzip2
+	depends = libtar
+	options = !libtool
+	source = https://github.com/LanguageMachines/ticcutils/archive/v0.38.tar.gz
+	md5sums = 37b9da590b52ab710c7497fae03b41d2
+
+pkgname = ticcutils

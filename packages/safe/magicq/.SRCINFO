@@ -1,0 +1,24 @@
+pkgbase = magicq
+	pkgdesc = Lighting control software from ChamSys
+	pkgver = 1.9.8.3
+	pkgrel = 1
+	url = https://chamsyslighting.com/products/magicq
+	arch = x86_64
+	license = custom
+	conflicts = magicq-beta
+	options = !strip
+	source = http://files.magicq.co.uk/v1_9_8_3/magicq_ubuntu_v1_9_8_3.deb
+	sha256sums = eb9daaf1e7053a8104f8a240713bf19b65488b5bb05a8f481573360b642f80c4
+
+pkgname = magicq
+	depends = alsa-lib
+	depends = jack
+	depends = gst-plugins-base
+	depends = gst-plugins-good
+	depends = libarchive
+	depends = libcups
+	depends = libgl
+	depends = libx11
+	depends = libxcb
+	depends = udev
+	depends = zlib

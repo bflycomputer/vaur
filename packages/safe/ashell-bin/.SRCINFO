@@ -1,0 +1,25 @@
+pkgbase = ashell-bin
+	pkgdesc = A ready to go Wayland status bar for Hyprland and Niri
+	pkgver = 0.11.0
+	pkgrel = 1
+	url = https://github.com/MalpenZibo/ashell
+	install = ashell-bin.install
+	arch = x86_64
+	license = GPL-3.0-or-later
+	depends = libxkbcommon
+	depends = wayland
+	depends = dbus
+	depends = libpipewire
+	depends = libpulse
+	optdepends = hyprland
+	optdepends = niri
+	provides = ashell
+	conflicts = ashell
+	conflicts = ashell-git
+	options = !strip
+	source = ashell-0.11.0.tar.xz::https://github.com/MalpenZibo/ashell/releases/download/0.11.0/ashell-x86_64-unknown-linux-gnu.tar.xz
+	source = ashell.service
+	sha512sums = 9f17734efd0aa051c6be61137d827954c36cc67b4b6da22fcd54f01da750f303cb841608aa75a0d46b0812feca8ad79880d9146c3f6e2a088aa4794355ac9866
+	sha512sums = dd4488aeef3bc08a82882dd69c2b470c407fa7440abb86ed79e883cc8a5e8621292861d221ee42b2ca130ecc0155660663ce41faacbf5576bbbe986189cb6287
+
+pkgname = ashell-bin

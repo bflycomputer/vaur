@@ -1,0 +1,23 @@
+pkgbase = coder-bin
+	pkgdesc = Remote development environments on your infrastructure provisioned with Terraform
+	pkgver = 2.39.4
+	pkgrel = 1
+	url = https://coder.com
+	arch = x86_64
+	arch = aarch64
+	arch = armv7h
+	license = Proprietary
+	provides = coder
+	provides = coder-client
+	conflicts = coder
+	conflicts = coder-client
+	conflicts = coder-oss
+	conflicts = coder-oss-client
+	source_x86_64 = https://github.com/coder/coder/releases/download/v2.39.4/coder_2.39.4_linux_amd64.tar.gz
+	sha256sums_x86_64 = b6ea29c51854447e7534b43ab19eccd37e3ce1f66393a67c4ac4257f7bdff7bf
+	source_aarch64 = https://github.com/coder/coder/releases/download/v2.39.4/coder_2.39.4_linux_arm64.tar.gz
+	sha256sums_aarch64 = 884385b1fc5dd5caad8ba7568c6395bfddf8f74a6fb9015a410a2f9851a3b2cf
+	source_armv7h = https://github.com/coder/coder/releases/download/v2.39.4/coder_2.39.4_linux_armv7.tar.gz
+	sha256sums_armv7h = d9218cad806871bcc920a562241a7d223cf81355eb756036becebb1b09b1cc4b
+
+pkgname = coder-bin

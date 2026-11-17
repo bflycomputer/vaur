@@ -1,0 +1,20 @@
+pkgbase = losslesscut
+	pkgdesc = The swiss army knife of lossless video/audio editing
+	pkgver = 3.70.2
+	pkgrel = 1
+	url = https://losslesscut.app/
+	arch = any
+	license = GPL-2.0-only
+	makedepends = git
+	makedepends = npm
+	makedepends = yarn
+	depends = bash
+	depends = electron42
+	depends = ffmpeg
+	source = losslesscut::git+https://github.com/mifi/lossless-cut.git?signed#tag=v3.70.2
+	source = losslesscut.sh
+	validpgpkeys = 1DB3130F9B5EEF992F2742C125AB36E3E81CBC26
+	sha256sums = 0e64ce8ba69b5597e8bf81207e2fc81fe7362365bd14d88f8da3ea6588711cc7
+	sha256sums = d346f7a04c70af53c1b6c71d5213c1f7f491444209a23e4e947a5b93ec5596a0
+
+pkgname = losslesscut

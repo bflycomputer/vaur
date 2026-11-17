@@ -1,0 +1,17 @@
+pkgbase = colossus
+	pkgdesc = Tool for converting ttf fonts into data, aimed at users of embedded systems
+	pkgver = 1.0.3
+	pkgrel = 1
+	url = https://github.com/gavinlyonsrepo/Colossus_LTSM
+	arch = any
+	license = MIT
+	makedepends = python-build
+	makedepends = python-installer
+	makedepends = python-wheel
+	depends = python
+	depends = tk
+	depends = python-pillow
+	source = https://github.com/gavinlyonsrepo/Colossus_LTSM/archive/1.0.3.tar.gz
+	sha256sums = 27af58b3fbd8da16c858cef2494506803bce681e599e2ffce1336fcdda347b9a
+
+pkgname = colossus

@@ -1,0 +1,20 @@
+pkgbase = amphi-photos
+	pkgdesc = Cross-platform photos app with self-hosted sync
+	pkgver = 2.1.0
+	pkgrel = 1
+	url = https://amphi.site
+	arch = x86_64
+	arch = aarch64
+	license = GPL-3.0-or-later
+	depends = fuse2
+	depends = mpv
+	depends = mimalloc
+	depends = ffmpeg
+	depends = imagemagick
+	options = !debug
+	source_x86_64 = https://github.com/amphi2024/photos/releases/download/v2.1.0/Photos-2.1.0-Linux-x86_64.deb
+	sha256sums_x86_64 = 4cc4813ea22e99b447f205d0c89304e8701f1524e06f5739142a35fa8015d7d0
+	source_aarch64 = https://github.com/amphi2024/photos/releases/download/v2.1.0/Photos-2.1.0-Linux-arm64.deb
+	sha256sums_aarch64 = ec3bbe91e036724e3ed4b6a51a5cb8fc742067f2756cf6eda0ea7ec2a2fceeea
+
+pkgname = amphi-photos

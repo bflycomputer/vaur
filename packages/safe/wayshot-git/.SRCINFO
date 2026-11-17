@@ -1,0 +1,21 @@
+pkgbase = wayshot-git
+	pkgdesc = Screenshotting tool for wayland compositors
+	pkgver = r573.fcb90b4
+	pkgrel = 2
+	url = https://github.com/waycrate/wayshot
+	arch = x86_64
+	license = GPL-3.0-only
+	makedepends = git
+	makedepends = cargo
+	makedepends = scdoc
+	depends = pango
+	depends = libjxl
+	optdepends = wl-clipboard: copy screenshots to clipboard
+	optdepends = slurp: interactive region selection
+	optdepends = waysip: interactive region selection (Wayland-native)
+	provides = wayshot
+	conflicts = wayshot
+	source = wayshot::git+https://github.com/waycrate/wayshot.git
+	sha256sums = SKIP
+
+pkgname = wayshot-git

@@ -1,0 +1,20 @@
+pkgbase = tv-lite
+	pkgdesc = IPTV player with Sopcast and Acestream handling capabilities. It wants to be a replacement for the older TV-Maxe
+	pkgver = 0.8.2
+	pkgrel = 1
+	url = https://www.tv-lite.com
+	arch = i686
+	arch = x86_64
+	license = GPL2
+	makedepends = rapidjson
+	makedepends = cmake
+	depends = libvlc
+	depends = vlc-plugins-all
+	depends = wxwidgets-gtk3
+	depends = sqlite
+	depends = curl
+	depends = util-linux-libs
+	source = https://gitlab.com/cburneci/tv-lite/-/archive/0.8.2/tv-lite-0.8.2.tar.gz
+	md5sums = ae1fc0c6195ab03f9f3d18c0798dcc78
+
+pkgname = tv-lite

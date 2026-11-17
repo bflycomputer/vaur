@@ -1,0 +1,16 @@
+pkgbase = llm-checker
+	pkgdesc = CLI tool that scans hardware and recommends optimal LLM models for local inference with Ollama integration
+	pkgver = 3.8.2
+	pkgrel = 1
+	url = https://github.com/Pavelevich/llm-checker
+	arch = any
+	license = LicenseRef-NPDL-1.0
+	makedepends = npm
+	makedepends = git
+	depends = nodejs
+	optdepends = ollama: for running recommended models locally
+	options = !debug
+	source = llm-checker-3.8.2.tar.gz::https://github.com/Pavelevich/llm-checker/archive/refs/tags/v3.8.2.tar.gz
+	sha256sums = eb1062f6b9b032d7a4733920bdb452a68bb88f2337f9fe8f941e42b3c2260a61
+
+pkgname = llm-checker

@@ -1,0 +1,24 @@
+pkgbase = cewe-france
+	pkgdesc = un client hors ligne pour créer des livres photo et d'autres produits photo et les commander auprès de CEWE ou de partenaires
+	pkgver = 8.1.3
+	pkgrel = 2
+	url = https://www.cewe.fr/
+	install = cewe-france.install
+	arch = i686
+	arch = x86_64
+	license = custom:eula
+	makedepends = p7zip
+	makedepends = xdg-utils
+	depends = libx11
+	depends = libjpeg-turbo
+	depends = curl
+	depends = wget
+	depends = snappy
+	depends = libxcrypt-compat
+	conflicts = cewe-fotowelt
+	conflicts = cewe-fotobuch
+	options = !strip
+	source = https://dls.photoprintit.com/download/Data/7884-fr_FR/hps/setup_Logiciel_de_creation_CEWE.tgz
+	md5sums = 961d685e80339f884fb3dc1dae025780
+
+pkgname = cewe-france

@@ -1,0 +1,17 @@
+pkgbase = porymap
+	pkgver = 6.3.1
+	pkgrel = 1
+	url = https://github.com/huderlem/porymap/
+	arch = x86_64
+	license = LGPL-3.0-only
+	makedepends = icoutils
+	makedepends = qt6-tools
+	makedepends = git
+	depends = gcc-libs
+	depends = glibc
+	depends = qt6-base
+	depends = qt6-declarative
+	source = porymap-6.3.1.tar.gz::https://github.com/huderlem/porymap/archive/refs/tags/6.3.1.tar.gz
+	sha256sums = b4afe209d78ae5f164813dcc8c48fc90664c83061afbd746e2e4a66f34fc6f42
+
+pkgname = porymap

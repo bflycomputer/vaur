@@ -1,0 +1,17 @@
+pkgbase = aimp-skin-sedoo
+	pkgdesc = AIMP skin: Sedoo 2013-12-23 (by marcino-mk)
+	pkgver = 20261014
+	pkgrel = 1
+	url = https://github.com/badcast/aimpskins
+	arch = any
+	license = custom
+	groups = AIMP_Skins
+	makedepends = libarchive
+	depends = aimp
+	noextract = aimp-skin-sedoo-485.archive
+	options = !strip
+	options = !debug
+	source = aimp-skin-sedoo-485.archive::https://aimp.ru/?do=catalog.download&id=485
+	sha256sums = SKIP
+
+pkgname = aimp-skin-sedoo

@@ -1,0 +1,17 @@
+pkgbase = minify-bin
+	pkgdesc = Go minifiers for web formats.
+	pkgver = 2.24.25
+	pkgrel = 1
+	url = https://go.tacodewolff.nl/minify
+	arch = x86_64
+	arch = aarch64
+	license = MIT
+	optdepends = bash: For auto-completions
+	provides = minify=2.24.25
+	conflicts = minify
+	source_x86_64 = minify-2.24.25-x86_64.tar.gz::https://github.com/tdewolff/minify/releases/download/v2.24.25/minify_linux_amd64.tar.gz
+	sha256sums_x86_64 = 936873fe59e57e190706ad0e675190c246d53df0bb2e97de1a663347eec47764
+	source_aarch64 = minify-2.24.25-aarch64.tar.gz::https://github.com/tdewolff/minify/releases/download/v2.24.25/minify_linux_arm64.tar.gz
+	sha256sums_aarch64 = 20e7fe14ad768b5ca3473c2a341ec0ca5021ef49058f399979a94fb18a1af105
+
+pkgname = minify-bin

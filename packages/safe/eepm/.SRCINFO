@@ -1,0 +1,23 @@
+pkgbase = eepm
+	pkgdesc = A package manager with universal interface for any platform
+	pkgver = 3.64.73
+	pkgrel = 1
+	url = https://github.com/Etersoft/eepm/
+	arch = any
+	license = AGPL3
+	makedepends = make
+	depends = coreutils
+	depends = findutils
+	depends = diffutils
+	depends = file
+	depends = gawk
+	depends = grep
+	depends = gzip
+	depends = less
+	depends = sed
+	depends = bash
+	depends = ncurses
+	source = eepm-3.64.73.tar.gz::https://github.com/Etersoft/eepm/archive/refs/tags/3.64.73.tar.gz
+	sha256sums = 1b3cd92a6e0b41bb99140884290d92eb0c7eef3c35e59732f7c31adebe9ff0cc
+
+pkgname = eepm

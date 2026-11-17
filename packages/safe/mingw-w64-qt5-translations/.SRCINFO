@@ -1,0 +1,23 @@
+pkgbase = mingw-w64-qt5-translations
+	pkgdesc = A cross-platform application and UI framework (translations, mingw-w64)
+	pkgver = 5.15.19+kde+r0
+	pkgrel = 1
+	url = https://www.qt.io/
+	arch = any
+	groups = mingw-w64-qt5
+	license = GPL3
+	license = LGPL3
+	license = FDL
+	license = custom
+	makedepends = mingw-w64-gcc
+	makedepends = mingw-w64-pkg-config
+	makedepends = mingw-w64-qt5-tools
+	makedepends = git
+	depends = mingw-w64-qt5-base
+	options = !strip
+	options = !buildflags
+	options = staticlibs
+	source = git+https://invent.kde.org/qt/qt/qttranslations#commit=388e4f32ed4b28d92bd61b917ba0e6b910e2784d
+	sha256sums = b6bfe46012a1c8a20c908d04e430f72670dd5c4278b59a3a0845227e020530e1
+
+pkgname = mingw-w64-qt5-translations

@@ -1,0 +1,9 @@
+#!/bin/bash
+
+set -e
+
+FILENAME=$(basename "$0")
+
+export LD_LIBRARY_PATH=/usr/lib/eID_klient:/usr/lib
+
+exec "/opt/eidklient/${FILENAME}" "$@"

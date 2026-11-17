@@ -1,0 +1,22 @@
+pkgbase = fzp-bin
+	pkgdesc = Fuzzy project selector for git repositories
+	pkgver = 1.5.0
+	pkgrel = 1
+	url = https://gitlab.com/socradev/fzp
+	arch = x86_64
+	license = Apache-2.0
+	depends = fzf
+	depends = gawk
+	depends = coreutils
+	depends = ncurses
+	depends = util-linux
+	depends = eza
+	depends = glow
+	provides = fzp
+	provides = findgit
+	conflicts = fzp
+	conflicts = fzp-git
+	source = fzp-1.5.0-1.pkg.tar.zst::https://gitlab.com/socradev/fzp/-/releases/1.5.0/downloads/packages/fzp-1.5.0-1-x86_64.pkg.tar.zst
+	sha256sums = 0cb3b0667cff454d7edcf0281f2fc8d6e541aa0b39aa9834e6984ece99bcbd10
+
+pkgname = fzp-bin

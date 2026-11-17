@@ -1,0 +1,19 @@
+pkgbase = rtl88x2ce-dkms-git
+	pkgdesc = Realtek RTL8822CE WLAN GNU/Linux Driver
+	pkgver = r56.477ecdf
+	pkgrel = 1
+	url = https://github.com/juanro49/rtl88x2ce-dkms
+	arch = i686
+	arch = x86_64
+	license = GPL-2.0-only
+	makedepends = git
+	depends = dkms
+	depends = bc
+	depends = linux-headers
+	conflicts = rtl88x2ce-dkms
+	source = git+https://github.com/juanro49/rtl88x2ce-dkms.git
+	source = patch.diff
+	sha256sums = SKIP
+	sha256sums = 8a172254daa0e4ec098a275b862b0a74878ae52a82ea892b6adc65d9a2b51efd
+
+pkgname = rtl88x2ce-dkms-git

@@ -1,0 +1,15 @@
+pkgbase = whoneeds
+	pkgdesc = Show explicitly installed Arch packages that depend on a package
+	pkgver = 1.1
+	pkgrel = 1
+	url = https://github.com/RubenKelevra/whoneeds
+	arch = x86_64
+	license = GPL-2.0-only
+	makedepends = cargo
+	depends = pacman-contrib
+	conflicts = pkgtools
+	conflicts = pkgtools-git
+	source = whoneeds-1.1.tar.gz::https://github.com/RubenKelevra/whoneeds/archive/v1.1.tar.gz
+	b2sums = a5af6e8ac112bac21f6b54a9ad6e1b2ea886ac6f8cd86204b706661f2178a5367883e12d6705bad3a774ae13029495d91b3a3e0a13ef587114c27225fa564965
+
+pkgname = whoneeds

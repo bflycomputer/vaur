@@ -1,0 +1,22 @@
+pkgbase = rencal-bin
+	pkgdesc = A calendar for Omarchy
+	pkgver = 0.9.3
+	pkgrel = 1
+	url = https://github.com/t4t5/rencal
+	arch = x86_64
+	arch = aarch64
+	license = MIT
+	depends = webkit2gtk-4.1
+	depends = gtk3
+	depends = libayatana-appindicator
+	depends = libnotify
+	provides = rencal
+	conflicts = rencal
+	options = !debug
+	options = !strip
+	source_x86_64 = rencal-0.9.3.deb::https://github.com/t4t5/rencal/releases/download/v0.9.3/renCal_0.9.3_amd64.deb
+	sha256sums_x86_64 = 5ccdc23d321dadaf8173ec0ff5f5834c08976fe023b3aaa7b443c0b244da441e
+	source_aarch64 = rencal-0.9.3.deb::https://github.com/t4t5/rencal/releases/download/v0.9.3/renCal_0.9.3_arm64.deb
+	sha256sums_aarch64 = 6aef6328c3511b61dda4a135c02bea5df9064ab8e9208d52a97e002ba67c917c
+
+pkgname = rencal-bin

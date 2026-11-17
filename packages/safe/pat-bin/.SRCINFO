@@ -1,0 +1,27 @@
+pkgbase = pat-bin
+	pkgdesc = A modern Winlink client
+	pkgver = 1.0.1
+	pkgrel = 1
+	url = http://getpat.io
+	arch = i686
+	arch = x86_64
+	arch = armhf
+	arch = armv6h
+	license = MIT
+	optdepends = gpsd>=2.90
+	optdepends = hamlib>=1.2
+	optdepends = ncurses
+	provides = pat
+	conflicts = pat
+	options = !strip
+	options = !emptydirs
+	source_i686 = https://github.com/la5nta/pat/releases/download/v1.0.1/pat_1.0.1_linux_i386.deb
+	sha512sums_i686 = c2c76c5237ad09070d75c95a9414165c543305b524e00c655d1ecb4622ae296251e40b1a39bd7e3d16f82c8ab4cc880a6ecae641e6f410b8cf46947e01dac487
+	source_x86_64 = https://github.com/la5nta/pat/releases/download/v1.0.1/pat_1.0.1_linux_amd64.deb
+	sha512sums_x86_64 = 8904b2dbbd506fc343284c27279c3250d6759e482c50700d4abb6db8226fa6ea4461c8cee0093034d7812882853ddb4acc90695a495a12da8296a36983ca1b61
+	source_armhf = https://github.com/la5nta/pat/releases/download/v1.0.1/pat_1.0.1_linux_armhf.deb
+	sha512sums_armhf = a62bce5f818114ccc7d735facd3fbd805f9f3030cdd5498e4a7e2836c00a29f671e5ab9b413a1b0a36313d35e976929b71f19fa8b83293c40e3f941b8c0a60fe
+	source_armv6h = https://github.com/la5nta/pat/releases/download/v1.0.1/pat_1.0.1_linux_armhf.deb
+	sha512sums_armv6h = a62bce5f818114ccc7d735facd3fbd805f9f3030cdd5498e4a7e2836c00a29f671e5ab9b413a1b0a36313d35e976929b71f19fa8b83293c40e3f941b8c0a60fe
+
+pkgname = pat-bin

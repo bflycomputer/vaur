@@ -1,0 +1,19 @@
+pkgbase = gh-skyline
+	pkgdesc = Generate 3D models of your GitHub contribution history
+	pkgver = 0.1.7
+	pkgrel = 1
+	url = https://github.com/github/gh-skyline
+	arch = i686
+	arch = x86_64
+	arch = armv6h
+	arch = aarch64
+	license = MIT
+	makedepends = go
+	depends = github-cli
+	depends = openssl
+	depends = glibc
+	depends = ttf-mona-sans
+	source = gh-skyline-0.1.7.tar.gz::https://github.com/github/gh-skyline/archive/v0.1.7.tar.gz
+	sha256sums = d012d89cdf8f11c4b825f3ce695fdf6b93d7776f48a42119c124ec9e96305557
+
+pkgname = gh-skyline

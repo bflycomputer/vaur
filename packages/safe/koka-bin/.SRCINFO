@@ -1,0 +1,21 @@
+pkgbase = koka-bin
+	pkgdesc = A strongly typed functional-style language with effect types and handlers
+	pkgver = 3.2.9
+	pkgrel = 1
+	url = https://github.com/koka-lang/koka
+	arch = x86_64
+	license = Apache-2.0
+	depends = gcc
+	depends = make
+	optdepends = clang: for C backend compiler
+	optdepends = nodejs: for JavaScript target
+	optdepends = emscripten: for WebAssembly target
+	optdepends = wasmtime: for running WebAssembly modules
+	optdepends = mono: for C# target
+	provides = koka
+	conflicts = koka
+	options = !strip
+	source = https://github.com/koka-lang/koka/releases/download/v3.2.9/koka-v3.2.9-linux-x64.tar.gz
+	sha256sums = 310459831a7c6fa6a0cd8e0e02d6b5b3b36441d5e7ce24168bda016cd2e95eee
+
+pkgname = koka-bin

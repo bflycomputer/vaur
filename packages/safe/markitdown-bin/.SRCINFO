@@ -1,0 +1,15 @@
+pkgbase = markitdown-bin
+	pkgdesc = Utility tool for converting various files to Markdown (uv-based venv, all extras included)
+	pkgver = 0.1.9
+	pkgrel = 1
+	url = https://github.com/microsoft/markitdown
+	arch = any
+	license = MIT
+	makedepends = python-uv
+	makedepends = curl
+	depends = python>=3.10
+	conflicts = python-markitdown
+	source = markitdown-0.1.9-py3-none-any.whl::https://files.pythonhosted.org/packages/b3/ce/027c1e647909447fa29a5d3eb87d5e98013d49dc0b568602b129a9d06751/markitdown-0.1.9-py3-none-any.whl
+	sha256sums = 52f59c48bea9cf887224c56247f648d68beb7aa7af5a12d414748210c83c20ea
+
+pkgname = markitdown-bin

@@ -1,0 +1,16 @@
+pkgbase = sunsama-appimage
+	pkgdesc = The daily planner for elite professionals. Organize everything you need to do today in one place. Tasks, meetings, emails, you name it.
+	pkgver = 3.5.2
+	pkgrel = 1
+	url = https://sunsama.com/
+	arch = x86_64
+	license = custom:Commercial
+	depends = zlib
+	depends = hicolor-icon-theme
+	depends = fuse2
+	noextract = sunsama-appimage-3.5.2.AppImage
+	options = !strip
+	source_x86_64 = sunsama-appimage-3.5.2.AppImage::https://desktop.sunsama.com/linux/appImage/x64
+	sha256sums_x86_64 = 436234a727acd47ee6beff4a5c68f47e918f7870ad9e12f20e457a88931b6f3e
+
+pkgname = sunsama-appimage

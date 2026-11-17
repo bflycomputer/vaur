@@ -1,0 +1,19 @@
+pkgbase = python-xmlformatter
+	pkgdesc = CLI utility and Python library for formatting XML documents
+	pkgver = 0.2.9
+	pkgrel = 1
+	url = https://pypi.org/project/xmlformatter
+	arch = any
+	license = MIT
+	checkdepends = python-pytest
+	makedepends = python-build
+	makedepends = python-installer
+	makedepends = python-setuptools
+	makedepends = python-wheel
+	depends = python
+	provides = xmlformatter=0.2.9
+	conflicts = xmlformatter
+	source = xmlformatter-0.2.9.tar.gz::https://github.com/pamoller/xmlformatter/archive/refs/tags/v0.2.9.tar.gz
+	b2sums = dbd330258560cb9fa20d5ca026c285c50eaa663a71f0cb90244d8acee4490bd9be0605e5f1f11cae39fe648adc379c14c2be147f51b2ded5e425b7d4e3b54315
+
+pkgname = python-xmlformatter

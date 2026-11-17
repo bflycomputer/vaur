@@ -1,0 +1,27 @@
+pkgbase = android-x86-64-postgresql
+	pkgdesc = Sophisticated object-relational DBMS (Android x86-64)
+	pkgver = 18.1
+	pkgrel = 2
+	url = https://www.postgresql.org/
+	arch = any
+	groups = android-postgresql
+	license = custom:PostgreSQL
+	makedepends = android-configure
+	depends = android-x86-64-icu
+	depends = android-x86-64-libxml2
+	depends = android-x86-64-lz4
+	depends = android-x86-64-openssl
+	depends = android-x86-64-zlib
+	depends = android-x86-64-zstd
+	options = !strip
+	options = !buildflags
+	options = staticlibs
+	options = !emptydirs
+	source = https://ftp.postgresql.org/pub/source/v18.1/postgresql-18.1.tar.bz2
+	source = 0001-Fix-pthread_barrier.patch
+	source = 0002-Disable-nl_langinfo_l.patch
+	md5sums = 32f047dc587bbc90a4f68ea7b903485d
+	md5sums = 903e0cd9a270d3c0ef5123e9a77e13bb
+	md5sums = 907830da0b8cd05672b7ca6422798734
+
+pkgname = android-x86-64-postgresql

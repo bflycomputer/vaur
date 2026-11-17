@@ -1,0 +1,34 @@
+pkgbase = electron44-bin
+	pkgdesc = Build cross platform desktop apps with web technologies — prebuilt
+	pkgver = 44.11.3
+	pkgrel = 1
+	url = https://electronjs.org
+	arch = aarch64
+	arch = x86_64
+	license = MIT
+	license = LicenseRef-custom
+	depends = alsa-lib
+	depends = gtk3
+	depends = nss
+	optdepends = kde-cli-tools: file deletion support (kioclient5)
+	optdepends = pipewire: WebRTC desktop sharing under Wayland
+	optdepends = qt6-base: enable Qt6 with --enable-features=AllowQt
+	optdepends = gtk4: for --gtk-version=4 (GTK4 IME might work better on Wayland)
+	optdepends = trash-cli: file deletion support (trash-put)
+	optdepends = xdg-utils: open URLs with desktop's default (xdg-email, xdg-open)
+	provides = electron44=44.11.3
+	conflicts = electron44
+	noextract = electron44-chromedriver-44.11.3-x86_64.zip
+	noextract = electron44-44.11.3-x86_64.zip
+	source = electron44.sh
+	sha256sums = cea9f99f6d0a9a8bab239ffd2192dca3adf4f769b3123a2f366983c82d572ac9
+	source_aarch64 = electron44-chromedriver-44.11.3-aarch64.zip::https://github.com/electron/electron/releases/download/v44.11.3/chromedriver-v44.11.3-linux-arm64.zip
+	source_aarch64 = electron44-44.11.3-aarch64.zip::https://github.com/electron/electron/releases/download/v44.11.3/electron-v44.11.3-linux-arm64.zip
+	sha256sums_aarch64 = ed1b828a8db3e0df2b8c40fb418645ed4a8bcdf09a7f6dcc1eb30e83fea23ca4
+	sha256sums_aarch64 = 871c8056a78cb8d3fe6b09842cdda54552623818264eea47c82e93c18e4961e4
+	source_x86_64 = electron44-chromedriver-44.11.3-x86_64.zip::https://github.com/electron/electron/releases/download/v44.11.3/chromedriver-v44.11.3-linux-x64.zip
+	source_x86_64 = electron44-44.11.3-x86_64.zip::https://github.com/electron/electron/releases/download/v44.11.3/electron-v44.11.3-linux-x64.zip
+	sha256sums_x86_64 = c9ca047711246e70727084f875b609c76ee8a7b6a9f8bab660cb749d48f9c261
+	sha256sums_x86_64 = f2390c1e7803e5f4d59d46a92fd7067d0b13c237d0dec886b00e63d0078078d4
+
+pkgname = electron44-bin

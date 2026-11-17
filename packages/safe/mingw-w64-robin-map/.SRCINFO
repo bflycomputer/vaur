@@ -1,0 +1,18 @@
+pkgbase = mingw-w64-robin-map
+	pkgdesc = C++ implementation of a fast hash map and hash set using robin hood hashing (mingw-w64)
+	pkgver = 1.4.1
+	pkgrel = 1
+	url = https://github.com/Tessil/robin-map
+	arch = any
+	license = MIT
+	makedepends = mingw-w64-cmake
+	depends = mingw-w64-crt
+	conflicts = mingw-w64-robinmap
+	replaces = mingw-w64-robinmap
+	options = !strip
+	options = !buildflags
+	options = staticlibs
+	source = robin-map-1.4.1.tar.gz::https://github.com/Tessil/robin-map/archive/v1.4.1.tar.gz
+	sha256sums = 0e3f53a377fdcdc5f9fed7a4c0d4f99e82bbb64175233bd13427fef9a771f4a1
+
+pkgname = mingw-w64-robin-map

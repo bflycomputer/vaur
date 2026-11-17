@@ -1,0 +1,35 @@
+pkgbase = frp
+	pkgdesc = A fast reverse proxy to help you expose a local server behind a NAT or firewall to the internet.
+	pkgver = 0.72.0
+	pkgrel = 1
+	url = https://github.com/fatedier/frp
+	arch = x86_64
+	arch = i686
+	arch = arm
+	arch = armv6h
+	arch = armv7h
+	arch = aarch64
+	license = Apache-2.0
+	makedepends = go
+	makedepends = npm
+	depends = glibc
+	source = frp-0.72.0.tar.gz::https://github.com/fatedier/frp/archive/v0.72.0.tar.gz
+	source = frpc.service
+	source = frpc@.service
+	source = frps.service
+	source = frps@.service
+	sha512sums = c31806760e3351acf304d470535d3cb512f4f1b8602db6478535f10198d2a2ea2e753fc3030aaf5277f8f54f9278da654789b7f20379b361283daf3a5a0020a6
+	sha512sums = 32f62f961f4f6c4fa192c511b5c5217b296a926e16b2da665c2164729fe0ec0ce3d0ed3c4e223469bbf85bc1d9592b2e1d934712cbbf8e2818fd82dd3f747c3b
+	sha512sums = f1376736a8fa81d2a4dcf9252789ba34fb890a7df241148809b4f1fdc92f47db78397d49b61555f9bad6e5007422cc984c1713ef0604c52efb16d148476e182f
+	sha512sums = d4e39337ec4cc5c53408f9d9c1a703f09a35a6011de16c289361843ca9d219ed8393c1c24b90fbbb5ad5c0df7eee7d3ac88f93d0be80e6a2e8bca55f5045dae4
+	sha512sums = 9bfed0ca61558cbe889e1a6d51bdac682f24ad8294b15cc2913706f09defa330aaaa78deec44375966e699a65f77951c706ee18186eddf189a20f8372222f6aa
+
+pkgname = frpc
+	conflicts = frp
+	backup = etc/frp/.toml
+	backup = etc/frp/_full_example.toml
+
+pkgname = frps
+	conflicts = frp
+	backup = etc/frp/.toml
+	backup = etc/frp/_full_example.toml

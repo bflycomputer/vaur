@@ -1,0 +1,23 @@
+pkgbase = hyprpwcenter-git
+	pkgdesc = A GUI Pipewire control center
+	pkgver = 0.1.2.r10.gfd4fd52
+	pkgrel = 1
+	url = https://github.com/hyprwm/hyprpwcenter
+	arch = x86_64
+	arch = aarch64
+	license = BSD-3-Clause
+	makedepends = cmake
+	makedepends = git
+	makedepends = ninja
+	depends = hyprtoolkit-git
+	depends = hyprutils-git
+	depends = libdrm
+	depends = libpipewire
+	depends = pixman
+	optdepends = ttf-material-symbols-variable-git: Recommended font for icons
+	provides = hyprpwcenter=0.1.2
+	conflicts = hyprpwcenter
+	source = hyprpwcenter::git+https://github.com/hyprwm/hyprpwcenter.git
+	sha256sums = SKIP
+
+pkgname = hyprpwcenter-git

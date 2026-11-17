@@ -1,0 +1,16 @@
+pkgbase = quran-companion
+	pkgdesc = Free and open-source desktop Quran reader and player (binary release)
+	pkgver = 1.6.0
+	pkgrel = 1
+	url = https://github.com/0xzer0x/quran-companion
+	arch = x86_64
+	license = LGPL3
+	depends = fuse2
+	provides = quran-companion
+	conflicts = quran-companion-git
+	options = !strip
+	options = !debug
+	source = https://github.com/0xzer0x/quran-companion/releases/download/v1.6.0/Quran_Companion-1.6.0-x86_64.AppImage
+	b2sums = 48138b15960370055d7a6d78c0af4633211696e2d719c6e5d53030839b0988f1636bfb6effb8f000448247e1d87ee932dbe2c90c69976c4d73186182d2b1272a
+
+pkgname = quran-companion

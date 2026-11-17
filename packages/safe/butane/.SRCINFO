@@ -1,0 +1,16 @@
+pkgbase = butane
+	pkgdesc = Human readable Butane Configs into machine readable Ignition Configs Translator
+	pkgver = 0.29.0
+	pkgrel = 1
+	url = https://github.com/coreos/butane
+	arch = any
+	license = Apache-2.0
+	makedepends = git
+	makedepends = go
+	makedepends = make
+	source = git+https://github.com/coreos/butane.git#tag=v0.29.0
+	source = change-bin-dir.patch
+	sha256sums = 85b254d27c97452b6643baced44fd9bf88c11dc79f3f5dc7ff6f77fc271a1b89
+	sha256sums = bdb99494bf163a89269858f2aeb28b389837e9eb0b92b7b2c20e5a03f4941cde
+
+pkgname = butane

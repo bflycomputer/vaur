@@ -1,0 +1,18 @@
+pkgbase = emacs-with-editor
+	pkgdesc = Use the Emacsclient as the emacs of child processes
+	pkgver = 3.5.3
+	pkgrel = 1
+	url = https://github.com/magit/with-editor
+	install = emacs-with-editor.install
+	arch = any
+	license = GPL3
+	makedepends = git
+	depends = emacs
+	depends = emacs-async
+	depends = emacs-cond-let
+	depends = emacs-llama
+	conflicts = emacs-with-editor-git
+	source = https://github.com/magit/with-editor/archive/refs/tags/v3.5.3.tar.gz
+	sha256sums = 12f30b6356235962e91f38897413f0c65a981cfbf6b9f699efa3aa2636443adc
+
+pkgname = emacs-with-editor

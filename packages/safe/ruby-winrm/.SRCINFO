@@ -1,0 +1,23 @@
+pkgbase = ruby-winrm
+	pkgdesc = Ruby library for Windows Remote Management
+	pkgver = 2.4.2
+	pkgrel = 1
+	url = https://github.com/WinRb/WinRM
+	arch = any
+	license = Apache-2.0
+	depends = ruby
+	depends = ruby-builder
+	depends = ruby-erubi
+	depends = ruby-gssapi
+	depends = ruby-gyoku
+	depends = ruby-httpclient
+	depends = ruby-logging
+	depends = ruby-nori
+	depends = ruby-rubyntlm
+	depends = ruby-rexml
+	noextract = winrm-2.4.2.gem
+	options = !emptydirs
+	source = https://rubygems.org/downloads/winrm-2.4.2.gem
+	b2sums = 7d4de8fe1b8d8a0fb23d88323d802004addeb076a48d27e1e9c21298fa400f1adce43cbd4f1d1d653e0525cbf41d835fdb9570456f7adf095a5bced89e6ed4d6
+
+pkgname = ruby-winrm

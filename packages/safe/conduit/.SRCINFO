@@ -1,0 +1,24 @@
+pkgbase = conduit
+	pkgdesc = A simple, fast and reliable chat server powered by Matrix
+	pkgver = 0.10.17
+	pkgrel = 1
+	url = https://conduit.rs
+	arch = arm
+	arch = armv6h
+	arch = armv7h
+	arch = aarch64
+	arch = i686
+	arch = x86_64
+	license = Apache-2.0
+	makedepends = clang
+	makedepends = git
+	makedepends = rust
+	depends = gcc-libs
+	options = !lto
+	backup = etc/conduit.toml
+	source = conduit::git+https://gitlab.com/famedly/conduit.git#tag=v0.10.17
+	source = conduit.service
+	b2sums = 8c4e4b293f2fba31994fd104645dd861bd65df013e978101ad62fb51b09bd4e3f15f56a953510e3523c36a0abd11ef322932982e2ab0bd3c49a2d3dd771c8ff2
+	b2sums = 2fb72123f70b2521134a5cd92ff62d62f6122e2bae52ce02d821c3716f40bd92c59819bf82a84ebe80e4b9b066b98c7e6309359aeac734ae0f20d63b41906d56
+
+pkgname = conduit

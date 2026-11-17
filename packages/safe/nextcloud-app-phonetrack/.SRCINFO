@@ -1,0 +1,18 @@
+pkgbase = nextcloud-app-phonetrack
+	pkgdesc = Phone tracker and location sharer for Nextcloud
+	pkgver = 1.6.1
+	pkgrel = 1
+	url = https://github.com/julien-nc/phonetrack
+	arch = any
+	groups = nextcloud-apps
+	license = AGPL-3.0-or-later
+	makedepends = composer
+	makedepends = npm
+	makedepends = rsync
+	makedepends = yq
+	source = phonetrack-1.6.1.tar.gz::https://github.com/julien-nc/phonetrack/archive/v1.6.1.tar.gz
+	sha512sums = f3c44488f392496ca56d1693587bb15a7bcb3003f62cd91cdf8ed7ddb5cf90a5da1b5e2aed25a99573617608cf5138179b10e6316333104ec9c0676b4d3e9148
+
+pkgname = nextcloud-app-phonetrack
+	depends = nextcloud>=
+	depends = nextcloud<

@@ -1,0 +1,16 @@
+pkgbase = lazyrss
+	pkgdesc = A terminal-based RSS/Atom feed reader TUI inspired by lazygit
+	pkgver = 1.0.0
+	pkgrel = 0
+	url = https://github.com/sujaltv/lazyrss
+	arch = x86_64
+	arch = aarch64
+	license = MIT
+	makedepends = cargo
+	makedepends = gcc
+	depends = gcc-libs
+	depends = glibc
+	source = lazyrss-1.0.0.tar.gz::https://static.crates.io/crates/lazyrss/lazyrss-1.0.0.crate
+	sha256sums = 8285cf31c72f43948e17dd23116582ee5a8a821e276d54b43f5ef4ef713d1c64
+
+pkgname = lazyrss

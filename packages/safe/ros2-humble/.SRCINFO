@@ -1,0 +1,21 @@
+pkgbase = ros2-humble
+	pkgdesc = A set of software libraries and tools for building robot applications
+	pkgver = 2026.02.20
+	pkgrel = 1
+	url = https://docs.ros.org/en/humble/
+	install = ros2-humble.install
+	arch = x86_64
+	license = Apache
+	makedepends = cmake
+	makedepends = git
+	depends = ros2-arch-deps
+	depends = qt6-base
+	depends = nvidia-cg-toolkit
+	depends = assimp
+	depends = gmock
+	provides = ros2-humble-base
+	conflicts = ros2-humble-base
+	source = ros2::git+https://github.com/ros2/ros2#tag=release-humble-20260220
+	sha256sums = SKIP
+
+pkgname = ros2-humble

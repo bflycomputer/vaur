@@ -1,0 +1,16 @@
+pkgbase = ttf-plemoljp
+	pkgdesc = Plex Mono Language JP
+	pkgver = 3.1.0
+	pkgrel = 1
+	url = https://github.com/yuru7/PlemolJP
+	arch = any
+	license = custom:OFL
+	makedepends = fontforge
+	makedepends = python-fonttools
+	makedepends = python-ttfautohint-py
+	makedepends = python-setuptools
+	provides = ttf-font
+	source = ttf-plemoljp-3.1.0.tar.gz::https://github.com/yuru7/PlemolJP/archive/refs/tags/v3.1.0.tar.gz
+	sha256sums = ed397a85ab5956b43cd0620a72288432dac8d168dc501d2ca326f1de001b4423
+
+pkgname = ttf-plemoljp

@@ -1,0 +1,22 @@
+pkgbase = hyprshell-bin
+	pkgdesc = A modern GTK4-based window switcher and application launcher for Hyprland (binary release)
+	pkgver = 4.10.9
+	pkgrel = 1
+	url = https://github.com/h3rmt/hyprshell/
+	arch = x86_64
+	arch = aarch64
+	license = MIT
+	depends = hyprland
+	depends = gtk4-layer-shell
+	depends = gtk4
+	depends = libadwaita
+	depends = zstd
+	optdepends = org.freedesktop.secrets: Store clipboard encryption in the keyring
+	provides = hyprshell
+	conflicts = hyprshell
+	source_x86_64 = https://github.com/H3rmt/hyprshell/releases/download/v4.10.9/hyprshell-4.10.9-x86_64.tar.zst
+	sha256sums_x86_64 = dcc0fdad3abf80b64253340513f5d280f4c948aeeee7c96898d7f343f213ab2e
+	source_aarch64 = https://github.com/H3rmt/hyprshell/releases/download/v4.10.9/hyprshell-4.10.9-aarch64.tar.zst
+	sha256sums_aarch64 = 2082dfdf3d6e532a2cd2cb98584b3cd09ff8aed98c617c0c9488fe8e971abec8
+
+pkgname = hyprshell-bin

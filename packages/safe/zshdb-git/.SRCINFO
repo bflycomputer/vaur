@@ -1,0 +1,15 @@
+pkgbase = zshdb-git
+	pkgdesc = A debugger for zsh scripts.
+	pkgver = 1.1.4.r17.gc5e2cf3
+	pkgrel = 1
+	url = https://github.com/rocky/zshdb
+	arch = i686
+	arch = x86_64
+	license = GPL
+	makedepends = git
+	depends = zsh
+	provides = zshdb
+	source = git+https://github.com/rocky/zshdb.git
+	md5sums = SKIP
+
+pkgname = zshdb-git

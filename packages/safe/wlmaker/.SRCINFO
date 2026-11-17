@@ -1,0 +1,21 @@
+pkgbase = wlmaker
+	pkgdesc = Wayland compositor inspired by WindowMaker
+	pkgver = 0.8.1
+	pkgrel = 1
+	url = https://github.com/phkaeser/wlmaker
+	arch = x86_64
+	license = Apache-2.0
+	makedepends = cmake
+	makedepends = doxygen
+	makedepends = git
+	makedepends = wayland-protocols
+	depends = bash
+	depends = cairo
+	depends = libxkbcommon
+	depends = libxdg-basedir
+	depends = wlroots0.20
+	depends = xorg-xwayland
+	source = https://github.com/phkaeser/wlmaker/releases/download/v0.8.1/wlmaker-0.8.1.tar.gz
+	b2sums = 4013692f6d5b0bfaca4702aeae10bef92e2ed510e72cbb2cced9f5eea01e749fa482e0eb0584ec72e550108f87b41e9dbba21ced8bea46ab69ef9dee7b4f1d96
+
+pkgname = wlmaker

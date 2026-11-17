@@ -1,0 +1,19 @@
+pkgbase = arc-icon-theme-git
+	pkgdesc = Arc icon theme. Latest commit from the master branch on GitHub.
+	pkgver = 20161122
+	pkgrel = 2
+	url = https://github.com/horst3180/arc-icon-theme
+	arch = any
+	license = GPL3
+	makedepends = git
+	makedepends = automake
+	depends = gtk-update-icon-cache
+	depends = moka-icon-theme-git
+	provides = arc-icon-theme
+	conflicts = arc-icon-theme
+	replaces = arc-icon-theme
+	options = !strip
+	source = git+https://github.com/horst3180/arc-icon-theme.git#branch=master
+	sha256sums = SKIP
+
+pkgname = arc-icon-theme-git

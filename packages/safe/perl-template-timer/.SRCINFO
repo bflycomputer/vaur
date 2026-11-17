@@ -1,0 +1,16 @@
+pkgbase = perl-template-timer
+	pkgdesc = Rudimentary profiling for Template Toolkit
+	pkgver = 1.00
+	pkgrel = 5
+	url = https://metacpan.org/dist/Template-Timer
+	arch = any
+	license = Artistic-2.0
+	depends = perl
+	depends = perl-template-toolkit
+	depends = perl-test-simple
+	depends = perl-time-hires
+	options = !emptydirs
+	source = https://cpan.metacpan.org/authors/id/P/PE/PETDANCE/Template-Timer-1.00.tar.gz
+	sha256sums = b7314cb365209d93557b8054e0311ae8c3cb5d1c9d228d1eb3e3fc193a5b77b4
+
+pkgname = perl-template-timer

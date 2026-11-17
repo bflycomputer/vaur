@@ -1,0 +1,26 @@
+pkgbase = python-selenium-bin
+	pkgdesc = Python language bindings for Selenium WebDriver (build from wheel)
+	pkgver = 4.52.0
+	pkgrel = 1
+	url = https://github.com/SeleniumHQ/selenium
+	arch = x86_64
+	license = Apache-2.0
+	makedepends = python-installer
+	depends = bzip2
+	depends = gcc-libs
+	depends = glibc
+	depends = python
+	depends = python-certifi
+	depends = python-trio
+	depends = python-trio-websocket
+	depends = python-typing_extensions
+	depends = python-urllib3
+	depends = python-websocket-client
+	depends = zlib
+	provides = python-selenium
+	conflicts = python-selenium
+	options = !lto
+	source = https://files.pythonhosted.org/packages/py3/s/selenium/selenium-4.52.0-py3-none-any.whl
+	sha256sums = caa2860d486f71cdeb21fee3248c2f604bba590120dfb4d3d18c4d7cf97c6f1f
+
+pkgname = python-selenium-bin

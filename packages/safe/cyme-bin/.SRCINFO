@@ -1,0 +1,14 @@
+pkgbase = cyme-bin
+	pkgdesc = List system USB buses and devices; a modern cross-platform lsusb
+	pkgver = 3.0.2
+	pkgrel = 1
+	url = https://github.com/tuna-f1sh/cyme
+	arch = x86_64
+	arch = aarch64
+	license = GPL
+	source_x86_64 = cyme-bin-3.0.2.tar.gz::https://github.com/tuna-f1sh/cyme/releases/download/v3.0.2/cyme-v3.0.2-x86_64-unknown-linux-gnu.tar.gz
+	sha512sums_x86_64 = ad9a75b79d488a61e548d3eb890952501ac11250c7836c99209d90104b2cafba4a776ddbbff60a4dd1569c969d738795635b1012e8d335a5578c54dcf58d2acc
+	source_aarch64 = cyme-bin-3.0.2.tar.gz::https://github.com/tuna-f1sh/cyme/releases/download/v3.0.2/cyme-v3.0.2-aarch64-unknown-linux-gnu.tar.gz
+	sha512sums_aarch64 = e19a9cd067d41bdc677c1078ee072ef7793f3e2770f8583791579ff376940f8f557477074143ce3bcdc113336c98b83ddbee987118909812b4ba493ff8ad77f3
+
+pkgname = cyme-bin

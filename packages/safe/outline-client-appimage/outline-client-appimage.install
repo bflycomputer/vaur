@@ -1,0 +1,48 @@
+_notice() {
+    printf '\n\033[32;1m%s\033[1;37m%s\033[0m\n' "==>" " NOTICE: Consider switching to the DEB-based package!"
+
+    cat <<'EOF'
+
+    Outline Foundation has discontinued official AppImage builds
+    of Outline Client. The latest available AppImage is version 1.19,
+    and no further updates are expected.
+
+    For the latest version and continued updates, switch to the
+    DEB-based AUR package:
+
+    https://aur.archlinux.org/packages/outline-client-bin
+
+    Thank you for using Outline Client!
+
+EOF
+}
+
+post_install() {
+    _notice
+}
+
+post_upgrade() {
+    _notice
+}
+
+post_remove() {
+    # stop outline_proxy_controller
+    _proxy_service="outline_proxy_controller.service"
+    _proxy_controller_exist=$(systemctl is-enabled $_proxy_service)
+    if [ "$_proxy_controller_exist" != "not-found" ]
+    then
+        systemctl stop outline_proxy_controller.service 1>/dev/null 2>&1
+        systemctl disable outline_proxy_controller.service 1>/dev/null 2>&1
+    fi
+
+    # remove outline_proxy_controller
+    rm --force /etc/systemd/system/outline_proxy_controller.service
+    rm --force /usr/local/sbin/OutlineProxyController
+
+    # delete outline virtual netdev
+    _tun_exist=$(ip link | grep outline-tun0)
+    if [ ! -z "$_tun_exist" ]
+    then
+        ip link delete outline-tun0 1>/dev/null 2>&1
+    fi
+}

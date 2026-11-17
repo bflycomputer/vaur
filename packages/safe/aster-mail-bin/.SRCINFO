@@ -1,0 +1,16 @@
+pkgbase = aster-mail-bin
+	pkgdesc = Encrypted email client for Aster Mail
+	pkgver = 1.4.80
+	pkgrel = 1
+	url = https://github.com/Aster-Privacy/Aster-Mail
+	arch = x86_64
+	license = AGPL-3.0-only
+	provides = aster-mail
+	conflicts = aster-mail-appimage
+	conflicts = aster-mail-git
+	source = aster-mail-1.4.80-amd64.deb::https://github.com/Aster-Privacy/Aster-Mail/releases/download/v1.4.80/Aster-Mail-amd64.deb
+	source = https://raw.githubusercontent.com/Aster-Privacy/Aster-Mail/refs/heads/main/LICENSE
+	sha512sums = ee8c923d8fed5afbf97efd4d5765ca3309a8f628053887958bb106343943df5919d228bbd4d35b264a839e81f7ec825b17f6f5a8e948e14f93e22aadf44159fc
+	sha512sums = 3568a76677f3d55dbbc7fc33c4073b4714cc6f68d92cd842a9ca2b230e8bd2140e59c3fc3cce34be34ffed78d75ab6e9d991ba59bf7c4addde7fb96648d3375d
+
+pkgname = aster-mail-bin

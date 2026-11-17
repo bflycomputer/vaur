@@ -1,0 +1,25 @@
+pkgbase = wire-desktop-git
+	pkgdesc = End-to-end encrypted messenger with file sharing, voice calls and video conferences.
+	pkgver = 3.46.5382.r0.g4b3f44d
+	pkgrel = 1
+	url = https://wire.com/
+	arch = any
+	license = GPL-3.0-only
+	makedepends = git
+	makedepends = npm
+	makedepends = nvm
+	makedepends = yarn
+	makedepends = gendesk
+	makedepends = jq
+	depends = electron43
+	optdepends = emoji-font: colorful emoji
+	provides = wire-desktop
+	conflicts = wire-desktop
+	source = wire-desktop.git::git+https://github.com/wireapp/wire-desktop.git
+	source = wire-desktop.js
+	source = wire-desktop.sh
+	sha256sums = SKIP
+	sha256sums = 562897be8a17076176f8d985c0d7bc1c685f2e7c9b3a932339ce015963243627
+	sha256sums = ace275e253744ca62d2572776df26b947f3c89616239985003126db635fc300e
+
+pkgname = wire-desktop-git

@@ -1,0 +1,19 @@
+pkgbase = clipgrab
+	pkgdesc = A video downloader and converter for YouTube, Veoh, DailyMotion, MyVideo, ...
+	pkgver = 3.9.14
+	pkgrel = 1
+	url = https://clipgrab.org
+	arch = x86_64
+	license = GPL-3.0-only
+	depends = gcc-libs
+	depends = glibc
+	depends = qt5-base
+	depends = qt5-webengine
+	depends = yt-dlp
+	optdepends = ffmpeg: for the conversion functionality
+	source = https://download.clipgrab.org/clipgrab-3.9.14.tar.gz
+	source = clipgrab.desktop
+	sha256sums = d3e53731f9edaca05c5c860e15680ed2432dc5ad6c9a822acba5bc851f1ec836
+	sha256sums = 840910097d8c129ea12c395c4a33f562591e878e521c98fde8a7b3f9403aa23f
+
+pkgname = clipgrab

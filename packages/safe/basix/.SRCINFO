@@ -1,0 +1,18 @@
+pkgbase = basix
+	pkgdesc = FEniCS finite element basis evaluation library
+	pkgver = 0.11.0
+	pkgrel = 1
+	url = https://github.com/FEniCS/basix
+	arch = x86_64
+	license = MIT
+	makedepends = cmake
+	makedepends = doxygen
+	makedepends = texlive-plaingeneric
+	makedepends = texlive-fontsrecommended
+	makedepends = texlive-latexextra
+	depends = gcc-libs
+	depends = lapack
+	source = basix-0.11.0.tar.gz::https://github.com/FEniCS/basix/archive/v0.11.0.tar.gz
+	sha512sums = 2822efa94b43ce5e933861a596fd3ac251bb9e3622aada30890880d4096e119a1c992b5be8700741817b5d40e6d3786519c2f72180a085b4fa9b2bb8a2b5bf45
+
+pkgname = basix

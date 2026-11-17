@@ -1,0 +1,15 @@
+pkgbase = dinit
+	pkgdesc = Service monitoring / "init" system
+	pkgver = 0.22.1
+	pkgrel = 1
+	url = https://github.com/davmac314/dinit
+	arch = x86_64
+	arch = arm
+	arch = aarch64
+	license = Apache
+	makedepends = linux-headers
+	depends = libcap
+	source = dinit-0.22.1.tar.xz::https://github.com/davmac314/dinit/releases/download/v0.22.1/dinit-0.22.1.tar.xz
+	sha256sums = 959b35c171452ecfbc09379b516517dadd675350eebc57ca54aebedda05d9adf
+
+pkgname = dinit

@@ -1,0 +1,24 @@
+pkgbase = alps
+	pkgdesc = A simple and extensible webmail
+	pkgver = 2026.11.05
+	pkgrel = 1
+	url = https://github.com/migadu/alps
+	arch = i686
+	arch = x86_64
+	arch = armv6h
+	arch = armv7h
+	arch = aarch64
+	license = MIT
+	makedepends = git
+	makedepends = go
+	depends = glibc
+	options = !lto
+	backup = etc/alps.toml
+	source = alps-64f9503f83cd256cefa733dbcfdf7bbbd3269a25::git+https://github.com/migadu/alps.git#commit=64f9503f83cd256cefa733dbcfdf7bbbd3269a25
+	source = alps-system.service
+	source = alps-user.service
+	b2sums = 6c04d24b6142834f3c9949ef8b8f2a4c6c1215d7fab543da1c5aa7c4dc6a125f440bbdb33867114349b04aedf07d0bab98890da2b7680c5d6d1f8e8d974e639f
+	b2sums = f8a965be3570f8094d76b8d4617d8d985cd6f6eef76ac35f8b5603d6af39f5e326afb51d507cd5b459d80ca20154df4fe1bb4aba18a7004bda1e0f6bccb719d5
+	b2sums = f8b109b613bac65e8c707c94c2bd6e259e13cfb9e833c401a8546a0cb4507b9dc9a8d89091c3793ce602a280e22f5ae3dd66accf589710aaab388aa4546d0ff5
+
+pkgname = alps

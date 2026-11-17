@@ -1,0 +1,20 @@
+pkgbase = hedgemodmanager-bin
+	pkgdesc = A mod manager for Hedgehog Engine games on PC.
+	pkgver = 8.0.0.beta7
+	pkgrel = 1
+	url = https://github.com/hedge-dev/HedgeModManager
+	arch = x86_64
+	license = MIT
+	depends = dotnet-runtime-8.0
+	provides = hedgemodmanager
+	conflicts = hedgemodmanager
+	source = hedgemodmanager-8.0.0.beta7.tar.gz::https://github.com/hedge-dev/HedgeModManager/releases/download/8.0.0-beta7/HedgeModManager-linux-x64.tar.gz
+	source = hedgemodmanager.desktop::https://raw.githubusercontent.com/hedge-dev/HedgeModManager/refs/heads/main/flatpak/hedgemodmanager.desktop
+	source = hedgemodmanager.png::https://raw.githubusercontent.com/hedge-dev/HedgeModManager/refs/heads/main/flatpak/hedgemodmanager.png
+	source = LICENSE.md::https://raw.githubusercontent.com/hedge-dev/HedgeModManager/refs/heads/main/LICENSE.md
+	sha256sums = 9d66b1074693ba11198f8a707d5880e63e43a4bddf1d31552d12e0e74447204a
+	sha256sums = SKIP
+	sha256sums = SKIP
+	sha256sums = SKIP
+
+pkgname = hedgemodmanager-bin

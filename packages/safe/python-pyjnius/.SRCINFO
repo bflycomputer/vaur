@@ -1,0 +1,19 @@
+pkgbase = python-pyjnius
+	pkgdesc = Python module to access Java class as Python class, using JNI.
+	pkgver = 1.9.0
+	pkgrel = 1
+	url = https://github.com/kivy/pyjnius
+	arch = any
+	license = MIT
+	makedepends = cython
+	makedepends = python-setuptools
+	makedepends = python-build
+	makedepends = python-installer
+	makedepends = python-wheel
+	depends = python
+	depends = java-environment
+	depends = python-six
+	source = https://files.pythonhosted.org/packages/source/p/pyjnius/pyjnius-1.9.0.tar.gz
+	sha256sums = 038511848c8a4c6a85b8788274b7eec4b2c78ecd5651cd05b8ea864a42c22d64
+
+pkgname = python-pyjnius

@@ -1,0 +1,17 @@
+pkgbase = aimp-skin-gt
+	pkgdesc = AIMP skin: GT v1.005 (by samix)
+	pkgver = 20261014
+	pkgrel = 1
+	url = https://github.com/badcast/aimpskins
+	arch = any
+	license = custom
+	groups = AIMP_Skins
+	makedepends = libarchive
+	depends = aimp
+	noextract = aimp-skin-gt-892.archive
+	options = !strip
+	options = !debug
+	source = aimp-skin-gt-892.archive::https://aimp.ru/?do=catalog.download&id=892
+	sha256sums = SKIP
+
+pkgname = aimp-skin-gt

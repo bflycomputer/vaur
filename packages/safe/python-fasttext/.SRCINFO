@@ -1,0 +1,20 @@
+pkgbase = python-fasttext
+	pkgdesc = Library for fast text representation and classification – Python bindings
+	pkgver = 0.9.3
+	pkgrel = 2
+	url = https://github.com/facebookresearch/fastText
+	arch = x86_64
+	license = BSD-3-Clause
+	makedepends = pybind11
+	makedepends = python-build
+	makedepends = python-installer
+	makedepends = python-setuptools
+	makedepends = python-wheel
+	depends = python-numpy
+	depends = python-pytorch
+	depends = python-scipy
+	options = !debug
+	source = python-fasttext-0.9.3.tar.gz::https://files.pythonhosted.org/packages/source/f/fasttext/fasttext-0.9.3.tar.gz
+	b2sums = a24a891650ea12c50544a4baa0c3579ffe68fe2b28e5a43b35fb334113edce5a94fba987ddda1d35b78a93eed76e81d256c9480e3a6a8b85aed619522c889759
+
+pkgname = python-fasttext

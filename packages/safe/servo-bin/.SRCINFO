@@ -1,0 +1,24 @@
+pkgbase = servo-bin
+	pkgdesc = A prototype web browser engine written in the Rust language
+	pkgver = 0.7.0
+	pkgrel = 1
+	url = https://servo.org
+	arch = x86_64
+	license = MPL-2.0
+	depends = fontconfig
+	depends = glib2
+	depends = glibc
+	depends = gst-plugins-bad-libs
+	depends = gst-plugins-base-libs
+	depends = gstreamer
+	depends = hicolor-icon-theme
+	depends = libgcc
+	depends = libstdc++
+	depends = systemd-libs
+	depends = zlib
+	provides = servo
+	conflicts = servo
+	source = servo-bin-0.7.0.tar.gz::https://github.com/servo/servo/releases/download/v0.7.0/servo-x86_64-linux-gnu.tar.gz
+	sha256sums = 728eba1be1cc1851e05dfaa90e18f98ab8644dd2355bedb0b8a5e89795ebe333
+
+pkgname = servo-bin

@@ -1,0 +1,22 @@
+pkgbase = kolossus-launcher
+	pkgdesc = Kolossus Launcher, to download the latest version of the IFSCL.
+	pkgver = 200_8
+	pkgrel = 2
+	url = https://en.codelyoko.fr/ifscl/
+	install = kolossus-launcher.install
+	arch = x86_64
+	license = custom
+	makedepends = zip
+	makedepends = unzip
+	depends = bash
+	noextract = Kolossus_200_8_Linux.zip
+	source = https://ifscl.b-cdn.net/kolossus/Kolossus_200_8_Linux.zip
+	source = Kolossus-Launcher.desktop
+	source = install.sh
+	source = kolossus-launcher.install
+	md5sums = d5a8fb999105b008aa8572792697c18e
+	md5sums = 51d205515237b6d61ed7ed3379ed6d5f
+	md5sums = 07976c32fd38c38b1221580ba59c37ee
+	md5sums = 6cbd8a292f3700ffe4a1150d607542cc
+
+pkgname = kolossus-launcher

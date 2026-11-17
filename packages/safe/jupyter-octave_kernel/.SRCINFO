@@ -1,0 +1,22 @@
+pkgbase = jupyter-octave_kernel
+	pkgdesc = A Jupyter kernel for Octave
+	pkgver = 1.1.1
+	pkgrel = 1
+	url = https://github.com/Calysto/octave_kernel
+	arch = any
+	license = BSD-3-Clause
+	checkdepends = python-pytest
+	makedepends = python-build
+	makedepends = python-hatchling
+	makedepends = python-installer
+	depends = jupyter-metakernel
+	depends = octave
+	depends = python-ipykernel
+	depends = python-jupyter-client
+	depends = python-rpds-py
+	optdepends = gnuplot: for making plots
+	optdepends = jupyterlab: JupyterLab computational environment
+	source = jupyter-octave_kernel-1.1.1.tar.gz::https://github.com/Calysto/octave_kernel/archive/v1.1.1.tar.gz
+	b2sums = 0191d04c2c7f48a6e8bb3b6c88cb657aa776612f018545db2dacb7d6b8e801a10f24f25b8c583f5b4ca5720811d82f0e143ace8835b1e0e524f39625229ba362
+
+pkgname = jupyter-octave_kernel

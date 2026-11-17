@@ -1,0 +1,17 @@
+pkgbase = minizinc-ide
+	pkgdesc = Integrated development environment for the high-level constraint modelling language MiniZinc
+	pkgver = 2.10.0
+	pkgrel = 1
+	url = https://github.com/MiniZinc/MiniZincIDE
+	arch = x86_64
+	license = MPL-2.0
+	makedepends = git
+	depends = glibc
+	depends = libgcc
+	depends = libstdc++
+	depends = qt6-base
+	depends = qt6-websockets
+	source = git+https://github.com/MiniZinc/MiniZincIDE.git#tag=2.10.0
+	sha256sums = dd1a6db6ec1fb2840b2e43e349922dfef0048846e7ef7fde2293bf2ff1043974
+
+pkgname = minizinc-ide

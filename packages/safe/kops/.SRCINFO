@@ -1,0 +1,12 @@
+pkgbase = kops
+	pkgdesc = Kubernetes Operations - Production Grade K8s Installation, Upgrades, and Management (build from src)
+	pkgver = 1.37.0
+	pkgrel = 1
+	url = https://github.com/kubernetes/kops
+	arch = x86_64
+	license = Apache-2.0
+	makedepends = go
+	source = kops-1.37.0.tar.gz::https://github.com/kubernetes/kops/archive/refs/tags/v1.37.0.tar.gz
+	sha256sums = 3e393baa5e8461429cca56118f4dd2c371735d7750429bf7792d4e83bb8feb93
+
+pkgname = kops

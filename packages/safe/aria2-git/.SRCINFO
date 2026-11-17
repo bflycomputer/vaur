@@ -1,0 +1,24 @@
+pkgbase = aria2-git
+	pkgdesc = Download utility that supports HTTP(S), FTP, BitTorrent, and Metalink
+	pkgver = 1.37.0.r38.gdc89cd3d
+	pkgrel = 1
+	url = https://aria2.github.io
+	arch = i686
+	arch = x86_64
+	license = GPL-2.0-only
+	checkdepends = cppunit
+	makedepends = git
+	depends = gnutls
+	depends = libxml2
+	depends = sqlite
+	depends = c-ares
+	depends = ca-certificates
+	depends = libssh2
+	provides = aria2=1.37.0.r38
+	conflicts = aria2
+	source = aria2-git::git+https://github.com/aria2/aria2.git
+	source = nettle-4.patch
+	sha512sums = SKIP
+	sha512sums = b3c2133debdaf986568f5a2e96380a5d898074346d8a4cd9b2236d8c5c93f55a73e3db4545f17a759880e998058ad677d717cd3445ea43e91bd1b4966f7ff092
+
+pkgname = aria2-git

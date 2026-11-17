@@ -1,0 +1,21 @@
+pkgbase = wretch-bin
+	pkgdesc = A simple Fetch CLI program Built with Rust
+	pkgver = 1.4.1
+	pkgrel = 1
+	url = https://github.com/TheSillyBoi/wretch
+	arch = x86_64
+	license = GPL-3.0
+	depends = gcc-libs
+	depends = glibc
+	provides = wretch
+	conflicts = wretch
+	source = LICENSE-1.4.1::https://raw.githubusercontent.com/TheSillyBoi/wretch/v1.4.1/LICENSE
+	source = README-1.4.1.md::https://raw.githubusercontent.com/TheSillyBoi/wretch/v1.4.1/README.md
+	source = CHANGELOG-1.4.1.md::https://raw.githubusercontent.com/TheSillyBoi/wretch/v1.4.1/CHANGELOG.md
+	sha256sums = f12c6f6b5b0accd597242e5c91fb886d89442197119da9b96a6a96bc7de06243
+	sha256sums = 7e55751225a2d5cc9ce3730729b5095b32c904f2a667809fb8bea6f4daca953f
+	sha256sums = ca9d64280219f04dc518c1d9defe0c61f6649cbbd352f77780430d8e3a2ae37e
+	source_x86_64 = wretch-1.4.1::https://github.com/TheSillyBoi/wretch/releases/download/v1.4.1/wretch-release-1.4.1-linux
+	sha256sums_x86_64 = 1828a38341e768cd1d14cb6e0f54cf9531ca2d9ff6ed2e142164e01e67e9fb6b
+
+pkgname = wretch-bin

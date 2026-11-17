@@ -1,0 +1,25 @@
+pkgbase = obsidianctl
+	pkgdesc = ObsidianOS's special program to manage A/B Partitions
+	pkgver = 3.0.0
+	pkgrel = 0
+	url = https://github.com/Obsidian-OS/obsidianctl
+	arch = any
+	license = MIT
+	makedepends = make
+	depends = python
+	depends = efibootmgr
+	depends = parted
+	depends = dosfstools
+	depends = squashfs-tools
+	depends = rsync
+	depends = coreutils
+	depends = e2fsprogs
+	depends = systemd
+	depends = util-linux
+	depends = procps-ng
+	provides = obsidianctl
+	conflicts = obsidianctl-git
+	source = https://github.com/Obsidian-OS/obsidianctl/archive/refs/tags/v3.0.0.tar.gz
+	sha256sums = acb807a61b686f3443660c4e1f80cec5b9930f5c2aa92c923635c7c9d9d8a488
+
+pkgname = obsidianctl

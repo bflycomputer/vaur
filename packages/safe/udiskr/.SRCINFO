@@ -1,0 +1,15 @@
+pkgbase = udiskr
+	pkgdesc = Lightweight alternative to udiskie
+	pkgver = 0.1.1
+	pkgrel = 1
+	url = https://github.com/uriib/udiskr
+	arch = x86_64
+	arch = aarch64
+	license = MIT
+	makedepends = cargo-nightly
+	depends = udisks2
+	optdepends = xdg-utils: open directory
+	source = https://github.com/uriib/udiskr/archive/refs/tags/v0.1.1.tar.gz
+	sha256sums = da8b5b030c122791ce5f23def660b5dc01665ce8d684d9e58ffbb21af322df49
+
+pkgname = udiskr

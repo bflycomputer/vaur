@@ -1,0 +1,20 @@
+pkgbase = ngraph-gtk
+	pkgdesc = A tool for creating scientific 2-dimensional graphs
+	pkgver = 6.10.00
+	pkgrel = 1
+	url = https://github.com/htrb/ngraph-gtk/
+	arch = x86_64
+	license = GPL-2.0-or-later
+	depends = gsl
+	depends = graphene
+	depends = gtk4
+	depends = gtksourceview5
+	depends = vulkan-icd-loader
+	depends = ruby
+	depends = minizip
+	optdepends = ttf-liberation: alternative to Times, Arial, and Courier
+	options = !makeflags
+	source = https://github.com/htrb/ngraph-gtk/releases/download/v6.10.00/ngraph-gtk-6.10.00.tar.gz
+	sha256sums = e791c7e2fd5b8f1c833c8b03018e6a7009f08537bf9b6b9eee7d6015f92874f7
+
+pkgname = ngraph-gtk

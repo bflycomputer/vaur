@@ -1,0 +1,17 @@
+pkgbase = aimp-skin-sharp-gf-777
+	pkgdesc = AIMP skin: Sharp GF-777 v1.13 (by McClaud)
+	pkgver = 20261014
+	pkgrel = 1
+	url = https://github.com/badcast/aimpskins
+	arch = any
+	license = custom
+	groups = AIMP_Skins
+	makedepends = libarchive
+	depends = aimp
+	noextract = aimp-skin-sharp-gf-777-1261.archive
+	options = !strip
+	options = !debug
+	source = aimp-skin-sharp-gf-777-1261.archive::https://aimp.ru/?do=catalog.download&id=1261
+	sha256sums = SKIP
+
+pkgname = aimp-skin-sharp-gf-777

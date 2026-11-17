@@ -1,0 +1,21 @@
+pkgbase = bruno-bin
+	pkgdesc = Opensource API Client for Exploring and Testing APIs
+	pkgver = 4.3.0
+	pkgrel = 1
+	url = https://www.usebruno.com/
+	arch = x86_64
+	license = MIT
+	depends = c-ares
+	depends = gtk3
+	depends = libevent
+	depends = nss
+	depends = wayland
+	depends = alsa-lib
+	provides = bruno
+	conflicts = bruno
+	source = https://github.com/usebruno/bruno/releases/download/v4.3.0/bruno_4.3.0_amd64_linux.deb
+	source = LICENSE-4.3.0::https://raw.githubusercontent.com/usebruno/bruno/v4.3.0/license.md
+	sha256sums = 45117e3cc3c221801d10c8984c8e796f11bdf16d28e3a51b35e976603d3c3a02
+	sha256sums = 8891070a847e5047bf77d38d88d7dfbab1beab41e37c802b9f5b23f2bbb9c7be
+
+pkgname = bruno-bin

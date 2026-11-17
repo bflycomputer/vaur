@@ -1,0 +1,26 @@
+pkgbase = beersmith
+	pkgdesc = Complete software suite for brewers
+	pkgver = 4.0.22
+	pkgrel = 1
+	url = https://beersmith.com
+	arch = x86_64
+	license = commercial
+	source_x86_64 = https://beersmith4.s3.amazonaws.com/BeerSmith-4.0.22_amd64.deb
+	sha256sums_x86_64 = f42bcff3c47d37e57dee7ea66bfd1f540096f0bc99e133568cf636c4617881d8
+
+pkgname = beersmith
+	depends = cairo
+	depends = fontconfig
+	depends = gcc-libs
+	depends = gdk-pixbuf2
+	depends = glib2
+	depends = glibc
+	depends = gtk3
+	depends = libpng
+	depends = libsm
+	depends = libx11
+	depends = libxxf86vm
+	depends = openssl
+	depends = pango
+	depends = webkit2gtk-4.1
+	depends = zlib

@@ -1,0 +1,18 @@
+pkgbase = dstask
+	pkgdesc = Git-powered terminal-based todo/note manager with full markdown note for each task
+	pkgver = 1.0.1
+	pkgrel = 2
+	url = https://github.com/naggie/dstask
+	arch = aarch64
+	arch = armv6h
+	arch = armv7h
+	arch = i686
+	arch = x86_64
+	license = MIT
+	makedepends = git
+	makedepends = go
+	depends = glibc
+	source = dstask-1.0.1.tar.gz::https://github.com/naggie/dstask/archive/refs/tags/v1.0.1.tar.gz
+	sha256sums = afca526d049874e2609d91c0e5f186d614c684ec13b2fe517e00ec4eeb4f70da
+
+pkgname = dstask

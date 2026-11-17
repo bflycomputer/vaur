@@ -1,0 +1,14 @@
+pkgbase = vacuumtube
+	pkgdesc = Unofficial wrapper of YouTube Leanback with a built-in adblocker and minor enhancements.
+	pkgver = 2.1.0
+	pkgrel = 1
+	url = https://github.com/shy1132/VacuumTube
+	arch = any
+	license = MIT
+	makedepends = nvm
+	depends = electron
+	options = !strip
+	source = vacuumtube-2.1.0.tar.gz::https://github.com/shy1132/VacuumTube/archive/refs/tags/v2.1.0.tar.gz
+	sha256sums = 2ff5bd72e89fb70143d3927af10d98739b0601875e2dff44efe340ecc5fce86a
+
+pkgname = vacuumtube

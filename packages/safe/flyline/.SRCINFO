@@ -1,0 +1,17 @@
+pkgbase = flyline
+	pkgdesc = A Bash plugin to replace readline for a modern line editing experience
+	pkgver = 1.10.0
+	pkgrel = 1
+	url = https://github.com/HalFrgrd/flyline
+	install = flyline.install
+	arch = x86_64
+	license = MIT
+	license = GPL-3.0-only
+	makedepends = cargo
+	depends = bash
+	depends = glibc
+	depends = libgcc
+	source = https://github.com/HalFrgrd/flyline/archive/refs/tags/v1.10.0/flyline-1.10.0.tar.gz
+	sha256sums = 3da007554eed359ef8a0e05875ac9a3c5d251dbce8f50cdc0e864e72a54b3199
+
+pkgname = flyline

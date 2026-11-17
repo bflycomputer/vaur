@@ -1,0 +1,27 @@
+pkgbase = python-weaviate-client
+	pkgdesc = A python native client for easy interaction with a Weaviate instance.
+	pkgver = 4.24.1
+	pkgrel = 1
+	url = https://github.com/weaviate/weaviate-python-client
+	arch = any
+	license = BSD-3-Clause
+	makedepends = git
+	makedepends = python-build
+	makedepends = python-installer
+	makedepends = python-setuptools
+	makedepends = python-wheel
+	makedepends = python-setuptools-scm
+	depends = python
+	depends = python-httpx
+	depends = python-validators
+	depends = python-authlib
+	depends = python-pydantic
+	depends = python-grpcio
+	depends = python-protobuf
+	depends = python-deprecation
+	optdepends = weaviate
+	source = python-weaviate-client::git+https://github.com/weaviate/weaviate-python-client#commit=4c4599f5?signed
+	validpgpkeys = 968479A1AFF927E37D1A566BB5690EEEBB952194
+	sha256sums = 7570ca353b238085cd34200419066c6dd045fab1c67ec844c92c4f6b0b3e8b6d
+
+pkgname = python-weaviate-client

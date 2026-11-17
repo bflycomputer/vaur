@@ -1,0 +1,26 @@
+pkgbase = qdl-bin
+	pkgdesc = Tool to communicate with Qualcomm System On a Chip bootroms to install or execute code
+	pkgver = 2.9.1
+	pkgrel = 1
+	url = https://github.com/linux-msm/qdl
+	arch = aarch64
+	arch = x86_64
+	license = BSD-3-Clause
+	depends = glibc
+	depends = libusb
+	depends = libxml2-legacy
+	depends = bzip2
+	depends = openssl
+	depends = zlib
+	provides = qdl
+	conflicts = qdl
+	source = qdl-2.9.1-README.md::https://github.com/linux-msm/qdl/raw/refs/tags/v2.9.1/README.md
+	source = qdl-2.9.1-LICENSE::https://github.com/linux-msm/qdl/raw/refs/tags/v2.9.1/LICENSE
+	sha256sums = 01b8598cec284ac16bf950b1856b0ea1023d5e2df3a0aa961ec550908922538c
+	sha256sums = 85814c88fc75be2523c03551ee2abefc0c30b423edda343197796e0c0e168058
+	source_aarch64 = https://github.com/linux-msm/qdl/releases/download/v2.9.1/qdl-binary-ubuntu-24-arm64-v2.9.1.zip
+	sha256sums_aarch64 = 517306dc7c762b121bda50b21741f287ac41965fb705f5eae160505c710d32e7
+	source_x86_64 = https://github.com/linux-msm/qdl/releases/download/v2.9.1/qdl-binary-ubuntu-24-x64-v2.9.1.zip
+	sha256sums_x86_64 = dc13cc536c84f2091e4751c65e3fbb373dae05edf9707435181813561227fee3
+
+pkgname = qdl-bin

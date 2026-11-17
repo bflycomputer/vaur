@@ -1,0 +1,21 @@
+pkgbase = pathaction
+	pkgdesc = A file execution router that uses YAML rules to determine which commands to execute on files and directories
+	pkgver = 1.1.3
+	pkgrel = 1
+	url = https://github.com/jamescherti/pathaction
+	arch = any
+	license = GPL-3.0-only
+	makedepends = python-build
+	makedepends = python-installer
+	makedepends = python-setuptools
+	makedepends = python-pytest
+	makedepends = python-pytest-cov
+	depends = python
+	depends = python-colorama
+	depends = python-jinja
+	depends = python-schema
+	depends = python-yaml
+	source = pathaction-1.1.3.tar.gz::https://github.com/jamescherti/pathaction/archive/v1.1.3.tar.gz
+	sha256sums = 0ee1540ca13ba5c05f2fbeb4e16d25e8c00c73a6ec13361be87b798fb1e4cd36
+
+pkgname = pathaction

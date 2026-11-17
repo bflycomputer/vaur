@@ -1,0 +1,18 @@
+pkgbase = python-daphne
+	pkgdesc = HTTP, HTTP2 and WebSocket protocol server for ASGI, and developed to power Django Channels
+	pkgver = 4.2.1
+	pkgrel = 3
+	url = https://github.com/django/daphne
+	arch = any
+	license = BSD
+	makedepends = python-build
+	makedepends = python-wheel
+	makedepends = python-installer
+	depends = python
+	depends = python-asgiref
+	depends = python-twisted
+	depends = python-autobahn
+	source = https://pypi.io/packages/source/d/daphne/daphne-4.2.1.tar.gz
+	sha256sums = 5f898e700a1fda7addf1541d7c328606415e96a7bd768405f0463c312fcb31b3
+
+pkgname = python-daphne

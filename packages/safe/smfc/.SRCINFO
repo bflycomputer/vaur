@@ -1,0 +1,30 @@
+pkgbase = smfc
+	pkgdesc = Supermicro fan control systemd service for Linux (home) servers
+	pkgver = 6.5.0
+	pkgrel = 1
+	url = https://github.com/petersulyok/smfc
+	install = smfc.install
+	arch = any
+	license = GPL-3.0-only
+	checkdepends = python-pytest
+	checkdepends = python-pytest-mock
+	checkdepends = python-mock
+	checkdepends = python-pyudev
+	makedepends = python-build
+	makedepends = python-installer
+	makedepends = python-wheel
+	makedepends = python-setuptools
+	depends = python
+	depends = python-pyudev
+	depends = ipmitool
+	optdepends = smartmontools: SAS/SCSI disk temperatures and standby guard feature
+	optdepends = nvidia-utils: NVIDIA GPU fan controller (gpu_type=nvidia)
+	optdepends = rocm-smi-lib: AMD GPU fan controller (gpu_type=amd)
+	backup = etc/smfc/smfc.conf
+	backup = etc/default/smfc
+	source = smfc-6.5.0.tar.gz::https://github.com/petersulyok/smfc/archive/refs/tags/v6.5.0.tar.gz
+	sha256sums = 8fbad75eb0c15c54217724c4763e69f44132141ed4d35e9b0ad6d4ee14f9f102
+	sha512sums = 4c683138733e0471752128b7ceecbb771d042bed0b18ecfb4743976657851ba0562227b168456126b6f7f7454fa089ce3e42bdfd3026cad1e73f85b91018ffa6
+	b2sums = e137db11eb094d464ef9c3a594399705ab9daf6873847cb3883b61434c2e8d27be82bc8350a89130ce59012598b548ad1bcc6194b448ebc2a5b16b8bf2ff76f8
+
+pkgname = smfc

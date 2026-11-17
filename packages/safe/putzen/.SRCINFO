@@ -1,0 +1,16 @@
+pkgbase = putzen
+	pkgdesc = It helps keeping your disk clean of build and dependency artifacts safely.
+	pkgver = 3.3.3
+	pkgrel = 1
+	url = https://github.com/sassman/putzen-rs
+	arch = x86_64
+	license = GPL-3.0-or-later
+	makedepends = cargo
+	depends = glibc
+	depends = libgcc
+	provides = putzen
+	options = !lto
+	source = putzen-3.3.3.tgz::https://github.com/sassman/putzen-rs/archive/v3.3.3.tar.gz
+	sha256sums = 7c402d8e3f33e38ea58986639e55fa1f2968c98365456d087c92599540eb11ee
+
+pkgname = putzen

@@ -1,0 +1,19 @@
+pkgbase = python-appium-python-client
+	pkgdesc = Python language bindings for Appium
+	pkgver = 6.1.7
+	pkgrel = 1
+	url = https://github.com/appium/python-client
+	arch = any
+	license = Apache-2.0
+	makedepends = python-build
+	makedepends = python-installer
+	makedepends = python-wheel
+	makedepends = python-setuptools
+	makedepends = python-hatchling
+	depends = python
+	depends = python-selenium
+	depends = python-typing_extensions
+	source = python-appium-python-client-6.1.7.tar.gz::https://github.com/appium/python-client/archive/v6.1.7.tar.gz
+	sha256sums = 68222b4978a27d6bccaeb6c6c5ce911e1cd2fd3c462f4c99b02ea7861a4f641f
+
+pkgname = python-appium-python-client

@@ -1,0 +1,24 @@
+pkgbase = hytale-f2p-git
+	pkgdesc = Hytale-F2P - unofficial Hytale Launcher for free to play with multiplayer support (This project has been superseded by F2P Evo. Download the new launcher: https://git.sanhost.net/sanasol/f2p-evo/releases/latest)
+	pkgver = 2.4.8.r516.ga2b60ba
+	pkgrel = 1
+	url = https://git.sanhost.net/sanasol/hytale-f2p
+	arch = x86_64
+	license = custom
+	makedepends = npm
+	makedepends = jq
+	makedepends = git
+	makedepends = libxcrypt-compat
+	makedepends = nodejs
+	makedepends = electron-builder
+	depends = at-spi2-core
+	depends = gtk3
+	provides = hytale-f2p-git
+	conflicts = Hytale-F2P-git
+	replaces = Hytale-F2P-git
+	source = git+https://git.sanhost.net/sanasol/hytale-f2p.git
+	source = Hytale-F2P.desktop
+	sha256sums = SKIP
+	sha256sums = f1856d4d02f2c66b565e8980dae540c864d7b32d5a1d94c89dc785795b724797
+
+pkgname = hytale-f2p-git

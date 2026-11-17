@@ -1,0 +1,19 @@
+pkgbase = tubeup
+	pkgdesc = Youtube (and other video site) to Internet Archive Uploader
+	pkgver = 2026.5.8
+	pkgrel = 1
+	url = https://github.com/bibanon/tubeup
+	arch = any
+	license = GPL-3.0-or-later
+	makedepends = python-build
+	makedepends = python-installer
+	makedepends = python-setuptools
+	makedepends = python-wheel
+	depends = python
+	depends = python-docopt
+	depends = python-internetarchive
+	depends = yt-dlp
+	source = tubeup-2026.5.8.tar.gz::https://github.com/bibanon/tubeup/archive/2026.5.8.tar.gz
+	sha256sums = f5bc9195312087de29ca98f7532f800d98174a5f11764522ea3768cc420cb234
+
+pkgname = tubeup

@@ -1,0 +1,18 @@
+pkgbase = comcom32
+	pkgdesc = 64 bit command interpreter for fdpp and dosemu2
+	pkgver = 0.0.0.5
+	pkgrel = 1
+	url = https://github.com/dosemu2/comcom64
+	arch = any
+	license = GPL-3.0-or-later
+	makedepends = dj64
+	makedepends = git
+	makedepends = thunk_gen
+	makedepends = djstub
+	provides = comcom64=0.0.0.5
+	conflicts = comcom64
+	source = comcom64-0.5.tar.gz::https://github.com/dosemu2/comcom64/archive/0.5.tar.gz
+	md5sums = bcfbe063b1163ae2853680a9d3b8a11b
+	sha256sums = 7dd7f5db57309fdd25e13dc47f23eeeb5b85260aae9d9618ba6f1ea47c6fb13a
+
+pkgname = comcom32

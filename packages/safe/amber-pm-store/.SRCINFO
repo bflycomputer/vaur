@@ -1,0 +1,26 @@
+pkgbase = amber-pm-store
+	pkgdesc = Get apps and run in Amber-PM container
+	pkgver = 1.2.0
+	pkgrel = 1
+	url = https://github.com/elysia-best/apm-app-store
+	install = amber-pm-store.install
+	arch = x86_64
+	arch = aarch64
+	license = custom
+	depends = amber-package-manager
+	depends = gtk3
+	depends = libnotify
+	depends = nss
+	depends = libxss
+	depends = libxtst
+	depends = xdg-utils
+	depends = at-spi2-core
+	depends = util-linux
+	depends = libsecret
+	depends = shared-mime-info
+	source_x86_64 = https://github.com/elysia-best/apm-app-store/releases/download/v1.2.0/apm-store_1.2.0_linux_amd64.deb
+	sha256sums_x86_64 = b660cc780bda6f37151884dfff0744ecc340c6c7a1e1fbfd078e1a06dd27513c
+	source_aarch64 = https://github.com/elysia-best/apm-app-store/releases/download/v1.2.0/apm-store_1.2.0_linux_arm64.deb
+	sha256sums_aarch64 = 299f3d75159c22cf65421978f713acd7bb6830f801d4bc7b78c1407f374537ea
+
+pkgname = amber-pm-store

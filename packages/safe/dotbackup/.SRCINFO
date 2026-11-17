@@ -1,0 +1,16 @@
+pkgbase = dotbackup
+	pkgdesc = Dotfile backup utility
+	pkgver = 2.2.0
+	pkgrel = 1
+	url = https://github.com/jaxvanyang/dotbackup.rs
+	arch = x86_64
+	license = MIT
+	makedepends = cargo
+	makedepends = just
+	makedepends = scdoc
+	depends = gcc-libs
+	depends = glibc
+	source = dotbackup.rs-2.2.0.tar.gz::https://github.com/jaxvanyang/dotbackup.rs/archive/refs/tags/v2.2.0.tar.gz
+	sha256sums = ee0a5e562f3fa08495988bb53a8f8b9ce6d692140f7dae628c2eb4699ee320bb
+
+pkgname = dotbackup

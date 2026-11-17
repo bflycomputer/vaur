@@ -1,0 +1,20 @@
+pkgbase = redumper
+	pkgdesc = Low level CD dumper utility
+	pkgver = 773
+	pkgrel = 1
+	url = https://github.com/superg/redumper
+	arch = x86_64
+	license = GPL-3.0-only
+	makedepends = base-devel
+	makedepends = cmake
+	makedepends = ninja
+	makedepends = llvm
+	makedepends = clang
+	makedepends = lld
+	makedepends = git
+	depends = libc++
+	depends = libc++abi
+	source = redumper-773.tar.gz::https://github.com/superg/redumper/archive/refs/tags/b773.tar.gz
+	sha256sums = 6f096cbc5fd9fd3f227b1f0536e5ebdf88c1dddada40605ca887f6b69fac2bf1
+
+pkgname = redumper

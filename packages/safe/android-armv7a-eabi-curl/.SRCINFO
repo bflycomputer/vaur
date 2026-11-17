@@ -1,0 +1,26 @@
+pkgbase = android-armv7a-eabi-curl
+	pkgdesc = An URL retrival utility and library (Android armv7a-eabi)
+	pkgver = 8.22.0
+	pkgrel = 1
+	url = https://curl.haxx.se
+	arch = any
+	groups = android-curl
+	license = MIT
+	makedepends = android-configure
+	depends = android-armv7a-eabi-brotli
+	depends = android-armv7a-eabi-libidn2
+	depends = android-armv7a-eabi-libnghttp2
+	depends = android-armv7a-eabi-libnghttp3
+	depends = android-armv7a-eabi-libpsl
+	depends = android-armv7a-eabi-libssh2
+	depends = android-armv7a-eabi-openssl
+	depends = android-armv7a-eabi-zstd
+	depends = android-armv7a-eabi-zlib
+	options = !strip
+	options = !buildflags
+	options = staticlibs
+	options = !emptydirs
+	source = https://curl.haxx.se/download/curl-8.22.0.tar.bz2
+	md5sums = 3f6862e123fa4203667d1253ceb2d89c
+
+pkgname = android-armv7a-eabi-curl

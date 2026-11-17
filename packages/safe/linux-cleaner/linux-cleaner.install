@@ -1,0 +1,22 @@
+post_install() {
+    cat <<'AURGEN_MESSAGES'
+==> linux-cleaner: nothing was enabled.
+    Preview what would be removed:  cleaner --dry-run
+    Optional daily cleanup (03:00), per user:
+      systemctl --user enable --now linux-cleaner-clean.timer
+    Cleanup deletes permanently unless LINUX_CLEANER_TRASH=1 is set in
+    ~/.config/linux-cleaner/env (see man cleaner). If you set it, also enable
+    linux-cleaner-retention.timer (or LINUX_CLEANER_TRASH_KEEP_DAYS) so the
+    quarantine stays bounded; cleaner --doctor checks this.
+AURGEN_MESSAGES
+}
+
+pre_remove() {
+    cat <<'AURGEN_MESSAGES'
+==> linux-cleaner: disable the units you enabled before removing:
+systemctl --user disable --now linux-cleaner-clean.timer
+systemctl --user disable --now linux-cleaner-monitor.timer
+systemctl --user disable --now linux-cleaner-retention.timer
+AURGEN_MESSAGES
+}
+

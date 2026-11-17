@@ -1,0 +1,44 @@
+pkgbase = fcitx5-lotus-bin
+	pkgdesc = Vietnamese input method for fcitx5
+	pkgver = 6.1.1
+	pkgrel = 1
+	url = https://github.com/LotusInputMethod/fcitx5-lotus
+	arch = x86_64
+	license = GPL-3.0-or-later
+	source = https://github.com/LotusInputMethod/fcitx5-lotus/releases/download/v6.1.1/fcitx5-lotus-v6.1.1-x86_64-archlinux.tar.zst
+	sha256sums = 3acc1a75ea14bb6d3a4a0cb56e34dd1fb17c68fa5ce33aef89642ef3cb295921
+
+pkgname = fcitx5-lotus-bin
+	install = fcitx5-lotus.install
+	depends = acl
+	depends = fcitx5
+	depends = fcitx5-configtool
+	depends = fcitx5-gtk
+	depends = fcitx5-qt
+	depends = libevdev
+	depends = libinput
+	depends = libnotify
+	depends = libxcb
+	depends = hicolor-icon-theme
+	depends = glibc
+	depends = libstdc++
+	depends = libgcc
+	depends = libudev.so
+	depends = python-qtpy
+	depends = python-dbus
+	optdepends = fcitx5-lotus-openrc-bin: OpenRC service for fcitx5-lotus
+	optdepends = fcitx5-lotus-runit-bin: Runit service for fcitx5-lotus
+	provides = fcitx5-lotus
+	conflicts = fcitx5-lotus
+
+pkgname = fcitx5-lotus-openrc-bin
+	pkgdesc = OpenRC init script for fcitx5-lotus
+	depends = fcitx5-lotus
+	provides = fcitx5-lotus-openrc
+	conflicts = fcitx5-lotus-openrc
+
+pkgname = fcitx5-lotus-runit-bin
+	pkgdesc = Runit init script for fcitx5-lotus
+	depends = fcitx5-lotus
+	provides = fcitx5-lotus-runit
+	conflicts = fcitx5-lotus-runit

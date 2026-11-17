@@ -1,0 +1,13 @@
+pkgbase = exdupe-bin
+	pkgdesc = Fast file archiver that supports data deduplication and differential backups
+	pkgver = 4.0.0
+	pkgrel = 1
+	url = https://github.com/rrrlasse/exdupe
+	arch = x86_64
+	license = GPL-2.0-or-later
+	noextract = exdupe
+	options = !strip
+	source = exdupe::https://github.com/rrrlasse/exdupe/releases/download/v4.0.0/exdupe_4.0.0_linux_amd64
+	sha256sums = 54fe20712daaed7047d2a84b03ec1308d70da78c2dafe24a8e1e4a1846b6d2d4
+
+pkgname = exdupe-bin

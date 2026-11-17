@@ -1,0 +1,14 @@
+pkgbase = amspirit-lite-sdl
+	pkgdesc = An accurate Amstrad emulator - SDL version (AppImage)
+	pkgver = 1.17.1
+	pkgrel = 1
+	url = https://amspirit.fr/
+	arch = x86_64
+	license = CC-BY-NC-ND-4.0
+	depends = hicolor-icon-theme
+	options = !strip
+	options = !debug
+	source = amspirit-lite-sdl-1.17.1.AppImage::https://github.com/AMSpiriT-Emulator/amspirit-releases/releases/download/Lite-1.17.1/Amspirit-Lite-SDL-1.17.1-x86_64.AppImage
+	sha256sums = 320f2bfd929aaa09b2b8baaaa6e20233457f2d1ab59da02bfab8c168bf779d43
+
+pkgname = amspirit-lite-sdl

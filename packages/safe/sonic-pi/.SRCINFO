@@ -1,0 +1,63 @@
+pkgbase = sonic-pi
+	pkgdesc = The Live Coding Music Synth for Everyone
+	pkgver = 5.0.0
+	pkgrel = 1
+	url = https://sonic-pi.net/
+	arch = x86_64
+	groups = pro-audio
+	license = CC-BY-SA-4.0
+	license = LGPL-2.1-only
+	license = GPL-2.0-only
+	license = GPL-3.0-only
+	license = MIT
+	license = CC0-1.0
+	license = BSL-1.0
+	license = Ruby
+	license = Apache-2.0
+	license = BSD-3-Clause
+	license = ISC
+	license = custom:ISC
+	checkdepends = ruby-rake
+	checkdepends = ruby-mocha
+	checkdepends = ruby-minitest
+	makedepends = ruby-gettext>=3.4.4
+	makedepends = asio
+	makedepends = cmake
+	makedepends = gendesk
+	makedepends = chrpath
+	makedepends = pkgconf
+	makedepends = qt6-tools
+	makedepends = rust
+	makedepends = ruby-erb
+	makedepends = ruby-prime
+	makedepends = ruby-rexml
+	depends = alsa-lib
+	depends = aubio
+	depends = libsndfile
+	depends = systemd-libs
+	depends = which
+	depends = ruby
+	depends = ruby-racc
+	depends = ruby-concurrent>=1.3.5
+	depends = ruby-i18n>=1.14.7
+	depends = ruby-kramdown>=2.1.0
+	depends = ruby-memoist>=0.16.2
+	depends = ruby-multi_json>=1.9.2
+	depends = ruby-rugged>=1.9.0
+	depends = ruby-tomlrb>=2.0.0
+	depends = ruby-tzinfo>=2.0.6
+	depends = ruby-wavefile>=0.8.1
+	depends = qscintilla-qt6
+	depends = qt6-base
+	depends = qt6-svg
+	optdepends = sox: audio processing and sample manipulation
+	optdepends = libpipewire: native PipeWire audio backend (must be installed before building if you want pipewire features)
+	optdepends = qt6-wayland: window decorations under wlr-based Wayland compositors
+	source = sonic-pi-5.0.0.tar.gz::https://github.com/sonic-pi-net/sonic-pi/archive/refs/tags/v5.0.0.tar.gz
+	source = supersonic-2652a28eb6cb51a4fb696fca2f04b3e073bd26c2.tar.gz::https://github.com/samaaron/supersonic/archive/2652a28eb6cb51a4fb696fca2f04b3e073bd26c2.tar.gz
+	source = ableton-link-Link-4.0.tar.gz::https://github.com/Ableton/link/archive/refs/tags/Link-4.0.tar.gz
+	sha512sums = f40614cc5b6373362f13eefb5b7155ef21e30818fa81ef3f0f76348f4abe71a33524ae79e192976f583ac325a6cc52e33703e18cd4922c9ab0996c90b40a9a7b
+	sha512sums = f65913049a86969af68afc70761a8f5a3fbd9c1a4034be1587f2765f4ca46039d48e308b1669a19d5234248c951ce3d5fc5477c6fc7d26379d37bb8281170264
+	sha512sums = 4fd4846f907afc94694922c1171ae7016541425dca6f74b43455c600ffc4d2513a06fb09f1d589af43a8b56d11129d93e42f37e9eeeca5b05734188256a24077
+
+pkgname = sonic-pi

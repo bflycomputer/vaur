@@ -1,0 +1,20 @@
+pkgbase = python-vondb
+	pkgdesc = VON: vEnhance's Olympiad Navigator
+	pkgver = 3.7.0
+	pkgrel = 1
+	url = https://github.com/vEnhance/von
+	arch = any
+	license = MPL-2.0
+	makedepends = python-build
+	makedepends = python-installer
+	makedepends = python-wheel
+	makedepends = python-hatchling
+	depends = python
+	depends = python-pyperclip
+	depends = python-yaml
+	optdepends = fzf: for fuzzy finding
+	optdepends = texlive-latex: for LaTeX support
+	source = https://files.pythonhosted.org/packages/source/v/vondb/vondb-3.7.0.tar.gz
+	b2sums = 1c1db9ff53830e8a93af36fe075d149c3cfc3b4d997fe2326c684c6e0f8e8616e77b174373fbf74a81fd6b028d7209c6cf8a348483155d7738e7c01d3e289364
+
+pkgname = python-vondb

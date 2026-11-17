@@ -1,0 +1,27 @@
+pkgbase = mintstick-git
+	pkgdesc = Format or write images to USB sticks (Linux Mint tool)
+	pkgver = r306.261a4b1
+	pkgrel = 1
+	url = https://github.com/linuxmint/mintstick
+	arch = any
+	license = GPL
+	makedepends = git
+	depends = cdrtools
+	depends = dosfstools
+	depends = e2fsprogs
+	depends = exfat-utils
+	depends = ntfsprogs
+	depends = procps
+	depends = python-dbus
+	depends = python-gobject
+	depends = python-pyparted
+	depends = python-unidecode
+	depends = python-xapp
+	depends = udisks2
+	depends = xapps
+	provides = mintstick
+	conflicts = mintstick
+	source = mintstick-git::git+https://github.com/linuxmint/mintstick.git
+	sha256sums = SKIP
+
+pkgname = mintstick-git

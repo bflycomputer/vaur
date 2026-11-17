@@ -1,0 +1,21 @@
+pkgbase = catapult
+	pkgdesc = App launcher for Linux, similar to ulauncher(wayland support)
+	pkgver = 1.5
+	pkgrel = 1
+	url = https://otsaloma.io/catapult
+	arch = any
+	license = GPL-3.0-only
+	makedepends = python-setuptools
+	depends = python
+	depends = glib2
+	depends = gtk4
+	depends = python-gobject
+	depends = libkeybinder3
+	depends = gettext
+	depends = libqalculate
+	depends = pango
+	depends = python-cairo
+	source = catapult-1.5.tar.xz::https://github.com/otsaloma/catapult/archive/refs/tags/1.5.tar.gz
+	sha256sums = 515c4f8e3e2b9fe7556142e2f3e25f46c72589caaae83997be27a034837c0f7c
+
+pkgname = catapult

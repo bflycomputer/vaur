@@ -1,0 +1,32 @@
+pkgbase = foldingathome
+	pkgdesc = A distributed computing project for simulating protein dynamics
+	pkgver = 8.5.6
+	pkgrel = 1
+	epoch = 1
+	url = https://foldingathome.org/
+	install = fah.install
+	arch = x86_64
+	license = GPL-3.0-or-later
+	makedepends = git
+	makedepends = leveldb
+	makedepends = libyaml
+	makedepends = scons
+	makedepends = snappy
+	depends = bzip2
+	depends = expat
+	depends = gcc-libs
+	depends = glibc
+	depends = lz4
+	depends = openssl
+	depends = re2
+	depends = sqlite
+	depends = systemd-libs
+	depends = zlib
+	optdepends = opencl-driver: GPU support
+	backup = etc/fah-client/config.xml
+	source = git+https://github.com/cauldrondevelopmentllc/cbang#commit=20224041bbf5e5f1ed6a3e4cd1a9e10dd08b1f1d
+	source = git+https://github.com/foldingathome/fah-client-bastet#commit=93b96817a82ade9769fba3571ac697788f13357a
+	sha256sums = 7f683cdf6e7b4710ddb00d3a8709b2e548ff71e85df98ad9ec1e4105914cefcf
+	sha256sums = 2c8f9cfaea57b268c5576cb08f539a5d3ef1daaddff6bd2786b9e8aba243e6cd
+
+pkgname = foldingathome

@@ -1,0 +1,27 @@
+pkgbase = dv-runtime
+	pkgdesc = C++ event-based processing framework for neuromorphic cameras, targeting embedded and desktop systems.
+	pkgver = 1.8.0
+	pkgrel = 1
+	url = https://gitlab.com/inivation/dv/dv-runtime/
+	arch = i686
+	arch = x86_64
+	arch = armv7h
+	arch = aarch64
+	license = Apache-2.0
+	makedepends = cmake
+	makedepends = pkgconf
+	depends = dv-processing
+	depends = boost
+	depends = openssl
+	depends = opencv
+	depends = gperftools
+	depends = sdl2
+	depends = lz4
+	depends = zstd
+	depends = fmt
+	depends = aravis
+	depends = ffmpeg
+	source = https://release.inivation.com/runtime/dv-runtime-1.8.0.tar.gz
+	sha256sums = 66dd53b4d473b6259359b196bf9e3e410f56f80cded3a0c9c61c77af3524a19d
+
+pkgname = dv-runtime

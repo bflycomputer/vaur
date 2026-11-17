@@ -1,0 +1,17 @@
+pkgbase = aimp-skin-big-bento
+	pkgdesc = AIMP skin: Big Bento 2009-12-27 (by Pro.Grammer)
+	pkgver = 20261014
+	pkgrel = 1
+	url = https://github.com/badcast/aimpskins
+	arch = any
+	license = custom
+	groups = AIMP_Skins
+	makedepends = libarchive
+	depends = aimp
+	noextract = aimp-skin-big-bento-1.archive
+	options = !strip
+	options = !debug
+	source = aimp-skin-big-bento-1.archive::https://aimp.ru/?do=catalog.download&id=1
+	sha256sums = SKIP
+
+pkgname = aimp-skin-big-bento

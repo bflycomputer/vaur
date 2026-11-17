@@ -1,0 +1,26 @@
+pkgbase = bamboo-end-store-bin
+	pkgdesc = Console-first software store for EndeavourOS and Arch (pacman, AUR, Flatpak, AppImage), Rust and Qt (prebuilt)
+	pkgver = 2.2.0
+	pkgrel = 1
+	url = https://github.com/satodu/bamboo-end-store
+	arch = x86_64
+	license = MIT
+	depends = qt6-base
+	depends = qt6-declarative
+	depends = qt6-svg
+	depends = qt6-wayland
+	depends = hicolor-icon-theme
+	optdepends = paru: AUR support
+	optdepends = yay: AUR support
+	optdepends = flatpak: Flatpak support
+	optdepends = libnotify: desktop notifications
+	optdepends = konsole: terminal used for installs
+	optdepends = kitty: terminal used for installs
+	optdepends = fuse2: run AppImages
+	provides = bamboo-end-store
+	conflicts = bamboo-end-store
+	options = !strip
+	source = bamboo-end-store-bin-2.2.0.tar.gz::https://github.com/satodu/bamboo-end-store/releases/download/2.2.0/bamboo-end-store-2.2.0-linux-x86_64.tar.gz
+	sha256sums = 2e6245a0f3feb2e0f994482a04b3fea19df8a7fbf73a6c1efe4aea6b69284f32
+
+pkgname = bamboo-end-store-bin

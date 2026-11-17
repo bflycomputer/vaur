@@ -1,0 +1,26 @@
+pkgbase = minify-html
+	pkgdesc = Extremely fast and smart HTML + JS + CSS minifier
+	pkgver = 0.18.1
+	pkgrel = 2
+	url = https://github.com/wilsonzlin/minify-html
+	arch = x86_64
+	license = MIT
+	makedepends = cargo
+	makedepends = maturin
+	makedepends = python-installer
+	source = minify-html-0.18.1.tar.gz::https://github.com/wilsonzlin/minify-html/archive/refs/tags/v0.18.1.tar.gz
+	source = Cargo.lock
+	source = python-module-name.patch
+	b2sums = af4e2513b392757dd458dff7f67e2c1fefbe08ccf68566d8d8a58e6949d8040bde4c0207a4f85ddf7953dd18d2879eeb6692368e8b4319331ad481706fe7a2cb
+	b2sums = 55ef3fd07c75c25f22da5ae43746da0d0762156f80d8ec9e115c70afba1f8b23b1e697a9e055ccdb51721716b40f6168da3f6de616729cbefd0760844e6ec0ec
+	b2sums = d42ea6b62bf5a933443bc9d984d4e17fdacb1dc1dc0cc11704b48a4aa54cdc25457ef4ff35c1997dff24ae7a9c8d4b6f7a7100148561dd80395b454577f3b43a
+
+pkgname = minify-html
+	depends = gcc-libs
+	depends = glibc
+
+pkgname = python-minify-html
+	pkgdesc = Extremely fast and smart HTML + JS + CSS minifier - Python bindings
+	depends = gcc-libs
+	depends = glibc
+	depends = python

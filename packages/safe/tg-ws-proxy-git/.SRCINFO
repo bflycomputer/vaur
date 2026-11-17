@@ -1,0 +1,27 @@
+pkgbase = tg-ws-proxy-git
+	pkgdesc = Local MTProto proxy server for partial bypassing of Telegram loading
+	pkgver = 1.11.1.r0.g18175fb
+	pkgrel = 1
+	url = https://github.com/Flowseal/tg-ws-proxy
+	arch = any
+	license = MIT
+	makedepends = git
+	makedepends = python
+	makedepends = python-pip
+	makedepends = imagemagick
+	depends = python
+	depends = tk
+	depends = libappindicator
+	depends = libayatana-appindicator
+	optdepends = wl-clipboard
+	optdepends = xclip
+	optdepends = xsel
+	conflicts = tg-ws-proxy-bin
+	source = tg-ws-proxy::git+https://github.com/Flowseal/tg-ws-proxy.git
+	source = tg-ws-proxy.desktop
+	source = tg-ws-proxy.service
+	sha256sums = SKIP
+	sha256sums = e06f5ca3f96bde84404610dbee8df3bdf1017fa350cd6e09831d30d820d21e93
+	sha256sums = 34263521bef49c289d3956fb513780950a6f319cb6d4b0222034d32ab929f05d
+
+pkgname = tg-ws-proxy-git

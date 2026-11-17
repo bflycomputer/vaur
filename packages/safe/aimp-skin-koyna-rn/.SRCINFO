@@ -1,0 +1,17 @@
+pkgbase = aimp-skin-koyna-rn
+	pkgdesc = AIMP skin: Koyna RN v3.33 (by samix)
+	pkgver = 20261014
+	pkgrel = 1
+	url = https://github.com/badcast/aimpskins
+	arch = any
+	license = custom
+	groups = AIMP_Skins
+	makedepends = libarchive
+	depends = aimp
+	noextract = aimp-skin-koyna-rn-1040.archive
+	options = !strip
+	options = !debug
+	source = aimp-skin-koyna-rn-1040.archive::https://aimp.ru/?do=catalog.download&id=1040
+	sha256sums = SKIP
+
+pkgname = aimp-skin-koyna-rn

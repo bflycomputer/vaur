@@ -1,0 +1,21 @@
+pkgbase = python-qbittorrent-api
+	pkgdesc = Python client for qBittorrent v4.1+ Web API
+	pkgver = 2026.6.0
+	pkgrel = 1
+	url = https://pypi.org/project/qbittorrent-api
+	arch = any
+	license = MIT
+	makedepends = python-build
+	makedepends = python-installer
+	makedepends = python-wheel
+	makedepends = python-setuptools
+	makedepends = python-setuptools-scm
+	depends = python
+	depends = python-requests
+	depends = python-urllib3
+	depends = python-packaging
+	source = https://files.pythonhosted.org/packages/source/q/qbittorrent_api/qbittorrent_api-2026.6.0.tar.gz
+	sha256sums = f2e25bf070960b906035917a10759042b0c288ac6adf191baf4f4848890b8213
+	b2sums = 707ee483f92e888724bfcb59c0732a024b627ca1288fb6a242be408ab237b6f1ae46602fd3b5dc669496c3bf458ed264ae98e67b29e056f4de9f056b28ba9db1
+
+pkgname = python-qbittorrent-api

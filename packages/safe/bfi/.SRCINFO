@@ -1,0 +1,14 @@
+pkgbase = bfi
+	pkgdesc = Brainfuck interpreter with interactive shell
+	pkgver = 0.3
+	pkgrel = 3
+	url = https://github.com/FilippoRanza/bfi
+	arch = x86_64
+	license = GPL-3.0-or-later
+	makedepends = cmake
+	depends = glibc
+	depends = readline
+	source = git+https://github.com/FilippoRanza/bfi
+	b2sums = SKIP
+
+pkgname = bfi

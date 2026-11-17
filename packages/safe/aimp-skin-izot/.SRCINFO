@@ -1,0 +1,17 @@
+pkgbase = aimp-skin-izot
+	pkgdesc = AIMP skin: IZOT v1.31 (by McClaud)
+	pkgver = 20261014
+	pkgrel = 1
+	url = https://github.com/badcast/aimpskins
+	arch = any
+	license = custom
+	groups = AIMP_Skins
+	makedepends = libarchive
+	depends = aimp
+	noextract = aimp-skin-izot-1273.archive
+	options = !strip
+	options = !debug
+	source = aimp-skin-izot-1273.archive::https://aimp.ru/?do=catalog.download&id=1273
+	sha256sums = SKIP
+
+pkgname = aimp-skin-izot

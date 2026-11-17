@@ -1,0 +1,25 @@
+pkgbase = ansible-builder
+	pkgdesc = An Ansible execution environment builder
+	pkgver = 3.1.1
+	pkgrel = 4
+	url = https://github.com/ansible/ansible-builder
+	arch = any
+	license = Apache-2.0
+	makedepends = python-build
+	makedepends = python-installer
+	makedepends = python-setuptools
+	makedepends = python-setuptools-scm
+	makedepends = python-wheel
+	makedepends = git
+	depends = python
+	depends = python-jsonschema
+	depends = python-yaml
+	depends = python-packaging
+	depends = bash
+	optdepends = ansible: check official ansible collections
+	optdepends = docker: To use docker as a container runtime
+	optdepends = podman: To use podman as a container runtime
+	source = ansible-builder::git+https://github.com/ansible/ansible-builder.git#tag=3.1.1
+	b2sums = d34372ae84688db8ce5788de269212be96fe531b66053c8c812b70519a928ef8b0004beff0a56264660c7575ce3645d7b4bc6d2a40a7bacff6aaf1629b143f4f
+
+pkgname = ansible-builder

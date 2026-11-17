@@ -1,0 +1,19 @@
+pkgbase = tsukimi-bin
+	pkgdesc = A simple third-party Jellyfin client for Linux
+	pkgver = 26.11.1
+	pkgrel = 1
+	url = https://github.com/tsukinaha/tsukimi
+	arch = x86_64
+	license = GPL-3.0-or-later
+	depends = mpv
+	depends = ffmpeg
+	depends = libadwaita
+	depends = gstreamer
+	depends = glycin
+	depends = gtk4
+	provides = tsukimi
+	conflicts = tsukimi-git
+	source = tsukimi-bin-26.11.1.tar.gz::https://github.com/tsukinaha/tsukimi/releases/download/v26.11.1/tsukimi-amd64-linux.tar.gz
+	sha256sums = 19bfbad9f52b227d8d8ee27008f60055bcffcf577319ed8870d88754fa98e9f2
+
+pkgname = tsukimi-bin

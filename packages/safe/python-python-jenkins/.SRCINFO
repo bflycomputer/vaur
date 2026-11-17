@@ -1,0 +1,24 @@
+pkgbase = python-python-jenkins
+	pkgdesc = A python wrapper for the Jenkins REST API which aims to provide a more conventionally pythonic way of controlling a Jenkins server
+	pkgver = 1.8.3
+	pkgrel = 1
+	url = https://opendev.org/jjb/python-jenkins/
+	arch = any
+	license = BSD-3-Clause
+	checkdepends = python-mock
+	checkdepends = python-testscenarios
+	checkdepends = python-multiprocess
+	checkdepends = python-requests-mock
+	makedepends = python-build
+	makedepends = python-installer
+	makedepends = python-wheel
+	makedepends = python-setuptools
+	depends = python-six>=1.3.0
+	depends = python-pbr>=0.8.2
+	depends = python-multi_key_dict
+	depends = python-requests
+	optdepends = python-requests-kerberos: Kerberos authentication support
+	source = python-jenkins-1.8.3.tar.gz::https://files.pythonhosted.org/packages/source/p/python_jenkins/python_jenkins-1.8.3.tar.gz
+	sha512sums = b9eeec59b114c941d4927b625decce82cd886e92823204a9c32b53954df1fab712f426fb3686cfeb2667db4cf559791e8e8d2b116b151c166d4ddc3936c3f511
+
+pkgname = python-python-jenkins

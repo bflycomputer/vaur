@@ -1,0 +1,17 @@
+pkgbase = lrclibfetch
+	pkgdesc = A cli for LRCLIB.
+	pkgver = 1.0.2
+	pkgrel = 2
+	url = https://github.com/Aethar01/lrclibfetch
+	arch = i686
+	arch = x86_64
+	arch = armv6h
+	arch = armv7h
+	license = MIT
+	makedepends = cargo
+	provides = lrclibfetch
+	options = !lto
+	source = lrclibfetch-v1.0.2.tar.gz::https://github.com/Aethar01/lrclibfetch/archive/refs/tags/v1.0.2.tar.gz
+	sha256sums = 1d6a91af6f4bce73daa1b40ce13d430a43dd29bf781f1498597ea281b39f2d00
+
+pkgname = lrclibfetch

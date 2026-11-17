@@ -1,0 +1,17 @@
+pkgbase = python-textualeffects
+	pkgdesc = Visual effects for Textual, a TermincalTextEffects wrapper.
+	pkgver = 0.2.0
+	pkgrel = 1
+	url = https://github.com/ggozad/textualeffects
+	arch = any
+	license = MIT
+	makedepends = python-installer
+	makedepends = uv
+	depends = python
+	depends = python-textual
+	depends = python-rich
+	depends = python-terminaltexteffects
+	source = python-textualeffects-0.2.0.tgz::https://github.com/ggozad/textualeffects/archive/0.2.0.tar.gz
+	b2sums = b504554a30160078f97d56bd43ed584e3a1ed84d0113efa8f4e3aaa6803e55be970b41f055a74949fddfc88f7c10c0149a33ef7a9808797854afa8275111a0dd
+
+pkgname = python-textualeffects

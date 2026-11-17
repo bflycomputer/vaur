@@ -1,0 +1,23 @@
+pkgbase = android-armv7a-eabi-qt6-svg
+	pkgdesc = Classes for displaying the contents of SVG files (android)
+	pkgver = 6.12.0
+	pkgrel = 1
+	url = https://www.qt.io
+	arch = any
+	groups = android-armv7a-eabi-qt6
+	license = GPL-3.0-only
+	license = LGPL-3.0-only
+	license = LicenseRef-Qt-Commercial
+	license = Qt-GPL-exception-1.0
+	makedepends = android-cmake
+	makedepends = qt6-base
+	makedepends = ninja
+	depends = android-armv7a-eabi-qt6-base
+	options = !strip
+	options = !buildflags
+	options = staticlibs
+	options = !emptydirs
+	source = https://download.qt.io/official_releases/qt/6.12/6.12.0/submodules/qtsvg-everywhere-src-6.12.0.tar.xz
+	sha256sums = e4ab39534ec97987b1b9b60ef7f4d3253d5912a69f8c713a01753174a4029331
+
+pkgname = android-armv7a-eabi-qt6-svg

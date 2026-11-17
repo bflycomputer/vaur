@@ -1,0 +1,20 @@
+pkgbase = nub-bin
+	pkgdesc = The fast all-in-one Node.js toolkit
+	pkgver = 0.11.1
+	pkgrel = 1
+	url = https://nubjs.com
+	arch = x86_64
+	arch = aarch64
+	license = MIT
+	depends = glibc
+	depends = libgcc
+	provides = nub
+	conflicts = nub
+	source = LICENSE::https://raw.githubusercontent.com/nubjs/nub/refs/tags/v0.11.1/LICENSE
+	sha256sums = 950fffd5e5c4c4be9e44ccf80bcf5147b25afc19bfef2f53a1e87facb1144b66
+	source_x86_64 = nub-0.11.1-x86_64.tar.xz::https://github.com/nubjs/nub/releases/download/v0.11.1/nub-linux-x64.tar.gz
+	sha256sums_x86_64 = 312dcb5b4da9f274bc3ae8e2a8a6eb5ab2302176083dacd6bf3d819d72011567
+	source_aarch64 = nub-0.11.1-aarch64.tar.xz::https://github.com/nubjs/nub/releases/download/v0.11.1/nub-linux-arm64.tar.gz
+	sha256sums_aarch64 = 9a27560a48d3cc8eed07e6aaae8506e16271727f31ea5d810c77db613da2ceaf
+
+pkgname = nub-bin

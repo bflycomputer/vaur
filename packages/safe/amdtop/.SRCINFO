@@ -1,0 +1,15 @@
+pkgbase = amdtop
+	pkgdesc = A btop/nvitop-style system monitor for AMD GPUs, CPUs, and XDNA NPUs
+	pkgver = 0.2.6
+	pkgrel = 1
+	url = https://github.com/lhl/amdtop
+	arch = x86_64
+	license = Apache-2.0
+	makedepends = cargo
+	depends = glibc
+	depends = libdrm
+	depends = libgcc
+	source = amdtop-0.2.6.tar.gz::https://static.crates.io/crates/amdtop/amdtop-0.2.6.crate
+	b2sums = 7f90eda512442d2c1f5848fd72045fc702dda3fa96c8e89f3d2dd4af87370e474c61f0f32eca3d33f67ad622526713806de4147061592f01ea338fb3c4b5219c
+
+pkgname = amdtop

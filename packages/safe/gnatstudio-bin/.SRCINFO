@@ -1,0 +1,19 @@
+pkgbase = gnatstudio-bin
+	pkgdesc = GNAT Programming Studio for Ada binary
+	pkgver = 2026.2
+	pkgrel = 3
+	epoch = 1
+	url = https://github.com/AdaCore/gnatstudio
+	arch = x86_64
+	license = GPL3
+	depends = python
+	depends = adwaita-icon-theme-legacy
+	conflicts = gnatstudio
+	conflicts = gnatstudio-appimage
+	options = !strip
+	source = https://github.com/AdaCore/gnatstudio/releases/download/gnatstudio-2026.2-20260409/gnatstudio-2026.2-20260409-x86_64-linux-bin.tar.gz
+	source = COPYING3
+	sha256sums = 4017aa6698253732dbb611d1f784846a3fd508ae74bd0979b5e50f0207402fb7
+	sha256sums = 8ceb4b9ee5adedde47b31e975c1d90c73ad27b6b165a1dcd80c7c545eb65b903
+
+pkgname = gnatstudio-bin

@@ -1,0 +1,17 @@
+pkgbase = python-ag-ui-protocol
+	pkgdesc = Python SDK for the Agent-User Interaction (AG-UI) Protocol.
+	pkgver = 1.0.0
+	pkgrel = 1
+	url = https://github.com/ag-ui-protocol/ag-ui/tree/main/sdks/python
+	arch = any
+	license = MIT
+	makedepends = python-uv-build
+	makedepends = python-build
+	makedepends = python-installer
+	makedepends = python-wheel
+	depends = python
+	depends = python-pydantic
+	source = https://github.com/ag-ui-protocol/ag-ui/archive/refs/tags/ag-ui-protocol@1.0.0.tar.gz
+	sha256sums = 9ba875dfceceb7887018456d43bc22df2c9768fcf6f5d459dbe628d9944a7e7b
+
+pkgname = python-ag-ui-protocol

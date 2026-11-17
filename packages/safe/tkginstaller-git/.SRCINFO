@@ -1,0 +1,27 @@
+pkgbase = tkginstaller-git
+	pkgdesc = Build & install Frogging-Family stuff with ease
+	pkgver = 0.60.7.r403.g597c6f9
+	pkgrel = 1
+	url = https://github.com/damachine/tkginstaller
+	install = tkginstaller.install
+	arch = any
+	license = MIT
+	depends = bash
+	depends = curl
+	depends = fzf
+	depends = git
+	optdepends = bat: syntax-highlighted config and log previews
+	optdepends = glow: rendered Markdown previews
+	optdepends = nano: fallback configuration editor
+	optdepends = onefetch: repository summaries
+	optdepends = wdiff: word-based configuration comparisons
+	provides = tkginstaller=0.60.7.r403.g597c6f9
+	conflicts = tkginstaller
+	source = tkginstaller-0.60.7.r403.g597c6f9::https://raw.githubusercontent.com/damachine/tkginstaller/597c6f9e2f96dff76cd1a6962fc959f91847407d/tkginstaller
+	source = tkginstaller.bash::https://raw.githubusercontent.com/damachine/tkginstaller/597c6f9e2f96dff76cd1a6962fc959f91847407d/completions/tkginstaller.bash
+	source = _tkginstaller::https://raw.githubusercontent.com/damachine/tkginstaller/597c6f9e2f96dff76cd1a6962fc959f91847407d/completions/_tkginstaller
+	sha256sums = 6cdf0df63a9efba08d2668a73055cff35b429c79dc50c6544d6f4c5a6e70043e
+	sha256sums = b131047c9dccfda5a06365305ffab99c881950cdc7a92c5cf5b5de19c878aaa8
+	sha256sums = 098b7c4c9c490ef3abe99cb2ac3c6c6aa531d1508207a06adc8ffa49615a81b6
+
+pkgname = tkginstaller-git

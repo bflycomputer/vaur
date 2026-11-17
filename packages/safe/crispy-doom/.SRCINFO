@@ -1,0 +1,23 @@
+pkgbase = crispy-doom
+	pkgdesc = Vanilla-compatible enhanced Doom engine
+	pkgver = 7.2
+	pkgrel = 1
+	url = https://fabiangreffrath.github.io/crispy-homepage
+	install = crispy-doom.install
+	arch = x86_64
+	arch = aarch64
+	license = GPL2
+	makedepends = python
+	depends = fluidsynth
+	depends = hicolor-icon-theme
+	depends = libpng
+	depends = libsamplerate
+	depends = sdl2_mixer
+	depends = sdl2_net
+	optdepends = freedm: Free deathmatch game
+	optdepends = freedoom1: Free Ultimate Doom-compatible game
+	optdepends = freedoom2: Free Doom II-compatible game
+	source = https://github.com/fabiangreffrath/crispy-doom/archive/crispy-doom-7.2.tar.gz
+	b2sums = 9cf3dcdd8b3e3d90aea1a9f41b7d9a08a80cf8f358b3bb1d5b4a27f60df1cb62d7778c80df26ac9a25fd118eeefd3cfe89a4ce75482ea5a0a9852ed0bfd158de
+
+pkgname = crispy-doom

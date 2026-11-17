@@ -1,0 +1,26 @@
+pkgbase = python-panel
+	pkgdesc = The powerful data exploration & web app framework for Python
+	pkgver = 1.10.0
+	pkgrel = 1
+	url = https://panel.holoviz.org
+	arch = any
+	license = BSD-3-Clause
+	makedepends = python-build
+	makedepends = python-installer
+	makedepends = python-hatch-vcs
+	makedepends = python-wheel
+	makedepends = npm
+	depends = python-bokeh
+	depends = python-pyviz_comms
+	depends = python-markdown
+	depends = python-markdown-it-py
+	depends = python-linkify-it-py
+	depends = python-mdit_py_plugins
+	depends = python-tqdm
+	depends = python-bleach
+	depends = python-packaging
+	depends = python-tqdm
+	source = panel-1.10.0.tar.gz::https://github.com/holoviz/panel/archive/v1.10.0.tar.gz
+	sha512sums = e382f12d0729ff9dcfe8644898e66bcec5ef13bb423c1a2422cf8f029e90a19eeca8aca15d96cd19a86aa3694bea24089ecd9ed4655cfa639309a534a8e6dd60
+
+pkgname = python-panel

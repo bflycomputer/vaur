@@ -1,0 +1,20 @@
+pkgbase = mathsat-5
+	pkgdesc = An efficient SMT solver supporting a wide range of theories and functionalities
+	pkgver = 5.6.16
+	pkgrel = 1
+	url = https://mathsat.fbk.eu/
+	arch = x86_64
+	arch = aarch64
+	license = custom:MathSAT5-non-commercial
+	makedepends = python-setuptools
+	makedepends = python-build
+	makedepends = python-installer
+	depends = python
+	options = !debug
+	options = staticlibs
+	source_x86_64 = mathsat-5-5.6.16.tar.gz::https://mathsat.fbk.eu/release/mathsat-5.6.16-linux-x86_64.tar.gz
+	b2sums_x86_64 = 2df0ef846361f74cb4703da9630742ca447c22f5ad2990c21a77a57b7efaf432eca15290b40f21e7abcd6b545624b71b99eb6ef71b5cd87f9cff6b02610aa2ba
+	source_aarch64 = mathsat-5-5.6.16.tar.gz::https://mathsat.fbk.eu/release/mathsat-5.6.16-linux-aarch64.tar.gz
+	b2sums_aarch64 = a9daf7706babc02e0d493f0087966226d747a8ea21bd97b3623e266494eaa2dbe4272e4956368b1e03e80f5903b176d5aac54b057f2d5a13bcf618c371c96b32
+
+pkgname = mathsat-5

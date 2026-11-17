@@ -1,0 +1,19 @@
+pkgbase = sigrun
+	pkgdesc = A lightweight daemon that runs commands in response to D-Bus events.
+	pkgver = 0.1.2
+	pkgrel = 1
+	url = https://codeberg.org/cryptomilk/sigrun/
+	arch = x86_64
+	license = GPL-2.1
+	makedepends = cargo
+	makedepends = pandoc
+	depends = dbus
+	depends = gcc-libs
+	depends = glibc
+	provides = sigrun
+	conflicts = sigrun
+	conflicts = sigrun-bin
+	source = https://codeberg.org/cryptomilk/sigrun/archive/v0.1.2.zip
+	sha256sums = c15b6a98657721675da03bfe6b9632ea273d1c719810c3d9867b9125c64c8e7f
+
+pkgname = sigrun

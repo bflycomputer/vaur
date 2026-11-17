@@ -1,0 +1,17 @@
+pkgbase = aimp-skin-gray-cover-aio
+	pkgdesc = AIMP skin: Gray Cover AIO v3.0 (by BehemothXxx)
+	pkgver = 20261014
+	pkgrel = 1
+	url = https://github.com/badcast/aimpskins
+	arch = any
+	license = custom
+	groups = AIMP_Skins
+	makedepends = libarchive
+	depends = aimp
+	noextract = aimp-skin-gray-cover-aio-570.archive
+	options = !strip
+	options = !debug
+	source = aimp-skin-gray-cover-aio-570.archive::https://aimp.ru/?do=catalog.download&id=570
+	sha256sums = SKIP
+
+pkgname = aimp-skin-gray-cover-aio

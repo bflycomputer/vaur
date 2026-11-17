@@ -1,0 +1,27 @@
+pkgbase = laser
+	pkgdesc = A simple CD ripper for the GNOME desktop.
+	pkgver = 0.5.0
+	pkgrel = 1
+	url = https://codeberg.org/andreasknoben/Laser
+	arch = any
+	license = GPL-3.0-or-later
+	makedepends = blueprint-compiler
+	makedepends = git
+	makedepends = meson
+	depends = cd-discid
+	depends = cdrdao
+	depends = gstreamer
+	depends = gst-plugins-ugly
+	depends = gtk4
+	depends = libadwaita
+	depends = libcdio
+	depends = libcdio-paranoia
+	depends = libdiscid
+	depends = python-discid
+	depends = python-gobject
+	depends = python-musicbrainzngs
+	depends = python-pycdio
+	source = git+https://codeberg.org/andreasknoben/Laser.git#tag=v0.5.0
+	sha256sums = e219a58f2f89678247cdce315143ade4c30c0a077f92353bda3a5e911de42bb4
+
+pkgname = laser

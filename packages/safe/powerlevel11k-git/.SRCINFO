@@ -1,0 +1,19 @@
+pkgbase = powerlevel11k-git
+	pkgdesc = Powerlevel10k continuation for all shells. (git version)
+	pkgver = r343.580aa4c
+	pkgrel = 1
+	url = https://github.com/Qaaxaap/powerlevel11k
+	arch = x86_64
+	license = GPL-3.0-or-later
+	makedepends = git
+	makedepends = rust
+	makedepends = cmake
+	makedepends = gettext
+	makedepends = pkg-config
+	makedepends = libssh2
+	provides = powerlevel11k
+	conflicts = powerlevel11k
+	source = powerlevel11k::git+https://github.com/Qaaxaap/powerlevel11k.git
+	sha256sums = SKIP
+
+pkgname = powerlevel11k-git

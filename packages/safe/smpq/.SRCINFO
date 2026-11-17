@@ -1,0 +1,15 @@
+pkgbase = smpq
+	pkgdesc = StormLib MPQ archiving utility. Designed for full manipulating with Blizzard MPQ archives
+	pkgver = 1.7
+	pkgrel = 1
+	url = https://launchpad.net/smpq
+	arch = x86_64
+	license = GPL-3.0-or-later
+	makedepends = cmake
+	depends = bzip2
+	depends = stormlib
+	depends = zlib
+	source = https://launchpad.net/smpq/trunk/1.7/+download/smpq_1.7.orig.tar.gz
+	sha256sums = b9f99f13b31adaa792e320a02a405a322cb7669ad484781bf2fffeffbf749de2
+
+pkgname = smpq

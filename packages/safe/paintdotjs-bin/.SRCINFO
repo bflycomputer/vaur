@@ -1,0 +1,20 @@
+pkgbase = paintdotjs-bin
+	pkgdesc = An open source general-purpose raster graphics editor program.
+	pkgver = 2.5.0
+	pkgrel = 1
+	url = https://paintjs.net/
+	arch = x86_64
+	license = MIT
+	depends = fuse2
+	depends = gtk3
+	depends = nss
+	provides = paintdotjs
+	conflicts = paintdotjs
+	options = !strip
+	noextract = paintdotjs-2.5.0.AppImage
+	source = paintdotjs-2.5.0-source.tar.gz::https://github.com/LabyStudio/paintdotjs/archive/refs/tags/v2.5.0.tar.gz
+	sha256sums = e6fcb842b7e03f33ef3c9aa6236c8dbe0b087303a0f27ffee9bb3fad075ec15a
+	source_x86_64 = paintdotjs-2.5.0.AppImage::https://github.com/LabyStudio/paintdotjs/releases/download/v2.5.0/paintdotjs-2.5.0-linux-x86_64.AppImage
+	sha256sums_x86_64 = 350a685af71f4dff670da4d18d794165f9783e5101e2a7729c0e8cfee63dde04
+
+pkgname = paintdotjs-bin

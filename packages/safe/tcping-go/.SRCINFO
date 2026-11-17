@@ -1,0 +1,17 @@
+pkgbase = tcping-go
+	pkgdesc = A cross-platform ping program for TCP ports inspired by the Linux's ping utility.
+	pkgver = 2.8.0
+	pkgrel = 1
+	url = https://github.com/pouriyajamshidi/tcping
+	arch = x86_64
+	arch = aarch64
+	license = MIT
+	makedepends = go
+	depends = glibc
+	conflicts = tcping-go-bin
+	conflicts = tcping-go-git
+	conflicts = tcping
+	source = tcping-go-2.8.0.tar.gz::https://github.com/pouriyajamshidi/tcping/archive/refs/tags/v2.8.0.tar.gz
+	sha256sums = dc736e38202236b3bd49ce9610429d2ad79937ba641f202fbf01bf75ae10515a
+
+pkgname = tcping-go

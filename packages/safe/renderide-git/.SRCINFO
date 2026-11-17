@@ -1,0 +1,26 @@
+pkgbase = renderide-git
+	pkgdesc = A modern Rust + wgpu renderer for Resonite
+	pkgver = r3115.1b45f07
+	pkgrel = 1
+	epoch = 0
+	url = https://github.com/DoubleStyx/Renderide
+	install = renderide.install
+	arch = x86_64
+	license = MIT
+	makedepends = cargo
+	makedepends = git
+	makedepends = sccache
+	depends = gstreamer
+	depends = gst-plugins-base-libs
+	depends = zenity
+	optdepends = openxr: VR support
+	provides = renderide
+	options = !lto
+	source = renderide-git::git+https://github.com/DoubleStyx/Renderide
+	source = Identifier.patch
+	source = renderide.desktop
+	sha256sums = SKIP
+	sha256sums = ca4bc19d7ebba9dea3150f3db90b9193de98d7caf23b2c34a4505c538f23fbc9
+	sha256sums = ac378d546ceed8ec698601684ae58f92cb131a42aa5186316aa6b99f0e86c907
+
+pkgname = renderide-git

@@ -1,0 +1,16 @@
+pkgbase = nodejs-cross-seed
+	pkgdesc = Download torrents to cross seed based on your existing torrents.
+	pkgver = 6.13.9
+	pkgrel = 1
+	url = https://github.com/cross-seed/cross-seed
+	arch = any
+	license = Apache 2.0
+	depends = nodejs
+	depends = npm
+	optdepends = qbittorrent
+	optdepends = rtorrent
+	noextract = cross-seed-6.13.9.tgz
+	source = http://registry.npmjs.org/cross-seed/-/cross-seed-6.13.9.tgz
+	sha512sums = 728e3b9e9c082cb8505d269054a031ea3c669aa4f04adb899e6ec1f196c79d81adb5391fcf0d4f51c0158956d9a92df7947884223186b0322a3f5e54dc0bd4a2
+
+pkgname = nodejs-cross-seed

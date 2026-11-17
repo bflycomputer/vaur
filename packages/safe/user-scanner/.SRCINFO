@@ -1,0 +1,21 @@
+pkgbase = user-scanner
+	pkgdesc = Check username availability across multiple popular platforms
+	pkgver = 1.5.2.5
+	pkgrel = 1
+	url = https://github.com/kaifcodec/user-scanner
+	arch = any
+	license = MIT
+	makedepends = python-setuptools
+	makedepends = python-wheel
+	makedepends = python-build
+	makedepends = python-installer
+	depends = python
+	depends = python-colorama
+	depends = python-httpx
+	provides = user-scanner
+	conflicts = python-user-scanner
+	replaces = python-user-scanner
+	source = https://files.pythonhosted.org/packages/source/u/user_scanner/user_scanner-1.5.2.5.tar.gz
+	sha256sums = 2257eedad6aa02737a074f27bc4d9d26287aa60d60e06cbf1669af17f9df3603
+
+pkgname = user-scanner

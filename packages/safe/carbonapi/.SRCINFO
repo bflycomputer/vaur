@@ -1,0 +1,20 @@
+pkgbase = carbonapi
+	pkgdesc = Replacement graphite API server written in Go
+	pkgver = 0.18.2
+	pkgrel = 1
+	url = https://github.com/go-graphite/carbonapi
+	arch = i686
+	arch = x86_64
+	license = BSD
+	makedepends = go>=1.14
+	depends = glibc
+	depends = cairo
+	backup = etc/carbonapi.yaml
+	source = carbonapi-0.18.2.tar.gz::https://github.com/go-graphite/carbonapi/archive/refs/tags/v0.18.2.tar.gz
+	source = carbonapi.yaml
+	source = carbonapi.service
+	sha256sums = c315f34aa017d7f5e6191951eb424c12e28f0645cc14b5ca8af31d32a5ec546e
+	sha256sums = cef6f2fb6702d32ce84765615ec8208f8d03f9d540f177e904f47c61e5ea1215
+	sha256sums = 9d24333dfefc199957a2efa4779f69a9ad01f78bbff97c35dbacbb160b9bec50
+
+pkgname = carbonapi

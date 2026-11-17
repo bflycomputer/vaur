@@ -1,0 +1,19 @@
+pkgbase = mold-git
+	pkgdesc = A Modern Linker in Rust
+	pkgver = 3.0.0.r44.g418dbb77
+	pkgrel = 1
+	url = https://github.com/rui314/mold
+	arch = x86_64
+	license = MIT
+	makedepends = cargo
+	makedepends = git
+	depends = glibc
+	depends = libgcc
+	depends = zstd
+	provides = mold=3.0.0.r44.g418dbb77
+	conflicts = mold
+	options = !lto
+	source = git+https://github.com/rui314/mold.git
+	b2sums = SKIP
+
+pkgname = mold-git

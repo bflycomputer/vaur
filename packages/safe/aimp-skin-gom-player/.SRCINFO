@@ -1,0 +1,17 @@
+pkgbase = aimp-skin-gom-player
+	pkgdesc = AIMP skin: GOM Player 2011-05-17 (by Imperator3)
+	pkgver = 20261014
+	pkgrel = 1
+	url = https://github.com/badcast/aimpskins
+	arch = any
+	license = custom
+	groups = AIMP_Skins
+	makedepends = libarchive
+	depends = aimp
+	noextract = aimp-skin-gom-player-114.archive
+	options = !strip
+	options = !debug
+	source = aimp-skin-gom-player-114.archive::https://aimp.ru/?do=catalog.download&id=114
+	sha256sums = SKIP
+
+pkgname = aimp-skin-gom-player

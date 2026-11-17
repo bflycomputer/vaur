@@ -1,0 +1,55 @@
+pkgbase = hypryou
+	pkgdesc = Dynamic and elegant desktop setup inspired by Material You, featuring auto-generated colors, fluid animations, and customizable user experience.
+	pkgver = 2.2.8
+	pkgrel = 1
+	url = https://github.com/koeqaife/hyprland-material-you
+	install = hypryou.install
+	arch = x86_64
+	arch = aarch64
+	license = GPL3
+	makedepends = cython
+	makedepends = git
+	makedepends = gcc
+	makedepends = python-setuptools
+	depends = python
+	depends = dart-sass
+	depends = python-gobject
+	depends = python-pam
+	depends = gtk4
+	depends = libgirepository
+	depends = hyprland>=0.53.0
+	depends = dbus
+	depends = dbus-glib
+	depends = python-pyvips
+	depends = cairo
+	depends = libnm
+	depends = hyprsunset
+	depends = upower
+	depends = python-pywayland
+	depends = cliphist
+	depends = xdg-dbus-proxy
+	depends = xdg-desktop-portal
+	depends = xdg-desktop-portal-gtk
+	depends = xdg-desktop-portal-hyprland
+	depends = xdg-utils
+	depends = polkit-gnome
+	depends = adw-gtk-theme
+	depends = python-cairo
+	depends = networkmanager
+	depends = hyprshot
+	depends = gtk4-layer-shell
+	depends = python-materialyoucolor>=3.0
+	depends = libastal-bluetooth-git
+	depends = libastal-wireplumber-git
+	depends = ttf-material-symbols-variable-git
+	optdepends = hypryou-utils: A replacement of hyprland-qtutils with MaterialYou style
+	optdepends = hypryou-greeter: Config for Greetd
+	optdepends = ttf-meslo-nerd-font-powerlevel10k: Font for alacritty
+	optdepends = alacritty: I recommend to use this terminal
+	optdepends = tela-circle-icon-theme-nord: Default icons
+	optdepends = satty: Screenshot editor
+	conflicts = hypryou-git
+	source = hyprland-material-you::git+https://github.com/koeqaife/hyprland-material-you.git#tag=v2.2.8
+	sha256sums = 49e0d7e7586b31780fe19fc19c13ee2612f916ece679adfcce8bbcc04e7cbdc8
+
+pkgname = hypryou

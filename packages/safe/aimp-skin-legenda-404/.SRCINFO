@@ -1,0 +1,17 @@
+pkgbase = aimp-skin-legenda-404
+	pkgdesc = AIMP skin: Legenda-404 v1.72 (by McClaud)
+	pkgver = 20261014
+	pkgrel = 1
+	url = https://github.com/badcast/aimpskins
+	arch = any
+	license = custom
+	groups = AIMP_Skins
+	makedepends = libarchive
+	depends = aimp
+	noextract = aimp-skin-legenda-404-589.archive
+	options = !strip
+	options = !debug
+	source = aimp-skin-legenda-404-589.archive::https://aimp.ru/?do=catalog.download&id=589
+	sha256sums = SKIP
+
+pkgname = aimp-skin-legenda-404

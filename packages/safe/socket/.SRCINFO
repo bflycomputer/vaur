@@ -1,0 +1,20 @@
+pkgbase = socket
+	pkgdesc = Command-line interface for socket.dev security analysis, compiled from source
+	pkgver = 1.11.1
+	pkgrel = 1
+	url = https://github.com/SocketDev/socket-cli
+	arch = x86_64
+	arch = aarch64
+	license = MIT
+	makedepends = pnpm
+	depends = nodejs
+	provides = socket-cli
+	conflicts = socket-cli
+	conflicts = socket-cli-bin
+	conflicts = socket-cli-git
+	conflicts = socket-bin
+	conflicts = socket-git
+	source = socket-1.11.1.tar.gz::https://github.com/SocketDev/socket-cli/archive/refs/tags/v1.11.1.tar.gz
+	sha256sums = 287037ce4e45a914744ac687d281e1e62e45e0a01982ecfc57d00c07b018474f
+
+pkgname = socket

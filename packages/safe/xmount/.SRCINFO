@@ -1,0 +1,17 @@
+pkgbase = xmount
+	pkgdesc = Tool to crossmount between multiple input and output harddisk image files
+	pkgver = 1.3.1
+	pkgrel = 1
+	url = https://www.sits.lu
+	arch = i686
+	arch = x86_64
+	license = GPL
+	makedepends = make
+	makedepends = cmake
+	makedepends = gcc
+	depends = fuse
+	options = !makeflags
+	source = https://code.sits.lu/foss/xmount/-/archive/1.3.1/xmount-1.3.1.tar.gz
+	sha256sums = 080c2a715af294fe723bf7df6fdaf4a07fe0db69d876350001928af2884b9cd9
+
+pkgname = xmount

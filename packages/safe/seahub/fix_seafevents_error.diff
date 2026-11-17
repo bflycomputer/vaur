@@ -1,0 +1,13 @@
+diff --git a/scripts/seafile-monitor.sh b/scripts/seafile-monitor.sh
+index 232d3dc2e..a039b27e1 100755
+--- a/scripts/seafile-monitor.sh
++++ b/scripts/seafile-monitor.sh
+@@ -229,7 +229,7 @@ while [ 1 ]; do
+ 
+     if [ $CLUSTER_MODE ] && [ $CLUSTER_MODE = "backend" ]; then
+        :
+-    else
++    elif [ "$IS_PRO_VERSION" = 'true' ]; then
+         monitor_seafevents
+     fi
+ 

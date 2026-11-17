@@ -1,0 +1,64 @@
+pkgbase = linux-hardened-versioned-bin
+	pkgdesc = The Security-Hardened Linux kernel and modules | repackaged with a unique package name for each version
+	pkgver = 7.2.15.hardened1
+	pkgrel = 3
+	url = https://github.com/anthraxx/linux-hardened
+	arch = x86_64
+	license = GPL2
+	noextract = linux-hardened-7.2.15.hardened1-3-x86_64.pkg.tar.zst
+	noextract = linux-hardened-headers-7.2.15.hardened1-3-x86_64.pkg.tar.zst
+	noextract = linux-hardened-docs-7.2.15.hardened1-3-x86_64.pkg.tar.zst
+	options = !strip
+	source = https://archive.archlinux.org/packages/.all/linux-hardened-7.2.15.hardened1-3-x86_64.pkg.tar.zst
+	source = https://archive.archlinux.org/packages/.all/linux-hardened-headers-7.2.15.hardened1-3-x86_64.pkg.tar.zst
+	source = https://archive.archlinux.org/packages/.all/linux-hardened-docs-7.2.15.hardened1-3-x86_64.pkg.tar.zst
+	sha256sums = 4d5820649869952f6bacd8e7a3672c62e2f84483e23cf27fed7f73d302072465
+	sha256sums = b29430903edd671c0ea31171067cc58d3bcfa3d47ab1ad5e80602e4651e92ade
+	sha256sums = 4a4281a4e102a59553e6362c47909eeda1e409b5b6c981d0c02003784f51b1a3
+
+pkgname = linux-hardened-versioned-bin
+	pkgdesc = Metapackage depending on linux7.2.15.hardened1-3-hardened-bin
+	depends = linux7.2.15.hardened1-3-hardened-bin
+	optdepends = grub-hook: to run grub-mkconfig when kernels are added/removed
+
+pkgname = linux-hardened-versioned-headers-bin
+	pkgdesc = Metapackage depending on linux7.2.15.hardened1-3-hardened-headers-bin
+	depends = linux7.2.15.hardened1-3-hardened-headers-bin
+
+pkgname = linux-hardened-versioned-docs-bin
+	pkgdesc = Metapackage depending on linux7.2.15.hardened1-3-hardened-docs-bin
+	depends = linux7.2.15.hardened1-3-hardened-docs-bin
+
+pkgname = linux7.2.15.hardened1-3-hardened-bin
+	pkgdesc = The Security-Hardened Linux kernel and modules, version 7.2.15-hardened1-3-hardened
+	depends = coreutils
+	depends = initramfs
+	depends = kmod
+	optdepends = linux-firmware: firmware images needed for some devices
+	optdepends = linux-hardened-headers: headers and scripts for building modules
+	optdepends = scx-scheds: to use sched-ext schedulers
+	optdepends = usbctl: deny_new_usb control
+	optdepends = wireless-regdb: to set the correct wireless channels of your country
+	provides = KSMBD-MODULE
+	provides = NTSYNC-MODULE
+	provides = VIRTUALBOX-GUEST-MODULES
+	provides = WIREGUARD-MODULE
+	conflicts = linux-hardened
+
+pkgname = linux7.2.15.hardened1-3-hardened-headers-bin
+	pkgdesc = Headers and scripts for building modules for the Security-Hardened Linux kernel 7.2.15-hardened1-3-hardened
+	depends = binutils
+	depends = glibc
+	depends = libelf
+	depends = libgcc
+	depends = openssl
+	depends = pahole
+	depends = xxhash
+	depends = zlib
+	depends = zstd
+	provides = LINUX-HEADERS
+	conflicts = linux-hardened-headers
+
+pkgname = linux7.2.15.hardened1-3-hardened-docs-bin
+	pkgdesc = Documentation for the Security-Hardened Linux kernel 7.2.15-hardened1-3-hardened
+	conflicts = linux-hardened-docs

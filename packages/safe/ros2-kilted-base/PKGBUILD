@@ -1,0 +1,120 @@
+# Maintainer: Oystein Sture <oysstu at gmail.com>
+
+pkgname=ros2-kilted-base
+pkgver=2025.07.28
+pkgrel=10
+_rosdist="Kilted Kaiju"
+_rosdist_short_upper=${_rosdist%% *}
+_rosdist_short=${_rosdist_short_upper,}
+pkgdesc="A set of software libraries and tools for building robot applications (${_rosdist}, base variant)"
+url="https://index.ros.org/p/ros_base/#${_rosdist_short}"
+arch=('any')
+license=('Apache-2.0')
+depends=(
+    'asio'
+    'bullet'
+    'cmake'
+    'eigen'
+    'git'
+    'libyaml'
+    'lttng-ust'
+    'nlohmann-json'
+    'pybind11'
+    'python'
+    'python-colcon-common-extensions'
+    'python-lark-parser'
+    'python-netifaces'
+    'python-numpy'
+    'python-psutil'
+    'python-yaml'
+    'tinyxml2'
+    'yaml-cpp'
+    'zenoh-cpp'
+)
+makedepends=(
+  'python-rosinstall_generator'
+  'python-vcs2l'
+  'python-pkg-resources'
+)
+conflicts=(
+  "ros2-${_rosdist_short}"
+)
+source=(
+    "https://github.com/ros2/ros2/archive/release-${_rosdist_short}-${pkgver//.}.tar.gz"
+    "ros2-variants-0.12.0.tar.gz::https://github.com/ros2/variants/archive/0.12.0.tar.gz"
+    "colcon.meta"
+    "fastdds.patch"
+    "mcap_vendor_cstdint.patch"
+    "rosidl_cstdint.patch"
+)
+sha256sums=('b289c53e97d924209efb9ed9c6f30caafde965fa1c72a039e39a528fcc9045b3'
+            '5089bf2dea8368020243d40a2b513405cd060aacc42de6fae2289c1a87f74f99'
+            'b9de02644cd80ffee220401ca4b2c00290f4329d655fa06491e0f218700f61ad'
+            '42228a501fb2647c5c127906eed329145d4a1d81fe626e50e80c6a4cc53729e3'
+            'f2ac0967f508f6a4f1fd4f278800e64052127859ee3e21cdf1b467b3ffe7563f'
+            '23718705092c81860e50182341c006e0addcbec61c6b87c7f744e9185740b21c')
+
+options=(!debug)
+
+prepare() {
+    # Clone the repos
+    printf "Cloning ros2 repositories\n"
+    mkdir -p "$srcdir/ros2/src"
+    vcs import "$srcdir/ros2/src" < $srcdir/ros2-release-${_rosdist_short}-${pkgver//.}/ros2.repos
+
+    printf "Patching sources\n"
+
+    # https://github.com/eProsima/Fast-DDS/issues/5790
+    # https://github.com/eProsima/Fast-DDS/issues/5792
+    git -C "$srcdir/ros2/src/eProsima/Fast-DDS" checkout .
+    git -C "$srcdir/ros2/src/eProsima/Fast-DDS" apply "$srcdir/fastdds.patch"
+
+    # https://github.com/foxglove/mcap/pull/1371
+    git -C "$srcdir/ros2/src/ros2/rosbag2" checkout "mcap_vendor/src/main.cpp"
+    git -C "$srcdir/ros2/src/ros2/rosbag2" apply "$srcdir/mcap_vendor_cstdint.patch"
+
+    # https://github.com/ros2/rosidl/pull/864
+    git -C "$srcdir/ros2/src/ros2/rosidl" checkout .
+    git -C "$srcdir/ros2/src/ros2/rosidl" apply "$srcdir/rosidl_cstdint.patch"
+
+    # https://github.com/ros2/orocos_kdl_vendor/pull/39
+    git -C "$srcdir/ros2/src/ros2/orocos_kdl_vendor" cherry-pick -n d3a6fb0942138628027a0c4604e21bdb73ef500e
+
+    # https://github.com/ros2/rmw_zenoh/pull/908
+    git -C "$srcdir/ros2/src/ros2/rmw_zenoh" checkout kilted
+}
+
+build() {
+    # For low-mem high core count systems, add the following to disable parallel build
+    #export COLCON_EXTRA_ARGS="${COLCON_EXTRA_ARGS} --executor sequential"
+
+    # Remove D_FORTIFY_SOURCE to avoid compilation errors
+    CFLAGS=$(sed "s/-Wp,-D_FORTIFY_SOURCE=[0-9]\s//g" <(echo $CFLAGS))
+    CXXFLAGS=$(sed "s/-Wp,-D_FORTIFY_SOURCE=[0-9]\s//g" <(echo $CXXFLAGS))
+    CXXFLAGS+=" -w"
+
+    export CMAKE_POLICY_VERSION_MINIMUM=3.5
+
+    # Build
+    colcon build --metas $srcdir/colcon.meta --packages-up-to ros_base --merge-install ${COLCON_EXTRA_ARGS} \
+        --cmake-args -DBUILD_TESTING=OFF -DCMAKE_IGNORE_PATH="/usr/share/orocos_kdl/cmake/" -Wno-author
+
+    # Replace all references to srcdir in colcon shell files
+     printf "Replace references to srcdir in colcon shell files\n"
+    _outdir="$srcdir/install"
+    _instdir="/opt/ros/${_rosdist_short}-base"
+    grep --include \*.sh --binary-files without-match -rl ${_outdir} . | xargs sed -i 's|'${_outdir}'|'${_instdir}'|g'
+}
+
+package() {
+    mkdir -p "${pkgdir}/opt/ros"
+    cp -r "${srcdir}/install" "${pkgdir}/opt/ros/${_rosdist_short}"
+
+    # Merge packages installed into opt into regular installation
+    if [ -d "${pkgdir}/opt/ros/${_rosdist_short}/opt" ]; then
+        for dir in ${pkgdir}/opt/ros/${_rosdist_short}/opt/*; do
+            [ -d "$dir" ] && cp -r "$dir"/* "${pkgdir}/opt/ros/${_rosdist_short}/"
+        done
+    fi
+    rm -rf ${pkgdir}/opt/ros/${_rosdist_short}/opt
+}

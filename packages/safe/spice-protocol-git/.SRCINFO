@@ -1,0 +1,15 @@
+pkgbase = spice-protocol-git
+	pkgdesc = Headers defining SPICE protocols
+	pkgver = 0.14.5.r1.g499cc83
+	pkgrel = 1
+	url = https://www.spice-space.org
+	arch = any
+	license = BSD-3-Clause
+	makedepends = git
+	makedepends = meson
+	provides = spice-protocol
+	conflicts = spice-protocol
+	source = git+https://gitlab.freedesktop.org/spice/spice-protocol.git
+	sha256sums = SKIP
+
+pkgname = spice-protocol-git

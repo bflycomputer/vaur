@@ -1,0 +1,26 @@
+pkgbase = calibraw-bin
+	pkgdesc = CalibRaw is a fast, non-destructive, GPU-accelerated RAW photo editor
+	pkgver = 1.4.1
+	pkgrel = 1
+	url = https://github.com/Duecki1/CalibRaw
+	arch = x86_64
+	arch = aarch64
+	license = GPL-3.0-or-later
+	makedepends = libappimage
+	depends = glibc
+	depends = libgcc
+	depends = libstdc++
+	depends = glib2
+	depends = pcre2
+	depends = libjpeg-turbo
+	depends = libgomp
+	depends = zlib
+	depends = hicolor-icon-theme
+	provides = CalibRaw
+	conflicts = calibraw
+	source_x86_64 = https://github.com/Duecki1/CalibRaw/releases/download/v1.4.1/CalibRaw-x86_64.AppImage
+	sha256sums_x86_64 = cd9b663a2902c7ebfd120e676eee993dd0a3c86da995f0a1444a40cdfee06455
+	source_aarch64 = https://github.com/Duecki1/CalibRaw/releases/download/v1.4.1/CalibRaw-aarch64.AppImage
+	sha256sums_aarch64 = 27a71b95703059ac3d952e9dddf0dbe83e3e42eb15ed5fe05d2f568eca04e934
+
+pkgname = calibraw-bin

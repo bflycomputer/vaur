@@ -1,0 +1,16 @@
+pkgbase = pinact-bin
+	pkgdesc = CLI to edit GitHub Workflow and Composite action files and pin versions of Actions and Reusable Workflows.
+	pkgver = 5.0.2
+	pkgrel = 1
+	url = https://github.com/suzuki-shunsuke/pinact
+	arch = x86_64
+	arch = aarch64
+	license = MIT
+	provides = pinact
+	conflicts = pinact
+	source_x86_64 = pinact-amd64-5.0.2.tar.gz::https://github.com/suzuki-shunsuke/pinact/releases/download/v5.0.2/pinact_linux_amd64.tar.gz
+	sha256sums_x86_64 = 7f003d8f51e984c2264d2009d430e3e0e87ae404a0e2dc2a9a277b0f731bf5b7
+	source_aarch64 = pinact-arm64-5.0.2.tar.gz::https://github.com/suzuki-shunsuke/pinact/releases/download/v5.0.2/pinact_linux_arm64.tar.gz
+	sha256sums_aarch64 = 326e27f5b3b5fca21e6a169b2785ba2023df3dd9ee82dd0f4e438cb1220b68d7
+
+pkgname = pinact-bin

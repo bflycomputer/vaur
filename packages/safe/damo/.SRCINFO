@@ -1,0 +1,17 @@
+pkgbase = damo
+	pkgdesc = DAMON user-space tool
+	pkgver = 3.3.3
+	pkgrel = 1
+	url = https://damonitor.github.io
+	arch = any
+	license = GPL-2.0-only
+	makedepends = python-build
+	makedepends = python-installer
+	makedepends = python-wheel
+	makedepends = python-setuptools
+	depends = python
+	source = damo-3.3.3.tar.gz::https://github.com/damonitor/damo/archive/refs/tags/v3.3.3.tar.gz
+	sha256sums = 6c4688ab890fc9cab46ee481594b87387f840e444bfaa9af7ff6bdde7c15464d
+	b2sums = 0dff572da27eda29a1a830f0f11a3c958aa799ea834775782ae7e90fd59ff2ef027bc7c4e4d4d78c810a83ff69b42313d1ff14786900dc25afd090ce30720005
+
+pkgname = damo

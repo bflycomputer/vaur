@@ -1,0 +1,15 @@
+pkgbase = mitos-editor-bin
+	pkgdesc = A fast and minimal modal text editor
+	pkgver = 0.2.1
+	pkgrel = 1
+	url = https://github.com/mitos-editor/mitos
+	arch = x86_64
+	license = MPL-2.0
+	depends = gcc-libs
+	depends = glibc
+	options = !strip
+	options = !debug
+	source = https://github.com/mitos-editor/mitos/releases/download/v0.2.1/mitos_0.2.1-1_amd64.deb
+	sha256sums = d98271e9337627b479a5158bebdca646894dedb5709f64fc31f266d86e3713a6
+
+pkgname = mitos-editor-bin

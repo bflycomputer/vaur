@@ -1,0 +1,21 @@
+pkgbase = vdr-radio
+	pkgdesc = Display an background image while the vdr is switched to radio channels
+	pkgver = 2.0.0
+	pkgrel = 4
+	url = https://github.com/vdr-projects/vdr-plugin-radio
+	arch = x86_64
+	arch = i686
+	arch = arm
+	arch = armv6h
+	arch = armv7h
+	arch = aarch64
+	license = GPL2
+	depends = gcc-libs
+	depends = vdr-api=13
+	backup = etc/vdr/conf.avail/50-radio.conf
+	source = vdr-plugin-radio-2.0.0.tar.gz::https://github.com/vdr-projects/vdr-plugin-radio/archive/refs/tags/2.0.0.tar.gz
+	source = 50-radio.conf
+	sha256sums = ac8c0c31fae332acd1e6ced1759a8e196b01955167b28c45d6167b740d29621a
+	sha256sums = f4d789b518e9343fd554035f494157b4f8970ec653b2849260e0a442bcd8ee64
+
+pkgname = vdr-radio

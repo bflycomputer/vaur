@@ -1,0 +1,17 @@
+pkgbase = xdelta3-cross-gui-bin
+	pkgdesc = A cross-platform GUI for creating xDelta3 patches (binary release)
+	pkgver = 1.8.0
+	pkgrel = 1
+	url = https://github.com/dan0v/xdelta3-cross-gui
+	arch = x86_64
+	license = Apache-2.0
+	makedepends = fuse2
+	depends = fontconfig
+	depends = hicolor-icon-theme
+	optdepends = xdelta3: to use the system version instead of the bundled one
+	provides = xdelta3-cross-gui
+	conflicts = xdelta3-cross-gui
+	source = xdelta3-cross-gui-1.8.0.AppImage::https://github.com/dan0v/xdelta3-cross-gui/releases/download/1.8.0/xDelta3_Cross_Gui-x86_64.AppImage
+	sha256sums = d764beabde1159f433c7ee1e80f9e4692c092630edb255596aa23bab812a96bd
+
+pkgname = xdelta3-cross-gui-bin

@@ -1,0 +1,30 @@
+pkgbase = openscq30-bin
+	pkgdesc = Cross platform application for controlling settings of Soundcore headphones
+	pkgver = 2.12.0
+	pkgrel = 1
+	url = https://github.com/Oppzippy/OpenSCQ30
+	arch = x86_64
+	license = GPL-3.0-or-later
+	depends = libdbus-1.so
+	depends = libsqlite3.so
+	depends = libsystemd.so
+	depends = cosmic-icon-theme
+	source = OpenSCQ30-2.12.0.tar.gz::https://github.com/Oppzippy/OpenSCQ30/archive/refs/tags/v2.12.0.tar.gz
+	source = openscq30-bin-cli-2.12.0::https://github.com/Oppzippy/OpenSCQ30/releases/download/v2.12.0/openscq30-cli-linux-x86_64
+	source = openscq30-bin-gui-2.12.0::https://github.com/Oppzippy/OpenSCQ30/releases/download/v2.12.0/openscq30-gui-linux-x86_64
+	sha256sums = 5c2509ea0dd71ab0b6b2d81948ec2850fc4d72a1239e4cda79dac2dbad7f3860
+	sha256sums = 97654c9dcadc320302529641e31536e3324a3eb8abb3bd2dd21bff5263ca3d08
+	sha256sums = 41f640a24e3db24416421d7085464d6456786a6342fec075ad8a7942027f59a7
+
+pkgname = openscq30-cli-bin
+	pkgdesc = Cross platform application for controlling settings of Soundcore headphones - CLI application
+	depends = libdbus-1.so
+	depends = libsqlite3.so
+	depends = libsystemd.so
+	provides = openscq30-cli
+	conflicts = openscq30-cli
+
+pkgname = openscq30-gui-bin
+	pkgdesc = Cross platform application for controlling settings of Soundcore headphones - Cosmic GUI application
+	provides = openscq30-gui
+	conflicts = openscq30-gui

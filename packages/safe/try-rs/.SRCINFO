@@ -1,0 +1,14 @@
+pkgbase = try-rs
+	pkgdesc = A blazing fast, Rust-based workspace manager for your temporary experiments
+	pkgver = 1.7.14
+	pkgrel = 1
+	url = https://github.com/tassiovirginio/try-rs
+	arch = x86_64
+	license = MIT
+	checkdepends = git
+	makedepends = cargo
+	depends = libgcc
+	source = try-rs-1.7.14.tar.gz::https://github.com/tassiovirginio/try-rs/archive/v1.7.14.tar.gz
+	sha256sums = 76bd9b029445daf2a58242f37d0ee19ebb72684aed17c2c3daf6ff6c7beceb02
+
+pkgname = try-rs

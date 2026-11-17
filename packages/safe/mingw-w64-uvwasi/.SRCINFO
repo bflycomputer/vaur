@@ -1,0 +1,18 @@
+pkgbase = mingw-w64-uvwasi
+	pkgdesc = WASI syscall API built atop libuv (mingw-w64)
+	pkgver = 0.0.23
+	pkgrel = 1
+	url = https://github.com/nodejs/uvwasi
+	arch = any
+	license = MIT
+	makedepends = mingw-w64-cmake
+	depends = mingw-w64-crt
+	depends = mingw-w64-libuv
+	options = !strip
+	options = !buildflags
+	options = !debug
+	options = staticlibs
+	source = https://github.com/nodejs/uvwasi/archive/v0.0.23/uvwasi-0.0.23.tar.gz
+	sha512sums = 15d0ccd9d23a754285b78191c79f026cdad48af86be862ececd230e526db4aa24c6f7d2940d71aca677c3c703c70c251e366baf6bf3b3269850f8e5d2b38c64e
+
+pkgname = mingw-w64-uvwasi

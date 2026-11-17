@@ -1,0 +1,19 @@
+pkgbase = hickory-util
+	pkgdesc = Utilities that complement Hickory DNS. 
+	pkgver = 0.26.3
+	pkgrel = 1
+	url = https://hickory-dns.org/
+	arch = aarch64
+	arch = i686
+	arch = x86_64
+	license = Apache-2.0
+	license = MIT
+	makedepends = cargo
+	makedepends = cargo-auditable
+	depends = libgcc
+	conflicts = trust-dns-util
+	replaces = trust-dns-util
+	source = hickory-util-0.26.3.tar.gz::https://static.crates.io/crates/hickory-util/0.26.3/download
+	sha512sums = 3fd65d4005236182bb1cad3c584635ae6a8f39a90b76f55488e2959320e278c51634d79396c73e77af886f49d2f2aafb03cacf721e90023795d96191ab1b055a
+
+pkgname = hickory-util

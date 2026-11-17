@@ -1,0 +1,16 @@
+pkgbase = randgen-bin
+	pkgdesc = Generate pseudo-random bytes
+	pkgver = 0.2.0
+	pkgrel = 1
+	url = https://github.com/sorairolake/randgen
+	arch = x86_64
+	arch = aarch64
+	license = MIT
+	provides = randgen
+	conflicts = randgen
+	source_x86_64 = randgen-0.2.0-x86_64.tar.zst::https://github.com/sorairolake/randgen/releases/download/v0.2.0/randgen-v0.2.0-x86_64-unknown-linux-musl.tar.zst
+	sha256sums_x86_64 = d41843140368694b5884abb5c68cca592b309e029982c2838a2d91d1fc843d5b
+	source_aarch64 = randgen-0.2.0-aarch64.tar.zst::https://github.com/sorairolake/randgen/releases/download/v0.2.0/randgen-v0.2.0-aarch64-unknown-linux-musl.tar.zst
+	sha256sums_aarch64 = 6a581e2e49a3840007d9bd3ff84797500aa5a93b47dcaadd34278fefdc79d638
+
+pkgname = randgen-bin

@@ -1,0 +1,14 @@
+pkgbase = naabu
+	pkgdesc = A fast port scanner written in go with focus on reliability and simplicity
+	pkgver = 2.7.0
+	pkgrel = 2
+	url = https://github.com/projectdiscovery/naabu
+	arch = x86_64
+	arch = i686
+	license = MIT
+	makedepends = go
+	depends = libpcap
+	source = naabu-2.7.0.tar.gz::https://github.com/projectdiscovery/naabu/archive/v2.7.0.tar.gz
+	b2sums = d45d37ab270d203415c4b4b5c7a0927f712bb1ba4bbd9064c51df198f991fb64da79726d5d35b1250b0a6e15b74505ecfa08649edb65ed83838bcc096cb34f12
+
+pkgname = naabu

@@ -1,0 +1,20 @@
+pkgbase = stepman-bin
+	pkgdesc = Manage decentralized StepLib Step (script) collections
+	pkgver = 0.27.0
+	pkgrel = 1
+	url = https://github.com/bitrise-io/stepman
+	arch = x86_64
+	arch = aarch64
+	license = MIT
+	provides = stepman
+	conflicts = stepman
+	source = stepman-0.27.0-README.md::https://github.com/bitrise-io/stepman/raw/refs/tags/v0.27.0/README.md
+	source = stepman-0.27.0-LICENSE::https://github.com/bitrise-io/stepman/raw/refs/tags/v0.27.0/LICENSE
+	sha256sums = a6f4e5eef34a61a1fe87cbc06109bf3d077b9eb7fa945d70c95c5643dea9ed0c
+	sha256sums = a0379118157469b6a466bf070c8986ffbca0874d10bb4950e0c6018544914414
+	source_x86_64 = stepman-0.27.0-x86_64::https://github.com/bitrise-io/stepman/releases/download/v0.27.0/stepman-Linux-x86_64
+	sha256sums_x86_64 = 7343e886f900887e53abaa9aef5b12cb31fbc5fde5994a4f469259a23b4f3834
+	source_aarch64 = stepman-0.27.0-aarch64::https://github.com/bitrise-io/stepman/releases/download/v0.27.0/stepman-Linux-arm64
+	sha256sums_aarch64 = 3abbdadc14cf2047eb504f0fc13a22c9377dcc32d13146cba21e5b61d9f9cde5
+
+pkgname = stepman-bin

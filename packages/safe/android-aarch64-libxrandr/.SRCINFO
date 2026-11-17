@@ -1,0 +1,20 @@
+pkgbase = android-aarch64-libxrandr
+	pkgdesc = X11 RandR extension library (Android aarch64)
+	pkgver = 1.5.5
+	pkgrel = 1
+	url = https://xorg.freedesktop.org/
+	arch = any
+	license = custom
+	makedepends = android-aarch64-xorg-util-macros
+	makedepends = android-aarch64-xorgproto
+	depends = android-aarch64-libxext
+	depends = android-aarch64-libxrender
+	depends = android-aarch64-libx11
+	options = !strip
+	options = !buildflags
+	options = staticlibs
+	options = !emptydirs
+	source = https://xorg.freedesktop.org//releases/individual/lib/libXrandr-1.5.5.tar.xz
+	md5sums = b550dfa388292a821aecdd52acecc94c
+
+pkgname = android-aarch64-libxrandr

@@ -1,0 +1,21 @@
+pkgbase = zyplayer-appimage
+	pkgdesc = 跨平台桌面端视频资源播放器,免费高颜值
+	pkgver = 3.4.6
+	pkgrel = 1
+	url = https://github.com/Hiram-Wong/ZyPlayer
+	arch = aarch64
+	arch = x86_64
+	license = MIT
+	depends = zlib
+	depends = glibc
+	depends = hicolor-icon-theme
+	provides = zyfun
+	conflicts = zyfun
+	replaces = zyplayer
+	options = !strip
+	source_aarch64 = zyfun-3.4.6-aarch64.AppImage::https://github.com/Hiram-Wong/ZyPlayer/releases/download/v3.4.6/zyfun-linux-3.4.6-arm64.AppImage
+	sha256sums_aarch64 = c62128b11cae409d7db01cf420d8d4c9a3a919982717325e376f63176734d6c4
+	source_x86_64 = zyfun-3.4.6-x86_64.AppImage::https://github.com/Hiram-Wong/ZyPlayer/releases/download/v3.4.6/zyfun-linux-3.4.6-x86_64.AppImage
+	sha256sums_x86_64 = 3940bee2a6659536562e5a6e176123a1746f300794331524ff94d54e257cde3f
+
+pkgname = zyfun-appimage

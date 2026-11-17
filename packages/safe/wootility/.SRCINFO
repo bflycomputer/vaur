@@ -1,0 +1,20 @@
+pkgbase = wootility
+	pkgdesc = Utility for configuring Wooting keyboards
+	pkgver = 5.4.2
+	pkgrel = 1
+	url = https://wooting.io/wootility
+	arch = x86_64
+	license = unknown
+	depends = glibc
+	depends = fuse2
+	depends = hicolor-icon-theme
+	depends = zlib
+	noextract = Wootility-5.4.2.AppImage
+	options = !strip
+	options = !debug
+	source = Wootility-5.4.2.AppImage::https://api.wooting.io/public/wootility/download?os=linux&version=5.4.2
+	source = 70-wooting.rules
+	b2sums = 8aeb4b09531fe0652efb874e3dc1ee9639b80e43ed96030f94afc4eb3941fc15b24be2ce386aa87bff34dabfbbd60d263395be082bc7aee97e68ceed468d3c5b
+	b2sums = 80b4a516f8aafb6eada36cdde59295f2358b22e6cc28b1a21b0b5f22a59bcfabc63bba956d23544faca5fd76a1c4b4c1ff98ada41e7c9ad015d48c7c436dbac1
+
+pkgname = wootility

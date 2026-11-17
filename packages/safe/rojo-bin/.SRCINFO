@@ -1,0 +1,19 @@
+pkgbase = rojo-bin
+	pkgdesc = [Precompiled Binaries] Rojo enables Roblox developers to use professional-grade software engineering tools
+	pkgver = 7.7.0
+	pkgrel = 1
+	url = https://rojo.space
+	arch = x86_64
+	arch = aarch64
+	license = MPL2
+	depends = gcc-libs
+	depends = glibc
+	provides = rojo
+	conflicts = rojo
+	conflicts = rojo-git
+	source_x86_64 = https://github.com/rojo-rbx/rojo/releases/download/v7.7.0/rojo-7.7.0-linux-x86_64.zip
+	sha256sums_x86_64 = 22503e5839864f9d7c2171c48b536fc229f2cc4d8774c9cc149f60941d864073
+	source_aarch64 = https://github.com/rojo-rbx/rojo/releases/download/v7.7.0/rojo-7.7.0-linux-aarch64.zip
+	sha256sums_aarch64 = 7e60d864d4b735f4b1122cbe4e3db4c215fda97f596196df5c3e99f3f5387485
+
+pkgname = rojo-bin

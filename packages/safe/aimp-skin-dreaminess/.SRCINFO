@@ -1,0 +1,17 @@
+pkgbase = aimp-skin-dreaminess
+	pkgdesc = AIMP skin: Dreaminess 2017-03-21 (by Zigar)
+	pkgver = 20261014
+	pkgrel = 1
+	url = https://github.com/badcast/aimpskins
+	arch = any
+	license = custom
+	groups = AIMP_Skins
+	makedepends = libarchive
+	depends = aimp
+	noextract = aimp-skin-dreaminess-887.archive
+	options = !strip
+	options = !debug
+	source = aimp-skin-dreaminess-887.archive::https://aimp.ru/?do=catalog.download&id=887
+	sha256sums = SKIP
+
+pkgname = aimp-skin-dreaminess

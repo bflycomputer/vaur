@@ -1,0 +1,17 @@
+pkgbase = aimp-skin-androevolution
+	pkgdesc = AIMP skin: AndroEvolution v0.94 (by TeDj)
+	pkgver = 20261014
+	pkgrel = 1
+	url = https://github.com/badcast/aimpskins
+	arch = any
+	license = custom
+	groups = AIMP_Skins
+	makedepends = libarchive
+	depends = aimp
+	noextract = aimp-skin-androevolution-1016.archive
+	options = !strip
+	options = !debug
+	source = aimp-skin-androevolution-1016.archive::https://aimp.ru/?do=catalog.download&id=1016
+	sha256sums = SKIP
+
+pkgname = aimp-skin-androevolution

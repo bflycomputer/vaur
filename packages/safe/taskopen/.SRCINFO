@@ -1,0 +1,17 @@
+pkgbase = taskopen
+	pkgdesc = Script for taking notes and open urls with taskwarrior
+	pkgver = 2.0.3
+	pkgrel = 1
+	url = https://codeberg.org/jschlatow/taskopen/
+	arch = i686
+	arch = x86_64
+	license = GPL-2.0-or-later
+	makedepends = make
+	makedepends = nim
+	depends = task>=2.5.0
+	optdepends = xdg-utils: easily use default application associated with a file type
+	optdepends = perl: for rawedit script
+	source = https://codeberg.org/jschlatow/taskopen/archive/v2.0.3.tar.gz
+	sha256sums = e3cf7b505ec2f8f6c622f195628e45655df6a0496cbff9abf7ab78c0793eeb63
+
+pkgname = taskopen

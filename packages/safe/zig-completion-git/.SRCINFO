@@ -1,0 +1,16 @@
+pkgbase = zig-completion-git
+	pkgdesc = Shell completions for the Zig compiler.
+	pkgver = r18.c2983a7
+	pkgrel = 1
+	url = https://codeberg.org/ziglang/shell-completions
+	arch = any
+	license = MIT
+	makedepends = git
+	optdepends = bash-completion: Bash completion support
+	optdepends = zsh: Zsh completion support
+	provides = zig-completion
+	conflicts = zig-completion
+	source = git+https://codeberg.org/ziglang/shell-completions.git
+	sha256sums = SKIP
+
+pkgname = zig-completion-git

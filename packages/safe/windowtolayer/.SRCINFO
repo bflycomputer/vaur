@@ -1,0 +1,19 @@
+pkgbase = windowtolayer
+	pkgdesc = Modify existing Wayland clients using xdg-shell to draw as a wallpaper instead
+	pkgver = 0.4.0
+	pkgrel = 1
+	url = https://gitlab.freedesktop.org/mstoeckl/windowtolayer
+	arch = i686
+	arch = x86_64
+	arch = arm
+	arch = armv6h
+	arch = armv7h
+	arch = aarch64
+	license = GPL-3.0-or-later
+	makedepends = rust
+	makedepends = cargo
+	makedepends = python
+	source = https://gitlab.freedesktop.org/mstoeckl/windowtolayer/-/archive/v0.4.0/windowtolayer-v0.4.0.tar.gz
+	sha256sums = cf96f432d746f7660d2bd819d93448a39361468f8abc686ffcda2e5b493a02a5
+
+pkgname = windowtolayer

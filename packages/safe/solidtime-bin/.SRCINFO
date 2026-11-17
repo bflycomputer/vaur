@@ -1,0 +1,22 @@
+pkgbase = solidtime-bin
+	pkgdesc = Desktop Application for Solidtime - The modern open-source time-tracker.
+	pkgver = 0.3.2
+	pkgrel = 1
+	url = https://github.com/solidtime-io/solidtime-desktop
+	arch = aarch64
+	arch = x86_64
+	license = AGPL-3.0-only
+	makedepends = asar
+	depends = electron41
+	depends = python
+	provides = solidtime=0.3.2
+	conflicts = solidtime
+	options = !emptydirs
+	source = solidtime.sh
+	sha256sums = fe033c7446c688abcb9a007d75f40eb9ca62756880cfde6be54fdf27a5bd94a8
+	source_aarch64 = solidtime-0.3.2-aarch64.rpm::https://github.com/solidtime-io/solidtime-desktop/releases/download/v0.3.2/solidtime-aarch64.rpm
+	sha256sums_aarch64 = c0e4325a516bdb1cf8cf45d151ac5dd8a45733d6a66d27d4e65f26fb67838cc9
+	source_x86_64 = solidtime-0.3.2-x86_64.rpm::https://github.com/solidtime-io/solidtime-desktop/releases/download/v0.3.2/solidtime-x86_64.rpm
+	sha256sums_x86_64 = 7309142136b27d922ec2ef5f1712c6bba504e8ce1bacad5f6a211019fe729b6e
+
+pkgname = solidtime-bin

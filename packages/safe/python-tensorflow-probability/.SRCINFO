@@ -1,0 +1,23 @@
+pkgbase = python-tensorflow-probability
+	pkgdesc = Probabilistic reasoning and statistical analysis in TensorFlow
+	pkgver = 0.25.0
+	pkgrel = 4
+	url = https://github.com/tensorflow/probability
+	arch = any
+	license = Apache-2.0
+	makedepends = python-installer
+	makedepends = python-wheel
+	depends = python
+	depends = python-tensorflow
+	depends = python-numpy
+	depends = python-six
+	depends = python-decorator
+	depends = python-cloudpickle
+	depends = python-gast
+	depends = python-dm-tree
+	depends = python-absl
+	depends = python-tf-keras
+	source = https://files.pythonhosted.org/packages/py2.py3/t/tensorflow_probability/tensorflow_probability-0.25.0-py2.py3-none-any.whl
+	sha256sums = f3f4d6431656c0122906888afe1b67b4400e82bd7f254b45b92e6c5b84ea8e3e
+
+pkgname = python-tensorflow-probability

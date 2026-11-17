@@ -1,0 +1,17 @@
+pkgbase = aimp-skin-gilly-aio
+	pkgdesc = AIMP skin: Gilly AIO 2014-08-08 (by Zigar)
+	pkgver = 20261014
+	pkgrel = 1
+	url = https://github.com/badcast/aimpskins
+	arch = any
+	license = custom
+	groups = AIMP_Skins
+	makedepends = libarchive
+	depends = aimp
+	noextract = aimp-skin-gilly-aio-585.archive
+	options = !strip
+	options = !debug
+	source = aimp-skin-gilly-aio-585.archive::https://aimp.ru/?do=catalog.download&id=585
+	sha256sums = SKIP
+
+pkgname = aimp-skin-gilly-aio

@@ -1,0 +1,39 @@
+pkgbase = electron41-bin
+	pkgdesc = Build cross platform desktop apps with web technologies — prebuilt
+	pkgver = 41.10.7
+	pkgrel = 1
+	url = https://electronjs.org
+	arch = aarch64
+	arch = armv7h
+	arch = x86_64
+	license = MIT
+	license = LicenseRef-custom
+	depends = alsa-lib
+	depends = gtk3
+	depends = nss
+	optdepends = kde-cli-tools: file deletion support (kioclient5)
+	optdepends = pipewire: WebRTC desktop sharing under Wayland
+	optdepends = qt6-base: enable Qt6 with --enable-features=AllowQt
+	optdepends = gtk4: for --gtk-version=4 (GTK4 IME might work better on Wayland)
+	optdepends = trash-cli: file deletion support (trash-put)
+	optdepends = xdg-utils: open URLs with desktop's default (xdg-email, xdg-open)
+	provides = electron41=41.10.7
+	conflicts = electron41
+	noextract = electron41-chromedriver-41.10.7-x86_64.zip
+	noextract = electron41-41.10.7-x86_64.zip
+	source = electron41.sh
+	sha256sums = ac1e26684ffbfc7ac0993c55b9299003f6b9efea25b755b1d260bea4db440157
+	source_aarch64 = electron41-chromedriver-41.10.7-aarch64.zip::https://github.com/electron/electron/releases/download/v41.10.7/chromedriver-v41.10.7-linux-arm64.zip
+	source_aarch64 = electron41-41.10.7-aarch64.zip::https://github.com/electron/electron/releases/download/v41.10.7/electron-v41.10.7-linux-arm64.zip
+	sha256sums_aarch64 = d835aae28d5c58663d8df422de7cc8cf6e6eafab14fbc441794f0ad6af791f58
+	sha256sums_aarch64 = b2b6528212e1e832889ea1493050ff5be04525cc2b8cb10161dfce83dd502c1f
+	source_armv7h = electron41-chromedriver-41.10.7-armv7h.zip::https://github.com/electron/electron/releases/download/v41.10.7/chromedriver-v41.10.7-linux-armv7l.zip
+	source_armv7h = electron41-41.10.7-armv7h.zip::https://github.com/electron/electron/releases/download/v41.10.7/electron-v41.10.7-linux-armv7l.zip
+	sha256sums_armv7h = 8f22126c4f5185ec4143613967dafbce8dc35f63d35332039f4f1cf0cb4de099
+	sha256sums_armv7h = aea9f9d913f2992d711bd35e085f50381d1c049c2061920975ebe26d16e87927
+	source_x86_64 = electron41-chromedriver-41.10.7-x86_64.zip::https://github.com/electron/electron/releases/download/v41.10.7/chromedriver-v41.10.7-linux-x64.zip
+	source_x86_64 = electron41-41.10.7-x86_64.zip::https://github.com/electron/electron/releases/download/v41.10.7/electron-v41.10.7-linux-x64.zip
+	sha256sums_x86_64 = 7929c06013b9312e660e0c39c802e1de42543e6f4b9b3a1560bb200269ca6607
+	sha256sums_x86_64 = 21bf93906685c77f350f618d034f33202f0764aabbfc204e6b724f82196537f9
+
+pkgname = electron41-bin

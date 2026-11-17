@@ -1,0 +1,16 @@
+pkgbase = anki-snapshot
+	pkgdesc = Git-based version control for Anki collections
+	pkgver = 1.2.0
+	pkgrel = 1
+	url = https://github.com/chrislongros/anki-snapshot
+	arch = any
+	license = MIT
+	depends = git
+	depends = git-lfs
+	depends = sqlite
+	depends = perl
+	optdepends = anki: Anki flashcard application
+	source = anki-snapshot-1.2.0.tar.gz::https://github.com/chrislongros/anki-snapshot/archive/refs/tags/v1.2.0.tar.gz
+	sha256sums = 0fdf17f37ef821ad353c42097f3ad809d6291e9cc60c98e815e293750bfb0c68
+
+pkgname = anki-snapshot

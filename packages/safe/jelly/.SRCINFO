@@ -1,0 +1,17 @@
+pkgbase = jelly
+	pkgdesc = 🪼 Explore & Stream Jellyfin via CLI
+	pkgver = 3.5.2
+	pkgrel = 1
+	url = https://github.com/AzureHound/jelly
+	arch = any
+	license = 0BSD
+	depends = chafa
+	depends = curl
+	depends = fzf
+	depends = jq
+	depends = mpv
+	depends = socat
+	source = jelly-3.5.2.tar.gz::https://github.com/AzureHound/jelly/archive/refs/tags/v3.5.2.tar.gz
+	sha256sums = ccf563c35b178711a3a5c4f1e16b573fd4f3e7e0bcf2a9ed375e182d1d69f1f0
+
+pkgname = jelly

@@ -1,0 +1,24 @@
+pkgbase = upscaler
+	pkgdesc = Upscale and enhance images
+	pkgver = 1.6.5
+	pkgrel = 1
+	url = https://gitlab.gnome.org/World/Upscaler
+	arch = any
+	license = GPL-3.0-only
+	checkdepends = appstream-glib
+	makedepends = git
+	makedepends = blueprint-compiler
+	makedepends = meson
+	depends = libadwaita
+	depends = python-gobject
+	depends = python-pillow
+	depends = python-vulkan
+	depends = upscayl-ncnn
+	depends = python
+	depends = gtk4
+	depends = pango
+	depends = glib2
+	source = git+https://gitlab.gnome.org/World/Upscaler.git#tag=1.6.5
+	b2sums = 6116cc2755d07ef1d81b98b2b0235115c09aebef4521660abcb2190a74a5d0ccad976fb9200221027809a4509fae07f1e15fcfd0a084fa2b50c8e2af925d51a2
+
+pkgname = upscaler

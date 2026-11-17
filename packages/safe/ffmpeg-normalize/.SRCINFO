@@ -1,0 +1,24 @@
+pkgbase = ffmpeg-normalize
+	pkgdesc = Normalize loudness of audio and video files using FFmpeg
+	pkgver = 1.45.0
+	pkgrel = 1
+	url = https://github.com/slhck/ffmpeg-normalize
+	arch = any
+	license = MIT
+	checkdepends = git
+	checkdepends = python-pytest
+	checkdepends = uv
+	makedepends = git
+	makedepends = python-installer
+	makedepends = python-uv-build
+	makedepends = uv
+	depends = ffmpeg
+	depends = python-colorlog
+	depends = python-ffmpeg-progress-yield
+	depends = python-mutagen
+	depends = python-rich
+	depends = python-rich-argparse
+	source = ffmpeg-normalize-1.45.0.tar.gz::https://github.com/slhck/ffmpeg-normalize/archive/v1.45.0.tar.gz
+	sha512sums = cfa373aaedda0ace6999a8a596b5ed65add3bc001b08013fc7d70936b89a49c3fc442c251837fca684198740067613c4083ce267ad75a70ab04b44ddbe516d25
+
+pkgname = ffmpeg-normalize

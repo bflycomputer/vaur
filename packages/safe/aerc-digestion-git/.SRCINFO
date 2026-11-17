@@ -1,0 +1,14 @@
+pkgbase = aerc-digestion-git
+	pkgdesc = Aerc mail filter for plain text digests (Mailman)
+	pkgver = r13.67b7cdd
+	pkgrel = 1
+	url = https://github.com/dricottone/digestion
+	arch = x86_64
+	license = 0BSD
+	makedepends = git
+	makedepends = go
+	depends = aerc
+	source = git+https://github.com/dricottone/digestion
+	sha256sums = SKIP
+
+pkgname = aerc-digestion-git

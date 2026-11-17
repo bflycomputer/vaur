@@ -1,0 +1,22 @@
+pkgbase = lgx-bin
+	pkgdesc = A project and dependency manager for let-go. Fetch dependencies, run, build and test your app.
+	pkgver = 0.5.4
+	pkgrel = 1
+	url = https://github.com/abogoyavlensky/lgx
+	arch = x86_64
+	arch = aarch64
+	license = MIT
+	depends = let-go
+	provides = lgx
+	conflicts = lgx
+	options = !strip
+	source = README-0.5.4.md::https://raw.githubusercontent.com/abogoyavlensky/lgx/v0.5.4/README.md
+	source = LICENSE-0.5.4::https://raw.githubusercontent.com/abogoyavlensky/lgx/v0.5.4/LICENSE
+	sha256sums = 14f2bfac920eb05f262b904d260bfc13c31c8db308f24cf98d5bc17fcff94a92
+	sha256sums = 26ef0a9d298ba973d0b9bd3956e1f76e9d3c520f442e95917212e44905b1df94
+	source_x86_64 = lgx-x86_64-0.5.4.tgz::https://github.com/abogoyavlensky/lgx/releases/download/v0.5.4/lgx_0.5.4_linux_amd64.tar.gz
+	sha256sums_x86_64 = 2ff69700feacc26cd05659a190b3a600bae50770b21ec7a6c451413be3e028b3
+	source_aarch64 = lgx-aarch64-0.5.4.tgz::https://github.com/abogoyavlensky/lgx/releases/download/v0.5.4/lgx_0.5.4_linux_arm64.tar.gz
+	sha256sums_aarch64 = 28fad94ba4ff68bbc43a137139ae113c3d88c92401c1c6f422d5c3226c16cfac
+
+pkgname = lgx-bin

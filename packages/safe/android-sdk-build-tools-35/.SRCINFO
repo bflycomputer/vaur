@@ -1,0 +1,16 @@
+pkgbase = android-sdk-build-tools-35
+	pkgdesc = Build-Tools for Google Android SDK (aapt, aidl, dexdump, dx, llvm-rs-cc)
+	pkgver = r35
+	pkgrel = 2
+	url = https://developer.android.com/studio/releases/build-tools
+	arch = x86_64
+	license = custom
+	depends = gcc-libs
+	depends = zlib
+	optdepends = lib32-gcc-libs
+	optdepends = lib32-zlib
+	options = !strip
+	source = https://dl.google.com/android/repository/build-tools_r35_linux.zip
+	sha256sums = bd3a4966912eb8b30ed0d00b0cda6b6543b949d5ffe00bea54c04c81e1561d88
+
+pkgname = android-sdk-build-tools-35

@@ -1,0 +1,16 @@
+pkgbase = fli
+	pkgdesc = CLI tool to list directory content
+	pkgver = 0.1.4
+	pkgrel = 1
+	url = https://github.com/tracyspacy/fli
+	arch = x86_64
+	arch = aarch64
+	license = MIT
+	depends = glibc
+	provides = fli
+	conflicts = fli
+	options = !strip
+	source = fli-0.1.4.tgz::https://github.com/tracyspacy/fli/archive/0.1.4.tar.gz
+	sha256sums = c9abfa96709777ad3b3d310385ab5e9e57c621cd63826170eeb1933e0fa77cd8
+
+pkgname = fli

@@ -1,0 +1,23 @@
+pkgbase = msgvault-bin
+	pkgdesc = Archive a lifetime of email and chat. Offline search, analytics, and AI query over your full message history. Powered by DuckDB.
+	pkgver = 0.25.0
+	pkgrel = 1
+	url = https://github.com/wesm/msgvault
+	arch = x86_64
+	arch = aarch64
+	license = MIT
+	depends = glibc
+	depends = libgcc
+	depends = libstdc++
+	provides = msgvault
+	conflicts = msgvault
+	source = README-0.25.0.md::https://raw.githubusercontent.com/wesm/msgvault/v0.25.0/README.md
+	source = LICENSE-0.25.0::https://raw.githubusercontent.com/wesm/msgvault/v0.25.0/LICENSE
+	sha256sums = e5225c3968b78fa5ad0f1557d5c90a4199dd18e745ba79b199aa4aedff263f92
+	sha256sums = 6c53c20cce3570ab804556dc5ae92ca9a0dcc429b41b28c5fd0c3cc1910fe3be
+	source_x86_64 = msgvault-x86_64-0.25.0.tgz::https://github.com/wesm/msgvault/releases/download/v0.25.0/msgvault_0.25.0_linux_amd64.tar.gz
+	sha256sums_x86_64 = fe69b4826eeb115e6b126364a1d282831ffb03ce01cb74a07c61ef24ebb03b89
+	source_aarch64 = msgvault-aarch64-0.25.0.tgz::https://github.com/wesm/msgvault/releases/download/v0.25.0/msgvault_0.25.0_linux_arm64.tar.gz
+	sha256sums_aarch64 = 4016da5abe57c918f45c172e6eb8af856393312bca8c5797e9fe604fbaf08607
+
+pkgname = msgvault-bin

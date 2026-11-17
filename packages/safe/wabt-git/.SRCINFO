@@ -1,0 +1,21 @@
+pkgbase = wabt-git
+	pkgdesc = The WebAssembly binary toolkit
+	pkgver = 1.0.39.r16.g6ca912cf
+	pkgrel = 1
+	url = https://github.com/WebAssembly/wabt
+	arch = i686
+	arch = x86_64
+	license = Apache-2.0
+	makedepends = git
+	makedepends = clang
+	makedepends = cmake
+	makedepends = gcc
+	depends = glibc
+	depends = libstdc++
+	provides = wabt=1.0.39.r16.g6ca912cf
+	conflicts = wabt
+	options = staticlibs
+	source = git+https://github.com/WebAssembly/wabt.git
+	sha256sums = SKIP
+
+pkgname = wabt-git

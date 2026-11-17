@@ -1,0 +1,15 @@
+pkgbase = setrixtui
+	pkgdesc = Tetris Sand game in Ratatui
+	pkgver = 0.4.1
+	pkgrel = 1
+	url = https://github.com/Mjoyufull/setrixtui
+	arch = x86_64
+	license = GPL-3.0
+	makedepends = rust
+	depends = glibc
+	depends = libgcc
+	provides = setrixtui
+	source = setrixtui-0.4.1.tgz::https://github.com/Mjoyufull/setrixtui/archive/refs/tags/0.4.1.tar.gz
+	sha256sums = 722e70fb1264ebe2185c0838a1a6b68051362441f27ee580e6682cbaec47dd2a
+
+pkgname = setrixtui

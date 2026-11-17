@@ -1,0 +1,19 @@
+pkgbase = mcstatus
+	pkgdesc = Provides an easy way to query Minecraft servers for any information they can expose.
+	pkgver = 14.2.0
+	pkgrel = 1
+	url = https://github.com/py-mine/mcstatus
+	arch = any
+	license = Apache-2.0
+	makedepends = python-build
+	makedepends = python-hatchling
+	makedepends = python-installer
+	makedepends = python-uv-dynamic-versioning
+	depends = python
+	depends = python-dnspython
+	depends = python-asyncio-dgram
+	depends = python-typing_extensions
+	source = mcstatus-14.2.0.tar.gz::https://files.pythonhosted.org/packages/source/m/mcstatus/mcstatus-14.2.0.tar.gz
+	sha256sums = ab1a3145dc6b22b8051ea087a87e5b26cf91abfb8e1808539a2526bbfaaa0167
+
+pkgname = mcstatus

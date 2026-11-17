@@ -1,0 +1,15 @@
+pkgbase = totray
+	pkgdesc = AutoRun utility for hyprland.
+	pkgver = 0.2.0
+	pkgrel = 1
+	url = https://github.com/Agzes/ToTray
+	arch = x86_64
+	license = MIT
+	makedepends = rust
+	makedepends = cargo
+	makedepends = pkgconf
+	depends = gtk4
+	source = totray-0.2.0.tar.gz::https://github.com/Agzes/ToTray/archive/v.0.2.0.tar.gz
+	sha256sums = 2286b071497e57e013883617cbb46cb2284d819de9687d4ee3d5bbb286968fa6
+
+pkgname = totray

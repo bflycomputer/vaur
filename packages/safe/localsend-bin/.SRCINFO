@@ -1,0 +1,21 @@
+pkgbase = localsend-bin
+	pkgdesc = An open source cross-platform alternative to AirDrop
+	pkgver = 1.18.2
+	pkgrel = 2
+	url = https://github.com/localsend/localsend
+	arch = x86_64
+	arch = aarch64
+	license = Apache-2.0
+	depends = fuse2
+	depends = xdg-user-dirs
+	depends = libayatana-appindicator
+	depends = libayatana-indicator
+	provides = localsend
+	conflicts = localsend
+	options = !debug
+	source_x86_64 = https://github.com/localsend/localsend/releases/download/v1.18.2/LocalSend-1.18.2-linux-x86-64.deb
+	sha256sums_x86_64 = cc42a4f3eacdcb25ec31f0016b1272acb003145ab30484db8965450e20c72cd2
+	source_aarch64 = https://github.com/localsend/localsend/releases/download/v1.18.2/LocalSend-1.18.2-linux-arm-64.deb
+	sha256sums_aarch64 = bbd8347b7979f936d3bae176a3f0d9b81431605707c585270d6240f7670feb1f
+
+pkgname = localsend-bin

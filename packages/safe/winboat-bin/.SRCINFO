@@ -1,0 +1,22 @@
+pkgbase = winboat-bin
+	pkgdesc = Run Windows apps on Linux with seamless integration
+	pkgver = 0.9.2
+	pkgrel = 1
+	url = https://www.winboat.app
+	install = winboat.install
+	arch = x86_64
+	license = MIT
+	depends = freerdp
+	depends = gtk3
+	depends = alsa-lib
+	depends = nss
+	optdepends = docker: To use docker as a container runtime
+	optdepends = podman-compose: To use podman as a container runtime
+	provides = winboat
+	conflicts = winboat
+	options = !strip
+	options = !debug
+	source = https://github.com/TibixDev/winboat/releases/download/v0.9.2/winboat-0.9.2-amd64.deb
+	sha256sums = c01bfbabef6c1c57895dfb3165d4ca7c6912d2f63c67f61b2c2dd3e69449f0ba
+
+pkgname = winboat-bin

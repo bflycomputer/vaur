@@ -1,0 +1,27 @@
+pkgbase = python-slixmpp
+	pkgdesc = An XMPP library written for Python 3 (SleekXMPP asyncio fork)
+	pkgver = 1.17.0
+	pkgrel = 1
+	url = https://codeberg.org/poezio/slixmpp
+	arch = x86_64
+	arch = armv7h
+	arch = aarch64
+	arch = powerpc
+	license = MIT
+	makedepends = git
+	makedepends = python-build
+	makedepends = python-installer
+	makedepends = python-wheel
+	makedepends = python-setuptools-rust
+	makedepends = python-setuptools-scm
+	depends = python
+	depends = python-aiodns
+	depends = python-pyasn1
+	depends = python-pyasn1-modules
+	depends = python-aiohttp
+	optdepends = python-emoji: For compliant XEP-0444 support
+	options = !emptydirs
+	source = https://codeberg.org/poezio/slixmpp/archive/slix-1.17.0.tar.gz
+	sha512sums = f2dd5202a813873902c1a61c24d1a71043336ba0f3a81aa5ff31b3cbfeff331bb7cc86e8a62fa425c8d37d506b6ffae6771fa587a4225d63f28f480777bad93f
+
+pkgname = python-slixmpp

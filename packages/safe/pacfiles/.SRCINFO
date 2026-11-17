@@ -1,0 +1,18 @@
+pkgbase = pacfiles
+	pkgdesc = A pacman -F alternative that runs blazingly fast
+	pkgver = 0.3.0
+	pkgrel = 1
+	url = https://github.com/lilydjwg/pacfiles
+	arch = x86_64
+	arch = aarch64
+	arch = riscv64
+	license = GPL-2.0-only
+	makedepends = cargo
+	depends = libarchive
+	depends = gcc-libs
+	depends = plocate
+	depends = pacman
+	source = pacfiles-0.3.0.tar.gz::https://github.com/lilydjwg/pacfiles/archive/refs/tags/v0.3.0.tar.gz
+	sha256sums = 684c8567eea28aa020c61502ee1b50f8b56603a63cfead81a1ead45fac5b9f49
+
+pkgname = pacfiles

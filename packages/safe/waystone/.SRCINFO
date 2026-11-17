@@ -1,0 +1,27 @@
+pkgbase = waystone
+	pkgdesc = Path of Exile 2 price-check overlay for Wayland (Hyprland)
+	pkgver = 0.1.1
+	pkgrel = 1
+	url = https://github.com/kriskruse/waystone
+	arch = any
+	license = AGPL-3.0-or-later
+	license = MIT
+	makedepends = npm
+	makedepends = python-build
+	makedepends = python-installer
+	makedepends = python-setuptools
+	makedepends = python-wheel
+	depends = python
+	depends = python-gobject
+	depends = python-opencv
+	depends = python-numpy
+	depends = gtk4
+	depends = gtk4-layer-shell
+	depends = xdg-desktop-portal-hyprland
+	depends = wl-clipboard
+	depends = xdotool
+	depends = nodejs
+	source = waystone-0.1.1.tar.gz::https://github.com/kriskruse/waystone/releases/download/v0.1.1/waystone-0.1.1.tar.gz
+	sha256sums = d7c2a73a20db7d88fb4337264492dfad95867446428e1823bc5fbfcaa2dcd9b6
+
+pkgname = waystone

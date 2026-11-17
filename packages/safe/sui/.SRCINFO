@@ -1,0 +1,18 @@
+pkgbase = sui
+	pkgdesc = Sui, a next-generation smart contract platform with high throughput, low latency, and an asset-oriented programming model powered by the Move programming language.
+	pkgver = 1.83.1
+	pkgrel = 1
+	url = https://sui.io
+	arch = x86_64
+	license = Apache-2.0
+	makedepends = git
+	makedepends = cargo
+	makedepends = clang
+	depends = glibc
+	depends = libgcc
+	depends = libstdc++
+	options = !lto
+	source = git+https://github.com/MystenLabs/sui#tag=mainnet-v1.83.1
+	sha512sums = 5fce5140962a9d2b80fcdff556901f30209f74b2158874b4539f5bac411f8d6a7745755535258e543aa93edd8cd4cd58a03c8d0db4039ea2e53c8ff0b5c79f70
+
+pkgname = sui

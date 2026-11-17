@@ -1,0 +1,15 @@
+pkgbase = obs-pwvideo
+	pkgdesc = OBS Plugin for generic PipeWire video sources
+	pkgver = 0.2.3
+	pkgrel = 1
+	url = https://github.com/hoshinolina/obs-pwvideo
+	arch = x86_64
+	license = GPL-2.0-or-later
+	makedepends = cmake
+	depends = libpipewire
+	depends = obs-studio
+	depends = glibc
+	source = obs-pwvideo::https://github.com/hoshinolina/obs-pwvideo/archive/refs/tags/0.2.3.tar.gz
+	sha256sums = 27b81ade7dd3ec74ae7aca4b22e0c9f552eba663ff54f91f2dada57a371f37f4
+
+pkgname = obs-pwvideo

@@ -1,0 +1,25 @@
+pkgbase = python-desktop-notifier
+	pkgdesc = Python library for cross-platform desktop notifications
+	pkgver = 6.2.0
+	pkgrel = 1
+	url = https://github.com/SamSchott/desktop-notifier
+	arch = any
+	license = MIT
+	makedepends = python-build
+	makedepends = python-installer
+	makedepends = python-setuptools
+	makedepends = python-sphinx
+	makedepends = python-sphinx-autoapi
+	makedepends = python-sphinx-furo
+	makedepends = python-sphinx_mdinclude
+	makedepends = python-wheel
+	depends = python
+	depends = python-bidict
+	depends = python-certifi
+	depends = python-charset-normalizer
+	depends = python-dbus-fast
+	depends = python-packaging
+	source = python-desktop-notifier-6.2.0.tar.gz::https://github.com/SamSchott/desktop-notifier/archive/v6.2.0.tar.gz
+	b2sums = 06089ff50acfc46d82a8c2c33d91e24d1c3ab22c1c76d1e312e08f4f22d5d44a51f92dd0eebc17757cc54d4f8acbef1b00d5341d99fea0ffe3a0d8b7b44066dc
+
+pkgname = python-desktop-notifier

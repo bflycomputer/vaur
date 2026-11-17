@@ -1,0 +1,22 @@
+pkgbase = oranglauncher-bin
+	pkgdesc = Orange Launcher for Arch Linux
+	pkgver = 8.5.1
+	pkgrel = 2
+	url = https://oranges.lt
+	arch = x86_64
+	license = GPL3
+	depends = glibc
+	depends = webkit2gtk-4.1
+	depends = gtk3
+	depends = python-gobject
+	provides = oranglauncher
+	conflicts = oranglauncher
+	options = !debug
+	source = https://github.com/Orang-Studio/OrangLaunch/releases/download/8.5.1-Linux/launcher_x64_linux_8.5.1.tar.gz
+	source = LICENSE
+	source = oranglauncher-mime.xml
+	sha256sums = 9b2d30b8c8707fe552bb0c096efc196d3f0799ef3bdaef78aed81ff5fecf3927
+	sha256sums = 3972dc9744f6499f0f9b2dbf76696f2ae7ad8af9b23dde66d6af86c9dfb36986
+	sha256sums = 2d0cdbad857e3b7fe79c41f981a89ad1c595d54e43884b3fd5d89892ec0bf07c
+
+pkgname = oranglauncher-bin

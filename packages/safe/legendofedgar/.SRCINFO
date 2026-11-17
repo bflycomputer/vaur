@@ -1,0 +1,18 @@
+pkgbase = legendofedgar
+	pkgdesc = 2D platformer: Venture across the world, battle fearsome creatures and solve puzzles to rescue your father.
+	pkgver = 1.38
+	pkgrel = 1
+	url = https://www.parallelrealities.co.uk/games/edgar/
+	arch = x86_64
+	license = GPL-1.0-or-later
+	depends = libpng
+	depends = sdl2
+	depends = sdl2_image
+	depends = sdl2_mixer
+	depends = sdl2_ttf
+	depends = hicolor-icon-theme
+	depends = zlib
+	source = https://github.com/riksweeney/edgar/releases/download/1.38/edgar-1.38-1.tar.gz
+	sha256sums = d7abc562eee9beef98ba783034541023a7a2b744f3b3f4e0d4c92a48c65d9f08
+
+pkgname = legendofedgar

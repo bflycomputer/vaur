@@ -1,0 +1,1286 @@
+
+# v22.0.0-rc.1
+
+## This is a server-rewrite Alpha. It is unstable, do not use.
+
+Open Beta very soon tho!
+
+__________
+
+# v21.1.0
+
+## What's Changed
+* Change UDP tracker status to OK from TIMED_OUT on rotation/accel update by @ImSapphire in https://github.com/SlimeVR/SlimeVR-Server/pull/1923
+
+
+**Full Changelog**: https://github.com/SlimeVR/SlimeVR-Server/compare/v21.0.0...v21.1.0
+
+__________
+
+# v21.0.0
+
+Please report all bugs and technical issues in our [Discord server](https://slimevr.dev/discord) in the `#support-forum` or `#technical-support` channels. Bugs may also be reported in our [GitHub Issues](https://github.com/SlimeVR/SlimeVR-Server/issues).
+
+## Use the installer to install or update!
+Use the installer to install or update SlimeVR if you're on Windows. You can find it here:
+* Windows web installer: https://github.com/SlimeVR/SlimeVR-Installer/releases/latest/download/slimevr_web_installer.exe
+* To run SlimeVR, use the shortcut from the start menu or desktop, or open the installation folder and launch slimevr.exe.
+
+### Flatpak distribution for Linux
+Now you can install [SlimeVR from Flathub](https://flathub.org/apps/details/dev.slimevr.SlimeVR) and update it through there. You can install it by running: `flatpak install flathub dev.slimevr.SlimeVR`
+
+## What's Changed
+* Onboarding Quiz by @Aed-1 in https://github.com/SlimeVR/SlimeVR-Server/pull/1751
+* Allow 0% battery level by @sctanf in https://github.com/SlimeVR/SlimeVR-Server/pull/1755
+* HIDCommon use button as tap by @sctanf in https://github.com/SlimeVR/SlimeVR-Server/pull/1760
+* HIDCommon scheduled TIMED_OUT by @sctanf in https://github.com/SlimeVR/SlimeVR-Server/pull/1761
+* fix: use transaction id in reset response by @notpeelz in https://github.com/SlimeVR/SlimeVR-Server/pull/1767
+* Bump actions/download-artifact from 6 to 8 by @dependabot[bot] in https://github.com/SlimeVR/SlimeVR-Server/pull/1769
+* Re-request skeleton config on proportions import by @ImSapphire in https://github.com/SlimeVR/SlimeVR-Server/pull/1777
+* Don't always advance to next Stay Aligned setup step on reset by @ImSapphire in https://github.com/SlimeVR/SlimeVR-Server/pull/1775
+* Add ICM-55686 to Const by @ShineBrightMeow in https://github.com/SlimeVR/SlimeVR-Server/pull/1774
+* Send SteamVRTrackersSetting when changing tracker toggles by @ImSapphire in https://github.com/SlimeVR/SlimeVR-Server/pull/1778
+* Adjust finger bone length subdivision to more naturally simulate fingers by @Spazznyan in https://github.com/SlimeVR/SlimeVR-Server/pull/1781
+* HID open fix by @sctanf in https://github.com/SlimeVR/SlimeVR-Server/pull/1782
+* RegEditLinux: Find VRChat install location for registry parsing by @ImSapphire in https://github.com/SlimeVR/SlimeVR-Server/pull/1785
+* Fix udev vid/pid capitalization. by @kitlith in https://github.com/SlimeVR/SlimeVR-Server/pull/1788
+* spelling police at it again by @Aed-1 in https://github.com/SlimeVR/SlimeVR-Server/pull/1791
+* Bump actions/upload-artifact from 6 to 7 by @dependabot[bot] in https://github.com/SlimeVR/SlimeVR-Server/pull/1790
+* Remove unnecessary parts of glTF header when sending VRM to server by @ImSapphire in https://github.com/SlimeVR/SlimeVR-Server/pull/1796
+* Fix floor clip bug by @Stermere in https://github.com/SlimeVR/SlimeVR-Server/pull/1799
+* Bump gradle/actions from 5 to 6 by @dependabot[bot] in https://github.com/SlimeVR/SlimeVR-Server/pull/1800
+* Fix version sorting for DIY firmware tool by @ImSapphire in https://github.com/SlimeVR/SlimeVR-Server/pull/1803
+* spelling police at it again by @Aed-1 in https://github.com/SlimeVR/SlimeVR-Server/pull/1807
+* Bump softprops/action-gh-release from 2 to 3 by @dependabot[bot] in https://github.com/SlimeVR/SlimeVR-Server/pull/1810
+* Bump pnpm/action-setup from 4 to 6 by @dependabot[bot] in https://github.com/SlimeVR/SlimeVR-Server/pull/1809
+* Add warning when SteamVR hand trackers are erroneously enabled by @ImSapphire in https://github.com/SlimeVR/SlimeVR-Server/pull/1776
+* Fix ip num by @loucass003 in https://github.com/SlimeVR/SlimeVR-Server/pull/1812
+* Fix lint / compile issues and Form typings by @loucass003 in https://github.com/SlimeVR/SlimeVR-Server/pull/1813
+* Steam by @HannahPadd in https://github.com/SlimeVR/SlimeVR-Server/pull/1763
+* Fix BVH hierarchy by @ButterscotchV in https://github.com/SlimeVR/SlimeVR-Server/pull/1772
+* Rework VRChat OSC address/port handling by @ButterscotchV in https://github.com/SlimeVR/SlimeVR-Server/pull/1701
+* Introduce VID/PID allow lists by @9il in https://github.com/SlimeVR/SlimeVR-Server/pull/1792
+* Electon - Config loading fixing by @loucass003 in https://github.com/SlimeVR/SlimeVR-Server/pull/1814
+* Don't trigger submit when receiving settings from server by @ImSapphire in https://github.com/SlimeVR/SlimeVR-Server/pull/1815
+* Allow passing excess CLI arguments to Electron by @gale-username in https://github.com/SlimeVR/SlimeVR-Server/pull/1817
+* v20.0-rc.1 fixes by @ImSapphire in https://github.com/SlimeVR/SlimeVR-Server/pull/1816
+* fix videos by @loucass003 in https://github.com/SlimeVR/SlimeVR-Server/pull/1819
+* Reduce allowed list of Gestures PIDs by @9il in https://github.com/SlimeVR/SlimeVR-Server/pull/1818
+* Deactivate feeder bridge when using new driver, add bindings provider by @ImSapphire in https://github.com/SlimeVR/SlimeVR-Server/pull/1806
+* Fix server startup command by @HannahPadd in https://github.com/SlimeVR/SlimeVR-Server/pull/1820
+* Bugfix for launch args by @HannahPadd in https://github.com/SlimeVR/SlimeVR-Server/pull/1821
+* Bindings provider bug fixes + reformat by @ImSapphire in https://github.com/SlimeVR/SlimeVR-Server/pull/1823
+* Tap Reset Tracker Selection by @Aed-1 in https://github.com/SlimeVR/SlimeVR-Server/pull/1811
+* TapDetection: Clean up isUserStatic by @ImSapphire in https://github.com/SlimeVR/SlimeVR-Server/pull/1828
+* Mark onboarding as done in onboardingEnded by @ImSapphire in https://github.com/SlimeVR/SlimeVR-Server/pull/1830
+* Add Velocity calculation logic and GUI toggle (end-to-end MVP). by @M1DNYT3 in https://github.com/SlimeVR/SlimeVR-Server/pull/1753
+* Fix discord RPC connection repeatedly being disconnected and reconnected by @ImSapphire in https://github.com/SlimeVR/SlimeVR-Server/pull/1833
+* Restore old behaviour of maximize button toggling fullscreen by @ImSapphire in https://github.com/SlimeVR/SlimeVR-Server/pull/1832
+* Retain VRMv0 extension in vrmJson by @ImSapphire in https://github.com/SlimeVR/SlimeVR-Server/pull/1831
+* Remove eiren from codeowners by @loucass003 in https://github.com/SlimeVR/SlimeVR-Server/pull/1837
+* Fix URL whitelist regex by @ImSapphire in https://github.com/SlimeVR/SlimeVR-Server/pull/1838
+* Remove failed merge of Quiz in FWTool by @loucass003 in https://github.com/SlimeVR/SlimeVR-Server/pull/1836
+* Fixes to GUI Settings and general workflow by @Seneral in https://github.com/SlimeVR/SlimeVR-Server/pull/1840
+* Show version number when hovering over Discord activity icon by @ImSapphire in https://github.com/SlimeVR/SlimeVR-Server/pull/1839
+* Remove some leftover log messages by @ImSapphire in https://github.com/SlimeVR/SlimeVR-Server/pull/1844
+* Fix socket getting placed in XDG_CONFIG_HOME instead of data home by @ImSapphire in https://github.com/SlimeVR/SlimeVR-Server/pull/1846
+* Fix onboarding start / end sequence by @loucass003 in https://github.com/SlimeVR/SlimeVR-Server/pull/1848
+* New Pontoon translations by @SlimeVR-bot in https://github.com/SlimeVR/SlimeVR-Server/pull/1795
+* Make sure bridge threads properly handle interrupts and cleanup by @ImSapphire in https://github.com/SlimeVR/SlimeVR-Server/pull/1849
+* Fix tracker battery display when UDP tracker only sends level by @ImSapphire in https://github.com/SlimeVR/SlimeVR-Server/pull/1850
+* Add handling for Packet 23 by @gorbit99 in https://github.com/SlimeVR/SlimeVR-Server/pull/1855
+* Hannah/sentry cleanup by @HannahPadd in https://github.com/SlimeVR/SlimeVR-Server/pull/1862
+* Use callback instead of polling for network profile checker by @ImSapphire in https://github.com/SlimeVR/SlimeVR-Server/pull/1861
+* Remove unnecessary websocket reconnect when toggling fast data feed by @ImSapphire in https://github.com/SlimeVR/SlimeVR-Server/pull/1860
+* Automatic driver installation fixes by @ImSapphire in https://github.com/SlimeVR/SlimeVR-Server/pull/1859
+* Add origin field to Device, fix automatic tracker toggling with VIVEs by @ImSapphire in https://github.com/SlimeVR/SlimeVR-Server/pull/1847
+* Set skipCheckUdev feature flag to true by default by @ImSapphire in https://github.com/SlimeVR/SlimeVR-Server/pull/1870
+* Fix GUI on Android/non-Electron by @ImSapphire in https://github.com/SlimeVR/SlimeVR-Server/pull/1877
+* Bump electron-builder to 26.15.0, improve Nix flake by @ImSapphire in https://github.com/SlimeVR/SlimeVR-Server/pull/1876
+* Tolerate dragging during button presses for easier VR controller usage (disable link dragging on buttons) closes #1873 by @stephen304 in https://github.com/SlimeVR/SlimeVR-Server/pull/1875
+* Get rid of hostName checks when refreshing VRCOSC settings by @ImSapphire in https://github.com/SlimeVR/SlimeVR-Server/pull/1867
+* Fix disconnected UDP tracker sensors being marked as OK on reconnect by @ImSapphire in https://github.com/SlimeVR/SlimeVR-Server/pull/1866
+* bindings-provider: Fix app key changing under certain circumstances by @ImSapphire in https://github.com/SlimeVR/SlimeVR-Server/pull/1864
+* Fix settings scroll target positioning by @aukaukauk in https://github.com/SlimeVR/SlimeVR-Server/pull/1829
+* Fix various GUI warnings, and run eslint+prettier on Electron code by @ImSapphire in https://github.com/SlimeVR/SlimeVR-Server/pull/1834
+* Add support for smol receiver and tracker in serial console by @ImSapphire in https://github.com/SlimeVR/SlimeVR-Server/pull/1868
+* Add extra SteamVR driver sanity checks + Standable step to flightlist by @ImSapphire in https://github.com/SlimeVR/SlimeVR-Server/pull/1825
+* Fix magnetometer status not changing when restarting HID tracker by @ImSapphire in https://github.com/SlimeVR/SlimeVR-Server/pull/1863
+* Get rid of grgit by @ImSapphire in https://github.com/SlimeVR/SlimeVR-Server/pull/1878
+* Fix dongle reconnection bug by @9il in https://github.com/SlimeVR/SlimeVR-Server/pull/1872
+
+## New Contributors
+* @Spazznyan made their first contribution in https://github.com/SlimeVR/SlimeVR-Server/pull/1781
+* @HannahPadd made their first contribution in https://github.com/SlimeVR/SlimeVR-Server/pull/1763
+* @M1DNYT3 made their first contribution in https://github.com/SlimeVR/SlimeVR-Server/pull/1753
+* @Seneral made their first contribution in https://github.com/SlimeVR/SlimeVR-Server/pull/1840
+* @stephen304 made their first contribution in https://github.com/SlimeVR/SlimeVR-Server/pull/1875
+* @aukaukauk made their first contribution in https://github.com/SlimeVR/SlimeVR-Server/pull/1829
+
+**Full Changelog**: https://github.com/SlimeVR/SlimeVR-Server/compare/v19.0.0...v21.0.0
+
+__________
+
+# v21.0.0-rc.1
+
+## What's Changed
+* Bindings provider bug fixes + reformat by @ImSapphire in https://github.com/SlimeVR/SlimeVR-Server/pull/1823
+* Tap Reset Tracker Selection by @Aed-1 in https://github.com/SlimeVR/SlimeVR-Server/pull/1811
+* TapDetection: Clean up isUserStatic by @ImSapphire in https://github.com/SlimeVR/SlimeVR-Server/pull/1828
+* Mark onboarding as done in onboardingEnded by @ImSapphire in https://github.com/SlimeVR/SlimeVR-Server/pull/1830
+* Add Velocity calculation logic and GUI toggle (end-to-end MVP). by @M1DNYT3 in https://github.com/SlimeVR/SlimeVR-Server/pull/1753
+* Fix discord RPC connection repeatedly being disconnected and reconnected by @ImSapphire in https://github.com/SlimeVR/SlimeVR-Server/pull/1833
+* Restore old behaviour of maximize button toggling fullscreen by @ImSapphire in https://github.com/SlimeVR/SlimeVR-Server/pull/1832
+* Retain VRMv0 extension in vrmJson by @ImSapphire in https://github.com/SlimeVR/SlimeVR-Server/pull/1831
+* Remove eiren from codeowners by @loucass003 in https://github.com/SlimeVR/SlimeVR-Server/pull/1837
+* Fix URL whitelist regex by @ImSapphire in https://github.com/SlimeVR/SlimeVR-Server/pull/1838
+* Remove failed merge of Quiz in FWTool by @loucass003 in https://github.com/SlimeVR/SlimeVR-Server/pull/1836
+* Fixes to GUI Settings and general workflow by @Seneral in https://github.com/SlimeVR/SlimeVR-Server/pull/1840
+* Show version number when hovering over Discord activity icon by @ImSapphire in https://github.com/SlimeVR/SlimeVR-Server/pull/1839
+* Remove some leftover log messages by @ImSapphire in https://github.com/SlimeVR/SlimeVR-Server/pull/1844
+* Fix socket getting placed in XDG_CONFIG_HOME instead of data home by @ImSapphire in https://github.com/SlimeVR/SlimeVR-Server/pull/1846
+* Fix onboarding start / end sequence by @loucass003 in https://github.com/SlimeVR/SlimeVR-Server/pull/1848
+* New Pontoon translations by @SlimeVR-bot in https://github.com/SlimeVR/SlimeVR-Server/pull/1795
+* Make sure bridge threads properly handle interrupts and cleanup by @ImSapphire in https://github.com/SlimeVR/SlimeVR-Server/pull/1849
+* Fix tracker battery display when UDP tracker only sends level by @ImSapphire in https://github.com/SlimeVR/SlimeVR-Server/pull/1850
+* Add handling for Packet 23 by @gorbit99 in https://github.com/SlimeVR/SlimeVR-Server/pull/1855
+* Hannah/sentry cleanup by @HannahPadd in https://github.com/SlimeVR/SlimeVR-Server/pull/1862
+* Use callback instead of polling for network profile checker by @ImSapphire in https://github.com/SlimeVR/SlimeVR-Server/pull/1861
+* Remove unnecessary websocket reconnect when toggling fast data feed by @ImSapphire in https://github.com/SlimeVR/SlimeVR-Server/pull/1860
+* Automatic driver installation fixes by @ImSapphire in https://github.com/SlimeVR/SlimeVR-Server/pull/1859
+* Add origin field to Device, fix automatic tracker toggling with VIVEs by @ImSapphire in https://github.com/SlimeVR/SlimeVR-Server/pull/1847
+* Set skipCheckUdev feature flag to true by default by @ImSapphire in https://github.com/SlimeVR/SlimeVR-Server/pull/1870
+* Fix GUI on Android/non-Electron by @ImSapphire in https://github.com/SlimeVR/SlimeVR-Server/pull/1877
+* Bump electron-builder to 26.15.0, improve Nix flake by @ImSapphire in https://github.com/SlimeVR/SlimeVR-Server/pull/1876
+* Tolerate dragging during button presses for easier VR controller usage (disable link dragging on buttons) closes #1873 by @stephen304 in https://github.com/SlimeVR/SlimeVR-Server/pull/1875
+* Get rid of hostName checks when refreshing VRCOSC settings by @ImSapphire in https://github.com/SlimeVR/SlimeVR-Server/pull/1867
+* Fix disconnected UDP tracker sensors being marked as OK on reconnect by @ImSapphire in https://github.com/SlimeVR/SlimeVR-Server/pull/1866
+* bindings-provider: Fix app key changing under certain circumstances by @ImSapphire in https://github.com/SlimeVR/SlimeVR-Server/pull/1864
+* Fix settings scroll target positioning by @aukaukauk in https://github.com/SlimeVR/SlimeVR-Server/pull/1829
+* Fix various GUI warnings, and run eslint+prettier on Electron code by @ImSapphire in https://github.com/SlimeVR/SlimeVR-Server/pull/1834
+* Add support for smol receiver and tracker in serial console by @ImSapphire in https://github.com/SlimeVR/SlimeVR-Server/pull/1868
+* Add extra SteamVR driver sanity checks + Standable step to flightlist by @ImSapphire in https://github.com/SlimeVR/SlimeVR-Server/pull/1825
+* Fix magnetometer status not changing when restarting HID tracker by @ImSapphire in https://github.com/SlimeVR/SlimeVR-Server/pull/1863
+* Get rid of grgit by @ImSapphire in https://github.com/SlimeVR/SlimeVR-Server/pull/1878
+* Fix dongle reconnection bug by @9il in https://github.com/SlimeVR/SlimeVR-Server/pull/1872
+
+## New Contributors
+* @M1DNYT3 made their first contribution in https://github.com/SlimeVR/SlimeVR-Server/pull/1753
+* @Seneral made their first contribution in https://github.com/SlimeVR/SlimeVR-Server/pull/1840
+* @stephen304 made their first contribution in https://github.com/SlimeVR/SlimeVR-Server/pull/1875
+* @aukaukauk made their first contribution in https://github.com/SlimeVR/SlimeVR-Server/pull/1829
+
+**Full Changelog**: https://github.com/SlimeVR/SlimeVR-Server/compare/v20.1.0...v21.0.0-rc.1
+
+__________
+
+# v20.1.0
+
+Please report all bugs and technical issues in our [Discord server](https://slimevr.dev/discord) in the `#support-forum` or `#technical-support` channels. Bugs may also be reported in our [GitHub Issues](https://github.com/SlimeVR/SlimeVR-Server/issues).
+
+## Use the installer to install or update!
+Use the installer to install or update SlimeVR if you're on Windows. You can find it here:
+* Windows web installer: https://github.com/SlimeVR/SlimeVR-Installer/releases/latest/download/slimevr_web_installer.exe
+* To run SlimeVR, use the shortcut from the start menu or desktop, or open the installation folder and launch slimevr.exe.
+
+### Flatpak distribution for Linux
+Now you can install [SlimeVR from Flathub](https://flathub.org/apps/details/dev.slimevr.SlimeVR) and update it through there. You can install it by running: `flatpak install flathub dev.slimevr.SlimeVR`
+
+## Most important Changes
+* Onboarding Quiz by @Aed-1 in https://github.com/SlimeVR/SlimeVR-Server/pull/1751
+* Re-request skeleton config on proportions import by @ImSapphire in https://github.com/SlimeVR/SlimeVR-Server/pull/1777
+* Rework VRChat OSC address/port handling by @ButterscotchV in https://github.com/SlimeVR/SlimeVR-Server/pull/1701
+* Steam by @HannahPadd in https://github.com/SlimeVR/SlimeVR-Server/pull/1763
+* Fix floor clip bug by @Stermere in https://github.com/SlimeVR/SlimeVR-Server/pull/1799
+* Deactivate feeder bridge when using new driver, add bindings provider by @ImSapphire in https://github.com/SlimeVR/SlimeVR-Server/pull/1806
+* Add warning when SteamVR hand trackers are erroneously enabled by @ImSapphire in https://github.com/SlimeVR/SlimeVR-Server/pull/1776
+* Fixes around the feeder pipe so it does not memory leak
+
+## What's Changed
+
+* Allow 0% battery level by @sctanf in https://github.com/SlimeVR/SlimeVR-Server/pull/1755
+* HIDCommon use button as tap by @sctanf in https://github.com/SlimeVR/SlimeVR-Server/pull/1760
+* HIDCommon scheduled TIMED_OUT by @sctanf in https://github.com/SlimeVR/SlimeVR-Server/pull/1761
+* fix: use transaction id in reset response by @notpeelz in https://github.com/SlimeVR/SlimeVR-Server/pull/1767
+* Bump actions/download-artifact from 6 to 8 by @dependabot[bot] in https://github.com/SlimeVR/SlimeVR-Server/pull/1769
+* Don't always advance to next Stay Aligned setup step on reset by @ImSapphire in https://github.com/SlimeVR/SlimeVR-Server/pull/1775
+* Add ICM-55686 to Const by @ShineBrightMeow in https://github.com/SlimeVR/SlimeVR-Server/pull/1774
+* Send SteamVRTrackersSetting when changing tracker toggles by @ImSapphire in https://github.com/SlimeVR/SlimeVR-Server/pull/1778
+* Adjust finger bone length subdivision to more naturally simulate fingers by @Spazznyan in https://github.com/SlimeVR/SlimeVR-Server/pull/1781
+* HID open fix by @sctanf in https://github.com/SlimeVR/SlimeVR-Server/pull/1782
+* RegEditLinux: Find VRChat install location for registry parsing by @ImSapphire in https://github.com/SlimeVR/SlimeVR-Server/pull/1785
+* Fix udev vid/pid capitalization. by @kitlith in https://github.com/SlimeVR/SlimeVR-Server/pull/1788
+* spelling police at it again by @Aed-1 in https://github.com/SlimeVR/SlimeVR-Server/pull/1791
+* Bump actions/upload-artifact from 6 to 7 by @dependabot[bot] in https://github.com/SlimeVR/SlimeVR-Server/pull/1790
+* Remove unnecessary parts of glTF header when sending VRM to server by @ImSapphire in https://github.com/SlimeVR/SlimeVR-Server/pull/1796
+* Bump gradle/actions from 5 to 6 by @dependabot[bot] in https://github.com/SlimeVR/SlimeVR-Server/pull/1800
+* Fix version sorting for DIY firmware tool by @ImSapphire in https://github.com/SlimeVR/SlimeVR-Server/pull/1803
+* spelling police at it again by @Aed-1 in https://github.com/SlimeVR/SlimeVR-Server/pull/1807
+* Bump softprops/action-gh-release from 2 to 3 by @dependabot[bot] in https://github.com/SlimeVR/SlimeVR-Server/pull/1810
+* Bump pnpm/action-setup from 4 to 6 by @dependabot[bot] in https://github.com/SlimeVR/SlimeVR-Server/pull/1809
+* Fix ip num by @loucass003 in https://github.com/SlimeVR/SlimeVR-Server/pull/1812
+* Fix lint / compile issues and Form typings by @loucass003 in https://github.com/SlimeVR/SlimeVR-Server/pull/1813
+* Fix BVH hierarchy by @ButterscotchV in https://github.com/SlimeVR/SlimeVR-Server/pull/1772
+* Introduce VID/PID allow lists by @9il in https://github.com/SlimeVR/SlimeVR-Server/pull/1792
+* Electon - Config loading fixing by @loucass003 in https://github.com/SlimeVR/SlimeVR-Server/pull/1814
+* Don't trigger submit when receiving settings from server by @ImSapphire in https://github.com/SlimeVR/SlimeVR-Server/pull/1815
+* Allow passing excess CLI arguments to Electron by @gale-username in https://github.com/SlimeVR/SlimeVR-Server/pull/1817
+* v20.0-rc.1 fixes by @ImSapphire in https://github.com/SlimeVR/SlimeVR-Server/pull/1816
+* fix videos by @loucass003 in https://github.com/SlimeVR/SlimeVR-Server/pull/1819
+* Reduce allowed list of Gestures PIDs by @9il in https://github.com/SlimeVR/SlimeVR-Server/pull/1818
+* Fix server startup command by @HannahPadd in https://github.com/SlimeVR/SlimeVR-Server/pull/1820
+* Bugfix for launch args by @HannahPadd in https://github.com/SlimeVR/SlimeVR-Server/pull/1821
+
+## New Contributors
+* @Spazznyan made their first contribution in https://github.com/SlimeVR/SlimeVR-Server/pull/1781
+* @HannahPadd made their first contribution in https://github.com/SlimeVR/SlimeVR-Server/pull/1763
+
+**Full Changelog**: https://github.com/SlimeVR/SlimeVR-Server/compare/v19.0.0...v20.0.0
+
+__________
+
+# v20.0.0
+
+Please report all bugs and technical issues in our [Discord server](https://slimevr.dev/discord) in the `#support-forum` or `#technical-support` channels. Bugs may also be reported in our [GitHub Issues](https://github.com/SlimeVR/SlimeVR-Server/issues).
+
+## Use the installer to install or update!
+Use the installer to install or update SlimeVR if you're on Windows. You can find it here:
+* Windows web installer: https://github.com/SlimeVR/SlimeVR-Installer/releases/latest/download/slimevr_web_installer.exe
+* To run SlimeVR, use the shortcut from the start menu or desktop, or open the installation folder and launch slimevr.exe.
+
+### Flatpak distribution for Linux
+Now you can install [SlimeVR from Flathub](https://flathub.org/apps/details/dev.slimevr.SlimeVR) and update it through there. You can install it by running: `flatpak install flathub dev.slimevr.SlimeVR`
+
+## Most important Changes
+* Onboarding Quiz by @Aed-1 in https://github.com/SlimeVR/SlimeVR-Server/pull/1751
+* Re-request skeleton config on proportions import by @ImSapphire in https://github.com/SlimeVR/SlimeVR-Server/pull/1777
+* Rework VRChat OSC address/port handling by @ButterscotchV in https://github.com/SlimeVR/SlimeVR-Server/pull/1701
+* Steam by @HannahPadd in https://github.com/SlimeVR/SlimeVR-Server/pull/1763
+* Fix floor clip bug by @Stermere in https://github.com/SlimeVR/SlimeVR-Server/pull/1799
+* Deactivate feeder bridge when using new driver, add bindings provider by @ImSapphire in https://github.com/SlimeVR/SlimeVR-Server/pull/1806
+* Add warning when SteamVR hand trackers are erroneously enabled by @ImSapphire in https://github.com/SlimeVR/SlimeVR-Server/pull/1776
+
+## What's Changed
+
+* Allow 0% battery level by @sctanf in https://github.com/SlimeVR/SlimeVR-Server/pull/1755
+* HIDCommon use button as tap by @sctanf in https://github.com/SlimeVR/SlimeVR-Server/pull/1760
+* HIDCommon scheduled TIMED_OUT by @sctanf in https://github.com/SlimeVR/SlimeVR-Server/pull/1761
+* fix: use transaction id in reset response by @notpeelz in https://github.com/SlimeVR/SlimeVR-Server/pull/1767
+* Bump actions/download-artifact from 6 to 8 by @dependabot[bot] in https://github.com/SlimeVR/SlimeVR-Server/pull/1769
+* Don't always advance to next Stay Aligned setup step on reset by @ImSapphire in https://github.com/SlimeVR/SlimeVR-Server/pull/1775
+* Add ICM-55686 to Const by @ShineBrightMeow in https://github.com/SlimeVR/SlimeVR-Server/pull/1774
+* Send SteamVRTrackersSetting when changing tracker toggles by @ImSapphire in https://github.com/SlimeVR/SlimeVR-Server/pull/1778
+* Adjust finger bone length subdivision to more naturally simulate fingers by @Spazznyan in https://github.com/SlimeVR/SlimeVR-Server/pull/1781
+* HID open fix by @sctanf in https://github.com/SlimeVR/SlimeVR-Server/pull/1782
+* RegEditLinux: Find VRChat install location for registry parsing by @ImSapphire in https://github.com/SlimeVR/SlimeVR-Server/pull/1785
+* Fix udev vid/pid capitalization. by @kitlith in https://github.com/SlimeVR/SlimeVR-Server/pull/1788
+* spelling police at it again by @Aed-1 in https://github.com/SlimeVR/SlimeVR-Server/pull/1791
+* Bump actions/upload-artifact from 6 to 7 by @dependabot[bot] in https://github.com/SlimeVR/SlimeVR-Server/pull/1790
+* Remove unnecessary parts of glTF header when sending VRM to server by @ImSapphire in https://github.com/SlimeVR/SlimeVR-Server/pull/1796
+* Bump gradle/actions from 5 to 6 by @dependabot[bot] in https://github.com/SlimeVR/SlimeVR-Server/pull/1800
+* Fix version sorting for DIY firmware tool by @ImSapphire in https://github.com/SlimeVR/SlimeVR-Server/pull/1803
+* spelling police at it again by @Aed-1 in https://github.com/SlimeVR/SlimeVR-Server/pull/1807
+* Bump softprops/action-gh-release from 2 to 3 by @dependabot[bot] in https://github.com/SlimeVR/SlimeVR-Server/pull/1810
+* Bump pnpm/action-setup from 4 to 6 by @dependabot[bot] in https://github.com/SlimeVR/SlimeVR-Server/pull/1809
+* Fix ip num by @loucass003 in https://github.com/SlimeVR/SlimeVR-Server/pull/1812
+* Fix lint / compile issues and Form typings by @loucass003 in https://github.com/SlimeVR/SlimeVR-Server/pull/1813
+* Fix BVH hierarchy by @ButterscotchV in https://github.com/SlimeVR/SlimeVR-Server/pull/1772
+* Introduce VID/PID allow lists by @9il in https://github.com/SlimeVR/SlimeVR-Server/pull/1792
+* Electon - Config loading fixing by @loucass003 in https://github.com/SlimeVR/SlimeVR-Server/pull/1814
+* Don't trigger submit when receiving settings from server by @ImSapphire in https://github.com/SlimeVR/SlimeVR-Server/pull/1815
+* Allow passing excess CLI arguments to Electron by @gale-username in https://github.com/SlimeVR/SlimeVR-Server/pull/1817
+* v20.0-rc.1 fixes by @ImSapphire in https://github.com/SlimeVR/SlimeVR-Server/pull/1816
+* fix videos by @loucass003 in https://github.com/SlimeVR/SlimeVR-Server/pull/1819
+* Reduce allowed list of Gestures PIDs by @9il in https://github.com/SlimeVR/SlimeVR-Server/pull/1818
+* Fix server startup command by @HannahPadd in https://github.com/SlimeVR/SlimeVR-Server/pull/1820
+* Bugfix for launch args by @HannahPadd in https://github.com/SlimeVR/SlimeVR-Server/pull/1821
+
+## New Contributors
+* @Spazznyan made their first contribution in https://github.com/SlimeVR/SlimeVR-Server/pull/1781
+* @HannahPadd made their first contribution in https://github.com/SlimeVR/SlimeVR-Server/pull/1763
+
+**Full Changelog**: https://github.com/SlimeVR/SlimeVR-Server/compare/v19.0.0...v20.0.0
+
+__________
+
+# v20.0.0-rc.1
+
+## What's Changed
+* Onboarding Quiz by @Aed-1 in https://github.com/SlimeVR/SlimeVR-Server/pull/1751
+* Allow 0% battery level by @sctanf in https://github.com/SlimeVR/SlimeVR-Server/pull/1755
+* HIDCommon use button as tap by @sctanf in https://github.com/SlimeVR/SlimeVR-Server/pull/1760
+* HIDCommon scheduled TIMED_OUT by @sctanf in https://github.com/SlimeVR/SlimeVR-Server/pull/1761
+* fix: use transaction id in reset response by @notpeelz in https://github.com/SlimeVR/SlimeVR-Server/pull/1767
+* Bump actions/download-artifact from 6 to 8 by @dependabot[bot] in https://github.com/SlimeVR/SlimeVR-Server/pull/1769
+* Re-request skeleton config on proportions import by @ImSapphire in https://github.com/SlimeVR/SlimeVR-Server/pull/1777
+* Don't always advance to next Stay Aligned setup step on reset by @ImSapphire in https://github.com/SlimeVR/SlimeVR-Server/pull/1775
+* Add ICM-55686 to Const by @ShineBrightMeow in https://github.com/SlimeVR/SlimeVR-Server/pull/1774
+* Send SteamVRTrackersSetting when changing tracker toggles by @ImSapphire in https://github.com/SlimeVR/SlimeVR-Server/pull/1778
+* Adjust finger bone length subdivision to more naturally simulate fingers by @Spazznyan in https://github.com/SlimeVR/SlimeVR-Server/pull/1781
+* HID open fix by @sctanf in https://github.com/SlimeVR/SlimeVR-Server/pull/1782
+* RegEditLinux: Find VRChat install location for registry parsing by @ImSapphire in https://github.com/SlimeVR/SlimeVR-Server/pull/1785
+* Fix udev vid/pid capitalization. by @kitlith in https://github.com/SlimeVR/SlimeVR-Server/pull/1788
+* spelling police at it again by @Aed-1 in https://github.com/SlimeVR/SlimeVR-Server/pull/1791
+* Bump actions/upload-artifact from 6 to 7 by @dependabot[bot] in https://github.com/SlimeVR/SlimeVR-Server/pull/1790
+* Remove unnecessary parts of glTF header when sending VRM to server by @ImSapphire in https://github.com/SlimeVR/SlimeVR-Server/pull/1796
+* Fix floor clip bug by @Stermere in https://github.com/SlimeVR/SlimeVR-Server/pull/1799
+* Bump gradle/actions from 5 to 6 by @dependabot[bot] in https://github.com/SlimeVR/SlimeVR-Server/pull/1800
+* Fix version sorting for DIY firmware tool by @ImSapphire in https://github.com/SlimeVR/SlimeVR-Server/pull/1803
+* spelling police at it again by @Aed-1 in https://github.com/SlimeVR/SlimeVR-Server/pull/1807
+* Bump softprops/action-gh-release from 2 to 3 by @dependabot[bot] in https://github.com/SlimeVR/SlimeVR-Server/pull/1810
+* Bump pnpm/action-setup from 4 to 6 by @dependabot[bot] in https://github.com/SlimeVR/SlimeVR-Server/pull/1809
+* Add warning when SteamVR hand trackers are erroneously enabled by @ImSapphire in https://github.com/SlimeVR/SlimeVR-Server/pull/1776
+* Fix ip num by @loucass003 in https://github.com/SlimeVR/SlimeVR-Server/pull/1812
+* Fix lint / compile issues and Form typings by @loucass003 in https://github.com/SlimeVR/SlimeVR-Server/pull/1813
+* Steam by @HannahPadd in https://github.com/SlimeVR/SlimeVR-Server/pull/1763
+* Fix BVH hierarchy by @ButterscotchV in https://github.com/SlimeVR/SlimeVR-Server/pull/1772
+* Rework VRChat OSC address/port handling by @ButterscotchV in https://github.com/SlimeVR/SlimeVR-Server/pull/1701
+* Introduce VID/PID allow lists by @9il in https://github.com/SlimeVR/SlimeVR-Server/pull/1792
+* Electon - Config loading fixing by @loucass003 in https://github.com/SlimeVR/SlimeVR-Server/pull/1814
+* Don't trigger submit when receiving settings from server by @ImSapphire in https://github.com/SlimeVR/SlimeVR-Server/pull/1815
+* Allow passing excess CLI arguments to Electron by @gale-username in https://github.com/SlimeVR/SlimeVR-Server/pull/1817
+* v20.0-rc.1 fixes by @ImSapphire in https://github.com/SlimeVR/SlimeVR-Server/pull/1816
+* fix videos by @loucass003 in https://github.com/SlimeVR/SlimeVR-Server/pull/1819
+* Reduce allowed list of Gestures PIDs by @9il in https://github.com/SlimeVR/SlimeVR-Server/pull/1818
+* Deactivate feeder bridge when using new driver, add bindings provider by @ImSapphire in https://github.com/SlimeVR/SlimeVR-Server/pull/1806
+* Fix server startup command by @HannahPadd in https://github.com/SlimeVR/SlimeVR-Server/pull/1820
+* Bugfix for launch args by @HannahPadd in https://github.com/SlimeVR/SlimeVR-Server/pull/1821
+* Bindings provider bug fixes + reformat by @ImSapphire in https://github.com/SlimeVR/SlimeVR-Server/pull/1823
+* Mark onboarding as done in onboardingEnded by @ImSapphire in https://github.com/SlimeVR/SlimeVR-Server/pull/1830
+* Fix discord RPC connection repeatedly being disconnected and reconnected by @ImSapphire in https://github.com/SlimeVR/SlimeVR-Server/pull/1833
+* Restore old behaviour of maximize button toggling fullscreen by @ImSapphire in https://github.com/SlimeVR/SlimeVR-Server/pull/1832
+* Retain VRMv0 extension in vrmJson by @ImSapphire in https://github.com/SlimeVR/SlimeVR-Server/pull/1831
+
+## New Contributors
+* @Spazznyan made their first contribution in https://github.com/SlimeVR/SlimeVR-Server/pull/1781
+* @HannahPadd made their first contribution in https://github.com/SlimeVR/SlimeVR-Server/pull/1763
+
+**Full Changelog**: https://github.com/SlimeVR/SlimeVR-Server/compare/v19.0.0...v20.0.0-rc.1
+
+__________
+
+# v19.1.0
+
+Please report all bugs and technical issues in our [Discord server](https://slimevr.dev/discord) in the `#support-forum` or `#technical-support` channels. Bugs may also be reported in our [GitHub Issues](https://github.com/SlimeVR/SlimeVR-Server/issues).
+
+## Use the installer to install or update!
+Use the installer to install or update SlimeVR if you're on Windows. You can find it here:
+* Windows web installer: https://github.com/SlimeVR/SlimeVR-Installer/releases/latest/download/slimevr_web_installer.exe
+* To run SlimeVR, use the shortcut from the start menu or desktop, or open the installation folder and launch slimevr.exe.
+
+### Flatpak distribution for Linux
+Now you can install [SlimeVR from Flathub](https://flathub.org/apps/details/dev.slimevr.SlimeVR) and update it through there. You can install it by running: `flatpak install flathub dev.slimevr.SlimeVR`
+
+## Most important fixes
+Fix a regression where setup wizard would not be marked a completed for new users except when skipping.
+
+**Full Changelog**: https://github.com/SlimeVR/SlimeVR-Server/compare/v19.0.0...v19.1.0
+
+__________
+
+# v19.0.0
+
+## What's Changed
+* Switch to Electron by @loucass003 in https://github.com/SlimeVR/SlimeVR-Server/pull/1747
+* Bump Gradle, plugin, and package versions by @ButterscotchV in https://github.com/SlimeVR/SlimeVR-Server/pull/1746
+* Bump actions/upload-artifact from 6 to 7 by @dependabot[bot] in https://github.com/SlimeVR/SlimeVR-Server/pull/1770
+* Revert "Bump actions/upload-artifact from 6 to 7" by @loucass003 in https://github.com/SlimeVR/SlimeVR-Server/pull/1779
+* Electron CI fixes by @loucass003 in https://github.com/SlimeVR/SlimeVR-Server/pull/1780
+* Electron build fix round 2 by @loucass003 in https://github.com/SlimeVR/SlimeVR-Server/pull/1783
+* New Pontoon translations by @SlimeVR-bot in https://github.com/SlimeVR/SlimeVR-Server/pull/1674
+* Electron fixes after RC feedbacks by @loucass003 in https://github.com/SlimeVR/SlimeVR-Server/pull/1784
+* Electron fixes macos by @loucass003 in https://github.com/SlimeVR/SlimeVR-Server/pull/1797
+* Downgrade JavaOSC version by @gorbit99 in https://github.com/SlimeVR/SlimeVR-Server/pull/1801
+* Revert kache and coroutines upgrade by @loucass003 in https://github.com/SlimeVR/SlimeVR-Server/pull/1804
+
+
+**Full Changelog**: https://github.com/SlimeVR/SlimeVR-Server/compare/v18.2.0...v19.0.0
+
+__________
+
+# v19.0.0-rc.1
+
+Please report all bugs and technical issues in our [Discord server](https://slimevr.dev/discord) in the `#support-forum` or `#technical-support` channels. Bugs may also be reported in our [GitHub Issues](https://github.com/SlimeVR/SlimeVR-Server/issues).
+
+## Installation Instructions (Windows):
+Download the custom installer for this RC from the discord and install it as you would a regular update of slimevr.
+DO NOT try to move the files yourself
+
+## What's Changed
+* Switch to Electron by @loucass003 in https://github.com/SlimeVR/SlimeVR-Server/pull/1747
+* Bump Gradle, plugin, and package versions by @ButterscotchV in https://github.com/SlimeVR/SlimeVR-Server/pull/1746
+* Bump actions/upload-artifact from 6 to 7 by @dependabot[bot] in https://github.com/SlimeVR/SlimeVR-Server/pull/1770
+* Revert "Bump actions/upload-artifact from 6 to 7" by @loucass003 in https://github.com/SlimeVR/SlimeVR-Server/pull/1779
+* Electron CI fixes by @loucass003 in https://github.com/SlimeVR/SlimeVR-Server/pull/1780
+* Electron build fix round 2 by @loucass003 in https://github.com/SlimeVR/SlimeVR-Server/pull/1783
+
+
+**Full Changelog**: https://github.com/SlimeVR/SlimeVR-Server/compare/v18.2.0...v19.0.0-rc.1
+
+__________
+
+# v18.2.0
+
+Please report all bugs and technical issues in our [Discord server](https://slimevr.dev/discord) in the `#support-forum` or `#technical-support` channels. Bugs may also be reported in our [GitHub Issues](https://github.com/SlimeVR/SlimeVR-Server/issues).
+
+## Use the installer to install or update!
+Use the installer to install or update SlimeVR if you're on Windows. You can find it here:
+* Windows web installer: https://github.com/SlimeVR/SlimeVR-Installer/releases/latest/download/slimevr_web_installer.exe
+* To run SlimeVR, use the shortcut from the start menu or desktop, or open the installation folder and launch slimevr.exe.
+
+### Flatpak distribution for Linux
+Now you can install [SlimeVR from Flathub](https://flathub.org/apps/details/dev.slimevr.SlimeVR) and update it through there. You can install it by running: `flatpak install flathub dev.slimevr.SlimeVR`
+
+## Most important fixes
+- Fixes on resets / mounting resets
+- Table view now show Packet loss on nrf trackers
+- Feet mounting reset keybind
+- Fix unassigned HMD flightlist step never showing
+Lots of small fixes and ease of life features.
+
+
+## What's Changed
+* hid packet 6 and packet 7 (data2) by @sctanf in https://github.com/SlimeVR/SlimeVR-Server/pull/1679
+* DesktopHID only warn if device cannot open by @sctanf in https://github.com/SlimeVR/SlimeVR-Server/pull/1682
+* Bump actions/download-artifact from 6 to 7 by @dependabot[bot] in https://github.com/SlimeVR/SlimeVR-Server/pull/1684
+* Bump actions/upload-artifact from 5 to 6 by @dependabot[bot] in https://github.com/SlimeVR/SlimeVR-Server/pull/1683
+* separate firmware date from version by @sctanf in https://github.com/SlimeVR/SlimeVR-Server/pull/1650
+* Runtime by @sctanf in https://github.com/SlimeVR/SlimeVR-Server/pull/1678
+* Better columns width for table view by @loucass003 in https://github.com/SlimeVR/SlimeVR-Server/pull/1691
+* Amplify UI sounds by 8dB by @kounocom in https://github.com/SlimeVR/SlimeVR-Server/pull/1694
+* hid add "unknown" runtime state by @sctanf in https://github.com/SlimeVR/SlimeVR-Server/pull/1693
+* Add nRF consts by @sctanf in https://github.com/SlimeVR/SlimeVR-Server/pull/1685
+* Fix race conditions from Play Store by @ButterscotchV in https://github.com/SlimeVR/SlimeVR-Server/pull/1696
+* fix fw tool source by @loucass003 in https://github.com/SlimeVR/SlimeVR-Server/pull/1690
+* Make ignore buttons be session only in checklist by @loucass003 in https://github.com/SlimeVR/SlimeVR-Server/pull/1675
+* Accept fixed tracker accel by @ButterscotchV in https://github.com/SlimeVR/SlimeVR-Server/pull/1706
+* Detect and use tracker PID during HID enumeration by @sctanf in https://github.com/SlimeVR/SlimeVR-Server/pull/1556
+* add manual mounting to stay alligned setup by @Aed-1 in https://github.com/SlimeVR/SlimeVR-Server/pull/1692
+* Packet loss by @Eirenliel in https://github.com/SlimeVR/SlimeVR-Server/pull/1687
+* Migrate core/dev.slimevr.protocol to Kotlin by @JovannMC in https://github.com/SlimeVR/SlimeVR-Server/pull/1688
+* Fix alignment of neck and head dots in tracker assignment page by @ImSapphire in https://github.com/SlimeVR/SlimeVR-Server/pull/1720
+* Fix translation key for Autobone processing text by @ImSapphire in https://github.com/SlimeVR/SlimeVR-Server/pull/1719
+* Battery indicators by @sctanf in https://github.com/SlimeVR/SlimeVR-Server/pull/1714
+* Hide devices with unknown board type in DIY firmware tool by @ImSapphire in https://github.com/SlimeVR/SlimeVR-Server/pull/1718
+* Add feet mounting reset keybind by @ImSapphire in https://github.com/SlimeVR/SlimeVR-Server/pull/1717
+* Add delay param to ResetRequest by @notpeelz in https://github.com/SlimeVR/SlimeVR-Server/pull/1712
+* ProtocolAPI: Initialise RPCHandler after other members by @ImSapphire in https://github.com/SlimeVR/SlimeVR-Server/pull/1722
+* Fix unassigned HMD flightlist step never showing by @ImSapphire in https://github.com/SlimeVR/SlimeVR-Server/pull/1723
+* Fix scheduled resets triggering immediately when delay is unspecified by @ImSapphire in https://github.com/SlimeVR/SlimeVR-Server/pull/1724
+* add CH343 support by @H114514191981 in https://github.com/SlimeVR/SlimeVR-Server/pull/1568
+* Re-add missing battery runtime estimate to DataFeedBuilder by @sctanf in https://github.com/SlimeVR/SlimeVR-Server/pull/1732
+* Add ESP32-S2 to USB-Serial Accept-List by @H3wastooshort in https://github.com/SlimeVR/SlimeVR-Server/pull/1730
+* Support feet mounting reset over Protobuf bridge by @ImSapphire in https://github.com/SlimeVR/SlimeVR-Server/pull/1737
+* TrackerBattery disable tooltip while charging by @sctanf in https://github.com/SlimeVR/SlimeVR-Server/pull/1733
+* Display more accurate info for OpenVR devices by @ImSapphire in https://github.com/SlimeVR/SlimeVR-Server/pull/1731
+* Don't ask for full reset on timeout with manual or saved mounting by @ImSapphire in https://github.com/SlimeVR/SlimeVR-Server/pull/1727
+* Don't trigger timeout when Wi-Fi provisioning is done by @ImSapphire in https://github.com/SlimeVR/SlimeVR-Server/pull/1725
+* Hide tracker firmware version when board type is unknown by @ImSapphire in https://github.com/SlimeVR/SlimeVR-Server/pull/1721
+* Clarify AI policy on contributions by @jabberrock in https://github.com/SlimeVR/SlimeVR-Server/pull/1752
+* Revert TrackerResetsHandler & add comments by @ButterscotchV in https://github.com/SlimeVR/SlimeVR-Server/pull/1748
+* Allow showing 'Up to date' version for third-party trackers by @ImSapphire in https://github.com/SlimeVR/SlimeVR-Server/pull/1756
+
+## New Contributors
+* @kounocom made their first contribution in https://github.com/SlimeVR/SlimeVR-Server/pull/1694
+* @H114514191981 made their first contribution in https://github.com/SlimeVR/SlimeVR-Server/pull/1568
+* @H3wastooshort made their first contribution in https://github.com/SlimeVR/SlimeVR-Server/pull/1730
+
+**Full Changelog**: https://github.com/SlimeVR/SlimeVR-Server/compare/v18.1.0...v18.2.0
+
+__________
+
+# v18.2.0-rc.1
+
+## What's Changed
+* hid packet 6 and packet 7 (data2) by @sctanf in https://github.com/SlimeVR/SlimeVR-Server/pull/1679
+* DesktopHID only warn if device cannot open by @sctanf in https://github.com/SlimeVR/SlimeVR-Server/pull/1682
+* Bump actions/download-artifact from 6 to 7 by @dependabot[bot] in https://github.com/SlimeVR/SlimeVR-Server/pull/1684
+* Bump actions/upload-artifact from 5 to 6 by @dependabot[bot] in https://github.com/SlimeVR/SlimeVR-Server/pull/1683
+* separate firmware date from version by @sctanf in https://github.com/SlimeVR/SlimeVR-Server/pull/1650
+* Runtime by @sctanf in https://github.com/SlimeVR/SlimeVR-Server/pull/1678
+* Better columns width for table view by @loucass003 in https://github.com/SlimeVR/SlimeVR-Server/pull/1691
+* Amplify UI sounds by 8dB by @kounocom in https://github.com/SlimeVR/SlimeVR-Server/pull/1694
+* hid add "unknown" runtime state by @sctanf in https://github.com/SlimeVR/SlimeVR-Server/pull/1693
+* Add nRF consts by @sctanf in https://github.com/SlimeVR/SlimeVR-Server/pull/1685
+* Fix race conditions from Play Store by @ButterscotchV in https://github.com/SlimeVR/SlimeVR-Server/pull/1696
+* fix fw tool source by @loucass003 in https://github.com/SlimeVR/SlimeVR-Server/pull/1690
+* Make ignore buttons be session only in checklist by @loucass003 in https://github.com/SlimeVR/SlimeVR-Server/pull/1675
+* Accept fixed tracker accel by @ButterscotchV in https://github.com/SlimeVR/SlimeVR-Server/pull/1706
+* Detect and use tracker PID during HID enumeration by @sctanf in https://github.com/SlimeVR/SlimeVR-Server/pull/1556
+* add manual mounting to stay alligned setup by @Aed-1 in https://github.com/SlimeVR/SlimeVR-Server/pull/1692
+* Packet loss by @Eirenliel in https://github.com/SlimeVR/SlimeVR-Server/pull/1687
+* Migrate core/dev.slimevr.protocol to Kotlin by @JovannMC in https://github.com/SlimeVR/SlimeVR-Server/pull/1688
+* Fix alignment of neck and head dots in tracker assignment page by @ImSapphire in https://github.com/SlimeVR/SlimeVR-Server/pull/1720
+* Fix translation key for Autobone processing text by @ImSapphire in https://github.com/SlimeVR/SlimeVR-Server/pull/1719
+* Battery indicators by @sctanf in https://github.com/SlimeVR/SlimeVR-Server/pull/1714
+* Hide devices with unknown board type in DIY firmware tool by @ImSapphire in https://github.com/SlimeVR/SlimeVR-Server/pull/1718
+* Add feet mounting reset keybind by @ImSapphire in https://github.com/SlimeVR/SlimeVR-Server/pull/1717
+* Add delay param to ResetRequest by @notpeelz in https://github.com/SlimeVR/SlimeVR-Server/pull/1712
+* ProtocolAPI: Initialise RPCHandler after other members by @ImSapphire in https://github.com/SlimeVR/SlimeVR-Server/pull/1722
+* Fix unassigned HMD flightlist step never showing by @ImSapphire in https://github.com/SlimeVR/SlimeVR-Server/pull/1723
+* Fix scheduled resets triggering immediately when delay is unspecified by @ImSapphire in https://github.com/SlimeVR/SlimeVR-Server/pull/1724
+* add CH343 support by @H114514191981 in https://github.com/SlimeVR/SlimeVR-Server/pull/1568
+* Re-add missing battery runtime estimate to DataFeedBuilder by @sctanf in https://github.com/SlimeVR/SlimeVR-Server/pull/1732
+* Add ESP32-S2 to USB-Serial Accept-List by @H3wastooshort in https://github.com/SlimeVR/SlimeVR-Server/pull/1730
+* Support feet mounting reset over Protobuf bridge by @ImSapphire in https://github.com/SlimeVR/SlimeVR-Server/pull/1737
+* TrackerBattery disable tooltip while charging by @sctanf in https://github.com/SlimeVR/SlimeVR-Server/pull/1733
+* Display more accurate info for OpenVR devices by @ImSapphire in https://github.com/SlimeVR/SlimeVR-Server/pull/1731
+* Don't ask for full reset on timeout with manual or saved mounting by @ImSapphire in https://github.com/SlimeVR/SlimeVR-Server/pull/1727
+* Don't trigger timeout when Wi-Fi provisioning is done by @ImSapphire in https://github.com/SlimeVR/SlimeVR-Server/pull/1725
+* Hide tracker firmware version when board type is unknown by @ImSapphire in https://github.com/SlimeVR/SlimeVR-Server/pull/1721
+* Clarify AI policy on contributions by @jabberrock in https://github.com/SlimeVR/SlimeVR-Server/pull/1752
+* Revert TrackerResetsHandler & add comments by @ButterscotchV in https://github.com/SlimeVR/SlimeVR-Server/pull/1748
+
+## New Contributors
+* @kounocom made their first contribution in https://github.com/SlimeVR/SlimeVR-Server/pull/1694
+* @H114514191981 made their first contribution in https://github.com/SlimeVR/SlimeVR-Server/pull/1568
+* @H3wastooshort made their first contribution in https://github.com/SlimeVR/SlimeVR-Server/pull/1730
+
+**Full Changelog**: https://github.com/SlimeVR/SlimeVR-Server/compare/v18.1.0...v18.2.0-rc.1
+
+__________
+
+# v18.1.0
+
+Please report all bugs and technical issues in our [Discord server](https://slimevr.dev/discord) in the `#support-forum` or `#technical-support` channels. Bugs may also be reported in our [GitHub Issues](https://github.com/SlimeVR/SlimeVR-Server/issues).
+
+## Use the installer to install or update!
+Use the installer to install or update SlimeVR if you're on Windows. You can find it here:
+* Windows web installer: https://github.com/SlimeVR/SlimeVR-Installer/releases/latest/download/slimevr_web_installer.exe
+* To run SlimeVR, use the shortcut from the start menu or desktop, or open the installation folder and launch slimevr.exe.
+
+### Flatpak distribution for Linux
+Now you can install [SlimeVR from Flathub](https://flathub.org/apps/details/dev.slimevr.SlimeVR) and update it through there. You can install it by running: `flatpak install flathub dev.slimevr.SlimeVR`
+
+## Most important fixes
+- Solve the issues with Stay Aligned
+- Solve many issues with Android app
+
+
+## What's Changed
+* Increment Android version code and log config by @ButterscotchV in https://github.com/SlimeVR/SlimeVR-Server/pull/1657
+* Remove Ktor dependency by @ButterscotchV in https://github.com/SlimeVR/SlimeVR-Server/pull/1655
+* Only skip server start when CLI arg is passed by @ImSapphire in https://github.com/SlimeVR/SlimeVR-Server/pull/1660
+* Sentry fixes by @loucass003 in https://github.com/SlimeVR/SlimeVR-Server/pull/1658
+* Snep theme by @sctanf in https://github.com/SlimeVR/SlimeVR-Server/pull/1659
+* Increase accent text contrast for ace theme by @ButterscotchV in https://github.com/SlimeVR/SlimeVR-Server/pull/1656
+* Fix tiertiary dropdown text color by @loucass003 in https://github.com/SlimeVR/SlimeVR-Server/pull/1663
+* Fix mobile tooltip by @loucass003 in https://github.com/SlimeVR/SlimeVR-Server/pull/1662
+* Disable R8 optimization for Android by @ButterscotchV in https://github.com/SlimeVR/SlimeVR-Server/pull/1664
+* Tooltip: Better handling of disabled buttons by @loucass003 in https://github.com/SlimeVR/SlimeVR-Server/pull/1665
+* Fix tooltips on table and reset buttons by @loucass003 in https://github.com/SlimeVR/SlimeVR-Server/pull/1666
+* Don't show fw update icon when update is blocked by @ImSapphire in https://github.com/SlimeVR/SlimeVR-Server/pull/1667
+* [Stay Aligned] Fix broken tracker rotations by @jabberrock in https://github.com/SlimeVR/SlimeVR-Server/pull/1669
+* Better Android signing & Google Play bundle building by @ButterscotchV in https://github.com/SlimeVR/SlimeVR-Server/pull/1670
+* Fix tracker set selection by @loucass003 in https://github.com/SlimeVR/SlimeVR-Server/pull/1668
+* New Pontoon translations by @SlimeVR-bot in https://github.com/SlimeVR/SlimeVR-Server/pull/1672
+
+
+**Full Changelog**: https://github.com/SlimeVR/SlimeVR-Server/compare/v18.0.0...v18.1.0
+
+__________
+
+# v18.0.0
+
+Please report all bugs and technical issues in our [Discord server](https://slimevr.dev/discord) in the `#support-forum` or `#technical-support` channels. Bugs may also be reported in our [GitHub Issues](https://github.com/SlimeVR/SlimeVR-Server/issues).
+
+## Use the installer to install or update!
+Use the installer to install or update SlimeVR if you're on Windows. You can find it here:
+* Windows web installer: https://github.com/SlimeVR/SlimeVR-Installer/releases/latest/download/slimevr_web_installer.exe
+* To run SlimeVR, use the shortcut from the start menu or desktop, or open the installation folder and launch slimevr.exe.
+
+### Flatpak distribution for Linux
+Now you can install [SlimeVR from Flathub](https://flathub.org/apps/details/dev.slimevr.SlimeVR) and update it through there. You can install it by running: `flatpak install flathub dev.slimevr.SlimeVR`
+
+## Most Important Changes
+
+- Tracking Checklist:
+   -  Inform you at all time about issues during your session:
+        - Things like tracker errors, need for calibration or misconfigured settings
+   - New sounds
+   - New home screen layout
+      - Better 3D Preivew, faster and bigger
+      - Better resets buttons, less confusing and bigger
+- New Assignment page: Better reponsiveness, updated nighty look
+- New User Height calibration wizard
+   - More responsive, Faster to do and more precise. It allows for both manual and automatic height calibration to be done
+- Simplified Setup wizard, less pages. Lots of stuff are now handled by the tracking checklist feature
+- OTA updates no longer require a reboot at start for firmwares newer than last april. 
+- Android optimizations, reduced the amount of crashes android users get
+- Sentry. Collection more metrics about what types of resets are used and what type of body proportions calibration are used
+
+<img width="1653" height="1009" alt="image" src="https://github.com/user-attachments/assets/a3a9b220-34df-4be4-ae67-2edb6c1fda1c" />
+<img width="1656" height="1005" alt="image" src="https://github.com/user-attachments/assets/7125d6b7-5ad8-4de1-8d06-7aacf6cf212a" />
+<img width="1611" height="1006" alt="image" src="https://github.com/user-attachments/assets/302d0aba-f9c2-4528-ad0f-8448c4764cb3" />
+<img width="1615" height="1005" alt="image" src="https://github.com/user-attachments/assets/e1a92db6-5ccd-47f0-b348-be52013d692e" />
+
+## What's Changed
+* Better flakes / deprecate shell.nix by @loucass003 in https://github.com/SlimeVR/SlimeVR-Server/pull/1626
+* Android fixes by @ButterscotchV in https://github.com/SlimeVR/SlimeVR-Server/pull/1629
+* Fix race condition in DataFeedHandler::sendDataFeedUpdate by @ImSapphire in https://github.com/SlimeVR/SlimeVR-Server/pull/1621
+* Stay Aligned UI Improvements by @Aed-1 in https://github.com/SlimeVR/SlimeVR-Server/pull/1632
+* Check driver version by @Erimelowo in https://github.com/SlimeVR/SlimeVR-Server/pull/1618
+* Bump actions/checkout from 5 to 6 by @dependabot[bot] in https://github.com/SlimeVR/SlimeVR-Server/pull/1633
+* Skip starting server from GUI when server is already running by @notpeelz in https://github.com/SlimeVR/SlimeVR-Server/pull/1612
+* Session flightlist by @loucass003 in https://github.com/SlimeVR/SlimeVR-Server/pull/1407
+* Server Guards: Mounting timeout and yaw reset guard by @loucass003 in https://github.com/SlimeVR/SlimeVR-Server/pull/1628
+* Simplify reset code (again) by @ButterscotchV in https://github.com/SlimeVR/SlimeVR-Server/pull/1595
+* Update en translation by @ImSapphire in https://github.com/SlimeVR/SlimeVR-Server/pull/1639
+* Scaled proportions rework by @loucass003 in https://github.com/SlimeVR/SlimeVR-Server/pull/1636
+* Make reset sound loop better when more than 3s by @loucass003 in https://github.com/SlimeVR/SlimeVR-Server/pull/1640
+* Small UI fixes by @loucass003 in https://github.com/SlimeVR/SlimeVR-Server/pull/1641
+* Remove useless onboarding pages by @loucass003 in https://github.com/SlimeVR/SlimeVR-Server/pull/1642
+* Improved tracker assignment ui by @loucass003 in https://github.com/SlimeVR/SlimeVR-Server/pull/1643
+* Remove the need for restart before OTA on newer firmware by @loucass003 in https://github.com/SlimeVR/SlimeVR-Server/pull/1627
+* Before RC fixes by @loucass003 in https://github.com/SlimeVR/SlimeVR-Server/pull/1644
+* New Pontoon translations by @SlimeVR-bot in https://github.com/SlimeVR/SlimeVR-Server/pull/1631
+* Disable root overscroll by @Iemand005 in https://github.com/SlimeVR/SlimeVR-Server/pull/1652
+* v18.0rc1 fixes by @loucass003 in https://github.com/SlimeVR/SlimeVR-Server/pull/1651
+* New Pontoon translations by @SlimeVR-bot in https://github.com/SlimeVR/SlimeVR-Server/pull/1646
+* Android fixes & update by @ButterscotchV in https://github.com/SlimeVR/SlimeVR-Server/pull/1648
+* Build and sign release APK by @ButterscotchV in https://github.com/SlimeVR/SlimeVR-Server/pull/1653
+* New Pontoon translations by @SlimeVR-bot in https://github.com/SlimeVR/SlimeVR-Server/pull/1654
+
+## New Contributors
+* @Iemand005 made their first contribution in https://github.com/SlimeVR/SlimeVR-Server/pull/1652
+
+**Full Changelog**: https://github.com/SlimeVR/SlimeVR-Server/compare/v0.17.0...v18.0.0
+
+__________
+
+# v18.0.0-rc.1
+
+Please report all bugs and technical issues in our [Discord server](https://slimevr.dev/discord) in the `#support-forum` or `#technical-support` channels. Bugs may also be reported in our [GitHub Issues](https://github.com/SlimeVR/SlimeVR-Server/issues).
+
+## Installation Instructions (Windows):
+Download SlimeVR-win64.zip below, extract it, and replace  slimevr.jar, slimevr.exe in the install folder (C:\Program Files (x86)\SlimeVR Server).
+We also recommend to back up your vrconfig.yml at %AppData%\dev.slimevr.SlimeVR before running.
+
+## Most Important Changes
+* Android fixes by @ButterscotchV in https://github.com/SlimeVR/SlimeVR-Server/pull/1629
+* Simplify reset code (again) by @ButterscotchV in https://github.com/SlimeVR/SlimeVR-Server/pull/1595
+* Session flightlist by @loucass003 in https://github.com/SlimeVR/SlimeVR-Server/pull/1407
+* Small UI fixes by @loucass003 in https://github.com/SlimeVR/SlimeVR-Server/pull/1641
+* Remove useless onboarding pages by @loucass003 in https://github.com/SlimeVR/SlimeVR-Server/pull/1642
+* Remove the need for restart before OTA on newer firmware by @loucass003 in https://github.com/SlimeVR/SlimeVR-Server/pull/1627
+* Scaled proportions rework by @loucass003 in https://github.com/SlimeVR/SlimeVR-Server/pull/1636
+
+## What's Changed
+* Better flakes / deprecate shell.nix by @loucass003 in https://github.com/SlimeVR/SlimeVR-Server/pull/1626
+* Android fixes by @ButterscotchV in https://github.com/SlimeVR/SlimeVR-Server/pull/1629
+* Fix race condition in DataFeedHandler::sendDataFeedUpdate by @ImSapphire in https://github.com/SlimeVR/SlimeVR-Server/pull/1621
+* Stay Aligned UI Improvements by @Aed-1 in https://github.com/SlimeVR/SlimeVR-Server/pull/1632
+* Check driver version by @Erimelowo in https://github.com/SlimeVR/SlimeVR-Server/pull/1618
+* Bump actions/checkout from 5 to 6 by @dependabot[bot] in https://github.com/SlimeVR/SlimeVR-Server/pull/1633
+* Skip starting server from GUI when server is already running by @notpeelz in https://github.com/SlimeVR/SlimeVR-Server/pull/1612
+* Session flightlist by @loucass003 in https://github.com/SlimeVR/SlimeVR-Server/pull/1407
+* Server Guards: Mounting timeout and yaw reset guard by @loucass003 in https://github.com/SlimeVR/SlimeVR-Server/pull/1628
+* Simplify reset code (again) by @ButterscotchV in https://github.com/SlimeVR/SlimeVR-Server/pull/1595
+* Update en translation by @ImSapphire in https://github.com/SlimeVR/SlimeVR-Server/pull/1639
+* Scaled proportions rework by @loucass003 in https://github.com/SlimeVR/SlimeVR-Server/pull/1636
+* Make reset sound loop better when more than 3s by @loucass003 in https://github.com/SlimeVR/SlimeVR-Server/pull/1640
+* Small UI fixes by @loucass003 in https://github.com/SlimeVR/SlimeVR-Server/pull/1641
+* Remove useless onboarding pages by @loucass003 in https://github.com/SlimeVR/SlimeVR-Server/pull/1642
+* Improved tracker assignment ui by @loucass003 in https://github.com/SlimeVR/SlimeVR-Server/pull/1643
+* Remove the need for restart before OTA on newer firmware by @loucass003 in https://github.com/SlimeVR/SlimeVR-Server/pull/1627
+* Before RC fixes by @loucass003 in https://github.com/SlimeVR/SlimeVR-Server/pull/1644
+* New Pontoon translations by @SlimeVR-bot in https://github.com/SlimeVR/SlimeVR-Server/pull/1631
+
+
+**Full Changelog**: https://github.com/SlimeVR/SlimeVR-Server/compare/v0.17.0...v18.0.0-rc.1
+
+__________
+
+# v0.17.0
+
+Please report all bugs and technical issues in our [Discord server](https://slimevr.dev/discord) in the `#support-forum` or `#technical-support` channels. Bugs may also be reported in our [GitHub Issues](https://github.com/SlimeVR/SlimeVR-Server/issues).
+
+## Use the installer to install or update!
+Use the installer to install or update SlimeVR if you're on Windows. You can find it here:
+* Windows web installer: https://github.com/SlimeVR/SlimeVR-Installer/releases/latest/download/slimevr_web_installer.exe
+* To run SlimeVR, use the shortcut from the start menu or desktop, or open the installation folder and launch slimevr.exe.
+
+### Flatpak distribution for Linux
+Now you can install [SlimeVR from Flathub](https://flathub.org/apps/details/dev.slimevr.SlimeVR) and update it through there. You can install it by running: `flatpak install flathub dev.slimevr.SlimeVR`
+
+## Most Important Changes
+* Firmware tool V2 by @loucass003 in https://github.com/SlimeVR/SlimeVR-Server/pull/1585
+
+## Other Changes
+* Add pausing to the serial console by @gorbit99 in https://github.com/SlimeVR/SlimeVR-Server/pull/1569
+* Don't allow the same value for port in and port out by @gorbit99 in https://github.com/SlimeVR/SlimeVR-Server/pull/1563
+* Remove the GET INFO button by @gorbit99 in https://github.com/SlimeVR/SlimeVR-Server/pull/1587
+* Fix network adapter status vars by @Erimelowo in https://github.com/SlimeVR/SlimeVR-Server/pull/1589
+* Bump gradle/actions from 4 to 5 by @dependabot[bot] in https://github.com/SlimeVR/SlimeVR-Server/pull/1582
+* Fix PFR extension being used for PFS file by @ButterscotchV in https://github.com/SlimeVR/SlimeVR-Server/pull/1593
+* Bump actions/upload-artifact from 4 to 5 by @dependabot[bot] in https://github.com/SlimeVR/SlimeVR-Server/pull/1598
+* Bump actions/download-artifact from 5 to 6 by @dependabot[bot] in https://github.com/SlimeVR/SlimeVR-Server/pull/1599
+* Bump awalsh128/cache-apt-pkgs-action from 1.5.3 to 1.6.0 by @dependabot[bot] in https://github.com/SlimeVR/SlimeVR-Server/pull/1592
+* Bump actions/setup-node from 5 to 6 by @dependabot[bot] in https://github.com/SlimeVR/SlimeVR-Server/pull/1591
+* add safe mode .desktop file by @kruemmelbande in https://github.com/SlimeVR/SlimeVR-Server/pull/1600
+* Delete target web-gui before copying by @ButterscotchV in https://github.com/SlimeVR/SlimeVR-Server/pull/1573
+* Add Positional UDP packet by @SummerSigh in https://github.com/SlimeVR/SlimeVR-Server/pull/1546
+* Show startup error when tracker server port is in use by @ImSapphire in https://github.com/SlimeVR/SlimeVR-Server/pull/1596
+* BVH rewrite by @ButterscotchV in https://github.com/SlimeVR/SlimeVR-Server/pull/1542
+* ManualProportions do not wrap height text by @sctanf in https://github.com/SlimeVR/SlimeVR-Server/pull/1529
+* Smaller paddings in alerts by @Polymoria in https://github.com/SlimeVR/SlimeVR-Server/pull/1450
+* Migrate to tauri logger by @ImUrX in https://github.com/SlimeVR/SlimeVR-Server/pull/1537
+* Fix tracker drift logging by @ButterscotchV in https://github.com/SlimeVR/SlimeVR-Server/pull/1588
+* Positional tracker support by @Stermere in https://github.com/SlimeVR/SlimeVR-Server/pull/920
+* Update eslint and add stylistic/jsx-self-closing-comp by @gorbit99 in https://github.com/SlimeVR/SlimeVR-Server/pull/1607
+* Calibration tutorial fix settling by @sctanf in https://github.com/SlimeVR/SlimeVR-Server/pull/1521
+* Update jSerialComm to 2.11.3 by @unlogisch04 in https://github.com/SlimeVR/SlimeVR-Server/pull/1608
+* Rework Dropdown component by @gorbit99 in https://github.com/SlimeVR/SlimeVR-Server/pull/1606
+* Enable text input on the serial console page by @gorbit99 in https://github.com/SlimeVR/SlimeVR-Server/pull/1562
+* Make socket recover if slimevr crashed by @loucass003 in https://github.com/SlimeVR/SlimeVR-Server/pull/1604
+* Update spotless and ktlint by @ImUrX in https://github.com/SlimeVR/SlimeVR-Server/pull/1528
+* Fix lint by @loucass003 in https://github.com/SlimeVR/SlimeVR-Server/pull/1610
+* Fix linux ci by @loucass003 in https://github.com/SlimeVR/SlimeVR-Server/pull/1611
+* fix linux safe mode icon by @kruemmelbande in https://github.com/SlimeVR/SlimeVR-Server/pull/1613
+* Various rc fixes by @gorbit99 in https://github.com/SlimeVR/SlimeVR-Server/pull/1615
+* Add digest to fw update files by @loucass003 in https://github.com/SlimeVR/SlimeVR-Server/pull/1616
+* Better fw update cache handling by @loucass003 in https://github.com/SlimeVR/SlimeVR-Server/pull/1617
+* Fix 'Filter Slimes and HMD' dev setting only showing OpenVR HMD by @ImSapphire in https://github.com/SlimeVR/SlimeVR-Server/pull/1614
+* Fix pontoon ci by @loucass003 in https://github.com/SlimeVR/SlimeVR-Server/pull/1624
+* New Pontoon translations by @SlimeVR-bot in https://github.com/SlimeVR/SlimeVR-Server/pull/1625
+
+## New Contributors
+* @gorbit99 made their first contribution in https://github.com/SlimeVR/SlimeVR-Server/pull/1569
+* @kruemmelbande made their first contribution in https://github.com/SlimeVR/SlimeVR-Server/pull/1600
+* @SummerSigh made their first contribution in https://github.com/SlimeVR/SlimeVR-Server/pull/1546
+* @ImSapphire made their first contribution in https://github.com/SlimeVR/SlimeVR-Server/pull/1596
+
+**Full Changelog**: https://github.com/SlimeVR/SlimeVR-Server/compare/v0.16.3...v0.17.0
+
+__________
+
+# v0.17.0-rc.2
+
+Please report all bugs and technical issues in our [Discord server](https://slimevr.dev/discord) in the `#support-forum` or `#technical-support` channels. Bugs may also be reported in our [GitHub Issues](https://github.com/SlimeVR/SlimeVR-Server/issues).
+
+## Use the installer to install or update!
+Use the installer to install or update SlimeVR if you're on Windows. You can find it here:
+* Windows web installer: https://github.com/SlimeVR/SlimeVR-Installer/releases/latest/download/slimevr_web_installer.exe
+* To run SlimeVR, use the shortcut from the start menu or desktop, or open the installation folder and launch slimevr.exe.
+
+### Flatpak distribution for Linux
+Now you can install [SlimeVR from Flathub](https://flathub.org/apps/details/dev.slimevr.SlimeVR) and update it through there. You can install it by running: `flatpak install flathub dev.slimevr.SlimeVR`
+
+## What's Changed
+* Add pausing to the serial console by @gorbit99 in https://github.com/SlimeVR/SlimeVR-Server/pull/1569
+* Don't allow the same value for port in and port out by @gorbit99 in https://github.com/SlimeVR/SlimeVR-Server/pull/1563
+* Remove the GET INFO button by @gorbit99 in https://github.com/SlimeVR/SlimeVR-Server/pull/1587
+* Fix network adapter status vars by @Erimelowo in https://github.com/SlimeVR/SlimeVR-Server/pull/1589
+* Bump gradle/actions from 4 to 5 by @dependabot[bot] in https://github.com/SlimeVR/SlimeVR-Server/pull/1582
+* Fix PFR extension being used for PFS file by @ButterscotchV in https://github.com/SlimeVR/SlimeVR-Server/pull/1593
+* Bump actions/upload-artifact from 4 to 5 by @dependabot[bot] in https://github.com/SlimeVR/SlimeVR-Server/pull/1598
+* Bump actions/download-artifact from 5 to 6 by @dependabot[bot] in https://github.com/SlimeVR/SlimeVR-Server/pull/1599
+* Bump awalsh128/cache-apt-pkgs-action from 1.5.3 to 1.6.0 by @dependabot[bot] in https://github.com/SlimeVR/SlimeVR-Server/pull/1592
+* Bump actions/setup-node from 5 to 6 by @dependabot[bot] in https://github.com/SlimeVR/SlimeVR-Server/pull/1591
+* add safe mode .desktop file by @kruemmelbande in https://github.com/SlimeVR/SlimeVR-Server/pull/1600
+* Delete target web-gui before copying by @ButterscotchV in https://github.com/SlimeVR/SlimeVR-Server/pull/1573
+* Add Positional UDP packet by @SummerSigh in https://github.com/SlimeVR/SlimeVR-Server/pull/1546
+* Show startup error when tracker server port is in use by @ImSapphire in https://github.com/SlimeVR/SlimeVR-Server/pull/1596
+* BVH rewrite by @ButterscotchV in https://github.com/SlimeVR/SlimeVR-Server/pull/1542
+* ManualProportions do not wrap height text by @sctanf in https://github.com/SlimeVR/SlimeVR-Server/pull/1529
+* Smaller paddings in alerts by @Polymoria in https://github.com/SlimeVR/SlimeVR-Server/pull/1450
+* Migrate to tauri logger by @ImUrX in https://github.com/SlimeVR/SlimeVR-Server/pull/1537
+* Fix tracker drift logging by @ButterscotchV in https://github.com/SlimeVR/SlimeVR-Server/pull/1588
+* Positional tracker support by @Stermere in https://github.com/SlimeVR/SlimeVR-Server/pull/920
+* Firmware tool V2 by @loucass003 in https://github.com/SlimeVR/SlimeVR-Server/pull/1585
+* Update eslint and add stylistic/jsx-self-closing-comp by @gorbit99 in https://github.com/SlimeVR/SlimeVR-Server/pull/1607
+* Calibration tutorial fix settling by @sctanf in https://github.com/SlimeVR/SlimeVR-Server/pull/1521
+* Update jSerialComm to 2.11.3 by @unlogisch04 in https://github.com/SlimeVR/SlimeVR-Server/pull/1608
+* Rework Dropdown component by @gorbit99 in https://github.com/SlimeVR/SlimeVR-Server/pull/1606
+* Enable text input on the serial console page by @gorbit99 in https://github.com/SlimeVR/SlimeVR-Server/pull/1562
+* Make socket recover if slimevr crashed by @loucass003 in https://github.com/SlimeVR/SlimeVR-Server/pull/1604
+* Update spotless and ktlint by @ImUrX in https://github.com/SlimeVR/SlimeVR-Server/pull/1528
+* Fix lint by @loucass003 in https://github.com/SlimeVR/SlimeVR-Server/pull/1610
+* Fix linux ci by @loucass003 in https://github.com/SlimeVR/SlimeVR-Server/pull/1611
+* fix linux safe mode icon by @kruemmelbande in https://github.com/SlimeVR/SlimeVR-Server/pull/1613
+* Various rc fixes by @gorbit99 in https://github.com/SlimeVR/SlimeVR-Server/pull/1615
+* Add digest to fw update files by @loucass003 in https://github.com/SlimeVR/SlimeVR-Server/pull/1616
+* Better fw update cache handling by @loucass003 in https://github.com/SlimeVR/SlimeVR-Server/pull/1617
+* Fix 'Filter Slimes and HMD' dev setting only showing OpenVR HMD by @ImSapphire in https://github.com/SlimeVR/SlimeVR-Server/pull/1614
+
+## New Contributors
+* @gorbit99 made their first contribution in https://github.com/SlimeVR/SlimeVR-Server/pull/1569
+* @kruemmelbande made their first contribution in https://github.com/SlimeVR/SlimeVR-Server/pull/1600
+* @SummerSigh made their first contribution in https://github.com/SlimeVR/SlimeVR-Server/pull/1546
+* @ImSapphire made their first contribution in https://github.com/SlimeVR/SlimeVR-Server/pull/1596
+
+**Full Changelog**: https://github.com/SlimeVR/SlimeVR-Server/compare/v0.16.3...v0.17.0-rc.2
+
+__________
+
+# v0.16.3
+
+Please report all bugs and technical issues in our [Discord server](https://slimevr.dev/discord) in the `#support-forum` or `#technical-support` channels. Bugs may also be reported in our [GitHub Issues](https://github.com/SlimeVR/SlimeVR-Server/issues).
+
+## Use the installer to install or update!
+Use the installer to install or update SlimeVR if you're on Windows. You can find it here:
+* Windows web installer: https://github.com/SlimeVR/SlimeVR-Installer/releases/latest/download/slimevr_web_installer.exe
+* To run SlimeVR, use the shortcut from the start menu or desktop, or open the installation folder and launch slimevr.exe.
+
+### Flatpak distribution for Linux
+Now you can install [SlimeVR from Flathub](https://flathub.org/apps/details/dev.slimevr.SlimeVR) and update it through there. You can install it by running: `flatpak install flathub dev.slimevr.SlimeVR`
+
+## What's Changed
+* Bump actions/checkout from 4 to 5 by @dependabot[bot] in https://github.com/SlimeVR/SlimeVR-Server/pull/1517
+* Bump actions/download-artifact from 4 to 5 by @dependabot[bot] in https://github.com/SlimeVR/SlimeVR-Server/pull/1516
+* Bump awalsh128/cache-apt-pkgs-action from 1.5.1 to 1.5.3 by @dependabot[bot] in https://github.com/SlimeVR/SlimeVR-Server/pull/1515
+* Fix endian docs for smol HID by @9il in https://github.com/SlimeVR/SlimeVR-Server/pull/1520
+* Foot snapping fix by @ButterscotchV in https://github.com/SlimeVR/SlimeVR-Server/pull/1519
+* update linux metadata by @ImUrX in https://github.com/SlimeVR/SlimeVR-Server/pull/1524
+* Race condition patch for constraints by @ButterscotchV in https://github.com/SlimeVR/SlimeVR-Server/pull/1535
+* Bump actions/labeler from 5 to 6 by @dependabot[bot] in https://github.com/SlimeVR/SlimeVR-Server/pull/1541
+* Bump actions/setup-node from 4 to 5 by @dependabot[bot] in https://github.com/SlimeVR/SlimeVR-Server/pull/1540
+* Add folder icon option for the file input by @ImUrX in https://github.com/SlimeVR/SlimeVR-Server/pull/1536
+* Fix Android serial support by @ButterscotchV in https://github.com/SlimeVR/SlimeVR-Server/pull/1533
+* Bump actions/setup-java from 4 to 5 by @dependabot[bot] in https://github.com/SlimeVR/SlimeVR-Server/pull/1522
+* HID support on Android by @ButterscotchV in https://github.com/SlimeVR/SlimeVR-Server/pull/1532
+* fix: use transaction id in RPC reponses by @notpeelz in https://github.com/SlimeVR/SlimeVR-Server/pull/1527
+* Fix Stagered fw update detection by @loucass003 in https://github.com/SlimeVR/SlimeVR-Server/pull/1544
+* Disable update prompt on Android by @ImUrX in https://github.com/SlimeVR/SlimeVR-Server/pull/1547
+* Remove secondary colors usage + improve spacing by @loucass003 in https://github.com/SlimeVR/SlimeVR-Server/pull/1554
+* Update CODEOWNERS by @loucass003 in https://github.com/SlimeVR/SlimeVR-Server/pull/1558
+* Added Done button to end of mounting calibration by @Aed-1 in https://github.com/SlimeVR/SlimeVR-Server/pull/1557
+* New Pontoon translations by @SlimeVR-bot in https://github.com/SlimeVR/SlimeVR-Server/pull/1512
+
+## New Contributors
+* @notpeelz made their first contribution in https://github.com/SlimeVR/SlimeVR-Server/pull/1527
+* @Aed-1 made their first contribution in https://github.com/SlimeVR/SlimeVR-Server/pull/1557
+
+**Full Changelog**: https://github.com/SlimeVR/SlimeVR-Server/compare/v0.16.2...v0.16.3
+
+__________
+
+# v0.16.3-rc.1
+
+## Installation Instructions (Windows):
+Download SlimeVR-win64.zip below, extract it, and replace  slimevr.jar, slimevr.exe in the install folder (C:\Program Files (x86)\SlimeVR Server).
+We also recommend to back up your vrconfig.yml at %AppData%\dev.slimevr.SlimeVR before running.
+## What's Changed
+* Bump actions/checkout from 4 to 5 by @dependabot[bot] in https://github.com/SlimeVR/SlimeVR-Server/pull/1517
+* Bump actions/download-artifact from 4 to 5 by @dependabot[bot] in https://github.com/SlimeVR/SlimeVR-Server/pull/1516
+* Bump awalsh128/cache-apt-pkgs-action from 1.5.1 to 1.5.3 by @dependabot[bot] in https://github.com/SlimeVR/SlimeVR-Server/pull/1515
+* Fix endian docs for smol HID by @9il in https://github.com/SlimeVR/SlimeVR-Server/pull/1520
+* Foot snapping fix by @ButterscotchV in https://github.com/SlimeVR/SlimeVR-Server/pull/1519
+* update linux metadata by @ImUrX in https://github.com/SlimeVR/SlimeVR-Server/pull/1524
+* Race condition patch for constraints by @ButterscotchV in https://github.com/SlimeVR/SlimeVR-Server/pull/1535
+* Bump actions/labeler from 5 to 6 by @dependabot[bot] in https://github.com/SlimeVR/SlimeVR-Server/pull/1541
+* Bump actions/setup-node from 4 to 5 by @dependabot[bot] in https://github.com/SlimeVR/SlimeVR-Server/pull/1540
+* Add folder icon option for the file input by @ImUrX in https://github.com/SlimeVR/SlimeVR-Server/pull/1536
+* Fix Android serial support by @ButterscotchV in https://github.com/SlimeVR/SlimeVR-Server/pull/1533
+* Bump actions/setup-java from 4 to 5 by @dependabot[bot] in https://github.com/SlimeVR/SlimeVR-Server/pull/1522
+* HID support on Android by @ButterscotchV in https://github.com/SlimeVR/SlimeVR-Server/pull/1532
+* fix: use transaction id in RPC reponses by @notpeelz in https://github.com/SlimeVR/SlimeVR-Server/pull/1527
+* Fix Stagered fw update detection by @loucass003 in https://github.com/SlimeVR/SlimeVR-Server/pull/1544
+* Disable update prompt on Android by @ImUrX in https://github.com/SlimeVR/SlimeVR-Server/pull/1547
+* Remove secondary colors usage + improve spacing by @loucass003 in https://github.com/SlimeVR/SlimeVR-Server/pull/1554
+
+## New Contributors
+* @notpeelz made their first contribution in https://github.com/SlimeVR/SlimeVR-Server/pull/1527
+
+**Full Changelog**: https://github.com/SlimeVR/SlimeVR-Server/compare/v0.16.2...v0.16.3-rc.1
+
+__________
+
+# v0.16.2
+
+Please report all bugs in our [Discord server](https://slimevr.dev/discord) for now in the appropriate development channels (`#server`, `#gui`, `#autobone`, etc.). If you need tech support or are not sure if you did find a bug, please use the `#support-forum`.
+
+## Use the installer to install or update!
+Use the installer to install or update SlimeVR if you're on Windows. You can find it here:
+* Windows web installer: https://github.com/SlimeVR/SlimeVR-Installer/releases/latest/download/slimevr_web_installer.exe
+* To run SlimeVR, use the shortcut from the start menu or desktop, or open the installation folder and launch slimevr.exe.
+
+### Flatpak distribution for Linux
+Now you can install [SlimeVR from Flathub](https://flathub.org/apps/details/dev.slimevr.SlimeVR) and update it through there. You can install it by running: ``flatpak install flathub dev.slimevr.SlimeVR``
+
+## What's Changed
+* Fix mounting reset not working for feet by @ButterscotchV in https://github.com/SlimeVR/SlimeVR-Server/pull/1508
+* Bring back resetMountingFeet toggle for mounting resets by @Erimelowo in https://github.com/SlimeVR/SlimeVR-Server/pull/1509
+* fix(gui): export proportions button doesn't work by @TheDevMinerTV in https://github.com/SlimeVR/SlimeVR-Server/pull/1513
+
+
+**Full Changelog**: https://github.com/SlimeVR/SlimeVR-Server/compare/v0.16.1...v0.16.2
+
+__________
+
+# v0.16.1
+
+Please report all bugs in our [Discord server](https://slimevr.dev/discord) for now in the appropriate development channels (`#server`, `#gui`, `#autobone`, etc.). If you need tech support or are not sure if you did find a bug, please use the `#support-forum`.
+
+## Use the installer to install or update!
+Use the installer to install or update SlimeVR if you're on Windows. You can find it here:
+* Windows web installer: https://github.com/SlimeVR/SlimeVR-Installer/releases/latest/download/slimevr_web_installer.exe
+* To run SlimeVR, use the shortcut from the start menu or desktop, or open the installation folder and launch slimevr.exe.
+
+### Flatpak distribution for Linux
+Now you can install [SlimeVR from Flathub](https://flathub.org/apps/details/dev.slimevr.SlimeVR) and update it through there. You can install it by running: ``flatpak install flathub dev.slimevr.SlimeVR``
+
+## Main Changes
+* Support for staggered firmware releases so new firmware gets send progressively to users
+* Lots of feature support and compatibility for Linux
+* Lots of Grammar and Spelling error fixes
+* Better files saving system for BVH files
+* Minor GUI changes for consistency
+* Separate Resets for feets and fingers tracking
+
+## What's Changed
+* Update to latest versions in metainfo by @ImUrX in https://github.com/SlimeVR/SlimeVR-Server/pull/1486
+* Add mounting reset protobuf binding by @ButterscotchV in https://github.com/SlimeVR/SlimeVR-Server/pull/1473
+* Fix concurrency issue with status interacting with multiple threads by @ImUrX in https://github.com/SlimeVR/SlimeVR-Server/pull/1484
+* Update jSerialComm to latest version by @ImUrX in https://github.com/SlimeVR/SlimeVR-Server/pull/1487
+* Fix GUI errors when in smaller sizes by @ImUrX in https://github.com/SlimeVR/SlimeVR-Server/pull/1472
+* Add support for Linux registry checking for VRChat by @ImUrX in https://github.com/SlimeVR/SlimeVR-Server/pull/1459
+* include udev rules in the linux installers by @ImUrX in https://github.com/SlimeVR/SlimeVR-Server/pull/1488
+* Add ARM builds in CI by @ImUrX in https://github.com/SlimeVR/SlimeVR-Server/pull/1482
+* Add save file prompt for BVH recordings by @ImUrX in https://github.com/SlimeVR/SlimeVR-Server/pull/1483
+* Check monitor size before recovering old window state by @ImUrX in https://github.com/SlimeVR/SlimeVR-Server/pull/1470
+* Use JNA for network profile detection by @0forks in https://github.com/SlimeVR/SlimeVR-Server/pull/1480
+* Grammer and speeling feex by @ButterscotchV in https://github.com/SlimeVR/SlimeVR-Server/pull/1474
+* Clean-up PoseStreamer and PoseRecorder by @ButterscotchV in https://github.com/SlimeVR/SlimeVR-Server/pull/1369
+* Yaw reset smoothing fix by @ButterscotchV in https://github.com/SlimeVR/SlimeVR-Server/pull/1490
+* Enable pnpm and npm in Nix flake by @ButterscotchV in https://github.com/SlimeVR/SlimeVR-Server/pull/1493
+* Simplify deltaTime for ticks in Tracker by @ButterscotchV in https://github.com/SlimeVR/SlimeVR-Server/pull/1492
+* Staggered fw upate system by @loucass003 in https://github.com/SlimeVR/SlimeVR-Server/pull/1491
+* New Pontoon translations by @SlimeVR-bot in https://github.com/SlimeVR/SlimeVR-Server/pull/1485
+* ci: add update manifest generation workflow by @loucass003 in https://github.com/SlimeVR/SlimeVR-Server/pull/1497
+* ci: guess no node cache? by @TheDevMinerTV in https://github.com/SlimeVR/SlimeVR-Server/pull/1498
+* Fix RPM packages not working in newer Fedora versions by @ImUrX in https://github.com/SlimeVR/SlimeVR-Server/pull/1496
+* Fix deploy data fetching by @loucass003 in https://github.com/SlimeVR/SlimeVR-Server/pull/1494
+* fix: Nix Rust toolchain hash by @TheDevMinerTV in https://github.com/SlimeVR/SlimeVR-Server/pull/1500
+* Bump awalsh128/cache-apt-pkgs-action from 1.5.0 to 1.5.1 by @dependabot[bot] in https://github.com/SlimeVR/SlimeVR-Server/pull/1495
+* New Pontoon translations by @SlimeVR-bot in https://github.com/SlimeVR/SlimeVR-Server/pull/1499
+* fix(gui/wizard): manual calibration reset body proportions's reset button isn't primary by @TheDevMinerTV in https://github.com/SlimeVR/SlimeVR-Server/pull/1503
+* Allow partial/separate resets for feet and fingers by @Erimelowo in https://github.com/SlimeVR/SlimeVR-Server/pull/1441
+
+
+**Full Changelog**: https://github.com/SlimeVR/SlimeVR-Server/compare/v0.16.0...v0.16.1
+
+__________
+
+# v0.16.1-rc.2
+
+## Installation Instructions (Windows):
+Download SlimeVR-win64.zip below, extract it, and replace  slimevr.jar, slimevr.exe in the install folder (C:\Program Files (x86)\SlimeVR Server).
+We also recommend to back up your vrconfig.yml at %AppData%\dev.slimevr.SlimeVR before running.
+
+## What's Changed
+* Fix RPM packages not working in newer Fedora versions by @ImUrX in https://github.com/SlimeVR/SlimeVR-Server/pull/1496
+* Fix deploy data fetching by @loucass003 in https://github.com/SlimeVR/SlimeVR-Server/pull/1494
+* fix: Nix Rust toolchain hash by @TheDevMinerTV in https://github.com/SlimeVR/SlimeVR-Server/pull/1500
+* Bump awalsh128/cache-apt-pkgs-action from 1.5.0 to 1.5.1 by @dependabot[bot] in https://github.com/SlimeVR/SlimeVR-Server/pull/1495
+* New Pontoon translations by @SlimeVR-bot in https://github.com/SlimeVR/SlimeVR-Server/pull/1499
+
+
+**Full Changelog**: https://github.com/SlimeVR/SlimeVR-Server/compare/v0.0.0-update-manifest...v0.16.1-rc.2
+
+__________
+
+# Update Manifest
+
+This release only contains the update manifest for the server updater, which gets updated by a [GitHub Action](https://github.com/SlimeVR/SlimeVR-Server/actions/workflows/generate-update-manifest.yml).
+
+__________
+
+# v0.16.1-rc.1
+
+## Installation Instructions (Windows):
+Download SlimeVR-win64.zip below, extract it, and replace  slimevr.jar, slimevr.exe in the install folder (C:\Program Files (x86)\SlimeVR Server).
+We also recommend to back up your vrconfig.yml at %AppData%\dev.slimevr.SlimeVR before running.
+
+## What's Changed
+* Update to latest versions in metainfo by @ImUrX in https://github.com/SlimeVR/SlimeVR-Server/pull/1486
+* Add mounting reset protobuf binding by @ButterscotchV in https://github.com/SlimeVR/SlimeVR-Server/pull/1473
+* Fix concurrency issue with status interacting with multiple threads by @ImUrX in https://github.com/SlimeVR/SlimeVR-Server/pull/1484
+* Update jSerialComm to latest version by @ImUrX in https://github.com/SlimeVR/SlimeVR-Server/pull/1487
+* Fix GUI errors when in smaller sizes by @ImUrX in https://github.com/SlimeVR/SlimeVR-Server/pull/1472
+* Add support for Linux registry checking for VRChat by @ImUrX in https://github.com/SlimeVR/SlimeVR-Server/pull/1459
+* include udev rules in the linux installers by @ImUrX in https://github.com/SlimeVR/SlimeVR-Server/pull/1488
+* Add ARM builds in CI by @ImUrX in https://github.com/SlimeVR/SlimeVR-Server/pull/1482
+* Add save file prompt for BVH recordings by @ImUrX in https://github.com/SlimeVR/SlimeVR-Server/pull/1483
+* Check monitor size before recovering old window state by @ImUrX in https://github.com/SlimeVR/SlimeVR-Server/pull/1470
+* Use JNA for network profile detection by @0forks in https://github.com/SlimeVR/SlimeVR-Server/pull/1480
+* Grammer and speeling feex by @ButterscotchV in https://github.com/SlimeVR/SlimeVR-Server/pull/1474
+* Clean-up PoseStreamer and PoseRecorder by @ButterscotchV in https://github.com/SlimeVR/SlimeVR-Server/pull/1369
+* Yaw reset smoothing fix by @ButterscotchV in https://github.com/SlimeVR/SlimeVR-Server/pull/1490
+
+**Full Changelog**: https://github.com/SlimeVR/SlimeVR-Server/compare/v0.16.0...v0.16.1-rc.1
+
+__________
+
+# v0.16.0
+
+Please report all bugs in our [Discord server](https://slimevr.dev/discord) for now in the appropriate development channels (`#server`, `#gui`, `#autobone`, etc.). If you need tech support or are not sure if you did find a bug, please use the `#support-forum`.
+
+## Use the installer to install or update!
+Use the installer to install or update SlimeVR if you're on Windows. You can find it here:
+* Windows web installer: https://github.com/SlimeVR/SlimeVR-Installer/releases/latest/download/slimevr_web_installer.exe
+* To run SlimeVR, use the shortcut from the start menu or desktop, or open the installation folder and launch slimevr.exe.
+
+### Flatpak distribution for Linux
+Now you can install [SlimeVR from Flathub](https://flathub.org/apps/details/dev.slimevr.SlimeVR) and update it through there. You can install it by running: ``flatpak install flathub dev.slimevr.SlimeVR``
+
+## What's Changed
+* Stay Aligned by @jabberrock in https://github.com/SlimeVR/SlimeVR-Server/pull/1418
+* [Stay Aligned] Simplify Stay Aligned settings by @jabberrock in https://github.com/SlimeVR/SlimeVR-Server/pull/1436
+* Add a proper tracker name for gestures trackers by @9il in https://github.com/SlimeVR/SlimeVR-Server/pull/1440
+* [Stay Aligned] Select yaw correction rate based on IMU type by @jabberrock in https://github.com/SlimeVR/SlimeVR-Server/pull/1438
+* [Stay Aligned] Move reset stay aligned after filtering by @jabberrock in https://github.com/SlimeVR/SlimeVR-Server/pull/1439
+* add server/*/bin to .gitignore by @sctanf in https://github.com/SlimeVR/SlimeVR-Server/pull/1443
+* [Stay Aligned] Increase yaw correction rate for good IMUs by @jabberrock in https://github.com/SlimeVR/SlimeVR-Server/pull/1445
+* bump flasher lib by @loucass003 in https://github.com/SlimeVR/SlimeVR-Server/pull/1446
+* stay aligned wizard by @loucass003 in https://github.com/SlimeVR/SlimeVR-Server/pull/1442
+* stay aligned fixes by @loucass003 in https://github.com/SlimeVR/SlimeVR-Server/pull/1447
+* Free the text coursour?  by @Polymoria in https://github.com/SlimeVR/SlimeVR-Server/pull/1448
+* Just aligned together some elements by @Polymoria in https://github.com/SlimeVR/SlimeVR-Server/pull/1451
+* Improve typing on xylophone by @ImUrX in https://github.com/SlimeVR/SlimeVR-Server/pull/1456
+* Update linux metadata releases by @ImUrX in https://github.com/SlimeVR/SlimeVR-Server/pull/1458
+* TrackersHID only reopen if no data received by @sctanf in https://github.com/SlimeVR/SlimeVR-Server/pull/1444
+* Use `fetchResourceUrl` for the setup wizard video by @ImUrX in https://github.com/SlimeVR/SlimeVR-Server/pull/1457
+* Optimise Tracker assignment re renders by @loucass003 in https://github.com/SlimeVR/SlimeVR-Server/pull/1454
+* Revert "Just aligned together some elements" by @loucass003 in https://github.com/SlimeVR/SlimeVR-Server/pull/1460
+* Remove Drift compensation by @loucass003 in https://github.com/SlimeVR/SlimeVR-Server/pull/1461
+* Fix neck length not being able to be used for VMC by @Erimelowo in https://github.com/SlimeVR/SlimeVR-Server/pull/1466
+* Fix vrc tracker model unknown text by @Erimelowo in https://github.com/SlimeVR/SlimeVR-Server/pull/1469
+* [Stay Aligned] Fix wild swings when yaw resetting by resetting Stay Aligned before filtering by @jabberrock in https://github.com/SlimeVR/SlimeVR-Server/pull/1468
+* Manual proportions visual fixes by @Polymoria in https://github.com/SlimeVR/SlimeVR-Server/pull/1449
+* Individual Pose calibration for stay aligned by @loucass003 in https://github.com/SlimeVR/SlimeVR-Server/pull/1452
+* Improve the maintenance of the Linux-side by @ImUrX in https://github.com/SlimeVR/SlimeVR-Server/pull/1463
+* Fix number / order of steps in stay aligned by @loucass003 in https://github.com/SlimeVR/SlimeVR-Server/pull/1475
+* Remove BVH button on android builds by @ImUrX in https://github.com/SlimeVR/SlimeVR-Server/pull/1478
+* Update VRM reader to the new VMC 1.0 spec by @ImUrX in https://github.com/SlimeVR/SlimeVR-Server/pull/1481
+* New Pontoon translations by @SlimeVR-bot in https://github.com/SlimeVR/SlimeVR-Server/pull/1437
+
+## Translation changes
+- :sweden: Added Swedish translation (@Cabbemannen @suediedev)
+- :thailand: Added Thai translation (@SparklingSakura @YUYAVT @TomoYume-nya-or-something @wuttawatt @Taharo1231)
+- :lithuania: Added Lithuanian translation (@abb128)
+- :ukraine: Updated Ukranian translation (@KaluhinShans) 
+- :es: Updated Spain Spanish translation (Baddie @Avenjya @ImUrX)
+- :brazil: Updated Brazilian translation (@miguelmnogueira)
+- :fr: Updated French translation (FR_KF_FR @elektricM @Erimelowo)
+- :poland: Updated Polish translation (@ReDoXpl @Yexoo)
+- :ru: Updated Russian translation (@Dragonflar @Lindetinn @SummerArtz @Arom-beep @serge55575 @VibeRBLX)
+- :norway: Updated Norwegian Bokmål translation (@toastloaf @MrFloax @Avenjya)
+- :earth_americas: Updated Latinamerican Spanish translation (@Andokai10 @ImUrX @MaxEvil47)
+- :czech_republic: Updated Czech translation (@Cheezik)
+- :cn: Updated Simplified Chinese translation (@nekomona)
+- :it: Updated Italian translation (@Etch9 @namakeingo)
+- :bubble_tea: Updated Traditional Chinese translation (@medicalwei)
+
+## New contributors
+- @Cabbemannen made their first contribution in #1437
+- @suediedev made their first contribution in #1437
+- @SparklingSakura made their first contribution in #1437
+- @YUYAVT made their first contribution in #1437
+- @TomoYume-nya-or-something made their first contribution in #1437
+- @wuttawatt made their first contribution in #1437
+- @Taharo1231 made their first contribution in #1437
+- @KaluhinShans made their first contribution in #1437
+- @Avenjya made their first contribution in #1437
+- @Yexoo made their first contribution in #1437
+- @Lindetinn made their first contribution in #1437
+- @Arom-beep made their first contribution in #1437
+- @toastloaf made their first contribution in #1437
+- @MrFloax made their first contribution in #1437
+- @Andokai10 made their first contribution in #1437
+
+**Full Changelog**: https://github.com/SlimeVR/SlimeVR-Server/compare/v0.15.0...v0.16.0
+
+Instead of taking payment for Stay Aligned, @jabberrock chose to support [Doctors Without Borders](https://steun.artsenzondergrenzen.nl/bedankt-doe-een-gift) ❤️
+
+__________
+
+# v0.16.0-rc.2
+
+## Installation Instructions (Windows):
+Download SlimeVR-win64.zip below, extract it, and replace  slimevr.jar, slimevr.exe in the install folder (C:\Program Files (x86)\SlimeVR Server).
+We also recommend to back up your vrconfig.yml at %AppData%\dev.slimevr.SlimeVR before running.
+
+## What's Changed
+* Free the text coursour?  by @Polymoria in https://github.com/SlimeVR/SlimeVR-Server/pull/1448
+* Just aligned together some elements by @Polymoria in https://github.com/SlimeVR/SlimeVR-Server/pull/1451
+* Improve typing on xylophone by @ImUrX in https://github.com/SlimeVR/SlimeVR-Server/pull/1456
+* Update linux metadata releases by @ImUrX in https://github.com/SlimeVR/SlimeVR-Server/pull/1458
+* TrackersHID only reopen if no data received by @sctanf in https://github.com/SlimeVR/SlimeVR-Server/pull/1444
+* Use `fetchResourceUrl` for the setup wizard video by @ImUrX in https://github.com/SlimeVR/SlimeVR-Server/pull/1457
+* Optimise Tracker assignment re renders by @loucass003 in https://github.com/SlimeVR/SlimeVR-Server/pull/1454
+* Revert "Just aligned together some elements" by @loucass003 in https://github.com/SlimeVR/SlimeVR-Server/pull/1460
+* Remove Drift compensation by @loucass003 in https://github.com/SlimeVR/SlimeVR-Server/pull/1461
+* Fix neck length not being able to be used for VMC by @Erimelowo in https://github.com/SlimeVR/SlimeVR-Server/pull/1466
+* Fix vrc tracker model unknown text by @Erimelowo in https://github.com/SlimeVR/SlimeVR-Server/pull/1469
+* [Stay Aligned] Fix wild swings when yaw resetting by resetting Stay Aligned before filtering by @jabberrock in https://github.com/SlimeVR/SlimeVR-Server/pull/1468
+* Manual proportions visual fixes by @Polymoria in https://github.com/SlimeVR/SlimeVR-Server/pull/1449
+* Individual Pose calibration for stay aligned by @loucass003 in https://github.com/SlimeVR/SlimeVR-Server/pull/1452
+
+
+**Full Changelog**: https://github.com/SlimeVR/SlimeVR-Server/compare/v0.16.0-rc.1...v0.16.0-rc.2
+
+__________
+
+# v0.16.0-rc.1
+
+## Installation Instructions (Windows):
+Download SlimeVR-win64.zip below, extract it, and replace  slimevr.jar, slimevr.exe in the install folder (C:\Program Files (x86)\SlimeVR Server).
+We also recommend to back up your vrconfig.yml at %AppData%\dev.slimevr.SlimeVR before running.
+
+## What's Changed
+* Stay Aligned by @jabberrock in https://github.com/SlimeVR/SlimeVR-Server/pull/1418, https://github.com/SlimeVR/SlimeVR-Server/pull/1436, https://github.com/SlimeVR/SlimeVR-Server/pull/1438, https://github.com/SlimeVR/SlimeVR-Server/pull/1439, https://github.com/SlimeVR/SlimeVR-Server/pull/1445
+* Add a proper tracker name for gestures trackers by @9il in https://github.com/SlimeVR/SlimeVR-Server/pull/1440
+* add server/*/bin to .gitignore by @sctanf in https://github.com/SlimeVR/SlimeVR-Server/pull/1443
+* bump flasher lib by @loucass003 in https://github.com/SlimeVR/SlimeVR-Server/pull/1446
+* stay aligned wizard by @loucass003 in https://github.com/SlimeVR/SlimeVR-Server/pull/1442, https://github.com/SlimeVR/SlimeVR-Server/pull/1447
+ 
+
+
+**Full Changelog**: https://github.com/SlimeVR/SlimeVR-Server/compare/v0.15.0...v0.16.0-rc.1
+
+__________
+
+# v0.15.0
+
+Please report all bugs in our [Discord server](https://slimevr.dev/discord) for now in the appropriate development channels (`#server`, `#gui`, `#autobone`, etc.). If you need tech support or are not sure if you did find a bug, please use the `#support-forum`.
+
+## Use the installer to install or update!
+Use the installer to install or update SlimeVR if you're on Windows. You can find it here:
+* Windows web installer: https://github.com/SlimeVR/SlimeVR-Installer/releases/latest/download/slimevr_web_installer.exe
+* To run SlimeVR, use the shortcut from the start menu or desktop, or open the installation folder and launch slimevr.exe.
+
+### Flatpak distribution for Linux
+Now you can install [SlimeVR from Flathub](https://flathub.org/apps/details/dev.slimevr.SlimeVR) and update it through there. You can install it by running: ``flatpak install flathub dev.slimevr.SlimeVR``
+
+
+## What's Changed
+
+![Screenshot 2025-05-19 174009](https://github.com/user-attachments/assets/054e3fbe-6ea6-4891-8487-b34d3a9f4f7d)
+![Screenshot 2025-05-19 174018](https://github.com/user-attachments/assets/f1437056-59f1-492e-9684-57e49b241f3d)
+![Screenshot 2025-05-19 174042](https://github.com/user-attachments/assets/36b2e106-4e35-4213-b804-67265c3f8ce2)
+![Screenshot 2025-05-19 174530](https://github.com/user-attachments/assets/524498da-9adf-4c4f-8572-1bdf7b4944c5)
+![image](https://github.com/user-attachments/assets/c0af10d3-0ff7-4ac8-8985-16b0f47b5cfc)
+
+## First contributions! 
+
+* Add magnetic field vector by @tort32 in https://github.com/SlimeVR/SlimeVR-Server/pull/1416
+* Add note to update gui dependencies when change SolarXR protocol by @tort32 in https://github.com/SlimeVR/SlimeVR-Server/pull/1432
+
+
+## Important Fixes
+* Add OTA port to firewall script by @ButterscotchV in https://github.com/SlimeVR/SlimeVR-Server/pull/1397
+* Add OTA port to firewall uninstall script by @ButterscotchV in https://github.com/SlimeVR/SlimeVR-Server/pull/1409
+* Interpolation tests & better skeleton test class by @ButterscotchV in https://github.com/SlimeVR/SlimeVR-Server/pull/1359
+* Load configured height for manual height config by @ButterscotchV in https://github.com/SlimeVR/SlimeVR-Server/pull/1395
+* Filtering fixes by @ButterscotchV in https://github.com/SlimeVR/SlimeVR-Server/pull/1405
+* Tracking pause unit test by @ButterscotchV in https://github.com/SlimeVR/SlimeVR-Server/pull/1360
+
+* Apply filtering post-reset, reapply 180° fix removal & fix getYawQuaternion polarity by @Erimelowo in https://github.com/SlimeVR/SlimeVR-Server/pull/1352
+
+* fw update server deadlock fix by @loucass003 in https://github.com/SlimeVR/SlimeVR-Server/pull/1393
+* VRChat Config Warnings by @loucass003 in https://github.com/SlimeVR/SlimeVR-Server/pull/1358
+* manual proportions rework by @loucass003 in https://github.com/SlimeVR/SlimeVR-Server/pull/1346
+* Optimise re-renders by @loucass003 in https://github.com/SlimeVR/SlimeVR-Server/pull/1355
+* More provisioning errors by @loucass003 in https://github.com/SlimeVR/SlimeVR-Server/pull/1404
+* Fix fw tool crash by @loucass003 in https://github.com/SlimeVR/SlimeVR-Server/pull/1408
+* Bring back onboarding by @loucass003 in https://github.com/SlimeVR/SlimeVR-Server/pull/1414
+* Show warnings when network is set to public on windows by @loucass003 in https://github.com/SlimeVR/SlimeVR-Server/pull/1425
+* Make sure Global mag setting is saved by @loucass003 in https://github.com/SlimeVR/SlimeVR-Server/pull/1421
+* Fix battery resistances being sent as string instead of numbers by @loucass003 in https://github.com/SlimeVR/SlimeVR-Server/pull/1413
+
+* add transition to tracker shadows by @sctanf in https://github.com/SlimeVR/SlimeVR-Server/pull/1402
+* add fade out to reset button borders by @sctanf in https://github.com/SlimeVR/SlimeVR-Server/pull/1400
+* Better battery and wifi statuses behavior by @sctanf in https://github.com/SlimeVR/SlimeVR-Server/pull/1410
+* softer reset sounds by @sctanf in https://github.com/SlimeVR/SlimeVR-Server/pull/1394
+* Use HID tracker magnetometer status from mag_id by @sctanf in https://github.com/SlimeVR/SlimeVR-Server/pull/1366
+* TrackersHID fix exception from null magStatus by @sctanf in https://github.com/SlimeVR/SlimeVR-Server/pull/1419
+* Tracker display names by @sctanf in https://github.com/SlimeVR/SlimeVR-Server/pull/1417
+* TrackersHID keep opening existing devices by @sctanf in https://github.com/SlimeVR/SlimeVR-Server/pull/1429
+* TrackersHID report magnetometer packet by @sctanf in https://github.com/SlimeVR/SlimeVR-Server/pull/1428
+* TrackersHID clearly define acceleration axes by @sctanf in https://github.com/SlimeVR/SlimeVR-Server/pull/1431
+* make tracker entry borders consistent with no border by @sctanf in https://github.com/SlimeVR/SlimeVR-Server/pull/1411
+
+* fix Firewall Rules for java.exe by @unlogisch04 in https://github.com/SlimeVR/SlimeVR-Server/pull/1415
+* Fix for override.ftl not working by @unlogisch04 in https://github.com/SlimeVR/SlimeVR-Server/pull/1398
+
+* Reduce log entry size when logging invalid UDP packets by @jabberrock in https://github.com/SlimeVR/SlimeVR-Server/pull/1424
+
+* Fix macOS heap error in CI by @ImUrX in https://github.com/SlimeVR/SlimeVR-Server/pull/1426
+* Use automatic hyphenation when possible by @ImUrX in https://github.com/SlimeVR/SlimeVR-Server/pull/1362
+* Stop using Twemoji and just use SVGs for it by @ImUrX in https://github.com/SlimeVR/SlimeVR-Server/pull/1364
+
+## Other Changes
+* Bump awalsh128/cache-apt-pkgs-action from 1.4.3 to 1.5.0 by @dependabot in https://github.com/SlimeVR/SlimeVR-Server/pull/1361
+* vrconfig linux fix by @loucass003 in https://github.com/SlimeVR/SlimeVR-Server/pull/1403
+* Fix lower_leg-desc and elbow_offset-desc typos by @Erimelowo in https://github.com/SlimeVR/SlimeVR-Server/pull/1412
+* Allow to mute vrc warnings by @loucass003 in https://github.com/SlimeVR/SlimeVR-Server/pull/1420
+* IMUVisualizerWidget accel replace three arrows with one vector by @sctanf in https://github.com/SlimeVR/SlimeVR-Server/pull/1430
+* Fix manual proportions not running in old browser versions by @ImUrX in https://github.com/SlimeVR/SlimeVR-Server/pull/1435
+
+
+## Translation Changes
+* New Pontoon translations by @SlimeVR-bot in https://github.com/SlimeVR/SlimeVR-Server/pull/1391
+
+
+**Full Changelog**: https://github.com/SlimeVR/SlimeVR-Server/compare/v0.14.1...v0.15.0
+
+__________
+
+# v0.15.0-rc.4
+
+This is a release candidate. Back up your vrconfig.yml at %AppData%\dev.slimevr.SlimeVR before running.
+Please report all bugs in our [Discord server](https://slimevr.dev/discord), in the appropriate forum post in #beta-testing-forum!
+
+## Installation Instructions (Windows):
+Download SlimeVR-win64.zip below, extract it, and replace  slimevr.jar, slimevr.exe and firewall.bat in the install folder (C:\Program Files (x86)\SlimeVR Server).
+Run firewall.bat as administrator
+We also recommend to back up your vrconfig.yml at %AppData%\dev.slimevr.SlimeVR before running.
+
+## What's Changed
+* Make sure Global mag setting is saved by @loucass003 in https://github.com/SlimeVR/SlimeVR-Server/pull/1421
+* TrackersHID fix exception from null magStatus by @sctanf in https://github.com/SlimeVR/SlimeVR-Server/pull/1419
+* Reduce log entry size when logging invalid UDP packets by @jabberrock in https://github.com/SlimeVR/SlimeVR-Server/pull/1424
+* Stop using Twemoji and just use SVGs for it by @ImUrX in https://github.com/SlimeVR/SlimeVR-Server/pull/1364
+* Tracker display names by @sctanf in https://github.com/SlimeVR/SlimeVR-Server/pull/1417
+* Allow to mute vrc warnings by @loucass003 in https://github.com/SlimeVR/SlimeVR-Server/pull/1420
+* Fix macOS heap error in CI by @ImUrX in https://github.com/SlimeVR/SlimeVR-Server/pull/1426
+* TrackersHID keep opening existing devices by @sctanf in https://github.com/SlimeVR/SlimeVR-Server/pull/1429
+* TrackersHID report magnetometer packet by @sctanf in https://github.com/SlimeVR/SlimeVR-Server/pull/1428
+* IMUVisualizerWidget accel replace three arrows with one vector by @sctanf in https://github.com/SlimeVR/SlimeVR-Server/pull/1430
+* TrackersHID clearly define acceleration axes by @sctanf in https://github.com/SlimeVR/SlimeVR-Server/pull/1431
+* Add magnetic field vector by @tort32 in https://github.com/SlimeVR/SlimeVR-Server/pull/1416
+* Tracking pause unit test by @ButterscotchV in https://github.com/SlimeVR/SlimeVR-Server/pull/1360
+* Show warnings when network is set to public on windows by @loucass003 in https://github.com/SlimeVR/SlimeVR-Server/pull/1425
+* Add note to update gui dependencies when change SolarXR protocol by @tort32 in https://github.com/SlimeVR/SlimeVR-Server/pull/1432
+
+## New Contributors
+* @tort32 made their first contribution in https://github.com/SlimeVR/SlimeVR-Server/pull/1416
+
+**Full Changelog**: https://github.com/SlimeVR/SlimeVR-Server/compare/v0.15.0-rc.3...v0.15.0-rc.4
+
+__________
+
+# v0.15.0-rc.3
+
+This is a release candidate. Back up your vrconfig.yml at %AppData%\dev.slimevr.SlimeVR before running.
+Please report all bugs in our [Discord server](https://slimevr.dev/discord), in the appropriate forum post in #beta-testing-forum!
+
+## Installation Instructions (Windows):
+Download SlimeVR-win64.zip below, extract it, and replace  slimevr.jar, slimevr.exe and firewall.bat in the install folder (C:\Program Files (x86)\SlimeVR Server).
+Run firewall.bat as administrator
+We also recommend to back up your vrconfig.yml at %AppData%\dev.slimevr.SlimeVR before running.
+
+## What's Changed
+* Add OTA port to firewall uninstall script by @ButterscotchV in https://github.com/SlimeVR/SlimeVR-Server/pull/1409
+* Fix lower_leg-desc and elbow_offset-desc typos by @Erimelowo in https://github.com/SlimeVR/SlimeVR-Server/pull/1412
+* Bring back onboarding by @loucass003 in https://github.com/SlimeVR/SlimeVR-Server/pull/1414
+* fix Firewall Rules for java.exe by @unlogisch04 in https://github.com/SlimeVR/SlimeVR-Server/pull/1415
+* Better battery and wifi statuses behavior by @sctanf in https://github.com/SlimeVR/SlimeVR-Server/pull/1410
+* make tracker entry borders consistent with no border by @sctanf in https://github.com/SlimeVR/SlimeVR-Server/pull/1411
+* Fix battery resistances being sent as string instead of numbers by @loucass003 in https://github.com/SlimeVR/SlimeVR-Server/pull/1413
+
+
+**Full Changelog**: https://github.com/SlimeVR/SlimeVR-Server/compare/v0.15.0-rc.2...v0.15.0-rc.3
+
+__________

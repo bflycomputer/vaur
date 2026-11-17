@@ -1,0 +1,23 @@
+pkgbase = waveflow-bin
+	pkgdesc = Local-first music player with Hi-Res audio, AutoMix, word-synced lyrics, smart playlists, themes and plugins. No account or subscription
+	pkgver = 2.1.0
+	pkgrel = 1
+	url = https://github.com/InstaZDLL/WaveFlow
+	arch = x86_64
+	license = GPL-3.0-only
+	depends = webkit2gtk-4.1
+	depends = gtk3
+	depends = cairo
+	depends = glib2
+	depends = libsoup3
+	depends = libayatana-appindicator
+	depends = librsvg
+	depends = alsa-lib
+	provides = waveflow
+	conflicts = waveflow
+	options = !strip
+	options = !debug
+	source = waveflow-bin-2.1.0.deb::https://github.com/InstaZDLL/WaveFlow/releases/download/v2.1.0/WaveFlow_2.1.0_linux-x86_64.deb
+	sha256sums = ecf7bb6a9fb3b1ffebcd31a17ff08822920a89c7a5520cffcfe0775f48eeffd7
+
+pkgname = waveflow-bin

@@ -1,0 +1,21 @@
+pkgbase = carl-calendar
+	pkgdesc = A colorful commandline calendar with ical support. Similar to cal, but with more features.
+	pkgver = 0.6.0
+	pkgrel = 2
+	url = https://codeberg.org/birger/carl
+	install = carl.install
+	arch = i686
+	arch = x86_64
+	arch = armv7h
+	license = MIT
+	license = CC0-1.0
+	makedepends = rust
+	makedepends = cargo
+	makedepends = git
+	depends = glibc
+	depends = gcc-libs
+	options = !debug
+	source = carl-0.6.0::git+https://codeberg.org/birger/carl.git
+	sha256sums = SKIP
+
+pkgname = carl-calendar

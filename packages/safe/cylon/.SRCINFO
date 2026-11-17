@@ -1,0 +1,23 @@
+pkgbase = cylon
+	pkgdesc = Updates, Maintenance, backup and system checks in a menu driven TUI written in Bash
+	pkgver = 6.5.1
+	pkgrel = 1
+	url = https://github.com/gavinlyonsrepo/cylon
+	arch = any
+	license = GPL-3.0-or-later
+	depends = dialog
+	depends = expac
+	depends = pacman-contrib
+	optdepends = auracle-git: AUR helper
+	optdepends = trizen: AUR helper
+	optdepends = lostfiles: For finding lost files
+	optdepends = arch-audit: collect CVE data
+	optdepends = rmlint: Finds lint and other unwanted
+	optdepends = bleachbit: used for system clean
+	optdepends = gnu-netcat: used for checking network
+	optdepends = openbsd-netcat: used for checking network
+	optdepends = libnotify: desktop notifications
+	source = https://github.com/gavinlyonsrepo/cylon/archive/6.5.1.tar.gz
+	sha256sums = 3f7a1e72ef283e8ef2d61b5eebb0c4ce7aa340ed7e5452753b149c1dd6ef4095
+
+pkgname = cylon

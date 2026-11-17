@@ -1,0 +1,19 @@
+pkgbase = mudita-center-appimage
+	pkgdesc = Mudita Center Electron App. Expand and update the features of Mudita Pure, while using your computer.
+	pkgver = 4.0.0
+	pkgrel = 3
+	url = https://mudita.com/products/software-apps/mudita-center/
+	arch = x86_64
+	license = GPL-3.0-or-later
+	depends = zlib
+	depends = hicolor-icon-theme
+	conflicts = mudita-center
+	conflicts = mudita-center-bin
+	conflicts = mudita-center-git
+	noextract = mudita-center-appimage-4.0.0.AppImage
+	options = !strip
+	source = mudita-center-appimage-4.0.0.AppImage::https://github.com/mudita/mudita-center/releases/download/4.0.0/Mudita-Center.AppImage
+	sha256sums = ecf0c1f4dba0ac470e8330407eb30bfb4bb897bf3fa3a7e6098214fd0be3d3cf
+	sha512sums = 959c40026cce17168ef4091353ea632940c78d28a9feebbd0338e5ea705648d5b957cebe84fb3a95b34b8eea9a5d3eb73c20cf77d1d5062da28ec98be7401505
+
+pkgname = mudita-center-appimage

@@ -1,0 +1,119 @@
+pkgbase = jdk-lts
+	pkgdesc = Oracle Java
+	pkgver = 25.0.4.1
+	pkgrel = 2
+	url = https://www.oracle.com/java/
+	arch = x86_64
+	license = LicenseRef-Custom
+	makedepends = python-html2text
+	makedepends = alsa-lib
+	noextract = jdk-25.0.4_doc-all.zip
+	source = https://download.oracle.com/java/25/archive/jdk-25.0.4.1_linux-x64_bin.tar.gz
+	source = https://download.oracle.com/otn_software/java/jdk/25.0.4+7/eda28b422d69454c901d71e19e354064/jdk-25.0.4_doc-all.zip
+	source = jdk-25_doc-license.html::https://download.oracle.com/otndocs/jcp/java_se-25-final-spec/license.html
+	source = java.desktop
+	source = jconsole.desktop
+	source = jshell.desktop
+	source = java_16.png
+	source = java_48.png
+	source = LICENSE
+	sha256sums = dd7e7f51d23bcffe85f1a439577ce1c0190a33417b34afdb338f9b3897bdeaec
+	sha256sums = 74673f5f6116845322fe3f3d0929ce6f047a7d992b652da1af5492cb929e9b81
+	sha256sums = 238ad31acf952842a3161837b70ddc1debb4a9d52f8248bcd7732bed5685976a
+	sha256sums = fcfed2eb57f8c7948a84905827c2ec0b6ff0ff70b47a338b6329be2bf4905589
+	sha256sums = 9e3a89d09f130fbbb92e1e997045ce0c268aee749ab415fa780cb3c156d22246
+	sha256sums = bd2aa445563299478cefe7e9a318165e4be550ac87739aa881d039fdea8084d6
+	sha256sums = d27fec1d74f7a3081c3d175ed184d15383666dc7f02cc0f7126f11549879c6ed
+	sha256sums = 7cf8ca096e6d6e425b3434446b0835537d0fc7fe64b3ccba7a55f7bd86c7e176
+	sha256sums = 20becfcac0bdeaa29a76e6966d727f8cc79381354cbd5d530cdec823954df19f
+
+pkgname = jre-lts
+	pkgdesc = Oracle Java Runtime Environment (LTS release)
+	install = jre.install
+	depends = ca-certificates-utils
+	depends = freetype2
+	depends = glibc
+	depends = java-runtime-common
+	depends = libx11
+	depends = libxext
+	depends = libxi
+	depends = libxtst
+	depends = libxrender
+	depends = zlib
+	optdepends = alsa-lib: for basic sound support
+	optdepends = gtk3: for the Gtk+ 3 look and feel - desktop usage
+	provides = jre=25
+	provides = java-runtime=25
+	provides = java-runtime-jdk25
+	provides = jre25-jdk=25.0.4.1-2
+	provides = java-runtime-headless=25
+	provides = java-runtime-headless-jdk=25
+	provides = jre25-jdk-headless=25.0.4.1-2
+	conflicts = jdk-lts
+	backup = etc/java-jdk-lts/jaxp.properties
+	backup = etc/java-jdk-lts/jaxp-strict.properties.template
+	backup = etc/java-jdk-lts/logging.properties
+	backup = etc/java-jdk-lts/management/jmxremote.access
+	backup = etc/java-jdk-lts/management/jmxremote.password.template
+	backup = etc/java-jdk-lts/management/management.properties
+	backup = etc/java-jdk-lts/net.properties
+	backup = etc/java-jdk-lts/sdp/sdp.conf.template
+	backup = etc/java-jdk-lts/security/java.security
+	backup = etc/java-jdk-lts/security/policy/README.txt
+	backup = etc/java-jdk-lts/security/policy/limited/default_US_export.policy
+	backup = etc/java-jdk-lts/security/policy/limited/default_local.policy
+	backup = etc/java-jdk-lts/security/policy/limited/exempt_local.policy
+	backup = etc/java-jdk-lts/security/policy/unlimited/default_US_export.policy
+	backup = etc/java-jdk-lts/security/policy/unlimited/default_local.policy
+	backup = etc/java-jdk-lts/sound.properties
+
+pkgname = jdk-lts
+	pkgdesc = Oracle Java Development Kit (LTS release)
+	install = jdk.install
+	depends = java-environment-common
+	depends = ca-certificates-utils
+	depends = freetype2
+	depends = glibc
+	depends = java-runtime-common
+	depends = libx11
+	depends = libxext
+	depends = libxi
+	depends = libxtst
+	depends = libxrender
+	depends = zlib
+	depends = zlib
+	depends = hicolor-icon-theme
+	optdepends = alsa-lib: for basic sound support
+	optdepends = gtk3: for the Gtk+ 3 look and feel - desktop usage
+	provides = java-environment=25
+	provides = java-environment-jdk=25
+	provides = jdk25-jdk=25.0.4.1-2
+	provides = jre=25
+	provides = jre-lts
+	provides = java-runtime=25
+	provides = java-runtime-jdk25
+	provides = jre25-jdk=25.0.4.1-2
+	provides = java-runtime-headless=25
+	provides = java-runtime-headless-jdk=25
+	provides = jre25-jdk-headless=25.0.4.1-2
+	conflicts = jre-lts
+	backup = etc/java-jdk-lts/jaxp.properties
+	backup = etc/java-jdk-lts/jaxp-strict.properties.template
+	backup = etc/java-jdk-lts/logging.properties
+	backup = etc/java-jdk-lts/management/jmxremote.access
+	backup = etc/java-jdk-lts/management/jmxremote.password.template
+	backup = etc/java-jdk-lts/management/management.properties
+	backup = etc/java-jdk-lts/net.properties
+	backup = etc/java-jdk-lts/sdp/sdp.conf.template
+	backup = etc/java-jdk-lts/security/java.security
+	backup = etc/java-jdk-lts/security/policy/README.txt
+	backup = etc/java-jdk-lts/security/policy/limited/default_US_export.policy
+	backup = etc/java-jdk-lts/security/policy/limited/default_local.policy
+	backup = etc/java-jdk-lts/security/policy/limited/exempt_local.policy
+	backup = etc/java-jdk-lts/security/policy/unlimited/default_US_export.policy
+	backup = etc/java-jdk-lts/security/policy/unlimited/default_local.policy
+	backup = etc/java-jdk-lts/sound.properties
+
+pkgname = jdk-lts-doc
+	pkgdesc = Oracle Java documentation (LTS release)
+	arch = any

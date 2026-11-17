@@ -1,0 +1,20 @@
+pkgbase = xca-rs-bin
+	pkgdesc = XCA rewritten in Rust with GTK4 and GOST support — prebuilt binary
+	pkgver = 0.6.1
+	pkgrel = 1
+	url = https://github.com/RinWate/xca-rs
+	arch = x86_64
+	license = GPL-2.0-or-later
+	depends = gtk4
+	depends = libadwaita
+	depends = openssl
+	depends = openssl-gost-engine
+	depends = glib2
+	depends = glibc
+	depends = poppler
+	provides = xca-rs=0.6.1
+	conflicts = xca-rs
+	source = https://github.com/RinWate/xca-rs/releases/download/v0.6.1/xca-rs-0.6.1-1-x86_64.pkg.tar.zst
+	sha256sums = 25425abb2d5d3342106bb861165b3513e74c69d374423272d1b8e5143358f481
+
+pkgname = xca-rs-bin

@@ -1,0 +1,22 @@
+pkgbase = aim-bin
+	pkgdesc = A command line download/upload tool with resume
+	pkgver = 1.9.0
+	pkgrel = 1
+	url = https://github.com/mihaigalos/aim
+	arch = x86_64
+	arch = i686
+	arch = aarch64
+	license = MIT
+	depends = gcc-libs
+	depends = glibc
+	depends = zlib
+	provides = aim
+	conflicts = aim
+	source_x86_64 = aim-x86_64-1.9.0.tgz::https://github.com/mihaigalos/aim/releases/download/1.9.0/aim-1.9.0-x86_64-unknown-linux-gnu.tar.gz
+	sha256sums_x86_64 = 0d88f817c3708e1b6a9aef132539c43b5f56be700bf796d37f7af4340e1fc801
+	source_i686 = aim-i686-1.9.0.tgz::https://github.com/mihaigalos/aim/releases/download/1.9.0/aim-1.9.0-i686-unknown-linux-gnu.tar.gz
+	sha256sums_i686 = 24ef88ca65cf04452550d383441ac477864cd0e684c057f1b660f1783e1b6736
+	source_aarch64 = aim-aarch64-1.9.0.tgz::https://github.com/mihaigalos/aim/releases/download/1.9.0/aim-1.9.0-aarch64-unknown-linux-gnu.tar.gz
+	sha256sums_aarch64 = 2a3cd7e7a5c4f2d8f6eff3780cd472f6e32ac1f21673bfcf04b84bef9af65adb
+
+pkgname = aim-bin

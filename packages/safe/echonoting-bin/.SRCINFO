@@ -1,0 +1,20 @@
+pkgbase = echonoting-bin
+	pkgdesc = AI meeting notes with live transcription
+	pkgver = 0.4.0
+	pkgrel = 1
+	url = https://github.com/AimeurAmin/echonoting-releases
+	arch = x86_64
+	license = MIT
+	depends = webkit2gtk-4.1
+	depends = libpulse
+	depends = alsa-lib
+	depends = fuse2
+	provides = echonoting
+	conflicts = echonoting
+	noextract = EchoNoting_0.4.0_amd64.AppImage
+	options = !strip
+	options = !debug
+	source = EchoNoting_0.4.0_amd64.AppImage::https://github.com/AimeurAmin/echonoting-releases/releases/download/desktop-v0.4.0/EchoNoting_0.4.0_amd64.AppImage
+	sha256sums = d0ce423f6851dfd42e0925e1e9febe2e5d0aa7581bf96aa81e38c67de0255d37
+
+pkgname = echonoting-bin

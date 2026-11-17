@@ -1,0 +1,18 @@
+pkgbase = r-rcppparallel
+	pkgdesc = Parallel Programming Tools for Rcpp
+	pkgver = 6.2.1
+	pkgrel = 1
+	url = https://cran.r-project.org/package=RcppParallel
+	arch = i686
+	arch = x86_64
+	license = GPL3
+	depends = r>=3.0.2
+	depends = tbb
+	optdepends = r-knitr
+	optdepends = r-markdown
+	optdepends = r-rcpp
+	optdepends = r-runit
+	source = https://cran.r-project.org/src/contrib/RcppParallel_6.2.1.tar.gz
+	sha256sums = 6d076439020f64f502552ae924e93f62b6fefd2bb5c193987751dc7a48826ebc
+
+pkgname = r-rcppparallel

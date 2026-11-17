@@ -1,0 +1,23 @@
+pkgbase = plasma-dialer
+	pkgdesc = Dialer for Plasma Mobile
+	pkgver = 6.8.0
+	pkgrel = 1
+	url = https://invent.kde.org/plasma-mobile/plasma-dialer
+	arch = any
+	license = GPL3
+	makedepends = cmake
+	makedepends = extra-cmake-modules
+	depends = ki18n
+	depends = kcontacts
+	depends = kpeople
+	depends = knotifications
+	depends = kio
+	depends = kirigami-addons
+	depends = plasma-wayland-protocols
+	depends = modemmanager-qt
+	depends = libphonenumber
+	depends = callaudiod
+	source = https://download.kde.org/stable/plasma/6.8.0/plasma-dialer-6.8.0.tar.xz
+	sha256sums = cde391e2697a1d81acc3389dca1e0937319476bc59e0c7b6e179e40bd4ba6e2e
+
+pkgname = plasma-dialer

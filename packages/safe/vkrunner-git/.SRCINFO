@@ -1,0 +1,18 @@
+pkgbase = vkrunner-git
+	pkgdesc = Shader script tester for Vulkan
+	pkgver = r649.b327697
+	pkgrel = 1
+	url = https://gitlab.freedesktop.org/mesa/vkrunner
+	arch = x86_64
+	license = Apache-2.0
+	license = MIT
+	makedepends = cargo
+	makedepends = git
+	makedepends = vulkan-headers
+	depends = glslang
+	provides = vkrunner
+	conflicts = vkrunner
+	source = vkrunner-git::git+https://gitlab.freedesktop.org/mesa/vkrunner.git
+	sha512sums = SKIP
+
+pkgname = vkrunner-git

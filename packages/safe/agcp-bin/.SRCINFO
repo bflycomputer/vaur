@@ -1,0 +1,18 @@
+pkgbase = agcp-bin
+	pkgdesc = Lightweight Rust proxy translating Anthropic Claude API to Google Cloud Code API
+	pkgver = 1.3.1
+	pkgrel = 1
+	url = https://github.com/skyline69/agcp
+	arch = x86_64
+	arch = aarch64
+	license = MIT
+	provides = agcp
+	conflicts = agcp
+	source = LICENSE-1.3.1::https://github.com/skyline69/agcp/raw/v1.3.1/LICENSE
+	sha256sums = 6eaffa349d21c1c802daacce02659de6810f4cd06ab3af840815719112eba49e
+	source_x86_64 = https://github.com/skyline69/agcp/releases/download/v1.3.1/agcp-v1.3.1-x86_64-unknown-linux-gnu.tar.gz
+	sha256sums_x86_64 = 1668007ba3b822f6c808e10e90aada475bfbcb7161ac2611e41a718c15b6c574
+	source_aarch64 = https://github.com/skyline69/agcp/releases/download/v1.3.1/agcp-v1.3.1-aarch64-unknown-linux-gnu.tar.gz
+	sha256sums_aarch64 = aa16696908d66f357559e30ac2efc981a2210720988c58b7567e64db9a31d06b
+
+pkgname = agcp-bin

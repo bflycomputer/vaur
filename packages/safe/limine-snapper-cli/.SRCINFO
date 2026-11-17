@@ -1,0 +1,34 @@
+pkgbase = limine-snapper-cli
+	pkgdesc = Integrates Limine boot entries with Snapper snapshots without desktop dependencies.
+	pkgver = 1.33.0
+	pkgrel = 1
+	url = https://gitlab.com/Zesko/limine-snapper-sync
+	arch = x86_64
+	arch = aarch64
+	license = GPL3
+	makedepends = git
+	makedepends = gradle
+	makedepends = gettext
+	depends = bash
+	depends = limine
+	depends = snapper
+	depends = btrfs-progs
+	optdepends = limine-dracut-support: Automates kernel installation/removal and Limine boot entry management.
+	optdepends = limine-mkinitcpio-hook: Automates kernel installation/removal and Limine boot entry management.
+	optdepends = inotify-tools: Monitors when snapshots are created or deleted.
+	optdepends = rsync: Alternative method for restoring snapshots.
+	optdepends = b3sum: Fast Blake3 hash function to prevent duplication.
+	optdepends = xxhash: Fast hashing utility for deduplication with shorter hashes.
+	conflicts = limine-snapper-sync-git
+	conflicts = limine-snapper-sync
+	options = !debug
+	options = !strip
+	backup = etc/limine-snapper-sync.conf
+	source = limine-snapper-cli::git+https://gitlab.com/Zesko/limine-snapper-sync.git#tag=1.33.0
+	sha256sums = 0067777d71156647171d8d909204b038e21fa8b0f519c9758e0d37e1301d58c8
+	source_x86_64 = https://github.com/graalvm/graalvm-ce-builds/releases/download/graal-25.2.4/graalvm-community-jdk-25i2-25.0.4_linux-x64_bin.tar.gz
+	sha256sums_x86_64 = 3f4a89de8eaa96f2ed677f09957c7e872cd8467aad3537f8b5394c1b8c4b942e
+	source_aarch64 = https://github.com/graalvm/graalvm-ce-builds/releases/download/graal-25.2.4/graalvm-community-jdk-25i2-25.0.4_linux-aarch64_bin.tar.gz
+	sha256sums_aarch64 = 22286f7ecd21b9aedb3226b9bf797469e1bd3eefc491e12ef3dd49b452d230b7
+
+pkgname = limine-snapper-cli

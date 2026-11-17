@@ -1,0 +1,17 @@
+pkgbase = r-urlchecker
+	pkgdesc = Run CRAN URL Checks from Older R Versions
+	pkgver = 2.0.0
+	pkgrel = 1
+	url = https://cran.r-project.org/package=urlchecker
+	arch = any
+	license = GPL
+	depends = r
+	depends = r-cli
+	depends = r-curl
+	depends = r-gitcreds
+	depends = r-xml2
+	optdepends = r-covr
+	source = https://cran.r-project.org/src/contrib/urlchecker_2.0.0.tar.gz
+	sha256sums = 7a9e6137ded1c5be5d927e0ac91cb84a8922d37ece5757330f7f0d258e15378d
+
+pkgname = r-urlchecker

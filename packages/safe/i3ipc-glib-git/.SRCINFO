@@ -1,0 +1,22 @@
+pkgbase = i3ipc-glib-git
+	pkgdesc = A C interface library to i3wm (Zainium Optimized)
+	pkgver = r174.1610403323.00790b4
+	pkgrel = 1
+	url = https://github.com/acrisci/i3ipc-glib
+	arch = x86_64
+	arch = aarch64
+	license = GPL3
+	makedepends = git
+	makedepends = gobject-introspection
+	makedepends = gtk-doc
+	makedepends = glib2-devel
+	makedepends = xcb-proto
+	depends = glib2
+	depends = json-glib
+	depends = libxcb
+	provides = i3ipc-glib
+	conflicts = i3ipc-glib
+	source = i3ipc-glib::git+https://github.com/acrisci/i3ipc-glib.git
+	sha512sums = SKIP
+
+pkgname = i3ipc-glib-git

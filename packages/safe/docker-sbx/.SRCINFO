@@ -1,0 +1,25 @@
+pkgbase = docker-sbx
+	pkgdesc = Docker sandboxes - run AI coding agents in isolated microVM sandboxes
+	pkgver = 0.53.0
+	pkgrel = 1
+	url = https://docs.docker.com/ai/sandboxes/
+	arch = x86_64
+	arch = aarch64
+	license = LicenseRef-Docker-Proprietary
+	license = GPL-2.0-only
+	license = Apache-2.0
+	depends = dbus
+	optdepends = apparmor: AppArmor profile for nerdbox shim confinement (recommended)
+	optdepends = wl-clipboard: image paste support (sbx settings set clipboard.imagePaste true)
+	optdepends = gnome-keyring: Keychain for credential storage
+	optdepends = keepassxc: Keychain for credential storage
+	optdepends = kwallet: Keychain for credential storage
+	provides = sbx
+	conflicts = sbx
+	options = !debug
+	source_x86_64 = https://github.com/docker/sbx-releases/releases/download/v0.53.0/DockerSandboxes-linux-amd64.tar.gz
+	sha256sums_x86_64 = a8e171ed331e2485ff8d46978d7bf9e74929769acacb6759c15a0a665a3b7bb2
+	source_aarch64 = https://github.com/docker/sbx-releases/releases/download/v0.53.0/DockerSandboxes-linux-arm64.tar.gz
+	sha256sums_aarch64 = 615a8045fe4d9860d5d1bb30df0189e33b5e3deb22aef820b2947d4b0697438b
+
+pkgname = docker-sbx

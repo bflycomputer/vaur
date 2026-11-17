@@ -1,0 +1,21 @@
+pkgbase = scrcpy-git
+	pkgdesc = Display and control your Android device
+	pkgver = 4.0_r3115.g1e085efc
+	pkgrel = 1
+	url = https://github.com/Genymobile/scrcpy
+	arch = x86_64
+	license = Apache-2.0
+	makedepends = git
+	makedepends = meson
+	depends = android-tools
+	depends = ffmpeg
+	depends = sdl3
+	depends = glibc
+	depends = libusb
+	depends = hicolor-icon-theme
+	provides = scrcpy
+	conflicts = scrcpy
+	source = git+https://github.com/Genymobile/scrcpy.git#branch=dev
+	sha256sums = SKIP
+
+pkgname = scrcpy-git

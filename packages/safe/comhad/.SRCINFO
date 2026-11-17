@@ -1,0 +1,17 @@
+pkgbase = comhad
+	pkgdesc = S3 TUI client
+	pkgver = 0.3.0
+	pkgrel = 1
+	url = https://github.com/Eoin-McMahon/comhad
+	arch = x86_64
+	license = MIT
+	makedepends = cargo
+	depends = glibc
+	depends = libgcc
+	depends = openssl
+	provides = comhad
+	options = !lto
+	source = comhad-0.3.0.tgz::https://github.com/Eoin-McMahon/comhad/archive/v0.3.0.tar.gz
+	sha256sums = f7e986cc14c5386eebfd043909f951578893693e017bf4951db37fd26e3b8c8e
+
+pkgname = comhad

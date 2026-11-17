@@ -1,0 +1,16 @@
+pkgbase = perl-www-curl
+	pkgdesc = Perl/CPAN Module WWW::Curl
+	pkgver = 4.17
+	pkgrel = 19
+	url = https://search.cpan.org/dist/WWW-Curl/
+	arch = x86_64
+	license = GPL
+	license = PerlArtistic
+	depends = curl
+	options = !emptydirs
+	source = perl-www-curl-4.17.tar.gz::https://search.cpan.org/CPAN/authors/id/S/SZ/SZBALINT/WWW-Curl-4.17.tar.gz
+	source = makefile.patch
+	sha256sums = 52ffab110e32348d775f241c973eb56f96b08eedbc110d77d257cdb0a24ab7ba
+	sha256sums = c1de3309e28f456975468db3ff3421488efcdb40b7344afbfeb1b0a74aa4dde1
+
+pkgname = perl-www-curl

@@ -1,0 +1,44 @@
+# Maintainer: jessienab <git at nabein dot me>
+
+_prgname=redumper-gui
+pkgname=redumper-gui-bin
+epoch=
+pkgver=1.2.0
+pkgrel=2
+pkgdesc='A cross-platform digital fidget spinner and GUI for redumper.'
+arch=(x86_64)
+url='https://github.com/Deterous/Redumper-GUI'
+license=('GPL-3.0')
+
+# The GUI is pre-packaged with a supported and recommended version of redumper therefore, this must be present on the system. Generally this follows redumper git upstream builds.
+
+provides=('redumper')
+
+conflicts=("redumper-gui"
+"redumper-bin"
+"redumper-git"
+"redumper")
+
+source=(
+    "https://github.com/Deterous/Redumper-GUI/releases/download/v${pkgver}/Redumper-GUI-Linux-x64.tar.gz"
+    "https://raw.githubusercontent.com/Deterous/Redumper-GUI/refs/heads/main/LICENSE"
+    "https://raw.githubusercontent.com/Deterous/Redumper-GUI/refs/heads/main/README.md"
+)
+
+sha256sums=('4294dc640bf63883206ebbbaf8ec63d8ad4c846735148d33984842f13b57e645'
+'SKIP'
+'SKIP')
+
+package() {
+
+	# install binary
+	install -Dm 755 ${srcdir}/redumper-gui ${pkgdir}/usr/bin/redumper-gui
+	install -Dm 755 ${srcdir}/redumper ${pkgdir}/usr/bin/redumper
+
+	# install documentation
+	install -Dm 644 ${srcdir}/README.md ${pkgdir}/usr/local/share/doc/${_prgname}/README.md
+
+	# install license
+	install -Dm 644 ${srcdir}/LICENSE ${pkgdir}/usr/share/licenses/${_prgname}/LICENSE
+
+}

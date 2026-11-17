@@ -1,0 +1,23 @@
+pkgbase = satur8-bin
+	pkgdesc = Per-game digital vibrance for Linux (prebuilt binaries)
+	pkgver = 0.3.3
+	pkgrel = 2
+	url = https://github.com/NtrpyDev/satur8
+	arch = x86_64
+	license = GPL-3.0-or-later
+	depends = fontconfig
+	depends = gcc-libs
+	depends = glibc
+	depends = hicolor-icon-theme
+	optdepends = kwin: KDE Plasma Wayland backend (saturation effect)
+	optdepends = gnome-shell: GNOME Wayland backend (Shell extension)
+	optdepends = gamescope: universal fallback backend for niche compositors
+	optdepends = nvidia-settings: NVIDIA X11 Digital Vibrance backend
+	provides = satur8
+	conflicts = satur8
+	options = !strip
+	options = !debug
+	source = satur8-bin-v0.3.3-2-x86_64.tar.gz::https://github.com/NasirA1991/satur8-aur/releases/download/satur8-bin-v0.3.3-2/satur8-bin-v0.3.3-2-x86_64.tar.gz
+	sha256sums = dfb637c6773e71b174f2f3068c39a013c42d8bd8d3083f26994761c19aee9794
+
+pkgname = satur8-bin

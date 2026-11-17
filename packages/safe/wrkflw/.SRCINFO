@@ -1,0 +1,16 @@
+pkgbase = wrkflw
+	pkgdesc = validate and execute GitHub Actions workflows locally
+	pkgver = 0.8.0
+	pkgrel = 2
+	url = https://github.com/bahdotsh/wrkflw
+	arch = x86_64
+	license = MIT
+	makedepends = cargo
+	depends = gcc-libs
+	depends = glibc
+	depends = openssl
+	depends = libcrypto.so
+	source = https://github.com/bahdotsh/wrkflw/archive/v0.8.0/wrkflw-0.8.0.tar.gz
+	sha256sums = 79d63da0c40cfb884600b671830d63bb6cf143f1d8e65886e067a747491c23b4
+
+pkgname = wrkflw

@@ -1,0 +1,14 @@
+pkgbase = tuisky
+	pkgdesc = A TUI client for Bluesky
+	pkgver = 0.2.2
+	pkgrel = 1
+	url = https://github.com/sugyan/tuisky
+	arch = x86_64
+	license = MIT
+	makedepends = cargo
+	depends = gcc-libs
+	depends = openssl
+	source = tuisky-0.2.2.tar.gz::https://github.com/sugyan/tuisky/archive/v0.2.2.tar.gz
+	sha512sums = 9bf1141a87d965a7c4d9a963b323eb89bfba3de14a801f37f45710c72f8be4dee400b3d84effa8de662f6a94462e4b643124a38551d7fdf76879e2426355f035
+
+pkgname = tuisky

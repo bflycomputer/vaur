@@ -1,0 +1,25 @@
+[Unit]
+Description=Stirling-PDF Service
+Documentation=https://docs.stirlingpdf.com
+Wants=network-online.target
+After=network-online.target
+
+[Service]
+User=stirling-pdf
+Group=stirling-pdf
+Restart=on-failure
+WorkingDirectory=/var/lib/stirling-pdf
+EnvironmentFile=-/etc/stirling-pdf/stirling-pdf.env
+ExecStart=/usr/bin/stirling-pdf
+ExecStop=/usr/bin/killall -9 soffice.bin
+KillMode=control-group
+TimeoutStopSec=10
+SuccessExitStatus=0 143
+RestartForceExitStatus=0 143
+ProtectSystem=yes
+ProtectHome=yes
+PrivateTmp=yes
+NoNewPrivileges=yes
+
+[Install]
+WantedBy=multi-user.target

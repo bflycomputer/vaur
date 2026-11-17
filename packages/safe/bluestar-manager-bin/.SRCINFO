@@ -1,0 +1,23 @@
+pkgbase = bluestar-manager-bin
+	pkgdesc = A powerful mod manager for Sonic Racing: CrossWorlds on PC
+	pkgver = 1.1.6
+	pkgrel = 1
+	url = https://github.com/Red1Fouad/Crossworlds-mod-manager-RED1
+	install = bluestar.install
+	arch = x86_64
+	license = None
+	depends = libexif
+	depends = fuse2
+	depends = libgdiplus
+	depends = libjpeg-turbo
+	optdepends = steam: for Sonic Racing: CrossWorlds
+	optdepends = heroic-games-launcher: for Sonic Racing: CrossWorlds
+	options = !strip
+	source = bluestar-manager-1.1.6.AppImage::https://github.com/Red1Fouad/Crossworlds-mod-manager-RED1/releases/download/1.1.6/Bluestar.Manager.V1.1.6Linux.AppImage
+	source = bluestar.desktop
+	source = bluestar-manager
+	sha256sums = 5d79dab51dccbac675f2db4439393c6c9ae2efa28cc62aef54e35fa64f1676b3
+	sha256sums = SKIP
+	sha256sums = SKIP
+
+pkgname = bluestar-manager-bin

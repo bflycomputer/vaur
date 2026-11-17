@@ -1,0 +1,22 @@
+pkgbase = arqiver-git
+	pkgdesc = Simple Qt archive manager based on libarchive
+	pkgver = V1.0.2.r3.gde6327b
+	pkgrel = 1
+	url = https://github.com/tsujan/Arqiver
+	arch = x86_64
+	license = GPL3
+	makedepends = cmake
+	makedepends = git
+	makedepends = qt6-tools
+	depends = libarchive
+	depends = gzip
+	depends = p7zip
+	depends = qt6-svg
+	depends = qt6-base
+	provides = arqiver
+	conflicts = arqiver
+	source = arqiver::git+https://github.com/tsujan/Arqiver
+	sha512sums = SKIP
+	b2sums = SKIP
+
+pkgname = arqiver-git

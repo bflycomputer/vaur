@@ -1,0 +1,36 @@
+pkgbase = libfprint-goodix55b4
+	pkgdesc = libfprint with the Goodix 27c6:55b4/5584 driver using the native Milan matcher
+	pkgver = 1.94.100.m7
+	pkgrel = 1
+	url = https://github.com/TheWeirdDev/libfprint-goodix55b4-milan
+	arch = x86_64
+	license = LGPL-2.1-or-later
+	checkdepends = cairo
+	checkdepends = umockdev
+	makedepends = git
+	makedepends = meson
+	makedepends = ninja
+	makedepends = python
+	makedepends = patchelf
+	makedepends = glib2-devel
+	makedepends = gobject-introspection
+	makedepends = systemd
+	makedepends = python-cairo
+	makedepends = python-gobject
+	depends = glib2
+	depends = libgusb
+	depends = libgudev
+	depends = openssl
+	depends = pixman
+	depends = libdeflate
+	depends = systemd-libs
+	provides = libfprint=1.94.100
+	provides = libfprint-2.so
+	conflicts = libfprint
+	conflicts = libfprint-goodix55b4-milan
+	source = libfprint::git+https://gitlab.freedesktop.org/libfprint/libfprint.git#commit=80a4b5ec612892c5c056c48dddaa561452cf37ec
+	source = driver::git+https://github.com/TheWeirdDev/libfprint-goodix55b4-milan.git#tag=v1.94.100.m7
+	sha256sums = 18fcee9ffb2adb9ba2ea229850e9266d0bcad2df5fad556beffce6c8ba84f192
+	sha256sums = 6d0fde8c4d8dfdd10fafc20267715fcedd8c5d9dcfe21f61eb6041dbea1401a2
+
+pkgname = libfprint-goodix55b4

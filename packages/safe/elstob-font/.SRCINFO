@@ -1,0 +1,22 @@
+pkgbase = elstob-font
+	pkgdesc = A variable font for medievalists
+	pkgver = 3.003
+	pkgrel = 1
+	url = https://github.com/psb1558/Elstob-font
+	arch = any
+	license = OFL
+	source = https://github.com/psb1558/Elstob-font/releases/download/v3.003/Elstob_3.003.zip
+	sha256sums = 719519489d44ed5cb87e6db4f4a44dab6933dde93d4b8d5926df2981878b8150
+
+pkgname = otf-elstob
+	provides = elstob-font
+	provides = otf-elstob-desktop
+	replaces = otf-elstob-desktop
+
+pkgname = ttf-elstob
+	provides = elstob-font
+	provides = ttf-elstob-desktop
+	replaces = ttf-elstob-desktop
+
+pkgname = ttf-elstob-variable
+	provides = elstob-font-variable

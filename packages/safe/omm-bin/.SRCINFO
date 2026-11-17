@@ -1,0 +1,23 @@
+pkgbase = omm-bin
+	pkgdesc = A keyboard-driven task manager for the command line
+	pkgver = 0.7.0
+	pkgrel = 1
+	url = https://tools.dhruvs.space/omm
+	arch = aarch64
+	arch = x86_64
+	license = MIT
+	makedepends = cosign
+	provides = omm
+	conflicts = omm
+	source = omm-0.7.0-checksums.txt::https://github.com/dhth/omm/releases/download/v0.7.0/omm_0.7.0_checksums.txt
+	source = omm-0.7.0-checksums.txt.pem::https://github.com/dhth/omm/releases/download/v0.7.0/omm_0.7.0_checksums.txt.pem
+	source = omm-0.7.0-checksums.txt.cosig::https://github.com/dhth/omm/releases/download/v0.7.0/omm_0.7.0_checksums.txt.sig
+	sha256sums = c92d405d4c65603026eedd0a3d9ecb8e164fc9bc1f9ae060d43498ccc56cb608
+	sha256sums = 6d02b0a4678e1aa9392cca40e8f6ae00e015d962b01af5bce595961ba423d599
+	sha256sums = af26158bcfd6df6c6e6bd10b9499d5cb4002d84d80b5bbb37ac482e06276df06
+	source_aarch64 = https://github.com/dhth/omm/releases/download/v0.7.0/omm_0.7.0_linux_arm64.tar.gz
+	sha256sums_aarch64 = 377296286d6cb771fb402dfff9295ed28bf9b1d5b945881e40564f68ab133e9a
+	source_x86_64 = https://github.com/dhth/omm/releases/download/v0.7.0/omm_0.7.0_linux_amd64.tar.gz
+	sha256sums_x86_64 = 95f6e51ecff1bddc69e7813f5117e441b3921b8ed051922a8de020da8b4d35f0
+
+pkgname = omm-bin

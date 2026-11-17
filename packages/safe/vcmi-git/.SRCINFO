@@ -1,0 +1,48 @@
+pkgbase = vcmi-git
+	pkgdesc = Open-source engine for Heroes of Might and Magic III
+	pkgver = 1.7.5.1280.g94c930304
+	pkgrel = 1
+	url = http://vcmi.eu
+	install = vcmi-git.install
+	arch = i686
+	arch = x86_64
+	arch = arm
+	arch = armv7h
+	arch = armv6h
+	arch = aarch64
+	license = GPL2
+	makedepends = boost
+	makedepends = cmake
+	makedepends = git
+	makedepends = minizip
+	makedepends = qt6-tools
+	depends = boost-libs
+	depends = desktop-file-utils
+	depends = ffmpeg
+	depends = gtk-update-icon-cache
+	depends = hicolor-icon-theme
+	depends = libsquish
+	depends = libxkbcommon-x11
+	depends = luajit
+	depends = onnxruntime
+	depends = qt6-base
+	depends = qt6-svg
+	depends = sdl2_image
+	depends = sdl2_mixer
+	depends = sdl2_ttf
+	depends = tbb
+	optdepends = innoextract: required by vcmibuilder
+	optdepends = unshield: required by vcmibuilder
+	optdepends = unzip: required by vcmibuilder
+	provides = vcmi
+	conflicts = vcmi
+	source = vcmi-git::git+https://github.com/vcmi/vcmi.git#branch=develop
+	source = git+https://github.com/vcmi/innoextract.git#branch=vcmi
+	source = git+https://github.com/fuzzylite/fuzzylite.git#branch=release
+	source = git+https://github.com/google/googletest.git#branch=v1.15.x
+	md5sums = SKIP
+	md5sums = SKIP
+	md5sums = SKIP
+	md5sums = SKIP
+
+pkgname = vcmi-git

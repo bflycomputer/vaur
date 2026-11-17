@@ -1,0 +1,44 @@
+# Maintainer: Ashar Khan <ashar786khan at gmail.com>
+
+pkgname=cpeditor
+pkgver=7.1.2
+_pkgdir=cpeditor-$pkgver-full-source
+pkgrel=1
+pkgdesc='The editor for competitive programming'
+arch=('x86_64')
+url='https://github.com/cpeditor/cpeditor'
+license=('GPL-3.0-or-later')
+depends=(
+    'qt5-base'
+    'qt5-svg'
+    'syntax-highlighting5'
+    'hicolor-icon-theme'
+)
+makedepends=(
+    'cmake'
+    'git'
+    'ninja'
+    'python3'
+    'qt5-tools'
+)
+optdepends=(
+    'cf-tool: submit to Codeforces'
+    'clang: C++ format and language server'
+    'java-environment: compile Java'
+    'java-runtime: execute Java'
+    'python: execute Python'
+    'wakatime: track coding stats'
+)
+source=("https://github.com/cpeditor/$pkgname/releases/download/$pkgver/cpeditor-$pkgver-full-source.tar.gz")
+sha256sums=('c79d87d49f4a07f224109f754b77ad11948fe1ec9dd6291b5d97b82a047b776a')
+
+build() {
+    cd "$_pkgdir"
+    cmake -Bbuild -DCMAKE_INSTALL_PREFIX=/usr -DPORTABLE_VERSION=Off -DCMAKE_BUILD_TYPE=Release -GNinja
+    cmake --build build
+}
+
+package() {
+    cd "$_pkgdir/build"
+    DESTDIR="$pkgdir/" ninja install
+}

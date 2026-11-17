@@ -1,0 +1,20 @@
+pkgbase = dbeaver-ce-jre-bin
+	pkgdesc = Free universal SQL Client for developers and database administrators (community edition, with bundled JRE)
+	pkgver = 26.2.5
+	pkgrel = 1
+	url = https://dbeaver.io/
+	arch = x86_64
+	license = Apache-2.0
+	depends = gtk3
+	depends = gtk-update-icon-cache
+	depends = libsecret
+	provides = dbeaver
+	conflicts = dbeaver
+	conflicts = dbeaver-ce-bin
+	options = !strip
+	source = https://github.com/dbeaver/dbeaver/releases/download/26.2.5/dbeaver-ce-26.2.5-linux-x86_64.tar.gz
+	source = dbeaver-ce.desktop
+	sha256sums = 0d310629cecf6619966940844c629fa99f0391673655cc3124bb6a227ba92397
+	sha256sums = b51d2902df94a35869fdde14a77b49bb08374a5a66a833ae4009efbfc616f2c6
+
+pkgname = dbeaver-ce-jre-bin

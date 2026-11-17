@@ -1,0 +1,27 @@
+pkgbase = termilly-bin
+	pkgdesc = A terminal that keeps your agents, servers and projects in view
+	pkgver = 1.8.1
+	pkgrel = 1
+	url = https://github.com/termilly/termilly
+	arch = x86_64
+	license = Apache-2.0
+	depends = glibc
+	depends = libgcc
+	depends = libstdc++
+	depends = glib2
+	depends = gtk3
+	depends = bash
+	depends = libnotify
+	depends = webkit2gtk-4.1
+	depends = hicolor-icon-theme
+	provides = termilly
+	conflicts = termilly
+	options = !strip
+	source = README-1.8.1.md::https://raw.githubusercontent.com/termilly/termilly/v1.8.1/README.md
+	source = LICENSE-1.8.1::https://raw.githubusercontent.com/termilly/termilly/v1.8.1/LICENSE
+	sha256sums = 48148654bf3a5ad922a958324c69f8462fe7835ba255a0f8f19176764cd877dc
+	sha256sums = cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30
+	source_x86_64 = termilly-x86_64-1.8.1.deb::https://github.com/termilly/termilly/releases/download/v1.8.1/termilly_1.8.1_amd64.deb
+	sha256sums_x86_64 = 851d32486f6b37dd8b39d756af3884004af8aa2aaf6332ee71af70b6d9e4f3d3
+
+pkgname = termilly-bin

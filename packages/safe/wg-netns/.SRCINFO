@@ -1,0 +1,15 @@
+pkgbase = wg-netns
+	pkgdesc = WireGuard with Linux Network Namespaces (netns)
+	pkgver = 2.3.5
+	pkgrel = 1
+	url = https://github.com/dadevel/wg-netns
+	arch = any
+	license = MIT
+	depends = wireguard-tools
+	depends = python
+	depends = iproute2
+	optdepends = python-yaml: yaml config support
+	source = wg-netns-2.3.5.tar.gz::https://github.com/dadevel/wg-netns/archive/refs/tags/v2.3.5.tar.gz
+	sha256sums = 109da7fcdd5cd8e79f2c24314f150be7b7f8fac904bd7169af5ebfae65080d2b
+
+pkgname = wg-netns

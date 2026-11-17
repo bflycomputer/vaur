@@ -1,0 +1,19 @@
+pkgbase = qt5-purchasing
+	pkgdesc = Qt In-App Purchasing API
+	pkgver = 5.15.19
+	pkgrel = 1
+	url = https://www.qt.io
+	arch = x86_64
+	groups = qt5
+	license = GPL3
+	license = LGPL3
+	license = FDL
+	license = custom
+	makedepends = qt5-declarative
+	makedepends = git
+	depends = qt5-base
+	optdepends = qt5-declarative: QML bindings
+	source = kde-qtpurchasing::git+https://invent.kde.org/qt/qt/qtpurchasing#commit=b471c6ca3edfa5ba459b8694622825b9e776bed6
+	sha256sums = ddb532462550dbad0f930ceeea20b875b6b2645ff99dbf9053704402395d5188
+
+pkgname = qt5-purchasing

@@ -1,0 +1,25 @@
+pkgbase = shadps4-pre-release-bin
+	pkgdesc = Sony PlayStation 4 emulator (Pre-release version - SDL)
+	pkgver = 20260812.23392e1
+	pkgrel = 1
+	url = https://shadps4.net/
+	arch = x86_64
+	license = GPL-2.0-only
+	makedepends = curl
+	makedepends = jq
+	makedepends = unzip
+	depends = glibc
+	depends = bash
+	depends = util-linux-libs
+	depends = libstdc++
+	depends = libgcc
+	provides = shadps4
+	conflicts = shadps4
+	options = !strip
+	options = !zipman
+	options = !emptydirs
+	options = !debug
+	source = shadps4-pre-release-bin::https://api.github.com/repos/shadps4-emu/shadPS4/releases
+	sha256sums = SKIP
+
+pkgname = shadps4-pre-release-bin

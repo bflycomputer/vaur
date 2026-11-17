@@ -1,0 +1,24 @@
+pkgbase = freegish-git
+	pkgdesc = Free version of gish, a physics platformer
+	pkgver = 1.60.409.7403066
+	pkgrel = 1
+	url = https://github.com/freegish/freegish
+	install = freegish.install
+	arch = x86_64
+	arch = i686
+	license = GPL-2.0-or-later
+	license = CC-BY-SA-3.0
+	makedepends = git
+	makedepends = cmake
+	depends = sdl2
+	depends = openal
+	depends = libvorbis
+	depends = libpng
+	depends = libgl
+	depends = hicolor-icon-theme
+	provides = freegish
+	conflicts = freegish
+	source = git+https://github.com/jose1711/freegish#branch=fix-modern-build
+	md5sums = SKIP
+
+pkgname = freegish-git

@@ -1,0 +1,16 @@
+pkgbase = nerimity-bin
+	pkgdesc = A modern and sleek chat app.
+	pkgver = 2.2.0
+	pkgrel = 3
+	url = https://github.com/Nerimity/nerimity-desktop
+	arch = x86_64
+	license = custom:unknown
+	depends = fuse2
+	depends = hicolor-icon-theme
+	options = !strip
+	source = Nerimity-2.2.0.AppImage::https://github.com/Nerimity/nerimity-desktop/releases/download/v2.2.0/Nerimity-2.2.0.AppImage
+	source = nerimity.ico::https://nerimity.com/favicon.ico
+	sha256sums = SKIP
+	sha256sums = SKIP
+
+pkgname = nerimity-bin

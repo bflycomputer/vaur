@@ -1,0 +1,23 @@
+pkgbase = gg-jujutsu-bin
+	pkgdesc = A GUI for the version control system Jujutsu. (binary version)
+	pkgver = 0.37.2
+	pkgrel = 1
+	url = https://github.com/gulbanana/gg
+	arch = x86_64
+	license = Apache-2.0
+	depends = gdk-pixbuf2
+	depends = glibc
+	depends = glib2
+	depends = gtk3
+	depends = pango
+	depends = webkit2gtk-4.1
+	provides = gg-jujutsu
+	conflicts = gg-jujutsu
+	options = !strip
+	options = !emptydirs
+	source = gg-jujutsu-bin-0.37.2.deb::https://github.com/gulbanana/gg/releases/download/v0.37.2/gg_0.37.2_amd64.deb
+	source = gg-jujutsu-bin-0.37.2.LICENSE::https://raw.githubusercontent.com/gulbanana/gg/refs/tags/v0.37.2/LICENSE
+	b2sums = eae4a957ba93f7e7bf2a37d3d85ae398b0d289871befaad2de26f00077aee63a58fa7c2d6613702868b9b113b6af60c0f122546b4315740b69db205d732b2cdc
+	b2sums = 1bbdb8ea81b42a8ce554f92fd57009eef6b296472f910c5542d8a445e34bb0eee0e627a74462b9f453fe9d8853bde71fdb0eea11102bb604129753de6ecc6e06
+
+pkgname = gg-jujutsu-bin

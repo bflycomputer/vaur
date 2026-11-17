@@ -1,0 +1,25 @@
+pkgbase = python-moderngl-git
+	pkgdesc = Modern OpenGL binding for python.
+	pkgver = 5.13.0.r14.gd99e5cc9
+	pkgrel = 1
+	url = https://github.com/moderngl/moderngl
+	arch = any
+	license = MIT
+	checkdepends = python-numpy
+	checkdepends = python-pytest
+	checkdepends = python-scipy
+	checkdepends = python-virtualenv
+	makedepends = git
+	makedepends = python-build
+	makedepends = python-installer
+	makedepends = python-setuptools
+	makedepends = python-wheel
+	depends = libgl
+	depends = python-opengl
+	depends = python
+	conflicts = python-moderngl
+	options = !emptydirs
+	source = git+https://github.com/moderngl/moderngl.git
+	sha512sums = SKIP
+
+pkgname = python-moderngl-git

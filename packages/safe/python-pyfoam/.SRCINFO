@@ -1,0 +1,16 @@
+pkgbase = python-pyfoam
+	pkgdesc = Python Utilities for OpenFOAM
+	pkgver = 2026.6
+	pkgrel = 1
+	url = https://openfoamwiki.net/index.php/Contrib/PyFoam
+	arch = any
+	license = GPL-2.0-or-later
+	makedepends = python-build
+	makedepends = python-installer
+	makedepends = python-setuptools
+	depends = python-numpy
+	depends = python-jinja
+	source = https://pypi.org/packages/source/p/pyfoam/pyfoam-2026.6.tar.gz
+	sha512sums = 6ea6caa74d24b4d4ed1cdcd58514043687fff9460a182760199ae7df49abb564ae0c0fe6db9f84857556e648032fd06c1557c961edfde20c75e69dcc41771410
+
+pkgname = python-pyfoam

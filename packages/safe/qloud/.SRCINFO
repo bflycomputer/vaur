@@ -1,0 +1,19 @@
+pkgbase = qloud
+	pkgdesc = Tool to measure loudspeaker frequency response and distortions.
+	pkgver = 1.4.3
+	pkgrel = 6
+	url = https://github.com/molke-productions/qloud
+	arch = i686
+	arch = x86_64
+	arch = aarch64
+	license = GPL
+	makedepends = qt5-tools
+	makedepends = libsndfile
+	depends = fftw
+	depends = jack
+	depends = qt5-charts
+	conflicts = qloud-qtcharts
+	source = qloud-1.4.3.tar.gz::https://github.com/molke-productions/qloud/archive/v1.4.3.tar.gz
+	sha512sums = d9dd15942708396e8c0838e4404cb539eec08318ec32c9cc5c5c3f4cf2c3e4d20f3867caca4b6ad9a7eda7a0c48cc8be440f91f86bb812422f914cb1d0cc4d94
+
+pkgname = qloud

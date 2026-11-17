@@ -1,0 +1,15 @@
+pkgbase = omnisharp-roslyn-bin
+	pkgdesc = OmniSharp server (STDIO) based on Roslyn workspaces
+	pkgver = 1.40.0
+	pkgrel = 1
+	url = https://github.com/OmniSharp/omnisharp-roslyn
+	arch = x86_64
+	license = MIT
+	depends = dotnet-sdk-10.0
+	provides = omnisharp-roslyn
+	conflicts = omnisharp-roslyn
+	options = !debug
+	source = omnisharp-linux-x64-net10.0-1.40.0.tar.gz::https://github.com/OmniSharp/omnisharp-roslyn/releases/download/v1.40.0/omnisharp-linux-x64-net10.0.tar.gz
+	sha256sums = a5c68aed11a4f51c1e815cfc6dbefe30d7f302297b826370e32403546b57da65
+
+pkgname = omnisharp-roslyn-bin

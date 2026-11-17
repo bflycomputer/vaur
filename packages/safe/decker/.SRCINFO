@@ -1,0 +1,16 @@
+pkgbase = decker
+	pkgdesc = Multimedia platform for creating interactive documents
+	pkgver = 1.72
+	pkgrel = 1
+	url = http://beyondloom.com/decker/
+	arch = x86_64
+	license = MIT
+	makedepends = xxd
+	depends = glibc
+	depends = hicolor-icon-theme
+	depends = sdl2
+	depends = sdl2_image
+	source = decker-1.72.tar.gz::https://github.com/JohnEarnest/Decker/archive/refs/tags/v1.72.tar.gz
+	sha256sums = 77e937d684943d605a0c3b209ed0ac323e22056233d8f9523bd4cad098994877
+
+pkgname = decker

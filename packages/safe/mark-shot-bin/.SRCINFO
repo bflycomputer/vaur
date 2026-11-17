@@ -1,0 +1,33 @@
+pkgbase = mark-shot-bin
+	pkgdesc = Native screenshot, annotation and recording tool (prebuilt binary)
+	pkgver = 0.2.0
+	pkgrel = 1
+	url = https://github.com/jswysnemc/mark-shot
+	arch = x86_64
+	arch = aarch64
+	license = MIT
+	license = Apache-2.0
+	depends = glibc
+	depends = fontconfig
+	depends = libxkbcommon
+	depends = libxkbcommon-x11
+	depends = libxcb
+	depends = openssl
+	depends = pipewire
+	depends = libpulse
+	depends = libva
+	depends = libdrm
+	depends = mesa
+	optdepends = noto-fonts: fallback fonts
+	optdepends = noto-fonts-cjk: CJK fonts
+	optdepends = xdg-desktop-portal: portal capture
+	optdepends = mark-shot: source build if Arch ARM library versions differ
+	provides = mark-shot=0.2.0
+	conflicts = mark-shot
+	options = !strip
+	source_x86_64 = mark-shot-prebuilt-0.2.0-x86_64.pkg.tar.zst::https://github.com/jswysnemc/mark-shot/releases/download/v0.2.0/mark-shot-bin-0.2.0-1-x86_64.pkg.tar.zst
+	sha256sums_x86_64 = 38ba68d76229152cd566ac607f1a64a2bb4938300099b1f261adab5d96782f87
+	source_aarch64 = mark-shot-prebuilt-0.2.0-aarch64.pkg.tar.zst::https://github.com/jswysnemc/mark-shot/releases/download/v0.2.0/mark-shot-bin-0.2.0-1-aarch64.pkg.tar.zst
+	sha256sums_aarch64 = 9a2a987e6ee8c1f3f3141db547bce9d4200790982d84df9db0357d9ef43ce12c
+
+pkgname = mark-shot-bin

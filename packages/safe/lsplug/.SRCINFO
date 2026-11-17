@@ -1,0 +1,17 @@
+pkgbase = lsplug
+	pkgdesc = Nicer version of lsusb
+	pkgver = 7
+	pkgrel = 1
+	url = https://git.sr.ht/~martijnbraam/lsplug
+	arch = any
+	license = MIT
+	makedepends = python-build
+	makedepends = python-installer
+	makedepends = python-wheel
+	makedepends = python-setuptools
+	depends = python
+	depends = hwdata
+	source = lsplug-7.tar.gz::https://git.sr.ht/~martijnbraam/lsplug/archive/7.tar.gz
+	sha512sums = 6b8a7363e81d743e4fcd5fa28987b068a1d66dc62cf06aa727627f2c62c88a0946a989bd72e50b5310d5f87ab3f855c8fd86e16c3390880e122540c05dbcd2e2
+
+pkgname = lsplug

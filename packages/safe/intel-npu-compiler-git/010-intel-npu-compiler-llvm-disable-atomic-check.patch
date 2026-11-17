@@ -1,0 +1,13 @@
+diff --git a/llvm/cmake/config-ix.cmake b/llvm/cmake/config-ix.cmake
+index a12eaf76d15d..e60fb4069059 100644
+--- a/llvm/cmake/config-ix.cmake
++++ b/llvm/cmake/config-ix.cmake
+@@ -465,7 +465,7 @@ endif()
+ check_symbol_exists(proc_pid_rusage "libproc.h" HAVE_PROC_PID_RUSAGE)
+ 
+ # Define LLVM_HAS_ATOMICS if gcc or MSVC atomic builtins are supported.
+-include(CheckAtomic)
++#include(CheckAtomic)
+ 
+ if( LLVM_ENABLE_PIC )
+   set(ENABLE_PIC 1)

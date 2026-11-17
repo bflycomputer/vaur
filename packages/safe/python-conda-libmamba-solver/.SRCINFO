@@ -1,0 +1,20 @@
+pkgbase = python-conda-libmamba-solver
+	pkgdesc = The libmamba based solver for conda.
+	pkgver = 26.7.0
+	pkgrel = 1
+	url = https://github.com/conda/conda-libmamba-solver
+	arch = any
+	license = BSD-3-Clause
+	makedepends = python-hatch-vcs
+	makedepends = python-build
+	makedepends = python-installer
+	makedepends = python-wheel
+	depends = python-libmambapy
+	depends = python-boltons
+	depends = python-msgpack
+	depends = python-requests
+	depends = python-zstandard
+	source = python-conda-libmamba-solver-26.7.0.tar.gz::https://github.com/conda/conda-libmamba-solver/archive/refs/tags/26.7.0.tar.gz
+	sha256sums = 785d6035eedf511c6755d53a5ff34634a56427be49fd337bb6433c2270b4fdb6
+
+pkgname = python-conda-libmamba-solver

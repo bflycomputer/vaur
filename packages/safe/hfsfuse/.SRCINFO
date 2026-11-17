@@ -1,0 +1,16 @@
+pkgbase = hfsfuse
+	pkgdesc = A FUSE filesystem for HFS+ filesystems
+	pkgver = 0.469
+	pkgrel = 1
+	url = https://github.com/0x09/hfsfuse
+	arch = x86_64
+	license = MIT
+	license = BSD
+	depends = fuse3
+	depends = libarchive
+	depends = libutf8proc
+	depends = zlib
+	source = hfsfuse-0.469.tar.gz::https://github.com/0x09/hfsfuse/archive/refs/tags/0.469.tar.gz
+	sha512sums = b540390f9476e53e25065db1cb0fce821d2a1020c774d8824157d3d5464b1b9563b4405381a033a0798d789d88bf04c4a0b88cca5674e87bb7d60649c4389665
+
+pkgname = hfsfuse

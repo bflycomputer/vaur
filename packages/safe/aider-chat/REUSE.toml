@@ -1,0 +1,35 @@
+version = 1
+
+[[annotations]]
+path = [
+    "PKGBUILD",
+    "README.md",
+    "keys/**",
+    ".SRCINFO",
+    ".nvchecker.toml",
+    "*.install",
+    "*.sysusers",
+    "*.tmpfiles",
+    "*.logrotate",
+    "*.pam",
+    "*.service",
+    "*.socket",
+    "*.timer",
+    "*.desktop",
+    "*.hook",
+]
+SPDX-FileCopyrightText = "Arch Linux contributors"
+SPDX-License-Identifier = "0BSD"
+
+[[annotations]]
+path = [
+    "archlinux-use-system.patch",
+    "aur-fixes.patch",
+    "fix-build-from-tarball.patch",
+    "github-pr-4935.patch",
+]
+SPDX-FileCopyrightText = [
+    "Arch Linux contributors",
+    "aider-chat contributors",
+]
+SPDX-License-Identifier = "Apache-2.0"

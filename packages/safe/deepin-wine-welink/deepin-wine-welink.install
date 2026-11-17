@@ -1,0 +1,14 @@
+post_install() {
+    echo "首次启动 deepin-wine-welink 会创建 win64 wine 容器并部署 WeLink"
+    echo "到 ~/.deepinwine/Spark-Welink/，需要一些时间。"
+    echo "升级本包后首次启动会自动重新部署。"
+    echo "若聊天时需要中文输入，用 WELINK_IM=1 deepin-wine-welink 启动。"
+}
+
+post_upgrade() {
+    post_install
+}
+
+post_remove() {
+    echo "各用户的 wine 容器保留在 ~/.deepinwine/Spark-Welink/，如不再需要请手动删除。"
+}

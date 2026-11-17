@@ -1,0 +1,17 @@
+pkgbase = python-matadi
+	pkgdesc = Material Definition with Automatic Differentiation
+	pkgver = 0.5.0
+	pkgrel = 1
+	url = https://github.com/adtzlr/matadi
+	arch = any
+	license = GPL-3.0-or-later
+	checkdepends = python-pytest
+	makedepends = python-build
+	makedepends = python-installer
+	makedepends = python-setuptools
+	makedepends = python-wheel
+	depends = casadi
+	source = matadi-0.5.0.tar.gz::https://github.com/adtzlr/matadi/archive/v0.5.0.tar.gz
+	sha512sums = d427369839691b3df36cfc809da5ac00cd3918bbb6bb98a5c567515e4d1f56ceb30fa6dee20eff072df8cfe306ce120b349a2faf9b62399fcd2bf7946e5457c1
+
+pkgname = python-matadi

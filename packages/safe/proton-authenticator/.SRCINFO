@@ -1,0 +1,27 @@
+pkgbase = proton-authenticator
+	pkgdesc = 2FA app from Proton to securely sync and backup 2FA codes
+	pkgver = 1.1.6
+	pkgrel = 2
+	url = https://proton.me/authenticator
+	arch = x86_64
+	license = GPL-3.0-or-later
+	makedepends = cargo
+	makedepends = git
+	makedepends = nodejs-lts-jod
+	makedepends = yarn
+	depends = cairo
+	depends = dbus
+	depends = gdk-pixbuf2
+	depends = glib2
+	depends = glibc
+	depends = gtk3
+	depends = hicolor-icon-theme
+	depends = libsoup3
+	depends = libgcc
+	depends = webkit2gtk-4.1
+	source = proton-authenticator-1.1.6.tar.gz::https://github.com/ProtonMail/WebClients/archive/refs/tags/proton-authenticator@1.1.6.tar.gz
+	source = proton-authenticator.desktop
+	b2sums = cb59b76ac33608de888702d90680c3d39ed255b352906673311cba9d33a8d3079a48282ae65461b1e3b9f8b39e357a77acf868019db556c7fdef907046ffa065
+	b2sums = 2d31d11d97e4a8163b199eed52d920d6ef68bb51e91aa6270e00350a3f9f8f4d265a1dfc995eb6a6e3a4a7ba4a52c49dfe66da32c146f36a5c2c44b68bcda531
+
+pkgname = proton-authenticator

@@ -1,0 +1,23 @@
+pkgbase = odin-git
+	pkgdesc = General-purpose C alternative built for high performance, modern systems, and data-oriented programming
+	pkgver = r19205.c7201725d
+	pkgrel = 1
+	url = https://github.com/odin-lang/odin
+	arch = x86_64
+	license = BSD
+	checkdepends = python
+	checkdepends = mbedtls
+	makedepends = git
+	makedepends = clang
+	makedepends = llvm
+	makedepends = cmake
+	depends = glibc
+	depends = llvm-libs
+	optdepends = python
+	provides = odin
+	conflicts = odin
+	options = staticlibs
+	source = git+https://github.com/odin-lang/odin.git
+	sha256sums = SKIP
+
+pkgname = odin-git

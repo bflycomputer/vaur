@@ -1,0 +1,30 @@
+pkgbase = nextpnr-nexus-nightly
+	pkgdesc = nextpnr portable FPGA place and route tool - for nexus
+	pkgver = 20261116_nextpnr_0.11.1_92_g5e2718b6
+	pkgrel = 1
+	epoch = 1
+	url = https://github.com/YosysHQ/nextpnr
+	arch = x86_64
+	license = custom:ISC
+	makedepends = git
+	makedepends = gcc
+	makedepends = cmake
+	makedepends = ninja
+	makedepends = pkgconf
+	makedepends = gawk
+	makedepends = eigen
+	makedepends = boost
+	makedepends = qt6-tools
+	depends = yosys-nightly
+	depends = prjoxide-nightly
+	depends = python
+	depends = boost-libs
+	depends = qt6-base
+	provides = nextpnr-nexus=0.11.1
+	conflicts = nextpnr-git
+	conflicts = nextpnr-all-nightly
+	options = !strip
+	source = nextpnr::git+https://github.com/YosysHQ/nextpnr.git#commit=5e2718b6
+	sha256sums = SKIP
+
+pkgname = nextpnr-nexus-nightly

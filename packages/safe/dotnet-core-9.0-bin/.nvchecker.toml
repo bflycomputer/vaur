@@ -1,0 +1,4 @@
+["dotnet-core-9.0-bin"]
+source = "jq"
+url = "https://builds.dotnet.microsoft.com/dotnet/release-metadata/9.0/releases.json"
+filter = '(.releases[0].sdk["runtime-version"] + ".sdk" + (.releases[0].sdk["version-display"] | split(".") | .[-1]))'

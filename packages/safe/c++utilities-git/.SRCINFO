@@ -1,0 +1,21 @@
+pkgbase = c++utilities-git
+	pkgdesc = Common C++ classes and routines such as argument parser, IO and conversion utilities
+	pkgver = 1429.e914976
+	pkgrel = 1
+	url = https://github.com/Martchus/cpp-utilities
+	arch = x86_64
+	license = GPL-2.0-or-later
+	checkdepends = cppunit
+	makedepends = cmake
+	makedepends = git
+	makedepends = ninja
+	depends = glibc
+	depends = libgcc
+	depends = libstdc++
+	depends = libarchive
+	optdepends = c++utilities-doc: for API documentation
+	provides = libc++utilities-git.so
+	source = cpp-utilities::git+https://github.com/Martchus/cpp-utilities.git
+	sha256sums = SKIP
+
+pkgname = c++utilities-git

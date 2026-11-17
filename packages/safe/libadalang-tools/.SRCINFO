@@ -1,0 +1,18 @@
+pkgbase = libadalang-tools
+	pkgdesc = Libadalang-based tools for Ada: gnatpp, gnatmetric and gnatstub.
+	pkgver = 27.0w
+	pkgrel = 1
+	epoch = 1
+	url = https://github.com/AdaCore/libadalang-tools
+	arch = x86_64
+	license = GPL-3.0-only
+	makedepends = gprbuild
+	makedepends = gpr
+	makedepends = which
+	depends = libadalang
+	depends = templates_parser
+	depends = vss-text
+	source = https://github.com/charlie5/archlinux-gnatstudio-support/raw/refs/heads/main/gnatstudio-sources-2026/libadalang-tools-src.tar.gz
+	sha256sums = 95e6406e33f34eb49451f40bda36f24cdfc4950ada917db645f54727ca8d74cf
+
+pkgname = libadalang-tools

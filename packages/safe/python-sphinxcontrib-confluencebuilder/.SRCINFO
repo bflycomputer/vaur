@@ -1,0 +1,18 @@
+pkgbase = python-sphinxcontrib-confluencebuilder
+	pkgdesc = Sphinx extension to build Confluence® compatible markup format files and optionally publish them
+	pkgver = 3.2
+	pkgrel = 1
+	url = https://github.com/sphinx-contrib/confluencebuilder
+	arch = any
+	license = BSD-2-Clause
+	makedepends = python-build
+	makedepends = python-installer
+	makedepends = python-wheel
+	makedepends = python-flit-core
+	depends = python
+	depends = python-sphinx
+	depends = python-requests
+	source = https://github.com/sphinx-contrib/confluencebuilder/archive/refs/tags/v3.2.tar.gz
+	md5sums = 1e29fc6e57a6cf00c8948a9d80d04da1
+
+pkgname = python-sphinxcontrib-confluencebuilder

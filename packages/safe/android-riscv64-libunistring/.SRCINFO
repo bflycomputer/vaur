@@ -1,0 +1,20 @@
+pkgbase = android-riscv64-libunistring
+	pkgdesc = Library for manipulating Unicode strings and C strings (Android riscv64)
+	pkgver = 1.4.2
+	pkgrel = 1
+	url = https://www.gnu.org/software/libunistring/
+	arch = any
+	groups = android-libunistring
+	license = GPL
+	makedepends = android-configure
+	depends = android-ndk
+	depends = android-riscv64-libiconv
+	options = !strip
+	options = !buildflags
+	options = staticlibs
+	options = !emptydirs
+	source = https://ftp.gnu.org/gnu/libunistring/libunistring-1.4.2.tar.xz
+	validpgpkeys = 462225C3B46F34879FC8496CD605848ED7E69871
+	md5sums = e033195d90d0803063f3fecc77148124
+
+pkgname = android-riscv64-libunistring

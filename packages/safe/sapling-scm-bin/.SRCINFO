@@ -1,0 +1,21 @@
+pkgbase = sapling-scm-bin
+	pkgdesc = A user friendly, scalable and Git compatible source control system.
+	pkgver = 0.2.20260929.102736+288e0c2d
+	pkgrel = 1
+	epoch = 1
+	url = https://sapling-scm.com/
+	arch = x86_64
+	license = GPL2
+	depends = curl
+	depends = nodejs
+	optdepends = git: for using Sapling in Git mode
+	optdepends = github-cli: for GitHub interactions
+	optdepends = watchman: for faster file watching
+	provides = sapling-scm
+	conflicts = sapling-scm
+	conflicts = sl
+	options = !strip
+	source = https://github.com/facebook/sapling/releases/download/0.2.20260929-102736+288e0c2d/sapling-0.2.20260929-102736+288e0c2d-linux-x64.tar.xz
+	sha256sums = f296b4b7d598dc099d4000e9f2ef656e366b63986db69c8910fe6d85e72d073c
+
+pkgname = sapling-scm-bin

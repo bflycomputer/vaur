@@ -1,0 +1,42 @@
+pkgbase = sideband
+	pkgdesc = Communicate with people or LXMF-compatible systems over Reticulum networks
+	pkgver = 2.2.0
+	pkgrel = 1
+	url = https://unsigned.io/software/Sideband.html
+	arch = any
+	license = CC-BY-NC-SA-4.0
+	makedepends = python-build
+	makedepends = python-installer
+	makedepends = python-setuptools
+	depends = python>=3.13
+	depends = python-rns>=1.2.5
+	depends = python-lxmf>=0.9.8
+	depends = python-lxst>=0.4.6
+	depends = python-kivy>=2.3.0
+	depends = python-numpy>=2.0.0
+	depends = python-pillow>=10.2.0
+	depends = python-mistune>=3.0.2
+	depends = python-qrcode
+	depends = python-pycodec2>=4.1.0
+	depends = python-audioop-lts>=0.2.1
+	depends = hicolor-icon-theme
+	depends = python-cryptography
+	depends = python-dbus
+	depends = python-dnspython
+	depends = python-prompt_toolkit
+	depends = python-requests
+	depends = python-sh
+	depends = python-typing_extensions
+	depends = xclip
+	depends = xorg-xrandr
+	depends = xsel
+	optdepends = python-watchdog: auto reload kv or py
+	optdepends = python-pysocks: proxying of MQTT connection
+	optdepends = python-firebase: FireBase data collection
+	optdepends = python-keyring: keystore
+	provides = python-sbapp=2.2.0
+	conflicts = python-sbapp
+	source = https://github.com/markqvist/Sideband/archive/refs/tags/2.2.0/Sideband-2.2.0.tar.gz
+	sha256sums = 0050b5531fa012f31da4292649c75c4c19a3d963b6708c63f65cab63adf2deef
+
+pkgname = sideband

@@ -1,0 +1,16 @@
+pkgbase = imessage-exporter
+	pkgdesc = Export iMessage data and run diagnostics
+	pkgver = 4.2.0
+	pkgrel = 1
+	url = https://github.com/ReagentX/imessage-exporter
+	arch = x86_64
+	license = GPL-3.0-or-later
+	makedepends = cargo
+	depends = gcc-libs
+	optdepends = imagemagick: image conversion support
+	optdepends = ffmpeg: audio and video conversion support
+	options = !lto
+	source = imessage-exporter-4.2.0.tar.gz::https://github.com/ReagentX/imessage-exporter/archive/4.2.0.tar.gz
+	sha512sums = 770bc039c95aec585006124e982e0293db2406682bbbd9bd00c317aa35839495f17c6226e455526ae8b4741b8d4270e9c122702ffdd5de57e58646239a8aad21
+
+pkgname = imessage-exporter

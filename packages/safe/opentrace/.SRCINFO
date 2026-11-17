@@ -1,0 +1,14 @@
+pkgbase = opentrace
+	pkgdesc = A cross-platform GUI wrapper for NextTrace. Bringing you the familiar traceroute experience.
+	pkgver = 1.5.1
+	pkgrel = 1
+	url = https://github.com/Archeb/opentrace
+	arch = x86_64
+	license = GPL3
+	makedepends = dotnet-sdk
+	depends = nexttrace
+	depends = dotnet-runtime
+	source = https://github.com/Archeb/opentrace/archive/refs/tags/v1.5.1.tar.gz
+	sha256sums = 296f98ed9f734e38c65ab7348d7098371a8fa3614c4f5b1db967b0c1d2982252
+
+pkgname = opentrace

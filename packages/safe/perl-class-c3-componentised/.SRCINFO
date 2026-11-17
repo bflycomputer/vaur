@@ -1,0 +1,19 @@
+pkgbase = perl-class-c3-componentised
+	pkgdesc = Load mix-ins or components to your C3-based class
+	pkgver = 1.001002
+	pkgrel = 4
+	url = https://metacpan.org/dist/Class-C3-Componentised
+	arch = any
+	license = Artistic-1.0-Perl OR GPL-1.0-or-later
+	checkdepends = perl-test-exception>=0.31
+	checkdepends = perl-test-simple
+	makedepends = perl-extutils-makemaker
+	depends = perl-class-c3>=0.20
+	depends = perl-class-inspector>=1.32
+	depends = perl-mro-compat>=0.09
+	depends = perl>=5.6.2
+	options = !emptydirs
+	source = https://cpan.metacpan.org/authors/id/H/HA/HAARG/Class-C3-Componentised-1.001002.tar.gz
+	sha256sums = 3051b146dc1efeaea1a9a2e9e6b1773080995b898ab583f155658d5fc80b9693
+
+pkgname = perl-class-c3-componentised

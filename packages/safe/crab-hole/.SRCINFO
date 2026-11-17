@@ -1,0 +1,18 @@
+pkgbase = crab-hole
+	pkgdesc = Pi-Hole clone written in rust using hickory-dns/trust-dns
+	pkgver = 0.2.0
+	pkgrel = 1
+	url = https://crates.io/crates/crab-hole
+	arch = aarch64
+	arch = i686
+	arch = x86_64
+	license = AGPL-3.0-or-later
+	makedepends = cargo
+	makedepends = cargo-auditable
+	depends = libgcc
+	source = crab-hole-0.2.0.tar.gz::https://static.crates.io/crates/crab-hole/0.2.0/download
+	source = crab-hole.service
+	sha512sums = 41e3aa64ba7ee302f9ffc14b0bd05508e2e23a4035f1983f9dfb319d08595e84488476d574381a3d8e80d58e3bf30f0a7af27c810efd8bb09a6e69b90c878510
+	sha512sums = 0cb8a1137c3adab1553db7bae431b69fdd653f2025a106b04122100279bac6c7b27f038af436203fa7726ec0e744a46795c7f0baf32a53e03f363eb2e604c327
+
+pkgname = crab-hole

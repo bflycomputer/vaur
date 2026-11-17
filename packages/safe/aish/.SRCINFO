@@ -1,0 +1,20 @@
+pkgbase = aish
+	pkgdesc = Empower the Shell to think. Evolve Operations.
+	pkgver = 1.0.0
+	pkgrel = 1
+	url = https://github.com/AI-Shell-Team/aish
+	arch = x86_64
+	license = Apache-2.0
+	makedepends = git
+	makedepends = rust
+	depends = sh
+	depends = libgcc_s.so
+	provides = aish
+	conflicts = aish
+	options = !lto
+	options = !debug
+	options = !strip
+	source = aish::git+https://github.com/AI-Shell-Team/aish.git#tag=v1.0.0
+	sha256sums = 43b8a6712d4a790d58d0e557dac05d9dc4a1b4b6da4870f50696b6ef59e71e95
+
+pkgname = aish

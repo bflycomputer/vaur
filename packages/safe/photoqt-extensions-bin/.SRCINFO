@@ -1,0 +1,15 @@
+pkgbase = photoqt-extensions-bin
+	pkgdesc = Extensions for PhotoQt image viewer
+	pkgver = 5.4.1
+	pkgrel = 1
+	url = http://photoqt.org/
+	arch = x86_64
+	license = GPL2
+	depends = exiv2
+	provides = photoqt-extensions-bin-debug
+	conflicts = photoqt-extensions
+	conflicts = photoqt-extensions-debug
+	source = https://photoqt.org/downloads/bin/photoqt-extensions-5.4.1.tar.gz
+	sha256sums = 8ab43ea745e1f36ed549a14acbff084cf20de84220fa1e628b492f87a0eb28d1
+
+pkgname = photoqt-extensions-bin

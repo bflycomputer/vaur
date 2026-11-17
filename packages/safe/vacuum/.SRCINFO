@@ -1,0 +1,17 @@
+pkgbase = vacuum
+	pkgdesc = fast, lightweight OpenAPI linter and quality checking tool
+	pkgver = 0.41.0
+	pkgrel = 1
+	url = https://quobix.com/vacuum/
+	arch = aarch64
+	arch = i686
+	arch = x86_64
+	license = MIT
+	makedepends = git
+	makedepends = go
+	makedepends = npm
+	depends = glibc
+	source = git+https://github.com/daveshanley/vacuum.git#tag=v0.41.0
+	sha256sums = 39056a89dc7becb68aabbee878f7785b0cb9fdda44c35518bca32df38f5de37e
+
+pkgname = vacuum

@@ -1,0 +1,16 @@
+pkgbase = fetch-git
+	pkgdesc = An animated 3D fetch tool for your terminal
+	pkgver = 2.2.0.r8.g596b548
+	pkgrel = 1
+	url = https://github.com/areofyl/fetch
+	arch = x86_64
+	arch = aarch64
+	license = ISC
+	makedepends = git
+	depends = glibc
+	provides = fetch
+	conflicts = fetch
+	source = git+https://github.com/areofyl/fetch.git
+	sha256sums = SKIP
+
+pkgname = fetch-git

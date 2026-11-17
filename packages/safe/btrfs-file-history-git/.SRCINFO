@@ -1,0 +1,19 @@
+pkgbase = btrfs-file-history-git
+	pkgdesc = Track file and directory lifecycle across btrfs snapshots
+	pkgver = r16.235bb21
+	pkgrel = 1
+	url = https://github.com/fkzys/btrfs-file-history
+	arch = any
+	license = AGPL-3.0-or-later
+	makedepends = git
+	depends = python
+	depends = btrfs-progs
+	depends = util-linux
+	optdepends = e2fsprogs: extent analysis via filefrag
+	optdepends = python-graphviz: Graphviz dot export
+	provides = btrfs-file-history
+	conflicts = btrfs-file-history
+	source = btrfs-file-history-git::git+https://github.com/fkzys/btrfs-file-history.git
+	sha256sums = SKIP
+
+pkgname = btrfs-file-history-git

@@ -1,0 +1,23 @@
+pkgbase = soundcloud-dl
+	pkgdesc = Souncloud music downloader
+	pkgver = 3.0.8
+	pkgrel = 1
+	url = https://github.com/scdl-org/scdl
+	arch = any
+	license = GPL-2.0-only
+	makedepends = git
+	makedepends = python-installer
+	makedepends = python-build
+	makedepends = python-wheel
+	depends = python-clint
+	depends = python-docopt
+	depends = python-mutagen
+	depends = python-termcolor
+	depends = python-requests
+	depends = python-pathvalidate
+	depends = python-soundcloud-v2
+	depends = python-filelock
+	source = soundcloud-dl-3.0.8.tag.gz::https://github.com/scdl-org/scdl/archive/refs/tags/v3.0.8.tar.gz
+	sha256sums = c016ba03c37a97b7a971983f126c4e9b8960f036e6fbe984009787cbbd7457a4
+
+pkgname = soundcloud-dl

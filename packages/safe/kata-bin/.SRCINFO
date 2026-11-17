@@ -1,0 +1,21 @@
+pkgbase = kata-bin
+	pkgdesc = Local-first issue tracking for AI-assisted software work, with an agent-friendly CLI and human-facing TUI.
+	pkgver = 0.23.0
+	pkgrel = 1
+	url = https://github.com/kenn-io/kata
+	arch = x86_64
+	arch = aarch64
+	license = MIT
+	provides = kata
+	conflicts = kata
+	options = !strip
+	source = README-0.23.0.md::https://raw.githubusercontent.com/kenn-io/kata/v0.23.0/README.md
+	source = LICENSE-0.23.0::https://raw.githubusercontent.com/kenn-io/kata/v0.23.0/LICENSE
+	sha256sums = d2376a54947ecd1e34ef2d8eff17760b35a45d5e9ae18bffc6454467feff576e
+	sha256sums = 77b16a7a87405e03d51a356a8f15f4e6aeaa36a63ffa67a8f96df3c5a2f63a27
+	source_x86_64 = kata-x86_64-0.23.0.tgz::https://github.com/kenn-io/kata/releases/download/v0.23.0/kata_0.23.0_linux_amd64.tar.gz
+	sha256sums_x86_64 = 6f869e780e1a2be1bde4c4c98ac520b810beb04498b095674780ffa2aec4669e
+	source_aarch64 = kata-aarch64-0.23.0.tgz::https://github.com/kenn-io/kata/releases/download/v0.23.0/kata_0.23.0_linux_arm64.tar.gz
+	sha256sums_aarch64 = 40d980fbc815018b83e9cecee3893060a265bbb696f844450fea56f531b5ba8d
+
+pkgname = kata-bin

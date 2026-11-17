@@ -1,0 +1,21 @@
+pkgbase = ntfysh
+	pkgdesc = Send push notifications to your phone or desktop using PUT/POST
+	pkgver = 2.38.1
+	pkgrel = 1
+	url = https://ntfy.sh
+	arch = x86_64
+	license = GPL2
+	makedepends = go
+	makedepends = git
+	makedepends = npm
+	makedepends = nodejs
+	conflicts = ntfysh-bin
+	conflicts = ntfy
+	backup = etc/ntfy/server.yml
+	backup = etc/ntfy/client.yml
+	source = ntfysh::git+https://github.com/binwiederhier/ntfy.git#tag=v2.38.1
+	source = ntfy.sysusers
+	b2sums = cd141149bfa72dc77acb80fe38dc45ec9860b7ca6c00850d347d33c8500c0ca5da387cca505692774606fdf837b8b076989da8db05e93557828cabdb16795996
+	b2sums = 958bdfc80eeb8ed62508593a94b379d7c099373a4ed2af3eaeedebdca05519378e2bc20940950db4f848be0575cebe16bcb79b794133e8f4467418f8e34278ca
+
+pkgname = ntfysh

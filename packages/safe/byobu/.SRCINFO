@@ -1,0 +1,17 @@
+pkgbase = byobu
+	pkgdesc = Enhanced tmux
+	pkgver = 7.23
+	pkgrel = 1
+	url = https://byobu.org/
+	arch = any
+	license = GPL-3.0-only
+	makedepends = gettext
+	makedepends = git
+	makedepends = setconf
+	depends = libnewt
+	depends = python
+	depends = tmux
+	source = git+https://github.com/dustinkirkland/byobu#tag=7.23
+	b2sums = 98f735fda31f1f01bb5bd1cf358a551a55214f79f319fe49e90bc25052a35833e2910e45ea0bee3e36e1cc9215c4229ce5a9767df8246c5fd5241a987ff1c62d
+
+pkgname = byobu

@@ -1,0 +1,60 @@
+# Maintainer: Anas Elgarhy <anas.elgarhy.dev@gmail.com>
+pkgname=zerobrew
+pkgver=0.4.2
+pkgrel=1
+pkgdesc='A drop-in, 5-20x faster, experimental Homebrew alternative.'
+arch=(
+    'x86_64'
+    'aarch64'
+)
+url='https://github.com/zerobrewhq/zerobrew'
+license=(
+    'MIT'
+    'Apache-2.0'
+)
+optdepends=('ruby: For building bottles from source')
+makedepends=(
+    'cargo'
+    'git'
+)
+options=(
+    '!lto'
+    '!debug'
+)
+provides=(
+    'zb'
+    'zbx'
+)
+conflicts=('zerobrew-git' 'zerobrew-bin')
+install=zerobrew.install
+source=(
+    "$pkgname-$pkgver.tar.gz::$url/archive/refs/tags/v$pkgver.tar.gz"
+    'zerobrew.install'
+)
+sha256sums=(
+    'c5c604cca5bc0feeb5eccb1b12a69af843401fe9f92fb8130921f4af2d304ad7'
+    '9092be5274ca2a0bf7193c58fb0cc63d7328bc8eb3d390db7aae3ab70ce02b39'
+)
+
+prepare() {
+    cd "$pkgname-$pkgver"
+    cargo fetch --locked --target "$CARCH-unknown-linux-gnu"
+}
+
+build() {
+    cd "$pkgname-$pkgver"
+    export RUSTUP_TOOLCHAIN=stable
+    export CARGO_TARGET_DIR=target
+    cargo build --release --frozen
+}
+
+package() {
+    cd "$pkgname-$pkgver"
+    install -Dm0755 'target/release/zb' "$pkgdir/usr/bin/zb"
+    install -Dm0755 'target/release/zbx' "$pkgdir/usr/bin/zbx"
+    install -Dm644 LICENSE-MIT.md "$pkgdir/usr/share/licenses/$pkgname/LICENSE-MIT"
+    install -Dm644 LICENSE-APACHE.md "$pkgdir/usr/share/licenses/$pkgname/LICENSE-APACHE"
+    install -Dm644 -t "$pkgdir/usr/share/doc/$pkgname/" README.md
+}
+
+# vim: ts=4 sw=4 et:

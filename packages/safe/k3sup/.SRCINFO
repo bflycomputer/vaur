@@ -1,0 +1,15 @@
+pkgbase = k3sup
+	pkgdesc = A tool to bootstrap K3s over SSH in < 60s
+	pkgver = 0.13.12
+	pkgrel = 1
+	url = https://github.com/alexellis/k3sup
+	arch = x86_64
+	license = MIT
+	makedepends = git
+	makedepends = go>=1.24
+	depends = glibc
+	depends = openssh
+	source = k3sup-0.13.12.tar.gz::https://github.com/alexellis/k3sup/archive/0.13.12.tar.gz
+	sha256sums = 35ce7ea737255a61329f60d1d078a11d7f50707580b1615acdc30b6f0a4c48bb
+
+pkgname = k3sup

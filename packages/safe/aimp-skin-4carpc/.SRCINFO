@@ -1,0 +1,17 @@
+pkgbase = aimp-skin-4carpc
+	pkgdesc = AIMP skin: 4CarPC v1.1 (by dundel)
+	pkgver = 20261014
+	pkgrel = 1
+	url = https://github.com/badcast/aimpskins
+	arch = any
+	license = custom
+	groups = AIMP_Skins
+	makedepends = libarchive
+	depends = aimp
+	noextract = aimp-skin-4carpc-462.archive
+	options = !strip
+	options = !debug
+	source = aimp-skin-4carpc-462.archive::https://aimp.ru/?do=catalog.download&id=462
+	sha256sums = SKIP
+
+pkgname = aimp-skin-4carpc

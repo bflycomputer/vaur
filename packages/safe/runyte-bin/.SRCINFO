@@ -1,0 +1,24 @@
+pkgbase = runyte-bin
+	pkgdesc = An editor-first, agent-ready terminal workspace for software development
+	pkgver = 0.4.5
+	pkgrel = 1
+	url = https://github.com/runyte/runyte
+	arch = x86_64
+	arch = aarch64
+	license = MPL-2.0
+	depends = glibc
+	depends = libgcc
+	depends = libxcb
+	depends = libxkbcommon
+	depends = libxkbcommon-x11
+	depends = hicolor-icon-theme
+	provides = runyte
+	provides = runed
+	conflicts = runyte
+	options = !strip
+	source_x86_64 = runyte-x86_64-0.4.5.txz::https://github.com/runyte/runyte/releases/download/v0.4.5/runyte-desktop-v0.4.5-x86_64-unknown-linux-gnu.tar.xz
+	sha256sums_x86_64 = 25301e070855dbfab4bce906b6fc74440bb3006ea93789ff1457cd1910cb3b1c
+	source_aarch64 = runyte-aarch64-0.4.5.txz::https://github.com/runyte/runyte/releases/download/v0.4.5/runyte-desktop-v0.4.5-aarch64-unknown-linux-gnu.tar.xz
+	sha256sums_aarch64 = b8425c7d9da388538dc895cd0f28f358287331be4e0ee9ebb34a3b5907173ee2
+
+pkgname = runyte-bin

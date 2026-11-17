@@ -1,0 +1,20 @@
+pkgbase = python-modelscope
+	pkgdesc = ModelScope: bring the notion of Model-as-a-Service to life.
+	pkgver = 1.40.1
+	pkgrel = 2
+	url = https://www.modelscope.cn/
+	arch = any
+	license = Apache
+	makedepends = python-pip
+	depends = python
+	depends = python-filelock
+	depends = python-requests>=2.25
+	depends = python-setuptools
+	depends = python-tqdm>=4.64.0
+	depends = python-urllib3>=1.26
+	depends = python-modelscope-hub
+	depends = python-build
+	source = git+https://github.com/modelscope/modelscope.git#tag=v1.40.1
+	sha512sums = SKIP
+
+pkgname = python-modelscope

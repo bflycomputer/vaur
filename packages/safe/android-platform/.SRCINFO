@@ -1,0 +1,19 @@
+pkgbase = android-platform
+	pkgdesc = Android SDK Platform, latest API
+	pkgver = 37.0_r02
+	pkgrel = 1
+	url = http://developer.android.com/sdk/index.html
+	arch = any
+	license = LicenseRef-custom
+	provides = android-platform-37.0
+	conflicts = android-platform-37.0
+	options = !strip
+	options = !debug
+	source = https://dl.google.com/android/repository/platform-37.0_r02.zip
+	source = package.xml
+	sha256sums = 840b23e827f96e64aea4c89a1194aac3dc5f6bad37edb231c5c795d890330e8d
+	sha256sums = cf8d623db9b8fb3112f2a15c6e1d246a85f300e04742c86f51819b998b77a499
+
+pkgname = android-platform
+	depends = android-sdk
+	depends = android-sdk-platform-tools

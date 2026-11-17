@@ -1,0 +1,92 @@
+pre_upgrade()
+{
+  echo "Note that the upgrade process doesn't update plugins installed manually. Outdated plugins might cause the upgrade to fail."
+  echo "visit https://documentation.wazuh.com/current/upgrade-guide/upgrading-central-components.html for more details"
+  echo "backup the existing Wazuh indexer security configuration files"
+  /usr/share/wazuh-indexer/bin/indexer-security-init.sh --options "-backup /etc/wazuh-indexer/opensearch-security -icl -nhnv"
+  systemctl stop wazuh-indexer
+  cp /etc/wazuh-indexer/jvm.options /etc/wazuh-indexer/jvm.options.old
+  echo "pre_upgrade finished"
+}
+
+post_upgrade()
+{
+  echo "Manually reapply any custom settings to the /etc/wazuh-indexer/jvm.options file, check /etc/wazuh-indexer/jvm.options.old"
+  /usr/share/wazuh-indexer/bin/indexer-security-init.sh
+  chown -R wazuh-indexer:wazuh-indexer /usr/share/wazuh-indexer/*
+  chown -R wazuh-indexer:wazuh-indexer /etc/wazuh-indexer/*
+  systemctl daemon-reload
+  systemctl start wazuh-indexer
+  echo "finished"
+}
+
+post_install()
+{
+  echo "=== POST-INSTALL ==="
+
+  # Create user and group
+  echo "Creating wazuh-indexer user and group..."
+  groupadd -f wazuh-indexer
+  id "wazuh-indexer" &>/dev/null || useradd --system -d /usr/share/wazuh-indexer -g wazuh-indexer -s /usr/bin/nologin wazuh-indexer
+
+  # Set permissions
+  echo "Setting permissions..."
+  chown -R wazuh-indexer:wazuh-indexer /usr/share/wazuh-indexer
+  chown -R wazuh-indexer:wazuh-indexer /etc/wazuh-indexer
+  chown -R wazuh-indexer:wazuh-indexer /var/log/wazuh-indexer
+  chown -R wazuh-indexer:wazuh-indexer /var/lib/wazuh-indexer
+
+  # Ensure tools are executable
+  chmod +x /usr/share/wazuh-indexer/plugins/opensearch-security/tools/wazuh-passwords-tool.sh 2>/dev/null || true
+  chmod +x /usr/share/wazuh-indexer/plugins/opensearch-security/tools/wazuh-certs-tool.sh 2>/dev/null || true
+
+  echo ""
+  echo "=========================================="
+  echo "  WAZUH INDEXER INSTALLATION COMPLETE"
+  echo "=========================================="
+  echo ""
+  echo "=== STEP 1: GENERATE CERTIFICATES (only once per cluster) ==="
+  echo ""
+  echo "A template config.yml has been installed at:"
+  echo "  /usr/share/wazuh-indexer/plugins/opensearch-security/tools/config.yml"
+  echo ""
+  echo "Copy and edit it with your nodes info:"
+  echo "  cp /usr/share/wazuh-indexer/plugins/opensearch-security/tools/config.yml ."
+  echo "  nano config.yml  # Edit IP addresses and node names"
+  echo ""
+  echo "Then generate certificates (reads ./config.yml, writes ./wazuh-certificates):"
+  echo "  /usr/share/wazuh-indexer/plugins/opensearch-security/tools/wazuh-certs-tool.sh -A"
+  echo "  tar -cvf wazuh-certificates.tar -C wazuh-certificates/ ."
+  echo ""
+  echo "  NOTE: the tool works on the CURRENT directory. Override with"
+  echo "        WAZUH_CERTS_DIR=/path or WAZUH_CERTS_CONFIG=/path/config.yml"
+  echo ""
+  echo "=== STEP 2: CONFIGURE OPENSEARCH ==="
+  echo ""
+  echo "Edit /etc/wazuh-indexer/opensearch.yml:"
+  echo "  - network.host: <YOUR_NODE_IP>"
+  echo "  - node.name: <YOUR_NODE_NAME>"
+  echo "  - cluster.initial_master_nodes: [\"<NODE_NAME>\"]"
+  echo ""
+  echo "=== STEP 3: DEPLOY CERTIFICATES ==="
+  echo ""
+  echo "  mkdir -p /etc/wazuh-indexer/certs"
+  echo "  tar -xf wazuh-certificates.tar -C /etc/wazuh-indexer/certs/ ./<NODE_NAME>.pem ./<NODE_NAME>-key.pem ./admin.pem ./admin-key.pem ./root-ca.pem --strip-components=1"
+  echo "  mv /etc/wazuh-indexer/certs/<NODE_NAME>.pem /etc/wazuh-indexer/certs/indexer.pem"
+  echo "  mv /etc/wazuh-indexer/certs/<NODE_NAME>-key.pem /etc/wazuh-indexer/certs/indexer-key.pem"
+  echo "  chmod 500 /etc/wazuh-indexer/certs && chmod 400 /etc/wazuh-indexer/certs/*"
+  echo "  chown -R wazuh-indexer:wazuh-indexer /etc/wazuh-indexer/certs"
+  echo ""
+  echo "=== STEP 4: START AND INITIALIZE ==="
+  echo ""
+  echo "  systemctl daemon-reload"
+  echo "  systemctl enable --now wazuh-indexer"
+  echo "  /usr/share/wazuh-indexer/bin/indexer-security-init.sh"
+  echo ""
+  echo "=== STEP 5: VERIFY ==="
+  echo ""
+  echo "  curl -k -u admin:admin https://<INDEXER_IP>:9200"
+  echo "  curl -k -u admin:admin https://<INDEXER_IP>:9200/_cat/nodes?v"
+  echo ""
+  echo "Documentation: https://documentation.wazuh.com/current/installation-guide/wazuh-indexer/step-by-step.html"
+}

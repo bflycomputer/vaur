@@ -1,0 +1,32 @@
+pkgbase = frida-tools
+	pkgdesc = CLI tools for Frida
+	pkgver = 14.11.0
+	pkgrel = 1
+	url = https://github.com/frida/frida-tools
+	arch = any
+	license = LGPL-2.0-or-later WITH WxWindows-exception-3.1
+	makedepends = meson
+	makedepends = ninja
+	makedepends = nodejs
+	makedepends = npm
+	makedepends = python-build
+	makedepends = python-installer
+	makedepends = python-setuptools
+	makedepends = python-wheel
+	depends = python
+	depends = python-colorama
+	depends = python-frida>=17.22.0
+	depends = python-frida<18
+	depends = python-prompt_toolkit
+	depends = python-pygments
+	depends = python-websockets>=17
+	depends = python-websockets<18
+	provides = python-frida-tools=14.11.0
+	conflicts = python-frida-tools
+	replaces = python-frida-tools
+	source = frida-tools-14.11.0.tar.gz::https://github.com/frida/frida-tools/archive/refs/tags/14.11.0.tar.gz
+	source = websockets-17.patch
+	b2sums = c1649938787276abd2e2b394f36c268be27507a12c996132fed9ebe144e10cf462538f15559abe41381779e4343953717562f61df711888edeea8ed93740c19a
+	b2sums = a411259c37883879719fe6c444eb50138e0ae78984e6014ce0d7b7dccc2899440dfb3de6aa41491630b411207d8aa2db56e2ea515cad8691c284cc2de5b32a6e
+
+pkgname = frida-tools

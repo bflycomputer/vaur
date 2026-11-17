@@ -1,0 +1,23 @@
+pkgbase = vmaf-git
+	pkgdesc = Perceptual video quality assessment algorithm based on multi-method fusion (git version)
+	pkgver = 3.2.0.r1.gac9467ff
+	pkgrel = 1
+	url = https://github.com/Netflix/vmaf/
+	arch = x86_64
+	license = BSD-2-Clause-Patent
+	checkdepends = vim
+	makedepends = git
+	makedepends = meson
+	makedepends = nasm
+	depends = glibc
+	depends = libgcc
+	depends = libstdc++
+	provides = vmaf
+	provides = libvmaf-git
+	conflicts = vmaf
+	conflicts = libvmaf-git
+	replaces = libvmaf-git
+	source = git+https://github.com/Netflix/vmaf.git
+	sha256sums = SKIP
+
+pkgname = vmaf-git

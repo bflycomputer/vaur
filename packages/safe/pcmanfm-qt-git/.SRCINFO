@@ -1,0 +1,25 @@
+pkgbase = pcmanfm-qt-git
+	pkgdesc = The LXQt file manager, Qt port of PCManFM
+	pkgver = 2.4.1.r16.g11cc9ab
+	pkgrel = 1
+	url = https://lxqt-project.org
+	arch = i686
+	arch = x86_64
+	arch = aarch64
+	license = GPL-2.0-only
+	makedepends = git
+	makedepends = lxqt-build-tools-git
+	makedepends = qt6-tools
+	depends = desktop-file-utils
+	depends = libfm-qt-git
+	depends = layer-shell-qt
+	optdepends = gvfs: Advanced data storage features like mounting without root, remote filesystems, encrypted filesystems, see https://github.com/lxqt/pcmanfm-qt/wiki.
+	optdepends = gvfs-mtp: MTP support (Media Transfer Protocol)
+	optdepends = lxqt-archiver: Archive management GUI.
+	optdepends = qt6-translations: Localized keyboard shortcuts in some languages (e.g. German).
+	provides = pcmanfm-qt=2.4.1.r16.g11cc9ab
+	conflicts = pcmanfm-qt
+	source = git+https://github.com/lxqt/pcmanfm-qt.git
+	sha256sums = SKIP
+
+pkgname = pcmanfm-qt-git

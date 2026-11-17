@@ -1,0 +1,17 @@
+pkgbase = libz-rs-sys
+	pkgdesc = A zlib implementation in Rust available as a C dynamic library
+	pkgver = 0.6.8
+	pkgrel = 2
+	url = https://trifectatech.org/projects/zlib-rs/
+	arch = i686
+	arch = x86_64
+	license = Zlib
+	makedepends = cargo
+	makedepends = cargo-c
+	depends = glibc
+	depends = libgcc
+	options = staticlibs
+	source = libz-rs-sys-0.6.8-src.tar.gz::https://github.com/trifectatechfoundation/zlib-rs/archive/refs/tags/v0.6.8.tar.gz
+	sha256sums = 10c2faddc8f0f150a4917c9641f49e350cb4c1ce187962bc88e7f7ce1411837e
+
+pkgname = libz-rs-sys

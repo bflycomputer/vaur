@@ -1,0 +1,26 @@
+pkgbase = access-irc
+	pkgdesc = Accessible IRC client with GTK3 and screen reader support
+	pkgver = 1.7.0
+	pkgrel = 1
+	url = https://github.com/destructatron/access-irc
+	arch = any
+	license = MIT
+	makedepends = python-build
+	makedepends = python-installer
+	makedepends = python-wheel
+	makedepends = python-setuptools
+	depends = python
+	depends = python-gobject
+	depends = python-miniirc
+	depends = python-pluggy
+	depends = gtk3
+	depends = at-spi2-core
+	depends = gst-plugins-base
+	depends = gst-plugins-good
+	depends = python-gtkspellcheck
+	optdepends = python-numpy: for sound generation
+	optdepends = python-scipy: for sound generation
+	source = access-irc-1.7.0.tar.gz::https://github.com/destructatron/access-irc/archive/refs/tags/v1.7.0.tar.gz
+	sha256sums = fa02cc159b883d96a63ed2813360c527422f433af22fca9b4f4b62a27221c72b
+
+pkgname = access-irc

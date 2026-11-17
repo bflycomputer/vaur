@@ -1,0 +1,27 @@
+pkgbase = android-x86-64-mariadb
+	pkgdesc = MariaDB client library (Android x86-64)
+	pkgver = 12.1.2
+	pkgrel = 2
+	url = https://mariadb.org/
+	arch = any
+	groups = android-mariadb
+	license = LGPL2.1
+	makedepends = android-cmake
+	depends = android-x86-64-curl
+	depends = android-x86-64-openssl
+	depends = android-x86-64-zlib
+	depends = android-x86-64-zstd
+	optdepends = android-x86-64-curl: for ha_s3 plugin
+	options = !strip
+	options = !buildflags
+	options = staticlibs
+	options = !emptydirs
+	source = https://rsync.osuosl.org/pub/mariadb/mariadb-12.1.2/source/mariadb-12.1.2.tar.gz
+	source = https://rsync.osuosl.org/pub/mariadb/mariadb-12.1.2/source/mariadb-12.1.2.tar.gz.asc
+	source = 0004-Dont-read-PEM-keys.patch
+	validpgpkeys = 177F4010FE56CA3336300305F1656F24C74CD1D8
+	md5sums = ccddcc219867b833521c279eb739191d
+	md5sums = SKIP
+	md5sums = 05ce29a22db5d51618eb62fd01cf77ed
+
+pkgname = android-x86-64-mariadb

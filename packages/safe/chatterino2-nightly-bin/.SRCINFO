@@ -1,0 +1,26 @@
+pkgbase = chatterino2-nightly-bin
+	pkgdesc = A chat client for Twitch.tv. (Nightly build)
+	pkgver = 2.5.6.20261101T031002
+	pkgrel = 1
+	url = https://github.com/chatterino/chatterino2
+	arch = x86_64
+	license = MIT
+	depends = gdk-pixbuf2
+	depends = glib2
+	depends = hicolor-icon-theme
+	depends = libglvnd
+	depends = libnotify
+	depends = openssl
+	depends = qt6-base
+	depends = qt6-imageformats
+	depends = qt6-svg
+	depends = hunspell
+	optdepends = streamlink: For piping streams to video players
+	optdepends = qt6-wayland: Wayland support
+	provides = chatterino
+	conflicts = chatterino
+	options = !strip
+	source = chatterino2-nightly-bin-2.5.6.20261101T031002.tar.zst::https://github.com/Chatterino/pkg/releases/download/nightly-20261101T031002/chatterino-arch-linux-x86_64.tar.zst
+	sha256sums = 754ca356268ba52e68ee8bec2f446e71fc6eca581d064d8290dbb57dfa7ee6aa
+
+pkgname = chatterino2-nightly-bin

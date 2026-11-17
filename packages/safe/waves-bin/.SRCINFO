@@ -1,0 +1,14 @@
+pkgbase = waves-bin
+	pkgdesc = Terminal music player with library browsing and queue management
+	pkgver = 0.1.50
+	pkgrel = 1
+	url = https://github.com/llehouerou/waves
+	arch = x86_64
+	license = GPL-3.0-only
+	depends = alsa-lib
+	provides = waves
+	conflicts = waves
+	source = https://github.com/llehouerou/waves/releases/download/v0.1.50/waves_0.1.50_linux_amd64.tar.gz
+	sha256sums = 66a8f880e099ee5cb7478032f9015ca3502a18a913412fd71f3f20f363d9fe60
+
+pkgname = waves-bin

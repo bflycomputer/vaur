@@ -1,0 +1,21 @@
+pkgbase = qt5-connectivity
+	pkgdesc = Provides access to Bluetooth hardware
+	pkgver = 5.15.19
+	pkgrel = 2
+	url = https://www.qt.io
+	arch = x86_64
+	arch = aarch64
+	groups = qt5
+	license = GPL3
+	license = LGPL3
+	license = FDL
+	license = custom
+	makedepends = qt5-declarative
+	makedepends = git
+	depends = qt5-base
+	depends = bluez-libs
+	optdepends = qt5-declarative: QML bindings
+	source = kde-qtconnectivity::git+https://invent.kde.org/qt/qt/qtconnectivity#commit=7e29434e06372efbb2127d0ef41538ff9aec1597
+	sha256sums = c5a10ded29439c4b5e475fd83b090674b8321c70e551c53ffeb65dd3bf002f7b
+
+pkgname = qt5-connectivity

@@ -1,0 +1,16 @@
+pkgbase = cargo-xwin
+	pkgdesc = Cross compile Cargo project to Windows MSVC target with ease
+	pkgver = 0.23.1
+	pkgrel = 1
+	url = https://github.com/rust-cross/cargo-xwin
+	arch = x86_64
+	arch = i686
+	arch = armv7h
+	arch = aarch64
+	license = MIT
+	makedepends = cargo
+	depends = libgcc
+	source = cargo-xwin-0.23.1.tar.gz::https://static.crates.io/crates/cargo-xwin/cargo-xwin-0.23.1.crate
+	b2sums = d81531a4bd683d2456abeca61f245317c029df8875ee0d04dcbc673220f5d933069418801f2f5369e0473da10b197a7d469621d214d7574695e2dfc9cb283ae3
+
+pkgname = cargo-xwin

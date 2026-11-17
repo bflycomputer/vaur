@@ -1,0 +1,18 @@
+pkgbase = primevideo
+	pkgdesc = Unnofficial Prime Videos desktop application
+	pkgver = 1.0.9
+	pkgrel = 1
+	url = https://gitlab.com/primevideo/application
+	arch = x86_64
+	license = GPL
+	makedepends = unzip
+	depends = electron-castlab-bin
+	depends = libelectron
+	depends = nss
+	depends = gtk3
+	depends = libxss
+	depends = git
+	source = https://gitlab.com/primevideo/application/-/archive/1.0.9/application-1.0.9.tar.bz2
+	sha256sums = ff4ce8ebb7bada6bf170a7bed77ec640fa0ad0a830d4240c345d784654604aed
+
+pkgname = primevideo

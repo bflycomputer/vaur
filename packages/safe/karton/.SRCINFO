@@ -1,0 +1,28 @@
+pkgbase = karton
+	pkgdesc = A libvirt-based Virtual Machine Manager for KDE
+	pkgver = git20260123
+	pkgrel = 1
+	url = https://invent.kde.org/sitter/karton
+	arch = x86_64
+	license = GPL-3.0-or-later
+	makedepends = extra-cmake-modules
+	makedepends = git
+	depends = gcc-libs
+	depends = glib2
+	depends = glibc
+	depends = kcoreaddons
+	depends = ki18n
+	depends = kiconthemes
+	depends = kirigami
+	depends = kirigami-addons
+	depends = libosinfo
+	depends = libvirt
+	depends = qqc2-desktop-style
+	depends = qt6-base
+	depends = qt6-declarative
+	depends = qt6-multimedia
+	depends = spice-gtk
+	source = git+https://invent.kde.org/sitter/karton#commit=07520e06f5a66e9cfe33a298a11e5482a2395aa0
+	sha256sums = d87b76c5df03a6f57f24c0fae79ce89d19da65549a616648929674fdbae6e020
+
+pkgname = karton

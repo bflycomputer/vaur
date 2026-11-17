@@ -1,0 +1,14 @@
+pkgbase = python-sysv_ipc
+	pkgdesc = System V IPC primitives (semaphores, shared memory and message queues) for Python
+	pkgver = 1.2.0
+	pkgrel = 1
+	url = http://semanchuk.com/philip/sysv_ipc/
+	arch = x86_64
+	arch = aarch64
+	license = BSD
+	makedepends = python-setuptools
+	depends = python
+	source = sysv_ipc-rel1.2.0::https://github.com/osvenskan/sysv_ipc/archive/refs/tags/rel1.2.0.tar.gz
+	sha512sums = 0c1b58248b1cec304288ab662f77023db7180c3b2d0477f2f26ed3ec2395f381a9b0d54174bb80e785819dbed53267165ccfb6fe87d160eff12d4431cce7b00e
+
+pkgname = python-sysv_ipc

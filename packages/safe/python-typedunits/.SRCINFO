@@ -1,0 +1,22 @@
+pkgbase = python-typedunits
+	pkgdesc = A fast units and dimensions library with support for static dimensionality checking and protobuffer serialization
+	pkgver = 0.0.2
+	pkgrel = 1
+	url = https://github.com/quantumlib/TypedUnits
+	arch = x86_64
+	license = Apache-2.0
+	checkdepends = python-pytest
+	makedepends = git
+	makedepends = python-build
+	makedepends = python-installer
+	makedepends = python-setuptools
+	makedepends = python-wheel
+	depends = cython
+	depends = python-attrs
+	depends = python-numpy
+	depends = python-protobuf
+	depends = python-pyparsing
+	source = typedunits::git+https://github.com/quantumlib/TypedUnits#tag=v0.0.2
+	b2sums = a1eb5710f7696ed9bc1f925edd0837eb534c83e24a7ede8f4e0e03c3e4a96c3db480d0401e4dce20dc731ab0e78e1a48356f3cac84f284a77f89972f06db8d24
+
+pkgname = python-typedunits

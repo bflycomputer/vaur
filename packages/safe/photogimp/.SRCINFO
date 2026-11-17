@@ -1,0 +1,14 @@
+pkgbase = photogimp
+	pkgdesc = GIMP config overlay that mimics Adobe Photoshop layout and shortcuts
+	pkgver = 3.1
+	pkgrel = 1
+	url = https://github.com/Diolinux/PhotoGIMP
+	arch = any
+	license = GPL-3.0-only
+	depends = gimp
+	source = photogimp-3.1.zip::https://github.com/Diolinux/PhotoGIMP/releases/download/3.1/PhotoGIMP-linux.zip
+	source = LICENSE-3.1::https://raw.githubusercontent.com/Diolinux/PhotoGIMP/3.1/LICENSE
+	sha256sums = bf0e1279870d40152beb3e702cf3e4e01a6892031a1ace5bc4a9b858894b584e
+	sha256sums = 3972dc9744f6499f0f9b2dbf76696f2ae7ad8af9b23dde66d6af86c9dfb36986
+
+pkgname = photogimp

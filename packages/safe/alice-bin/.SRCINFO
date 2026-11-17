@@ -1,0 +1,14 @@
+pkgbase = alice-bin
+	pkgdesc = Meta package providing the latest stable Alice build (Alice 3)
+	pkgver = 3
+	pkgrel = 1
+	epoch = 1
+	url = https://www.alice.org
+	install = alice-bin.install
+	arch = x86_64
+	license = LicenseRef-Alice3-EULA
+	license = LicenseRef-LookingGlass-EULA
+	license = LicenseRef-TheSimsTM2ArtAsset-EULA
+	depends = alice3-bin
+
+pkgname = alice-bin

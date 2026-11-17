@@ -1,0 +1,20 @@
+pkgbase = meh-git
+	pkgdesc = A minimal image viewer using raw XLib.
+	pkgver = 0.3.58.g8a89769
+	pkgrel = 2
+	url = http://www.johnhawthorn.com/meh/
+	arch = i686
+	arch = x86_64
+	arch = pentium4
+	license = custom:MIT
+	makedepends = git
+	depends = libxext
+	depends = libjpeg-turbo
+	depends = giflib
+	depends = libpng
+	optdepends = imagemagick
+	conflicts = meh
+	source = git+https://github.com/andreasbaumann/meh.git#commit=8a897699a709bc1c8febbc5d936fb720fc04726d
+	md5sums = SKIP
+
+pkgname = meh-git

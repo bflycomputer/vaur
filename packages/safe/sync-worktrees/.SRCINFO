@@ -1,0 +1,20 @@
+pkgbase = sync-worktrees
+	pkgdesc = Git cli tool for managing worktrees
+	pkgver = 7.2.3
+	pkgrel = 1
+	url = https://github.com/yordan-kanchelov/sync-worktrees
+	arch = x86_64
+	license = MIT
+	makedepends = npm
+	makedepends = jq
+	depends = nodejs
+	provides = sync-worktrees
+	noextract = sync-worktrees-7.2.3.tgz
+	options = !strip
+	options = emptydirs
+	options = staticlibs
+	options = zipman
+	source = sync-worktrees-7.2.3.tgz::https://registry.npmjs.org/sync-worktrees/-/sync-worktrees-7.2.3.tgz
+	b2sums = e4f39e17b63b645f539a4cb1ee75047b6e7429eb550b83be2b20a2c37f9228ab6b0b831bf3cfcee2eee725c25e8514a9c430d76cb359bccad17b8a6a28f3413d
+
+pkgname = sync-worktrees

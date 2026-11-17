@@ -1,0 +1,36 @@
+pkgbase = red-meta
+	pkgdesc = Red is a next-generation programming language strongly inspired by REBOL
+	pkgver = 2026.01.23.23418b4cb
+	pkgrel = 1
+	url = https://www.red-lang.org
+	arch = i686
+	arch = x86_64
+	license = custom:BSD-3-Clause
+	license = custom:BSL-1.0
+	makedepends = gendesk
+	makedepends = curl
+	depends = lib32-curl
+	source = red-view-23jan26-23418b4cb::https://static.red-lang.org/dl/auto/linux/red-view-23jan26-23418b4cb
+	source = red-cli-23jan26-23418b4cb::https://static.red-lang.org/dl/auto/linux/red-23jan26-23418b4cb
+	source = red-toolchain-23jan26-23418b4cb::https://static.red-lang.org/dl/auto/linux/red-toolchain-23jan26-23418b4cb
+	sha256sums = 35abcc3a02534c5e538fa0829caac15bef61878b3b228c32135b34a469dad1d7
+	sha256sums = 3fe435e602f822e224b526c3760e448d2a28399a915d2b09cd0bde030a0b7246
+	sha256sums = 810a42b64a085e30b464659a96c19cb334e44d9f5a35da416519254f758984cd
+
+pkgname = red-view
+	pkgdesc = Red is a next-generation programming language strongly inspired by REBOL (GUI)
+	groups = red-bin
+	depends = lib32-curl
+	depends = lib32-gtk3
+
+pkgname = red-cli
+	pkgdesc = Red is a next-generation programming language strongly inspired by REBOL (CLI)
+	groups = red-bin
+	depends = lib32-curl
+	depends = lib32-gdk-pixbuf2
+	provides = red
+	conflicts = red
+
+pkgname = red-toolchain
+	pkgdesc = Red is a next-generation programming language strongly inspired by REBOL (Compiler)
+	groups = red-bin

@@ -1,0 +1,14 @@
+pkgbase = libjson
+	pkgdesc = A JSON parser and printer library in C
+	pkgver = 0.8.r54.ga63d882
+	pkgrel = 1
+	url = https://github.com/vincenthz/libjson
+	arch = i686
+	arch = x86_64
+	license = LGPL-2.1-only
+	depends = glibc
+	provides = libjson.so
+	source = libjson-0.8.r54.ga63d882.tar.gz::https://github.com/vincenthz/libjson/archive/a63d8823b492477cc10ccd5edc6d79d2a34be585.tar.gz
+	sha256sums = cf15f01baaa9102ffde0dcdd76b735a1230c4216367ef3fa4370200886df03e3
+
+pkgname = libjson

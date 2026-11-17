@@ -1,0 +1,23 @@
+pkgbase = v2-bin
+	pkgdesc = A local-first, privacy oriented rich text editor with Git-style version control
+	pkgver = 0.18.5
+	pkgrel = 1
+	url = https://v2editor.com
+	arch = x86_64
+	arch = aarch64
+	license = AGPL-3.0-only
+	depends = glibc
+	depends = wasi-libc
+	depends = zlib
+	depends = libz.so
+	optdepends = libappindicator-gtk3: tray icon support
+	provides = v2=0.18.5
+	conflicts = v2
+	options = !strip
+	options = !debug
+	source_x86_64 = https://github.com/oktana-coop/v2/releases/download/v0.18.5/v2-0.18.5-x86_64.AppImage
+	sha256sums_x86_64 = 012a71e17509301e706925bf7ada86e5470c362d2edd039b1396e4dfef7f4828
+	source_aarch64 = https://github.com/oktana-coop/v2/releases/download/v0.18.5/v2-0.18.5-arm64.AppImage
+	sha256sums_aarch64 = 1b8a4d593b2e0a2c9c4b63e3b6b1f4a43c24d282e732f1b832a366a6da4717fc
+
+pkgname = v2-bin

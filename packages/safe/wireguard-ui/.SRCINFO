@@ -1,0 +1,30 @@
+pkgbase = wireguard-ui
+	pkgdesc = Web user interface to manage your WireGuard setup
+	pkgver = 0.6.2
+	pkgrel = 11
+	url = https://github.com/ngoduykhanh/wireguard-ui
+	install = wireguard-ui.install
+	arch = x86_64
+	license = MIT
+	makedepends = git
+	makedepends = go
+	makedepends = npm
+	makedepends = yarn
+	depends = glibc
+	depends = wireguard-tools
+	options = !debug
+	backup = usr/bin/wgiptables
+	source = wireguard-ui::git+https://github.com/ngoduykhanh/wireguard-ui.git#tag=v0.6.2
+	source = wireguard-ui.service
+	source = 99-wg.conf
+	source = wgui.path
+	source = wgui.service
+	source = wgiptables.sh
+	b2sums = a27023b174ef3a5f9544e43e35916241c3499234e346d0c838dd6318040d287bec7df1050d07b079d1e2ebd44b4aed7a35ea12540a036e09e7c07e19d541d3e8
+	b2sums = 89d9e0ccc55a2b01b7625ddc7da70a260960c77e1fc2c876cd92934e41bb59bef2097af56813ab8cad1f8db7dc596fd5500f324722b626abeb4a8fa4b303a703
+	b2sums = 9c018527a70120edbf2bd70279e61c1f257158e70f7c74d73ed74ec449b02538bae2ccacb722106eb66002e8704d51ffc279052f3e590691102d6577db346923
+	b2sums = d7ea6f2c405abd6b2a07e6c216387e8eb085476899e8bf6101cbed41115934816d0362e2030e3165b481314d65b88adcc5bd4928071e34ceb602fa45ffe1db4d
+	b2sums = f7045f01d73757129cc98675d7fa87b477b780548fe2d72562c2aef33bdfb87c661fd6306c6e55a1d757f9c920bbcdc80f38f32b2a38df7029e5413ddc0b03aa
+	b2sums = a71cb02226b039b569cf22e7f1be6a9b5ec3cf096128b3a091141ca15192c59ef2c7f4989d04532ccdf6df1ce5f59ed1d4026a069793c343dd208332ee2f744a
+
+pkgname = wireguard-ui

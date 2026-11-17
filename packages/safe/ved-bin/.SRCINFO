@@ -1,0 +1,23 @@
+pkgbase = ved-bin
+	pkgdesc = The verbose ed — a drop-in compatible ed clone with friendly errors, written in pure-stdlib Rust
+	pkgver = 0.3.0
+	pkgrel = 1
+	url = https://github.com/excelano/ved
+	arch = x86_64
+	arch = aarch64
+	license = MIT
+	depends = glibc
+	depends = libgcc
+	provides = ved
+	conflicts = ved
+	options = !strip
+	source = README-0.3.0.md::https://raw.githubusercontent.com/excelano/ved/v0.3.0/README.md
+	source = LICENSE-0.3.0::https://raw.githubusercontent.com/excelano/ved/v0.3.0/LICENSE
+	sha256sums = 5143564c65e6703021dd682d38971bdf776b6413f4d896db39653f03ef6d616f
+	sha256sums = 3f497ab835deeb8c179da91c333f2e0be83b27bf1d2dadcc76a625f6c8da8405
+	source_x86_64 = ved-x86_64-0.3.0.deb::https://github.com/excelano/ved/releases/download/v0.3.0/ved_0.3.0-1_amd64.deb
+	sha256sums_x86_64 = 16e3362afcbf753b403bc23304b7f1d2c85b80dfb5022ceceb4e94e54243faa3
+	source_aarch64 = ved-aarch64-0.3.0.deb::https://github.com/excelano/ved/releases/download/v0.3.0/ved_0.3.0-1_arm64.deb
+	sha256sums_aarch64 = edbac4956b777ba9f1b2d678a7ce22f0b157bc9e6abdaab020e567c443af839b
+
+pkgname = ved-bin

@@ -1,0 +1,24 @@
+pkgbase = include-what-you-use
+	pkgdesc = A tool for use with clang to analyze #includes in C and C++ source files
+	pkgver = 0.27
+	pkgrel = 2
+	url = https://include-what-you-use.org
+	install = iwyu.install
+	arch = x86_64
+	license = LicenseRef-LLVM-Release-License
+	makedepends = cmake
+	makedepends = clang>=23.1
+	makedepends = clang<24.0
+	makedepends = llvm>=23.1
+	makedepends = llvm<24.0
+	makedepends = ninja
+	depends = clang-libs>=23.1
+	depends = clang-libs<24.0
+	depends = python3
+	depends = libstdc++
+	depends = glibc
+	depends = llvm-libs
+	source = include-what-you-use-0.27.tar.gz::https://github.com/include-what-you-use/include-what-you-use/archive/0.27.tar.gz
+	sha512sums = 82c04eaee610488a266938ef050fc169c66ac7624a12ec40afbfbeabcd7aedcf1387186ffb9f3c0ba665998e5c686d51fb8800d928e7074e8dc8a86336e074ec
+
+pkgname = include-what-you-use

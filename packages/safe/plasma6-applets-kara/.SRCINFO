@@ -1,0 +1,24 @@
+pkgbase = plasma6-applets-kara
+	pkgdesc = KDE Plasma Pager Applet
+	pkgver = 1.1.0
+	pkgrel = 1
+	url = https://github.com/dhruv8sh/kara
+	arch = any
+	license = GPL-3.0-only
+	makedepends = git
+	makedepends = base-devel
+	makedepends = cmake
+	makedepends = extra-cmake-modules
+	makedepends = qt6-base
+	makedepends = qt6-declarative
+	makedepends = kwin
+	makedepends = libplasma
+	makedepends = plasma-activities
+	makedepends = plasma-workspace
+	makedepends = vulkan-headers
+	provides = plasma6-applets-kara
+	conflicts = plasma6-applets-kara-git
+	source = plasma6-applets-kara-1.1.0.tar.gz::https://github.com/dhruv8sh/kara/archive/refs/tags/v1.1.0.tar.gz
+	sha256sums = 36fde84ad0f6a984f030b057cfa515cd0e0adc83ecaf50763a77cb2efee17aa2
+
+pkgname = plasma6-applets-kara

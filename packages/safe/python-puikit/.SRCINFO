@@ -1,0 +1,19 @@
+pkgbase = python-puikit
+	pkgdesc = Capability-based Python UI framework with TUI and GUI backends
+	pkgver = 1.26.0
+	pkgrel = 1
+	url = https://github.com/crftwr/puikit
+	arch = any
+	license = MIT
+	makedepends = python-setuptools
+	makedepends = python-wheel
+	makedepends = python-build
+	makedepends = python-installer
+	depends = python
+	depends = python-pillow
+	depends = python-pygments
+	depends = python-numpy
+	source = puikit-1.26.0.tar.gz::https://github.com/crftwr/puikit/archive/refs/tags/v1.26.0.tar.gz
+	sha256sums = c25e505c5318c69bc28b04c6fb7b993179ea129408e307cf2052c5ca1262a084
+
+pkgname = python-puikit

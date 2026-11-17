@@ -1,0 +1,21 @@
+pkgbase = elio
+	pkgdesc = Snappy, batteries-included terminal file manager with rich previews, inline images, bulk actions, and trash support
+	pkgver = 1.15.0
+	pkgrel = 1
+	url = https://elio-fm.github.io/
+	arch = x86_64
+	license = MIT
+	makedepends = cargo
+	depends = gcc-libs
+	depends = hicolor-icon-theme
+	optdepends = poppler: PDF metadata and rendered page previews
+	optdepends = ffmpeg: audio/video metadata, artwork, thumbnails, and ffprobe support
+	optdepends = resvg: SVG rasterization
+	optdepends = 7zip: archive and comic archive preview fallback
+	optdepends = libarchive: archive and ISO listing fallback through bsdtar
+	conflicts = elio-bin
+	options = !lto
+	source = elio-1.15.0.crate::https://static.crates.io/crates/elio/elio-1.15.0.crate
+	sha256sums = 7e841699a5b32c143b3bb1aba9eb0277d48bf9d2993b974b04ee5f0c19d5dfb1
+
+pkgname = elio

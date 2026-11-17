@@ -1,0 +1,42 @@
+-------------------------------------------------------
+ Changelog    : wg-client
+ Tags         : 8.0.1 ➙ 8.0.5
+              : 2026-09-02 ➙ 2026-10-04
+              : 6 tags. See Docs for full changelog
+-------------------------------------------------------
+
+ 2026-10-04   : 8.0.5
+              - release 8.0.5
+                Sun Oct  4 06:14:30 AM EDT 2026
+                * Update Documentation
+                  * Now available on https://wg-client.readthedocs.io
+                * GUI
+                  * Migrate from PyQt6 to PySide6
+                  * Fix some GUI related warnings
+                    * Could not register app ID: Connection already associated with an application ID
+                    * Trying to disable 0xNNN but 0x0 is focused
+              - pre-release commit for readthedocs
+
+ 2026-09-10   : 8.0.4
+              - **8.0.4**
+            
+                * Change Arch package dependencies that have been renamed:
+            
+                  - pyconcurrent -> python-pyconcurrent
+ 2026-09-03   ⋯
+              - add .gitattributes to mark docs as docs so github treats as docs not code
+
+ 2026-09-03   : 8.0.3
+              - **8.0.3**
+            
+                * Typo in Readme
+
+ 2026-09-02   : 8.0.2
+              - **8.02**
+            
+                * Add missing dependency no PyCidr package used by the ssh listener
+
+ 2026-09-02   : 8.0.1
+              - meson tweak
+              - remove unused from meson.build
+              - add meson.options

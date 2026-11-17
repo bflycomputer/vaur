@@ -1,0 +1,20 @@
+pkgbase = revera
+	pkgdesc = The credit score for npm packages
+	pkgver = 1.0.0
+	pkgrel = 1
+	url = https://github.com/aaravmaloo/revera
+	arch = x86_64
+	license = MIT
+	makedepends = npm
+	makedepends = jq
+	depends = nodejs
+	provides = revera
+	noextract = revera-1.0.0.tgz
+	options = !strip
+	options = emptydirs
+	options = staticlibs
+	options = zipman
+	source = revera-1.0.0.tgz::https://registry.npmjs.org/@aaravmaloo/revera/-/revera-1.0.0.tgz
+	b2sums = 73d75d2facfd241f52153d00114b40994055840ca87c2e6ad435dbdbd014e09da3dba640314c1b4d19c0b802ba399c4f369806036de6f7fe37e054b817b584d4
+
+pkgname = revera

@@ -1,0 +1,18 @@
+pkgbase = mingw-w64-sdl3
+	pkgdesc = A library for portable low-level access to a video framebuffer, audio output, mouse, and keyboard (Version 3) (mingw-w64)
+	pkgver = 3.4.20
+	pkgrel = 1
+	url = http://libsdl.org
+	arch = any
+	license = Zlib
+	makedepends = mingw-w64-cmake
+	makedepends = ninja
+	depends = mingw-w64-crt
+	options = !debug
+	options = !buildflags
+	options = !strip
+	options = staticlibs
+	source = https://github.com/libsdl-org/SDL/releases/download/release-3.4.20/SDL3-3.4.20.tar.gz
+	b2sums = b1ab897c59f99baff6c732ebdbe93e902b6bd79ec9e37c2720229b87d836b0c60b822264a11ffb287ce16744da6b14017a65b661d0c0a69d8877cb9726e22725
+
+pkgname = mingw-w64-sdl3

@@ -1,0 +1,17 @@
+pkgbase = quake4-data-gog
+	pkgdesc = Quake 4 data via GOG
+	pkgver = 1
+	pkgrel = 3
+	url = https://www.gog.com/game/quake_4
+	arch = any
+	license = custom
+	makedepends = innoextract
+	makedepends = icoutils
+	provides = quake4-data
+	conflicts = quake4-data-steam
+	source = setup_quake_iv_1.4.3_lang_update_(63131).exe::gogdownloader://quake_4_game/en1installer0
+	source = setup_quake_iv_1.4.3_lang_update_(63131)-1.bin::gogdownloader://quake_4_game/en1installer1
+	sha256sums = b0602978c112116377094c45aa26eb51753bcad4bda8fe3f1016118c154bc8f5
+	sha256sums = d3870c9dd56a5189acda1330b76d21897a5dcd515880a888586380f4ea2e5ea7
+
+pkgname = quake4-data-gog

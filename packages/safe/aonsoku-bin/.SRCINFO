@@ -1,0 +1,23 @@
+pkgbase = aonsoku-bin
+	pkgdesc = A modern desktop client for Navidrome/Subsonic servers built with React and Electron
+	pkgver = 0.15.0
+	pkgrel = 1
+	url = https://github.com/victoralvesf/aonsoku
+	install = aonsoku-bin.install
+	arch = x86_64
+	license = MIT
+	depends = gtk3
+	depends = libnotify
+	depends = nss
+	depends = libxss
+	depends = libxtst
+	depends = xdg-utils
+	depends = util-linux-libs
+	depends = libsecret
+	depends = libappindicator
+	options = !strip
+	options = !emptydirs
+	source_x86_64 = https://github.com/victoralvesf/aonsoku/releases/download/v0.15.0/Aonsoku-v0.15.0-linux-amd64.deb
+	sha256sums_x86_64 = 51d5eaf65f8018f2983cf235842d11b5fef192ffdce247227e22004b7b8f2e04
+
+pkgname = aonsoku-bin

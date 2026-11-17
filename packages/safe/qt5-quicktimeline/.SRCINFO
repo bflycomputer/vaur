@@ -1,0 +1,17 @@
+pkgbase = qt5-quicktimeline
+	pkgdesc = Qt module for keyframe-based timeline construction
+	pkgver = 5.15.19
+	pkgrel = 2
+	url = https://www.qt.io
+	arch = x86_64
+	groups = qt5
+	license = GPL3
+	license = LGPL3
+	license = FDL
+	license = custom
+	makedepends = git
+	depends = qt5-declarative
+	source = kde-qtquicktimeline::git+https://invent.kde.org/qt/qt/qtquicktimeline#commit=ea9d6c4d5a0a172b4778e8f37d694d02aab83f37
+	sha256sums = 64a5631fd4313ccb3a61942d4a4f5ac077a1cb8ddce242aabff82479ac5385af
+
+pkgname = qt5-quicktimeline

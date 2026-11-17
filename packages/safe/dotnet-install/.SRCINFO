@@ -1,0 +1,13 @@
+pkgbase = dotnet-install
+	pkgdesc = Script used to install the .NET SDK and the shared runtime
+	pkgver = v1
+	pkgrel = 2
+	url = https://dot.net/v1/dotnet-install.sh
+	arch = any
+	license = MIT
+	depends = curl
+	depends = bash
+	source = dotnet-install::https://dot.net/v1/dotnet-install.sh
+	md5sums = d068b72ce751209caa65c809cdc2906d
+
+pkgname = dotnet-install

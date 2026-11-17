@@ -1,0 +1,17 @@
+pkgbase = chatbox-bin
+	pkgdesc = User-friendly Desktop Client App for AI Models/LLMs (GPT, Claude, Gemini, Ollama...)
+	pkgver = 1.23.5
+	pkgrel = 1
+	url = https://chatboxai.app
+	arch = x86_64
+	license = GPL-3.0
+	depends = fuse2
+	provides = chatbox-bin
+	conflicts = chatbox-bin
+	conflicts = chatbox-git
+	noextract = Chatbox-1.23.5-x86_64.AppImage
+	options = !strip
+	source = https://download.chatboxai.app/releases/Chatbox-1.23.5-x86_64.AppImage
+	sha512sums = a07153ac751f09452d1545f82b0e822ce1207c24633b74f37676892d5437ad693376c3f55d24de76e0c63139650317c179844ca3c15dc380a6fd3ce11cd1e595
+
+pkgname = chatbox-bin

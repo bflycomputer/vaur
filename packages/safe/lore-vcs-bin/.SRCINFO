@@ -1,0 +1,15 @@
+pkgbase = lore-vcs-bin
+	pkgdesc = Lore is a next-generation, open source version control system
+	pkgver = 0.10.1
+	pkgrel = 1
+	url = https://github.com/EpicGames/lore
+	arch = x86_64
+	license = MIT
+	depends = glibc
+	depends = libgcc
+	provides = lore-vcs
+	conflicts = lore-vcs
+	source = https://github.com/EpicGames/lore/releases/download/v0.10.1/lore-v0.10.1-x86_64-unknown-linux-gnu.tar.gz
+	sha256sums = 957ff46b16cb10b02fb3315cc887e6807357297df7fff314ae0ecdb13bcdb9dd
+
+pkgname = lore-vcs-bin

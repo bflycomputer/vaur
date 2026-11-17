@@ -1,0 +1,25 @@
+pkgbase = aurc
+	pkgdesc = Fast Easy way to Install and Update Aur and Non-Aur Arch Linux Packages!
+	pkgver = 2.5.8
+	pkgrel = 2
+	url = https://github.com/resslr/aurc
+	arch = i686
+	arch = x86_64
+	arch = arm
+	arch = armv7h
+	arch = armv6h
+	arch = aarch64
+	license = GPL3
+	makedepends = git
+	depends = less
+	depends = pacman
+	depends = curl
+	depends = git
+	depends = tar
+	depends = json-c
+	optdepends = sudo: privilege elevation
+	optdepends = doas: privilege elevation
+	source = git+https://github.com/resslr/aurc.git#tag=2.5.8
+	sha256sums = SKIP
+
+pkgname = aurc

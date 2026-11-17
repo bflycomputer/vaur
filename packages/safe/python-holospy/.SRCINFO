@@ -1,0 +1,22 @@
+pkgbase = python-holospy
+	pkgdesc = Analysis of (off-axis) electron holography data with HyperSpy
+	pkgver = 0.4.0
+	pkgrel = 1
+	url = http://hyperspy.org/holospy
+	arch = any
+	license = GPL-3.0-or-later
+	makedepends = python-setuptools
+	makedepends = python-setuptools-scm
+	makedepends = python-wheel
+	makedepends = python-build
+	makedepends = python-installer
+	depends = python
+	depends = python-hyperspy>=2.4
+	depends = python-lazy-loader>=0.1
+	depends = python-numpy>=1.20.0
+	depends = python-scipy>=1.5.0
+	provides = holospy
+	source = https://github.com/hyperspy/holospy/archive/v0.4.0.tar.gz
+	sha256sums = 422395209d049e89e247f1eb153d6cbf9779ab247ee129cfe7ac05e37cd0e080
+
+pkgname = python-holospy

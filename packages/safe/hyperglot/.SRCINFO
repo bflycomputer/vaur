@@ -1,0 +1,21 @@
+pkgbase = hyperglot
+	pkgdesc = A database and tools for detecting language support in fonts
+	pkgver = 0.8.2
+	pkgrel = 1
+	url = https://github.com/rosettatype/hyperglot
+	arch = any
+	license = GPL-3.0-only
+	makedepends = python-build
+	makedepends = python-installer
+	makedepends = python-wheel
+	makedepends = python-setuptools
+	depends = python
+	depends = python-click
+	depends = python-colorlog
+	depends = python-fonttools
+	depends = python-unicodedata2
+	depends = python-yaml
+	source = https://github.com/rosettatype/hyperglot/archive/0.8.2/hyperglot-0.8.2.tar.gz
+	sha256sums = 0e41da89a3cd9edd0e88b6042a886dfba8ea9173ec0d67234c775e4eac774aca
+
+pkgname = hyperglot

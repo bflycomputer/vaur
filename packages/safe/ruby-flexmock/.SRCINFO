@@ -1,0 +1,15 @@
+pkgbase = ruby-flexmock
+	pkgdesc = Flexible mocking for Ruby testing
+	pkgver = 3.0.2
+	pkgrel = 1
+	url = https://github.com/doudou/flexmock
+	arch = any
+	license = MIT
+	makedepends = git
+	makedepends = rubygems
+	depends = ruby
+	options = !emptydirs
+	source = git+https://github.com/doudou/flexmock.git#tag=v3.0.2
+	sha256sums = ddaf16acffffa72bc66ae60fb1713cfe906ad1548bc18343f225b5a4cb4aea94
+
+pkgname = ruby-flexmock

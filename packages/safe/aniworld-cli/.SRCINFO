@@ -1,0 +1,21 @@
+pkgbase = aniworld-cli
+	pkgdesc = CLI tool to browse and stream anime from aniworld.to
+	pkgver = 1.1.0
+	pkgrel = 1
+	url = https://github.com/dxmoc/aniworld-cli
+	arch = any
+	license = GPL-3.0-or-later
+	depends = bash
+	depends = curl
+	depends = sed
+	depends = grep
+	depends = fzf
+	depends = nodejs
+	optdepends = mpv: video playback (recommended)
+	optdepends = vlc: alternative video player
+	optdepends = yt-dlp: enhanced video extraction
+	optdepends = jq: better JSON parsing
+	source = aniworld-cli-1.1.0.tar.gz::https://github.com/dxmoc/aniworld-cli/archive/refs/tags/v1.1.0.tar.gz
+	sha256sums = SKIP
+
+pkgname = aniworld-cli

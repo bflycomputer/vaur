@@ -1,0 +1,23 @@
+pkgbase = xdg-desktop-portal-shana
+	pkgdesc = A filechooser portal backend for any desktop environment
+	pkgver = 0.3.17
+	pkgrel = 1.0
+	url = https://github.com/Decodetalkers/xdg-desktop-portal-shana
+	install = xdg-desktop-portal-shana.install
+	arch = x86_64
+	arch = aarch64
+	license = MIT
+	makedepends = git
+	makedepends = ninja
+	makedepends = meson
+	makedepends = rust
+	depends = xdg-desktop-portal
+	optdepends = xdg-desktop-portal-gnome: provide gnome backend
+	optdepends = xdg-desktop-portal-kde: provide kde backend
+	optdepends = xdg-desktop-portal-gtk: provide gtk backend
+	optdepends = xdg-desktop-portal-lxqt: provide lxqt backend
+	provides = xdg-desktop-portal-impl
+	source = xdg-desktop-portal-shana-v0.3.17.tar.gz::https://github.com/Decodetalkers/xdg-desktop-portal-shana/archive/refs/tags/v0.3.17.tar.gz
+	sha256sums = dbbc5d13d20b09707d5442cbae1dfc69957e5192123bb6b7a9d40e5c8724fec4
+
+pkgname = xdg-desktop-portal-shana

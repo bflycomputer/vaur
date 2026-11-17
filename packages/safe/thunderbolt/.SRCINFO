@@ -1,0 +1,31 @@
+pkgbase = thunderbolt
+	pkgdesc = Privacy-respecting AI chat client. AI You Control: Choose your models. Own your data. Eliminate vendor lock-in.
+	pkgver = 0.1.148
+	pkgrel = 1
+	url = https://github.com/thunderbird/thunderbolt
+	arch = x86_64
+	arch = aarch64
+	license = MPL-2.0
+	makedepends = bun>=1.2
+	makedepends = cargo
+	makedepends = cmake
+	makedepends = librsvg
+	depends = cairo
+	depends = gdk-pixbuf2
+	depends = glib2
+	depends = gtk3
+	depends = hicolor-icon-theme
+	depends = libappindicator-gtk3
+	depends = libsoup3
+	depends = openssl
+	depends = pango
+	depends = webkit2gtk-4.1
+	optdepends = xdg-utils
+	conflicts = thunderbolt-bin
+	conflicts = thunderbolt-git
+	options = !lto
+	options = !strip
+	source = thunderbolt-0.1.148.tar.gz::https://github.com/thunderbird/thunderbolt/archive/refs/tags/v0.1.148.tar.gz
+	sha256sums = 46e840abb45c4939f836ed1f1358c15d64512c036859850d6fdd3dadf4829add
+
+pkgname = thunderbolt

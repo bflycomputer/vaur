@@ -1,0 +1,25 @@
+pkgbase = wangle
+	pkgdesc = C++ networking library providing client/server abstractions for building services
+	pkgver = 2025.11.24.00
+	pkgrel = 1
+	url = https://github.com/facebook/wangle
+	arch = x86_64
+	license = Apache-2.0
+	checkdepends = expat
+	makedepends = boost
+	makedepends = cmake
+	makedepends = gtest
+	depends = double-conversion
+	depends = fizz=2025.11.24.00
+	depends = fmt
+	depends = folly=2025.11.24.00
+	depends = gcc-libs
+	depends = gflags
+	depends = glibc
+	depends = google-glog
+	depends = openssl
+	provides = libwangle.so
+	source = wangle-2025.11.24.00.tar.gz::https://github.com/facebook/wangle/archive/v2025.11.24.00.tar.gz
+	sha256sums = 9780e9628571e655f0528e8d6b85c24304eb2df54af7e6bc733496b5e0f30bb9
+
+pkgname = wangle

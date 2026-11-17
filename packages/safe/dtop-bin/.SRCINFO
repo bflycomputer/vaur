@@ -1,0 +1,19 @@
+pkgbase = dtop-bin
+	pkgdesc = Terminal dashboard for Docker
+	pkgver = 0.11.1
+	pkgrel = 1
+	url = https://github.com/amir20/dtop
+	arch = x86_64
+	arch = aarch64
+	license = MIT
+	depends = glibc
+	depends = gcc-libs
+	provides = dtop
+	conflicts = dtop
+	options = !strip
+	source_x86_64 = dtop-x86_64-0.11.1.tar.gz::https://github.com/amir20/dtop/releases/download/v0.11.1/dtop-x86_64-unknown-linux-gnu.tar.gz
+	sha256sums_x86_64 = 1100c9305a0eb517c751eea3c6aeaf0cc877c6981eedc7403727f7be50e0a622
+	source_aarch64 = dtop-aarch64-0.11.1.tar.gz::https://github.com/amir20/dtop/releases/download/v0.11.1/dtop-aarch64-unknown-linux-gnu.tar.gz
+	sha256sums_aarch64 = 18acd0acdf139c5fd09498224edf22682a54c2d9b7962e08746e8ebd53cec4a2
+
+pkgname = dtop-bin

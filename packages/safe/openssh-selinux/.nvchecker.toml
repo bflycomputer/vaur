@@ -1,0 +1,7 @@
+[openssh]
+source = "regex"
+regex = 'openssh-\d+\.\d+p\d+\.tar.gz'
+url = "https://ftp.openbsd.org/pub/OpenBSD/OpenSSH/portable/"
+prefix = "openssh-"
+from_pattern = '\.tar\.gz'
+to_pattern = ''

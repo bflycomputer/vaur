@@ -1,0 +1,20 @@
+pkgbase = umm
+	pkgdesc = Ask questions in your terminal
+	pkgver = 0.3.2
+	pkgrel = 1
+	url = https://github.com/hexxt-git/umm
+	arch = x86_64
+	license = MIT
+	makedepends = npm
+	makedepends = jq
+	depends = nodejs
+	provides = umm
+	noextract = umm-0.3.2.tgz
+	options = !strip
+	options = emptydirs
+	options = staticlibs
+	options = zipman
+	source = umm-0.3.2.tgz::https://registry.npmjs.org/@hexxt/umm/-/umm-0.3.2.tgz
+	b2sums = 7c286e4ab14e86ea0f3ee51e11d98954f290a38cd77929205d0382aa70913316175f40ded9ea79efb70b6135852375c6d05c70fedbf12b970be400510c72051b
+
+pkgname = umm
