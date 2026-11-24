@@ -1,0 +1,26 @@
+pkgbase = r-adimpute
+	pkgdesc = Adaptive Dropout Imputer (ADImpute)
+	pkgver = 1.22.0
+	pkgrel = 1
+	url = https://bioconductor.org/packages/ADImpute
+	arch = any
+	license = GPL
+	depends = r
+	depends = r-biocparallel
+	depends = r-checkmate
+	depends = r-data.table
+	depends = r-drimpute
+	depends = r-kernlab
+	depends = r-rsvd
+	depends = r-s4vectors
+	depends = r-saver
+	depends = r-singlecellexperiment
+	depends = r-summarizedexperiment
+	optdepends = r-biocstyle
+	optdepends = r-knitr
+	optdepends = r-rmarkdown
+	optdepends = r-testthat
+	source = https://bioconductor.org/packages/release/bioc/src/contrib/ADImpute_1.22.0.tar.gz
+	sha256sums = 60e11cb5d566b87c0ed2f453d9d1cf5cbad58cdadcfe780e4c312b33d492bd48
+
+pkgname = r-adimpute

@@ -1,0 +1,24 @@
+pkgbase = unifyterm-bin
+	pkgdesc = One terminal for Windows, macOS and Linux: the same Unix commands everywhere, a command history you can search as you type, pictures and markdown in the terminal
+	pkgver = 0.3.0
+	pkgrel = 1
+	url = https://github.com/newdee/unifyterm
+	arch = x86_64
+	license = MIT
+	depends = gcc-libs
+	depends = glibc
+	depends = libxcb
+	depends = libxkbcommon
+	depends = libxkbcommon-x11
+	depends = vulkan-icd-loader
+	optdepends = mesa: software Vulkan rendering when the machine has no GPU driver
+	optdepends = ffmpeg: play video and audio inside the terminal
+	provides = unifyterm
+	conflicts = unifyterm
+	noextract = unifyterm_0.3.0-1_amd64.deb
+	options = !strip
+	options = !debug
+	source = unifyterm_0.3.0-1_amd64.deb::https://github.com/newdee/unifyterm/releases/download/v0.3.0/unifyterm_0.3.0-1_amd64.deb
+	sha256sums = dc325ed1d36229da617d5fbf68585e9909bfa3fb3f43d6c2d469fe89a6263237
+
+pkgname = unifyterm-bin

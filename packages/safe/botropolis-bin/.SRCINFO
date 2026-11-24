@@ -1,0 +1,32 @@
+pkgbase = botropolis-bin
+	pkgdesc = Every Claude Code session on this machine, drawn as a city (binary release)
+	pkgver = 0.5.1
+	pkgrel = 1
+	url = https://github.com/Botropolis-City/botropolis
+	install = botropolis.install
+	arch = x86_64
+	arch = aarch64
+	license = MIT
+	license = OFL-1.1
+	license = CC0-1.0
+	license = BSD-3-Clause
+	depends = glibc
+	depends = libgl
+	depends = libx11
+	depends = libxcursor
+	depends = libxi
+	depends = libxinerama
+	depends = libxrandr
+	depends = hicolor-icon-theme
+	optdepends = claude-code: the sessions botropolis draws and manages
+	optdepends = waybar: a status bar for `botropolis bar --watch`
+	optdepends = ffmpeg: record clips in sharing mode
+	provides = botropolis=0.5.1
+	conflicts = botropolis
+	options = !debug
+	source_x86_64 = botropolis-0.5.1-linux-amd64.tar.gz::https://github.com/Botropolis-City/botropolis/releases/download/v0.5.1/botropolis-0.5.1-linux-amd64.tar.gz
+	sha256sums_x86_64 = a580729451b155f6df08215b2fd980de88ac1182bede6947439a576004df2603
+	source_aarch64 = botropolis-0.5.1-linux-arm64.tar.gz::https://github.com/Botropolis-City/botropolis/releases/download/v0.5.1/botropolis-0.5.1-linux-arm64.tar.gz
+	sha256sums_aarch64 = b619f779cb4d82fc2f6898e94bc85cf44f1643365bee315a873dcee26ef3079b
+
+pkgname = botropolis-bin

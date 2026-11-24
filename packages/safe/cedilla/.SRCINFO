@@ -1,0 +1,19 @@
+pkgbase = cedilla
+	pkgdesc = A markdown text editor for the COSMIC™ desktop
+	pkgver = 0.1.14
+	pkgrel = 1
+	url = https://github.com/mariinkys/cedilla
+	arch = x86_64
+	arch = aarch64
+	license = GPL-3.0-or-later
+	checkdepends = appstream
+	checkdepends = desktop-file-utils
+	makedepends = cargo
+	makedepends = just
+	depends = fontconfig
+	depends = hicolor-icon-theme
+	depends = libxkbcommon
+	source = cedilla-0.1.14.tar.gz::https://github.com/mariinkys/cedilla/archive/refs/tags/0.1.14.tar.gz
+	sha256sums = 5b93e8df5f9a1c41ca53215811984570347d7b3e55201b6d60c1c9aad4c74234
+
+pkgname = cedilla

@@ -1,0 +1,17 @@
+pkgbase = kagi-cli
+	pkgdesc = Agent-native CLI for Kagi subscribers with JSON-first search output
+	pkgver = 0.24.1
+	pkgrel = 1
+	url = https://github.com/Microck/kagi-cli
+	arch = x86_64
+	arch = aarch64
+	license = MIT
+	makedepends = cargo
+	makedepends = git
+	depends = gcc-libs
+	provides = kagi
+	conflicts = kagi
+	source = kagi-cli-0.24.1::git+https://github.com/Microck/kagi-cli.git#commit=4b85de5d4bb42e51cab77a6812737e0dcac53daa
+	sha256sums = SKIP
+
+pkgname = kagi-cli

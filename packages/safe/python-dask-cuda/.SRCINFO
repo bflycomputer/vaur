@@ -1,0 +1,25 @@
+pkgbase = python-dask-cuda
+	pkgdesc = Utilities for Dask and CUDA interactions
+	pkgver = 26.10.00
+	pkgrel = 1
+	url = https://github.com/rapidsai/dask-cuda
+	arch = any
+	license = Apache-2.0
+	makedepends = python-setuptools
+	makedepends = python-scikit-build-core
+	makedepends = python-rapids-build-backend
+	makedepends = python-build
+	makedepends = python-installer
+	makedepends = python-wheel
+	depends = python-dask
+	depends = python-distributed
+	depends = python-click
+	depends = python-numpy
+	depends = python-numba
+	depends = python-pandas
+	depends = python-zict
+	depends = python-nvidia-ml-py
+	source = https://github.com/rapidsai/dask-cuda/archive/refs/tags/v26.10.00.tar.gz
+	sha256sums = 6637d9199c9a61554e84c229fd549780b6fe397f8b7752978a201ac9fc08cae9
+
+pkgname = python-dask-cuda

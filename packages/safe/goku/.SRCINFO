@@ -1,0 +1,19 @@
+pkgbase = goku
+	pkgdesc = HTTP load testing application
+	pkgver = 3.0.0
+	pkgrel = 1
+	url = https://github.com/jcaromiq/goku
+	arch = x86_64
+	arch = i686
+	arch = arm
+	arch = aarch64
+	license = MIT
+	makedepends = cargo
+	depends = gcc-libs
+	depends = openssl
+	options = !lto
+	source = goku-3.0.0.tar.gz::https://github.com/jcaromiq/goku/archive/refs/tags/v3.0.0.tar.gz
+	sha256sums = 95635c42cf748b64a4d1a04b5460397331366a78ddd890f7e13bf0e811c27976
+	b2sums = 25479076ab75225dfd4cbc1c645faa821bdaf2a193f5f86454854e2867f06a54e1707281325b61f353584db395d410372522ef98cbae236aa5f86ccad6e80b7a
+
+pkgname = goku

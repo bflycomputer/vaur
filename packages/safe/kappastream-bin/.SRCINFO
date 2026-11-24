@@ -1,0 +1,23 @@
+pkgbase = kappastream-bin
+	pkgdesc = A lightweight, anonymous Twitch viewer (live stream, chat, favorites) for Linux
+	pkgver = 1.1.0
+	pkgrel = 1
+	url = https://github.com/kappy7777/kappastream
+	arch = x86_64
+	license = GPL-3.0-only
+	depends = streamlink
+	depends = webkit2gtk-4.1
+	depends = gtk3
+	depends = gst-libav
+	depends = gst-plugins-base
+	depends = gst-plugins-good
+	depends = mpv
+	depends = libayatana-appindicator
+	depends = hicolor-icon-theme
+	provides = kappastream=1.1.0
+	conflicts = kappastream
+	conflicts = kappastream-git
+	source = https://github.com/kappy7777/kappastream/releases/download/v1.1.0/kappastream-1.1.0-x86_64.tar.gz
+	sha256sums = 752a8779802ba1117d44336fbc36411e6f9d7b27934c078196e1845b7130bbaf
+
+pkgname = kappastream-bin

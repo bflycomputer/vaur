@@ -1,0 +1,26 @@
+pkgbase = r-crul
+	pkgdesc = HTTP Client
+	pkgver = 1.6.0
+	pkgrel = 1
+	url = https://cran.r-project.org/package=crul
+	arch = any
+	license = MIT
+	depends = r
+	depends = r-curl
+	depends = r-httpcode
+	depends = r-jsonlite
+	depends = r-lifecycle
+	depends = r-mime
+	depends = r-r6
+	depends = r-rlang
+	depends = r-urltools
+	optdepends = r-fauxpas
+	optdepends = r-knitr
+	optdepends = r-rmarkdown
+	optdepends = r-roxygen2
+	optdepends = r-testthat
+	optdepends = r-webmockr
+	source = https://cran.r-project.org/src/contrib/crul_1.6.0.tar.gz
+	sha256sums = c58f77ea1b5aae7ad2c10d598d50b1269596d2d78ce1ee9a80e1aca2485c5c09
+
+pkgname = r-crul

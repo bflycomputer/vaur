@@ -1,0 +1,21 @@
+pkgbase = thinkrail-bin
+	pkgdesc = Vibe code with pi in a lightweight, real IDE - The Vibe You Need
+	pkgver = 0.4.0
+	pkgrel = 1
+	url = https://thinkrail.ai
+	arch = x86_64
+	arch = aarch64
+	license = Apache-2.0
+	depends = glibc
+	depends = git
+	depends = xdg-utils
+	provides = thinkrail
+	conflicts = thinkrail
+	options = !debug
+	options = !strip
+	source_x86_64 = thinkrail-bin-0.4.0-x86_64::https://github.com/JetBrains/thinkrail/releases/download/v0.4.0/thinkrail-linux-x64
+	sha256sums_x86_64 = d4718bde64352134ea1b522a7e3169325da62273105d6df1ba5aaa6fd245a4f8
+	source_aarch64 = thinkrail-bin-0.4.0-aarch64::https://github.com/JetBrains/thinkrail/releases/download/v0.4.0/thinkrail-linux-arm64
+	sha256sums_aarch64 = f99e15a10ebe7894967a4a2320c431e88dd5b991a34d468f3b017cf365e84283
+
+pkgname = thinkrail-bin

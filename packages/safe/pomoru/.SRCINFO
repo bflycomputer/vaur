@@ -1,0 +1,14 @@
+pkgbase = pomoru
+	pkgdesc = Minimal TUI Pomodoro timer with task list
+	pkgver = 1.2.0
+	pkgrel = 1
+	url = https://github.com/RanXom/pomoru
+	arch = x86_64
+	license = MIT
+	makedepends = rust
+	makedepends = cargo
+	depends = gcc-libs
+	source = pomoru-1.2.0.tar.gz::https://github.com/RanXom/pomoru/archive/v1.2.0.tar.gz
+	sha256sums = 7d66be138fd8e640acf535c1fd195356750f3262311e268eeb4678d9f713bc00
+
+pkgname = pomoru

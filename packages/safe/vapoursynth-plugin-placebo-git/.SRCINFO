@@ -1,0 +1,21 @@
+pkgbase = vapoursynth-plugin-placebo-git
+	pkgdesc = Plugin for VapourSynth: placebo (GIT version)
+	pkgver = 2.0.4.r0.g3cfd23f
+	pkgrel = 1
+	url = https://github.com/Lypheo/vs-placebo
+	arch = x86_64
+	license = LGPL
+	makedepends = git
+	makedepends = python-build
+	makedepends = python-installer
+	makedepends = meson-python
+	makedepends = vulkan-headers
+	depends = vapoursynth
+	depends = libplacebo
+	optdepends = libdovi
+	provides = vapoursynth-plugin-placebo
+	conflicts = vapoursynth-plugin-placebo
+	source = placebo::git+https://github.com/Lypheo/vs-placebo.git
+	b2sums = SKIP
+
+pkgname = vapoursynth-plugin-placebo-git

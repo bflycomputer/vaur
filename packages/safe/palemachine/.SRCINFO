@@ -1,0 +1,17 @@
+pkgbase = palemachine
+	pkgdesc = YouTube downloader pour serveurs avec interface web (Rust + Python)
+	pkgver = 0.1.1
+	pkgrel = 1
+	url = https://github.com/Xmoncoco/palemachine
+	arch = x86_64
+	arch = aarch64
+	license = MIT
+	makedepends = cargo
+	makedepends = python-pip
+	depends = yt-dlp
+	depends = ffmpeg
+	depends = python
+	source = git+https://github.com/Xmoncoco/palemachine.git
+	sha256sums = SKIP
+
+pkgname = palemachine

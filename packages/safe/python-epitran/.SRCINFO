@@ -1,0 +1,18 @@
+pkgbase = python-epitran
+	pkgdesc = A library and tool for transliterating orthographic text as IPA (International Phonetic Alphabet).
+	pkgver = 1.35.3
+	pkgrel = 1
+	url = https://github.com/dmort27/epitran
+	arch = any
+	license = MIT
+	makedepends = python-setuptools
+	depends = python
+	depends = python-marisa-trie
+	depends = python-panphon
+	depends = python-regex
+	depends = python-requests
+	options = !emptydirs
+	source = python-epitran-1.35.3.tar.gz::https://github.com/dmort27/epitran/archive/refs/tags/v1.35.3.tar.gz
+	sha256sums = 02ba79dc44ed3828673052d6a600ac61b8375b91b8e22c46ec9ebdab9efd3c8e
+
+pkgname = python-epitran

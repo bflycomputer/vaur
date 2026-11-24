@@ -1,0 +1,23 @@
+pkgbase = r-bspm
+	pkgdesc = Bridge to System Package Manager
+	pkgver = 0.6.0
+	pkgrel = 1
+	url = https://cran.r-project.org/package=bspm
+	install = r-bspm.install
+	arch = any
+	license = MIT
+	checkdepends = r-tinytest
+	depends = glib2
+	depends = pyalpm
+	depends = python-dbus
+	depends = python-gobject
+	depends = r
+	optdepends = r-tinytest
+	source = https://cran.r-project.org/src/contrib/bspm_0.6.0.tar.gz
+	source = fix-dbus.patch
+	md5sums = 4ca122e97728b9589aa214c419c18b8e
+	md5sums = b9264c2d1a89b4947b739ed62c7b2594
+	b2sums = 26418ed12ab7f8038a75d5ad651ad5349beba2caa74b08d5e0e1daa557ac87de2e19ce8704216f8f0be68260d7714f906f6b185890c6397e07d6bdc457da8982
+	b2sums = aa3a49c162c04e0600003dda3eb0b6920719df16b368b707a3e055aecfd9204d2e90f844965f685ff31c769f8066d2140e4d1b259d1765e30aeb4a0ab5ce54a6
+
+pkgname = r-bspm

@@ -1,0 +1,17 @@
+pkgbase = slang-server
+	pkgdesc = SystemVerilog Slang Language Server Protocol
+	pkgver = 0.3.1
+	pkgrel = 0
+	url = https://github.com/hudson-trading/slang-server
+	arch = x86_64
+	license = MIT
+	makedepends = python
+	makedepends = cmake
+	makedepends = gcc
+	makedepends = git
+	depends = fmt
+	depends = boost
+	source = git+https://github.com/hudson-trading/slang-server.git#tag=v0.3.1
+	sha256sums = SKIP
+
+pkgname = slang-server

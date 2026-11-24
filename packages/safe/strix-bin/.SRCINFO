@@ -1,0 +1,22 @@
+pkgbase = strix-bin
+	pkgdesc = Open-source AI pentesting tool - autonomous AI hackers that find and fix your app vulnerabilities (prebuilt binary)
+	pkgver = 1.7.1
+	pkgrel = 1
+	url = https://github.com/usestrix/strix
+	install = strix.install
+	arch = x86_64
+	arch = aarch64
+	license = Apache-2.0
+	depends = docker
+	optdepends = ca-certificates: HTTPS targets and LLM API TLS
+	provides = strix
+	conflicts = strix
+	options = !strip
+	source = LICENSE::https://raw.githubusercontent.com/usestrix/strix/v1.7.1/LICENSE
+	sha256sums = 7db9697134251e314bd8d39257fe170c98b3e2ad9b2ed67e97acaf9613e7b9e3
+	source_x86_64 = strix-bin-1.7.1-x86_64.tar.gz::https://github.com/usestrix/strix/releases/download/v1.7.1/strix-1.7.1-linux-x86_64.tar.gz
+	sha256sums_x86_64 = c8e836251578baa228afe9e65f4a901ef6ae1116c444f8f0a67f7ae7898c480f
+	source_aarch64 = strix-bin-1.7.1-aarch64.tar.gz::https://github.com/usestrix/strix/releases/download/v1.7.1/strix-1.7.1-linux-arm64.tar.gz
+	sha256sums_aarch64 = e2206de811920a7e0f07933afd931c71204212e0a5f736f0164911365baa6fd2
+
+pkgname = strix-bin

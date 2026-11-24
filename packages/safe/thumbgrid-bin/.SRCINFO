@@ -1,0 +1,22 @@
+pkgbase = thumbgrid-bin
+	pkgdesc = Qt image viewer (fork of easymodo/qimgv), prebuilt binary release (exiv2/mpv)
+	pkgver = 2026.11.2
+	pkgrel = 1
+	url = https://github.com/do-i/thumbgrid
+	arch = x86_64
+	license = GPL-3.0-only
+	depends = qt6-base
+	depends = qt6-svg>=6.12.0
+	depends = qt6-imageformats
+	depends = kimageformats
+	depends = libheif>=1.23.2
+	depends = exiv2>=0.28.8
+	depends = mpv
+	provides = thumbgrid
+	conflicts = thumbgrid
+	options = !strip
+	options = !debug
+	source = thumbgrid-2026.11.2-1-x86_64.pkg.tar.zst::https://github.com/do-i/thumbgrid/releases/download/v2026.11.2/thumbgrid-2026.11.2-1-x86_64.pkg.tar.zst
+	sha256sums = 3520dfd7c3b837a18b0677553588831978eb4617443baf8df4e465efd6b2c1f2
+
+pkgname = thumbgrid-bin

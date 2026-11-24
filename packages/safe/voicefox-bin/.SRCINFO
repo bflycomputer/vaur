@@ -1,0 +1,27 @@
+pkgbase = voicefox-bin
+	pkgdesc = Rust + ratatui + libmpv 驱动的键盘优先终端音乐播放器：多音源、歌词、本地音乐、下载、收藏与歌单。
+	pkgver = 0.9.1
+	pkgrel = 1
+	epoch = 1
+	url = https://github.com/emoeem/voicefox
+	arch = x86_64
+	arch = aarch64
+	license = MIT
+	depends = glibc
+	depends = hicolor-icon-theme
+	depends = libgcc
+	depends = openssl-3
+	depends = mpv
+	optdepends = nodejs>=23.5.0: support for custom JS music source
+	provides = voicefox=1:0.9.1
+	conflicts = voicefox
+	conflicts = voicefox-git
+	options = !debug
+	source = voicefox-0.9.1-src.tar.gz::https://github.com/emoeem/voicefox/archive/refs/tags/v0.9.1.tar.gz
+	sha512sums = 434198eeabd7fc7ec46d934150ecabcc809a1811b45bcb4bc50858f64c9a5f45b79a4ee9e943961465f1fe7aa6e6ec8b0c41e917d13b3ba10c2635ac45dbb5c0
+	source_x86_64 = voicefox-0.9.1-x86_64.zip::https://github.com/emoeem/voicefox/releases/download/v0.9.1/voicefox-linux-x86_64.zip
+	sha512sums_x86_64 = c2471b827273d9444b7c56b4a650dc901681804a5499c01511bab3d12f538b61d69df087b7ea84dd3c335626f0a66df5634c33f3e6ba925a7264b05550e99beb
+	source_aarch64 = voicefox-0.9.1-aarch64.zip::https://github.com/emoeem/voicefox/releases/download/v0.9.1/voicefox-linux-aarch64.zip
+	sha512sums_aarch64 = 5f7625f987a430c6fd5394ccda191c6873f7e4782d9aec7300fce48752f93704fc077aa62272cb26ed3dd406ef49e9816cd7a6ea21411e6894ec8438f91b337c
+
+pkgname = voicefox-bin

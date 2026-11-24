@@ -1,0 +1,19 @@
+pkgbase = optivorbis-git
+	pkgdesc = Application for lossless, format-preserving, two-pass optimization and repair of Vorbis data
+	pkgver = 0.3.2.r140.g1d70cf3d
+	pkgrel = 2
+	url = https://optivorbis.github.io/OptiVorbis/
+	arch = i686
+	arch = x86_64
+	license = AGPL-3.0-or-later
+	license = BSD-3-Clause
+	makedepends = git
+	makedepends = cargo
+	depends = glibc
+	depends = libgcc
+	provides = optivorbis=0.3.2.r140.g1d70cf3d
+	conflicts = optivorbis
+	source = git+https://github.com/OptiVorbis/OptiVorbis.git
+	sha256sums = SKIP
+
+pkgname = optivorbis-git

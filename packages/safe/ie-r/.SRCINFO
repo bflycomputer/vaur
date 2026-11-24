@@ -1,0 +1,23 @@
+pkgbase = ie-r
+	pkgdesc = Instant Eyedropper Reborn — pixel-perfect color picker
+	pkgver = 0.1.2
+	pkgrel = 1
+	url = https://github.com/miaupaw/ie-r
+	arch = x86_64
+	license = custom
+	makedepends = rust
+	makedepends = cargo
+	makedepends = clang
+	makedepends = pkg-config
+	depends = wayland
+	depends = libxkbcommon
+	depends = dbus
+	depends = fontconfig
+	depends = libx11
+	depends = libxcursor
+	depends = libxrandr
+	depends = libxi
+	source = ie-r-0.1.2.tar.gz::https://github.com/miaupaw/ie-r/archive/refs/tags/v0.1.2.tar.gz
+	sha256sums = 8d9effc75c27ae32b311896b5d74c5dd87ab9d85585413b1aeacc431cea58f24
+
+pkgname = ie-r

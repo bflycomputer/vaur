@@ -1,0 +1,18 @@
+pkgbase = waytify
+	pkgdesc = Media control for Waybar: MPRIS core, GTK4 layer-shell player window
+	pkgver = 0.6.1
+	pkgrel = 1
+	url = https://github.com/IlyasKhallouki/waytify
+	arch = x86_64
+	arch = aarch64
+	license = MIT
+	makedepends = cargo
+	depends = gtk4
+	depends = gtk4-layer-shell
+	depends = dbus
+	depends = libpulse
+	optdepends = waybar: the bar module, which is what most people came for
+	source = waytify-0.6.1.tar.gz::https://github.com/IlyasKhallouki/waytify/archive/refs/tags/v0.6.1.tar.gz
+	sha256sums = 7f32c98dbc24d4229177e03d0b8471e79924e299e10b94481ecbdd33ef927234
+
+pkgname = waytify

@@ -1,0 +1,22 @@
+pkgbase = rate-mirrors-repo-updater
+	pkgdesc = Periodic mirror ranking for Arch Linux CN and Chaotic-AUR using rate-mirrors
+	pkgver = 1.0.0
+	pkgrel = 1
+	url = https://github.com/6h4n3m/rate-mirrors
+	install = rate-mirrors-repo-updater.install
+	arch = any
+	license = MIT
+	depends = bash
+	depends = coreutils
+	depends = rate-mirrors
+	depends = systemd
+	source = update-repo-mirrors
+	source = repo-mirrors@.service
+	source = repo-mirrors@.timer
+	source = rate-mirrors-repo-updater.install
+	sha256sums = 8c015d9348f87b2cb6c95c606e1dcc5af0d5b5ca802ce035edb1f985aa9cf9df
+	sha256sums = e216d4395321c9341a9a7dcc3fd1a4e9b33ade519ceb31f0f89037fd9d409c23
+	sha256sums = 77e552978ce9f95b1c2bcfed891fb0300ec9136d167cb07496e910b49f000efd
+	sha256sums = d51b09bdd59b6c8b8d483dcde128194fe17c38b5f3bea8c9a9ee972265e38de6
+
+pkgname = rate-mirrors-repo-updater

@@ -1,0 +1,27 @@
+pkgbase = ecode
+	pkgdesc = Lightweight multi-platform code editor designed for modern hardware with a focus on responsiveness and performance.
+	pkgver = 0.9.0
+	pkgrel = 1
+	url = https://github.com/SpartanJ/ecode
+	arch = x86_64
+	arch = aarch64
+	license = MIT
+	makedepends = git
+	makedepends = premake
+	depends = glibc
+	depends = hicolor-icon-theme
+	depends = libelf
+	depends = libglvnd
+	depends = sdl3
+	source = git+https://github.com/SpartanJ/eepp.git#tag=ecode-0.9.0
+	source = git+https://github.com/SpartanJ/efsw.git
+	source = git+https://github.com/SpartanJ/soil2.git
+	source = git+https://github.com/jimon/premake-ninja.git
+	source = git+https://github.com/Jarod42/premake-cmake.git
+	sha256sums = c611459d1f4f9b6fb10659306e9abab1bf7f92bd31a7a1f1faf889d6054ca54d
+	sha256sums = SKIP
+	sha256sums = SKIP
+	sha256sums = SKIP
+	sha256sums = SKIP
+
+pkgname = ecode

@@ -1,0 +1,14 @@
+pkgbase = crates-lsp-git
+	pkgdesc = Language Server implementation for Cargo.toml
+	pkgver = 0.4.3.r2.gd760064
+	pkgrel = 1
+	url = https://github.com/MathiasPius/crates-lsp
+	arch = x86_64
+	license = MIT
+	makedepends = cargo
+	options = !debug
+	options = !lto
+	source = git+https://github.com/MathiasPius/crates-lsp
+	b2sums = SKIP
+
+pkgname = crates-lsp-git

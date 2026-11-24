@@ -1,0 +1,34 @@
+pkgbase = bounce
+	pkgdesc = A metadata-protecting distributed group chat application
+	pkgver = 0.3.0
+	pkgrel = 1
+	url = https://github.com/bounce-chat/bounce
+	arch = x86_64
+	license = MIT
+	makedepends = git
+	makedepends = go
+	makedepends = rust
+	depends = hicolor-icon-theme
+	depends = glibc
+	depends = gcc-libs
+	depends = libglvnd
+	depends = wayland
+	depends = libx11
+	depends = libxcursor
+	depends = libxext
+	depends = libxi
+	depends = libxinerama
+	depends = libxkbcommon
+	depends = libxrandr
+	depends = libxrender
+	depends = libxxf86vm
+	conflicts = bounce-bin
+	conflicts = bounce-git
+	options = !debug
+	options = !lto
+	source = bounce::git+https://github.com/bounce-chat/bounce.git#tag=v0.3.0
+	source = bounce-go-arti::git+https://github.com/bounce-chat/go-arti.git
+	sha256sums = SKIP
+	sha256sums = SKIP
+
+pkgname = bounce

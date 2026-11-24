@@ -1,0 +1,25 @@
+pkgbase = cc-mesh-bin
+	pkgdesc = Claude Code and Codex local Tauri proxy gateway with Anthropic/OpenAI protocol translation, model mapping, and endpoint rotation/failover
+	pkgver = 0.2.11
+	pkgrel = 1
+	url = https://github.com/VkRainB/ccMesh
+	arch = x86_64
+	license = Apache-2.0
+	depends = cairo
+	depends = dbus
+	depends = gdk-pixbuf2
+	depends = glib2
+	depends = glibc
+	depends = gtk3
+	depends = libayatana-appindicator
+	depends = libgcc
+	depends = libsoup3
+	depends = webkit2gtk-4.1
+	provides = cc-mesh
+	conflicts = cc-mesh
+	noextract = ccMesh_0.2.11_amd64.deb
+	options = !debug
+	source_x86_64 = ccMesh_0.2.11_amd64.deb::https://github.com/VkRainB/ccMesh/releases/download/v0.2.11/ccMesh_0.2.11_amd64.deb
+	sha256sums_x86_64 = 1fe6d9d54b29465182255747ae2178ccea38c5418e873d29863028d748028b3e
+
+pkgname = cc-mesh-bin

@@ -1,0 +1,21 @@
+pkgbase = simplebench
+	pkgdesc = A workspace for terminal-driven development
+	pkgver = 0.4.0
+	pkgrel = 1
+	url = https://github.com/MaciejKolerski/simplebench
+	arch = x86_64
+	license = Apache-2.0
+	makedepends = rust
+	makedepends = nodejs
+	makedepends = pnpm
+	makedepends = librsvg
+	depends = gtk3
+	depends = webkit2gtk-4.1
+	depends = hicolor-icon-theme
+	optdepends = git: source control and repository history
+	provides = simplebench
+	conflicts = simplebench-bin
+	source = simplebench-0.4.0.tar.gz::https://github.com/MaciejKolerski/simplebench/archive/refs/tags/v0.4.0.tar.gz
+	sha256sums = b2d70131f0c37f6f8e1a39e68deab2f377c03c268cc5979ba21ed2f4370fd83e
+
+pkgname = simplebench

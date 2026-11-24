@@ -1,0 +1,14 @@
+pkgbase = vi-mongo
+	pkgdesc = Terminal User Interface for MongoDB
+	pkgver = 0.3.2
+	pkgrel = 1
+	url = https://github.com/kopecmaciej/vi-mongo
+	arch = x86_64
+	license = Apache-2.0
+	makedepends = go
+	depends = glibc
+	options = !debug
+	source = vi-mongo-0.3.2.tar.gz::https://github.com/kopecmaciej/vi-mongo/archive/v0.3.2.tar.gz
+	sha256sums = 290b7db32efe4c93ada6b73c8034fdb0de1f78fce825cda9dc19f1997f3ceffe
+
+pkgname = vi-mongo

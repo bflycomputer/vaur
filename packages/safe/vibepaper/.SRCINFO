@@ -1,0 +1,21 @@
+pkgbase = vibepaper
+	pkgdesc = Wayland wallpaper daemon that generates and refines wallpapers via OpenAI, Gemini, Stability and other image APIs
+	pkgver = 0.2.1
+	pkgrel = 1
+	url = https://github.com/maxischmaxi/vibepaper
+	arch = x86_64
+	license = MIT
+	makedepends = wayland-protocols
+	makedepends = pkgconf
+	depends = wayland
+	depends = curl
+	depends = cjson
+	depends = libxcb
+	depends = glib2
+	depends = dbus
+	provides = vibepaper
+	conflicts = vibepaper-git
+	source = vibepaper-0.2.1.tar.gz::https://github.com/maxischmaxi/vibepaper/archive/refs/tags/v0.2.1.tar.gz
+	sha256sums = d0123ce901f2a1400cbdbe6dcc02562c95fb75e0d9c4d8733d7bb09dc7f73947
+
+pkgname = vibepaper

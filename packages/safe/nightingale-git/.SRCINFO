@@ -1,0 +1,19 @@
+pkgbase = nightingale-git
+	pkgdesc = Machine learning powered Karaoke app (with scores!)
+	pkgver = 0.6.0.r0.g922b383
+	pkgrel = 1
+	url = https://github.com/rzru/nightingale
+	arch = x86_64
+	license = GPL-3.0-or-later
+	makedepends = cargo
+	makedepends = git
+	depends = glibc
+	depends = systemd-libs
+	depends = libgcc
+	depends = alsa-lib
+	provides = nightingale
+	conflicts = nightingale
+	source = nightingale-git::git+https://github.com/rzru/nightingale.git
+	sha256sums = SKIP
+
+pkgname = nightingale-git

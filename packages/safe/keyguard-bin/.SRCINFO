@@ -1,0 +1,18 @@
+pkgbase = keyguard-bin
+	pkgdesc = Multi-client for the Bitwarden® platform and KeePass (KDBX), designed to provide the best user experience possible.
+	pkgver = 3.9.0
+	pkgrel = 1
+	url = https://github.com/AChep/keyguard-app
+	arch = x86_64
+	arch = aarch64
+	license = LicenseRef-proprietary
+	depends = hicolor-icon-theme
+	provides = keyguard
+	conflicts = keyguard
+	options = !strip
+	source_x86_64 = https://github.com/AChep/keyguard-app/releases/download/r20261123.1/Keyguard-3.9.0-linux-x86_64.tar.gz
+	sha256sums_x86_64 = f69ed99fc0d942a895b4b8e652681b516681fe5b1ca4cadd6e328803b778f3d8
+	source_aarch64 = https://github.com/AChep/keyguard-app/releases/download/r20261123.1/Keyguard-3.9.0-linux-aarch64.tar.gz
+	sha256sums_aarch64 = 213625b35bcbe4dc60776d7a0b20467c0b6b6eb6d2afb66de75ef008ebe316f7
+
+pkgname = keyguard-bin

@@ -1,0 +1,15 @@
+pkgbase = liteparse-paddle-bin
+	pkgdesc = CLI wrapper for local document parsing server (LiteParse + PaddleOCR)
+	pkgver = 0.3.0
+	pkgrel = 1
+	url = https://github.com/WhiteHades/liteparse-paddle
+	arch = any
+	license = Apache-2.0
+	depends = bash
+	depends = curl
+	depends = python
+	options = !debug
+	source = liteparse-paddle-bin-0.3.0.tar.gz::https://github.com/WhiteHades/liteparse-paddle/archive/refs/tags/v0.3.0.tar.gz
+	sha256sums = SKIP
+
+pkgname = liteparse-paddle-bin

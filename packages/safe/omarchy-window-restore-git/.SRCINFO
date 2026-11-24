@@ -1,0 +1,18 @@
+pkgbase = omarchy-window-restore-git
+	pkgdesc = Save and restore closed windows in Omarchy via keybindings
+	pkgver = r62.cd2a81d
+	pkgrel = 1
+	url = https://github.com/TimHerb2005/omarchy-window-restore
+	install = omarchy-window-restore-git.install
+	arch = any
+	license = LicenseRef-PolyForm-Noncommercial-1.0.0
+	makedepends = git
+	depends = python
+	depends = hyprland
+	depends = walker
+	provides = omarchy-window-restore=r1
+	conflicts = omarchy-window-restore
+	source = omarchy-window-restore-git::git+https://github.com/TimHerb2005/omarchy-window-restore.git
+	sha256sums = SKIP
+
+pkgname = omarchy-window-restore-git

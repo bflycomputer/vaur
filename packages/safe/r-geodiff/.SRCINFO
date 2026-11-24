@@ -1,0 +1,26 @@
+pkgbase = r-geodiff
+	pkgdesc = Count model based differential expression and normalization on GeoMx RNA data
+	pkgver = 1.18.0
+	pkgrel = 1
+	url = https://bioconductor.org/packages/GeoDiff
+	arch = x86_64
+	license = MIT
+	depends = r
+	depends = r-biobase
+	depends = r-geomxtools
+	depends = r-lme4
+	depends = r-nanostringnctools
+	depends = r-plyr
+	depends = r-rcpp
+	depends = r-rcpparmadillo
+	depends = r-robust
+	depends = r-roptim
+	depends = r-testthat
+	depends = r-withr
+	optdepends = r-dplyr
+	optdepends = r-knitr
+	optdepends = r-rmarkdown
+	source = https://bioconductor.org/packages/release/bioc/src/contrib/GeoDiff_1.18.0.tar.gz
+	sha256sums = 93f8b11d00e72855aacb4fab25f62210a46cdb5588af2bd7b225e649f09a3761
+
+pkgname = r-geodiff

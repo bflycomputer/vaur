@@ -1,0 +1,21 @@
+pkgbase = wikistow-desktop-bin
+	pkgdesc = Desktop app for your family's encrypted wiki
+	pkgver = 0.30.2
+	pkgrel = 1
+	url = https://github.com/skint007/wikistow
+	arch = x86_64
+	license = MIT
+	depends = electron44
+	depends = desktop-file-utils
+	depends = hicolor-icon-theme
+	depends = xdg-utils
+	optdepends = gnome-keyring: keep the sign-in and a remembered unlock between launches
+	optdepends = kwallet: keep the sign-in and a remembered unlock between launches
+	provides = wikistow-desktop
+	conflicts = wikistow-desktop
+	options = !strip
+	options = !debug
+	source = https://github.com/skint007/wikistow/releases/download/v0.30.2/wikistow-desktop-0.30.2.tar.gz
+	sha256sums = fd73b4950316a03b64a5bc550f6809b26ac327cdfa95a6691aa0999d77a81887
+
+pkgname = wikistow-desktop-bin

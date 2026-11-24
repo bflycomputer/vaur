@@ -1,0 +1,17 @@
+pkgbase = dogma-bin
+	pkgdesc = Bridges secrets from vault backends and infrastructure outputs into sops-encrypted files deployed to NixOS machines (binary package)
+	pkgver = 3.4.2
+	pkgrel = 1
+	url = https://github.com/x71c9/dogma
+	arch = x86_64
+	arch = aarch64
+	license = MIT
+	depends = glibc
+	provides = dogma
+	conflicts = dogma
+	source_x86_64 = dogma-x86_64-3.4.2.tar.gz::https://github.com/x71c9/dogma/releases/download/v3.4.2/dogma-x86_64-unknown-linux-gnu.tar.gz
+	sha256sums_x86_64 = 7521ff2c6e54a94ee9570d8820388d938c714ef027e40f872143825cb6c7a0f3
+	source_aarch64 = dogma-aarch64-3.4.2.tar.gz::https://github.com/x71c9/dogma/releases/download/v3.4.2/dogma-aarch64-unknown-linux-gnu.tar.gz
+	sha256sums_aarch64 = aafaa9584528a87470343c5c2b1d2c3e82ccda54112c9afae7ee3d5814a06a1e
+
+pkgname = dogma-bin

@@ -1,0 +1,24 @@
+pkgbase = freeserf.net
+	pkgdesc = Settlers 1 clone written in C# (requires original game file)
+	pkgver = 2.2.3
+	pkgrel = 2
+	url = https://github.com/Pyrdacor/freeserf.net
+	install = freeserf.net.install
+	arch = x86_64
+	license = GPL3
+	makedepends = git
+	makedepends = dotnet-sdk
+	makedepends = dotnet-targeting-pack
+	options = !strip
+	source = https://github.com/Pyrdacor/freeserf.net/archive/refs/tags/v2.2.3.tar.gz
+	source = freeserf.net.install
+	source = FreeserfNet.desktop
+	source = enable_log.patch
+	source = fix_version_number.patch
+	md5sums = b5989283e8fd1f4eb42410cba3442faf
+	md5sums = 85636f36cd19808da4d58317f8c98b8f
+	md5sums = 59a76e9b8f0dfc0acf7ed7ca0927ab58
+	md5sums = 4af1619121aa1aeb8081f3054f41aa4c
+	md5sums = 25cf181af5cd2f70221ac28c41992fc6
+
+pkgname = freeserf.net

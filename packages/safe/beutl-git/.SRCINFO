@@ -1,0 +1,17 @@
+pkgbase = beutl-git
+	pkgdesc = Cross-platform video editing (compositing) software
+	pkgver = v2.0.0.preview.7.r8af3caea3
+	pkgrel = 1
+	url = https://github.com/b-editor/beutl
+	arch = x86_64
+	license = GPL-3.0
+	makedepends = git
+	makedepends = dotnet-sdk
+	makedepends = jq
+	makedepends = bash
+	depends = dotnet-runtime
+	optdepends = oxipng: optimize PNG icon
+	source = git+https://github.com/b-editor/beutl.git
+	sha256sums = SKIP
+
+pkgname = beutl-git

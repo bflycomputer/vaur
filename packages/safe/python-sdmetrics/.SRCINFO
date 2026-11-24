@@ -1,0 +1,21 @@
+pkgbase = python-sdmetrics
+	pkgdesc = Metrics for Synthetic Data Generation Projects
+	pkgver = 0.33.0
+	pkgrel = 1
+	url = https://github.com/sdv-dev/SDMetrics
+	arch = x86_64
+	license = MIT
+	checkdepends = python-pytest
+	checkdepends = python-pomegranate
+	makedepends = python-build
+	makedepends = python-installer
+	makedepends = python-setuptools
+	makedepends = python-wheel
+	depends = python-scikit-learn
+	depends = python-copulas
+	depends = python-tqdm
+	depends = python-plotly
+	source = SDMetrics-0.33.0.tar.gz::https://github.com/sdv-dev/SDMetrics/archive/v0.33.0.tar.gz
+	sha512sums = c66dcca88f4ef6b6c95e291090245bb6109f7a63fd42a1a715bf7dd256c4c23c3a88457303aade9a544cae1b08e6bde193ed78c7b31c8ba5fba49bf6ef7b98bf
+
+pkgname = python-sdmetrics

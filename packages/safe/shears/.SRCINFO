@@ -1,0 +1,25 @@
+pkgbase = shears
+	pkgdesc = Simple GNOME utility for working with local PDF files
+	pkgver = 0.4.6
+	pkgrel = 1
+	url = https://codeberg.org/FVtronics/Shears
+	arch = x86_64
+	license = GPL-3.0-or-later
+	makedepends = appstream
+	makedepends = cargo
+	makedepends = desktop-file-utils
+	makedepends = gettext
+	makedepends = meson
+	makedepends = ninja
+	makedepends = pkgconf
+	depends = cairo
+	depends = gcc-libs
+	depends = glibc
+	depends = glib2
+	depends = gtk4
+	depends = libadwaita
+	depends = poppler-glib
+	source = shears-0.4.6.tar.gz::https://codeberg.org/FVtronics/Shears/archive/v0.4.6.tar.gz
+	sha256sums = 73361bc90ca4c68ff42080859725e03987d222f7ef1024d43b26eb385539fef8
+
+pkgname = shears

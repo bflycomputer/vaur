@@ -1,0 +1,25 @@
+pkgbase = r-screencounter
+	pkgdesc = Counting Reads in High-Throughput Sequencing Screens
+	pkgver = 1.12.0
+	pkgrel = 1
+	url = https://bioconductor.org/packages/screenCounter
+	arch = x86_64
+	license = MIT
+	checkdepends = r-biostrings
+	checkdepends = r-testthat
+	depends = r-biocparallel
+	depends = r-rcpp
+	depends = r-s4vectors
+	depends = r-summarizedexperiment
+	depends = zlib
+	optdepends = r-biocgenerics
+	optdepends = r-biocstyle
+	optdepends = r-biostrings
+	optdepends = r-knitr
+	optdepends = r-rmarkdown
+	optdepends = r-testthat
+	source = https://bioconductor.org/packages/release/bioc/src/contrib/screenCounter_1.12.0.tar.gz
+	md5sums = b0b4c0eb8ce3144339b358acac31f555
+	b2sums = b2b8786e51d2beb31a0f48bbfbb604bd9638e99bf4ee7b08db0639033e554d03b1b88ded603891952855a13280afc3fe40cb62c190e7dbd8fc13c59fd3f24639
+
+pkgname = r-screencounter

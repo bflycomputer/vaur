@@ -1,0 +1,19 @@
+pkgbase = dumpvdl2
+	pkgdesc = VDL Mode 2 message decoder and protocol analyzer
+	pkgver = 2.7.0
+	pkgrel = 1
+	url = https://github.com/szpajder/dumpvdl2
+	arch = x86_64
+	license = GPL-3.0-only
+	makedepends = cmake
+	depends = glib2
+	depends = libacars
+	depends = protobuf-c
+	depends = rtl-sdr
+	depends = soapysdr
+	depends = sqlite
+	depends = zeromq
+	source = dumpvdl2-2.7.0.tar.gz::https://github.com/szpajder/dumpvdl2/archive/v2.7.0.tar.gz
+	sha512sums = ac29399c77c00c02249e32f75b0c171c8755a409adbc9166786cefdb7e80d9733af7cec9436ebbc27750c452fb3ae786811910dab8879fad62032f8afd1ee42a
+
+pkgname = dumpvdl2

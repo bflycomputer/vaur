@@ -1,0 +1,18 @@
+pkgbase = r-coveb
+	pkgdesc = Empirical Bayes estimate of block diagonal covariance matrices
+	pkgver = 1.38.0
+	pkgrel = 1
+	url = https://bioconductor.org/packages/covEB
+	arch = any
+	license = GPL
+	depends = r
+	depends = r-biobase
+	depends = r-gsl
+	depends = r-igraph
+	depends = r-laplacesdemon
+	depends = r-mvtnorm
+	optdepends = r-curatedbladderdata
+	source = https://bioconductor.org/packages/release/bioc/src/contrib/covEB_1.38.0.tar.gz
+	sha256sums = b0a8e7a0272bca87e4baef8fe56f53a47afb567a144bd00671c6eb276640767e
+
+pkgname = r-coveb

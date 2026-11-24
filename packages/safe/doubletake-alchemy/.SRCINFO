@@ -1,0 +1,35 @@
+pkgbase = doubletake-alchemy
+	pkgdesc = AirPlay sender for Linux with Hyprland extended desktops (alchemy fork)
+	pkgver = 0.4.0.alchemy.5
+	pkgrel = 1
+	url = https://github.com/alchemy/doubletake
+	arch = x86_64
+	arch = aarch64
+	license = LGPL-3.0-or-later
+	makedepends = go>=1.25
+	depends = bash
+	depends = glibc
+	depends = gstreamer
+	depends = gst-plugins-base
+	depends = gst-plugins-good
+	depends = gst-plugins-bad
+	depends = gst-plugins-ugly
+	depends = gst-plugin-pipewire
+	depends = libpulse
+	depends = xdg-desktop-portal
+	depends = systemd
+	depends = coreutils
+	optdepends = hyprland: virtual monitors for extend mode
+	optdepends = xdg-desktop-portal-hyprland: Hyprland capture and automatic extend selection
+	optdepends = xdg-desktop-portal-wlr: capture on other wlroots compositors
+	optdepends = gst-plugin-va: VA-API hardware video encoding
+	optdepends = xorg-xrandr: primary monitor detection for X11 capture
+	optdepends = org.freedesktop.secrets: system keyring credential storage
+	provides = doubletake=0.4.0.alchemy.5
+	conflicts = doubletake
+	options = !lto
+	options = !debug
+	source = doubletake-0.4.0.alchemy.5.tar.gz::https://github.com/alchemy/doubletake/archive/refs/tags/v0.4.0-alchemy.5.tar.gz
+	sha256sums = 8ee36a4bd54e320dea85379a7bcf902f406de4bfb8dae3e8904fb7f7df7c3ece
+
+pkgname = doubletake-alchemy

@@ -1,0 +1,14 @@
+pkgbase = dprint-plugin-malva
+	pkgdesc = CSS, SCSS, Sass and Less code formatting plugin for dprint.
+	pkgver = 0.16.1
+	pkgrel = 1
+	url = https://github.com/g-plane/malva
+	arch = any
+	license = MIT
+	makedepends = rust
+	makedepends = rust-wasm
+	depends = dprint
+	source = dprint-plugin-malva-v0.16.1.tar.gz::https://github.com/g-plane/malva/archive/refs/tags/v0.16.1.tar.gz
+	sha512sums = 6de1aaed4c805fa3e599e29ecdb90e1806023750557fe3b01926cdac28263b60cbe85675e27ee38325f80be35227dfd72f3f094b0f9196efa0cdf59fe126d318
+
+pkgname = dprint-plugin-malva

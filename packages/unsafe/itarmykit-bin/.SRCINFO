@@ -1,0 +1,22 @@
+pkgbase = itarmykit-bin
+	pkgdesc = Desktop shell for BaseTool load-testing workflows
+	pkgver = 2.4.20
+	pkgrel = 1
+	url = https://itarmy.com.ua
+	arch = x86_64
+	license = GPL-3.0-only
+	depends = alsa-lib
+	depends = at-spi2-core
+	depends = gtk3
+	depends = libnotify
+	depends = nss
+	depends = util-linux-libs
+	depends = xdg-utils
+	optdepends = libayatana-appindicator: system tray icon support
+	provides = itarmykit
+	conflicts = itarmykit
+	options = !debug
+	source = itarmykit-2.4.20-amd64.deb::https://download.itarmy.com.ua/releases/2.4.20/itarmykit-linux-amd64.deb
+	sha256sums = a6aa92f5c67bdcc3e209500008ed08b94606247b76d71da9c1fa5f4027123f3d
+
+pkgname = itarmykit-bin

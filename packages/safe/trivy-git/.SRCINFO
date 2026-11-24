@@ -1,0 +1,19 @@
+pkgbase = trivy-git
+	pkgdesc = A Simple and Comprehensive Vulnerability Scanner for Containers, Suitable for CI
+	pkgver = r3946.0b735032ef
+	pkgrel = 1
+	url = https://github.com/aquasecurity/trivy
+	arch = x86_64
+	arch = i686
+	license = Apache-2.0
+	makedepends = go
+	makedepends = btrfs-progs
+	makedepends = git
+	depends = device-mapper
+	optdepends = rpm: RHEL/CentOS based image support
+	provides = trivy
+	conflicts = trivy
+	source = git+https://github.com/aquasecurity/trivy.git
+	sha256sums = SKIP
+
+pkgname = trivy-git

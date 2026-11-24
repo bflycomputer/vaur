@@ -1,0 +1,27 @@
+pkgbase = mingw-w64-qt6-sensors-static
+	pkgdesc = Provides access to sensor hardware and motion gesture recognition (mingw-w64)
+	pkgver = 6.12.0
+	pkgrel = 1
+	url = https://www.qt.io
+	arch = any
+	groups = mingw-w64-qt6
+	license = GPL-3.0-only
+	license = LGPL-3.0-only
+	license = LicenseRef-Qt-Commercial
+	license = Qt-GPL-exception-1.0
+	makedepends = mingw-w64-cmake-static
+	makedepends = mingw-w64-qt6-declarative-static
+	makedepends = mingw-w64-vulkan-headers
+	makedepends = mingw-w64-vulkan-icd-loader
+	makedepends = qt6-declarative
+	makedepends = ninja
+	depends = mingw-w64-qt6-connectivity-static
+	optdepends = mingw-w64-qt6-declarative-static: QML bindings
+	options = !strip
+	options = !buildflags
+	options = staticlibs
+	options = !emptydirs
+	source = https://download.qt.io/official_releases/qt/6.12/6.12.0/submodules/qtsensors-everywhere-src-6.12.0.tar.xz
+	sha256sums = 861df58be8808cef777a1b531d7bec804d25733ec34e8ebbdafbe27040319090
+
+pkgname = mingw-w64-qt6-sensors-static

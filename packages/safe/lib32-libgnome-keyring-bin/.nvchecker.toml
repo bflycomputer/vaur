@@ -1,0 +1,6 @@
+[lib32-libgnome-keyring-bin]
+source = "htmlparser"
+url = "https://packages.fedoraproject.org/pkgs/libgnome-keyring/libgnome-keyring/fedora-rawhide.html"
+xpath = "//h1"
+from_pattern = '.*libgnome-keyring-(\d+).(\d+).(\d+)-(\d+)\.fc(\d+).*'
+to_pattern = '\1.\2.\3_\4_\5'

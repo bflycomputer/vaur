@@ -1,0 +1,26 @@
+pkgbase = ruby-dry-struct
+	pkgdesc = Typed structs and value objects
+	pkgver = 1.8.1
+	pkgrel = 1
+	url = https://github.com/dry-rb/dry-struct
+	arch = any
+	license = MIT
+	checkdepends = ruby-bundler
+	checkdepends = ruby-dry-monads
+	checkdepends = ruby-rake
+	checkdepends = ruby-rspec
+	checkdepends = ruby-super_diff
+	checkdepends = ruby-warning
+	checkdepends = ruby-yard
+	makedepends = ruby-rdoc
+	depends = ruby
+	depends = ruby-dry-core
+	depends = ruby-dry-types
+	depends = ruby-ice_nine
+	depends = ruby-zeitwerk
+	options = !emptydirs
+	source = https://github.com/dry-rb/dry-struct/archive/v1.8.1/ruby-dry-struct-1.8.1.tar.gz
+	sha512sums = 1dc53ceba690af6518e9e3699c6d263779b657e1d8e7c02f18e1ed8737dd97881abe5823b69a62e80ddc2554812a1f0979ca38ffde48e1c7e0c8ded3fac04b41
+	b2sums = 3697d6c957d58e9fb072edd9b10dbcf56834ac194c5b79f7f7cc10656f33e8c2be9e1249d4f06a94c5004ab6ef4bcbca29d9f33c59fda16a8b70cd7ececd5649
+
+pkgname = ruby-dry-struct

@@ -1,0 +1,14 @@
+pkgbase = matlab-segymat
+	pkgdesc = Read and write SEGY formatted files using Matlab/Octave
+	pkgver = 1.8
+	pkgrel = 1
+	url = https://segymat.readthedocs.io/
+	arch = any
+	license = GPL-2.0-or-later
+	license = LGPL-2.1-or-later
+	optdepends = matlab: support for MATLAB
+	optdepends = octave: support for Octave
+	source = https://github.com/AUProbGeo/segymat/archive/refs/tags/v1.8/segymat-1.8.tar.gz
+	sha256sums = 52b5bc6bf4fefa3169be5789a1240ac5fd914c1cb712180b8b5a2d45f1d5a450
+
+pkgname = matlab-segymat

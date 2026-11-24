@@ -1,0 +1,23 @@
+pkgbase = python-myokit
+	pkgdesc = A modeling and simulation tool for cardiac cellular electrophysiology
+	pkgver = 1.40.0
+	pkgrel = 1
+	url = https://github.com/myokit/myokit
+	arch = any
+	license = BSD-3-Clause
+	makedepends = python-build
+	makedepends = python-installer
+	makedepends = python-wheel
+	depends = python-configparser
+	depends = python-lxml
+	depends = python-matplotlib
+	depends = python-setuptools
+	depends = sundials
+	optdepends = python-sympy: for formats.sympy support
+	optdepends = python-scipy: for data log viewer support
+	optdepends = python-moviepy: for video support
+	optdepends = python-pyqt6: for gui support
+	source = myokit-1.40.0.tar.gz::https://github.com/myokit/myokit/archive/v1.40.0.tar.gz
+	sha512sums = bdf3c2cd5fe1716cc92d870eab6e65306bcd811b4518b9ec68afe953f9a347abf19c0787f56b5cc0ea4dcbea2f315f2a7b18f2a2c4c6d59e878cb48aefb93e65
+
+pkgname = python-myokit

@@ -1,0 +1,16 @@
+pkgbase = neovim-notify
+	pkgdesc = Notification manager for Neovim
+	pkgver = 3.15.0
+	pkgrel = 1
+	url = https://github.com/rcarriga/nvim-notify
+	install = notify.install
+	arch = any
+	groups = neovim-plugin
+	license = MIT
+	checkdepends = neovim-plenary
+	source = neovim-notify-3.15.0.tar.gz::https://github.com/rcarriga/nvim-notify/archive/v3.15.0.tar.gz
+	sha256sums = ad57048040607728a57fcf4c6a4f6eb278a6b80d037edd537861ace784c80bff
+
+pkgname = neovim-notify
+	depends = neovim
+	optdepends = neovim-telescope

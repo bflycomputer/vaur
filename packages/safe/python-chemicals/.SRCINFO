@@ -1,0 +1,23 @@
+pkgbase = python-chemicals
+	pkgdesc = Chemical database of Chemical Engineering Design Library
+	pkgver = 1.5.2
+	pkgrel = 1
+	url = https://github.com/CalebBell/chemicals
+	arch = any
+	license = MIT
+	checkdepends = python-pytest
+	checkdepends = python-sympy
+	checkdepends = python-openpyxl
+	checkdepends = ipython
+	checkdepends = python-pint
+	checkdepends = python-numba
+	makedepends = python-build
+	makedepends = python-installer
+	makedepends = python-setuptools
+	makedepends = python-wheel
+	depends = python-fluids
+	depends = python-pandas
+	source = https://pypi.org/packages/source/c/chemicals/chemicals-1.5.2.tar.gz
+	sha512sums = 0eac942e334ec9d34dc34e914a7efda196931c6d9a28c200615e564f7bba8f51c2c00f51fa3c5704db5121d870c55eadfe0e89643b4e24d941cb6b655d0dc516
+
+pkgname = python-chemicals

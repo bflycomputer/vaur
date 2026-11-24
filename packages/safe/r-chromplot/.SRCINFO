@@ -1,0 +1,17 @@
+pkgbase = r-chromplot
+	pkgdesc = Global visualization tool of genomic data
+	pkgver = 1.40.0
+	pkgrel = 1
+	url = https://bioconductor.org/packages/chromPlot
+	arch = any
+	license = GPL
+	depends = r
+	depends = r-biomart
+	depends = r-genomicranges
+	optdepends = r-genomicfeatures
+	optdepends = r-qtl
+	optdepends = r-txdb.hsapiens.ucsc.hg19.knowngene
+	source = https://bioconductor.org/packages/release/bioc/src/contrib/chromPlot_1.40.0.tar.gz
+	sha256sums = c714afe4df610660f3cb1880c65d100a68aa908c17f6b3915345c6065b5b6e26
+
+pkgname = r-chromplot

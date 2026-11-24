@@ -1,0 +1,16 @@
+pkgbase = asus-ec-sensors-plus-dkms
+	pkgdesc = ASUS motherboard EC sensors (VRM, CPU, motherboard, CPU_OPT fan) for boards not yet in the kernel, e.g. TUF GAMING X870-PRO WIFI7 W NEO; DKMS build of asus-ec-sensors (reads only; optional bank-select save/restore)
+	pkgver = 0.1.2
+	pkgrel = 1
+	url = https://github.com/eugenesflanagin-spec/asus-ec-sensors-plus
+	arch = any
+	license = GPL-2.0-only
+	depends = dkms
+	optdepends = lm_sensors: the "sensors" command to read the values
+	optdepends = linux-headers: build the module for the stock Arch kernel
+	conflicts = asus-ec-sensors-dkms-git
+	conflicts = asus-ec-sensors-x870tuf-dkms
+	source = asus-ec-sensors-plus-0.1.2.tar.gz::https://github.com/eugenesflanagin-spec/asus-ec-sensors-plus/archive/refs/tags/v0.1.2.tar.gz
+	sha256sums = aaa25d44757176c463cb9ca13c18dc3e157f8dca0aa5c6646ea77de4dc97ac5f
+
+pkgname = asus-ec-sensors-plus-dkms

@@ -1,0 +1,25 @@
+pkgbase = flying-carpet
+	pkgdesc = File transfer between Android, iOS, Linux, macOS, and Windows over ad hoc WiFi
+	pkgver = 10.0.6
+	pkgrel = 1
+	url = https://github.com/spieglt/FlyingCarpet
+	arch = aarch64
+	arch = x86_64
+	license = GPL-3.0-only
+	makedepends = cargo
+	makedepends = cargo-tauri
+	depends = cairo
+	depends = dbus
+	depends = gdk-pixbuf2
+	depends = glib2
+	depends = glibc
+	depends = gtk3
+	depends = hicolor-icon-theme
+	depends = libgcc
+	depends = libsoup3
+	depends = webkit2gtk-4.1
+	replaces = flyingcarpet-cli
+	source = https://github.com/spieglt/FlyingCarpet/archive/refs/tags/v10.0.6/FlyingCarpet-10.0.6.tar.gz
+	b2sums = 57cf1b8b55a872df831015ad80ef5867f83c17ba4ed75213c45381d670e72f52d457e49402c07854b18fbadbd4a611d30b4a10c226b5d907d62d5147c797f181
+
+pkgname = flying-carpet

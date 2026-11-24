@@ -1,0 +1,25 @@
+pkgbase = python-wyoming
+	pkgdesc = Peer-to-peer protocol for voice assistants
+	pkgver = 1.11.0
+	pkgrel = 1
+	url = https://github.com/OHF-Voice/wyoming
+	arch = any
+	license = MIT
+	checkdepends = python-pytest
+	checkdepends = python-pytest-asyncio
+	checkdepends = python-flask
+	checkdepends = python-swagger-ui-py
+	checkdepends = python-zeroconf
+	makedepends = git
+	makedepends = python-build
+	makedepends = python-installer
+	makedepends = python-wheel
+	makedepends = python-setuptools
+	depends = python
+	optdepends = python-zeroconf: Zeroconf support
+	optdepends = python-flask: http
+	optdepends = python-swagger-ui-py: http
+	source = git+https://github.com/OHF-Voice/wyoming.git#tag=v1.11.0
+	b2sums = 8a382631ae87dafe73aa4702e2aa769e64fffb13f7d7d4fb3b29d2ae3bc2bf7605db2b00b7c8e380368d43c125c156139d1307e5641bc91a3b533d1ca3185823
+
+pkgname = python-wyoming

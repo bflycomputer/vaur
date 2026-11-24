@@ -1,0 +1,15 @@
+pkgbase = minivna
+	pkgdesc = Native Rust CLI for controlling the miniVNA Tiny and collecting VNA measurements
+	pkgver = 0.1.1
+	pkgrel = 2
+	url = https://github.com/nm-z/minivna-rs
+	arch = x86_64
+	license = MIT
+	makedepends = cargo
+	depends = glibc
+	depends = libgcc
+	options = !debug
+	source = minivna-0.1.1.tar.gz::https://github.com/nm-z/minivna-rs/archive/refs/tags/v0.1.1.tar.gz
+	b2sums = 79893c929b67ff468a977905efd3e03634f97742c64cfc83bd9dc2282c276ac50938e95a6268f02b90859262558049c794e183c4f367f25f63eef2fa255f31eb
+
+pkgname = minivna

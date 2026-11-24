@@ -1,0 +1,15 @@
+pkgbase = notesmd-cli
+	pkgdesc = Interact with Obsidian in the terminal. Open, search, create, update and move notes!
+	pkgver = 0.3.8
+	pkgrel = 1
+	url = https://github.com/Yakitrak/notesmd-cli
+	install = notesmd-cli.install
+	arch = aarch64
+	arch = x86_64
+	license = MIT
+	makedepends = go
+	depends = glibc
+	source = notesmd-cli-0.3.8.tar.gz::https://github.com/Yakitrak/notesmd-cli/archive/v0.3.8.tar.gz
+	sha256sums = 49b415bb8fbd32bf55a35e9632b3c29988aa7745471431a5ae84b54edc8571b8
+
+pkgname = notesmd-cli

@@ -1,0 +1,20 @@
+pkgbase = soulfu-git
+	pkgdesc = A fork of a 3D action role-playing hack and slash dungeon crawler by Aaron Bishop
+	pkgver = 1.x.BFTD
+	pkgrel = 2
+	url = https://github.com/szymor/soulfu
+	arch = x86_64
+	license = GPL2
+	makedepends = git
+	makedepends = gcc
+	depends = sdl2-compat
+	depends = sdl_net
+	depends = libogg
+	depends = libjpeg-turbo
+	depends = libvorbis
+	depends = libglvnd
+	depends = glibc
+	source = git+https://github.com/szymor/soulfu.git
+	md5sums = SKIP
+
+pkgname = soulfu-git

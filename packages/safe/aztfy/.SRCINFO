@@ -1,0 +1,17 @@
+pkgbase = aztfy
+	pkgdesc = Bring existing Azure resources under Terraform's management
+	pkgver = 0.18.0
+	pkgrel = 1
+	url = https://github.com/Azure/aztfy
+	arch = x86_64
+	arch = i686
+	arch = aarch64
+	arch = armv7h
+	license = MPL2
+	makedepends = go
+	depends = glibc
+	optdepends = terraform
+	source = aztfy-0.18.0.tar.gz::https://github.com/Azure/aztfy/archive/v0.18.0.tar.gz
+	sha256sums = d1440525fe6e7b29bed97be373b26789c99b5d78cef4de3f771bed996cef30e8
+
+pkgname = aztfy

@@ -1,0 +1,18 @@
+pkgbase = getoptions-ng-git
+	pkgdesc = An elegant option/argument parser for shell scripts
+	pkgver = 1.1.0.r0.g14de716
+	pkgrel = 1
+	url = https://gitlab.com/stefanwimmer128/getoptions-ng
+	arch = any
+	license = CC0-1.0
+	checkdepends = shellcheck
+	checkdepends = shellspec
+	makedepends = git
+	makedepends = pandoc
+	depends = sh
+	provides = getoptions
+	conflicts = getoptions
+	source = getoptions-ng::git+https://gitlab.com/stefanwimmer128/getoptions-ng.git
+	sha256sums = SKIP
+
+pkgname = getoptions-ng-git

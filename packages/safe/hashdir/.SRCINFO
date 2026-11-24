@@ -1,0 +1,16 @@
+pkgbase = hashdir
+	pkgdesc = A command-line utility to hash directories and files
+	pkgver = 1.5.0
+	pkgrel = 0
+	url = https://ultimateanu.github.io/hashdir/
+	arch = x86_64
+	arch = aarch64
+	license = MIT
+	makedepends = dotnet-sdk-8.0
+	depends = gcc-libs
+	depends = zlib
+	options = !strip
+	source = hashdir-1.5.0.tar.gz::https://github.com/ultimateanu/hashdir/archive/refs/tags/v1.5.0.tar.gz
+	sha256sums = 02a9fb260bf60a1c5c671ad26ae1ba8566977ebaddf6d04f518fe6163ace6f6b
+
+pkgname = hashdir

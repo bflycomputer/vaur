@@ -1,0 +1,21 @@
+pkgbase = pam_authelia-bin
+	pkgdesc = PAM module that delegates authentication (including 2FA) to an Authelia server. Pre-compiled.
+	pkgver = 0.1.2
+	pkgrel = 1
+	url = https://github.com/authelia/pam
+	arch = x86_64
+	arch = aarch64
+	arch = armv7h
+	license = Apache-2.0
+	depends = pam
+	provides = pam_authelia
+	conflicts = pam_authelia
+	conflicts = pam_authelia-git
+	source_x86_64 = https://github.com/authelia/pam/releases/download/v0.1.2/pam_authelia-v0.1.2-linux-amd64.tar.gz
+	sha256sums_x86_64 = 32f9a6a1b65a6423a71d46015b35b9bc82f2d7aec587fab401631e64477b674d
+	source_aarch64 = https://github.com/authelia/pam/releases/download/v0.1.2/pam_authelia-v0.1.2-linux-arm64.tar.gz
+	sha256sums_aarch64 = 3af4d047ef5e24bdc72bc96e601f2e050af9ec2d7f742a17937ae28a05c79d8b
+	source_armv7h = https://github.com/authelia/pam/releases/download/v0.1.2/pam_authelia-v0.1.2-linux-arm.tar.gz
+	sha256sums_armv7h = 36b422f45c19580adb67a12dfe8e84c49208189336b2be8e68fc9f9a9843f813
+
+pkgname = pam_authelia-bin

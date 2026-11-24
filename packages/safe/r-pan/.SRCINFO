@@ -1,0 +1,16 @@
+pkgbase = r-pan
+	pkgdesc = Multiple Imputation for Multivariate Panel or Clustered Data
+	pkgver = 2.0
+	pkgrel = 1
+	url = https://cran.r-project.org/package=pan
+	arch = x86_64
+	license = GPL-3.0-only
+	makedepends = gcc-fortran
+	depends = r
+	optdepends = r-lme4
+	optdepends = r-mitools
+	source = https://cran.r-project.org/src/contrib/pan_2.0.tar.gz
+	md5sums = 05ade721ed344d4d0c422ce7d07fb662
+	b2sums = b451f1efbd963b63ec6de038535a82145e61efffe3e1458ab2f05f7e491036ad7c1f9460db6a6ce6a2c08ec7521134c080c83d89b0deb53a2cbb08280e8b7c84
+
+pkgname = r-pan

@@ -1,0 +1,18 @@
+pkgbase = chordsketch
+	pkgdesc = ChordPro file format parser and renderer
+	pkgver = 0.9.1
+	pkgrel = 1
+	url = https://github.com/koedame/chordsketch
+	arch = x86_64
+	arch = aarch64
+	license = MIT
+	license = OFL-1.1
+	makedepends = cargo
+	depends = glibc
+	depends = libgcc
+	depends = zlib
+	options = !debug
+	source = chordsketch-0.9.1.tar.gz::https://github.com/koedame/chordsketch/archive/refs/tags/v0.9.1.tar.gz
+	sha256sums = 383552fbb11535d8db242b30648cb8080eebf0c1202aac0bcd25d4bba089980a
+
+pkgname = chordsketch

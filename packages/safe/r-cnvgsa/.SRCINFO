@@ -1,0 +1,19 @@
+pkgbase = r-cnvgsa
+	pkgdesc = Gene Set Analysis of (Rare) Copy Number Variants
+	pkgver = 1.56.0
+	pkgrel = 1
+	url = https://bioconductor.org/packages/cnvGSA
+	arch = any
+	license = LGPL
+	depends = r
+	depends = r-brglm
+	depends = r-doparallel
+	depends = r-foreach
+	depends = r-genomicranges
+	depends = r-splitstackshape
+	optdepends = r-cnvgsadata
+	optdepends = r-org.hs.eg.db
+	source = https://bioconductor.org/packages/release/bioc/src/contrib/cnvGSA_1.56.0.tar.gz
+	sha256sums = 0ecda5cf3af03f91c6e983620ae41ad4a9e9ab4c2605495b57236acaa800404e
+
+pkgname = r-cnvgsa

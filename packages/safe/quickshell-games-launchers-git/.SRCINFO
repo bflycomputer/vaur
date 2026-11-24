@@ -1,0 +1,20 @@
+pkgbase = quickshell-games-launchers-git
+	pkgdesc = Quickshell game launcher for Hyprland with pywal/wallust integration
+	pkgver = r138.08b1a17
+	pkgrel = 2
+	url = https://github.com/Eaquo/quickshell-games-launchers
+	arch = any
+	license = MIT
+	makedepends = git
+	depends = quickshell
+	depends = python
+	depends = qt6-declarative
+	depends = python-vdf
+	depends = python-evdev
+	optdepends = ttf-font-awesome-7: icônes de l interface (AUR)
+	provides = quickshell-games-launchers
+	conflicts = quickshell-games-launchers
+	source = quickshell-games-launchers-git::git+https://github.com/Eaquo/quickshell-games-launchers.git
+	sha256sums = SKIP
+
+pkgname = quickshell-games-launchers-git

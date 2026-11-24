@@ -1,0 +1,19 @@
+pkgbase = r-rix
+	pkgdesc = Reproducible Data Science Environments with 'Nix'
+	pkgver = 0.18.5
+	pkgrel = 4
+	url = https://cran.r-project.org/package=rix
+	arch = any
+	license = GPL-3.0-or-later
+	makedepends = gcc-fortran
+	depends = r
+	depends = r-curl
+	depends = r-jsonlite
+	depends = r-sys
+	optdepends = r-knitr
+	optdepends = r-rmarkdown
+	optdepends = r-testthat
+	source = https://cran.r-project.org/src/contrib/rix_0.18.5.tar.gz
+	sha256sums = df7aeecd5a5887885e9473de35d5028b046d1dbca7400e46d167de83a0b780ca
+
+pkgname = r-rix

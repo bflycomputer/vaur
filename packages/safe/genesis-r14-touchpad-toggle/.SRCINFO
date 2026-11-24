@@ -1,0 +1,19 @@
+pkgbase = genesis-r14-touchpad-toggle
+	pkgdesc = Touchpad toggle key fix for Machcreator Genesis R14
+	pkgver = 2.0.3
+	pkgrel = 1
+	url = https://github.com/Labaman/genesis-r14-touchpad-toggle
+	install = touchpad-toggle.install
+	arch = any
+	license = MIT
+	depends = python
+	depends = python-evdev
+	depends = python-dbus
+	provides = touchpad-toggle
+	conflicts = touchpad-toggle
+	conflicts = touchpad-toggle-xinput
+	backup = etc/touchpad-toggle.conf
+	source = genesis-r14-touchpad-toggle-2.0.3.tar.gz::https://github.com/Labaman/genesis-r14-touchpad-toggle/archive/refs/tags/v2.0.3.tar.gz
+	sha256sums = 0c554f9a0079a8582f07cd251c81104480adfb53a4d98effb5d8ec3448a4ead1
+
+pkgname = genesis-r14-touchpad-toggle

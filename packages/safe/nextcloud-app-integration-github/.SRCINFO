@@ -1,0 +1,14 @@
+pkgbase = nextcloud-app-integration-github
+	pkgdesc = GitHub integration in Nextcloud
+	pkgver = 3.2.2
+	pkgrel = 1
+	url = https://apps.nextcloud.com/apps/integration_github
+	arch = any
+	license = AGPL3
+	makedepends = nextcloud
+	makedepends = yq
+	options = !strip
+	source = https://github.com/nextcloud-releases/integration_github/releases/download/v3.2.2/integration_github-v3.2.2.tar.gz
+	sha512sums = ee2cb6b4b7242f07e37ffd6ed6c198fe3adbb6608bf24cadbf7b5b659a54069d2c3529bf08d289dedd344b97a7d44ae14a980ffabfecf8adf489f785e0997b50
+
+pkgname = nextcloud-app-integration-github

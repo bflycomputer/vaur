@@ -1,0 +1,26 @@
+pkgbase = wahoomc
+	pkgdesc = wahooMapsCreator - Create maps for Wahoo device based on latest OSM maps
+	pkgver = 4.4.0
+	pkgrel = 1
+	url = https://github.com/treee111/wahooMapsCreator
+	arch = x86_64
+	license = MIT
+	makedepends = python-build
+	makedepends = python-installer
+	makedepends = python-wheel
+	depends = gdal
+	depends = osmosis
+	depends = osmium-tool
+	depends = python-gdal
+	depends = python-geojson
+	depends = python-shapely
+	depends = pyhgtmap
+	optdepends = phyghtmap
+	provides = wahoomc
+	conflicts = wahoomc
+	source = wahoomc-4.4.0.tar.gz::https://github.com/treee111/wahooMapsCreator/archive/refs/tags/v4.4.0.tar.gz
+	source = 0001-Support-pyhgtmap-v4.patch
+	b2sums = ce2c1e821c6535c152527c919c2fa07be1cbcdb3b8033a2c963b299da41ecd7d6aacdc3f39ba471d6ec8e7d9cbc94e2ac655b7d6e0ee3874aae3aafb70df5127
+	b2sums = d0e7580c66d2dea9992ca30f7202c7cd3d151107d218e7592f05e404e04bbc40e9f8001ffb0ef1808a80a5c5c0355c69d892d29e9671979c254723d7af5e3d5f
+
+pkgname = wahoomc

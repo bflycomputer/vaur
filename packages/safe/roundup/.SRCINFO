@@ -1,0 +1,13 @@
+pkgbase = roundup
+	pkgdesc = A simple-to-use and install issue-tracking system with command-line, web and e-mail interfaces. Highly customisable.
+	pkgver = 2.6.0
+	pkgrel = 1
+	url = https://www.roundup-tracker.org
+	arch = any
+	license = PSF
+	depends = python
+	optdepends = python-psycopg2: for postgresql backend
+	source = https://files.pythonhosted.org/packages/64/93/17eca3bc4e9bda03c45a9b3bf4fd972d96865efa7b0c09100a55cd58d4e7/roundup-2.6.0.tar.gz
+	sha256sums = 12fd8fb806047415f22131f965c6ab4026a28dc63f7054e055c8f891950591d4
+
+pkgname = roundup

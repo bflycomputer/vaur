@@ -1,0 +1,26 @@
+pkgbase = hyprvoice-bin
+	pkgdesc = Voice-powered typing for Wayland/Hyprland
+	pkgver = v1.0.2
+	pkgrel = 1
+	url = https://github.com/leonardotrapani/hyprvoice
+	install = hyprvoice.install
+	arch = x86_64
+	license = MIT
+	depends = pipewire
+	depends = pipewire-pulse
+	depends = pipewire-audio
+	depends = wl-clipboard
+	depends = wtype
+	depends = libnotify
+	depends = systemd
+	optdepends = hyprland: For Hyprland window manager integration
+	optdepends = sway: For Sway window manager integration
+	optdepends = ydotool: Alternative text injection backend (recommended for Chromium apps)
+	provides = hyprvoice
+	conflicts = hyprvoice
+	source = hyprvoice-v1.0.2::https://github.com/leonardotrapani/hyprvoice/releases/download/v1.0.2/hyprvoice-linux-x86_64
+	source = hyprvoice.service
+	sha256sums = d055b01352b0cb4e50ac2e729e0e1baac259468559bb86a792b2f20f30bb6cc4
+	sha256sums = 5631c957777882870e61934176d2142fab6c553bb650ffd8b3eb74b8dce955bd
+
+pkgname = hyprvoice-bin

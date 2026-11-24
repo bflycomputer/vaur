@@ -1,0 +1,19 @@
+pkgbase = simplebench-bin
+	pkgdesc = A workspace for terminal-driven development
+	pkgver = 0.4.0
+	pkgrel = 1
+	url = https://github.com/MaciejKolerski/simplebench
+	arch = x86_64
+	license = Apache-2.0
+	depends = gtk3
+	depends = webkit2gtk-4.1
+	depends = hicolor-icon-theme
+	optdepends = git: source control and repository history
+	provides = simplebench
+	conflicts = simplebench
+	options = !strip
+	options = !debug
+	source_x86_64 = SimpleBench_0.4.0_amd64.deb::https://github.com/MaciejKolerski/simplebench/releases/download/v0.4.0/SimpleBench_0.4.0_amd64.deb
+	sha256sums_x86_64 = b8c9b7f70fc15e50c374a183195b15ed775e6f84ec66295c267d2f79519a7af0
+
+pkgname = simplebench-bin

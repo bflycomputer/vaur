@@ -1,0 +1,22 @@
+pkgbase = easycrypt-bin
+	pkgdesc = Interactive framework for cryptographic proofs (EasyCrypt)
+	pkgver = 2026.09
+	pkgrel = 1
+	url = https://github.com/EasyCrypt/easycrypt
+	arch = x86_64
+	license = MIT
+	makedepends = binutils
+	makedepends = tar
+	depends = ocaml
+	depends = gmp
+	depends = mpfr
+	depends = why3-bin
+	options = !strip
+	options = !debug
+	options = !lto
+	source = easycrypt_2026.09-1_amd64.deb::https://repo.formosa-crypto.org/debian/pool/main/e/easycrypt/easycrypt_2026.09-1_amd64.deb
+	source = easycrypt.sh
+	sha256sums = a5a19fccaaecd6225ee972eed23bce2b81efe6007300f3a8c644f013ad0c0982
+	sha256sums = f389fa8ea5c44e872069cfac7b2320b1108442b3efbfc93dda8a9c8d9bca8ed3
+
+pkgname = easycrypt-bin

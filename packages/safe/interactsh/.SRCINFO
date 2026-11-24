@@ -1,0 +1,28 @@
+pkgbase = interactsh
+	pkgdesc = OOB interaction gathering server and client library
+	pkgver = 1.4.0
+	pkgrel = 1
+	url = https://github.com/projectdiscovery/interactsh
+	arch = aarch64
+	arch = armv7h
+	arch = i686
+	arch = x86_64
+	license = MIT
+	makedepends = git
+	makedepends = go
+	source = interactsh::git+https://github.com/projectdiscovery/interactsh.git#tag=v1.4.0
+	b2sums = 4f991568cbcfced5bbf4e8cc5e1c01da0c6fd019c58f33101441f97697a98757e4c66809703cb96f3354d51e850122594255530bcf440627e0c73c7333d35904
+
+pkgname = interactsh-common
+	pkgdesc = OOB interaction gathering server and client library (common files)
+	arch = any
+
+pkgname = interactsh-client
+	pkgdesc = OOB interaction gathering server and client library (client)
+	depends = interactsh-common>=1.4.0
+	depends = glibc
+
+pkgname = interactsh-server
+	pkgdesc = OOB interaction gathering server and client library (server)
+	depends = interactsh-common>=1.4.0
+	depends = glibc

@@ -1,0 +1,19 @@
+pkgbase = vcvrack-autinn
+	pkgdesc = Autinn VCV Rack modules
+	pkgver = 2.6.32
+	pkgrel = 1
+	url = https://github.com/NikolaiVChr/Autinn
+	arch = aarch64
+	arch = x86_64
+	groups = pro-audio
+	groups = vcvrack-plugins
+	license = GPL-3.0-or-later
+	makedepends = git
+	makedepends = simde
+	makedepends = zstd
+	depends = gcc-libs
+	depends = vcvrack
+	source = git+https://github.com/NikolaiVChr/Autinn#tag=v2.6.32
+	sha256sums = e02112cebd2b112457b3a78d163926533de90a705954c0f19b464295a8306aa3
+
+pkgname = vcvrack-autinn

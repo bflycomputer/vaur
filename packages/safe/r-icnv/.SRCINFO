@@ -1,0 +1,23 @@
+pkgbase = r-icnv
+	pkgdesc = Integrated Copy Number Variation detection
+	pkgver = 1.32.0
+	pkgrel = 1
+	url = https://bioconductor.org/packages/iCNV
+	arch = any
+	license = GPL
+	depends = r
+	depends = r-codex
+	depends = r-data.table
+	depends = r-dplyr
+	depends = r-fields
+	depends = r-ggplot2
+	depends = r-rlang
+	depends = r-tidyr
+	depends = r-truncnorm
+	optdepends = r-knitr
+	optdepends = r-rmarkdown
+	optdepends = r-wes.1kg.wugsc
+	source = https://bioconductor.org/packages/release/bioc/src/contrib/iCNV_1.32.0.tar.gz
+	sha256sums = 5870a2566e910396e3aa4fca5654a6cc321b4679629422dedbe770c29f90e600
+
+pkgname = r-icnv

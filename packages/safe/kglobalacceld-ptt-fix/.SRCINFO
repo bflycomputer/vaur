@@ -1,0 +1,33 @@
+pkgbase = kglobalacceld-ptt-fix
+	pkgdesc = Daemon providing Global Keyboard Shortcut (Accelerator) functionality patched with MR !130
+	pkgver = 6.8.3
+	pkgrel = 1
+	url = https://invent.kde.org/plasma/kglobalacceld/-/merge_requests/130
+	arch = x86_64
+	license = LGPL-2.0-or-later
+	makedepends = git
+	makedepends = extra-cmake-modules
+	depends = glibc
+	depends = kconfig
+	depends = kcoreaddons
+	depends = kcrash
+	depends = kdbusaddons
+	depends = kglobalaccel
+	depends = kio
+	depends = kjobwidgets
+	depends = kservice
+	depends = kwindowsystem
+	depends = libstdc++
+	depends = libx11
+	depends = libxcb
+	depends = qt6-base
+	depends = xcb-util-keysyms
+	provides = kglobalacceld=6.8.3
+	conflicts = kglobalacceld
+	options = !debug
+	source = https://download.kde.org/stable/plasma/6.8.3/kglobalacceld-6.8.3.tar.xz
+	source = patch.diff::https://invent.kde.org/plasma/kglobalacceld/-/merge_requests/130.diff
+	sha256sums = SKIP
+	sha256sums = SKIP
+
+pkgname = kglobalacceld-ptt-fix

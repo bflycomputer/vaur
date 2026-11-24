@@ -1,0 +1,19 @@
+pkgbase = okuri
+	pkgdesc = Dead-simple file transfer for Omarchy & Linux
+	pkgver = 0.2.0
+	pkgrel = 1
+	url = https://github.com/monorkin/okuri
+	arch = x86_64
+	arch = aarch64
+	license = MIT
+	makedepends = cargo
+	makedepends = pkgconf
+	depends = gtk4>=4.12
+	depends = libadwaita>=1.5
+	depends = gcc-libs
+	depends = glibc
+	options = !debug
+	source = okuri-0.2.0.tar.gz::https://github.com/monorkin/okuri/archive/v0.2.0.tar.gz
+	sha256sums = 46657b462bd99e298e8079b6baa59c5c46893ce0f0cf15a5eaf764bed945b9b9
+
+pkgname = okuri

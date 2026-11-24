@@ -1,0 +1,14 @@
+pkgbase = ralph
+	pkgdesc = Autonomous AI agent loop for Claude Code CLI
+	pkgver = 0.3.0
+	pkgrel = 1
+	url = https://github.com/martinstark/ralph-rs
+	arch = x86_64
+	license = MIT
+	makedepends = cargo
+	depends = gcc-libs
+	depends = openssl
+	source = ralph-0.3.0.tar.gz::https://github.com/martinstark/ralph-rs/archive/v0.3.0.tar.gz
+	sha256sums = 4e23041e5ae488412d18b505dc44cbe181f7bb581c47f55293d68bb0e1b991f1
+
+pkgname = ralph

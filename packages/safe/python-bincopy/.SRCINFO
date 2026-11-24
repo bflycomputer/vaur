@@ -1,0 +1,20 @@
+pkgbase = python-bincopy
+	pkgdesc = Mangling of various file formats that conveys binary information
+	pkgver = 20.1.1
+	pkgrel = 1
+	url = https://github.com/eerimoq/bincopy
+	arch = any
+	license = MIT
+	checkdepends = python-pytest
+	makedepends = python-build
+	makedepends = python-installer
+	makedepends = python-setuptools
+	makedepends = python-wheel
+	depends = python
+	depends = python-argparse-addons
+	depends = python-humanfriendly
+	depends = python-pyelftools
+	source = bincopy-20.1.1.tar.gz::https://files.pythonhosted.org/packages/source/b/bincopy/bincopy-20.1.1.tar.gz
+	sha512sums = b1f60bccd6805223178fb314ec375e003f7253e12342972310a4a3214feb46dbb664ec8b2a4294b19498fedd29235a373b8bbc513d82e98787bfe59e778e64f6
+
+pkgname = python-bincopy

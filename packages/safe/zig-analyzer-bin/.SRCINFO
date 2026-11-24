@@ -1,0 +1,19 @@
+pkgbase = zig-analyzer-bin
+	pkgdesc = Zig language server with compiler diagnostics and comptime-aware analysis
+	pkgver = 0.4.1
+	pkgrel = 1
+	url = https://github.com/jinzhongjia/zig-analyzer
+	arch = x86_64
+	arch = aarch64
+	license = MIT
+	optdepends = zig: diagnostics and build.zig projects (Zig 0.17.0 or 0.17.1)
+	provides = zig-analyzer
+	conflicts = zig-analyzer
+	options = !strip
+	options = !debug
+	source_x86_64 = https://github.com/jinzhongjia/zig-analyzer/releases/download/v0.4.1/zig-analyzer-v0.4.1-x86_64-linux-ReleaseSafe.tar.gz
+	sha256sums_x86_64 = feef641a1ed11b8bb2d4e1399a3e47c4396a9fc9b81f9438aa2fe3bd3994ba1e
+	source_aarch64 = https://github.com/jinzhongjia/zig-analyzer/releases/download/v0.4.1/zig-analyzer-v0.4.1-aarch64-linux-ReleaseSafe.tar.gz
+	sha256sums_aarch64 = fdc8008615f9ffffc5dcf3c0a2fdcada8c9e84e8fd28569dfe74ed95ca00be00
+
+pkgname = zig-analyzer-bin

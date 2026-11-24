@@ -1,0 +1,18 @@
+pkgbase = pgrokd-bin
+	pkgdesc = Poor man's ngrok - a multi-tenant HTTP/TCP reverse tunnel server through SSH remote port forwarding
+	pkgver = 1.8.0
+	pkgrel = 1
+	url = https://github.com/pgrok/pgrok
+	arch = x86_64
+	arch = aarch64
+	license = MIT
+	provides = pgrokd
+	conflicts = pgrokd
+	source = LICENSE-1.8.0::https://raw.githubusercontent.com/pgrok/pgrok/v1.8.0/LICENSE
+	sha256sums = 58797630db0e53446750f65c0c1479e0758451012bc78bd16f8ed683dc64719d
+	source_x86_64 = pgrokd-bin-1.8.0-x86_64.tar.gz::https://github.com/pgrok/pgrok/releases/download/v1.8.0/pgrokd_1.8.0_linux_amd64.tar.gz
+	sha256sums_x86_64 = acc05d9605837e3e2f3af8920b31ad3aeee3c51e0d9162615634653566781733
+	source_aarch64 = pgrokd-bin-1.8.0-aarch64.tar.gz::https://github.com/pgrok/pgrok/releases/download/v1.8.0/pgrokd_1.8.0_linux_arm64.tar.gz
+	sha256sums_aarch64 = a1d4fe3e7a87aa29c055d7dddf575a27a0434dad98f856f6254a390d91e366f6
+
+pkgname = pgrokd-bin

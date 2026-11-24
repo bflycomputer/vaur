@@ -1,0 +1,21 @@
+pkgbase = gpwebcam
+	pkgdesc = Use a GoPro connected over USB as a Linux webcam
+	pkgver = 0.3.2
+	pkgrel = 1
+	url = https://github.com/darkodemic/gpwebcam
+	arch = aarch64
+	arch = x86_64
+	license = Apache-2.0
+	optdepends = v4l2loopback-dkms: the loopback device that applications read
+	optdepends = libnotify: desktop notifications
+	depends = ffmpeg
+	depends = hicolor-icon-theme
+	makedepends = go
+	conflicts = gpwebcam-bin
+	provides = gpwebcam
+	install = gpwebcam.install
+	
+	source = gpwebcam_0.3.2.tar.gz::https://github.com/darkodemic/gpwebcam/releases/download/v0.3.2/gpwebcam-0.3.2.tar.gz
+	sha256sums = e6519db3a939d7eacc19cf450377bb396ad7e11fd09c12fe3e97c485b72c66a6
+	
+pkgname = gpwebcam

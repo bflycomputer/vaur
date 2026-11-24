@@ -1,0 +1,20 @@
+pkgbase = r-mirnameconverter
+	pkgdesc = Convert miRNA Names to Different miRBase Versions
+	pkgver = 1.40.0
+	pkgrel = 1
+	url = https://bioconductor.org/packages/miRNAmeConverter
+	arch = any
+	license = Artistic2.0
+	depends = r
+	depends = r-annotationdbi
+	depends = r-dbi
+	depends = r-mirbaseversions.db
+	depends = r-reshape2
+	optdepends = r-knitr
+	optdepends = r-methods
+	optdepends = r-rmarkdown
+	optdepends = r-testthat
+	source = https://bioconductor.org/packages/release/bioc/src/contrib/miRNAmeConverter_1.40.0.tar.gz
+	sha256sums = 5446e8e81e57ef7beb1f52da67e3f753a9ef571843e4e15a685a8227919a5909
+
+pkgname = r-mirnameconverter

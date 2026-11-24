@@ -1,0 +1,23 @@
+pkgbase = r-a4
+	pkgdesc = Automated Affymetrix Array Analysis Umbrella Package
+	pkgver = 1.60.0
+	pkgrel = 1
+	url = https://bioconductor.org/packages/a4
+	arch = any
+	license = GPL
+	depends = r
+	depends = r-a4base
+	depends = r-a4classif
+	depends = r-a4core
+	depends = r-a4preproc
+	depends = r-a4reporting
+	optdepends = r-all
+	optdepends = r-cairo
+	optdepends = r-gostats
+	optdepends = r-mlp
+	optdepends = r-nlcv
+	optdepends = r-rgraphviz
+	source = https://bioconductor.org/packages/release/bioc/src/contrib/a4_1.60.0.tar.gz
+	sha256sums = 60f978a1d749acefd12e8b6c95569913458f7fd949538bcd5d704cf1876f7472
+
+pkgname = r-a4

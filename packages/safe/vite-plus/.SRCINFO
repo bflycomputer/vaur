@@ -1,0 +1,27 @@
+pkgbase = vite-plus
+	pkgdesc = The Unified Toolchain for the Web
+	pkgver = 1.7.0
+	pkgrel = 1
+	url = https://github.com/voidzero-dev/vite-plus
+	install = vite-plus.install
+	arch = x86_64
+	arch = aarch64
+	license = MIT
+	makedepends = cargo
+	makedepends = rustup
+	makedepends = git
+	makedepends = npm
+	depends = glibc
+	depends = gcc-libs
+	depends = nodejs
+	provides = vite-plus
+	conflicts = vite-plus-bin
+	conflicts = vite-plus-git
+	options = !debug
+	options = !lto
+	source = vite-plus-1.7.0.tar.gz::https://github.com/voidzero-dev/vite-plus/archive/refs/tags/v1.7.0.tar.gz
+	source = vite-plus-js-1.7.0.tgz::https://registry.npmjs.org/vite-plus/-/vite-plus-1.7.0.tgz
+	sha256sums = badbb6809618cba01ae311a4cb89591e35d15dfe6fee01efbfff8cc3d1dec04d
+	sha256sums = 8bb1fb48a5a928d58b9b03fd9b6d855a8fb82f3dfdffef7d43f0faf8ad1b7244
+
+pkgname = vite-plus

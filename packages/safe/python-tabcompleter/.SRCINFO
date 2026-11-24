@@ -1,0 +1,16 @@
+pkgbase = python-tabcompleter
+	pkgdesc = Autocompletion in the Python console
+	pkgver = 1.4.1
+	pkgrel = 1
+	url = https://github.com/mdmintz/tabcompleter
+	arch = any
+	license = BSD-3-Clause
+	makedepends = python-build
+	makedepends = python-installer
+	makedepends = python-setuptools
+	makedepends = python-wheel
+	depends = python
+	source = tabcompleter-1.4.1.tar.gz::https://github.com/mdmintz/tabcompleter/archive/v1.4.1.tar.gz
+	sha512sums = c37be1891a2565aaf837511aaf478294a1c2b0f029b97b87d25856cea33f46d8d4c06eafa12d4bdd558e75f98b7a47ea3fddfb94967989aff6764e892eac0028
+
+pkgname = python-tabcompleter

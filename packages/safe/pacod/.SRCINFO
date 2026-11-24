@@ -1,0 +1,15 @@
+pkgbase = pacod
+	pkgdesc = List optional dependencies (optdepends) of pacman packages and groups
+	pkgver = 1.0.0
+	pkgrel = 1
+	url = https://github.com/elppans/pacod
+	arch = any
+	license = MIT
+	depends = pacman
+	depends = expac
+	provides = pacod
+	conflicts = pacod
+	source = git+https://github.com/elppans/pacod.git#branch=main
+	sha256sums = SKIP
+
+pkgname = pacod

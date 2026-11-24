@@ -1,0 +1,16 @@
+pkgbase = pypy3-contourpy
+	pkgdesc = Python library for calculating contours in 2D quadrilateral grids
+	pkgver = 1.4.0
+	pkgrel = 1
+	url = https://github.com/contourpy/contourpy
+	arch = any
+	license = BSD-3-Clause
+	makedepends = pypy3-build
+	makedepends = pypy3-installer
+	makedepends = pypy3-pybind11
+	makedepends = meson-pypy3
+	depends = pypy3
+	source = contourpy-1.4.0.tar.gz::https://github.com/contourpy/contourpy/archive/v1.4.0.tar.gz
+	sha512sums = e48dcc49b452d6ec2a0805938fadb0a1a778ddd3f4909c5e81b2f378fbdfd67d08bff03e8441a57a74dfe8f5c2aaec5e4efa1bccf368eb0d3094adb4a152ac98
+
+pkgname = pypy3-contourpy

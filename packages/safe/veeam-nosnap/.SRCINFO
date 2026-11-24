@@ -1,0 +1,27 @@
+pkgbase = veeam-nosnap
+	pkgdesc = Nosnap Veeam Agent for Linux
+	pkgver = 13.1.2.11
+	pkgrel = 1
+	url = https://www.veeam.com/products/downloads.html
+	install = veeam-nosnap.install
+	arch = x86_64
+	license = custom:veeam
+	depends = ncurses
+	depends = lvm2
+	depends = fuse
+	depends = mlocate
+	conflicts = veeam
+	conflicts = veeam-6
+	noextract = veeam-nosnap-13.1.2.11-1.el10.x86_64.rpm
+	noextract = veeam-libs-13.1.2.11-1.x86_64.rpm
+	options = !strip
+	backup = etc/veeam/veeam.ini
+	backup = usr/share/veeam/lpb_scheme.sql
+	backup = usr/share/veeam/db_upgrade.sql
+	backup = usr/share/veeam/db_scheme.sql
+	source = https://repository.veeam.com/backup/linux/agent-13/rpm/el/10/x86_64/veeam-nosnap-13.1.2.11-1.el10.x86_64.rpm
+	source = https://repository.veeam.com/backup/linux/agent-13/rpm/el/10/x86_64/veeam-libs-13.1.2.11-1.x86_64.rpm
+	sha256sums = f6ce0dad8c4c0fb5b2945ab305a70e9d469af69b8ac6449f3463df8d1b9e28cc
+	sha256sums = c6070bbc86474ff91b618b5444132278a0a37377cfe28f7b428e88af2d4bd9bc
+
+pkgname = veeam-nosnap

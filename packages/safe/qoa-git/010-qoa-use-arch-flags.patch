@@ -1,0 +1,31 @@
+--- a/Makefile
++++ b/Makefile
+@@ -3,8 +3,8 @@ CC ?= gcc
+ # QOACONV
+ 
+ TARGET_CONV ?= qoaconv
+-CFLAGS_CONV ?= -std=c99 -O3
+-LFLAGS_CONV ?= -lm
++CFLAGS_CONV ?= -std=c99 -O3 $(CFLAGS)
++LFLAGS_CONV ?= -lm $(LDFLAGS)
+ 
+ # Call `make HAS_DRLIBS=true` to compile with mp3/flac support
+ # Requires header files from https://github.com/mackron/dr_libs
+@@ -19,7 +19,7 @@ endif
+ # - https://github.com/floooh/sokol/blob/master/sokol_audio.h
+ # FIXME: not yet tested on Windows/macOS
+ TARGET_PLAY ?= qoaplay
+-CFLAGS_PLAY ?= -std=gnu99 -O3
++CFLAGS_PLAY ?= -std=gnu99 -O3 $(CFLAGS)
+ 
+ ifeq ($(OS),Windows_NT)
+ 	LFLAGS_PLAY ?= # defined in #pragma() in sokol_audio.h
+@@ -28,7 +28,7 @@ else
+ 	ifeq ($(UNAME_S),Darwin)
+ 		LFLAGS_PLAY ?= -pthread -framework AudioToolbox
+ 	else
+-		LFLAGS_PLAY ?= -pthread -lasound
++		LFLAGS_PLAY ?= -pthread -lasound $(LDFLAGS)
+ 	endif
+ endif
+ 

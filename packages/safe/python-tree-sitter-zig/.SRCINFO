@@ -1,0 +1,18 @@
+pkgbase = python-tree-sitter-zig
+	pkgdesc = Zig grammar for tree-sitter
+	pkgver = 1.1.2
+	pkgrel = 10
+	url = https://github.com/tree-sitter-grammars/tree-sitter-zig
+	arch = x86_64
+	arch = aarch64
+	license = MIT
+	makedepends = python-build
+	makedepends = python-installer
+	makedepends = python-wheel
+	makedepends = python-setuptools
+	depends = python
+	depends = python-tree-sitter
+	source = python-tree-sitter-zig-1.1.2-b670c8df85a1568f498aa5c8cae42f51a90473c0.tar.gz::https://github.com/tree-sitter-grammars/tree-sitter-zig/archive/b670c8df85a1568f498aa5c8cae42f51a90473c0.tar.gz
+	sha256sums = c7af5b1a992fcaffdf50a11a9974fbf8f09d20c4d9ef42245ac90c152dd3a85a
+
+pkgname = python-tree-sitter-zig

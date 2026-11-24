@@ -1,0 +1,17 @@
+pkgbase = evcc-git
+	pkgdesc = evcc is an extensible EV Charge Controller and home energy management system
+	pkgver = 0.314.0.dev+fc6fe3dce
+	pkgrel = 1
+	url = https://evcc.io/
+	arch = any
+	license = MIT
+	makedepends = git
+	makedepends = go
+	makedepends = npm
+	makedepends = vite-plus
+	provides = evcc=0.314.0.dev+fc6fe3dce
+	conflicts = evcc-bin
+	source = git+https://github.com/evcc-io/evcc.git
+	sha256sums = SKIP
+
+pkgname = evcc-git

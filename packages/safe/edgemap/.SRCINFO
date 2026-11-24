@@ -1,0 +1,20 @@
+pkgbase = edgemap
+	pkgdesc = DualSense UHID proxy — remap, combo, macro, profile auto-switching
+	pkgver = 1.5.0
+	pkgrel = 1
+	url = https://github.com/Kurobac/edgemap
+	install = edgemap.install
+	arch = x86_64
+	license = GPL-3.0-or-later
+	makedepends = cargo
+	makedepends = systemd-libs
+	depends = gcc-libs
+	depends = glibc
+	optdepends = opus: experimental Bluetooth speaker audio
+	optdepends = libnotify: desktop notifications on profile switch
+	optdepends = python-pyqt6: GUI config editor (edgemap-gui)
+	optdepends = pipewire-audio: Bluetooth HD haptics and experimental speaker audio (pw-cat)
+	source = edgemap-1.5.0.tar.gz::https://github.com/Kurobac/edgemap/archive/refs/tags/v1.5.0.tar.gz
+	sha256sums = 263ee91679881a70acd1e96b170b4567323d53276e5fb0442e8d757dce6ff613
+
+pkgname = edgemap

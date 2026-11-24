@@ -1,0 +1,20 @@
+pkgbase = zapret-gui-nodejs-bin
+	pkgdesc = A graphical user interface (GUI) for Zapret and Telegram proxy designed to bypass DPI blocks.
+	pkgver = 1.0.9
+	pkgrel = 2
+	url = https://sourceforge.net/projects/zapret-gui-nodejs
+	arch = x86_64
+	license = GPL3
+	depends = nftables
+	depends = iproute2
+	depends = procps-ng
+	depends = polkit
+	optdepends = libappindicator-gtk3: for system tray icon support
+	provides = zapret-gui-nodejs
+	conflicts = zapret-gui-nodejs
+	options = !strip
+	options = !debug
+	source_x86_64 = zapret-gui-nodejs-bin-1.0.9.deb::https://sourceforge.net/projects/zapret-gui-nodejs/files/v1.0.9/Zapret-GUI-1.0.9.deb
+	sha256sums_x86_64 = 0005916a72d6d462bdbba27a73cd7d6cfb3384c7950f8e05ee35a84467d15df5
+
+pkgname = zapret-gui-nodejs-bin

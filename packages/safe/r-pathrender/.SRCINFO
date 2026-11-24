@@ -1,0 +1,19 @@
+pkgbase = r-pathrender
+	pkgdesc = Render molecular pathways
+	pkgver = 1.80.0
+	pkgrel = 1
+	url = https://bioconductor.org/packages/pathRender
+	arch = any
+	license = LGPL
+	depends = r
+	depends = r-annotationdbi
+	depends = r-cmap
+	depends = r-graph
+	depends = r-rcolorbrewer
+	depends = r-rgraphviz
+	optdepends = r-all
+	optdepends = r-hgu95av2.db
+	source = https://bioconductor.org/packages/release/bioc/src/contrib/pathRender_1.80.0.tar.gz
+	sha256sums = 1272a9ebe511bbc7b6e1a41fd640d2899fa502bdbb2cfa4ced679f2c5fa8d343
+
+pkgname = r-pathrender

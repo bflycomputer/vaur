@@ -1,0 +1,30 @@
+pkgbase = openvr-space-calibrator-linux
+	pkgdesc = Linux port of OpenVR-SpaceCalibrator - synchronize multiple VR playspaces in SteamVR. Requires SteamVR to be installed (provides OpenVR headers).
+	pkgver = 1.5.1
+	pkgrel = 5
+	url = https://github.com/xi-ve/openvr-space-calibrator-linux
+	install = openvr-space-calibrator-linux.install
+	arch = x86_64
+	license = MIT
+	makedepends = cmake
+	makedepends = base-devel
+	makedepends = eigen
+	makedepends = pkgconf
+	makedepends = git
+	depends = glfw-x11
+	depends = mesa
+	depends = libx11
+	depends = libxrandr
+	depends = libxinerama
+	depends = libxcursor
+	depends = libxi
+	source = git+https://github.com/xi-ve/openvr-space-calibrator-linux.git#branch=main
+	source = openvr-headers.tar.gz::https://github.com/ValveSoftware/openvr/archive/master.tar.gz
+	source = eigen.tar.gz::https://gitlab.com/libeigen/eigen/-/archive/3.4.0/eigen-3.4.0.tar.gz
+	source = openvr-space-calibrator-install.sh
+	sha256sums = SKIP
+	sha256sums = SKIP
+	sha256sums = SKIP
+	sha256sums = SKIP
+
+pkgname = openvr-space-calibrator-linux

@@ -1,0 +1,117 @@
+post_install() {
+    echo "=========================================" >&2
+    echo "Space Calibrator post-install hook running..." >&2
+    echo "=========================================" >&2
+    
+    if [ ! -f "/usr/bin/openvr-space-calibrator-install" ]; then
+        echo "ERROR: Install script not found at /usr/bin/openvr-space-calibrator-install" >&2
+        echo "=========================================" >&2
+        return 0
+    fi
+    
+    FOUND_STEAMVR=0
+    TMPFILE=$(mktemp 2>/dev/null || echo /tmp/passwd.$$)
+    if ! getent passwd > "$TMPFILE" 2>/dev/null; then
+        echo "WARNING: Could not get user list" >&2
+        rm -f "$TMPFILE"
+        return 0
+    fi
+    
+    while IFS=: read -r user _ _ _ _ user_home _; do
+        [ -z "$user" ] && continue
+        [ "$user" = "root" ] && continue
+        [ -z "$user_home" ] && continue
+        
+        if [ -d "$user_home/.local/share/Steam/steamapps/common/SteamVR" ] || \
+           [ -d "$user_home/.steam/steam/steamapps/common/SteamVR" ] || \
+           [ -d "$user_home/.steam/root/steamapps/common/SteamVR" ]; then
+            FOUND_STEAMVR=1
+            echo "Found SteamVR for user: $user (home: $user_home)" >&2
+            echo "Installing driver..." >&2
+            # Run install script as the user (not root) so vrpathreg can access user's SteamVR config
+            if sudo -u "$user" /usr/bin/openvr-space-calibrator-install "$user_home" 2>&1; then
+                echo "Installation completed for user $user" >&2
+            else
+                INSTALL_ERROR=$?
+                echo "WARNING: Installation script returned error code $INSTALL_ERROR for user $user" >&2
+                echo "You may need to run 'openvr-space-calibrator-install' manually" >&2
+            fi
+            
+            # Create symlink in /usr/bin pointing to SteamVR directory executable
+            STEAMVR_DRIVERS_DIR="$user_home/.local/share/SteamVR/drivers/01spacecalibrator"
+            if [ -f "$STEAMVR_DRIVERS_DIR/bin/linux64/space-calibrator" ]; then
+                echo "Creating system symlink..." >&2
+                ln -sf "$STEAMVR_DRIVERS_DIR/bin/linux64/space-calibrator" /usr/bin/space-calibrator 2>/dev/null || {
+                    echo "WARNING: Could not create symlink" >&2
+                }
+            fi
+        fi
+    done < "$TMPFILE"
+    
+    rm -f "$TMPFILE"
+    
+    if [ "$FOUND_STEAMVR" -eq 0 ]; then
+        echo "No SteamVR installations found. You may need to run 'openvr-space-calibrator-install' manually after starting SteamVR." >&2
+    else
+        echo "Installation complete!" >&2
+    fi
+    echo "=========================================" >&2
+}
+
+post_upgrade() {
+    post_install
+}
+
+post_remove() {
+    echo "=========================================" >&2
+    echo "Space Calibrator post-remove hook running..." >&2
+    echo "=========================================" >&2
+    
+    FOUND_STEAMVR=0
+    TMPFILE=$(mktemp 2>/dev/null || echo /tmp/passwd.$$)
+    if ! getent passwd > "$TMPFILE" 2>/dev/null; then
+        echo "WARNING: Could not get user list" >&2
+        rm -f "$TMPFILE"
+        return 0
+    fi
+    
+    while IFS=: read -r user _ _ _ _ user_home _; do
+        [ -z "$user" ] && continue
+        [ "$user" = "root" ] && continue
+        [ -z "$user_home" ] && continue
+        
+        STEAMVR_DRIVERS_DIR="$user_home/.local/share/SteamVR/drivers/01spacecalibrator"
+        
+        if [ ! -d "$STEAMVR_DRIVERS_DIR" ]; then
+            continue
+        fi
+        
+        FOUND_STEAMVR=1
+        echo "Found Space Calibrator installation for user: $user (home: $user_home)" >&2
+        
+        # Remove overlay config file (prevents auto-launch)
+        OVERLAY_CONFIG="$user_home/.local/share/Steam/config/vrappconfig/spacecalibrator.linux.vrappconfig"
+        if [ -f "$OVERLAY_CONFIG" ]; then
+            echo "Removing overlay config..." >&2
+            rm -f "$OVERLAY_CONFIG" 2>/dev/null || true
+        fi
+        
+        # Remove files (SteamVR will detect driver is gone on restart)
+        echo "Removing installation files..." >&2
+        rm -rf "$STEAMVR_DRIVERS_DIR" 2>/dev/null || {
+            echo "WARNING: Could not remove all files from $STEAMVR_DRIVERS_DIR" >&2
+        }
+        
+    done < "$TMPFILE"
+    
+    rm -f "$TMPFILE"
+    
+    if [ "$FOUND_STEAMVR" -eq 0 ]; then
+        echo "No Space Calibrator installations found to remove." >&2
+    else
+        echo "Uninstallation complete!" >&2
+        echo "Restart SteamVR to complete the removal." >&2
+    fi
+    echo "=========================================" >&2
+}
+

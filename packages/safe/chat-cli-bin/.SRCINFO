@@ -1,0 +1,21 @@
+pkgbase = chat-cli-bin
+	pkgdesc = Configurable LLM chat CLI
+	pkgver = 0.1.8
+	pkgrel = 1
+	url = https://github.com/jswysnemc/chat-cli
+	arch = x86_64
+	license = MIT
+	depends = gcc-libs
+	depends = glibc
+	depends = ripgrep
+	optdepends = fzf: shell helper integration and quick switching
+	optdepends = uv: MCP servers and helper scripts that use Python tooling
+	optdepends = wl-clipboard: Wayland clipboard image/text input
+	optdepends = xclip: X11 clipboard image/text input
+	provides = chat-cli=0.1.8
+	conflicts = chat-cli
+	conflicts = chat-cli-git
+	source = chat-cli-bin-0.1.8.tar.gz::https://github.com/jswysnemc/chat-cli/releases/download/v0.1.8/chat-cli-v0.1.8-linux-x86_64.tar.gz
+	sha256sums = fd0883a3c70369d484b51cdf464413e1ba430efb468df8da21233cddacd7e1a7
+
+pkgname = chat-cli-bin

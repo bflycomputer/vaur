@@ -1,0 +1,16 @@
+pkgbase = vcluster-bin
+	pkgdesc = Create fully functional virtual Kubernetes clusters
+	pkgver = 0.38.0
+	pkgrel = 1
+	url = https://vcluster.com
+	arch = x86_64
+	arch = aarch64
+	license = apache
+	provides = vcluster
+	conflicts = vcluster
+	source_x86_64 = vcluster-0.38.0::https://github.com/loft-sh/vcluster/releases/download/v0.38.0/vcluster-linux-amd64
+	sha256sums_x86_64 = a27849d95f6565fb0eaf452f593b17628116201dd054cde6d83354afac6f89e5
+	source_aarch64 = vcluster-0.38.0::https://github.com/loft-sh/vcluster/releases/download/v0.38.0/vcluster-linux-arm64
+	sha256sums_aarch64 = a27849d95f6565fb0eaf452f593b17628116201dd054cde6d83354afac6f89e5
+
+pkgname = vcluster-bin

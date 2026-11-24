@@ -1,0 +1,18 @@
+pkgbase = ephepm-iaarasru
+	pkgdesc = EphEPM calculates barycentric coordinates of some Solar System bodies
+	pkgver = 2.3.2
+	pkgrel = 2
+	url = https://github.com/ProfessorNavigator/eph-epm
+	arch = x86_64
+	license = GPL-3.0
+	makedepends = cmake
+	makedepends = sofa
+	makedepends = gcc
+	makedepends = pkgconf
+	depends = gtkmm-4.0
+	depends = mathgl
+	depends = gmp
+	source = https://github.com/ProfessorNavigator/eph-epm/archive/refs/tags/v2.3.2.tar.gz
+	sha256sums = 54ce7632739e40f7d0fc9859fd9fbb5c798520b209185ae521b8b8c05e5fc856
+
+pkgname = ephepm-iaarasru

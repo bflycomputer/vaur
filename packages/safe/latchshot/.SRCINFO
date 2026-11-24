@@ -1,0 +1,17 @@
+pkgbase = latchshot
+	pkgdesc = A lightweight yet intelligent window-aware screenshot tool for Wayland
+	pkgver = 0.3.0
+	pkgrel = 1
+	url = https://github.com/so1ve/latchshot
+	arch = x86_64
+	license = MIT
+	makedepends = cargo
+	depends = gcc-libs
+	depends = glibc
+	depends = libxkbcommon
+	depends = wayland
+	depends = wl-clipboard
+	source = latchshot-0.3.0.tar.gz::https://github.com/so1ve/latchshot/archive/refs/tags/v0.3.0.tar.gz
+	sha256sums = ef0208ea76d5a637c66afd431fed8cc3dfbba0605363dddf9943f7c15b9a20ef
+
+pkgname = latchshot

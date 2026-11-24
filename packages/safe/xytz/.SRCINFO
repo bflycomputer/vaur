@@ -1,0 +1,20 @@
+pkgbase = xytz
+	pkgdesc = a beautiful TUI YouTube Downloader
+	pkgver = 0.9.3
+	pkgrel = 1
+	url = https://github.com/xdagiz/xytz
+	arch = aarch64
+	arch = x86_64
+	license = MIT
+	optdepends = mpv: for playing videos
+	depends = yt-dlp
+	depends = ffmpeg
+	makedepends = go
+	makedepends = git
+	conflicts = xytz-bin
+	provides = xytz
+	
+	source = https://github.com/xdagiz/xytz/releases/download/v0.9.3/xytz_0.9.3.tar.gz
+	sha256sums = 2afd673574ba21d62e9b2a25c813bc6d859f44aebcdbdbf8398f9f83ab16b257
+	
+pkgname = xytz

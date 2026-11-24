@@ -1,0 +1,36 @@
+pkgbase = r-duckdb
+	pkgdesc = DBI Package for the DuckDB Database Management System
+	pkgver = 2.0.1
+	pkgrel = 1
+	url = https://cran.r-project.org/package=duckdb
+	arch = x86_64
+	license = MIT
+	checkdepends = r-adbcdrivermanager
+	checkdepends = r-arrow
+	checkdepends = r-clock
+	checkdepends = r-dbplyr
+	checkdepends = r-dplyr
+	checkdepends = r-testthat
+	depends = r-dbi
+	optdepends = r-adbcdrivermanager
+	optdepends = r-arrow
+	optdepends = r-bit64
+	optdepends = r-callr
+	optdepends = r-clock
+	optdepends = r-dbitest
+	optdepends = r-dbplyr
+	optdepends = r-dplyr
+	optdepends = r-hms
+	optdepends = r-nanoarrow
+	optdepends = r-rlang
+	optdepends = r-sf
+	optdepends = r-testthat
+	optdepends = r-tibble
+	optdepends = r-vctrs
+	optdepends = r-withr
+	optdepends = r-wk
+	source = https://cran.r-project.org/src/contrib/duckdb_2.0.1.tar.gz
+	md5sums = 7f9035cd7a1406910c048d3078bca63c
+	b2sums = ba41e980bef78e30651e20898118d5d0773a3be870ece16b5c1c5c3deafc5bd9c0c8c16c7ce7d1443a387f135073e65b633493d6cb2f858a991eb7830037eeea
+
+pkgname = r-duckdb

@@ -1,0 +1,12 @@
+[Unit]
+Description=NVIDIA Overclocking
+Documentation=https://github.com/Dreaming-Codes/nvidia_oc
+After=network.target
+
+[Service]
+ExecStart=/usr/bin/nvidia_oc
+User=root
+Restart=on-failure
+
+[Install]
+WantedBy=multi-user.target

@@ -1,0 +1,17 @@
+pkgbase = jman
+	pkgdesc = A command-line utility designed to manage WordPress sites hosted on SpinupWP.
+	pkgver = 6.12.0
+	pkgrel = 1
+	url = https://github.com/JCO-Digital/jman
+	arch = x86_64
+	license = GPL-3.0-only
+	makedepends = go
+	depends = wp-cli
+	provides = jman
+	conflicts = jman
+	options = !debug
+	options = !lto
+	source = jman-6.12.0.tar.gz::https://github.com/JCO-Digital/jman/archive/refs/tags/v6.12.0.tar.gz
+	sha256sums = 117fdefdc09a93f878c235a578d76dade0a418b2854f96340506a82c9414e556
+
+pkgname = jman

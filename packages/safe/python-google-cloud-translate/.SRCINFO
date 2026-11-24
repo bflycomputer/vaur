@@ -1,0 +1,21 @@
+pkgbase = python-google-cloud-translate
+	pkgdesc = Google Cloud Translation API client library
+	pkgver = 3.28.0
+	pkgrel = 1
+	url = https://pypi.org/project/google-cloud-translate/
+	arch = any
+	license = Apache-2.0
+	makedepends = python-build
+	makedepends = python-installer
+	makedepends = python-setuptools
+	makedepends = python-wheel
+	depends = python-google-api-core
+	depends = python-google-auth
+	depends = python-google-cloud-core
+	depends = python-grpc-google-iam-v1
+	depends = python-proto-plus
+	depends = python-protobuf
+	source = https://files.pythonhosted.org/packages/source/g/google_cloud_translate/google_cloud_translate-3.28.0.tar.gz
+	sha256sums = e5f54346b802751d43f871fc7cd70468b98998308cc7568a480a36a5ef480c0d
+
+pkgname = python-google-cloud-translate

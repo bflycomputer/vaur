@@ -1,0 +1,21 @@
+pkgbase = human-mcp-git
+	pkgdesc = Human-in-the-loop MCP server
+	pkgver = 0.1.21.r61.gaeabfaa
+	pkgrel = 1
+	url = https://github.com/LIghtJUNction/human-mcp
+	install = human-mcp.install
+	arch = x86_64
+	license = MIT
+	makedepends = bun
+	makedepends = cargo
+	makedepends = git
+	depends = gcc-libs
+	depends = openssl
+	depends = sudo
+	provides = human-mcp
+	conflicts = human-mcp
+	backup = etc/human-mcp.env
+	source = git+https://github.com/LIghtJUNction/human-mcp.git
+	sha256sums = SKIP
+
+pkgname = human-mcp-git

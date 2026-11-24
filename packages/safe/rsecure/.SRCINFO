@@ -1,0 +1,17 @@
+pkgbase = rsecure
+	pkgdesc = Secure file encryption CLI written in Rust
+	pkgver = 0.9.0
+	pkgrel = 1
+	url = https://github.com/containerscrew/rsecure
+	arch = aarch64
+	arch = x86_64
+	license = GPL3
+	makedepends = rust
+	makedepends = cargo
+	conflicts = rsecure
+	provides = rsecure
+	
+	source = https://github.com/containerscrew/rsecure/releases/download/0.9.0/rsecure-0.9.0.tar.gz
+	sha256sums = fb21941d2e1696b7d744ca9292860ceb324784ff78f830ca63ec61d5dacdfd78
+	
+pkgname = rsecure

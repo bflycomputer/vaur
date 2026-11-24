@@ -1,0 +1,15 @@
+pkgbase = trantor
+	pkgdesc = A non-blocking I/O tcp network lib based on c++14/17
+	pkgver = 1.5.28
+	pkgrel = 1
+	url = https://github.com/an-tao/trantor
+	arch = x86_64
+	license = BSD
+	makedepends = cmake
+	depends = c-ares
+	depends = openssl
+	depends = gcc-libs
+	source = trantor-1.5.28.tar.gz::https://github.com/an-tao/trantor/archive/v1.5.28.tar.gz
+	sha256sums = 8e3e493427a1704ee0d8cacb65e61b544d4b3a7159f5a4e55517272e1fb25c8f
+
+pkgname = trantor

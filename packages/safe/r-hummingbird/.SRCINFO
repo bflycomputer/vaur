@@ -1,0 +1,19 @@
+pkgbase = r-hummingbird
+	pkgdesc = Bayesian Hidden Markov Model for the detection of differentially methylated regions
+	pkgver = 1.22.0
+	pkgrel = 1
+	url = https://bioconductor.org/packages/hummingbird
+	arch = x86_64
+	license = GPL
+	depends = r
+	depends = r-genomicranges
+	depends = r-iranges
+	depends = r-rcpp
+	depends = r-summarizedexperiment
+	optdepends = r-biocstyle
+	optdepends = r-knitr
+	optdepends = r-rmarkdown
+	source = https://bioconductor.org/packages/release/bioc/src/contrib/hummingbird_1.22.0.tar.gz
+	sha256sums = d76c62346618a80420e8c61f26f6654bc2a78067419dfa50158a54e02f83c256
+
+pkgname = r-hummingbird

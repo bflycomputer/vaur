@@ -1,0 +1,29 @@
+diff --git a/pyproject.toml b/pyproject.toml
+index e7648b0..650bf18 100644
+--- a/pyproject.toml
++++ b/pyproject.toml
+@@ -314,10 +314,8 @@ dev = [
+     # after which this can be removed as it is already specified in the
+     # [build-system] section
+     "scikit-build-core>=1.0",
+-    "setuptools>=77.0.0,<82",  # 77.0 is the first release with PEP 639 license-files support
++    "setuptools",  # 77.0 is the first release with PEP 639 license-files support
+     "spin",
+-    "cmake>=3.27",
+-    "ninja",
+     "numpy",
+     "packaging>=24.2",  # required by setuptools>=77 to validate PEP 639 license expressions
+     "pyyaml",
+diff --git a/tools/metadata/dependencies.py b/tools/metadata/dependencies.py
+index 5daec86..4723162 100644
+--- a/tools/metadata/dependencies.py
++++ b/tools/metadata/dependencies.py
+@@ -29,7 +29,7 @@ __all__ = ["dynamic_metadata", "dynamic_wheel"]
+ BASE_DEPENDENCIES = [
+     "filelock",
+     "typing-extensions>=4.13.0",
+-    "setuptools>=77.0.3",
++    "setuptools",
+     "sympy>=1.13.3",
+     "networkx>=2.5.1",
+     "jinja2",

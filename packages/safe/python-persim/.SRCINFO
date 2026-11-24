@@ -1,0 +1,20 @@
+pkgbase = python-persim
+	pkgdesc = Distances and representations of persistence diagrams
+	pkgver = 0.4.1
+	pkgrel = 1
+	url = https://github.com/scikit-tda/persim
+	arch = any
+	license = MIT
+	checkdepends = python-pytest
+	makedepends = python-build
+	makedepends = python-installer
+	makedepends = python-setuptools
+	makedepends = python-wheel
+	depends = python-scikit-learn
+	depends = python-matplotlib
+	depends = python-hopcroftkarp
+	depends = python-deprecated
+	source = persim-0.4.1.tar.gz::https://github.com/scikit-tda/persim/archive/v0.4.1.tar.gz
+	sha512sums = dd11e3c3d359c43a94e4b79a18d9b58336e972bc3954d5949e38d0ec23344b341cb6236d9c84bef00ea901f6e33aeb3621d5b81e23ec343bfa89cf729c160061
+
+pkgname = python-persim

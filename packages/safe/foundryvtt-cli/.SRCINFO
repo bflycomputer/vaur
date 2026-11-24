@@ -1,0 +1,15 @@
+pkgbase = foundryvtt-cli
+	pkgdesc = The official Foundry VTT CLI
+	pkgver = 3.0.5
+	pkgrel = 1
+	url = https://github.com/foundryvtt/foundryvtt-cli
+	arch = any
+	license = MIT
+	makedepends = npm
+	depends = nodejs
+	provides = fvtt
+	options = !strip
+	source = https://github.com/foundryvtt/foundryvtt-cli/archive/refs/tags/3.0.5.zip
+	sha256sums = cb145acc9b753faa56d8cd04ce1d99c3594509de8767014caa2d1dd8d4e7fbe3
+
+pkgname = foundryvtt-cli

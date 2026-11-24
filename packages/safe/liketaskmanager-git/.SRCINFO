@@ -1,0 +1,20 @@
+pkgbase = liketaskmanager-git
+	pkgdesc = Process monitor that mimics the performance and process tab of Windows Task Manager
+	pkgver = 4.0.3.r3.gb287ddb
+	pkgrel = 1
+	url = https://github.com/rejuce/LikeTaskManager
+	arch = x86_64
+	license = GPL-3.0-or-later
+	makedepends = cmake
+	makedepends = desktop-file-utils
+	makedepends = git
+	makedepends = qt6-tools
+	depends = nethogs
+	depends = qt6-base
+	depends = qwt
+	provides = liketaskmanager
+	conflicts = liketaskmanager
+	source = git+https://github.com/rejuce/LikeTaskManager.git
+	sha256sums = SKIP
+
+pkgname = liketaskmanager-git

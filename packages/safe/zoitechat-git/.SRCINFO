@@ -1,0 +1,26 @@
+pkgbase = zoitechat-git
+	pkgdesc = GTK3 IRC client based on HexChat
+	pkgver = r4919.54514f49
+	pkgrel = 1
+	url = https://github.com/ZoiteChat/zoitechat
+	arch = x86_64
+	license = GPL-2.0-or-later
+	makedepends = git
+	makedepends = meson
+	makedepends = glib2-devel
+	makedepends = perl
+	makedepends = lua
+	depends = gtk3
+	depends = libcanberra
+	depends = python-cffi
+	depends = libayatana-appindicator
+	optdepends = pciutils: sysinfo plugin support
+	optdepends = perl: perl script support
+	optdepends = lua: lua script support
+	optdepends = noto-fonts-emoji: emoji support
+	provides = zoitechat
+	conflicts = zoitechat
+	source = git+https://github.com/ZoiteChat/zoitechat.git
+	md5sums = SKIP
+
+pkgname = zoitechat-git

@@ -1,0 +1,22 @@
+pkgbase = r-smad
+	pkgdesc = Statistical Modelling of AP-MS Data (SMAD)
+	pkgver = 1.28.0
+	pkgrel = 1
+	url = https://bioconductor.org/packages/SMAD
+	arch = x86_64
+	license = MIT
+	depends = r
+	depends = r-data.table
+	depends = r-dplyr
+	depends = r-magrittr
+	depends = r-rcpp
+	depends = r-rcppalgos
+	depends = r-tidyr
+	optdepends = r-biocstyle
+	optdepends = r-knitr
+	optdepends = r-rmarkdown
+	optdepends = r-testthat
+	source = https://bioconductor.org/packages/release/bioc/src/contrib/SMAD_1.28.0.tar.gz
+	sha256sums = df330188398ec4d452de2218619c8a190d9867a4783e7f566f4cf874063f46cd
+
+pkgname = r-smad

@@ -1,0 +1,19 @@
+pkgbase = clipboard-transformer-bin
+	pkgdesc = Rule-based clipboard transformer (prebuilt)
+	pkgver = 0.1.7
+	pkgrel = 1
+	url = https://github.com/jag-k/clipboard-transformer
+	arch = x86_64
+	license = MPL-2.0
+	depends = glibc
+	depends = libgcc
+	depends = xdg-desktop-portal
+	optdepends = wayland: native Wayland clipboard support
+	optdepends = xdg-utils: fallback for opening support links
+	provides = clipboard-transformer
+	conflicts = clipboard-transformer
+	options = !debug
+	source = clipboard-transformer-0.1.7-x86_64.tar.gz::https://github.com/jag-k/clipboard-transformer/releases/download/v0.1.7/clipboard-transformer-app_0.1.7_x86_64.tar.gz
+	sha256sums = a1b567b978ebf21053f3d0eeca3f32032b450605bef439162ab4bee471f896f3
+
+pkgname = clipboard-transformer-bin

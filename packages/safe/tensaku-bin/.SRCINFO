@@ -1,0 +1,22 @@
+pkgbase = tensaku-bin
+	pkgdesc = Modern screenshot annotation tool for Wayland (prebuilt binary)
+	pkgver = 0.29.0
+	pkgrel = 1
+	url = https://github.com/jondkinney/tensaku
+	arch = x86_64
+	arch = aarch64
+	license = MPL-2.0
+	depends = gtk4
+	depends = gtk4-layer-shell
+	depends = libadwaita
+	depends = libepoxy
+	depends = fontconfig
+	provides = tensaku=0.29.0
+	conflicts = tensaku
+	conflicts = tensaku-git
+	source_x86_64 = tensaku-v0.29.0-x86_64.tar.gz::https://github.com/jondkinney/tensaku/releases/download/v0.29.0/tensaku-v0.29.0-x86_64.tar.gz
+	sha256sums_x86_64 = 458436b7b893edd2eb24c6d3864696b9b88a9158b2fb54167ca4c3c8f53725dc
+	source_aarch64 = tensaku-v0.29.0-aarch64.tar.gz::https://github.com/jondkinney/tensaku/releases/download/v0.29.0/tensaku-v0.29.0-aarch64.tar.gz
+	sha256sums_aarch64 = 6b525274a77c87f660bc7f785e75ca98c89d0224d34dd04f744ae0828d7c3568
+
+pkgname = tensaku-bin

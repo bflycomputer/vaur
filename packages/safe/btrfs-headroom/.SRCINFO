@@ -1,0 +1,17 @@
+pkgbase = btrfs-headroom
+	pkgdesc = Read-only Btrfs allocator headroom health check
+	pkgver = 0.1.1
+	pkgrel = 1
+	url = https://github.com/Mr-Tao/btrfs-headroom
+	arch = x86_64
+	license = Apache-2.0 OR MIT
+	makedepends = go
+	makedepends = scdoc
+	depends = glibc
+	depends = systemd
+	optdepends = jq: parse status for the optional desktop notifier
+	optdepends = libnotify: send optional desktop notifications
+	source = btrfs-headroom-0.1.1.tar.gz::https://github.com/Mr-Tao/btrfs-headroom/archive/refs/tags/v0.1.1.tar.gz
+	b2sums = 67e1532f01e47e6d8fc3b2385846ffc36b1d591e361995b26f29d07a0c751eeb41f5ea7c0cc31dc2577dace07569f7051e574f6f8c330639d2f387f6ddcb2105
+
+pkgname = btrfs-headroom

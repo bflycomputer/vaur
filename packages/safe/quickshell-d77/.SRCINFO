@@ -1,0 +1,21 @@
+pkgbase = quickshell-d77
+	pkgdesc = Quickshell d77 shell for Wayland compositors
+	pkgver = 1.8.1
+	pkgrel = 1
+	url = https://github.com/dani-77/quickshell-d77
+	arch = any
+	license = MIT
+	makedepends = rsync
+	depends = quickshell
+	depends = power-profiles-daemon
+	depends = alsa-utils
+	depends = alsa-tools
+	depends = brightnessctl
+	depends = wireless_tools
+	depends = eww
+	depends = dgop
+	optdepends = matugen: wallpaper-based color palette
+	source = quickshell-d77-1.8.1.tar.gz::https://github.com/dani-77/quickshell-d77/archive/refs/tags/1.8.1.tar.gz
+	sha256sums = bd77e09329f7b4163d75c42737226187594cd29434d4c0e1443fe5c26ea8858a
+
+pkgname = quickshell-d77
