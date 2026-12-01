@@ -1,0 +1,19 @@
+pkgbase = daikhan
+	pkgdesc = A media player for the modern desktop
+	pkgver = 0.1_alpha7
+	pkgrel = 1
+	url = https://gitlab.com/daikhan/daikhan
+	arch = x86_64
+	license = GPL-3.0-or-later
+	checkdepends = appstream
+	makedepends = blueprint-compiler
+	makedepends = meson
+	makedepends = vala
+	depends = gst-plugin-gtk4
+	depends = libadwaita
+	depends = xxhash
+	optdepends = libclapper-gtk: improved color accuracy
+	source = https://gitlab.com/daikhan/daikhan/-/archive/0.1-alpha7/daikhan-0.1-alpha7.tar.bz2
+	sha256sums = 4ce436e49f46d8d21d8684603291070be99628e5e8621da7427269e07321653b
+
+pkgname = daikhan

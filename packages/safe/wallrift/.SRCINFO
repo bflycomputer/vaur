@@ -1,0 +1,19 @@
+pkgbase = wallrift
+	pkgdesc = Wayland wallpaper engine with smooth cursor-based parallax effect
+	pkgver = 1.5.0
+	pkgrel = 1
+	url = https://github.com/saber-88/wallrift
+	arch = x86_64
+	license = MIT
+	makedepends = git
+	makedepends = cmake
+	makedepends = wayland-protocols
+	depends = wayland
+	depends = libxkbcommon
+	depends = libglvnd
+	provides = wallrift
+	conflicts = wallrift-git
+	source = wallrift-1.5.0.tar.gz::https://github.com/saber-88/wallrift/archive/refs/tags/v1.5.0.tar.gz
+	sha256sums = 74c34cd7588ef147f6d3388d499a71c332f49612519859f5d85efd9a4ea1e351
+
+pkgname = wallrift

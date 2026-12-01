@@ -1,0 +1,20 @@
+pkgbase = hikvision-mvs
+	pkgdesc = Machine Vision Software by Hikvision, for their industrial cameras.
+	pkgver = 5.0.1
+	pkgrel = 1
+	url = https://www.hikrobotics.com/
+	arch = x86_64
+	arch = i686
+	arch = armv7h
+	arch = aarch64
+	license = LGPL2.1
+	license = LGPL3
+	license = custom
+	makedepends = curl
+	makedepends = unzip
+	makedepends = tar
+	noextract = MVS_Linux_STD_V5.0.1_260512.zip
+	source = https://www.hikrobotics.com/cn2/source/support/software/MVS_Linux_STD_V5.0.1_260512.zip
+	sha256sums = cd6c4e3352afb1f6395b9be8a692b4fa8a911ae7eea7ff1f9181970f221bf264
+
+pkgname = hikvision-mvs

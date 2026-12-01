@@ -1,0 +1,20 @@
+pkgbase = makko-bin
+	pkgdesc = A simple Static Site Generator written in Zig (stable version).
+	pkgver = 3.0.0
+	pkgrel = 1
+	url = https://makko.starlightnet.work/
+	arch = x86_64
+	arch = aarch64
+	license = Zlib
+	provides = makko
+	conflicts = makko
+	options = !strip
+	options = !debug
+	source = https://forge.starlightnet.work/Team/Makko/raw/branch/main/LICENSE
+	sha256sums = SKIP
+	source_x86_64 = makko-3.0.0-x86_64::https://forge.starlightnet.work/Team/Makko/releases/download/3.0.0/makko-x86_64-linux
+	sha256sums_x86_64 = 4e5733fbc50b6620b4fcd53de74ade154be616f1ceecebf5acf59a0833ed1b28
+	source_aarch64 = makko-3.0.0-aarch64::https://forge.starlightnet.work/Team/Makko/releases/download/3.0.0/makko-aarch64-linux
+	sha256sums_aarch64 = 8e97188952219485340b9e1b81d3ac05cfd33a13cd2534870a2562b4fb65af03
+
+pkgname = makko-bin

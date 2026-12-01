@@ -1,0 +1,15 @@
+pkgbase = oasdiff
+	pkgdesc = Diff and breaking changes for OpenAPI specifications
+	pkgver = 1.39.0
+	pkgrel = 1
+	url = https://github.com/oasdiff/oasdiff
+	arch = x86_64
+	arch = aarch64
+	license = Apache-2.0
+	checkdepends = git
+	makedepends = go
+	depends = glibc
+	source = oasdiff-1.39.0.tar.gz::https://github.com/oasdiff/oasdiff/archive/refs/tags/v1.39.0.tar.gz
+	sha256sums = cff06211dc3dd5c1ac2a3adced517a3baf840c5681d54b693763ff4856f6b6c0
+
+pkgname = oasdiff

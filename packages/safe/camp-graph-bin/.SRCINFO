@@ -1,0 +1,16 @@
+pkgbase = camp-graph-bin
+	pkgdesc = Knowledge graph visualization plugin for the camp CLI
+	pkgver = 0.1.3
+	pkgrel = 1
+	url = https://github.com/Obedience-Corp/camp-graph
+	license = FSL-1.1-ALv2
+	conflicts = camp-graph
+	provides = camp-graph
+	arch = aarch64
+	source_aarch64 = https://github.com/Obedience-Corp/camp-graph/releases/download/v0.1.3/camp-graph-0.1.3-linux-arm64.tar.gz
+	sha256sums_aarch64 = 78d7737f61f6b05640ccc9dab9ab6442d807f7d5368f97bf0052e90ad638d12f
+	arch = x86_64
+	source_x86_64 = https://github.com/Obedience-Corp/camp-graph/releases/download/v0.1.3/camp-graph-0.1.3-linux-x86_64.tar.gz
+	sha256sums_x86_64 = aea24bf6601fc3d414831f2dae0965c31dd94aff643588852113671184aea77c
+	
+pkgname = camp-graph-bin

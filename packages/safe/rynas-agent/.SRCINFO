@@ -1,0 +1,21 @@
+pkgbase = rynas-agent
+	pkgdesc = rynas PC backup agent: file backups to a rynas NAS and bare-metal restore from any live Linux
+	pkgver = 0.8.38
+	pkgrel = 1
+	url = https://github.com/rylos/rynas
+	arch = x86_64
+	arch = aarch64
+	license = AGPL-3.0-or-later
+	makedepends = cargo
+	depends = glibc
+	depends = gcc-libs
+	optdepends = btrfs-progs: btrfs snapshots and restores
+	optdepends = lvm2: LVM snapshots
+	optdepends = dosfstools: restoring an ESP
+	optdepends = cryptsetup: restoring LUKS volumes
+	conflicts = rynas-agent-bin
+	options = !lto
+	source = rynas-0.8.38.tar.gz::https://github.com/rylos/rynas/archive/refs/tags/v0.8.38.tar.gz
+	sha256sums = 30e878a9f7fd7be972b388c2e96cdcffe3b2db1a8477ff9e144ed57e84815f8a
+
+pkgname = rynas-agent

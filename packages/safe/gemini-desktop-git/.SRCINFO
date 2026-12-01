@@ -1,0 +1,17 @@
+pkgbase = gemini-desktop-git
+	pkgdesc = Unofficial Web app for Google Gemini providing the desktop user experience (Git version)
+	pkgver = r38.4f0a586
+	pkgrel = 1
+	url = https://github.com/kenvandine/gemini-desktop
+	arch = x86_64
+	license = GPL3
+	makedepends = git
+	depends = electron
+	provides = gemini-desktop
+	conflicts = gemini-desktop
+	source = gemini-desktop::git+https://github.com/kenvandine/gemini-desktop.git
+	source = gemini-desktop.sh
+	sha256sums = SKIP
+	sha256sums = 0c2b2f56473490b2b110f6ea84301232faf43c505fab6e9804fbe555c9029382
+
+pkgname = gemini-desktop-git

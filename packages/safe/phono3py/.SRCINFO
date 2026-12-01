@@ -1,0 +1,17 @@
+pkgbase = phono3py
+	pkgdesc = A simulation package of phonon-phonon interaction related properties
+	pkgver = 4.8.2
+	pkgrel = 1
+	url = https://github.com/phonopy/phono3py
+	arch = any
+	license = BSD
+	makedepends = python-pip
+	makedepends = cmake
+	makedepends = gcc
+	makedepends = ninja
+	depends = python-phonopy
+	depends = python-scipy
+	source = git+https://github.com/phonopy/phono3py.git#tag=v4.8.2
+	sha256sums = SKIP
+
+pkgname = phono3py

@@ -1,0 +1,19 @@
+pkgbase = untitled-i18n
+	pkgdesc = Next generation C/C++ internationalisation library
+	pkgver = 1.6.2.0
+	pkgrel = 1
+	url = https://github.com/MadLadSquad/UntitledI18N
+	arch = x86_64
+	arch = aarch64
+	license = MIT
+	makedepends = cmake
+	makedepends = make
+	makedepends = pkgconf
+	depends = gcc-libs
+	depends = glibc
+	depends = pkgconf
+	provides = libUntitledI18N.so
+	source = https://github.com/MadLadSquad/UntitledI18N/releases/download/v1.6.2.0/untitled-i18n-1.6.2.0.tar.xz
+	sha256sums = 996ce7ad18d1be2cfdc10182d1dcfb9c330b8767b10eafadf381d3713d0a6802
+
+pkgname = untitled-i18n

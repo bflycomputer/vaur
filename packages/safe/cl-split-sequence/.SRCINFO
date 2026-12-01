@@ -1,0 +1,17 @@
+pkgbase = cl-split-sequence
+	pkgdesc = Splits a sequence into a list of subsequences
+	pkgver = 2.0.1
+	pkgrel = 2
+	url = https://github.com/sharplispers/split-sequence
+	arch = any
+	license = MIT
+	checkdepends = sbcl
+	checkdepends = cl-fiveam
+	depends = common-lisp
+	depends = cl-asdf
+	source = https://github.com/sharplispers/split-sequence/archive/refs/tags/v2.0.1.tar.gz
+	source = run-tests.lisp
+	sha256sums = e5d0efe5bebc9566ad9f84f2c247fc5f6e5bd06e05ac0127b04654da8a7da59b
+	sha256sums = 9e703c879f1ae47524ad791dbd8c1dfc01cc5d8cc0cf257195c9f30bcc638e1f
+
+pkgname = cl-split-sequence

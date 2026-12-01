@@ -1,0 +1,16 @@
+pkgbase = envycontrol-tray
+	pkgdesc = A GTK tray icon for EnvyControl to switch between graphics modes. Rocker fegyelem!
+	pkgver = 1.0.0
+	pkgrel = 3
+	url = https://github.com/amolnaristvan/envycontrol-tray
+	arch = any
+	license = GPL3
+	makedepends = git
+	depends = envycontrol
+	depends = python-gobject
+	depends = gtk3
+	depends = libappindicator-gtk3
+	source = git+https://github.com/amolnaristvan/envycontrol-tray.git
+	sha256sums = SKIP
+
+pkgname = envycontrol-tray

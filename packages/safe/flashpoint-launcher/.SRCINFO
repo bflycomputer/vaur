@@ -1,0 +1,20 @@
+pkgbase = flashpoint-launcher
+	pkgdesc = A desktop application used to browse, manage and play games from Flashpoint Archive
+	pkgver = 14.0.3
+	pkgrel = 2
+	url = http://bluemaxima.org/flashpoint/
+	arch = x86_64
+	license = MIT
+	makedepends = gendesk
+	makedepends = npm
+	makedepends = nvm
+	makedepends = rust
+	makedepends = git
+	makedepends = libnss_nis
+	depends = python
+	depends = electron19
+	conflicts = flashpoint-launcher
+	source = flashpoint-launcher-14.0.3::git+https://github.com/FlashpointProject/launcher#tag=14.0.3
+	sha256sums = 40a79cd538bafbae6865c6f9a687081c78f19dd5e0f65525718016004a0c840f
+
+pkgname = flashpoint-launcher

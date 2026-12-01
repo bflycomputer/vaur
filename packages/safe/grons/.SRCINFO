@@ -1,0 +1,17 @@
+pkgbase = grons
+	pkgdesc = Terminal UI for managing cron jobs.
+	pkgver = 0.1.6
+	pkgrel = 1
+	url = https://github.com/gavasc/grons
+	arch = aarch64
+	arch = x86_64
+	license = MIT
+	makedepends = go
+	makedepends = git
+	conflicts = grons
+	provides = grons
+	
+	source = https://github.com/gavasc/grons/releases/download/v0.1.6/grons_0.1.6.tar.gz
+	sha256sums = acb12083d4d971cd5b0c60468ac1fdebfa5438195ad1d1788a111b58cc3c2e3b
+	
+pkgname = grons

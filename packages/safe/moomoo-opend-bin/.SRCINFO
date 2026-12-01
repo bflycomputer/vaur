@@ -1,0 +1,22 @@
+pkgbase = moomoo-opend-bin
+	pkgdesc = Moomoo OpenD command-line daemon and GUI
+	pkgver = 10.12.7208
+	pkgrel = 2
+	url = https://openapi.moomoo.com/
+	arch = x86_64
+	license = custom:proprietary
+	depends = fuse2
+	depends = gcc-libs
+	depends = glibc
+	depends = hicolor-icon-theme
+	depends = zlib
+	provides = moomoo-opend
+	provides = futu-opend
+	conflicts = moomoo-opend
+	conflicts = futu-opend
+	options = !debug
+	options = !strip
+	source = moomoo-opend-bin-10.12.7208.tar.gz::https://softwaredownload.futustatic.com/moomoo_OpenD_10.12.7208_Ubuntu18.04.tar.gz
+	sha256sums = 3ef44baf08f894a3d46c23ed784c7134d963e0d063c674f4384f7a8f99f58642
+
+pkgname = moomoo-opend-bin

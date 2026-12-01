@@ -1,0 +1,18 @@
+pkgbase = sweet-gtk-theme-git
+	pkgdesc = A dark, colorful theme for GTK 3, GTK 4 and GNOME Shell
+	pkgver = r822.78cf722
+	pkgrel = 1
+	url = https://github.com/Gigas002/Sweet-gtk
+	arch = any
+	license = GPL-3.0-or-later
+	makedepends = git
+	makedepends = python
+	optdepends = gnome-shell-extensions: User Themes extension, to use the GNOME Shell theme
+	conflicts = plasma5-themes-sweet-full-git
+	conflicts = sweet-gtk-theme-dark
+	conflicts = sweet-gtk-theme
+	conflicts = sweet-theme-git
+	source = Sweet::git+https://github.com/Gigas002/Sweet-gtk.git#branch=master
+	sha256sums = SKIP
+
+pkgname = sweet-gtk-theme-git

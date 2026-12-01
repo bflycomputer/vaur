@@ -1,0 +1,15 @@
+pkgbase = haj
+	pkgdesc = fast, quiet, beautiful package manager and tui for blahArch Linux.
+	pkgver = 0.2.7
+	pkgrel = 1
+	url = https://github.com/asitos/haj
+	arch = x86_64
+	license = MIT
+	makedepends = cargo
+	depends = pacman
+	depends = libalpm.so
+	depends = display3d
+	source = haj-0.2.7.tar.gz::https://github.com/asitos/haj/archive/refs/tags/v0.2.7.tar.gz
+	sha256sums = 3d1b397e98d88b60c9bdd77e28148147e217dd7e4a19ec96941d53c3281f4bdc
+
+pkgname = haj

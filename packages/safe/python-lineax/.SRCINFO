@@ -1,0 +1,16 @@
+pkgbase = python-lineax
+	pkgdesc = Linear solvers in JAX and Equinox
+	pkgver = 0.1.1
+	pkgrel = 1
+	url = https://github.com/google/lineax
+	arch = any
+	license = Apache-2.0
+	makedepends = python-build
+	makedepends = python-installer
+	makedepends = python-hatchling
+	makedepends = python-wheel
+	depends = python-equinox
+	source = lineax-0.1.1.tar.gz::https://github.com/google/lineax/archive/v0.1.1.tar.gz
+	sha512sums = 990114c9f13e10b44ca6e148426a6e72a377dc9534d8014a108ba5c77ffbd347d4044dcfe3d78fe73ae74e0e367c624179e51491d6282618ebfffc9fcdba777c
+
+pkgname = python-lineax

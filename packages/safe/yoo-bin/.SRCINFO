@@ -1,0 +1,16 @@
+pkgbase = yoo-bin
+	pkgdesc = Local CLI for project, Git, and development environment information
+	pkgver = 1.1.2
+	pkgrel = 1
+	url = https://github.com/nihitdev/yo-cli
+	arch = x86_64
+	license = GPL-3.0-or-later
+	depends = glibc
+	depends = gcc-libs
+	optdepends = git: Git repository information
+	provides = yoo
+	conflicts = yoo
+	source = https://github.com/nihitdev/yo-cli/releases/download/v1.1.2/yoo-v1.1.2-linux-x86_64.tar.gz
+	sha256sums = b5cc967c93488c2dfffdb6ec119c6eefb251700d00003d1db495e520fb3c27f3
+
+pkgname = yoo-bin

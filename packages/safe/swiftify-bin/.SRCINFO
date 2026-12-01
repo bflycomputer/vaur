@@ -1,0 +1,20 @@
+pkgbase = swiftify-bin
+	pkgdesc = A Spotify player for the desktop, built with Qt Quick and a Rust core (precompiled binary)
+	pkgver = 0.25.1
+	pkgrel = 1
+	url = https://github.com/swiftify-org/swiftify
+	arch = x86_64
+	license = GPL-3.0-or-later
+	depends = alsa-lib
+	depends = libpulse
+	depends = glibc
+	depends = gcc-libs
+	depends = hicolor-icon-theme
+	depends = xdg-utils
+	optdepends = xdg-desktop-portal: native file picker for cover photos
+	provides = swiftify
+	conflicts = swiftify
+	source = swiftify-bin-0.25.1.tar.gz::https://github.com/swiftify-org/swiftify/releases/download/v0.25.1/swiftify-0.25.1-linux-x86_64.tar.gz
+	sha256sums = 5d27d58276c8c7f13290f997c94a858d508b605b66b99a123023d72957409890
+
+pkgname = swiftify-bin

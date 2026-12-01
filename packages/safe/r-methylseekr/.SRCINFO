@@ -1,0 +1,19 @@
+pkgbase = r-methylseekr
+	pkgdesc = Segmentation of Bis-seq data
+	pkgver = 1.52.0
+	pkgrel = 1
+	url = https://bioconductor.org/packages/MethylSeekR
+	arch = any
+	license = GPL
+	depends = r
+	depends = r-bsgenome
+	depends = r-geneplotter
+	depends = r-genomicranges
+	depends = r-iranges
+	depends = r-mhsmm
+	depends = r-rtracklayer
+	optdepends = r-bsgenome.hsapiens.ucsc.hg18
+	source = https://bioconductor.org/packages/release/bioc/src/contrib/MethylSeekR_1.52.0.tar.gz
+	sha256sums = d5a1b223e46756b4fac73692fc4bc604da3bec9afd384e2c5830bce69251709c
+
+pkgname = r-methylseekr

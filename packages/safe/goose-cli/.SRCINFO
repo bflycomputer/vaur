@@ -1,0 +1,25 @@
+pkgbase = goose-cli
+	pkgdesc = An open source, extensible AI agent that goes beyond code suggestions (CLI)
+	pkgver = 1.55.0
+	pkgrel = 1
+	url = https://github.com/aaif-goose/goose
+	arch = x86_64
+	license = Apache-2.0
+	makedepends = cargo
+	makedepends = clang
+	makedepends = cmake
+	makedepends = vulkan-headers
+	makedepends = shaderc
+	depends = glibc
+	depends = gcc-libs
+	depends = libgcc
+	depends = libstdc++
+	depends = xdg-utils
+	depends = vulkan-icd-loader
+	conflicts = goose-desktop
+	options = !lto
+	options = !debug
+	source = goose-cli-1.55.0.tar.gz::https://github.com/aaif-goose/goose/archive/refs/tags/v1.55.0.tar.gz
+	b2sums = 8857019c7e39693037366ef45741cc98b04bdfb5ca26026912f3c7b60939ba773cc63eadb545903c0e78e7679e404234928980823218ad5128603f895f327631
+
+pkgname = goose-cli

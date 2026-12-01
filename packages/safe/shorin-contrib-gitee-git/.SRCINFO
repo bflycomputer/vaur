@@ -1,0 +1,23 @@
+pkgbase = shorin-contrib-gitee-git
+	pkgdesc = Shorin's personal Arch Linux toolbox and system utilities (Subcommand version)
+	pkgver = r61.fe88d7d
+	pkgrel = 1
+	url = https://gitee.com/jxc20120414/shorin-contrib
+	install = shorin-contrib.install
+	arch = any
+	license = GPL3
+	makedepends = git
+	depends = bash
+	depends = fzf
+	optdepends = snapper: for quicksave/quickload btrfs snapshot support
+	optdepends = btrfs-assistant: for advanced btrfs restoration backend
+	optdepends = fuzzel: for GUI menus in Wayland
+	optdepends = libnotify: for desktop notifications
+	optdepends = ffmpeg: for video2gif utility
+	optdepends = timg: for lsi image preview
+	provides = shorin-contrib
+	conflicts = shorin-contrib
+	source = git+https://gitee.com/jxc20120414/shorin-contrib.git
+	sha256sums = SKIP
+
+pkgname = shorin-contrib-gitee-git

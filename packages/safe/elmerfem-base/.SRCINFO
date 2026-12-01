@@ -1,0 +1,22 @@
+pkgbase = elmerfem-base
+	pkgdesc = A finite element software for multiphysical problems (without GUI and Ice)
+	pkgver = 26.2.1
+	pkgrel = 2
+	url = https://www.elmerfem.org
+	arch = x86_64
+	license = GPL-2.0-only AND LGPL-2.1-only AND LicenseRef-Elmer
+	makedepends = cmake
+	makedepends = gcc-fortran
+	makedepends = git
+	depends = arpack
+	depends = blas-openblas
+	depends = hypre
+	depends = openmp
+	depends = openmpi
+	conflicts = elmerfem-git
+	conflicts = elemerfem
+	options = !debug
+	source = elmerfem::git+https://github.com/ElmerCSC/elmerfem#tag=release-26.2.1
+	b2sums = 1f704736b11a652166e212ae09de1bbd7a604da4c726c7d46e1dd2b838461c2a834a046e36b4ec5ce7fbb0aef8c17e70b16978f0a785fd16a322c2e5236a59f5
+
+pkgname = elmerfem-base

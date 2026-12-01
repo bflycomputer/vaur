@@ -1,0 +1,15 @@
+pkgbase = hale-cli-bin
+	pkgdesc = Command-line interface for hale studio (binary package)
+	pkgver = 6.3.2
+	pkgrel = 1
+	url = https://github.com/halestudio/hale-cli
+	arch = any
+	license = LGPL-3.0-only
+	depends = java-runtime
+	provides = hale-cli
+	conflicts = hale-cli
+	conflicts = hale
+	source = hale-cli_6.3.2_all.deb::https://github.com/halestudio/hale-cli/releases/download/v6.3.2/hale-cli_6.3.2_all.deb
+	sha256sums = caa13b414302f07cf5a21d1cacc60f7e3c7682bddeb03c6962dacfb0ad74214d
+
+pkgname = hale-cli-bin

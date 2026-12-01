@@ -1,0 +1,23 @@
+pkgbase = spectacle-trayicon-git
+	pkgdesc = KDE Plasma system tray icon for Spectacle screenshot tool with quick capture modes
+	pkgver = 1.1.0.r0.g0000000
+	pkgrel = 2
+	url = https://github.com/ravencrowonyt/spectacle-sni
+	install = spectacle-trayicon.install
+	arch = any
+	license = MIT
+	makedepends = git
+	depends = python
+	depends = python-pydbus
+	depends = python-gobject
+	depends = libdbusmenu-glib
+	depends = gobject-introspection
+	depends = spectacle
+	provides = spectacle-trayicon
+	conflicts = spectacle-trayicon
+	conflicts = spectacle-sni-git
+	options = !strip
+	source = git+https://github.com/ravencrowonyt/spectacle-sni.git
+	sha256sums = SKIP
+
+pkgname = spectacle-trayicon-git

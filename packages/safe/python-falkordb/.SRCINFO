@@ -1,0 +1,18 @@
+pkgbase = python-falkordb
+	pkgdesc = Python client for interacting with FalkorDB database
+	pkgver = 1.7.1
+	pkgrel = 1
+	url = https://github.com/FalkorDB/falkordb-py
+	arch = any
+	license = MIT
+	makedepends = python-build
+	makedepends = python-installer
+	makedepends = python-wheel
+	makedepends = python-hatchling
+	depends = python
+	depends = python-dateutil
+	depends = python-redis
+	source = https://files.pythonhosted.org/packages/source/f/falkordb/falkordb-1.7.1.tar.gz
+	sha256sums = 09dd89dfb668c6fe7741c0ec67fcdb5c7a4b009e87f065a644199170f4fa5766
+
+pkgname = python-falkordb

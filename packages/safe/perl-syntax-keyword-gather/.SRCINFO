@@ -1,0 +1,16 @@
+pkgbase = perl-syntax-keyword-gather
+	pkgdesc = Implements the Perl 6 'gather/take' control structure in Perl 5
+	pkgver = 1.003002
+	pkgrel = 1
+	url = https://metacpan.org/release/FREW/Syntax-Keyword-Gather-1.003002
+	arch = any
+	license = Artistic-1.0-Perl OR GPL-1.0-or-later
+	checkdepends = perl-test-simple
+	makedepends = perl-extutils-makemaker
+	depends = perl
+	depends = perl-sub-exporter-progressive
+	options = !emptydirs
+	source = https://cpan.metacpan.org/authors/id/F/FR/FREW/Syntax-Keyword-Gather-1.003002.tar.gz
+	sha256sums = 8bd62205e1645c0915d28340801f245e4551b4f580f5e2735a39fc426c066207
+
+pkgname = perl-syntax-keyword-gather

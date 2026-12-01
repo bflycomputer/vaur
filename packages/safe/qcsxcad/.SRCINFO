@@ -1,0 +1,21 @@
+pkgbase = qcsxcad
+	pkgdesc = Qt-GUI for CSXCAD
+	pkgver = 0.7.0
+	pkgrel = 1
+	url = https://github.com/thliebig/QCSXCAD
+	arch = x86_64
+	license = LGPL-3.0-or-later
+	makedepends = cmake
+	makedepends = ninja
+	makedepends = fast_float
+	makedepends = nlohmann-json
+	depends = csxcad
+	depends = qt6-5compat
+	depends = qt6-base
+	depends = vtk
+	source = qcsxcad-0.7.0.tar.gz::https://github.com/thliebig/QCSXCAD/archive/v0.7.0.tar.gz
+	source = 0001-fix-missing-GetPolyDataModel.patch
+	sha256sums = a266a094ef23a6e63d8c60dee90aaab52623c9438ee07fcad80232271984c06d
+	sha256sums = f9898121a90f31af434c1d45f9af76b3c021eb10086bf5379dbb9c3963944bc1
+
+pkgname = qcsxcad

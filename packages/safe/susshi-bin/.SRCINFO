@@ -1,0 +1,16 @@
+pkgbase = susshi-bin
+	pkgdesc = modern, terminal-based SSH connection manager (pre-built binary)
+	pkgver = 1.0.0
+	pkgrel = 1
+	url = https://github.com/yatoub/susshi
+	arch = x86_64
+	license = MIT
+	depends = openssh
+	provides = susshi
+	conflicts = susshi
+	source = https://github.com/yatoub/susshi/archive/refs/tags/v1.0.0.tar.gz
+	b2sums = 606a436bbdf90a877915e38390f3adcef3ce9908786b2a55387108ae1a9e1bedb3036da1b76418275c17e386bc738fc3925324a09ef6e3cceb7ea2e9eb76be2b
+	source_x86_64 = susshi-1.0.0-linux-x86_64::https://github.com/yatoub/susshi/releases/download/v1.0.0/susshi-linux-x86_64
+	b2sums_x86_64 = 5485139ee114c33505c53dd481f63d19f2bb31ddcb8411c80238cc16990b378603e2f852a1069dc8e8bc9a806b4d79c61b96c6de869fc395fca2681eae54d4a8
+
+pkgname = susshi-bin

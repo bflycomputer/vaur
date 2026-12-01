@@ -1,0 +1,24 @@
+pkgbase = r-tcseq
+	pkgdesc = Time course sequencing data analysis
+	pkgver = 1.36.0
+	pkgrel = 1
+	url = https://bioconductor.org/packages/TCseq
+	arch = any
+	license = GPL
+	depends = r
+	depends = r-biocgenerics
+	depends = r-e1071
+	depends = r-edger
+	depends = r-genomicalignments
+	depends = r-genomicranges
+	depends = r-ggplot2
+	depends = r-iranges
+	depends = r-locfit
+	depends = r-reshape2
+	depends = r-rsamtools
+	depends = r-summarizedexperiment
+	optdepends = r-testthat
+	source = https://bioconductor.org/packages/release/bioc/src/contrib/TCseq_1.36.0.tar.gz
+	sha256sums = 7031803bcacaa9c82bb85ef215d088246086a955e4c2341d1c1a03e1af5bd677
+
+pkgname = r-tcseq

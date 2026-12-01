@@ -1,0 +1,18 @@
+pkgbase = triproxy-bin
+	pkgdesc = A modern multi-core proxy client: unified lifecycle management for Mihomo, sing-box and Xray.
+	pkgver = 0.2.9
+	pkgrel = 1
+	url = https://github.com/luoqingciya/TriProxy
+	arch = x86_64
+	license = GPL-3.0-or-later
+	depends = gtk3
+	depends = gdk-pixbuf2
+	depends = webkit2gtk-4.1
+	depends = libayatana-indicator
+	depends = libappindicator
+	provides = triproxy=0.2.9
+	conflicts = triproxy
+	source = triproxy-0.2.9.deb::https://github.com/luoqingciya/TriProxy/releases/download/v0.2.9/TriProxy-0.2.9-linux-x64-full.deb
+	sha256sums = 94452ca39397a25e34c47aca722d42942e2f6667cf18ad637d0da7e7ad5b2571
+
+pkgname = triproxy-bin

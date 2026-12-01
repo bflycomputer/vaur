@@ -1,0 +1,27 @@
+pkgbase = python-bugsnag
+	pkgdesc = Automatic error monitoring for Django, Flask, Tornado, and more
+	pkgver = 4.9.2
+	pkgrel = 2
+	url = https://github.com/bugsnag/bugsnag-python
+	changelog = CHANGELOG.md
+	arch = any
+	license = MIT
+	checkdepends = python-bottle
+	checkdepends = python-blinker
+	checkdepends = python-django
+	checkdepends = python-httpx
+	checkdepends = python-pytest
+	checkdepends = python-starlette
+	checkdepends = python-typing_extensions
+	checkdepends = python-webtest
+	makedepends = python-setuptools
+	makedepends = python-build
+	makedepends = python-installer
+	makedepends = python-wheel
+	depends = python-webob
+	optdepends = python-flask: Flask integration
+	optdepends = python-blinker: Flask integration
+	source = python-bugsnag-4.9.2.tar.gz::https://github.com/bugsnag/bugsnag-python/archive/v4.9.2.tar.gz
+	sha256sums = a1bb7c1abaa0981ae390a6889c3038ce58652e10d80dd7dbc24bf7417c18ba93
+
+pkgname = python-bugsnag

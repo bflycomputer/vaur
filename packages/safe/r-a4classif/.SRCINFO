@@ -1,0 +1,23 @@
+pkgbase = r-a4classif
+	pkgdesc = Automated Affymetrix Array Analysis Classification Package
+	pkgver = 1.60.0
+	pkgrel = 1
+	url = https://bioconductor.org/packages/a4Classif
+	arch = any
+	license = GPL
+	depends = r
+	depends = r-a4core
+	depends = r-a4preproc
+	depends = r-biobase
+	depends = r-glmnet
+	depends = r-pamr
+	depends = r-rocr
+	depends = r-varselrf
+	optdepends = r-all
+	optdepends = r-hgu95av2.db
+	optdepends = r-knitr
+	optdepends = r-rmarkdown
+	source = https://bioconductor.org/packages/release/bioc/src/contrib/a4Classif_1.60.0.tar.gz
+	sha256sums = 71812efac78ed2d8daca6873ac41381b706c395c1b8581a84b7b268a40fff50b
+
+pkgname = r-a4classif

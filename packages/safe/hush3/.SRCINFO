@@ -1,0 +1,22 @@
+pkgbase = hush3
+	pkgdesc = HUSH (Privacy Cryptocurrency and Messenger) full node that supports z-addresses
+	pkgver = 3.10.5
+	pkgrel = 2
+	url = http://git.hush.is/hush/hush3
+	arch = x86_64
+	license = GPL-3.0-only
+	makedepends = unzip
+	makedepends = wget
+	makedepends = git
+	makedepends = python
+	makedepends = rust
+	makedepends = curl
+	makedepends = autoconf
+	depends = libsodium
+	depends = lib32-zlib
+	provides = hush3
+	conflicts = hush3-bin
+	source = git+http://git.hush.is/hush/hush3.git?#tag=v3.10.5
+	sha512sums = SKIP
+
+pkgname = hush3

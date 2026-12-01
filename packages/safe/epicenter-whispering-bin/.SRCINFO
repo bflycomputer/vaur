@@ -1,0 +1,16 @@
+pkgbase = epicenter-whispering-bin
+	pkgdesc = Local-first AI voice notebook for capturing and refining spoken thoughts
+	pkgver = 7.11.0
+	pkgrel = 1
+	url = https://github.com/EpicenterHQ/epicenter
+	arch = x86_64
+	license = MIT
+	depends = gtk3
+	depends = nss
+	depends = alsa-lib
+	provides = epicenter-whispering
+	conflicts = epicenter-whispering
+	source = epicenter-whispering-bin-7.11.0.deb::https://github.com/EpicenterHQ/epicenter/releases/download/v7.11.0/Whispering_7.11.0_amd64.deb
+	sha256sums = SKIP
+
+pkgname = epicenter-whispering-bin

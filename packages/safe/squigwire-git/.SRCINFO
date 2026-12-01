@@ -1,0 +1,19 @@
+pkgbase = squigwire-git
+	pkgdesc = System-wide PipeWire parametric EQ
+	pkgver = r6.9cf5d9c
+	pkgrel = 1
+	url = https://codeberg.org/mazylol/squigwire
+	arch = x86_64
+	license = GPL-3.0-only
+	makedepends = git
+	makedepends = meson
+	makedepends = ninja
+	makedepends = pkgconf
+	depends = pipewire
+	provides = squigwire
+	conflicts = squigwire
+	options = !strip
+	source = squigwire::git+https://codeberg.org/mazylol/squigwire.git
+	sha256sums = SKIP
+
+pkgname = squigwire-git

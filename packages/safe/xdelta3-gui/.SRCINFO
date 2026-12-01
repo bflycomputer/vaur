@@ -1,0 +1,18 @@
+pkgbase = xdelta3-gui
+	pkgdesc = GUI for xdelta3 application
+	pkgver = 26.07
+	pkgrel = 1
+	url = https://github.com/AdrianTM/xdelta3-gui
+	arch = x86_64
+	license = GPL-3.0-or-later
+	makedepends = cmake
+	makedepends = ninja
+	makedepends = qt6-tools
+	depends = qt6-base
+	depends = qt6-svg
+	depends = xdelta3
+	optdepends = progress: show progress while creating patches
+	source = https://github.com/AdrianTM/xdelta3-gui/archive/refs/tags/26.07.tar.gz
+	sha256sums = 3db6f060dc18993e79fd4ffb1af7c48c86c27432f85b99d5fdcbf40e1561d128
+
+pkgname = xdelta3-gui

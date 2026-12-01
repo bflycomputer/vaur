@@ -1,0 +1,17 @@
+pkgbase = python-tzfpy
+	pkgdesc = Probably the fastest Python package to convert longitude/latitude to timezone name
+	pkgver = 2.1.0
+	pkgrel = 1
+	url = https://github.com/ringsaturn/tzfpy
+	arch = x86_64
+	license = MIT
+	makedepends = python-build
+	makedepends = python-installer
+	makedepends = python-maturin
+	depends = python
+	optdepends = python-pytz
+	optdepends = python-tzdata
+	source = https://files.pythonhosted.org/packages/source/t/tzfpy/tzfpy-2.1.0.tar.gz
+	sha256sums = fdacbe1e98b00dc9a9bd2cb442ca2b29b6f625c12efe06c1959628d3e735b174
+
+pkgname = python-tzfpy

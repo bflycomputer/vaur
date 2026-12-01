@@ -1,0 +1,20 @@
+pkgbase = perl-catalystx-profile
+	pkgdesc = Profile your Catalyst application with Devel::NYTProf
+	pkgver = 0.02
+	pkgrel = 1
+	url = https://metacpan.org/release/JJNAPIORK/CatalystX-Profile-0.02
+	arch = any
+	license = Artistic-1.0-Perl OR GPL-1.0-or-later
+	makedepends = perl-extutils-makemaker>=6.30
+	depends = perl
+	depends = perl-catalyst-runtime>=5.80020
+	depends = perl-catalystx-injectcomponent>=0.024
+	depends = perl-devel-nytprof>=3.01
+	depends = perl-moose>=0.93
+	depends = perl-namespace-autoclean>=0.09
+	depends = perl-sub-identify>=0.04
+	options = !emptydirs
+	source = https://cpan.metacpan.org/authors/id/J/JJ/JJNAPIORK/CatalystX-Profile-0.02.tar.gz
+	sha256sums = 151a352333a6d26626d9001bb7e3b3a11cd4251a191111da60a9657eb66acd6c
+
+pkgname = perl-catalystx-profile

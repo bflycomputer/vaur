@@ -1,0 +1,22 @@
+pkgbase = dartsmate-git
+	pkgdesc = Analyze, compare and track your darts games with DartsMate.(Use system-wide electron)
+	pkgver = 0.7.0.r0.g956a7d2
+	pkgrel = 1
+	url = https://github.com/derechtenap/dartsmate
+	arch = any
+	license = LicenseRef-unknown
+	makedepends = npm
+	makedepends = git
+	makedepends = nvm
+	makedepends = gendesk
+	makedepends = curl
+	makedepends = jq
+	depends = electron43
+	provides = dartsmate=0.7.0
+	conflicts = dartsmate
+	source = dartsmate.git::git+https://github.com/derechtenap/dartsmate.git
+	source = dartsmate.sh
+	sha256sums = SKIP
+	sha256sums = a774c2f54fbbeeaac3cefc0f7250796d30c86d27f0fd40b7eaf9c0fdb021623d
+
+pkgname = dartsmate-git

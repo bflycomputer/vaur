@@ -1,0 +1,19 @@
+pkgbase = wcmcommander
+	pkgdesc = Multi-platform open source file manager (Windows, Linux, FreeBSD, OS X) mimicking the look-n-feel of Far Manager
+	pkgver = 0.20.0
+	pkgrel = 1
+	url = http://wcm.linderdaum.com/
+	arch = i686
+	arch = x86_64
+	arch = aarch64
+	license = MIT
+	depends = bash
+	depends = libssh2
+	depends = libstdc++
+	depends = libx11
+	depends = smbclient
+	depends = freetype2
+	source = wcmcommander-0.20.0.tar.gz::https://github.com/sagpant/wcmcommander/archive/refs/tags/release-0.20.0.tar.gz
+	sha256sums = f166cfd0ff8511642402892cb8eee3b20c845f82c04ca4ca940996e611aa5aba
+
+pkgname = wcmcommander

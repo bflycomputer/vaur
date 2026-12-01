@@ -1,0 +1,21 @@
+pkgbase = portfolio-file-manager
+	pkgdesc = A minimalist file manager for those who want to use Linux mobile devices.
+	pkgver = 1.0.3
+	pkgrel = 1
+	url = https://github.com/tchx84/Portfolio
+	arch = any
+	license = GPL-3.0-or-later
+	checkdepends = python-black
+	checkdepends = python-pyflakes
+	checkdepends = python-pytest
+	checkdepends = python-pytest-timeout
+	checkdepends = xorg-server-xvfb
+	makedepends = git
+	makedepends = meson
+	depends = gtk4
+	depends = libadwaita
+	depends = python-gobject
+	source = git+https://github.com/tchx84/Portfolio.git#tag=v1.0.3
+	sha256sums = f0f060aa348587806bc6902284a0d1df07c36ca26ec29c5731abfa1d68e91ebd
+
+pkgname = portfolio-file-manager

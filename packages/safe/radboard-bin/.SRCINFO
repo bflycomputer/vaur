@@ -1,0 +1,20 @@
+pkgbase = radboard-bin
+	pkgdesc = Desktop Kanban board for Radicle
+	pkgver = 0.8.6
+	pkgrel = 1
+	url = https://radboard.mikolajczyk.org
+	arch = x86_64
+	license = MIT
+	depends = webkit2gtk-4.1
+	depends = gtk3
+	depends = libappindicator-gtk3
+	depends = librsvg
+	depends = openssl
+	provides = radboard
+	conflicts = radboard
+	options = !strip
+	options = !debug
+	source = radboard-0.8.6.deb::https://dl.mikolajczyk.org/radboard/v0.8.6/radboard-amd64.deb
+	sha256sums = 26fe2e4d2729b02de7ae0d14c8ebb72e7282421dafed95069027de3270ce9aef
+
+pkgname = radboard-bin

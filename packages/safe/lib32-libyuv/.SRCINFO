@@ -1,0 +1,18 @@
+pkgbase = lib32-libyuv
+	pkgdesc = Library for YUV scaling (32-bit)
+	pkgver = r2921+644251f25
+	pkgrel = 1
+	url = https://chromium.googlesource.com/libyuv/libyuv
+	arch = x86_64
+	license = LicenseRef-libavif
+	makedepends = cmake>=2.8.12
+	makedepends = git
+	depends = lib32-gcc-libs
+	depends = lib32-glibc
+	depends = lib32-libjpeg-turbo
+	depends = libyuv>=r2921+644251f25
+	provides = libyuv.so
+	source = git+https://chromium.googlesource.com/libyuv/libyuv#commit=644251f252a84bf8ce91ff0aca86a9b16b069ab8
+	sha512sums = 4dcf60738bb23c8c4581457dbd00a4ff7c86cf28cc66190544942079954c9ec90c353e1892ab3a684bfb2a4ca34cb91cd42a29d15e633e8c673d09708266705f
+
+pkgname = lib32-libyuv

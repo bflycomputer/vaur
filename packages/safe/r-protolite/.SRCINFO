@@ -1,0 +1,21 @@
+pkgbase = r-protolite
+	pkgdesc = Highly Optimized Protocol Buffer Serializers
+	pkgver = 2.4.0
+	pkgrel = 1
+	url = https://cran.r-project.org/package=protolite
+	arch = x86_64
+	license = MIT
+	checkdepends = r-sf
+	checkdepends = r-testthat
+	depends = protobuf
+	depends = r-jsonlite
+	depends = r-rcpp
+	optdepends = r-curl
+	optdepends = r-sf
+	optdepends = r-spelling
+	optdepends = r-testthat
+	source = https://cran.r-project.org/src/contrib/protolite_2.4.0.tar.gz
+	md5sums = 53c1f0f90ba3223c6eb42064f6031481
+	b2sums = 6c9f2fee90bebcc8110e0f50a39bb0df8319cb59d6c174e645ae180855093e947286e9ccdd9f4a6adeb01c6323ff862d33cae51b2aa49e9445fa2ae417b7cf53
+
+pkgname = r-protolite

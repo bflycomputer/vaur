@@ -1,0 +1,17 @@
+pkgbase = shyysh-git
+	pkgdesc = TUI SSH Connection Manager
+	pkgver = 0.0.8
+	pkgrel = 0
+	url = https://github.com/m0nochr0me/shyysh
+	arch = any
+	license = MIT
+	makedepends = python-setuptools
+	depends = python-asciimatics
+	depends = python-tinydb
+	depends = python-pyaml
+	depends = python-libtmux
+	provides = shyysh
+	source = shyysh-0.0.8-0.tar.gz::https://github.com/m0nochr0me/shyysh/archive/0b137e990f298d3af054ba7b0edd1a9a7128b1a7.tar.gz
+	sha256sums = SKIP
+
+pkgname = shyysh-git

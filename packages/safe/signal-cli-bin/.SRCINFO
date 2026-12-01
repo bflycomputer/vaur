@@ -1,0 +1,23 @@
+pkgbase = signal-cli-bin
+	pkgdesc = Signal-cli is unofficial cmd, JSON-RPC and dbus interface for the Signal messenger
+	pkgver = 0.14.4.1
+	pkgrel = 1
+	url = https://github.com/AsamK/signal-cli
+	arch = any
+	license = GPL-3.0-only
+	depends = asciidoc
+	depends = java-commons-logging
+	depends = java-runtime-headless>=25
+	depends = libsignal-client
+	depends = sh
+	provides = signal-cli
+	conflicts = signal-cli
+	source = https://github.com/AsamK/signal-cli/archive/v0.14.4.1.tar.gz
+	source = https://github.com/AsamK/signal-cli/releases/download/v0.14.4.1/v0.14.4.1.tar.gz.asc
+	source = https://github.com/AsamK/signal-cli/releases/download/v0.14.4.1/signal-cli-0.14.4.1-Linux-native.tar.gz
+	validpgpkeys = FA10826A74907F9EC6BBB7FC2BA2CD21B5B09570
+	sha512sums = ae63c079e95c465fc2b8b830f99b9fc69b4f9fc584ed0ade0f9bcdbe2b89a95a544f5668e63b9c1a3e32b2a5e1760a34b691a096473d31094763e07e47c02b04
+	sha512sums = SKIP
+	sha512sums = a686eaeb2df77457a1c9e73d7b4f186adaeab83faa32f2406218cd2d617d1a74695dc5bf4ebc60235af687bd1d33f0334f2ce59bc9921c0424a7552069ec8d6e
+
+pkgname = signal-cli-bin

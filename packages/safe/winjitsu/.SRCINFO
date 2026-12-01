@@ -1,0 +1,19 @@
+pkgbase = winjitsu
+	pkgdesc = A slick, animated window management tool for Linux (X11)
+	pkgver = 0.5.2
+	pkgrel = 1
+	url = https://github.com/Evilchuck666/WinJitsu
+	arch = any
+	license = GPL-3.0-only
+	makedepends = git
+	makedepends = python-build
+	makedepends = python-installer
+	makedepends = python-wheel
+	makedepends = python-setuptools
+	depends = python
+	depends = xdotool
+	depends = python-xlib
+	source = WinJitsu::git+https://github.com/Evilchuck666/WinJitsu.git
+	sha256sums = SKIP
+
+pkgname = winjitsu

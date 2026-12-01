@@ -1,0 +1,18 @@
+pkgbase = mingw-w64-gstreamer
+	pkgdesc = GStreamer Multimedia Framework (mingw-w64)
+	pkgver = 1.26.7
+	pkgrel = 1
+	url = http://gstreamer.freedesktop.org/
+	arch = any
+	license = LGPL
+	makedepends = mingw-w64-meson
+	makedepends = glib2-devel
+	depends = mingw-w64-glib2
+	depends = mingw-w64-libxml2
+	options = !strip
+	options = !buildflags
+	options = staticlibs
+	source = http://gstreamer.freedesktop.org/src/gstreamer/gstreamer-1.26.7.tar.xz
+	sha256sums = 18a5e214114dc501407697dd458514bba62cadd5414c60f793cf70141a4d0bb3
+
+pkgname = mingw-w64-gstreamer

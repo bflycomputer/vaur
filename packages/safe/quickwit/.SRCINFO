@@ -1,0 +1,23 @@
+pkgbase = quickwit
+	pkgdesc = A fast and cost-efficient distributed search engine for large-scale, immutable data
+	pkgver = 0.9.3
+	pkgrel = 1
+	url = https://quickwit.io
+	arch = x86_64
+	license = Apache-2.0
+	makedepends = git
+	makedepends = rust
+	makedepends = cmake
+	makedepends = clang
+	makedepends = yarn
+	makedepends = protobuf
+	depends = gcc-libs
+	depends = zlib
+	depends = openssl
+	options = !lto
+	backup = etc/quickwit.yaml
+	source = quickwit-0.9.3.tar.gz::https://github.com/quickwit-oss/quickwit/archive/refs/tags/v0.9.3.tar.gz
+	sha256sums = 0d6c083d77aa54a7510d6ac6f52a19070a723d15ca37ce2222f9e30672ad3dd3
+	b2sums = f98ec5df984006c87bb5602d36dfa7a3325c945ee5884c8f8c8992071b926bd2fdd796823f5cc55fb7cba2ec1816dc2edb7487db9a82656493ada205b383f98f
+
+pkgname = quickwit

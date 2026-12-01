@@ -1,0 +1,30 @@
+pkgbase = lua-irc-formatter
+	pkgdesc = A simple formatter/serializer for IRC messages.
+	pkgver = 1.1.1
+	pkgrel = 3
+	url = https://buffering.party/software/lua-irc-formatter/
+	arch = any
+	license = MIT
+	source = https://buffering.party/software/lua-irc-formatter/lua-irc-formatter-v1.1.1.tar.gz
+	sha512sums = ac9ab46fa46e9e7d3710f98ed9074a18b53b7ee3f7da4bca61add6e91fda5e3f22671079d3909b45d40fac9f5842267ceaad02b3d9459f036a6f4c6417716a7d
+
+pkgname = lua-irc-formatter
+	pkgdesc = A simple formatter/serializer for IRC messages for Lua 5.5
+	depends = lua<5.6
+	depends = lua>=5.5
+
+pkgname = lua51-irc-formatter
+	pkgdesc = A simple formatter/serializer for IRC messages for Lua 5.1
+	depends = lua51
+
+pkgname = lua52-irc-formatter
+	pkgdesc = A simple formatter/serializer for IRC messages for Lua 5.2
+	depends = lua52
+
+pkgname = lua53-irc-formatter
+	pkgdesc = A simple formatter/serializer for IRC messages for Lua 5.3
+	depends = lua53
+
+pkgname = lua54-irc-formatter
+	pkgdesc = A simple formatter/serializer for IRC messages for Lua 5.4
+	depends = lua54

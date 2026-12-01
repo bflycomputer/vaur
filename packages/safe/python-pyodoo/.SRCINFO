@@ -1,0 +1,22 @@
+pkgbase = python-pyodoo
+	pkgdesc = Interact with Odoo servers using XML-RPC
+	pkgver = 0.9.3
+	pkgrel = 1
+	url = https://github.com/muflone/pyodoo
+	arch = any
+	license = GPL-3.0-or-later
+	checkdepends = python-pytest
+	checkdepends = python-xlrd
+	makedepends = python-build
+	makedepends = python-installer
+	makedepends = python-setuptools
+	makedepends = python-wheel
+	depends = python
+	depends = python-requests
+	optdepends = python-xlrd: Support for SqlExcelQuery
+	optdepends = python-awaitable: Support for asynchronous requests
+	options = !emptydirs
+	source = pyodoo-0.9.3.tar.gz::https://github.com/muflone/pyodoo/archive/0.9.3/0.9.3.tar.gz
+	sha256sums = 89ee09a9917ae134f2f508e4d01c5d6ae549ed20ae886585f2282037461e7f6c
+
+pkgname = python-pyodoo

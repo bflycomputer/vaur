@@ -1,0 +1,25 @@
+pkgbase = pinepods
+	pkgdesc = Pinepods is a complete podcast management system and allows you to play, download, and keep track of podcasts you enjoy. All self hosted and enjoyed on your own server!
+	pkgver = 0.9.2
+	pkgrel = 1
+	url = https://github.com/madeofpendletonwool/PinePods
+	arch = x86_64
+	arch = aarch64
+	license = gpl3
+	depends = cairo
+	depends = desktop-file-utils
+	depends = gdk-pixbuf2
+	depends = glib2
+	depends = gtk3
+	depends = hicolor-icon-theme
+	depends = libsoup3
+	depends = pango
+	depends = webkit2gtk-4.1
+	options = !strip
+	options = !emptydirs
+	source_x86_64 = https://github.com/madeofpendletonwool/PinePods/releases/download/0.9.2/Pinepods_0.9.2_amd64.deb
+	sha256sums_x86_64 = 76219be93157ba49aa1647cd2d31173d79f11cc11f7ce8e4b0649aa656ee293d
+	source_aarch64 = https://github.com/madeofpendletonwool/PinePods/releases/download/0.9.2/Pinepods_0.9.2_arm64.deb
+	sha256sums_aarch64 = e9d8548cf35bdd8b69f43c56a4c6986321f1c57697493c215d5792da31fcea61
+
+pkgname = pinepods

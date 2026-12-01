@@ -1,0 +1,22 @@
+post_install() {
+  cat <<'EOF'
+roon-proton is installed.
+
+For the recommended desktop-following output, load snd-aloop once with
+"sudo modprobe snd-aloop pcm_substreams=1", then run "roon-proton setup" as
+your desktop user. For a controller-only or non-systemd installation, run
+"roon-proton setup desktop" instead. In Roon Settings > Audio, enable the first
+Loopback PCM and name it "System Output (PipeWire)". Leave the second Loopback
+PCM disabled.
+EOF
+}
+
+post_upgrade() {
+  cat <<'EOF'
+roon-proton was upgraded.
+
+If you use the laptop System Output zone, launch Roon normally. The first launch
+migrates the old fixed-rate relay to shared PipeWire output automatically. It
+keeps the existing Roon zone and does not change direct-mode endpoints.
+EOF
+}

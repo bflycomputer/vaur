@@ -1,0 +1,18 @@
+pkgbase = python-flowdyn
+	pkgdesc = Model of discretization of hyperbolic model, base is Finite Volume method
+	pkgver = 1.4.0
+	pkgrel = 1
+	url = https://github.com/jgressier/flowdyn
+	arch = any
+	license = MIT
+	makedepends = python-build
+	makedepends = python-installer
+	makedepends = python-poetry-core
+	makedepends = python-wheel
+	depends = python-numpy
+	optdepends = python-aerokit
+	optdepends = python-matplotlib
+	source = https://pypi.org/packages/source/f/flowdyn/flowdyn-1.4.0.tar.gz
+	sha512sums = 74378a9902e06fe086a77e851dd7a3873efb91dbcdff44ec53841d224ec7cef6db13c061af447df57f63b7ed2431a0e1f3cd4c2a52d2b6800881303717920b9a
+
+pkgname = python-flowdyn

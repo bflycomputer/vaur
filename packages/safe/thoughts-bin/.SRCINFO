@@ -1,0 +1,24 @@
+pkgbase = thoughts-bin
+	pkgdesc = A relatively powerful web mind map.(Prebuilt version.Use system-wide electron)一个还算强大的Web思维导图.
+	pkgver = 0.19.0
+	pkgrel = 1
+	url = https://wanglin2.github.io/mind-map/#/index
+	arch = aarch64
+	arch = armv7h
+	arch = x86_64
+	license = MIT
+	depends = electron23
+	provides = thoughts=0.19.0
+	conflicts = thoughts
+	source = LICENSE-0.19.0::https://raw.githubusercontent.com/wanglin2/mind-map/0.19.0/LICENSE
+	source = thoughts.sh
+	sha256sums = 8a19b651678a6a644640524d984ed89d0b9a78c662545715218a05130c7329c7
+	sha256sums = a774c2f54fbbeeaac3cefc0f7250796d30c86d27f0fd40b7eaf9c0fdb021623d
+	source_aarch64 = thoughts-0.19.0-aarch64.deb::https://github.com/wanglin2/mind-map/releases/download/0.19.0/thoughts_0.19.0_arm64.deb
+	sha256sums_aarch64 = a1f870d951e565f1174e0f648d79632939e27dbffcd0c58cb7652d4cbecfff24
+	source_armv7h = thoughts-0.19.0-armv7h.deb::https://github.com/wanglin2/mind-map/releases/download/0.19.0/thoughts_0.19.0_armv7l.deb
+	sha256sums_armv7h = fe181c572f7f72cfcca588c031879fe0e51b54d6bcb82677863febaeaa897e8b
+	source_x86_64 = thoughts-0.19.0-x86_64.deb::https://github.com/wanglin2/mind-map/releases/download/0.19.0/thoughts_0.19.0_amd64.deb
+	sha256sums_x86_64 = 0e15a6d188f8045c1747c1cfd3bca8e5091f3e371ebb8e47635005f840823654
+
+pkgname = thoughts-bin

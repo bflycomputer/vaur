@@ -1,0 +1,16 @@
+pkgbase = tkn-pac
+	pkgdesc = tkn-pac - A command line interface for interacting with Pipelines as Code
+	pkgver = 0.54.0
+	pkgrel = 1
+	url = https://pipelinesascode.com
+	arch = aarch64
+	arch = x86_64
+	license = Apache 2.0
+	provides = pipelines-as-code
+	conflicts = pipelines-as-code
+	source_aarch64 = tkn-pac_0.54.0_aarch64.tar.gz::https://github.com/openshift-pipelines/pipelines-as-code/releases/download/v0.54.0/tkn-pac_0.54.0_linux_arm64.tar.gz
+	sha256sums_aarch64 = cd764c20f32348212f095ac3dc61e22d6ffdd23800c4756becb503b6364fe8af
+	source_x86_64 = tkn-pac_0.54.0_x86_64.tar.gz::https://github.com/openshift-pipelines/pipelines-as-code/releases/download/v0.54.0/tkn-pac_0.54.0_linux_x86_64.tar.gz
+	sha256sums_x86_64 = fcc8ebdf15ded61720d44ec03602be12664754de9aa6fd17868858e43c2752bf
+
+pkgname = tkn-pac

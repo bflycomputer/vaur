@@ -1,0 +1,25 @@
+pkgbase = python-pytest-skip-markers
+	pkgdesc = A Pytest plugin which implements a few useful skip markers
+	pkgver = 1.5.2
+	pkgrel = 3
+	url = https://github.com/saltstack/pytest-skip-markers
+	arch = any
+	license = Apache-2.0
+	checkdepends = python-pyfakefs
+	checkdepends = python-pytest-subtests
+	makedepends = python-build
+	makedepends = python-installer
+	makedepends = python-setuptools
+	makedepends = python-setuptools-declarative-requirements
+	makedepends = python-setuptools-scm
+	makedepends = python-toml
+	makedepends = python-wheel
+	depends = python
+	depends = python-attrs
+	depends = python-distro
+	depends = python-pytest
+	source = pytest-skip-markers-1.5.2.tar.gz::https://github.com/saltstack/pytest-skip-markers/archive/refs/tags/1.5.2.tar.gz
+	sha256sums = b081a66020b2573eebe3a74b5936e3fe0ebbd64a581a71e8afba6c452a739af4
+	b2sums = 51eb60d13a4b91030f68cf95cf1cb1987cc77bc105355fbceb289e73412f577347ba0340403e32b7930c08945b4d0292b7eededc84e8a5932c457073c823be1e
+
+pkgname = python-pytest-skip-markers

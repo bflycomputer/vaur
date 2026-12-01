@@ -1,0 +1,15 @@
+pkgbase = borgctl
+	pkgdesc = borgctl - borgbackup without bash scripts
+	pkgver = 0.5.2
+	pkgrel = 1
+	url = https://github.com/kmille/borgctl
+	arch = any
+	license = GPL-3.0-or-later
+	makedepends = uv
+	makedepends = python-installer
+	depends = python
+	depends = python-ruamel-yaml
+	source = https://github.com/kmille/borgctl/archive/refs/tags/v0.5.2.tar.gz
+	sha256sums = 634fef9bf22162eb6e43e4858fe9171514bbd7e1031d52714195478bf506a996
+
+pkgname = borgctl

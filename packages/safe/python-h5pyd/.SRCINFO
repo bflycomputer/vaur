@@ -1,0 +1,38 @@
+pkgbase = python-h5pyd
+	pkgdesc = h5py distributed - Python client library for HDF Rest API
+	pkgver = 1.0.0
+	pkgrel = 1
+	url = https://github.com/HDFGroup/h5pyd
+	arch = any
+	license = BSD-3-Clause
+	checkdepends = python-pytest
+	checkdepends = python-h5json
+	checkdepends = python-requests-unixsocket
+	makedepends = python-setuptools
+	makedepends = python-build
+	makedepends = python-installer
+	makedepends = python-sphinx-furo
+	source = h5pyd-1.0.0.tar.gz::https://github.com/HDFGroup/h5pyd/archive/refs/tags/v1.0.0.tar.gz
+	source = https://raw.githubusercontent.com/h5py/h5py/master/examples/bytesio.py
+	source = https://raw.githubusercontent.com/h5py/h5py/master/examples/swmr_inotify_example.py
+	md5sums = 05eb69303341114995d67b79706662c0
+	md5sums = SKIP
+	md5sums = SKIP
+
+pkgname = python-h5pyd
+	depends = python-numpy>=2.0.0
+	depends = python-h5json
+	depends = python-requests-unixsocket
+	depends = python-pytz
+	depends = python-packaging
+	optdepends = python-msrestazure: extra azure support
+	optdepends = python-adal: extra azure support
+	optdepends = python-google-api-python-client: extra google support
+	optdepends = python-google-auth-oauthlib: extra google support
+	optdepends = python-google-auth: extra google support
+	optdepends = python-s3fs: extra aws support
+	optdepends = python-h5py: extra hdf5 support
+	optdepends = python-h5pyd-doc: Documentation for h5pyd
+
+pkgname = python-h5pyd-doc
+	pkgdesc = Documentation for Python h5pyd

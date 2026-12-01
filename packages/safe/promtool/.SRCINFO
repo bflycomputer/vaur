@@ -1,0 +1,16 @@
+pkgbase = promtool
+	pkgdesc = Tooling for the Prometheus monitoring system
+	pkgver = 3.16.0
+	pkgrel = 1
+	url = https://github.com/prometheus/prometheus
+	arch = x86_64
+	arch = aarch64
+	license = Apache-2.0
+	makedepends = go
+	depends = glibc
+	conflicts = prometheus
+	options = !lto
+	source = prometheus-v3.16.0-e2e28adeee2c5883d000fc82aca6008cfbf7e96d.tar.gz::https://github.com/prometheus/prometheus/archive/e2e28adeee2c5883d000fc82aca6008cfbf7e96d.tar.gz
+	sha256sums = 5691de55569c79ac40b5ddef0336cfd13f8b50ae85e541f401af16be45b9a270
+
+pkgname = promtool

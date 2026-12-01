@@ -1,0 +1,19 @@
+pkgbase = legendary-lyrics
+	pkgdesc = Terminal music visualizer for MPRIS players: album art, karaoke lyrics, audio bars
+	pkgver = 1.3.0
+	pkgrel = 1
+	url = https://github.com/profevine/legendary-lyrics
+	arch = any
+	license = MIT
+	depends = python
+	depends = python-textual
+	depends = python-httpx
+	depends = python-pillow
+	depends = playerctl
+	depends = fontconfig
+	optdepends = cava: real audio bar visualization
+	optdepends = ttf-font: large anti-aliased type for the title and karaoke lyrics
+	source = legendary-lyrics-1.3.0.tar.gz::https://github.com/profevine/legendary-lyrics/archive/v1.3.0.tar.gz
+	sha256sums = 958347fb366ced080d7cf5c247e988a12e4a9976a183dcf6ca05d995b793635f
+
+pkgname = legendary-lyrics

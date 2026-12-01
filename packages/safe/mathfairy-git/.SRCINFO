@@ -1,0 +1,17 @@
+pkgbase = mathfairy-git
+	pkgdesc = The strongest calculator in gensokyo
+	pkgver = 9.9.9
+	pkgrel = 9
+	url = https://github.com/System64fumo/mathfairy
+	arch = aarch64
+	arch = riscv64
+	arch = x86_64
+	license = GPL3
+	makedepends = git
+	makedepends = gcc
+	makedepends = make
+	depends = gtkmm-4.0
+	source = git+https://github.com/System64fumo/mathfairy
+	sha256sums = SKIP
+
+pkgname = mathfairy-git

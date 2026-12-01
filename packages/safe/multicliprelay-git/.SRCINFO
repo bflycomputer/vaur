@@ -1,0 +1,22 @@
+pkgbase = multicliprelay-git
+	pkgdesc = Real-time Wayland/xclip clipboard sync via TCP relay (text/images/files/dirs; git build)
+	pkgver = 0
+	pkgrel = 1
+	url = https://github.com/KasumiNova/MultiClipRelay
+	arch = x86_64
+	license = GPL3
+	makedepends = git
+	makedepends = rust
+	makedepends = cargo
+	depends = wl-clipboard
+	depends = gtk4
+	optdepends = xclip: optional X11 clipboard helper (compat/testing)
+	provides = multicliprelay
+	conflicts = multicliprelay
+	conflicts = multicliprelay-bin
+	conflicts = multicliprelay-debug
+	conflicts = multicliprelay-bin-debug
+	source = multicliprelay::git+https://github.com/KasumiNova/MultiClipRelay.git
+	sha256sums = SKIP
+
+pkgname = multicliprelay-git

@@ -1,0 +1,20 @@
+pkgbase = fsviewer
+	pkgdesc = A NeXT FileViewer lookalike for Window Maker
+	pkgver = 2024.12.05
+	pkgrel = 1
+	url = https://github.com/roblillack/fsviewer
+	arch = i686
+	arch = x86_64
+	arch = armv6h
+	arch = armv7h
+	arch = aarch64
+	license = GPL-2.0-or-later
+	makedepends = cmake
+	depends = windowmaker
+	options = !debug
+	source = fsviewer-2024.12.05.tar.gz::https://github.com/roblillack/fsviewer/archive/8431fe5d1c9ca5351776abc12c60a57cd2ba975d.tar.gz
+	source = fsviewer-lib.patch
+	b2sums = 783ee59824002e396620faf8f3cd0e276b2fb7f7cf029c10716c2df5f1d5db81703fe8501d6399c4751dd14c658d5b01d6e5cbb7bb6f070299ff7c4f5d49841a
+	b2sums = ab0dcddf2891ded0a58dcebf38cf97f7aeef95a830c0f927705981da0f850b98cf3c9e1883f2e90675503a39b406403137dfb3be0c47c3ff9321cb5c9fc05852
+
+pkgname = fsviewer

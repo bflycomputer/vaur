@@ -1,0 +1,20 @@
+pkgbase = nudelta
+	pkgdesc = Open source NuPhy Console alternative
+	pkgver = 0.9.0
+	pkgrel = 1
+	url = https://github.com/donn/nudelta
+	arch = x86_64
+	license = GPL-3.0-or-later
+	makedepends = make
+	makedepends = cmake
+	makedepends = yarn
+	makedepends = nodejs
+	makedepends = git
+	makedepends = gendesk
+	depends = gcc-libs
+	depends = electron
+	depends = hicolor-icon-theme
+	source = git+https://github.com/donn/nudelta.git#tag=0.9.0
+	sha256sums = SKIP
+
+pkgname = nudelta

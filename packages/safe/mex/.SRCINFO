@@ -1,0 +1,17 @@
+pkgbase = mex
+	pkgdesc = Terminal UI to browse and debug mDNS/DNS-SD on the local link — live services, records, queries, raw packets, and anomaly detection
+	pkgver = 0.22.2
+	pkgrel = 1
+	url = https://github.com/hrzlgnm/mex
+	arch = x86_64
+	license = MIT
+	makedepends = cargo
+	makedepends = cargo-auditable
+	makedepends = git
+	makedepends = rust
+	options = !strip
+	options = !emptydirs
+	source = mex-0.22.2.tar.gz::https://github.com/hrzlgnm/mex/archive/refs/tags/v0.22.2.tar.gz
+	sha256sums = c8d59872e678e5e986b6e8077e18f70b873b7578eb74d2bfb20927fcbf2352f5
+
+pkgname = mex

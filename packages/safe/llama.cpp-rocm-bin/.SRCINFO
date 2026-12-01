@@ -1,0 +1,21 @@
+pkgbase = llama.cpp-rocm-bin
+	pkgdesc = llama.cpp upstream prebuilt binaries with the ROCm backend
+	pkgver = b12378
+	pkgrel = 1
+	url = https://github.com/ggml-org/llama.cpp
+	arch = x86_64
+	license = MIT
+	depends = glibc
+	depends = gcc-libs
+	depends = openssl-3
+	depends = hip-runtime-amd
+	depends = hipblas
+	depends = rocblas
+	provides = llama.cpp
+	conflicts = llama.cpp
+	options = !strip
+	options = !debug
+	source = https://github.com/ggml-org/llama.cpp/releases/download/b12378/llama-b12378-bin-ubuntu-rocm-10.0-x64.tar.gz
+	sha256sums = 783734f02359b9add530247d20d6d31a27f593130773417703075204904c2fd5
+
+pkgname = llama.cpp-rocm-bin

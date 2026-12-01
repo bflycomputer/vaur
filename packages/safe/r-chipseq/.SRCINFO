@@ -1,0 +1,23 @@
+pkgbase = r-chipseq
+	pkgdesc = chipseq: A package for analyzing chipseq data
+	pkgver = 1.62.0
+	pkgrel = 1
+	url = https://bioconductor.org/packages/chipseq
+	arch = x86_64
+	license = Artistic2.0
+	depends = r
+	depends = r-biocgenerics
+	depends = r-genomicranges
+	depends = r-iranges
+	depends = r-s4vectors
+	depends = r-shortread
+	optdepends = r-biocstyle
+	optdepends = r-bsgenome
+	optdepends = r-bsgenome.mmusculus.ucsc.mm9
+	optdepends = r-genomicfeatures
+	optdepends = r-knitr
+	optdepends = r-txdb.mmusculus.ucsc.mm9.knowngene
+	source = https://bioconductor.org/packages/release/bioc/src/contrib/chipseq_1.62.0.tar.gz
+	sha256sums = 53af37f85b608042c216b8c849972b716e1fe451ad03e5251f5f217fbf54f3d4
+
+pkgname = r-chipseq

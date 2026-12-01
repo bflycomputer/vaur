@@ -1,0 +1,17 @@
+pkgbase = r-nleqslv
+	pkgdesc = Solve Systems of Nonlinear Equations
+	pkgver = 3.3.7
+	pkgrel = 1
+	url = https://cran.r-project.org/package=nleqslv
+	arch = x86_64
+	license = GPL-2.0-or-later
+	makedepends = gcc-fortran
+	depends = blas
+	depends = lapack
+	depends = r
+	optdepends = r-testthat
+	source = https://cran.r-project.org/src/contrib/nleqslv_3.3.7.tar.gz
+	md5sums = ec0e8fd1bafe686ed34d33298fbf02ed
+	b2sums = 5d02914b55c13499412f9c1dc6a3e53ae7cdee2fc3b095a1c58b88a5ab369b04a06a86832f88ff1ae03d4e46e65949344f76981fa4f87c23544672a1e6d42124
+
+pkgname = r-nleqslv

@@ -1,0 +1,17 @@
+pkgbase = podman-tui-rs
+	pkgdesc = Podman-native terminal management UI written in Rust
+	pkgver = 0.2.0
+	pkgrel = 1
+	url = https://github.com/Hanserwei/podman-tui
+	arch = x86_64
+	license = MIT
+	makedepends = cargo
+	depends = glibc
+	depends = libgcc
+	depends = podman
+	provides = podman-tui=0.2.0
+	conflicts = podman-tui
+	source = podman-tui-0.2.0.tar.gz::https://github.com/Hanserwei/podman-tui/archive/refs/tags/v0.2.0.tar.gz
+	sha256sums = 21ed30e6aaceaf147d3587ce29ca9ce507f6c9206155e086a09c2f956e383d4e
+
+pkgname = podman-tui-rs

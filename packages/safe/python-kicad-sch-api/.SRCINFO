@@ -1,0 +1,27 @@
+pkgbase = python-kicad-sch-api
+	pkgdesc = Professional KiCAD schematic manipulation library with exact format preservation
+	pkgver = 0.5.4
+	pkgrel = 1
+	url = https://github.com/circuit-synth/kicad-sch-api
+	arch = any
+	license = MIT
+	makedepends = git
+	makedepends = python-build
+	makedepends = python-installer
+	makedepends = python-setuptools
+	makedepends = python-wheel
+	depends = python
+	depends = python-black
+	depends = python-jinja
+	depends = python-pydantic
+	depends = python-typing_extensions
+	depends = python-fastmcp
+	depends = python-mcp
+	depends = python-sexpdata
+	optdepends = kicad
+	provides = python-kicad-sch-api
+	conflicts = python-kicad-sch-api
+	source = kicad-sch-api::git+https://github.com/circuit-synth/kicad-sch-api.git#tag=v0.5.4
+	sha256sums = a81215a99699d56af324a67de1823374c659a8e91b188a0dfcaed21b54e6f50d
+
+pkgname = python-kicad-sch-api

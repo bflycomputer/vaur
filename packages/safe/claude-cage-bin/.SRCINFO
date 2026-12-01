@@ -1,0 +1,37 @@
+pkgbase = claude-cage-bin
+	pkgdesc = Isolated Claude development workspace with a local virtual machine
+	pkgver = 0.2.0rc
+	pkgrel = 1
+	url = https://github.com/Lee-xeo/Claude-Cage
+	arch = x86_64
+	license = MIT
+	license = Apache-2.0
+	license = BSD-2-Clause
+	license = BSD-3-Clause
+	license = GPL-3.0-only
+	license = ISC
+	license = MPL-2.0
+	depends = ca-certificates
+	depends = cairo
+	depends = gdk-pixbuf2
+	depends = glib2
+	depends = gtk3
+	depends = json-glib
+	depends = pango
+	depends = webkit2gtk-4.1
+	optdepends = qemu-system-x86: local virtual machines
+	optdepends = qemu-img: create and inspect virtual disk images
+	optdepends = edk2-ovmf: UEFI firmware for local guests
+	optdepends = openssh: connect to remote Cage servers
+	optdepends = git: share host repositories with guests
+	optdepends = noto-fonts-cjk: CJK fonts in the workbench
+	optdepends = libnotify: desktop notifications
+	optdepends = zenity: file dialogs outside GTK desktops
+	optdepends = kdialog: file dialogs on KDE
+	provides = claude-cage=0.2.0rc
+	conflicts = claude-cage
+	options = !debug
+	source = Cage-0.2.0-rc-linux-amd64.deb::https://github.com/Lee-xeo/Claude-Cage/releases/download/v0.2.0-rc/Cage-0.2.0-rc-linux-amd64.deb
+	sha256sums = ec6ca1844f717af1bd6b604dd4709a8d21665ef0b22a774c123614d73c6c005a
+
+pkgname = claude-cage-bin

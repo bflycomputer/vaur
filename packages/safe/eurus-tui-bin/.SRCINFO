@@ -1,0 +1,19 @@
+pkgbase = eurus-tui-bin
+	pkgdesc = E2EE Terminal Chat Client (Binary Release)
+	pkgver = 0.5.6
+	pkgrel = 1
+	url = https://github.com/sricharanandra/eurus-tui
+	arch = x86_64
+	license = MIT
+	depends = gcc-libs
+	depends = libxcb
+	depends = dbus
+	depends = alsa-lib
+	depends = openssl
+	provides = eurus
+	conflicts = eurus
+	conflicts = eurus-tui-git
+	source = eurus-0.5.6::https://github.com/sricharanandra/eurus-tui/releases/download/v0.5.6/eurus
+	sha256sums = fe8e88e3f1f2d11f9446de8261e5e4954a4885c75d697c9a68332aa357c6afc9
+
+pkgname = eurus-tui-bin

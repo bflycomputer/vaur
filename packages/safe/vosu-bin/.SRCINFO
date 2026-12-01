@@ -1,0 +1,23 @@
+pkgbase = vosu-bin
+	pkgdesc = Native osu! telemetry daemon with a local dashboard
+	pkgver = 1.2.2
+	pkgrel = 1
+	url = https://github.com/18-lab-dev/vosu
+	install = vosu.install
+	arch = x86_64
+	license = MIT
+	license = Apache-2.0
+	makedepends = libarchive
+	depends = glibc
+	depends = libelf
+	depends = zlib
+	depends = libcap
+	depends = icu
+	depends = hicolor-icon-theme
+	provides = vosu
+	conflicts = vosu
+	options = !strip
+	source = vosu-1.2.2-1-x86_64.pkg.tar.zst::https://github.com/18-lab-dev/vosu/releases/download/v1.2.2/vosu-1.2.2-1-x86_64.pkg.tar.zst
+	sha256sums = df5b72ab56a5b30188243e36fba048c47e2e52336c868f412d5a1366c33f1b08
+
+pkgname = vosu-bin

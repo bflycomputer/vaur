@@ -1,0 +1,15 @@
+pkgbase = neo4j-mcp
+	pkgdesc = Neo4j official MCP server
+	pkgver = 2.1.2
+	pkgrel = 1
+	url = https://github.com/neo4j/mcp
+	install = neo4j-mcp.install
+	arch = x86_64
+	arch = aarch64
+	license = GPL-3.0-only
+	makedepends = go
+	depends = glibc
+	source = neo4j-mcp-2.1.2.tar.gz::https://github.com/neo4j/mcp/archive/refs/tags/v2.1.2.tar.gz
+	sha256sums = bbb679c6b1e7c7e7c2350875720be9fe666469c4842a0b65e2e531cc83fe1792
+
+pkgname = neo4j-mcp

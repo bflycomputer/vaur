@@ -1,0 +1,27 @@
+pkgbase = slive
+	pkgdesc = 基于Flutter的聚合直播软件，支持多平台直播源聚合与观看
+	pkgver = 1.8.15
+	pkgrel = 1
+	url = https://github.com/SlotSun/dart_simple_live
+	arch = x86_64
+	license = GPL-3.0-or-later
+	makedepends = git
+	makedepends = clang
+	makedepends = cmake
+	makedepends = ninja
+	makedepends = fvm
+	makedepends = rustup
+	depends = gtk3
+	depends = libvdpau
+	depends = libpulse
+	depends = libxss
+	depends = libarchive
+	depends = alsa-lib
+	depends = libva
+	depends = libxv
+	depends = patchelf
+	depends = libsecret
+	source = v1.8.15.tar.gz::https://github.com/SlotSun/dart_simple_live/archive/refs/tags/v1.8.15.tar.gz
+	sha256sums = SKIP
+
+pkgname = slive

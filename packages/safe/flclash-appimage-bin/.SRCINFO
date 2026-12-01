@@ -1,0 +1,19 @@
+pkgbase = flclash-appimage-bin
+	pkgdesc = A multi-platform proxy client based on ClashMeta, simple and easy to use, open-source and ad-free
+	pkgver = 0.8.92
+	pkgrel = 1
+	url = https://github.com/chen08209/FlClash
+	arch = x86_64
+	license = GPL-3.0-only
+	depends = gtk3
+	depends = libayatana-appindicator
+	depends = libkeybinder3
+	depends = hicolor-icon-theme
+	provides = flclash
+	conflicts = flclash
+	conflicts = flclash-bin
+	options = !strip
+	source_x86_64 = FlClash-0.8.92.AppImage::https://github.com/chen08209/FlClash/releases/download/v0.8.92/FlClash-0.8.92-linux-amd64.AppImage
+	sha256sums_x86_64 = 8f3743fe8980449329f31f8d4fbfa08b8b8be0180796ca68935dfaa9458e2f7d
+
+pkgname = flclash-appimage-bin

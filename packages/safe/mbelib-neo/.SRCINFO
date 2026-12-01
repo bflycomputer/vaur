@@ -1,0 +1,18 @@
+pkgbase = mbelib-neo
+	pkgdesc = IMBE, AMBE and AMBE+2 vocoder library with TETRA ACELP decoding. Supports P25 Phase 1/2, DMR, NXDN, D-STAR, YSF, dPMR, X2-TDMA, ProVoice and TETRA.
+	pkgver = 2.6.12
+	pkgrel = 1
+	url = https://github.com/arancormonk/mbelib-neo
+	arch = x86_64
+	arch = aarch64
+	license = GPL-2.0-or-later
+	makedepends = cmake
+	depends = glibc
+	conflicts = mbelib-neo-git
+	options = staticlibs
+	source = mbelib-neo-2.6.12.tar.gz::https://github.com/arancormonk/mbelib-neo/archive/refs/tags/v2.6.12.tar.gz
+	source = pffft-neo-0a3abd82194444e6475efac08cfc620f299f3124.tar.gz::https://codeload.github.com/arancormonk/pffft-neo/tar.gz/0a3abd82194444e6475efac08cfc620f299f3124
+	sha256sums = 011a6e1808eb6c6af036d907edb6a9d4bc4860170f82ef26a5b46da7f7636e20
+	sha256sums = 0aa884b8443a902f8071b2efc921a5c4082a83ca9d626a94509afab489b787cc
+
+pkgname = mbelib-neo

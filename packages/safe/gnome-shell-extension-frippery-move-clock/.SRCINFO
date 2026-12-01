@@ -1,0 +1,16 @@
+pkgbase = gnome-shell-extension-frippery-move-clock
+	pkgdesc = GNOME extension that moves the clock from the centre of the panel towards the right. Part of GNOME Shell Frippery.
+	pkgver = 51.0
+	pkgrel = 1
+	url = http://frippery.org/extensions/index.html
+	arch = any
+	groups = gnome-shell-extensions
+	license = GPL-2.0-or-later
+	depends = gnome-shell>=1:46
+	conflicts = gnome-shell-frippery
+	options = !strip
+	options = !debug
+	source = http://frippery.org/extensions/gnome-shell-frippery-51.0.tgz
+	b2sums = fb096e0fd55ba7109327a9a59cc6ec79d4b5e7e25219f60b2bb88d86e50e05eff27aeafd41bc03b388b03cb188d0983ce86f8f70fc8afd66921960fcb69aac3b
+
+pkgname = gnome-shell-extension-frippery-move-clock

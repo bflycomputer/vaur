@@ -1,0 +1,23 @@
+pkgbase = warp-bin
+	pkgdesc = A live wallpaper daemon and client for Wayland (Pre-compiled)
+	pkgver = 0.1.1
+	pkgrel = 1
+	url = https://codeberg.org/nimirus/warp
+	arch = x86_64
+	license = MIT
+	depends = wayland
+	depends = gstreamer
+	depends = gst-plugins-base
+	depends = gst-plugins-good
+	depends = gst-plugins-bad
+	depends = gst-libav
+	provides = warp
+	provides = warp-daemon
+	provides = warp-client
+	conflicts = warp
+	conflicts = warp-daemon
+	conflicts = warp-client
+	source = https://codeberg.org/nimirus/warp/releases/download/v0.1.1/warp-linux-amd64.tar.gz
+	sha256sums = 6d6b928171fb0c7cb5c2416d5d16afcb86f9006499acdc52fbf6ef1dc8e1cf0e
+
+pkgname = warp-bin

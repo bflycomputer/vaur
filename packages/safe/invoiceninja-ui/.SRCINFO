@@ -1,0 +1,16 @@
+pkgbase = invoiceninja-ui
+	pkgdesc = React administration frontend for Invoice Ninja
+	pkgver = 2026.10.18.1
+	pkgrel = 1
+	url = https://github.com/invoiceninja/ui
+	arch = any
+	license = LicenseRef-ELv2
+	makedepends = unzip
+	makedepends = python
+	depends = invoiceninja
+	source = invoiceninja-ui-2026.10.18.1.zip::https://github.com/invoiceninja/ui/releases/download/18.10.2026.1/invoiceninja-react.zip
+	source = LICENSE::https://raw.githubusercontent.com/invoiceninja/ui/18.10.2026.1/LICENSE
+	sha256sums = 23e501afd2358bbd2075bcb50bfe6f6d50c7f542c1546c3e2db5aaca96ab0d38
+	sha256sums = SKIP
+
+pkgname = invoiceninja-ui

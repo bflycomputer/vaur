@@ -1,0 +1,27 @@
+pkgbase = dbgate-git
+	pkgdesc = Database manager for MySQL, PostgreSQL, SQL Server, MongoDB, SQLite and others.
+	pkgver = 7.3.6.r0.g5ff9a28
+	pkgrel = 1
+	url = https://www.dbgate.io/
+	arch = aarch64
+	arch = x86_64
+	license = GPL-3.0-only
+	makedepends = npm
+	makedepends = git
+	makedepends = nvm
+	makedepends = gendesk
+	makedepends = yarn
+	makedepends = python
+	makedepends = jq
+	depends = electron44
+	depends = python
+	provides = dbgate=7.3.6
+	conflicts = dbgate
+	source = dbgate.git::git+https://github.com/dbgate/dbgate.git
+	source = dbgate.js
+	source = dbgate.sh
+	sha256sums = SKIP
+	sha256sums = 562897be8a17076176f8d985c0d7bc1c685f2e7c9b3a932339ce015963243627
+	sha256sums = d1e4e7e73d690e97039739dd1bf8f1eb046c2fd7e44305b15008ad842a503904
+
+pkgname = dbgate-git

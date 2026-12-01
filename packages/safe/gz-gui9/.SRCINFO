@@ -1,0 +1,32 @@
+pkgbase = gz-gui9
+	pkgdesc = Graphical interfaces for robotics applications
+	pkgver = 9.0.2
+	pkgrel = 2
+	url = https://github.com/gazebosim/gz-gui
+	arch = any
+	license = Apache-2.0
+	makedepends = cmake
+	makedepends = doxygen
+	makedepends = gz-cmake=4
+	makedepends = vulkan-headers
+	depends = gz-common=6
+	depends = gz-math=8
+	depends = gz-msgs=11
+	depends = gz-plugin=3
+	depends = gz-rendering=9
+	depends = gz-transport=14
+	depends = gz-utils=3
+	depends = protobuf
+	depends = qt5-base
+	depends = qt5-charts
+	depends = qt5-declarative
+	depends = qt5-graphicaleffects
+	depends = qt5-location
+	depends = qt5-quickcontrols
+	depends = qt5-quickcontrols2
+	depends = tinyxml2
+	provides = gz-gui=9
+	source = https://github.com/gazebosim/gz-gui/archive/gz-gui9_9.0.2.tar.gz
+	sha256sums = 8241c31c7ef3668b286426de4103b83ef4c29509c02910b02af9bb6f9e93cec7
+
+pkgname = gz-gui9

@@ -1,0 +1,23 @@
+pkgbase = velocity-speedtest
+	pkgdesc = A simple speedtest app
+	pkgver = 0.4.1
+	pkgrel = 1
+	url = https://github.com/vani-tty1/velocity
+	arch = x86_64
+	arch = aarch64
+	license = GPL-3.0-or-later
+	makedepends = blueprint-compiler
+	makedepends = meson
+	makedepends = ninja
+	makedepends = glib2-devel
+	depends = glib2
+	depends = gtk4
+	depends = libadwaita
+	depends = libepoxy
+	depends = libsoup3
+	depends = json-glib
+	options = !debug
+	source = velocity-0.4.1.tar.gz::https://github.com/vani-tty1/velocity/archive/refs/tags/v0.4.1.tar.gz
+	sha256sums = af8854b74db82fd834b9c12957e0a9d56256761669c598edbc4ede08768a504a
+
+pkgname = velocity-speedtest

@@ -1,0 +1,27 @@
+pkgbase = r-regionalpcs
+	pkgdesc = Summarizing Regional Methylation with Regional Principal Components Analysis
+	pkgver = 1.10.0
+	pkgrel = 1
+	url = https://bioconductor.org/packages/regionalpcs
+	arch = any
+	license = MIT
+	checkdepends = r-rmtstat
+	checkdepends = r-testthat
+	depends = r-dplyr
+	depends = r-genomicranges
+	depends = r-pcatools
+	depends = r-tibble
+	optdepends = r-biocstyle
+	optdepends = r-iranges
+	optdepends = r-knitr
+	optdepends = r-minfidata
+	optdepends = r-rmarkdown
+	optdepends = r-rmtstat
+	optdepends = r-testthat
+	optdepends = r-tidyr
+	optdepends = r-txdb.hsapiens.ucsc.hg19.knowngene
+	source = https://bioconductor.org/packages/release/bioc/src/contrib/regionalpcs_1.10.0.tar.gz
+	md5sums = e1daed1ec430f094541ed14959327fd9
+	b2sums = 8356412de6bc9a45888a086469118f39cde2149958d421a477c8eeec219d33904d78d6b26ff6bbf9f72f291a29067665405841a74595b964427f6b2e254a27fa
+
+pkgname = r-regionalpcs

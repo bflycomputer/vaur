@@ -1,0 +1,19 @@
+pkgbase = sandhole
+	pkgdesc = Expose HTTP/SSH/TCP services through SSH port forwarding
+	pkgver = 0.10.6
+	pkgrel = 1
+	url = https://sandhole.com.br
+	arch = x86_64
+	arch = aarch64
+	license = MIT
+	checkdepends = cargo-nextest
+	makedepends = cargo
+	makedepends = cmake
+	makedepends = clang
+	makedepends = perl
+	provides = sandhole
+	conflicts = sandhole-bin
+	source = sandhole-0.10.6.tar.gz::https://codeberg.org/sandhole/sandhole/archive/refs/tags/v0.10.6.tar.gz
+	sha256sums = 9142706289ff42b336423683ea0c23f128103491aad8d35805a1f3f675eb2642
+
+pkgname = sandhole

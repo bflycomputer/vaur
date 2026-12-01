@@ -1,0 +1,21 @@
+pkgbase = lupin-bin
+	pkgdesc = The reference interpreter for the wolf language, and the compiler differential oracle (release archive)
+	pkgver = 0.1.62
+	pkgrel = 1
+	url = https://github.com/wolffe-lang/wolf-interp
+	arch = x86_64
+	arch = aarch64
+	license = GPL-3.0-or-later
+	depends = gcc-libs
+	depends = glibc
+	optdepends = wolf-lang-bin: the compiler lupin is differentially tested against
+	provides = lupin=0.1.62
+	conflicts = lupin
+	options = !strip
+	options = !debug
+	source_x86_64 = lupin-0.1.62-x86_64.tar.gz::https://github.com/wolffe-lang/wolf-interp/releases/download/v0.1.62/lupin-0.1.62-x86_64-unknown-linux-gnu.tar.gz
+	sha256sums_x86_64 = 3b3bf9c23a9e545a4a99e65a5183d0c5e71e91d6bfb8a189147e2701c03e177f
+	source_aarch64 = lupin-0.1.62-aarch64.tar.gz::https://github.com/wolffe-lang/wolf-interp/releases/download/v0.1.62/lupin-0.1.62-aarch64-unknown-linux-gnu.tar.gz
+	sha256sums_aarch64 = f5391308ad9cd8ae1e31a42e7a17c1453679e2a0ac03f83783c4ac52e650ef2e
+
+pkgname = lupin-bin

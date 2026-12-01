@@ -1,0 +1,8 @@
+post_install() {
+	echo "Make sure the PC/SC daemon is running: systemctl enable --now pcscd.socket"
+	echo "Prefer updating via this package instead of the application's built-in self-updater."
+}
+
+post_upgrade() {
+	post_install
+}

@@ -1,0 +1,20 @@
+pkgbase = bsky-electron-bin
+	pkgdesc = Bluesky Electron Client.(Prebuilt version.Use system-wide electron)
+	pkgver = 0.6.0
+	pkgrel = 1
+	url = https://github.com/CaffeeLake/bsky-electron
+	arch = aarch64
+	arch = x86_64
+	license = MPL-2.0
+	depends = electron42
+	provides = bsky-electron=0.6.0
+	conflicts = bsky-electron
+	options = !emptydirs
+	source = bsky-electron.sh
+	sha256sums = a774c2f54fbbeeaac3cefc0f7250796d30c86d27f0fd40b7eaf9c0fdb021623d
+	source_aarch64 = bsky-electron-0.6.0-aarch64.rpm::https://github.com/CaffeeLake/bsky-electron/releases/download/v0.6.0/bsky-electron_v0.6.0_linux_aarch64.rpm
+	sha256sums_aarch64 = d8b847f25247339385d05366593cfa36953724bba990068bac72cc3bfcfe1027
+	source_x86_64 = bsky-electron-0.6.0-x86_64.rpm::https://github.com/CaffeeLake/bsky-electron/releases/download/v0.6.0/bsky-electron_v0.6.0_linux_x86_64.rpm
+	sha256sums_x86_64 = 255883a812dbf77b0911bab3ff20f2f6b087b052aeab69161014e04d9d34f9a0
+
+pkgname = bsky-electron-bin

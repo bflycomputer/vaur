@@ -1,0 +1,20 @@
+pkgbase = mediafragmenter
+	pkgdesc = Tool for working with file fragments
+	pkgver = 0.4.3
+	pkgrel = 0
+	url = https://gitlab.com/os-18/mediafragmenter
+	arch = x86_64
+	license = BSL-1.0
+	makedepends = bash
+	makedepends = chrpath
+	makedepends = findutils
+	makedepends = xdg-utils
+	makedepends = glib2
+	makedepends = amalthea-ldc2
+	makedepends = ldc
+	depends = glib2
+	depends = amalthea-ldc2
+	source = mediafragmenter-0.4.3.tar.gz::https://gitlab.com/os-18/mediafragmenter/-/archive/v0.4.3/mediafragmenter-v0.4.3.tar.gz
+	sha256sums = 99c7cb93ead4440d39956dd51089c0d30a7e115c2c773df54d3200db47de0f0e
+
+pkgname = mediafragmenter

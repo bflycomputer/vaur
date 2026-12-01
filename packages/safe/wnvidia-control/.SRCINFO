@@ -1,0 +1,24 @@
+pkgbase = wnvidia-control
+	pkgdesc = Overclock, undervolt, power limit and fan curves for NVIDIA GPUs (Wayland/X11 GUI, CLI and service)
+	pkgver = 0.1.1
+	pkgrel = 1
+	url = https://github.com/deddroid/wnvidia-control
+	install = wnvidia-control.install
+	arch = x86_64
+	license = MIT
+	makedepends = cargo
+	depends = gcc-libs
+	depends = glibc
+	depends = libglvnd
+	depends = libxkbcommon
+	depends = nvidia-utils
+	optdepends = wayland: native Wayland window
+	optdepends = libx11: X11 window
+	provides = wnvctl
+	conflicts = wnvctl
+	options = !lto
+	backup = etc/wnvctl/daemon.toml
+	source = wnvidia-control-0.1.1.tar.gz::https://github.com/deddroid/wnvidia-control/archive/v0.1.1.tar.gz
+	sha256sums = b0dcb4e8073138526ae7ba4b85c93d28b61267c0f1b60c63581abab877f48f67
+
+pkgname = wnvidia-control

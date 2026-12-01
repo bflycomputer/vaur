@@ -1,0 +1,22 @@
+pkgbase = glassy-music-nankill-git
+	pkgdesc = Glassy Music is extension for music player
+	pkgver = 4.0.0.r22.g0a4cc36
+	pkgrel = 1
+	url = https://github.com/NanKillBro/glassy-music-nankill
+	arch = x86_64
+	license = GPL-3.0-or-later
+	makedepends = git
+	makedepends = nvm
+	makedepends = pnpm
+	depends = electron44
+	depends = libsecret
+	provides = glassy-music-nankill
+	conflicts = glassy-music-nankill
+	source = git+https://github.com/NanKillBro/glassy-music-nankill.git
+	source = glassy-music-nankill.sh
+	source = glassy-music-nankill.desktop
+	sha256sums = SKIP
+	sha256sums = SKIP
+	sha256sums = SKIP
+
+pkgname = glassy-music-nankill-git

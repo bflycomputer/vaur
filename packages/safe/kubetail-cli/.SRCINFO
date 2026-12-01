@@ -1,0 +1,14 @@
+pkgbase = kubetail-cli
+	pkgdesc = Real-time logging dashboard for Kubernetes
+	pkgver = 0.18.1
+	pkgrel = 1
+	url = https://github.com/kubetail-org/kubetail
+	arch = x86_64
+	arch = aarch64
+	license = apache
+	provides = kubetail
+	conflicts = kubetail
+	source = https://github.com/kubetail-org/kubetail/releases/download/cli%2Fv0.18.1/kubetail-0.18.1-vendored.tar.gz
+	sha256sums = 062aa495b0dfdfdf4d7630d4b6c28dab2de9dd0804c8fc56b18b6f0419a5fbaa
+
+pkgname = kubetail-cli

@@ -1,0 +1,20 @@
+pkgbase = perl-hash-sharedmem
+	pkgdesc = efficient shared mutable hash
+	pkgver = 0.007
+	pkgrel = 1
+	url = http://search.cpan.org/dist/Hash-SharedMem
+	arch = any
+	license = Artistic-1.0-Perl OR GPL-1.0-or-later
+	makedepends = perl-data-dumper
+	makedepends = perl-devel-callchecker
+	makedepends = perl-extutils-cbuilder
+	makedepends = perl-extutils-parsexs
+	makedepends = perl-module-build
+	makedepends = perl-scalar-string
+	makedepends = perl-test-simple
+	depends = perl
+	options = !emptydirs
+	source = http://cpan.perl.org/authors/id/K/KS/KSTAR/Hash-SharedMem-0.007.tar.gz
+	sha256sums = 095f03556f9f345357e9f5a2ffa0e7a1a74581ac91fc6e76f45c62b23b5e595a
+
+pkgname = perl-hash-sharedmem

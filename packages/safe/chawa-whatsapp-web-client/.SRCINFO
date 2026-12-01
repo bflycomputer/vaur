@@ -1,0 +1,23 @@
+pkgbase = chawa-whatsapp-web-client
+	pkgdesc = WhatsApp Web client based on GTK4 and WebKitGTK
+	pkgver = 1.0
+	pkgrel = 1
+	url = https://github.com/ramdanolii14/Chawa-Whatsapp-Web-Client
+	arch = x86_64
+	license = GPL-3.0-or-later
+	makedepends = meson
+	makedepends = ninja
+	makedepends = pkg-config
+	depends = gtk4
+	depends = webkitgtk-6.0
+	depends = libnotify
+	depends = libva
+	depends = libva-mesa-driver
+	depends = mesa
+	depends = gstreamer
+	depends = gst-plugins-bad
+	depends = gst-plugin-va
+	source = chawa-whatsapp-web-client-1.0.tar.gz::https://github.com/ramdanolii14/Chawa-Whatsapp-Web-Client/archive/v1.0.tar.gz
+	sha256sums = 00054fa45d910cef6d2caaca2f6523db7e7d5f77d72246ad8a2de8b3e845c5c9
+
+pkgname = chawa-whatsapp-web-client

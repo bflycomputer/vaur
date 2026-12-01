@@ -1,0 +1,27 @@
+pkgbase = r-updateobject
+	pkgdesc = Find/fix old serialized S4 instances
+	pkgver = 1.16.0
+	pkgrel = 1
+	url = https://bioconductor.org/packages/updateObject
+	arch = any
+	license = Artistic-2.0
+	checkdepends = r-testthat
+	depends = git
+	depends = r-biocgenerics
+	depends = r-digest
+	depends = r-s4vectors
+	optdepends = r-biocstyle
+	optdepends = r-biseq
+	optdepends = r-genomicranges
+	optdepends = r-interactionset
+	optdepends = r-knitr
+	optdepends = r-multiassayexperiment
+	optdepends = r-rmarkdown
+	optdepends = r-singlecellexperiment
+	optdepends = r-summarizedexperiment
+	optdepends = r-testthat
+	source = https://bioconductor.org/packages/release/bioc/src/contrib/updateObject_1.16.0.tar.gz
+	md5sums = 2826c0eccbdfa046e15b45518fb3a918
+	b2sums = f9c4ec39846abf75d7e4d3648d4eb9c69dcda8ba2ea42f3f481bae53d5b84cc2de54aa26f5ebd35ca96637af77ee1c09360bb9ed2538b23754dc47defa0f4bdc
+
+pkgname = r-updateobject

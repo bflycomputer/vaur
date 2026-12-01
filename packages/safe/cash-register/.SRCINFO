@@ -1,0 +1,16 @@
+pkgbase = cash-register
+	pkgdesc = Cash register application with Qt6 interface
+	pkgver = 0.3.2
+	pkgrel = 1
+	url = https://github.com/Brigio/cash-register
+	arch = x86_64
+	license = GPL3
+	makedepends = cmake
+	makedepends = ninja
+	makedepends = qt6-tools
+	depends = qt6-base
+	depends = hicolor-icon-theme
+	source = cash-register-0.3.2.tar.gz::https://github.com/Brigio/cash-register/archive/v0.3.2.tar.gz
+	sha256sums = 70e0d1844492d68cc2dfc3b3d2dce15505a71236743d9f18655a67233067221c
+
+pkgname = cash-register

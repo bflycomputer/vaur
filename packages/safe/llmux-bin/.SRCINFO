@@ -1,0 +1,21 @@
+pkgbase = llmux-bin
+	pkgdesc = Multi-provider, multi-account Claude proxy with automatic quota-based rotation
+	pkgver = 0.2.27
+	pkgrel = 1
+	url = https://github.com/2lab-ai/llmux
+	arch = x86_64
+	arch = aarch64
+	license = MIT
+	depends = glibc
+	depends = libgcc
+	provides = llmux
+	conflicts = llmux
+	options = !debug
+	source = LICENSE-0.2.27::https://raw.githubusercontent.com/2lab-ai/llmux/v0.2.27/LICENSE
+	sha256sums = 18c9008778e81e8815589c8cb3c528f19daac96bc531908f180c7a816278cfd1
+	source_x86_64 = llmux-bin-0.2.27-x86_64::https://github.com/2lab-ai/llmux/releases/download/v0.2.27/llmux-linux-x86_64
+	sha256sums_x86_64 = 3f81d2d9feb67f439180abce58c1445b1bbb97e3a85e9659f3ebbbea338571c7
+	source_aarch64 = llmux-bin-0.2.27-aarch64::https://github.com/2lab-ai/llmux/releases/download/v0.2.27/llmux-linux-aarch64
+	sha256sums_aarch64 = db69ba9d2509a94e418b3bafbfc0a7df3a5871319efcf1c4fdd7cfc7cb5f8d88
+
+pkgname = llmux-bin

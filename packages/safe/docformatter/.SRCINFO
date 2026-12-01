@@ -1,0 +1,23 @@
+pkgbase = docformatter
+	pkgdesc = Formats docstrings to follow PEP 257
+	pkgver = 1.7.8
+	pkgrel = 1
+	url = https://github.com/PyCQA/docformatter
+	arch = any
+	license = MIT
+	checkdepends = python-pytest
+	checkdepends = python-mock
+	makedepends = python-build
+	makedepends = python-installer
+	makedepends = python-poetry-core
+	makedepends = python-wheel
+	makedepends = python-sphinx
+	depends = python
+	depends = python-charset-normalizer
+	depends = python-untokenize
+	depends = python-tomli
+	provides = python-docformatter
+	source = docformatter-1.7.8.tar.gz::https://github.com/PyCQA/docformatter/archive/v1.7.8.tar.gz
+	sha512sums = f7f30544a107cf2ecb6968c179e70b810c93822bdd13d04a3b089dff5b8732f8bcdb7a5e9e584e2aa9783ed47b69ee28b69c100a01e309e70602311f0e05d4ea
+
+pkgname = docformatter

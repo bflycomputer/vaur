@@ -1,0 +1,20 @@
+pkgbase = stroke-nightly-bin
+	pkgdesc = Stroke Nightly: the daily build of the native database client, installed next to Stroke
+	pkgver = 3.7.5.nightly.202611230954
+	pkgrel = 1
+	url = https://stroke.click
+	arch = x86_64
+	license = LicenseRef-Stroke
+	depends = webkit2gtk-4.1
+	depends = gtk3
+	depends = hicolor-icon-theme
+	provides = stroke-nightly
+	conflicts = stroke-nightly
+	options = !strip
+	options = !debug
+	source = stroke-nightly-3.7.5.nightly.202611230954.deb::https://github.com/stroke-app/stroke/releases/download/nightly/stroke-nightly_amd64.deb
+	source = LICENSE-3.7.5.nightly.202611230954::https://raw.githubusercontent.com/stroke-app/stroke/e7f8074cb475db2543689b05f3f72e80e44f3675/LICENSE
+	sha256sums = 49cf048b96ddcf00cccc2cf41a78028a33f11fae2261aa276135cd85bfc3f8d3
+	sha256sums = SKIP
+
+pkgname = stroke-nightly-bin

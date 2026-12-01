@@ -1,0 +1,16 @@
+pkgbase = mimalloc2
+	pkgdesc = General-purpose allocator with excellent performance characteristics
+	pkgver = 2.2.4
+	pkgrel = 1
+	url = https://github.com/microsoft/mimalloc
+	arch = x86_64
+	license = MIT
+	makedepends = git
+	makedepends = cmake
+	depends = glibc
+	provides = libmimalloc.so=2-64
+	source = mimalloc2::git+https://github.com/microsoft/mimalloc#tag=v2.2.4
+	sha512sums = 9d4b6aa445c7cf1056fdd0e7aebfb534784e591c267f20242085aa3249dd9f92069bda52e7325f0b262a2063581ddfe7cabee47cfe171c46c69e834250acd65f
+	b2sums = c998cacfd3711eaddde276d26ab99955ef326d9587b2865ddbf183524989c8258d4c4ce7d15b28dace975f84f057248519035f9bbd4d574b522c8010130fcf93
+
+pkgname = mimalloc2

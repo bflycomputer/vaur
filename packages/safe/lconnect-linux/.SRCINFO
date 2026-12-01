@@ -1,0 +1,26 @@
+pkgbase = lconnect-linux
+	pkgdesc = Unofficial Lian Li L-Connect 3 port: UNI FAN TL / TL LCD / SL Infinity fan speed, RGB and LCD control
+	pkgver = 2.0.11.5
+	pkgrel = 1
+	url = https://github.com/koenhendriks/lian-li-lconnect-linux
+	install = lconnect.install
+	arch = x86_64
+	license = LicenseRef-L-Connect-derived
+	makedepends = dotnet-sdk-10.0
+	makedepends = aspnet-targeting-pack-10.0
+	depends = dotnet-runtime-10.0
+	depends = aspnet-runtime-10.0
+	depends = hidapi
+	depends = ffmpeg
+	depends = systemd
+	depends = fontconfig
+	depends = libx11
+	depends = libice
+	depends = libsm
+	optdepends = nvidia-utils: NVIDIA GPU temperature/load for fan curves and sensor screens
+	options = !strip
+	options = !debug
+	source = https://github.com/koenhendriks/lian-li-lconnect-linux/releases/download/v2.0.11.5/lconnect-linux-2.0.11.5.tar.gz
+	sha256sums = dfca002c32ee98678d504658ca0c13e0c1ce9f352d43f938d88fc56d539b1708
+
+pkgname = lconnect-linux

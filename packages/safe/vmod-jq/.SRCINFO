@@ -1,0 +1,19 @@
+pkgbase = vmod-jq
+	pkgdesc = Use jq programs from Varnish VCL
+	pkgver = 9.1.0
+	pkgrel = 2
+	url = https://github.com/varnishcache-friends/libvmod-jq
+	arch = x86_64
+	license = BSD-2-Clause
+	makedepends = autoconf
+	makedepends = automake
+	makedepends = libtool
+	makedepends = autoconf-archive
+	makedepends = pkg-config
+	makedepends = python-docutils
+	depends = varnish=9.1.0-2
+	depends = jq
+	source = libvmod-jq-d117ed322d75c06d40324180746f6973b99424b3.tar.gz::https://github.com/varnishcache-friends/libvmod-jq/archive/d117ed322d75c06d40324180746f6973b99424b3.tar.gz
+	sha512sums = 54d2320279074c0e6698d6e293228718254bdccfdcff76357054ececf5a298666397bc8c28f48581cd6d1ba4ee99db7c8d873ce0126149b4ec5408a02f873aae
+
+pkgname = vmod-jq

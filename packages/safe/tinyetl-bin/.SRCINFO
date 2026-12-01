@@ -1,0 +1,20 @@
+pkgbase = tinyetl-bin
+	pkgdesc = Fast, zero-config ETL in a single binary
+	pkgver = 0.11.1
+	pkgrel = 1
+	url = https://github.com/alrpal/TinyETL
+	arch = x86_64
+	license = Apache-2.0
+	depends = gcc-libs
+	depends = glibc
+	depends = openssl
+	depends = unixodbc
+	conflicts = tinyetl
+	options = !debug
+	source_x86_64 = tinyetl-bin-0.11.1.tar.gz::https://github.com/alrpal/TinyETL/releases/download/v0.11.1/tinyetl-linux-x86_64.tar.gz
+	source_x86_64 = https://raw.githubusercontent.com/alrpal/TinyETL/refs/tags/v0.11.1/LICENSE
+	provides_x86_64 = tinyetl=0.11.1
+	sha256sums_x86_64 = bc03bdf996da7c7e3e34cc418e2721457343cb4cce5f4c512bf9b0f85fd98a68
+	sha256sums_x86_64 = 3c14c6403d4565757f7ee93cec91d8895d82cac5a9bf1cb44abd343e4c639886
+
+pkgname = tinyetl-bin

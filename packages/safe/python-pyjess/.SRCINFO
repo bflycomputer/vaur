@@ -1,0 +1,24 @@
+pkgbase = python-pyjess
+	pkgdesc = Cython bindings and Python interface to Jess, a 3D template matching software.
+	pkgver = 0.10.1
+	pkgrel = 1
+	url = https://github.com/althonos/pyjess
+	arch = i686
+	arch = pentium4
+	arch = x86_64
+	arch = arm
+	arch = armv6h
+	arch = armv7h
+	arch = aarch64
+	license = MIT
+	makedepends = cython
+	makedepends = python-build
+	makedepends = python-installer
+	makedepends = cmake
+	makedepends = ninja
+	makedepends = python-scikit-build-core
+	depends = python
+	source = https://files.pythonhosted.org/packages/source/p/pyjess/pyjess-0.10.1.tar.gz
+	sha256sums = 3100c7e78ff1185ca21d9e20e686a9fe92a34e99d66b29578d04caf00ccc8998
+
+pkgname = python-pyjess

@@ -1,0 +1,33 @@
+pkgbase = python-build123d
+	pkgdesc = A python CAD programming library
+	pkgver = 0.13.0
+	pkgrel = 1
+	url = https://github.com/gumyr/build123d
+	arch = any
+	license = Apache-2.0
+	checkdepends = gnu-free-fonts
+	checkdepends = python-pytest
+	makedepends = git
+	makedepends = python-setuptools-scm
+	makedepends = python-build
+	makedepends = python-installer
+	makedepends = python-wheel
+	depends = python-ocp
+	depends = python-ocp_gordon
+	depends = python-lib3mf
+	depends = python-typing_extensions
+	depends = python-numpy
+	depends = python-scikit-learn
+	depends = python-scipy
+	depends = python-svgpathtools
+	depends = python-sympy
+	depends = python-anytree
+	depends = python-ezdxf
+	depends = ipython
+	depends = python-ocpsvg
+	depends = python-trianglesolver
+	depends = python-webcolors
+	source = git+https://github.com/gumyr/build123d#tag=v0.13.0
+	b2sums = b07bae5fe99ac1b6b36fe13729f732ac30d4eede513237a206a8eb109545e1c7f2fb4edc992087bac95b4a8c45fbc7c350c82a6cf34a8a59d201a90b11c2a1a3
+
+pkgname = python-build123d

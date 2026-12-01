@@ -1,0 +1,28 @@
+pkgbase = mip-paper
+	pkgdesc = Dynamic wallpaper engine for KDE Plasma 6 on Wayland
+	pkgver = 0.4.1
+	pkgrel = 1
+	url = https://github.com/LaT-SKY/mip-paper
+	install = mip-paper.install
+	arch = x86_64
+	license = GPL-3.0-only
+	license = MIT
+	license = CC-BY-4.0
+	makedepends = npm
+	depends = bash
+	depends = electron43
+	depends = nodejs
+	depends = plasma-workspace
+	depends = kwin>=6.7
+	depends = kconfig
+	depends = qt6-tools
+	depends = systemd
+	depends = pipewire
+	depends = pipewire-audio
+	depends = wireplumber
+	optdepends = geoclue: automatic location through XDG Desktop Portal
+	options = !strip
+	source = mip-paper-0.4.1.tar.gz::https://github.com/LaT-SKY/mip-paper/releases/download/v0.4.1/mip-paper-0.4.1.tar.gz
+	sha256sums = 11a32b9e54aab48dedb9d717ba3d849a8a5c356139956bd4dfe8ca04b8032958
+
+pkgname = mip-paper

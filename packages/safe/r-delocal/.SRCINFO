@@ -1,0 +1,24 @@
+pkgbase = r-delocal
+	pkgdesc = Identifies differentially expressed genes with respect to other local genes
+	pkgver = 1.12.0
+	pkgrel = 1
+	url = https://bioconductor.org/packages/DELocal
+	arch = any
+	license = MIT
+	depends = r-deseq2
+	depends = r-dplyr
+	depends = r-ggplot2
+	depends = r-limma
+	depends = r-matrixstats
+	depends = r-reshape2
+	depends = r-summarizedexperiment
+	optdepends = r-biocstyle
+	optdepends = r-biomart
+	optdepends = r-knitr
+	optdepends = r-rmarkdown
+	optdepends = r-stringr
+	source = https://bioconductor.org/packages/release/bioc/src/contrib/DELocal_1.12.0.tar.gz
+	md5sums = 4472b0a7f5a72789ac0678207c810c21
+	b2sums = 9dbe8fe3dfa68b6e638905ccfd286c85c29ef148b8ce573d5a9fe1d7c472b6e36ac8a37d1f9c2c416cb7b891e0c0de3ccd09307dccba2a5139371dd401967dec
+
+pkgname = r-delocal

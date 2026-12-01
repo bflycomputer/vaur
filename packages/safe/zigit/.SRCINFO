@@ -1,0 +1,21 @@
+pkgbase = zigit
+	pkgdesc = Fast screenshots, clipboard handoff, and annotation for Wayland
+	pkgver = 0.3.3
+	pkgrel = 1
+	url = https://github.com/visorcraft/ZigIt
+	arch = x86_64
+	arch = aarch64
+	license = GPL-3.0-only
+	makedepends = libxkbcommon
+	makedepends = mesa
+	makedepends = zig>=0.17.0
+	depends = glfw
+	depends = gtk3
+	depends = libayatana-appindicator
+	depends = libglvnd
+	depends = wayland
+	depends = wl-clipboard
+	source = zigit-0.3.3.tar.gz::https://github.com/visorcraft/ZigIt/archive/refs/tags/v0.3.3.tar.gz
+	sha256sums = 1fbbba2f3ececbf7bb7182593ce4914d51bc8eac413aa109a52069bce603895c
+
+pkgname = zigit

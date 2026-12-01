@@ -1,0 +1,19 @@
+pkgbase = bentwire
+	pkgdesc = Desktop characters (Microsoft Agent and Office Assistant formats) for Wayland
+	pkgver = 0.2.1
+	pkgrel = 1
+	url = https://github.com/mschabhuettl/bentwire
+	arch = x86_64
+	license = MIT OR Apache-2.0
+	license = LGPL-2.1-or-later
+	checkdepends = dbus
+	makedepends = cargo
+	makedepends = pkgconf
+	depends = alsa-lib
+	depends = glibc
+	depends = libgcc
+	depends = libxkbcommon
+	source = bentwire-0.2.1.tar.gz::https://github.com/mschabhuettl/bentwire/archive/v0.2.1/bentwire-0.2.1.tar.gz
+	sha256sums = c3346cb193a1ab014bfa8faa555b78570222fc76f81c18dd16591c04b7477016
+
+pkgname = bentwire

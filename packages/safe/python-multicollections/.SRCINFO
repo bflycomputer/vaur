@@ -1,0 +1,17 @@
+pkgbase = python-multicollections
+	pkgdesc = Fully generic MultiDict class
+	pkgver = 2.0.0
+	pkgrel = 1
+	url = https://github.com/gerlero/multicollections
+	arch = any
+	license = Apache-2.0
+	checkdepends = python-pytest
+	checkdepends = python-multidict
+	makedepends = python-build
+	makedepends = python-installer
+	makedepends = python-uv-build
+	depends = python
+	source = multicollections-2.0.0.tar.gz::https://github.com/gerlero/multicollections/archive/v2.0.0.tar.gz
+	sha512sums = 813eedacb44543a1beb9908eb73dfa10478c88a244e50683283e804c11f9753adcb96d3a7527065fdea8baee2e6498b8b30e3a8035a77394ce9f286bb346747d
+
+pkgname = python-multicollections

@@ -1,0 +1,24 @@
+pkgbase = xlibre-video-qxl-bin
+	pkgdesc = XLibre Official Easy Install Drop in Replacement fork of X.Org qxl video driver (binary release)
+	pkgver = 0.1.6.3
+	pkgrel = 2
+	url = https://x11libre.net/repo/arch_based/x86_64
+	arch = x86_64
+	groups = xlibre-drivers
+	license = MIT
+	depends = spice
+	depends = libxfont2
+	depends = glibc
+	optdepends = python: for Xspice
+	provides = xf86-video-qxl
+	provides = xlibre-video-qxl
+	conflicts = xf86-video-qxl
+	conflicts = xlibre-video-qxl
+	conflicts = X-ABI-VIDEODRV_VERSION<28
+	conflicts = X-ABI-VIDEODRV_VERSION>=29
+	noextract = xlibre-xf86-video-qxl-0.1.6.3-2-x86_64.pkg.tar.zst
+	options = !strip
+	source = https://x11libre.net/repo/arch_based/x86_64/xlibre-video-qxl-0.1.6.3-2-x86_64.pkg.tar.zst
+	sha256sums = 3396dead1d96345b690d989ed84d2d5f29ea0c93ae2b1dd3c0eb57619a0d5f9e
+
+pkgname = xlibre-video-qxl-bin

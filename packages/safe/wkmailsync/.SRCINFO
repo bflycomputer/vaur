@@ -1,0 +1,15 @@
+pkgbase = wkmailsync
+	pkgdesc = IMAP/Maildir mail sync and backup tool with EML/ZIP export and Virtualmin support
+	pkgver = 1.0.14
+	pkgrel = 1
+	url = https://github.com/Warky-Devs/WkMailSync
+	arch = x86_64
+	arch = aarch64
+	license = GPL-3.0-only
+	makedepends = go
+	depends = glibc
+	options = !debug
+	source = WkMailSync-1.0.14.tar.gz::https://github.com/Warky-Devs/WkMailSync/archive/v1.0.14.tar.gz
+	sha256sums = 52a033a25df84507a6e230dffd1d8cc3fd86f07159ee083824b81468d7fbd5b0
+
+pkgname = wkmailsync

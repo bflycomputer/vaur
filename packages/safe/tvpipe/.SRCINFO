@@ -1,0 +1,21 @@
+pkgbase = tvpipe
+	pkgdesc = Low-latency video and audio mirroring to AirPlay, Google Cast and browsers
+	pkgver = 0.4.0
+	pkgrel = 1
+	url = https://github.com/mitsuhiko/tvpipe
+	arch = x86_64
+	arch = aarch64
+	license = Apache-2.0
+	checkdepends = ffmpeg
+	makedepends = cargo
+	depends = libgcc
+	depends = glibc
+	optdepends = ffmpeg: transcoding media and capturing audio/video devices
+	optdepends = chromium: screen capture and web page sharing
+	optdepends = firefox: alternative browser for web page sharing
+	optdepends = xdg-utils: opening preview and share pages in the default browser
+	options = !lto
+	source = tvpipe-0.4.0.tar.gz::https://github.com/mitsuhiko/tvpipe/archive/refs/tags/v0.4.0.tar.gz
+	sha256sums = 1aed0d632b68def0080a21cbd1698fe90f9eb6c7fef1a7ae9d87a1652ffe6fa6
+
+pkgname = tvpipe

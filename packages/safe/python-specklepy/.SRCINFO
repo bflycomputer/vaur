@@ -1,0 +1,24 @@
+pkgbase = python-specklepy
+	pkgdesc = The Python SDK for Speckle
+	pkgver = 2026.8.1
+	pkgrel = 1
+	url = https://github.com/specklesystems/specklepy
+	arch = any
+	license = Apache
+	makedepends = python-build
+	makedepends = python-installer
+	makedepends = python-wheel
+	makedepends = python-hatchling
+	makedepends = python-hatch-vcs
+	depends = python-appdirs
+	depends = python-attrs
+	depends = python-deprecated
+	depends = python-gql
+	depends = python-httpx
+	depends = python-pydantic
+	depends = python-pydantic-settings
+	depends = python-ujson
+	source = https://files.pythonhosted.org/packages/source/s/specklepy/specklepy-2026.8.1.tar.gz
+	sha256sums = d0d1c56b09b06b3f744879f7cf27b3495977cef010435f8850f4e1eb4d38263a
+
+pkgname = python-specklepy

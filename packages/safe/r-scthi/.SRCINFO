@@ -1,0 +1,18 @@
+pkgbase = r-scthi
+	pkgdesc = Indentification of significantly activated ligand-receptor interactions across clusters of cells from single-cell RNA sequencing data
+	pkgver = 1.24.0
+	pkgrel = 1
+	url = https://bioconductor.org/packages/scTHI
+	arch = any
+	license = GPL
+	depends = r
+	depends = r-biocparallel
+	depends = r-rtsne
+	optdepends = r-biocstyle
+	optdepends = r-knitr
+	optdepends = r-rmarkdown
+	optdepends = r-scthi.data
+	source = https://bioconductor.org/packages/release/bioc/src/contrib/scTHI_1.24.0.tar.gz
+	sha256sums = 643fa86f6d36dc292897942783019d6b74fedd69e1d8ef9dbd3b4a2943d9321b
+
+pkgname = r-scthi

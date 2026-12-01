@@ -1,0 +1,24 @@
+pkgbase = blocksd
+	pkgdesc = Linux daemon for ROLI Blocks devices: keepalive, LED control, topology management
+	pkgver = 0.8.0
+	pkgrel = 2
+	url = https://github.com/hyperb1iss/blocksd
+	arch = x86_64
+	arch = aarch64
+	license = ISC
+	makedepends = cmake
+	makedepends = python-build
+	makedepends = python-installer
+	makedepends = python-hatchling>=1.32.0
+	makedepends = nodejs>=24.13.0
+	makedepends = pnpm>=12.3.4
+	depends = python>=3.13
+	depends = python-rtmidi>=1.5.8
+	depends = python-typer>=0.27.2
+	depends = python-rich>=15.0.0
+	depends = python-pydantic>=2.13.5
+	depends = python-websockets>=17.2
+	source = blocksd-0.8.0.tar.gz::https://github.com/hyperb1iss/blocksd/archive/refs/tags/v0.8.0.tar.gz
+	sha256sums = 4fad6f73ea0d48a278cb337f786567b17a0fa779388641fe4c52ec3efb706c36
+
+pkgname = blocksd

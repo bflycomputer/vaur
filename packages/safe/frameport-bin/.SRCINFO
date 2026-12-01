@@ -1,0 +1,26 @@
+pkgbase = frameport-bin
+	pkgdesc = Port games and apps to work with the Valve Steam Frame
+	pkgver = 1.4.0
+	pkgrel = 1
+	url = https://github.com/spoopyghosty0/frameport
+	arch = x86_64
+	arch = aarch64
+	license = GPL-3.0-only
+	depends = gtk3
+	depends = libepoxy
+	depends = libpng
+	depends = zlib
+	optdepends = mpv: live view player for Linux
+	provides = frameport
+	conflicts = frameport
+	options = !strip
+	source = LICENSE-1.4.0::https://raw.githubusercontent.com/spoopyghosty0/frameport/v1.4.0/LICENSE
+	source = THIRD_PARTY_NOTICES-1.4.0.md::https://raw.githubusercontent.com/spoopyghosty0/frameport/v1.4.0/THIRD_PARTY_NOTICES.md
+	sha256sums = 3972dc9744f6499f0f9b2dbf76696f2ae7ad8af9b23dde66d6af86c9dfb36986
+	sha256sums = 0bc2825b04e291877a5f58c3c9b7d565ad070a85c3c57314974e0dd7fdac384c
+	source_x86_64 = frameport-bin-1.4.0-x86_64.tar.gz::https://github.com/spoopyghosty0/frameport/releases/download/v1.4.0/FramePort-linux-x64.tar.gz
+	sha256sums_x86_64 = 0b7a786eb752ffc96abdee3184d30debdc770c2fd384d3ef5b49b6bebbc1d1f1
+	source_aarch64 = frameport-bin-1.4.0-aarch64.tar.gz::https://github.com/spoopyghosty0/frameport/releases/download/v1.4.0/FramePort-linux-arm64.tar.gz
+	sha256sums_aarch64 = e36e69c6fbfea722845874d2d68e560372252d3c8eedafc86a48ee5ef518f5c9
+
+pkgname = frameport-bin

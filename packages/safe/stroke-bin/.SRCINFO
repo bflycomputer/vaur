@@ -1,0 +1,20 @@
+pkgbase = stroke-bin
+	pkgdesc = Native database client for PostgreSQL, MySQL, SQLite, MongoDB, Redis and more, with an AI agent and an MCP server
+	pkgver = 3.7.5
+	pkgrel = 1
+	url = https://stroke.click
+	arch = x86_64
+	license = LicenseRef-Stroke
+	depends = webkit2gtk-4.1
+	depends = gtk3
+	depends = hicolor-icon-theme
+	provides = stroke
+	conflicts = stroke
+	options = !strip
+	options = !debug
+	source = stroke-3.7.5.deb::https://github.com/stroke-app/stroke/releases/download/v3.7.5/stroke_3.7.5_amd64.deb
+	source = LICENSE-3.7.5::https://raw.githubusercontent.com/stroke-app/stroke/v3.7.5/LICENSE
+	sha256sums = 445cd6d11e37095f228efb59de8f4547d38422e35c20694774963cee5ad27e6d
+	sha256sums = SKIP
+
+pkgname = stroke-bin

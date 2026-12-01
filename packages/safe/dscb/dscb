@@ -1,0 +1,1156 @@
+#!/usr/bin/env python3
+# ==============================================================================
+# DISCORD SCRIPTING LANGUAGE (DSCB) - COMPILER & RUNTIME ENGINE v1.2.0
+# ==============================================================================
+
+import sys
+import os
+import argparse
+import asyncio
+import inspect
+import re
+import json
+import time
+import datetime
+from datetime import datetime as dt, timezone, timedelta
+import traceback
+import math
+import subprocess
+import shlex
+import textwrap
+import discord
+from discord.ext import commands
+
+# ==============================================================================
+# CONTROL FLOW EXCEPTIONS
+# ==============================================================================
+class ReturnSignal(Exception):
+    def __init__(self, value): self.value = value
+
+class BreakSignal(Exception): pass
+class ContinueSignal(Exception): pass
+
+# ==============================================================================
+# SECTION 1: PERSISTENT STORAGE ENGINE
+# ==============================================================================
+class DSLDatabase:
+    def __init__(self, db_path=None):
+        if db_path is None:
+            base = os.getenv("XDG_DATA_HOME", os.path.expanduser("~/.local/share/dscb"))
+            os.makedirs(base, exist_ok=True)
+            self.db_path = os.path.join(base, "database.json")
+        else:
+            self.db_path = db_path
+        self._lock = asyncio.Lock()
+        self.data = self._load_from_disk()
+
+    def _load_from_disk(self):
+        if os.path.exists(self.db_path):
+            try:
+                with open(self.db_path, "r", encoding="utf-8") as f: return json.load(f)
+            except Exception: return {}
+        return {}
+
+    def save(self):
+        try:
+            with open(self.db_path, "w", encoding="utf-8") as f: json.dump(self.data, f, indent=4, ensure_ascii=False)
+        except Exception as err: print(f"[DB ERROR] Failed to save database: {err}")
+
+    def get(self, key, default=None): return self.data.get(str(key), default)
+    def set(self, key, value): self.data[str(key)] = value; self.save()
+    def delete(self, key):
+        if str(key) in self.data:
+            del self.data[str(key)]
+            self.save()
+            return True
+        return False
+    def all(self): return self.data.copy()
+
+# ==============================================================================
+# SECTION 2: LEXER
+# ==============================================================================
+TOKEN_SPECIFICATION = [
+    ('COMMENT_BLOCK', r'/\*[\s\S]*?\*/'),
+    ('COMMENT_LINE',  r'(//|#)[^\n]*'),
+    ('STRING',        r'"""[\s\S]*?"""|\'\'\'[\s\S]*?\'\'\'|"(?:[^"\\]|\\.)*"|\'(?:[^\'\\]|\\.)*\''),
+    ('ARROW',         r'=>'),
+    ('EQ_COMPARE',    r'=='),
+    ('NE_COMPARE',    r'!='),
+    ('LTE',           r'<='),
+    ('GTE',           r'>='),
+    ('PLUSEQ',        r'\+='),
+    ('MINUSEQ',       r'-='),
+    ('AMP_AMP',       r'&&'),
+    ('PIPE_PIPE',     r'\|\|'),
+    ('HEX_NUMBER',    r'0x[0-9a-fA-F]+'),
+    ('FLOAT_NUMBER',  r'\d+\.\d+'),
+    ('INT_NUMBER',    r'\d+'),
+    ('KEYWORD',       r'\b(command|slash|on|task|embed|var|let|fn|func|function|if|else|while|for|in|break|continue|return|reply|send|kick|ban|unban|mute|timeout|unmute|purge|dm|sleep|python|py|true|false|null|none|and|or|not)\b'),
+    ('IDENTIFIER',    r'[a-zA-Z_][a-zA-Z0-9_]*'),
+    ('EQUALS',        r'='),
+    ('PLUS',          r'\+'),
+    ('MINUS',         r'-'),
+    ('STAR',          r'\*'),
+    ('SLASH',         r'/'),
+    ('PERCENT',       r'%'),
+    ('LT',            r'<'),
+    ('GT',            r'>'),
+    ('BANG',          r'!'),
+    ('DOT',           r'\.'),
+    ('COMMA',         r','),
+    ('COLON',         r':'),
+    ('SEMICOLON',     r';'),
+    ('LPAREN',        r'\('),
+    ('RPAREN',        r'\)'),
+    ('LBRACE',        r'\{'),
+    ('RBRACE',        r'\}'),
+    ('LBRACKET',      r'\['),
+    ('RBRACKET',      r'\]'),
+    ('NEWLINE',       r'\n'),
+    ('WHITESPACE',    r'[ \t\r\xa0]+'),
+    ('MISMATCH',      r'.'),
+]
+
+class Token:
+    def __init__(self, type_name, value, line, column):
+        self.type, self.value, self.line, self.column = type_name, value, line, column
+    def __repr__(self): return f"Token({self.type}, {repr(self.value)}, L{self.line}:C{self.column})"
+
+class Lexer:
+    def __init__(self, source_code):
+        cleaned = source_code.replace('“', '"').replace('”', '"').replace('‘', "'").replace('’', "'").replace('—', '-').replace('–', '-')
+        self.source_code, self.tokens = cleaned, []
+
+    def tokenize(self):
+        pos, line_number, line_start = 0, 1, 0
+        master_pattern = re.compile('|'.join(f'(?P<{name}>{pattern})' for name, pattern in TOKEN_SPECIFICATION))
+        py_block_pattern = re.compile(r'\b(python|py)\s*\{')
+
+        while pos < len(self.source_code):
+            py_match = py_block_pattern.match(self.source_code, pos)
+            if py_match:
+                col_number = pos - line_start + 1
+                search_pos = py_match.end()
+                start_code = search_pos
+                brace_depth = 1
+                in_quote = None
+                while search_pos < len(self.source_code) and brace_depth > 0:
+                    ch = self.source_code[search_pos]
+                    if in_quote:
+                        if ch == '\\': search_pos += 2; continue
+                        elif self.source_code.startswith(in_quote, search_pos):
+                            search_pos += len(in_quote); in_quote = None; continue
+                    else:
+                        if self.source_code.startswith(('"""', "'''"), search_pos):
+                            in_quote = self.source_code[search_pos:search_pos+3]; search_pos += 3; continue
+                        elif ch in ('"', "'"): in_quote = ch
+                        elif ch == '{': brace_depth += 1
+                        elif ch == '}':
+                            brace_depth -= 1
+                            if brace_depth == 0: break
+                    search_pos += 1
+
+                raw_python_code = self.source_code[start_code:search_pos]
+                self.tokens.append(Token('PYTHON_BLOCK', raw_python_code, line_number, col_number))
+                newlines = self.source_code[pos:search_pos+1].count('\n')
+                line_number += newlines
+                if newlines > 0: line_start = self.source_code.rfind('\n', pos, search_pos+1) + 1
+                pos = search_pos + 1
+                continue
+
+            match = master_pattern.match(self.source_code, pos)
+            if not match: pos += 1; continue
+            token_type, token_value = match.lastgroup, match.group()
+            col_number = match.start() - line_start + 1
+
+            if token_type == 'NEWLINE':
+                line_number += 1; line_start = match.end(); pos = match.end(); continue
+            elif token_type in ('WHITESPACE', 'COMMENT_LINE', 'COMMENT_BLOCK'):
+                if '\n' in token_value:
+                    newlines = token_value.count('\n')
+                    line_number += newlines
+                    line_start = match.end() - len(token_value.split('\n')[-1])
+                pos = match.end(); continue
+            elif token_type == 'STRING':
+                if token_value.startswith(('"""', "'''")): token_value = token_value[3:-3]
+                elif token_value.startswith(('"', "'")): token_value = token_value[1:-1]
+                token_value = bytes(token_value, "utf-8").decode("unicode_escape", errors="ignore")
+            elif token_type == 'MISMATCH': pos = match.end(); continue
+
+            self.tokens.append(Token(token_type, token_value, line_number, col_number))
+            pos = match.end()
+        return self.tokens
+
+# =========================================================
+# SECTION 3: AST NODES
+# =========================================================
+class ASTNode: pass
+class ProgramNode(ASTNode):
+    def __init__(self, statements): self.statements = statements
+class CommandDefNode(ASTNode):
+    def __init__(self, name, params, body, line, col): self.name, self.params, self.body, self.line, self.col = name, params, body, line, col
+class SlashDefNode(ASTNode):
+    def __init__(self, name, description, params, body, line, col): self.name, self.description, self.params, self.body, self.line, self.col = name, description, params, body, line, col
+class EventDefNode(ASTNode):
+    def __init__(self, event_name, parameters, body, line, col): self.event_name, self.parameters, self.body, self.line, self.col = event_name, parameters, body, line, col
+class TaskDefNode(ASTNode):
+    def __init__(self, interval_expr, body, line, col): self.interval_expr, self.body, self.line, self.col = interval_expr, body, line, col
+class FunctionDefNode(ASTNode):
+    def __init__(self, name, params, body, line, col): self.name, self.params, self.body, self.line, self.col = name, params, body, line, col
+class BlockNode(ASTNode):
+    def __init__(self, statements): self.statements = statements
+class VarDeclNode(ASTNode):
+    def __init__(self, name, initializer): self.name, self.initializer = name, initializer
+class AssignNode(ASTNode):
+    def __init__(self, target, value, op='='): self.target, self.value, self.op = target, value, op
+class ActionNode(ASTNode):
+    def __init__(self, action_type, arguments, line, col): self.action_type, self.arguments, self.line, self.col = action_type, arguments, line, col
+class IfNode(ASTNode):
+    def __init__(self, condition, then_branch, else_branch=None): self.condition, self.then_branch, self.else_branch = condition, then_branch, else_branch
+class WhileNode(ASTNode):
+    def __init__(self, condition, body): self.condition, self.body = condition, body
+class ForNode(ASTNode):
+    def __init__(self, item_name, iterable, body): self.item_name, self.iterable, self.body = item_name, iterable, body
+class BreakNode(ASTNode): pass
+class ContinueNode(ASTNode): pass
+class ReturnNode(ASTNode):
+    def __init__(self, value=None): self.value = value
+class PythonBlockNode(ASTNode):
+    def __init__(self, code_str, line, col): self.code_str, self.line, self.col = code_str, line, col
+class EmbedLiteralNode(ASTNode):
+    def __init__(self, properties): self.properties = properties
+class ArrayLiteralNode(ASTNode):
+    def __init__(self, elements): self.elements = elements
+class DictLiteralNode(ASTNode):
+    def __init__(self, entries): self.entries = entries
+class BinaryOpNode(ASTNode):
+    def __init__(self, left, operator, right): self.left, self.operator, self.right = left, operator, right
+class UnaryOpNode(ASTNode):
+    def __init__(self, operator, operand): self.operator, self.operand = operator, operand
+class CallNode(ASTNode):
+    def __init__(self, callee, positional_args, keyword_args): self.callee, self.positional_args, self.keyword_args = callee, positional_args, keyword_args
+class MemberAccessNode(ASTNode):
+    def __init__(self, target, member_name): self.target, self.member_name = target, member_name
+class IndexAccessNode(ASTNode):
+    def __init__(self, target, index_expr): self.target, self.index_expr = target, index_expr
+class LiteralNode(ASTNode):
+    def __init__(self, value): self.value = value
+class IdentifierNode(ASTNode):
+    def __init__(self, name): self.name = name
+
+# =========================================================
+# SECTION 4: PARSER
+# =========================================================
+class Parser:
+    def __init__(self, tokens): self.tokens, self.cursor = tokens, 0
+    def peek(self, offset=0):
+        pos = self.cursor + offset
+        return self.tokens[pos] if pos < len(self.tokens) else Token('EOF', '', -1, -1)
+    def consume(self, expected_type=None, expected_value=None):
+        tok = self.peek()
+        if expected_type and tok.type != expected_type: raise SyntaxError(f"Line {tok.line}:{tok.column} - Expected {expected_type}, got {tok.type} ({repr(tok.value)})")
+        if expected_value and tok.value != expected_value: raise SyntaxError(f"Line {tok.line}:{tok.column} - Expected '{expected_value}', got '{tok.value}'")
+        self.cursor += 1
+        return tok
+    def match(self, *expected_types):
+        tok = self.peek()
+        if tok.type in expected_types: self.cursor += 1; return tok
+        return None
+    def match_keyword(self, *keywords):
+        tok = self.peek()
+        if tok.type == 'KEYWORD' and tok.value in keywords: self.cursor += 1; return tok
+        return None
+
+    def parse(self):
+        statements = []
+        while self.peek().type != 'EOF':
+            if self.peek().type == 'SEMICOLON': self.consume(); continue
+            statements.append(self.parse_top_level())
+        return ProgramNode(statements)
+
+    def parse_top_level(self):
+        tok = self.peek()
+        if tok.type == 'KEYWORD':
+            if tok.value == 'command': return self.parse_command()
+            elif tok.value == 'slash': return self.parse_slash()
+            elif tok.value == 'on': return self.parse_event()
+            elif tok.value == 'task': return self.parse_task()
+            elif tok.value in ('fn', 'func', 'function'): return self.parse_function()
+        return self.parse_statement()
+
+    def parse_param_list(self):
+        params = []
+        if self.peek().type == 'LPAREN':
+            self.consume('LPAREN')
+            while self.peek().type not in ('RPAREN', 'EOF'):
+                p_name = self.consume_string_or_id()
+                default_val = None
+                if self.peek().type == 'EQUALS':
+                    self.consume('EQUALS')
+                    default_val = self.parse_expression()
+                params.append((p_name, default_val))
+                if self.peek().type == 'COMMA': self.consume('COMMA')
+            self.consume('RPAREN')
+        return params
+
+    def parse_command(self):
+        kw_tok = self.consume('KEYWORD', 'command')
+        name_tok = self.consume_string_or_id()
+        params = self.parse_param_list()
+        body = [self.parse_statement()] if self.peek().type == 'ARROW' and self.consume('ARROW') else self.parse_block()
+        return CommandDefNode(name_tok, params, body, kw_tok.line, kw_tok.column)
+
+    def parse_slash(self):
+        kw_tok = self.consume('KEYWORD', 'slash')
+        name_tok = self.consume_string_or_id()
+        desc = self.consume('STRING').value if self.peek().type == 'STRING' else "Custom slash command"
+        params = self.parse_param_list()
+        body = [self.parse_statement()] if self.peek().type == 'ARROW' and self.consume('ARROW') else self.parse_block()
+        return SlashDefNode(name_tok, desc, params, body, kw_tok.line, kw_tok.column)
+
+    def parse_event(self):
+        kw_tok = self.consume('KEYWORD', 'on')
+        event_name = self.consume('IDENTIFIER').value
+        params = []
+        if self.peek().type == 'LPAREN':
+            self.consume('LPAREN')
+            while self.peek().type not in ('RPAREN', 'EOF'):
+                params.append(self.consume('IDENTIFIER').value)
+                if self.peek().type == 'COMMA': self.consume('COMMA')
+            self.consume('RPAREN')
+        return EventDefNode(event_name, params, self.parse_block(), kw_tok.line, kw_tok.column)
+
+    def parse_task(self):
+        kw_tok = self.consume('KEYWORD', 'task')
+        self.consume('LPAREN')
+        interval = self.parse_expression()
+        self.consume('RPAREN')
+        return TaskDefNode(interval, self.parse_block(), kw_tok.line, kw_tok.column)
+
+    def parse_function(self):
+        kw_tok = self.consume()
+        fn_name = self.consume('IDENTIFIER').value
+        params = self.parse_param_list()
+        body = self.parse_block()
+        return FunctionDefNode(fn_name, params, body, kw_tok.line, kw_tok.column)
+
+    def consume_string_or_id(self):
+        tok = self.peek()
+        if tok.type in ('STRING', 'IDENTIFIER', 'KEYWORD'): self.cursor += 1; return tok.value
+        raise SyntaxError(f"Line {tok.line}:{tok.column} - Expected name, got {tok.type}")
+
+    def parse_block(self):
+        self.consume('LBRACE')
+        stmts = []
+        while self.peek().type not in ('RBRACE', 'EOF'):
+            if self.peek().type == 'SEMICOLON': self.consume(); continue
+            stmts.append(self.parse_statement())
+        self.consume('RBRACE')
+        return stmts
+
+    def parse_statement(self):
+        tok = self.peek()
+        if tok.type == 'PYTHON_BLOCK':
+            self.consume()
+            return PythonBlockNode(tok.value, tok.line, tok.column)
+
+        if tok.type == 'KEYWORD':
+            if tok.value in ('var', 'let'):
+                self.consume()
+                var_name = self.consume('IDENTIFIER').value
+                initializer = LiteralNode(None)
+                if self.peek().type == 'EQUALS':
+                    self.consume('EQUALS')
+                    initializer = self.parse_expression()
+                return VarDeclNode(var_name, initializer)
+
+            elif tok.value in ('python', 'py'):
+                self.consume()
+                if self.peek().type == 'STRING':
+                    str_tok = self.consume('STRING')
+                    return PythonBlockNode(str_tok.value, str_tok.line, str_tok.column)
+
+            elif tok.value in ('reply', 'send', 'dm', 'kick', 'ban', 'unban', 'mute', 'timeout', 'unmute', 'purge', 'sleep'):
+                action_kw = self.consume().value
+                args = []
+                if self.peek().type == 'LPAREN':
+                    self.consume('LPAREN')
+                    while self.peek().type not in ('RPAREN', 'EOF'):
+                        args.append(self.parse_expression())
+                        if self.peek().type == 'COMMA': self.consume('COMMA')
+                    self.consume('RPAREN')
+                else:
+                    args.append(self.parse_expression())
+                return ActionNode(action_kw, args, tok.line, tok.column)
+
+            elif tok.value == 'return':
+                self.consume()
+                if self.peek().type in ('RBRACE', 'EOF', 'SEMICOLON'): return ReturnNode(LiteralNode(None))
+                return ReturnNode(self.parse_expression())
+
+            elif tok.value == 'break': self.consume(); return BreakNode()
+            elif tok.value == 'continue': self.consume(); return ContinueNode()
+            elif tok.value == 'while':
+                self.consume()
+                cond = self.parse_expression()
+                body = self.parse_block()
+                return WhileNode(cond, body)
+            elif tok.value == 'for':
+                self.consume()
+                item_name = self.consume('IDENTIFIER').value
+                self.consume('KEYWORD', 'in')
+                iterable = self.parse_expression()
+                body = self.parse_block()
+                return ForNode(item_name, iterable, body)
+            elif tok.value == 'if':
+                self.consume('KEYWORD', 'if')
+                cond = self.parse_expression()
+                then_b = self.parse_block()
+                else_b = None
+                if self.match_keyword('else'):
+                    else_b = [self.parse_statement()] if self.peek().value == 'if' else self.parse_block()
+                return IfNode(cond, then_b, else_b)
+
+        expr = self.parse_expression()
+        if self.peek().type in ('EQUALS', 'PLUSEQ', 'MINUSEQ'):
+            op_tok = self.consume()
+            val_expr = self.parse_expression()
+            return AssignNode(expr, val_expr, op_tok.value)
+        return expr
+
+    def parse_embed(self):
+        self.consume('KEYWORD', 'embed')
+        self.consume('LBRACE')
+        props = {}
+        while self.peek().type not in ('RBRACE', 'EOF'):
+            k = self.consume_string_or_id()
+            self.consume('EQUALS')
+            props[k] = self.parse_expression()
+            if self.peek().type == 'COMMA': self.consume('COMMA')
+        self.consume('RBRACE')
+        return EmbedLiteralNode(props)
+
+    def parse_array_literal(self):
+        self.consume('LBRACKET')
+        elements = []
+        while self.peek().type not in ('RBRACKET', 'EOF'):
+            elements.append(self.parse_expression())
+            if self.peek().type == 'COMMA': self.consume('COMMA')
+        self.consume('RBRACKET')
+        return ArrayLiteralNode(elements)
+
+    def parse_dict_literal(self):
+        self.consume('LBRACE')
+        entries = {}
+        while self.peek().type not in ('RBRACE', 'EOF'):
+            k = self.consume_string_or_id()
+            if self.peek().type == 'COLON': self.consume('COLON')
+            else: self.consume('EQUALS')
+            v = self.parse_expression()
+            entries[k] = v
+            if self.peek().type == 'COMMA': self.consume('COMMA')
+        self.consume('RBRACE')
+        return DictLiteralNode(entries)
+
+    def parse_expression(self): return self.parse_logical_or()
+
+    def parse_logical_or(self):
+        left = self.parse_logical_and()
+        while self.match('PIPE_PIPE') or self.match_keyword('or'):
+            left = BinaryOpNode(left, 'or', self.parse_logical_and())
+        return left
+
+    def parse_logical_and(self):
+        left = self.parse_equality()
+        while self.match('AMP_AMP') or self.match_keyword('and'):
+            left = BinaryOpNode(left, 'and', self.parse_equality())
+        return left
+
+    def parse_equality(self):
+        left = self.parse_relational()
+        while True:
+            op = self.match('EQ_COMPARE', 'NE_COMPARE')
+            if op: left = BinaryOpNode(left, op.value, self.parse_relational())
+            else: break
+        return left
+
+    def parse_relational(self):
+        left = self.parse_additive()
+        while True:
+            op = self.match('LT', 'GT', 'LTE', 'GTE')
+            if op: left = BinaryOpNode(left, op.value, self.parse_additive())
+            else: break
+        return left
+
+    def parse_additive(self):
+        left = self.parse_multiplicative()
+        while True:
+            op = self.match('PLUS', 'MINUS')
+            if op: left = BinaryOpNode(left, op.value, self.parse_multiplicative())
+            else: break
+        return left
+
+    def parse_multiplicative(self):
+        left = self.parse_unary()
+        while True:
+            op = self.match('STAR', 'SLASH', 'PERCENT')
+            if op: left = BinaryOpNode(left, op.value, self.parse_unary())
+            else: break
+        return left
+
+    def parse_unary(self):
+        op = self.match('BANG', 'MINUS') or self.match_keyword('not')
+        if op: return UnaryOpNode(op.value, self.parse_unary())
+        return self.parse_call_member_index()
+
+    def parse_call_member_index(self):
+        left = self.parse_primary()
+        while True:
+            if self.peek().type == 'DOT':
+                self.consume('DOT')
+                m = self.consume()
+                left = MemberAccessNode(left, m.value)
+            elif self.peek().type == 'LBRACKET':
+                self.consume('LBRACKET')
+                idx = self.parse_expression()
+                self.consume('RBRACKET')
+                left = IndexAccessNode(left, idx)
+            elif self.peek().type == 'LPAREN':
+                self.consume('LPAREN')
+                pos_args, kw_args = [], {}
+                while self.peek().type not in ('RPAREN', 'EOF'):
+                    if self.peek().type in ('IDENTIFIER', 'KEYWORD') and self.peek(1).type == 'EQUALS':
+                        param_name = self.consume().value
+                        self.consume('EQUALS')
+                        kw_args[param_name] = self.parse_expression()
+                    else: pos_args.append(self.parse_expression())
+                    if self.peek().type == 'COMMA': self.consume('COMMA')
+                self.consume('RPAREN')
+                left = CallNode(left, pos_args, kw_args)
+            else: break
+        return left
+
+    def parse_primary(self):
+        tok = self.peek()
+        if tok.type == 'PYTHON_BLOCK':
+            self.consume()
+            return PythonBlockNode(tok.value, tok.line, tok.column)
+
+        if tok.type == 'KEYWORD':
+            if tok.value == 'embed': return self.parse_embed()
+            if tok.value in ('true', 'false'): return LiteralNode(self.consume().value == 'true')
+            if tok.value in ('null', 'none'): self.consume(); return LiteralNode(None)
+        if tok.type == 'STRING': return LiteralNode(self.consume('STRING').value)
+        if tok.type == 'HEX_NUMBER': return LiteralNode(int(self.consume('HEX_NUMBER').value, 16))
+        if tok.type == 'FLOAT_NUMBER': return LiteralNode(float(self.consume('FLOAT_NUMBER').value))
+        if tok.type == 'INT_NUMBER': return LiteralNode(int(self.consume('INT_NUMBER').value))
+        if tok.type in ('IDENTIFIER', 'KEYWORD'): return IdentifierNode(self.consume().value)
+        if tok.type == 'LBRACKET': return self.parse_array_literal()
+        if tok.type == 'LBRACE': return self.parse_dict_literal()
+        if tok.type == 'LPAREN':
+            self.consume('LPAREN')
+            expr = self.parse_expression()
+            self.consume('RPAREN')
+            return expr
+        raise SyntaxError(f"Line {tok.line}:{tok.column} - Unexpected token in expression: {tok}")
+
+# =========================================================
+# SECTION 5: INTERPRETER & RUNTIME ENVIRONMENT
+# =========================================================
+class UserFunction:
+    def __init__(self, name, params, body, closure_scope, interpreter):
+        self.name, self.params, self.body = name, params, body
+        self.closure_scope, self.interpreter = closure_scope, interpreter
+
+    async def __call__(self, *args, **kwargs):
+        call_scope = self.closure_scope.spawn_child()
+        for idx, (p_name, default_expr) in enumerate(self.params):
+            if idx < len(args): call_scope.set(p_name, args[idx])
+            elif p_name in kwargs: call_scope.set(p_name, kwargs[p_name])
+            elif default_expr is not None:
+                default_val = await self.interpreter.eval(default_expr, call_scope)
+                call_scope.set(p_name, default_val)
+            else: call_scope.set(p_name, None)
+        try:
+            return await self.interpreter.eval_statements(self.body, call_scope)
+        except ReturnSignal as ret: return ret.value
+
+class ScopeFrame:
+    def __init__(self, parent=None):
+        self.bindings = {}
+        self.parent = parent
+    def get(self, name, default=None):
+        if name in self.bindings: return self.bindings[name]
+        return self.parent.get(name, default) if self.parent else default
+    def set(self, name, value): self.bindings[name] = value
+    def assign(self, name, value):
+        if name in self.bindings: self.bindings[name] = value; return True
+        if self.parent and self.parent.assign(name, value): return True
+        self.bindings[name] = value; return True
+    def spawn_child(self): return ScopeFrame(parent=self)
+
+COLOR_MAP = {
+    "red": discord.Color.red(), "dark_red": discord.Color.dark_red(),
+    "green": discord.Color.green(), "dark_green": discord.Color.dark_green(),
+    "blue": discord.Color.blue(), "dark_blue": discord.Color.dark_blue(),
+    "gold": discord.Color.gold(), "orange": discord.Color.orange(),
+    "purple": discord.Color.purple(), "blurple": discord.Color.blurple(),
+    "grey": discord.Color.light_grey(), "dark_grey": discord.Color.dark_grey(),
+    "default": discord.Color.default()
+}
+
+class Interpreter:
+    def __init__(self, bot):
+        self.bot = bot
+        self.user_events = {}
+        self.background_tasks = []
+        self.database = DSLDatabase()
+
+    async def eval(self, node, scope):
+        if isinstance(node, LiteralNode): return node.value
+        elif isinstance(node, IdentifierNode):
+            val = scope.get(node.name)
+            return val if val is not None else getattr(discord, node.name, None)
+        elif isinstance(node, ArrayLiteralNode): return [await self.eval(el, scope) for el in node.elements]
+        elif isinstance(node, DictLiteralNode): return {k: await self.eval(v, scope) for k, v in node.entries.items()}
+        elif isinstance(node, VarDeclNode):
+            val = await self.eval(node.initializer, scope)
+            scope.set(node.name, val)
+            return val
+        elif isinstance(node, FunctionDefNode):
+            fn_obj = UserFunction(node.name, node.params, node.body, scope, self)
+            scope.set(node.name, fn_obj)
+            return fn_obj
+        elif isinstance(node, AssignNode):
+            val = await self.eval(node.value, scope)
+            if isinstance(node.target, IdentifierNode):
+                if node.op == '+=': val = scope.get(node.target.name, 0) + val
+                elif node.op == '-=': val = scope.get(node.target.name, 0) - val
+                scope.assign(node.target.name, val)
+            elif isinstance(node.target, IndexAccessNode):
+                tgt = await self.eval(node.target.target, scope)
+                idx = await self.eval(node.target.index_expr, scope)
+                if node.op == '+=': val = tgt[idx] + val
+                elif node.op == '-=': val = tgt[idx] - val
+                tgt[idx] = val
+            elif isinstance(node.target, MemberAccessNode):
+                tgt = await self.eval(node.target.target, scope)
+                if isinstance(tgt, dict): tgt[node.target.member_name] = val
+                else: setattr(tgt, node.target.member_name, val)
+            return val
+        elif isinstance(node, ReturnNode):
+            val = await self.eval(node.value, scope) if node.value else None
+            raise ReturnSignal(val)
+        elif isinstance(node, BreakNode): raise BreakSignal()
+        elif isinstance(node, ContinueNode): raise ContinueSignal()
+        elif isinstance(node, WhileNode):
+            res = None
+            while await self.eval(node.condition, scope):
+                try: res = await self.eval_statements(node.body, scope.spawn_child())
+                except BreakSignal: break
+                except ContinueSignal: continue
+            return res
+        elif isinstance(node, ForNode):
+            res = None
+            iterable = await self.eval(node.iterable, scope)
+            for item in iterable:
+                loop_scope = scope.spawn_child()
+                loop_scope.set(node.item_name, item)
+                try: res = await self.eval_statements(node.body, loop_scope)
+                except BreakSignal: break
+                except ContinueSignal: continue
+            return res
+        elif isinstance(node, MemberAccessNode):
+            obj = await self.eval(node.target, scope)
+            m = node.member_name
+            if isinstance(obj, str):
+                if m == 'contains': return lambda sub: str(sub).lower() in obj.lower()
+                elif m == 'startswith': return lambda sub: obj.lower().startswith(str(sub).lower())
+                elif m == 'endswith': return lambda sub: obj.lower().endswith(str(sub).lower())
+                elif m == 'upper': return lambda: obj.upper()
+                elif m == 'lower': return lambda: obj.lower()
+                elif m == 'length': return len(obj)
+                elif m == 'split': return lambda sep=" ": obj.split(sep)
+                elif m == 'replace': return lambda old, new: obj.replace(old, new)
+                elif m in ('strip', 'trim'): return lambda: obj.strip()
+                elif m == 'slice': return lambda start, end=None: obj[start:end]
+            elif isinstance(obj, list):
+                if m in ('append', 'push'): return lambda val: obj.append(val)
+                elif m == 'remove': return lambda val: obj.remove(val) if val in obj else None
+                elif m == 'pop': return lambda idx=-1: obj.pop(idx)
+                elif m == 'clear': return lambda: obj.clear()
+                elif m == 'contains': return lambda val: val in obj
+                elif m == 'length': return len(obj)
+                elif m == 'join': return lambda sep=" ": sep.join(str(x) for x in obj)
+                elif m == 'slice': return lambda start, end=None: obj[start:end]
+            elif isinstance(obj, dict):
+                if m in obj: return obj[m]
+                if m == 'get': return lambda k, d=None: obj.get(k, d)
+                elif m == 'contains': return lambda k: k in obj
+                elif m in ('remove', 'delete'): return lambda k: obj.pop(k, None)
+                elif m == 'length': return len(obj)
+            return getattr(obj, m)
+        elif isinstance(node, IndexAccessNode):
+            tgt = await self.eval(node.target, scope)
+            idx = await self.eval(node.index_expr, scope)
+            return tgt[idx]
+        elif isinstance(node, CallNode):
+            func = await self.eval(node.callee, scope)
+            pos_args = [await self.eval(a, scope) for a in node.positional_args]
+            kw_args = {k: await self.eval(v, scope) for k, v in node.keyword_args.items()}
+            if isinstance(func, UserFunction): return await func(*pos_args, **kw_args)
+            elif inspect.iscoroutinefunction(func): return await func(*pos_args, **kw_args)
+            elif callable(func):
+                res = func(*pos_args, **kw_args)
+                return await res if inspect.isawaitable(res) else res
+            raise TypeError(f"Object {repr(func)} is not callable.")
+        elif isinstance(node, BinaryOpNode):
+            l, r, op = await self.eval(node.left, scope), await self.eval(node.right, scope), node.operator
+            if op == '+':
+                if isinstance(l, str) or isinstance(r, str): return str(l) + str(r)
+                if isinstance(l, list) and isinstance(r, list): return l + r
+                return l + r
+            elif op == '-': return l - r
+            elif op == '*': return l * r
+            elif op == '/': return l / r
+            elif op == '%': return l % r
+            elif op == '==': return l == r
+            elif op == '!=': return l != r
+            elif op == '<': return l < r
+            elif op == '>': return l > r
+            elif op == '<=': return l <= r
+            elif op == '>=': return l >= r
+            elif op == 'and': return l and r
+            elif op == 'or': return l or r
+        elif isinstance(node, UnaryOpNode):
+            v = await self.eval(node.operand, scope)
+            return not v if node.operator in ('!', 'not') else -v
+        elif isinstance(node, ActionNode):
+            evaluated_args = [await self.eval(a, scope) for a in node.arguments]
+            act = node.action_type
+            if act == 'reply':
+                msg = evaluated_args[0] if evaluated_args else ""
+                return await scope.get('reply_fn')(msg)
+            elif act == 'send':
+                if len(evaluated_args) == 1: return await scope.get('send_fn')(evaluated_args[0])
+                elif len(evaluated_args) >= 2:
+                    target_ch, msg = evaluated_args[0], evaluated_args[1]
+                    if hasattr(target_ch, 'send'):
+                        return await target_ch.send(embed=msg if isinstance(msg, discord.Embed) else None, content=None if isinstance(msg, discord.Embed) else str(msg))
+            elif act == 'dm':
+                user, msg = evaluated_args[0], evaluated_args[1]
+                if user and hasattr(user, 'send'):
+                    try: return await user.send(embed=msg if isinstance(msg, discord.Embed) else None, content=None if isinstance(msg, discord.Embed) else str(msg))
+                    except Exception: pass
+            elif act in ('mute', 'timeout'):
+                member = evaluated_args[0]
+                minutes = int(evaluated_args[1]) if len(evaluated_args) > 1 and evaluated_args[1] is not None else 10
+                reason = evaluated_args[2] if len(evaluated_args) > 2 else "No reason provided"
+                until = discord.utils.utcnow() + timedelta(minutes=minutes)
+                return await member.timeout(until, reason=reason)
+            elif act == 'unmute':
+                member = evaluated_args[0]
+                return await member.timeout(None)
+            elif act == 'kick':
+                member = evaluated_args[0]
+                reason = evaluated_args[1] if len(evaluated_args) > 1 else "No reason provided"
+                return await member.kick(reason=reason)
+            elif act == 'ban':
+                user = evaluated_args[0]
+                reason = evaluated_args[1] if len(evaluated_args) > 1 else "No reason provided"
+                g = scope.get('guild')
+                if isinstance(user, discord.Member): return await user.ban(reason=reason)
+                elif g: return await g.ban(user, reason=reason)
+            elif act == 'unban':
+                user = evaluated_args[0]
+                g = scope.get('guild')
+                if g: return await g.unban(user)
+            elif act == 'purge':
+                limit = int(evaluated_args[0]) if evaluated_args else 10
+                ch = scope.get('channel')
+                if ch: return await ch.purge(limit=limit + 1)
+            elif act == 'sleep':
+                secs = float(evaluated_args[0]) if evaluated_args else 1.0
+                return await asyncio.sleep(secs)
+        elif isinstance(node, IfNode):
+            if await self.eval(node.condition, scope):
+                return await self.eval_statements(node.then_branch, scope.spawn_child())
+            elif node.else_branch:
+                return await self.eval_statements(node.else_branch, scope.spawn_child())
+            return None
+        elif isinstance(node, EmbedLiteralNode):
+            kwargs = {}
+            fields_list = []
+            for k, v in node.properties.items():
+                val = await self.eval(v, scope)
+                if k == 'color':
+                    if isinstance(val, str) and val.lower() in COLOR_MAP: kwargs[k] = COLOR_MAP[val.lower()]
+                    elif isinstance(val, int): kwargs[k] = discord.Color(val)
+                    else: kwargs[k] = val
+                elif k == 'timestamp':
+                    if val is True: kwargs[k] = discord.utils.utcnow()
+                    elif isinstance(val, dt): kwargs[k] = val
+                elif k == 'fields' and isinstance(val, list):
+                    fields_list = val
+                else:
+                    kwargs[k] = val
+            e = discord.Embed(**kwargs)
+            for f in fields_list:
+                if isinstance(f, dict):
+                    e.add_field(name=f.get('name', '\u200b'), value=f.get('value', '\u200b'), inline=f.get('inline', False))
+            return e
+        elif isinstance(node, PythonBlockNode):
+            clean_code = textwrap.dedent(node.code_str)
+            indented = "\n".join("    " + line for line in clean_code.splitlines())
+
+            curr_s = scope
+            scope_vars = {}
+            while curr_s:
+                for k, v in curr_s.bindings.items():
+                    if k not in scope_vars: scope_vars[k] = v
+                curr_s = curr_s.parent
+
+            py_scope = {
+                "discord": discord, "commands": commands, "bot": self.bot,
+                "ctx": scope.get("ctx"), "interaction": scope.get("interaction"),
+                "author": scope.get("author") or scope.get("user"),
+                "guild": scope.get("guild"), "channel": scope.get("channel"),
+                "db": self.database, "scope": scope,
+                "reply": lambda a: scope.get('reply_fn')(a),
+                "send": lambda a: scope.get('send_fn')(a),
+                "os": __import__("os"), "sys": __import__("sys"),
+                "subprocess": subprocess, "shlex": shlex, "json": json,
+                "math": math, "time": time, "datetime": datetime,
+                "dt": dt, "timezone": timezone, "timedelta": timedelta, "asyncio": asyncio
+            }
+            py_scope.update(scope_vars)
+            exec("async def __run_python_script():\n" + indented, py_scope)
+            return await py_scope["__run_python_script"]()
+
+        elif isinstance(node, list): return await self.eval_statements(node, scope)
+
+    async def eval_statements(self, statements, scope):
+        res = None
+        for s in statements: res = await self.eval(s, scope)
+        return res
+
+    def init_global_scope(self):
+        scope = ScopeFrame()
+        scope.set("discord", discord)
+        scope.set("commands", commands)
+        scope.set("bot", self.bot)
+        scope.set("db", self.database)
+        scope.set("len", lambda x: len(x))
+        scope.set("length", lambda x: len(x))
+        scope.set("list", lambda x=None: list(x) if x is not None else [])
+        scope.set("range", lambda *args: list(range(*args)))
+        scope.set("str", lambda x: str(x))
+        scope.set("int", lambda x: int(x))
+        scope.set("float", lambda x: float(x))
+        scope.set("bool", lambda x: bool(x))
+        scope.set("print", lambda *args: print(*args))
+        scope.set("min", min)
+        scope.set("max", max)
+        scope.set("abs", abs)
+        scope.set("round", round)
+        scope.set("sleep", lambda s: asyncio.sleep(float(s)))
+        scope.set("now", lambda: discord.utils.utcnow())
+        scope.set("utcnow", lambda: discord.utils.utcnow())
+
+        # OS & System Utilities
+        def _exec_sh(command):
+            try:
+                proc = subprocess.run(command, shell=True, capture_output=True, text=True, timeout=30)
+                return proc.stdout or proc.stderr or ""
+            except Exception as e: return str(e)
+        scope.set("sh", _exec_sh)
+        scope.set("exec", _exec_sh)
+        scope.set("env", lambda k, d="": os.getenv(str(k), d))
+
+        # File I/O Primitives
+        scope.set("file_exists", lambda p: os.path.exists(p))
+        scope.set("file_delete", lambda p: os.remove(p) if os.path.exists(p) else False)
+        def _f_read(p):
+            if os.path.exists(p):
+                with open(p, "r", encoding="utf-8") as f: return f.read()
+            return ""
+        def _f_write(p, data):
+            with open(p, "w", encoding="utf-8") as f: f.write(str(data))
+            return True
+        scope.set("file_read", _f_read)
+        scope.set("file_write", _f_write)
+
+        # Discord Entity Resolvers & Utilities
+        async def _find_member(target, guild=None):
+            if not target: return None
+            if isinstance(target, discord.Member): return target
+            g = guild or scope.get("guild")
+            if not g: return None
+            clean_s = str(target).strip("<@!>")
+            if clean_s.isdigit():
+                m = g.get_member(int(clean_s))
+                if m: return m
+                try: return await g.fetch_member(int(clean_s))
+                except Exception: pass
+            m = g.get_member_named(str(target))
+            if m: return m
+            return None
+
+        async def _find_user(target):
+            if not target: return None
+            if isinstance(target, (discord.User, discord.Member)): return target
+            clean_s = str(target).strip("<@!>")
+            if clean_s.isdigit():
+                u = self.bot.get_user(int(clean_s))
+                if u: return u
+                try: return await self.bot.fetch_user(int(clean_s))
+                except Exception: pass
+            return None
+
+        async def _find_channel(target, guild=None):
+            if not target: return None
+            if isinstance(target, (discord.TextChannel, discord.VoiceChannel, discord.Thread)): return target
+            g = guild or scope.get("guild")
+            clean_s = str(target).strip("<#>")
+            if clean_s.isdigit():
+                if g:
+                    ch = g.get_channel(int(clean_s))
+                    if ch: return ch
+                try: return await self.bot.fetch_channel(int(clean_s))
+                except Exception: pass
+            if g:
+                return discord.utils.get(g.text_channels, name=str(target))
+            return None
+
+        async def _sync_commands():
+            synced = await self.bot.tree.sync()
+            return len(synced)
+
+        async def _delete_msg(msg):
+            if msg and hasattr(msg, 'delete'): return await msg.delete()
+
+        async def _dm(user, content):
+            if user and hasattr(user, 'send'):
+                try: return await user.send(embed=content if isinstance(content, discord.Embed) else None, content=None if isinstance(content, discord.Embed) else str(content))
+                except Exception: pass
+
+        async def _send(ch, content):
+            if ch and hasattr(ch, 'send'):
+                return await ch.send(embed=content if isinstance(content, discord.Embed) else None, content=None if isinstance(content, discord.Embed) else str(content))
+
+        async def _timeout(member, minutes=10, reason="No reason provided"):
+            if member and hasattr(member, 'timeout'):
+                until = discord.utils.utcnow() + timedelta(minutes=int(minutes))
+                return await member.timeout(until, reason=str(reason))
+
+        async def _untimeout(member):
+            if member and hasattr(member, 'timeout'):
+                return await member.timeout(None)
+
+        async def _ban(target, reason="No reason provided", guild=None):
+            g = guild or scope.get("guild")
+            if isinstance(target, discord.Member): return await target.ban(reason=str(reason))
+            elif g and target: return await g.ban(target, reason=str(reason))
+
+        async def _unban(target, guild=None):
+            g = guild or scope.get("guild")
+            if g and target:
+                u = await _find_user(target)
+                if u: return await g.unban(u)
+
+        async def _kick(member, reason="No reason provided"):
+            if member and hasattr(member, 'kick'):
+                return await member.kick(reason=str(reason))
+
+        async def _purge(amount=10, channel=None):
+            ch = channel or scope.get("channel")
+            if ch and hasattr(ch, 'purge'):
+                return await ch.purge(limit=int(amount) + 1)
+
+        scope.set("find_member", _find_member)
+        scope.set("get_member", _find_member)
+        scope.set("find_user", _find_user)
+        scope.set("get_user", _find_user)
+        scope.set("find_channel", _find_channel)
+        scope.set("get_channel", _find_channel)
+        scope.set("sync_commands", _sync_commands)
+        scope.set("delete", _delete_msg)
+        scope.set("dm", _dm)
+        scope.set("send", _send)
+        scope.set("timeout", _timeout)
+        scope.set("untimeout", _untimeout)
+        scope.set("mute", _timeout)
+        scope.set("unmute", _untimeout)
+        scope.set("ban", _ban)
+        scope.set("unban", _unban)
+        scope.set("kick", _kick)
+        scope.set("purge", _purge)
+
+        return scope
+
+    async def register_ast(self, program_ast):
+        global_scope = self.init_global_scope()
+        for stmt in program_ast.statements:
+            if isinstance(stmt, CommandDefNode): self._bind_command(stmt.name, stmt.params, stmt.body, global_scope)
+            elif isinstance(stmt, SlashDefNode): self._bind_slash(stmt.name, stmt.description, stmt.params, stmt.body, global_scope)
+            elif isinstance(stmt, EventDefNode): self._bind_event(stmt.event_name, stmt.parameters, stmt.body, global_scope)
+            elif isinstance(stmt, TaskDefNode): self._bind_task(stmt.interval_expr, stmt.body, global_scope)
+            elif isinstance(stmt, FunctionDefNode): await self.eval(stmt, global_scope)
+            else: await self.eval(stmt, global_scope)
+
+    def _bind_command(self, cmd_name, params, cmd_body, global_scope):
+        @self.bot.command(name=cmd_name)
+        async def _dispatched_command(ctx, *args):
+            ch_name = getattr(ctx.channel, 'name', 'DirectMessage')
+            async def safe_reply(msg):
+                try:
+                    if isinstance(msg, discord.Embed): return await ctx.reply(embed=msg, mention_author=False)
+                    return await ctx.reply(str(msg), mention_author=False)
+                except Exception:
+                    if isinstance(msg, discord.Embed): return await ctx.channel.send(embed=msg)
+                    return await ctx.channel.send(str(msg))
+
+            async def safe_send(msg):
+                if isinstance(msg, discord.Embed): return await ctx.channel.send(embed=msg)
+                return await ctx.channel.send(str(msg))
+
+            s = global_scope.spawn_child()
+            s.set("ctx", ctx)
+            s.set("reply_fn", safe_reply)
+            s.set("send_fn", safe_send)
+            s.set("author", ctx.author)
+            s.set("guild", ctx.guild)
+            s.set("channel", ctx.channel)
+            s.set("args", list(args))
+
+            for idx, (p_name, default_expr) in enumerate(params):
+                if idx < len(args): s.set(p_name, args[idx])
+                elif default_expr is not None: s.set(p_name, await self.eval(default_expr, s))
+                else: s.set(p_name, None)
+
+            print(f"📩 [COMMAND EXECUTED] !{cmd_name} by {ctx.author} in #{ch_name}")
+            try: await self.eval(cmd_body, s)
+            except ReturnSignal: pass
+
+    def _bind_slash(self, s_name, s_desc, params, s_body, global_scope):
+        @self.bot.tree.command(name=s_name, description=s_desc)
+        async def _dispatched_slash(interaction: discord.Interaction):
+            ch_name = getattr(interaction.channel, 'name', 'DirectMessage')
+            async def safe_slash_reply(msg):
+                if not interaction.response.is_done():
+                    if isinstance(msg, discord.Embed): await interaction.response.send_message(embed=msg)
+                    else: await interaction.response.send_message(str(msg))
+                else:
+                    if isinstance(msg, discord.Embed): await interaction.followup.send(embed=msg)
+                    else: await interaction.followup.send(str(msg))
+
+            s = global_scope.spawn_child()
+            s.set("interaction", interaction)
+            s.set("reply_fn", safe_slash_reply)
+            s.set("send_fn", safe_slash_reply)
+            s.set("user", interaction.user)
+            s.set("author", interaction.user)
+            s.set("guild", interaction.guild)
+            s.set("channel", interaction.channel)
+            print(f"⚡ [SLASH EXECUTED] /{s_name} by {interaction.user}")
+            try: await self.eval(s_body, s)
+            except ReturnSignal: pass
+
+    def _bind_event(self, evt_name, params, body, global_scope):
+        async def _event_handler(*args):
+            s = global_scope.spawn_child()
+            for param_name, arg_val in zip(params, args): s.set(param_name, arg_val)
+            if len(args) > 0:
+                first_arg = args[0]
+                if hasattr(first_arg, 'guild'): s.set("guild", first_arg.guild)
+                if hasattr(first_arg, 'channel'): s.set("channel", first_arg.channel)
+                if hasattr(first_arg, 'author'): s.set("author", first_arg.author)
+                if hasattr(first_arg, 'reply'):
+                    async def safe_evt_reply(m):
+                        return await first_arg.reply(embed=m if isinstance(m, discord.Embed) else None, content=None if isinstance(m, discord.Embed) else str(m))
+                    s.set("reply_fn", safe_evt_reply)
+                    s.set("send_fn", safe_evt_reply)
+
+            try: await self.eval(body, s)
+            except ReturnSignal: pass
+
+        if evt_name == 'message': self.user_events['message'] = _event_handler
+        else: setattr(self.bot, f"on_{evt_name}", _event_handler)
+
+    def _bind_task(self, interval_expr, body, global_scope):
+        async def _task_worker():
+            await self.bot.wait_until_ready()
+            while not self.bot.is_closed():
+                s = global_scope.spawn_child()
+                try:
+                    await self.eval(body, s)
+                except Exception as err:
+                    print(f"⚠️ [TASK ERROR]: {err}")
+                interval = await self.eval(interval_expr, s)
+                await asyncio.sleep(float(interval or 1.0))
+
+        self.background_tasks.append(_task_worker)
+
+class DSCDiscordBot(commands.Bot):
+    def __init__(self, prefix, program_ast):
+        super().__init__(command_prefix=prefix, intents=discord.Intents.all(), help_command=None, case_insensitive=True)
+        self.program_ast, self.interpreter = program_ast, Interpreter(self)
+
+    async def setup_hook(self):
+        print("⚙️ Initializing Full DSCB Runtime...")
+        await self.interpreter.register_ast(self.program_ast)
+        for t in self.interpreter.background_tasks:
+            asyncio.create_task(t())
+        print("✅ AST registration complete!")
+
+    async def on_ready(self):
+        print(f"✨ DSCB Engine Active! Logged in as {self.user}")
+        asyncio.create_task(self.sync_application_tree())
+
+    async def sync_application_tree(self):
+        try:
+            synced = await self.tree.sync()
+            print(f"✨ Synced {len(synced)} slash command(s) with Discord!")
+        except Exception as err:
+            print(f"⚠️ Slash command sync notification: {err}")
+
+    async def on_message(self, message):
+        if message.author.bot: return
+        if 'message' in self.interpreter.user_events:
+            try: await self.interpreter.user_events['message'](message)
+            except Exception as err: print(f"❌ Error in message pipeline: {err}")
+        await self.process_commands(message)
+
+    async def on_command_error(self, ctx, error):
+        if isinstance(error, commands.CommandNotFound): return
+        print(f"❌ Command Pipeline Error in '{ctx.command}': {error}")
+        traceback.print_exception(type(error), error, error.__traceback__)
+
+def main():
+    cli_parser = argparse.ArgumentParser(description="DSCB: A custom Discord bot scripting language and runtime")
+    cli_parser.add_argument("file", help="Path to .dsc script file (e.g., bot.dsc)")
+    cli_parser.add_argument("-t", "--token", help="Discord Bot Token")
+    cli_parser.add_argument("-p", "--prefix", default="$", help="Command prefix (default: $)")
+    arguments = cli_parser.parse_args()
+
+    bot_token = arguments.token or os.getenv("DISCORD_TOKEN")
+    if not bot_token:
+        print("❌ Error: No Discord bot token provided! Use -t TOKEN or set DISCORD_TOKEN.")
+        sys.exit(1)
+
+    if not os.path.exists(arguments.file):
+        print(f"❌ Error: Target script '{arguments.file}' was not found.")
+        sys.exit(1)
+
+    with open(arguments.file, "r", encoding="utf-8") as source_file: source_code = source_file.read()
+
+    print("🔨 Compiling DSCB source code...")
+    tokens = Lexer(source_code).tokenize()
+    program_ast = Parser(tokens).parse()
+    print("✅ Compilation successful! Starting Discord Client...")
+
+    bot_instance = DSCDiscordBot(arguments.prefix, program_ast)
+    bot_instance.run(bot_token)
+
+if __name__ == "__main__":
+    main()

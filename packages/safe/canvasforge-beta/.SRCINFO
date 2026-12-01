@@ -1,0 +1,16 @@
+pkgbase = canvasforge-beta
+	pkgdesc = Beta PyQt6 canvas utility for remixing screenshots, UI snippets, and vector assets
+	pkgver = 0.6.0_beta12
+	pkgrel = 1
+	url = https://github.com/lukejmorrison/canvasforge
+	arch = any
+	license = MIT
+	depends = python
+	depends = python-pyqt6
+	provides = canvasforge
+	conflicts = canvasforge
+	options = !debug
+	source = canvasforge-0.6.0-beta.12.tar.gz::https://github.com/lukejmorrison/canvasforge/releases/download/v0.6.0-beta.12/canvasforge-0.6.0-beta.12.tar.gz
+	sha256sums = c1e5e252910993bdb3476ddfa848ba1baea9becc1fc90fcdd3864f9927308ea3
+
+pkgname = canvasforge-beta

@@ -1,0 +1,21 @@
+pkgbase = certora-prover-bin
+	pkgdesc = Certora Prover verification engine, run locally by certora-cli instead of Certora's cloud
+	pkgver = 8.20.3
+	pkgrel = 1
+	url = https://www.certora.com
+	arch = any
+	license = GPL-3.0-only
+	depends = certora-cli
+	depends = certora-tac-optimizer
+	depends = cvc5
+	depends = java-runtime>=19
+	depends = z3
+	optdepends = graphviz: TAC reports
+	provides = certora-prover
+	conflicts = certora-prover
+	noextract = certora-prover-8.20.3.jar
+	options = !debug
+	source = certora-prover-8.20.3.jar::https://github.com/Certora/CertoraProver/releases/download/8.20.3/certora-prover-8.20.3.jar
+	sha256sums = 06fb80ee6210e3aa4f8c20c1a985057cd53c5a06637bdf842e0cd78a4f25385e
+
+pkgname = certora-prover-bin

@@ -1,0 +1,15 @@
+pkgbase = mic-indicator-bin
+	pkgdesc = PipeWire microphone tray indicator. Pre-compiled.
+	pkgver = 0.1.1
+	pkgrel = 1
+	url = https://github.com/lincot/mic-indicator
+	arch = x86_64
+	license = GPL-3.0-only
+	depends = qt6-base
+	depends = pipewire
+	provides = mic-indicator
+	conflicts = mic-indicator
+	source = https://github.com/lincot/mic-indicator/releases/download/v0.1.1/mic-indicator_0.1.1.tar.gz
+	sha256sums = 1c6d62363606b21887af2ebc04db75f63cd0685c625310db51ca4561b69ab4b7
+
+pkgname = mic-indicator-bin

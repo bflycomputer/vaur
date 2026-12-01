@@ -1,0 +1,19 @@
+pkgbase = legit
+	pkgdesc = A git web frontend written in Go
+	pkgver = 0.2.5
+	pkgrel = 1
+	epoch = 1
+	url = https://github.com/icyphox/legit
+	arch = x86_64
+	arch = armv7h
+	arch = aarch64
+	license = MIT
+	makedepends = go
+	depends = git
+	options = !strip
+	source = legit-0.2.5.tar.gz::https://github.com/icyphox/legit/archive/refs/tags/v0.2.5.tar.gz
+	source = config-example.yaml
+	b2sums = 03a9889942583fe7e134c2c841c4735a2a9769c5cb38f0757f0bb2a7027bc472fbf096da89489da4d00342eac9197f0b0d387d1724b644a7532f8b9d451732f2
+	b2sums = 2bdf55ddb91350dcb6281128c24bfb479dfa6ce66f5b2b3fd1d9df42b63572f0bcc5f8dec385fdea0732b263a064de647adc3e4752142f3b45d3abfd80fd1c7a
+
+pkgname = legit

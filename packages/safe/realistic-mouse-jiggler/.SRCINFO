@@ -1,0 +1,19 @@
+pkgbase = realistic-mouse-jiggler
+	pkgdesc = Cross-platform desktop mouse jiggler with realistic motion, tray controls, and global bindings
+	pkgver = 0.5.0
+	pkgrel = 1
+	url = https://github.com/visorcraft/realistic-mouse-jiggler
+	arch = x86_64
+	license = MIT
+	makedepends = cargo
+	depends = gcc-libs
+	depends = glibc
+	depends = libxkbcommon
+	optdepends = ydotool: preferred cursor movement backend on Wayland
+	optdepends = systemd: run the ydotool user service on Wayland
+	options = !debug
+	options = !lto
+	source = realistic-mouse-jiggler-0.5.0.tar.gz::https://github.com/visorcraft/realistic-mouse-jiggler/archive/refs/tags/v0.5.0.tar.gz
+	sha256sums = 918b5047c5fb576bb37f0e4ebbca13608264fec8ca984cae492cddf0b41802a1
+
+pkgname = realistic-mouse-jiggler

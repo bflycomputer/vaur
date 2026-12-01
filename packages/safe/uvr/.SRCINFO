@@ -1,0 +1,20 @@
+pkgbase = uvr
+	pkgdesc = An extremely fast R package and project manager
+	pkgver = 0.4.8
+	pkgrel = 1
+	url = https://github.com/nbafrank/uvr
+	arch = x86_64
+	arch = aarch64
+	license = MIT
+	makedepends = rust
+	depends = libgcc
+	depends = glibc
+	depends = bzip2
+	depends = xz
+	conflicts = uvr-bin
+	options = !lto
+	options = !debug
+	source = uvr-0.4.8.tar.gz::https://github.com/nbafrank/uvr/archive/v0.4.8.tar.gz
+	sha512sums = ea3d7b60783619f12b53a954f9de6d520fa889bc7aa6dab6f1fc71be6bac5b6f5c25a30e7345b710cff30540d1a0567c234320f66147b6e2474c9fd3578eda73
+
+pkgname = uvr

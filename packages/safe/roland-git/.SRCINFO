@@ -1,0 +1,19 @@
+pkgbase = roland-git
+	pkgdesc = A simple touch gesture recognizer for Linux, built on top of the input crate.
+	pkgver = 0.1.0.r14.g78351b9
+	pkgrel = 3
+	url = https://github.com/oknozor/roland
+	install = post.install
+	arch = x86_64
+	arch = aarch64
+	makedepends = cargo
+	depends = libinput
+	depends = niri
+	conflicts = roland
+	options = !lto
+	source = git+https://github.com/oknozor/roland.git
+	source = roland.service
+	sha256sums = SKIP
+	sha256sums = 1ef0f968ca5ff706ffc0c834b33b3d826f52e37d828d57b4254686e1c930d744
+
+pkgname = roland-git

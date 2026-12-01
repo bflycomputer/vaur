@@ -1,0 +1,12 @@
+pkgbase = mypitch-git
+	pkgdesc = Simple functional ear trainer
+	pkgver = 1.0.r4.g8a48d2b
+	pkgrel = 1
+	arch = x86_64
+	makedepends = dotnet-sdk
+	depends = fluidsynth
+	options = !debug
+	source = git+https://github.com/saverinonrails/MyPitch
+	sha256sums = SKIP
+
+pkgname = mypitch-git

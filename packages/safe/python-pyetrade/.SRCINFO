@@ -1,0 +1,23 @@
+pkgbase = python-pyetrade
+	pkgdesc = Python E-Trade API wrapper
+	pkgver = 2.2.0
+	pkgrel = 1
+	url = https://github.com/jessecooper/pyetrade
+	arch = any
+	license = GPL-3.0-or-later
+	checkdepends = python-pytest-mock
+	makedepends = python-build
+	makedepends = python-installer
+	makedepends = python-poetry-core
+	makedepends = python-sphinx
+	makedepends = python-wheel
+	depends = python-dateutil
+	depends = python-jxmlease
+	depends = python-requests
+	depends = python-requests-oauthlib
+	depends = python-xmltodict
+	depends = python-urllib3
+	source = python-pyetrade-2.2.0.tar.gz::https://github.com/jessecooper/pyetrade/archive/v2.2.0.tar.gz
+	sha256sums = 1d65860340cdf139db3d96c9d3b6d92d0d6079a66b834be483669d017402f2d1
+
+pkgname = python-pyetrade

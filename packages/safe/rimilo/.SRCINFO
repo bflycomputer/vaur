@@ -1,0 +1,17 @@
+pkgbase = rimilo
+	pkgdesc = Rapida rimvort-serĉilo por Esperanto-angla vortaro
+	pkgver = 0.2.8
+	pkgrel = 1
+	url = https://github.com/Fierthraix/rimilo
+	arch = x86_64
+	arch = aarch64
+	license = MIT
+	makedepends = cargo
+	depends = gcc-libs
+	depends = glibc
+	conflicts = rimilo-bin
+	conflicts = rimilo-git
+	source = rimilo-0.2.8.crate::https://static.crates.io/crates/rimilo/rimilo-0.2.8.crate
+	sha256sums = a46274daf4f628bf477157f8d0ff71326bd9f7d8843cfd1d28375670855701ae
+
+pkgname = rimilo

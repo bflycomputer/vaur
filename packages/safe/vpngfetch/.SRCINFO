@@ -1,0 +1,15 @@
+pkgbase = vpngfetch
+	pkgdesc = A super fast, lightweight system fetch tool written in C that renders PNG logos
+	pkgver = 1.5.0
+	pkgrel = 1
+	url = https://github.com/AndroidHyperOfficial/vpngfetch
+	arch = x86_64
+	arch = aarch64
+	license = GPL
+	makedepends = git
+	makedepends = gcc
+	depends = glibc
+	source = git+https://github.com/AndroidHyperOfficial/vpngfetch.git#tag=v1.5.0
+	sha256sums = 0e9c1c38a4ed9a7b95b7477aaad06ec40f88e93e35af7b86000746f14cf68009
+
+pkgname = vpngfetch

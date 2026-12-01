@@ -1,0 +1,20 @@
+pkgbase = python-pytsk3
+	pkgdesc = Python bindings for The Sleuth Kit (libtsk)
+	pkgver = 20260715
+	pkgrel = 1
+	url = https://github.com/py4n6/pytsk
+	arch = x86_64
+	license = Apache-2.0
+	makedepends = git
+	makedepends = python-build
+	makedepends = python-installer
+	makedepends = python-setuptools
+	makedepends = python-wheel
+	depends = gcc-libs
+	depends = glibc
+	depends = python
+	depends = sleuthkit
+	source = https://files.pythonhosted.org/packages/source/p/pytsk3/pytsk3-20260715.tar.gz
+	sha512sums = f24f63d0a488affbbcaeb96e68a7655f90ecde3872e7ce6abeed2cf359e70953a56f60b58e46947a45f0de8c1c3073b917aa70570be31222da028d3ada1ea8d5
+
+pkgname = python-pytsk3

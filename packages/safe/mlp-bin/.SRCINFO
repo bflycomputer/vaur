@@ -1,0 +1,18 @@
+pkgbase = mlp-bin
+	pkgdesc = Encrypt and decrypt files with AES-256-GCM using an auto-managed keyfile (prebuilt binary)
+	pkgver = 0.8.1
+	pkgrel = 1
+	url = https://github.com/EldinBegano/mask-decryption
+	arch = x86_64
+	arch = aarch64
+	license = GPL-3.0-or-later
+	depends = glibc
+	provides = mlp
+	conflicts = mlp
+	options = !debug
+	source_x86_64 = https://github.com/EldinBegano/mask-decryption/releases/download/v0.8.1/mask-decryption_0.8.1_linux_amd64.tar.gz
+	sha256sums_x86_64 = ddd76913401a794d2a41539679d926b37cd5a9c7c3925f51621630b7a99df697
+	source_aarch64 = https://github.com/EldinBegano/mask-decryption/releases/download/v0.8.1/mask-decryption_0.8.1_linux_arm64.tar.gz
+	sha256sums_aarch64 = c6428106266a71dfe3fb779bc7de8b08f0ac6e581e81658196114741bc1efcb4
+
+pkgname = mlp-bin

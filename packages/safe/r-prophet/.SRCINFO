@@ -1,0 +1,36 @@
+pkgbase = r-prophet
+	pkgdesc = Automatic Forecasting Procedure
+	pkgver = 1.1.7
+	pkgrel = 1
+	url = https://cran.r-project.org/package=prophet
+	arch = x86_64
+	license = MIT
+	checkdepends = r-testthat
+	makedepends = r-bh
+	makedepends = r-rcppeigen
+	depends = onetbb
+	depends = r-dplyr
+	depends = r-dygraphs
+	depends = r-extradistr
+	depends = r-ggplot2
+	depends = r-lubridate
+	depends = r-rcpp
+	depends = r-rcppparallel
+	depends = r-rlang
+	depends = r-rstan
+	depends = r-rstantools
+	depends = r-scales
+	depends = r-stanheaders
+	depends = r-tidyr
+	depends = r-xts
+	optdepends = r-cmdstanr
+	optdepends = r-knitr
+	optdepends = r-posterior
+	optdepends = r-readr
+	optdepends = r-rmarkdown
+	optdepends = r-testthat
+	source = https://cran.r-project.org/src/contrib/prophet_1.1.7.tar.gz
+	md5sums = f3c44b3b6780dfe3b4c9d5652732e700
+	b2sums = 5a24b31a21c517a59e5916cb3eb3b58bce9fc40333af6bc7cc88202042acf2565b094053e514dd03c0ee2bed15b5dcd070ee1b51e718d703abfdd43707c6e894
+
+pkgname = r-prophet

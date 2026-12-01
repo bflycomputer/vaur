@@ -1,0 +1,16 @@
+pkgbase = eilmeldung-git
+	pkgdesc = a TUI RSS reader based on the news-flash library
+	pkgver = r283.01c760a
+	pkgrel = 4
+	url = https://github.com/christo-auer/eilmeldung
+	arch = x86_64
+	license = GPL-3.0-or-later
+	makedepends = cargo
+	makedepends = git
+	conflicts = eilmeldung
+	conflicts = eilmeldung-bin
+	options = !lto
+	source = git+https://github.com/christo-auer/eilmeldung.git
+	sha256sums = SKIP
+
+pkgname = eilmeldung-git

@@ -1,0 +1,17 @@
+pkgbase = mayhem-bin
+	pkgdesc = A minimal TUI-based task tracker
+	pkgver = 1.2.4
+	pkgrel = 1
+	url = https://github.com/BOTbkcd/mayhem
+	arch = aarch64
+	arch = x86_64
+	license = MIT
+	depends = sqlite
+	provides = mayhem
+	conflicts = mayhem
+	source_aarch64 = mayhem-1.2.4-aarch64.tar.gz::https://github.com/BOTbkcd/mayhem/releases/download/v1.2.4/mayhem-linux-arm64.tar.gz
+	sha256sums_aarch64 = 90e9441778feed4e21e635175f97d61cbb94a24199f1d3fed79e6d40c26d9554
+	source_x86_64 = mayhem-1.2.4-x86_64.tar.gz::https://github.com/BOTbkcd/mayhem/releases/download/v1.2.4/mayhem-linux-amd64.tar.gz
+	sha256sums_x86_64 = d15ff5f2c684310bd9d696656a158542b42d7d2e4b6511d59a9b4e4cd22d86ae
+
+pkgname = mayhem-bin

@@ -1,0 +1,45 @@
+pkgbase = lua-pgmoon
+	pkgdesc = PostgreSQL driver written in pure Lua
+	pkgver = 1.18.0
+	pkgrel = 1
+	url = https://github.com/leafo/pgmoon
+	arch = any
+	license = MIT
+	source = lua-pgmoon-1.18.0.tar.gz::https://github.com/leafo/pgmoon/archive/v1.18.0.tar.gz
+    sha512sums = 4c2916d3ce2ced18b335c48f4efc861c0dd281d28077001c098a963fd7a18f41468e2aa5475a59e459e0d83e07d0e93c18dd7f964f2e8eeb63fb2f60d590b60e
+
+pkgname = lua-pgmoon
+	pkgdesc = PostgreSQL driver written in pure Lua for Lua 5.5
+	depends = lua
+	depends = lua-lpeg
+	optdepends = lua-cqueues: asynchronous connectivity
+	optdepends = lua-socket: synchronous connectivity
+
+pkgname = lua51-pgmoon
+	pkgdesc = PostgreSQL driver written in pure Lua for Lua 5.1
+	depends = lua51
+	depends = lua51-lpeg
+	depends = lua51-bitop
+	optdepends = lua51-cqueues: asynchronous connectivity
+	optdepends = lua51-socket: synchronous connectivity
+
+pkgname = lua52-pgmoon
+	pkgdesc = PostgreSQL driver written in pure Lua for Lua 5.2
+	depends = lua52
+	depends = lua52-lpeg
+	optdepends = lua52-cqueues: asynchronous connectivity
+	optdepends = lua52-socket: synchronous connectivity
+
+pkgname = lua53-pgmoon
+	pkgdesc = PostgreSQL driver written in pure Lua for Lua 5.3
+	depends = lua53
+	depends = lua53-lpeg
+	optdepends = lua53-cqueues: asynchronous connectivity
+	optdepends = lua53-socket: synchronous connectivity
+
+pkgname = lua54-pgmoon
+	pkgdesc = PostgreSQL driver written in pure Lua for Lua 5.4
+	depends = lua54
+	depends = lua54-lpeg
+	optdepends = lua54-cqueues: asynchronous connectivity
+	optdepends = lua54-socket: synchronous connectivity

@@ -1,0 +1,63 @@
+post_install() {
+    echo ""
+    echo "╔═════════════════════════════════════════════════════════════╗"
+    echo "║                  VoiceType Installed!                       ║"
+    echo "╚═════════════════════════════════════════════════════════════╝"
+    echo ""
+    echo "⚠️  ONE-TIME SETUP (required):"
+    echo ""
+    echo "    sudo usermod -a -G input \$USER"
+    echo ""
+    echo "    ⚡ You MUST log out and back in!"
+    echo ""
+    echo "🚀 QUICK START:"
+    echo ""
+    echo "    systemctl --user enable --now voicetype-daemon"
+    echo ""
+    echo "    Hold F12 to speak → auto-types into active window"
+    echo ""
+    echo "📦 RECOMMENDED (for auto-paste):"
+    echo ""
+    echo "    sudo pacman -S ydotool wl-clipboard"
+    echo "    systemctl --user enable --now ydotool"
+    echo ""
+    echo "📖 Docs: https://github.com/aldervall/Voicetype"
+    echo ""
+}
+
+post_upgrade() {
+    echo ""
+    echo "╔════════════════════════════════════════════════════════════╗"
+    echo "║                 VoiceType Upgraded!                        ║"
+    echo "╚════════════════════════════════════════════════════════════╝"
+    echo ""
+
+    # Auto-restart daemon if running (for each logged-in user)
+    for uid in $(loginctl list-users --no-legend | awk '{print $1}'); do
+        user=$(id -nu "$uid" 2>/dev/null) || continue
+        if systemctl --user -M "${user}@" is-active voicetype-daemon &>/dev/null; then
+            echo "🔄 Restarting daemon for user: $user"
+            systemctl --user -M "${user}@" restart voicetype-daemon
+        fi
+    done
+    echo ""
+}
+
+post_remove() {
+    echo ""
+    echo "╔════════════════════════════════════════════════════════════╗"
+    echo "║                 VoiceType Removed                          ║"
+    echo "╚════════════════════════════════════════════════════════════╝"
+    echo ""
+    echo "🧹 Optional cleanup:"
+    echo ""
+    echo "  Stop and disable daemon:"
+    echo "     systemctl --user disable --now voicetype-daemon"
+    echo ""
+    echo "  Remove downloaded models (~142MB):"
+    echo "     rm -rf ~/.local/share/voicetype/models"
+    echo ""
+    echo "  Remove configuration:"
+    echo "     rm -rf ~/.config/voicetype"
+    echo ""
+}

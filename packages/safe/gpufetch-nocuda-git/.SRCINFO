@@ -1,0 +1,37 @@
+pkgbase = gpufetch-nocuda-git
+	pkgdesc = Simple yet fancy GPU architecture fetching tool. Intel backend only.
+	pkgver = 0.25+18.r131.20251026.5f619dc
+	pkgrel = 1
+	url = https://github.com/Dr-Noob/gpufetch
+	arch = x86_64
+	arch = i686
+	license = MIT
+	makedepends = binutils
+	makedepends = cmake
+	makedepends = gcc
+	makedepends = gifsicle
+	makedepends = git
+	makedepends = gzip
+	makedepends = make
+	makedepends = zopflipng
+	makedepends = parallel
+	depends = gcc-libs
+	depends = glibc
+	depends = hsa-rocr
+	depends = pciutils
+	provides = gpufetch=0.25+18.r131.20251026.5f619dc
+	provides = gpufetch-nocuda=0.25+18.r131.20251026.5f619dc
+	provides = gpufetch-git=0.25+18.r131.20251026.5f619dc
+	provides = gpufetch-amd=0.25+18.r131.20251026.5f619dc
+	provides = gpufetch-intel=0.25+18.r131.20251026.5f619dc
+	provides = gpufetch-amd-git=0.25+18.r131.20251026.5f619dc
+	provides = gpufetch-intel-git=0.25+18.r131.20251026.5f619dc
+	conflicts = gpufetch
+	conflicts = gpufetch-nocuda
+	conflicts = gpufetch-git
+	conflicts = gpufetch-amd
+	conflicts = gpufetch-intel
+	source = gpufetch::git+https://github.com/Dr-Noob/gpufetch.git
+	sha256sums = SKIP
+
+pkgname = gpufetch-nocuda-git

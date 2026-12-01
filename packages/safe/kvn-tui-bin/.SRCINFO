@@ -1,0 +1,26 @@
+pkgbase = kvn-tui-bin
+	pkgdesc = Terminal VPN client for Arch Linux with vim navigation (transitional, replaced by kvn-bin)
+	pkgver = 0.37.0
+	pkgrel = 1
+	url = https://github.com/yarikov/kvn
+	install = kvn-tui.install
+	arch = x86_64
+	license = MIT
+	depends = gcc-libs
+	depends = dbus
+	depends = libcap
+	depends = sing-box
+	optdepends = xdg-utils: open the project support page from the TUI
+	optdepends = wl-clipboard: clipboard integration on Wayland
+	optdepends = xclip: clipboard integration on X11 (preferred)
+	optdepends = xsel: clipboard integration on X11 (alternative)
+	provides = kvn
+	provides = kvn-tui
+	conflicts = kvn
+	conflicts = kvn-tui
+	options = !debug
+	options = !strip
+	source = https://github.com/yarikov/kvn/releases/download/v0.37.0/kvn-tui-0.37.0-x86_64-linux.tar.gz
+	sha256sums = ab34459c6861efb735b0bc82d85a68cde78329e4dbc204f26845e8aa6dad0ed6
+
+pkgname = kvn-tui-bin

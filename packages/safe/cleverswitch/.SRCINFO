@@ -1,0 +1,22 @@
+pkgbase = cleverswitch
+	pkgdesc = Synchronize Logitech Easy-Switch host switching between keyboard and mouse
+	pkgver = 2.1.6
+	pkgrel = 1
+	url = https://github.com/MikalaiBarysevich/CleverSwitch
+	install = cleverswitch.install
+	arch = any
+	license = GPL-3.0-or-later
+	makedepends = python-build
+	makedepends = python-installer
+	makedepends = python-wheel
+	makedepends = python-setuptools
+	makedepends = python-setuptools-scm
+	depends = python
+	depends = python-yaml
+	depends = hidapi
+	source = cleverswitch-2.1.6.tar.gz::https://github.com/MikalaiBarysevich/CleverSwitch/archive/refs/tags/v2.1.6.tar.gz
+	source = cleverswitch.service
+	sha256sums = 06e270559e6644b5516d2d7759787a94e4a9b1328d7b0e857d28e423c298af58
+	sha256sums = 978f0bab35fd9289202571036e881ae52975c74a0178489d6686d005dd6d712a
+
+pkgname = cleverswitch

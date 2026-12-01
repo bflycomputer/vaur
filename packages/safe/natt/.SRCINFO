@@ -1,0 +1,18 @@
+pkgbase = natt
+	pkgdesc = gtk3 X11 Screen Temperature Scheduler
+	pkgver = 1.0.1
+	pkgrel = 1
+	url = https://codeberg.org/ttrpl/natt
+	arch = x86_64
+	license = GPL
+	depends = cmake
+	depends = make
+	depends = libayatana-appindicator
+	depends = libx11
+	depends = libxrandr
+	depends = pkg-config
+	depends = gtk3
+	source = git+https://codeberg.org/ttrpl/natt
+	sha256sums = SKIP
+
+pkgname = natt

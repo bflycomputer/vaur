@@ -1,0 +1,26 @@
+pkgbase = r-subseq
+	pkgdesc = Subsampling of high-throughput sequencing count data
+	pkgver = 1.42.0
+	pkgrel = 1
+	url = https://bioconductor.org/packages/subSeq
+	arch = any
+	license = MIT
+	depends = r
+	depends = r-biobase
+	depends = r-data.table
+	depends = r-digest
+	depends = r-dplyr
+	depends = r-ggplot2
+	depends = r-magrittr
+	depends = r-qvalue
+	depends = r-tidyr
+	optdepends = r-deseq2
+	optdepends = r-dexseq
+	optdepends = r-edger
+	optdepends = r-knitr
+	optdepends = r-limma
+	optdepends = r-testthat
+	source = https://bioconductor.org/packages/release/bioc/src/contrib/subSeq_1.42.0.tar.gz
+	sha256sums = 25eda50782395e0199bba7d908499fee8ea6d8970b47bf6b05bc479d177a07fa
+
+pkgname = r-subseq

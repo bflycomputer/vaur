@@ -1,0 +1,18 @@
+pkgbase = python-netifaces-plus
+	pkgdesc = Fork of al45tair/netifaces, portable module to access network interface information.
+	pkgver = 0.12.5
+	pkgrel = 1
+	url = https://pypi.org/project/netifaces-plus/
+	arch = any
+	license = MIT
+	makedepends = python-build
+	makedepends = python-installer
+	makedepends = python-setuptools
+	makedepends = python-wheel
+	depends = python
+	provides = python-netifaces
+	conflicts = python-netifaces
+	source = python-netifaces-plus-0.12.5-1.tar.gz::https://github.com/tsukumijima/netifaces-plus/archive/refs/tags/release_0_12_5.tar.gz
+	sha512sums = 9811042f6f765a39d7f18a77686892c17d1f94bf128ec587f4ece7bac32573f6201712b7b7307947f30b4152b089e30d71e6d99bca3645b11b48399b696cee64
+
+pkgname = python-netifaces-plus

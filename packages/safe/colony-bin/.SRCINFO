@@ -1,0 +1,24 @@
+pkgbase = colony-bin
+	pkgdesc = Application launcher for the Project-Colony ecosystem (prebuilt binary)
+	pkgver = 0.11.3
+	pkgrel = 1
+	url = https://github.com/Project-Colony/Colony
+	arch = x86_64
+	license = GPL-3.0-or-later
+	depends = gcc-libs
+	depends = openssl
+	depends = xz
+	depends = gtk3
+	depends = xdotool
+	depends = dbus
+	depends = vulkan-icd-loader
+	provides = colony
+	conflicts = colony
+	conflicts = colony-git
+	noextract = colony-0.11.3
+	source = colony-0.11.3::https://github.com/Project-Colony/Colony/releases/download/v0.11.3/colony-linux
+	source = colony-icon-0.11.3.png::https://raw.githubusercontent.com/Project-Colony/Colony/v0.11.3/assets/icons/icon.png
+	sha256sums = 1a7105a0be29dfc3aa96d19575736f4e368e8176af22969e2207b2123caf1cbf
+	sha256sums = b2a6ae79e9cea7718d0457f9e2623d3a62a2fc4978f4ff0ef5457c1b865b3af4
+
+pkgname = colony-bin

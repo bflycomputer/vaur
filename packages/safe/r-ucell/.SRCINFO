@@ -1,0 +1,26 @@
+pkgbase = r-ucell
+	pkgdesc = Rank-based signature enrichment analysis for single-cell data
+	pkgver = 2.16.0
+	pkgrel = 1
+	url = https://bioconductor.org/packages/UCell
+	arch = any
+	license = GPL
+	depends = r
+	depends = r-biocneighbors
+	depends = r-biocparallel
+	depends = r-data.table
+	depends = r-singlecellexperiment
+	depends = r-summarizedexperiment
+	optdepends = r-biocstyle
+	optdepends = r-ggplot2
+	optdepends = r-knitr
+	optdepends = r-patchwork
+	optdepends = r-reshape2
+	optdepends = r-rmarkdown
+	optdepends = r-scater
+	optdepends = r-scrnaseq
+	optdepends = r-seurat
+	source = https://bioconductor.org/packages/release/bioc/src/contrib/UCell_2.16.0.tar.gz
+	sha256sums = 816526fc4fb2958ecac6432f8c574c2bd51a6ff2c179d6ec8d2d6bcb1e9f5c9c
+
+pkgname = r-ucell

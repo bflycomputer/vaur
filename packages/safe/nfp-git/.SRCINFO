@@ -1,0 +1,17 @@
+pkgbase = nfp-git
+	pkgdesc = Run user-defined actions on new files in watched directories (development version)
+	pkgver = r62.g60d6ffe
+	pkgrel = 1
+	url = https://codeberg.org/isagalaev/nfp
+	arch = aarch64
+	arch = x86_64
+	license = BSD-3-Clause
+	makedepends = cargo
+	makedepends = git
+	depends = libgcc_s.so
+	provides = nfp
+	conflicts = nfp
+	source = nfp-git::git+https://codeberg.org/isagalaev/nfp
+	sha256sums = SKIP
+
+pkgname = nfp-git

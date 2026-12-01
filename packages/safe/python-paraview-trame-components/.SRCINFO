@@ -1,0 +1,19 @@
+pkgbase = python-paraview-trame-components
+	pkgdesc = Macro components for ParaView
+	pkgver = 0.17.0
+	pkgrel = 1
+	url = https://github.com/Kitware/paraview-trame-components
+	arch = any
+	license = Apache-2.0
+	makedepends = python-build
+	makedepends = python-installer
+	makedepends = python-hatchling
+	makedepends = python-wheel
+	depends = python-trame
+	depends = python-trame-vtk
+	depends = python-trame-vuetify
+	depends = python-trame-components
+	source = paraview-trame-components-0.17.0.tar.gz::https://github.com/Kitware/paraview-trame-components/archive/v0.17.0.tar.gz
+	sha512sums = c2175ce92b7ff9a9d9738a659763b2b7313677ea7d511a29b0efdac6dafd4758a3b6e0255e8fed4082af81d996e814c50b3efe1e4049497f1f5250a3543e44a7
+
+pkgname = python-paraview-trame-components

@@ -1,0 +1,21 @@
+pkgbase = idlectl
+	pkgdesc = Idle policy daemon that decides when a machine may blank, suspend, hibernate or power off
+	pkgver = 0.7.0
+	pkgrel = 1
+	url = https://github.com/Eric-Canas/cachyos-idlectl
+	install = idlectl.install
+	arch = x86_64
+	arch = aarch64
+	license = MIT
+	makedepends = cargo
+	makedepends = scdoc
+	depends = systemd
+	depends = dbus
+	depends = polkit
+	depends = libgcc
+	depends = glibc
+	optdepends = nvidia-utils: GPU memory detection on NVIDIA cards
+	source = idlectl-0.7.0.tar.gz::https://github.com/Eric-Canas/cachyos-idlectl/archive/refs/tags/v0.7.0.tar.gz
+	sha256sums = 4b6ec83708c26533c3f229524ca179c17b794c3940899fa063428cbf24d34385
+
+pkgname = idlectl

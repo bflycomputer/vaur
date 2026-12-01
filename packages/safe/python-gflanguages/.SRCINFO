@@ -1,0 +1,23 @@
+pkgbase = python-gflanguages
+	pkgdesc = API for evaluating language support in the Google Fonts collection
+	pkgver = 0.7.12
+	pkgrel = 1
+	epoch = 1
+	url = https://github.com/googlefonts/gflanguages
+	arch = any
+	license = Apache-2.0
+	checkdepends = python-filelock
+	checkdepends = python-pytest
+	checkdepends = python-regex
+	checkdepends = python-uharfbuzz
+	checkdepends = python-youseedee
+	makedepends = python-build
+	makedepends = python-installer
+	makedepends = python-wheel
+	makedepends = python-setuptools-scm
+	depends = python
+	depends = python-gfmetadata
+	source = https://files.pythonhosted.org/packages/source/g/gflanguages/gflanguages-0.7.12.tar.gz
+	sha256sums = de7f40e4e6ce453b9745b6ad2a166c59cb37ec86fd78f130847e31e716a289ad
+
+pkgname = python-gflanguages

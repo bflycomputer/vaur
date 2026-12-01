@@ -1,0 +1,21 @@
+pkgbase = vm-curator-gtk
+	pkgdesc = GTK4/libadwaita graphical frontend for the vm-curator QEMU/KVM manager
+	pkgver = 0.2.2
+	pkgrel = 1
+	url = https://github.com/indyfive11/vm-curator-gtk
+	arch = x86_64
+	license = MIT
+	makedepends = cargo
+	makedepends = git
+	makedepends = pkg-config
+	depends = gcc-libs
+	depends = glib2
+	depends = gtk4
+	depends = libadwaita
+	depends = gtk4-layer-shell
+	optdepends = qemu-desktop: launch and run virtual machines
+	optdepends = qemu-base: minimal QEMU without GUI tools
+	source = vm-curator-gtk-0.2.2.tar.gz::https://github.com/indyfive11/vm-curator-gtk/archive/v0.2.2.tar.gz
+	sha256sums = 7adf4eb4fe4e6d66504238ef5315843f2df61126f57b1f782a12cca474d7f353
+
+pkgname = vm-curator-gtk

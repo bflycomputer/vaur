@@ -1,0 +1,26 @@
+pkgbase = python-mne-qt-browser
+	pkgdesc = Alternative backend for plotting with MNE-Python
+	pkgver = 0.7.5
+	pkgrel = 1
+	url = https://mne.tools/stable/index.html
+	arch = any
+	license = BSD-3-Clause
+	makedepends = python-build
+	makedepends = python-installer
+	makedepends = python-hatchling
+	makedepends = python-hatch-vcs
+	depends = python
+	depends = python-numpy
+	depends = python-scipy
+	depends = python-matplotlib
+	depends = python-qtpy
+	depends = python-scooby
+	depends = python-mne
+	depends = python-pyqtgraph
+	depends = python-packaging
+	depends = python-darkdetect
+	depends = python-qdarkstyle
+	source = https://files.pythonhosted.org/packages/source/m/mne_qt_browser/mne_qt_browser-0.7.5.tar.gz
+	sha256sums = 2a7fcf892f9fa31b8a678f600d946dc3090d2c1576aa3643851f0c97d98dd269
+
+pkgname = python-mne-qt-browser

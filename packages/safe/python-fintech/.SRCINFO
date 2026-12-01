@@ -1,0 +1,20 @@
+pkgbase = python-fintech
+	pkgdesc = Finance tech: SEPA, EBICS & more
+	pkgver = 7.10.1
+	pkgrel = 1
+	url = https://www.joonis.de/en/fintech/
+	arch = any
+	license = custom:restricted use
+	makedepends = python-installer
+	depends = python>=3.14
+	depends = python<3.15
+	depends = python-lxml
+	depends = python-cryptography
+	depends = python-certifi
+	depends = python-fpdf2
+	depends = python-defusedxml
+	noextract = fintech-7.10.1-cp314-none-any.whl
+	source = https://files.pythonhosted.org/packages/cp314/f/fintech/fintech-7.10.1-cp314-none-any.whl
+	sha256sums = d106ad5e6f39bbf8171ca267123f6f74e480b5b81a22ecc2456c17392c50574f
+
+pkgname = python-fintech

@@ -1,0 +1,24 @@
+pkgbase = python-sahi
+	pkgdesc = Lightweight vision library for performing large scale object detection/ instance segmentation
+	pkgver = 0.14.0
+	pkgrel = 1
+	url = https://github.com/obss/sahi
+	arch = any
+	license = MIT
+	makedepends = python-build
+	makedepends = python-installer
+	makedepends = python-wheel
+	depends = python-opencv
+	depends = python-matplotlib
+	depends = python-shapely
+	depends = python-tqdm
+	depends = python-pillow
+	depends = python-numpy
+	depends = python-pyyaml
+	depends = python-fire
+	depends = python-requests
+	depends = python-click
+	source = git+https://github.com/obss/sahi#tag=0.14.0
+	sha256sums = SKIP
+
+pkgname = python-sahi

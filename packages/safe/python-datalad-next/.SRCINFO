@@ -1,0 +1,18 @@
+pkgbase = python-datalad-next
+	pkgdesc = extension for new and improved functionality and user experience in datalad
+	pkgver = 1.6.0
+	pkgrel = 1
+	url = https://github.com/datalad/datalad-next
+	arch = any
+	license = MIT
+	makedepends = python-build
+	makedepends = python-installer
+	makedepends = python-wheel
+	makedepends = python-hatch-vcs
+	makedepends = python-hatchling
+	depends = python
+	depends = python-datalad
+	source = https://github.com/datalad/datalad-next/archive/1.6.0/datalad-next-1.6.0.tar.gz
+	sha256sums = 15ab667174a9c09462bad60c4623bdbdd07ff5b774a3590ac5dcb76b333e0feb
+
+pkgname = python-datalad-next

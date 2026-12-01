@@ -1,0 +1,24 @@
+pkgbase = xlibre-video-ati-bin
+	pkgdesc = XLibre Official Easy Install Drop in Replacement fork of X.Org ati video driver (binary release)
+	pkgver = 22.0.0.4
+	pkgrel = 2
+	url = https://x11libre.net/repo/arch_based/x86_64
+	arch = x86_64
+	groups = xlibre-drivers
+	license = MIT
+	depends = mesa
+	depends = libpciaccess
+	depends = libdrm
+	depends = glibc
+	provides = xf86-video-ati
+	provides = xlibre-video-ati
+	conflicts = xf86-video-ati
+	conflicts = xlibre-video-ati
+	conflicts = X-ABI-VIDEODRV_VERSION<28
+	conflicts = X-ABI-VIDEODRV_VERSION>=29
+	noextract = xlibre-xf86-video-ati-22.0.0.4-2-x86_64.pkg.tar.zst
+	options = !strip
+	source = https://x11libre.net/repo/arch_based/x86_64/xlibre-video-ati-22.0.0.4-2-x86_64.pkg.tar.zst
+	sha256sums = c94a752f164e6657b6a020c3ac9004ddfa1f9a6cdbaa5dccb53a9ce52cd5550f
+
+pkgname = xlibre-video-ati-bin

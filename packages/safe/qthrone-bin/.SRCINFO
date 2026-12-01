@@ -1,0 +1,15 @@
+pkgbase = qthrone-bin
+	pkgdesc = Cross-platform GUI proxy utility (binary release)
+	pkgver = 1.9.8
+	pkgrel = 1
+	url = https://github.com/ttrroyy/qThrone
+	arch = x86_64
+	license = GPL3
+	provides = qthrone
+	conflicts = qthrone
+	options = !strip
+	options = !debug
+	source = https://github.com/ttrroyy/qThrone/releases/download/v1.9.8/qThrone-1.9.8-arch-x86_64.pkg.tar.zst
+	sha256sums = b699aa3d5f3ab8aa5ac44a420aec154e066c71b55f8a911911c66047323aef46
+
+pkgname = qthrone-bin

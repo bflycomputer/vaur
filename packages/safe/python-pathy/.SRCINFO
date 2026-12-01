@@ -1,0 +1,19 @@
+pkgbase = python-pathy
+	pkgdesc = Logging utilities for spaCy
+	pkgver = 0.14.2
+	pkgrel = 2
+	url = https://github.com/justindujardin/pathy
+	arch = any
+	license = Apache-2.0
+	makedepends = python-build
+	makedepends = python-hatchling
+	makedepends = python-installer
+	makedepends = python-setuptools
+	makedepends = python-wheel
+	depends = python-smart_open
+	depends = python-typer
+	depends = python-pathlib-abc
+	source = https://github.com/justindujardin/pathy/archive/refs/tags/v0.14.2.zip
+	b2sums = 33444e4d2ffa3098d9e9e0df693a5568f5ae0559ceee949327fd189ce198826b7e894b47995c7f077674fd5ad1d779f1332309c9773d710e696da3fdc24cf2ab
+
+pkgname = python-pathy

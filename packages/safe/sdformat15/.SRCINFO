@@ -1,0 +1,22 @@
+pkgbase = sdformat15
+	pkgdesc = Simulation Description Format (SDFormat) parser and description files.
+	pkgver = 15.4.0
+	pkgrel = 1
+	url = https://github.com/gazebosim/sdformat
+	arch = any
+	license = Apache-2.0
+	makedepends = cmake
+	makedepends = doxygen
+	makedepends = gz-cmake=4
+	makedepends = pybind11
+	makedepends = python
+	makedepends = ruby
+	depends = tinyxml2
+	depends = urdfdom
+	depends = gz-math=8
+	depends = gz-utils=3
+	provides = sdformat=15
+	source = https://github.com/gazebosim/sdformat/archive/sdformat15_15.4.0.tar.gz
+	sha256sums = 8133bc8c3fd10e5445b6e7e44e25fd5c0cfceb362c12e06d8794f45a5d2bf06e
+
+pkgname = sdformat15

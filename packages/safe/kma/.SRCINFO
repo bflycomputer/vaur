@@ -1,0 +1,14 @@
+pkgbase = kma
+	pkgdesc = An ultra-fast mapping method designed to map raw reads directly against redundant databases using seed and extend.
+	pkgver = 1.7.1
+	pkgrel = 1
+	url = https://bitbucket.org/genomicepidemiology/kma/src/master/
+	arch = x86_64
+	license = Apache-2.0
+	makedepends = git
+	depends = zlib
+	depends = glibc
+	source = kma::git+https://bitbucket.org/genomicepidemiology/kma.git#tag=1.7.1
+	sha256sums = f8bfe4886c9919755e295e401fbecace85f522517bec6cb894d7c64d58833b83
+
+pkgname = kma

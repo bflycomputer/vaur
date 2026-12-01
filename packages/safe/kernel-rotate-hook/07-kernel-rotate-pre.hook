@@ -1,0 +1,18 @@
+[Trigger]
+Type = Package
+Operation = Install
+Operation = Upgrade
+Target = linux
+Target = linux-*
+Target = !linux-*-headers
+Target = dracut
+Target = dracut-*
+Target = mkinitcpio
+Target = mkinitcpio-*
+
+[Action]
+Description = Saving Linux kernel...
+When = PreTransaction
+Depends = coreutils
+Exec = /usr/share/libalpm/scripts/kernel-rotate.sh
+NeedsTargets

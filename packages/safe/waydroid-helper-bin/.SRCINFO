@@ -1,0 +1,23 @@
+pkgbase = waydroid-helper-bin
+	pkgdesc = GUI application for Waydroid configuration and extension installation (upstream AppImage)
+	pkgver = 0.2.9
+	pkgrel = 3
+	url = https://github.com/waydroid-helper/waydroid-helper
+	arch = x86_64
+	license = GPL-3.0-or-later
+	depends = glibc
+	depends = wayland
+	depends = libxcb
+	depends = polkit
+	depends = hicolor-icon-theme
+	optdepends = bindfs: shared folders support
+	optdepends = waydroid: the container this tool configures
+	provides = waydroid-helper
+	conflicts = waydroid-helper
+	noextract = waydroid-helper-bin-0.2.9.AppImage
+	options = !strip
+	options = !debug
+	source = waydroid-helper-bin-0.2.9.AppImage::https://github.com/waydroid-helper/waydroid-helper/releases/download/v0.2.9/waydroid-helper-0.2.9-x86_64.AppImage
+	sha256sums = 4e477a02f7fb52e879aec3ab582995ccb3d2003dce24d9e3e71ea7576b12ac33
+
+pkgname = waydroid-helper-bin

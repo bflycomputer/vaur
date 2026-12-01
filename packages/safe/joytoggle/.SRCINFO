@@ -1,0 +1,18 @@
+pkgbase = joytoggle
+	pkgdesc = Enable or disable joystick and sim controller devices without unplugging
+	pkgver = 1.0.2
+	pkgrel = 1
+	url = https://github.com/Mirkko/joytoggle
+	install = joytoggle.install
+	arch = any
+	license = GPL3
+	depends = python
+	depends = python-gobject
+	depends = gtk4
+	depends = libadwaita
+	depends = polkit
+	depends = systemd
+	source = joytoggle-1.0.2.tar.gz::https://github.com/Mirkko/joytoggle/archive/refs/tags/v1.0.2.tar.gz
+	sha256sums = 8c0795337529206dcbeb5a895e126540e75456c5f8ea479f621f71e7c091ef42
+
+pkgname = joytoggle

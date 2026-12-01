@@ -1,0 +1,25 @@
+pkgbase = r-consensusseeker
+	pkgdesc = Detection of consensus regions inside a group of experiences using genomic positions and genomic ranges
+	pkgver = 1.40.0
+	pkgrel = 1
+	url = https://bioconductor.org/packages/consensusSeekeR
+	arch = any
+	license = Artistic2.0
+	depends = r
+	depends = r-biocgenerics
+	depends = r-biocparallel
+	depends = r-genomeinfodb
+	depends = r-genomicranges
+	depends = r-iranges
+	depends = r-rtracklayer
+	depends = r-s4vectors
+	depends = r-stringr
+	optdepends = r-biocstyle
+	optdepends = r-ggplot2
+	optdepends = r-knitr
+	optdepends = r-rmarkdown
+	optdepends = r-runit
+	source = https://bioconductor.org/packages/release/bioc/src/contrib/consensusSeekeR_1.40.0.tar.gz
+	sha256sums = 02c0ccb32a66f64e00518e8cdaba33421097b66011c34f590940791f495475ce
+
+pkgname = r-consensusseeker

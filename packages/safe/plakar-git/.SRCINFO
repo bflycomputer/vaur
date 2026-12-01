@@ -1,0 +1,18 @@
+pkgbase = plakar-git
+	pkgdesc = Backup for lazy^W smart engineers.
+	pkgver = 1.0.3.r384.gd77c14a2
+	pkgrel = 1
+	url = https://plakar.io/
+	arch = x86_64
+	arch = armv7l
+	arch = armv7h
+	arch = aarch64
+	license = ISC
+	makedepends = go
+	makedepends = fuse2
+	provides = plakar
+	conflicts = plakar
+	source = plakar::git+https://github.com/PlakarKorp/plakar#branch=main
+	sha256sums = SKIP
+
+pkgname = plakar-git

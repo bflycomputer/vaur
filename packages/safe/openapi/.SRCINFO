@@ -1,0 +1,14 @@
+pkgbase = openapi
+	pkgdesc = CLI for working with OpenAPI, Swagger, Arazzo and Overlay documents
+	pkgver = 1.28.0
+	pkgrel = 1
+	url = https://github.com/speakeasy-api/openapi
+	arch = x86_64
+	arch = aarch64
+	license = MIT
+	makedepends = go
+	depends = glibc
+	source = openapi-1.28.0.tar.gz::https://github.com/speakeasy-api/openapi/archive/refs/tags/v1.28.0.tar.gz
+	sha256sums = 0b3bca16d6cb1b678d513e97d7298a10aaf93ddf16508c254b26b14039a3397a
+
+pkgname = openapi

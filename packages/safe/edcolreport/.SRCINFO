@@ -1,0 +1,22 @@
+pkgbase = edcolreport
+	pkgdesc = Report Elite Dangerous colonization progress to ravencolonial.com
+	pkgver = 0.4.1
+	pkgrel = 1
+	url = https://github.com/pequalsnp/ed-colonization-reporter
+	arch = x86_64
+	arch = aarch64
+	license = MIT
+	makedepends = go
+	makedepends = pkgconf
+	depends = hicolor-icon-theme
+	depends = libglvnd
+	depends = libxcursor
+	depends = libxrandr
+	depends = libxinerama
+	depends = libxi
+	depends = libxxf86vm
+	depends = fontconfig
+	source = edcolreport-0.4.1.tar.gz::https://github.com/pequalsnp/ed-colonization-reporter/archive/refs/tags/v0.4.1.tar.gz
+	sha256sums = 8fa145d9222dd9e3be632bb4350da39840e6a68d86fca87d9b81e15ef84753f3
+
+pkgname = edcolreport

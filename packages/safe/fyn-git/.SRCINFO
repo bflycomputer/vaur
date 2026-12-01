@@ -1,0 +1,39 @@
+pkgbase = fyn-git
+	pkgdesc = extremely fast Python package installer and resolver (fork of uv) - git version
+	pkgver = 0.10.14
+	pkgrel = 1
+	url = https://github.com/duriantaco/fyn
+	arch = x86_64
+	license = MIT
+	license = Apache-2.0
+	makedepends = cargo
+	makedepends = cmake
+	makedepends = git
+	makedepends = maturin
+	makedepends = python-installer
+	makedepends = xz
+	depends = bzip2
+	depends = gcc-libs
+	depends = glibc
+	options = !lto
+	source = git+https://github.com/duriantaco/fyn.git
+	sha256sums = SKIP
+
+pkgname = fyn-git
+	depends = gcc-libs
+	depends = glibc
+	depends = bzip2
+
+pkgname = python-fyn-git
+	pkgdesc = extremely fast Python package installer and resolver (fork of uv) - git version - Python wrapper
+	depends = python
+	depends = fyn-git=0.10.14
+
+pkgname = python-fyn-git-build
+	pkgdesc = extremely fast Python package installer and resolver (fork of uv) - git version - Python build backend
+	groups = python-build-backend
+	depends = bzip2
+	depends = gcc-libs
+	depends = glibc
+	depends = python
+	depends = xz

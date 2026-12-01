@@ -1,0 +1,21 @@
+pkgbase = bab
+	pkgdesc = Task runner for defining project commands in YAML
+	pkgver = 0.8.2
+	pkgrel = 1
+	url = https://github.com/bab-sh/bab
+	arch = aarch64
+	arch = x86_64
+	license = MIT
+	optdepends = bash-completion: for bash completions
+	optdepends = zsh: for zsh completions
+	optdepends = fish: for fish completions
+	depends = glibc
+	makedepends = go
+	makedepends = git
+	conflicts = bab-bin
+	provides = bab
+	
+	source = bab_0.8.2.tar.gz::https://github.com/bab-sh/bab/releases/download/v0.8.2/bab-0.8.2.tar.gz
+	sha256sums = 93e869691b0288b3302b0265d9ec0d9996d8de08ae40a065081e145818533a77
+	
+pkgname = bab

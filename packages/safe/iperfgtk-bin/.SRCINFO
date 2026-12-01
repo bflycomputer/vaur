@@ -1,0 +1,23 @@
+pkgbase = iperfgtk-bin
+	pkgdesc = Modern native GTK4/libadwaita frontend for iperf3 with an analog VU-meter (prebuilt binary)
+	pkgver = 0.1.2
+	pkgrel = 1
+	url = https://github.com/prietus/iperfgtk
+	arch = x86_64
+	arch = aarch64
+	license = MIT
+	depends = gtk4
+	depends = libadwaita
+	depends = iperf3
+	depends = gcc-libs
+	depends = glibc
+	provides = iperfgtk=0.1.2
+	conflicts = iperfgtk
+	source = iperfgtk-0.1.2.tar.gz::https://github.com/prietus/iperfgtk/archive/refs/tags/v0.1.2.tar.gz
+	sha256sums = 80d8ef8f85ab9852b74f8f8b2e12d36c063f818964b14803e709645d80f4ce3f
+	source_x86_64 = iperf_rust-0.1.2-x86_64::https://github.com/prietus/iperfgtk/releases/download/v0.1.2/iperf_rust-linux-x86_64
+	sha256sums_x86_64 = 58f97c7a545a9fa843acfe3e4c44d690393bb439bdb7a05a459cb84d8b7e0b84
+	source_aarch64 = iperf_rust-0.1.2-aarch64::https://github.com/prietus/iperfgtk/releases/download/v0.1.2/iperf_rust-linux-arm64
+	sha256sums_aarch64 = f9400ed710ac9b7b972d4d9e3e696840cb0b15b123c04170847ac8f9cc17baf4
+
+pkgname = iperfgtk-bin

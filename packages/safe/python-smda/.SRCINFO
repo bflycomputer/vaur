@@ -1,0 +1,26 @@
+pkgbase = python-smda
+	pkgdesc = Recursive diassembler optimized for CFG recovery from memory dumps
+	pkgver = 5.0.2
+	pkgrel = 1
+	url = https://github.com/danielplohmann/smda
+	arch = any
+	license = BSD-2-Clause
+	checkdepends = python-hypothesis
+	checkdepends = python-pytest
+	checkdepends = python-tqdm
+	makedepends = python-build
+	makedepends = python-installer
+	makedepends = python-wheel
+	makedepends = python-setuptools
+	depends = python
+	depends = python-capstone
+	depends = python-demangle
+	depends = python-dncil
+	depends = python-dnfile
+	depends = python-purepdb
+	depends = python-pycxxfilt
+	depends = lief
+	source = python-smda-5.0.2.tar.gz::https://github.com/danielplohmann/smda/archive/v5.0.2.tar.gz
+	sha256sums = 58d397945f2957cc67dfb89e24c2caf0ca22dc0e5c13a4730bb80ca2b42ceaa0
+
+pkgname = python-smda

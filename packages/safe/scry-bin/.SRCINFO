@@ -1,0 +1,16 @@
+pkgbase = scry-bin
+	pkgdesc = A terminal email client with a browser viewer
+	pkgver = 0.3.0
+	pkgrel = 1
+	url = https://github.com/siliconwitch/scry
+	license = MIT
+	conflicts = scry
+	provides = scry
+	arch = aarch64
+	source_aarch64 = scry-bin_0.3.0_aarch64.tar.gz::https://github.com/siliconwitch/scry/releases/download/v0.3.0/scry_0.3.0_linux_arm64.tar.gz
+	sha256sums_aarch64 = 8103b3aea83a44fdc4b18c02541fb1e8fdc8385632d0215adad9f35ef5401d2c
+	arch = x86_64
+	source_x86_64 = scry-bin_0.3.0_x86_64.tar.gz::https://github.com/siliconwitch/scry/releases/download/v0.3.0/scry_0.3.0_linux_amd64.tar.gz
+	sha256sums_x86_64 = caabab8eda8b827d1a269527ff9736380e54c5f19a40b9ef64d3be792ec6c220
+	
+pkgname = scry-bin

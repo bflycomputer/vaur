@@ -1,0 +1,14 @@
+pkgbase = cosmurgy
+	pkgdesc = Infrastructure mutator and state tracker
+	pkgver = 0.2.0
+	pkgrel = 1
+	url = https://github.com/hspak/cosmurgy
+	arch = x86_64
+	license = MIT
+	makedepends = go>=1.25.0
+	depends = ca-certificates
+	options = !debug
+	source = cosmurgy-0.2.0.tar.gz::https://github.com/hspak/cosmurgy/archive/refs/tags/0.2.0.tar.gz
+	sha256sums = bf4ce469f1a25cb398383954ab578aaa3c20ae15975e7056b1d460a8cabd769a
+
+pkgname = cosmurgy

@@ -1,0 +1,27 @@
+pkgbase = godl
+	pkgdesc = Godot project and version manager
+	pkgver = 1.4.4
+	pkgrel = 2
+	url = https://codeberg.org/fishn/godl
+	arch = x86_64
+	license = MIT
+	makedepends = cmake
+	makedepends = extra-cmake-modules
+	depends = git
+	depends = qt6-base
+	depends = qt6-svg
+	depends = qt6-imageformats
+	depends = kcoreaddons
+	depends = kconfig
+	depends = kconfigwidgets
+	depends = karchive
+	depends = kwidgetsaddons
+	depends = kxmlgui
+	depends = kcolorscheme
+	optdepends = scons: for godot-cpp project development
+	source = git+https://codeberg.org/fishn/godl.git#commit=68ed989ac8ef827434240881411ac31297d92861&tag=v1.4.4
+	source = git+https://invent.kde.org/fishy/kitemviews#commit=2ff9b54452e3218f5eb0c030a4f6633cb8aa9faf
+	sha256sums = SKIP
+	sha256sums = SKIP
+
+pkgname = godl

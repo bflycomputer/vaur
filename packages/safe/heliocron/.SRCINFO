@@ -1,0 +1,17 @@
+pkgbase = heliocron
+	pkgdesc = Execute tasks relative to sunset, sunrise and other such solar events
+	pkgver = 1.0.0
+	pkgrel = 1
+	url = https://github.com/mfreeborn/heliocron
+	arch = x86_64
+	arch = aarch64
+	license = Apache-2.0
+	license = MIT
+	makedepends = cargo
+	depends = glibc
+	depends = libgcc
+	provides = heliocron
+	source = heliocron-1.0.0.tar.gz::https://github.com/mfreeborn/heliocron/archive/refs/tags/v1.0.0.tar.gz
+	b2sums = 82da28397b4f36aee1412d76653a68b116c44c801a6d0917bff2c77f2429cd8abfa37554795d1bb88472994f9af54612189dcfcabd247fb050c273293ecd87ba
+
+pkgname = heliocron

@@ -1,0 +1,20 @@
+pkgbase = exhale-git
+	pkgdesc = Open source xHE-AAC encoder
+	pkgver = 1.2.2.r3.gc33cf75
+	pkgrel = 1
+	url = https://gitlab.com/ecodis/exhale
+	arch = i686
+	arch = x86_64
+	license = LicenseRef-exhale
+	makedepends = git
+	makedepends = cmake
+	depends = glibc
+	depends = libgcc
+	depends = libstdc++
+	provides = exhale=1.2.2.r3.gc33cf75
+	provides = libexhale.so
+	conflicts = exhale
+	source = git+https://gitlab.com/ecodis/exhale.git
+	sha256sums = SKIP
+
+pkgname = exhale-git

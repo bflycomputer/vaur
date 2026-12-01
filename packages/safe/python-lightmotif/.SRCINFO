@@ -1,0 +1,20 @@
+pkgbase = python-lightmotif
+	pkgdesc = PyO3 bindings and Python interface to lightmotif, a library for platform-accelerated biological motif scanning using position weight matrices.
+	pkgver = 0.10.1
+	pkgrel = 1
+	url = https://github.com/althonos/lightmotif
+	arch = i686
+	arch = pentium4
+	arch = x86_64
+	arch = armv7h
+	arch = aarch64
+	license = MIT OR GPL-3.0-or-later
+	makedepends = python-setuptools
+	makedepends = python-build
+	makedepends = python-installer
+	makedepends = cargo
+	depends = python
+	source = https://files.pythonhosted.org/packages/source/l/lightmotif/lightmotif-0.10.1.tar.gz
+	sha256sums = 21728515d4340bf3802d38e9a34c4352b2710ce64eb65f58052a60c826095b77
+
+pkgname = python-lightmotif

@@ -1,0 +1,25 @@
+pkgbase = papdieo-bin
+	pkgdesc = Hyprland-compatible wallpaper management CLI (prebuilt binary)
+	pkgver = 0.2.3
+	pkgrel = 1
+	url = https://github.com/xiaotinglian/papdieo
+	arch = x86_64
+	arch = aarch64
+	license = MIT
+	depends = gstreamer
+	depends = gst-plugins-base
+	depends = gst-plugins-good
+	depends = gst-plugins-bad
+	depends = gst-plugins-ugly
+	depends = gst-libav
+	depends = wayland
+	depends = hyprland
+	provides = papdieo
+	conflicts = papdieo
+	conflicts = papdieo-git
+	source_x86_64 = https://github.com/xiaotinglian/papdieo/releases/download/v0.2.3/papdieo-v0.2.3-linux-x86_64.tar.gz
+	sha256sums_x86_64 = 07949c6b194d6d28187adb668975367bb99feb86fb9aac1aad84ece354a3b540
+	source_aarch64 = https://github.com/xiaotinglian/papdieo/releases/download/v0.2.3/papdieo-v0.2.3-linux-aarch64.tar.gz
+	sha256sums_aarch64 = 09cefc6e5453496597145c96dd9b434d711bd31024ce0703d21c7cbebac76193
+
+pkgname = papdieo-bin

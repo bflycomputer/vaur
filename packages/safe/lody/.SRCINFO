@@ -1,0 +1,25 @@
+pkgbase = lody
+	pkgdesc = Lody Desktop - run AI coding agents in parallel with isolated Git worktrees, live diff review and GitHub integration
+	pkgver = 0.115.1
+	pkgrel = 1
+	url = https://lody.ai/home
+	arch = x86_64
+	license = custom
+	makedepends = libarchive
+	depends = alsa-lib
+	depends = avahi
+	depends = dbus
+	depends = gtk3
+	depends = libnotify
+	depends = nss
+	depends = libxss
+	depends = libxtst
+	depends = xdg-utils
+	depends = at-spi2-core
+	depends = util-linux-libs
+	depends = libsecret
+	optdepends = libappindicator: system tray support
+	source = Lody-0.115.1-amd64.deb::https://updates.lody.ai/production/Lody-0.115.1-amd64.deb
+	sha256sums = ff58293474652040c226b9fd5837442e6a3de13cd9bed86ef87d1dbbc99d4e22
+
+pkgname = lody

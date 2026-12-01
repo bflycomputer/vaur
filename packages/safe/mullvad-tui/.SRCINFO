@@ -1,0 +1,18 @@
+pkgbase = mullvad-tui
+	pkgdesc = Terminal user interface for mullvad-vpn
+	pkgver = 0.10.1
+	pkgrel = 1
+	url = https://github.com/d10n/mullvad-tui
+	arch = x86_64
+	license = GPL-3.0-or-later
+	makedepends = cargo
+	makedepends = protobuf
+	depends = mullvad-vpn
+	options = !lto
+	options = !debug
+	source = mullvad-tui-v0.10.1.tar.gz::https://github.com/d10n/mullvad-tui/archive/refs/tags/v0.10.1.tar.gz
+	source = mullvadvpn-app-dc6607c9452b50ca6ee51faedc0ebc7fe07f86cf.tar.gz::https://github.com/mullvad/mullvadvpn-app/archive/dc6607c9452b50ca6ee51faedc0ebc7fe07f86cf.tar.gz
+	sha256sums = ccb23cc30994c4d3a9ee0e79c005083aaba3848148d23313ea18058d9947e067
+	sha256sums = 1075deb7b5497fc63658314c5557e30157353d12e300b932327cf9b54f984214
+
+pkgname = mullvad-tui

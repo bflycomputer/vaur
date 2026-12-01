@@ -1,0 +1,22 @@
+pkgbase = tanuki3ds
+	pkgdesc = 3DS Emulator
+	pkgver = 0.5.1
+	pkgrel = 1
+	url = https://github.com/burhanr13/Tanuki3DS
+	arch = x86_64
+	license = GPL3
+	makedepends = clang
+	depends = sdl3
+	depends = capstone
+	depends = cglm
+	depends = libfdk-aac
+	depends = xbyak
+	depends = xxhash
+	source = https://github.com/burhanr13/Tanuki3DS/archive/refs/tags/v0.5.1.tar.gz
+	source = Tanuki3DS.desktop
+	source = Makefile.patch
+	sha256sums = 2bdd66958f1fd7daae1549ea15aa0689e3cd7cfc89a03f1b2d83f8a77a000f48
+	sha256sums = 1e15778ca01e327a0dc4f51a13111b590afac1aeb23102f109e7b8733460abcb
+	sha256sums = 525b3b90dd1bfb2e851c8483c42bd33f133a62a4bf8ac80bf3b017da8e132132
+
+pkgname = tanuki3ds

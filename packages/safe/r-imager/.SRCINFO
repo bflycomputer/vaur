@@ -1,0 +1,35 @@
+pkgbase = r-imager
+	pkgdesc = Image Processing Library Based on 'CImg'
+	pkgver = 1.0.8
+	pkgrel = 1
+	url = https://cran.r-project.org/package=imager
+	arch = x86_64
+	license = LGPL
+	depends = r
+	depends = r-downloader
+	depends = r-igraph
+	depends = r-jpeg
+	depends = r-magrittr
+	depends = r-png
+	depends = r-purrr
+	depends = r-rcpp
+	depends = r-readbitmap
+	depends = r-stringr
+	depends = fftw
+	depends = libtiff
+	depends = gcc
+	depends = xorg-server
+	optdepends = r-cairo
+	optdepends = r-dplyr
+	optdepends = r-ggplot2
+	optdepends = r-knitr
+	optdepends = r-magick
+	optdepends = r-raster
+	optdepends = r-rmarkdown
+	optdepends = r-scales
+	optdepends = r-spatstat.geom
+	optdepends = r-testthat
+	source = https://cran.r-project.org/src/contrib/imager_1.0.8.tar.gz
+	sha256sums = 5ca88c253f320ad272df8cf7fc97be2f8442f942eb15d3526b44b805354b33b4
+
+pkgname = r-imager

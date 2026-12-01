@@ -1,0 +1,20 @@
+pkgbase = fauxput-bin
+	pkgdesc = Manage virtual displays on Linux (prebuilt binary)
+	pkgver = 0.8.0
+	pkgrel = 1
+	url = https://github.com/bdelwood/fauxput
+	install = fauxput.install
+	arch = x86_64
+	license = MIT
+	depends = bash
+	depends = libcap
+	depends = libxcvt
+	depends = util-linux
+	depends = wayland
+	optdepends = sunshine: game-streaming server integration (see /usr/share/fauxput/)
+	provides = fauxput=0.8.0
+	conflicts = fauxput
+	source = fauxput-0.8.0-x86_64-unknown-linux-gnu.tar.gz::https://github.com/bdelwood/fauxput/releases/download/v0.8.0/fauxput-v0.8.0-x86_64-unknown-linux-gnu.tar.gz
+	sha256sums = 33a00df7b762d2433ecbec4d8f318444087c9be65e58b6783f81d8f56a7907f7
+
+pkgname = fauxput-bin

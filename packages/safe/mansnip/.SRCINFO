@@ -1,0 +1,16 @@
+pkgbase = mansnip
+	pkgdesc = The universal manual indexer
+	pkgver = 0.6.7
+	pkgrel = 1
+	url = https://github.com/day50-dev/llm-manpage-tool
+	arch = any
+	license = MIT
+	makedepends = python-build
+	makedepends = python-installer
+	makedepends = python-setuptools
+	depends = python>=3.2
+	optdepends = python-mcp: mcp server support
+	source = llm-manpage-tool-0.6.7.tar.gz::https://github.com/day50-dev/llm-manpage-tool/archive/refs/tags/v0.6.7.tar.gz
+	sha256sums = ea9ed0f695eafabf7407409a598ef9060d7775f0908cd3b6337bf61918670de2
+
+pkgname = mansnip

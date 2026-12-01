@@ -1,0 +1,18 @@
+pkgbase = typr
+	pkgdesc = A modern type system for R
+	pkgver = 0.6.2
+	pkgrel = 1
+	url = https://github.com/we-data-ch/typr
+	arch = x86_64
+	arch = aarch64
+	license = Apache-2.0
+	makedepends = rust
+	depends = libgcc
+	depends = glibc
+	conflicts = typr-bin
+	options = !lto
+	options = !debug
+	source = typr-0.6.2.tar.gz::https://github.com/we-data-ch/typr/archive/v0.6.2.tar.gz
+	sha512sums = 59a8fb8fc5990416ba3bd139b63852b7c218eca21ba22a42c6215ff7d335c06cf9c1948ccd4e706181e76c236cd072daf191769dbbe9cce4953b0479c981914a
+
+pkgname = typr

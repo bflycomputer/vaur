@@ -1,0 +1,21 @@
+pkgbase = lungo-git
+	pkgdesc = A simple systray applet to prevent the system from going idle or suspending on demand (git version)
+	pkgver = 1.0.5.r31.83a5d4f
+	pkgrel = 1
+	url = https://github.com/Antiz96/lungo
+	arch = x86_64
+	arch = aarch64
+	license = GPL-3.0-or-later
+	makedepends = cargo
+	makedepends = git
+	makedepends = scdoc
+	depends = glibc
+	depends = libgcc
+	depends = systemd
+	depends = hicolor-icon-theme
+	provides = lungo
+	conflicts = lungo
+	source = git+https://github.com/Antiz96/lungo.git
+	sha256sums = SKIP
+
+pkgname = lungo-git

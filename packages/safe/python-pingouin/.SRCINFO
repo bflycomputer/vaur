@@ -1,0 +1,27 @@
+pkgbase = python-pingouin
+	pkgdesc = Statistical package for Python
+	pkgver = 0.7.0
+	pkgrel = 1
+	url = https://pingouin-stats.org/build/html/index.html
+	arch = any
+	license = GPL3
+	checkdepends = python-pytest
+	makedepends = python-build
+	makedepends = python-installer
+	makedepends = python-wheel
+	makedepends = python-setuptools
+	depends = python
+	depends = python-numpy
+	depends = python-scipy
+	depends = python-pandas
+	depends = python-matplotlib
+	depends = python-seaborn
+	depends = python-statsmodels
+	depends = python-scikit-learn
+	depends = python-pandas-flavor
+	depends = python-tabulate
+	depends = python-mpmath
+	source = https://files.pythonhosted.org/packages/source/p/pingouin/pingouin-0.7.0.tar.gz
+	sha256sums = 19d180d2fe9663ec91908f3bf6c81cef32564f55c34aa186ad5b2cd9cad33ee3
+
+pkgname = python-pingouin

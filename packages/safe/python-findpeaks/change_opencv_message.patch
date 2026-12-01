@@ -1,0 +1,16 @@
+--- findpeaks/stats.py
++++ findpeaks/stats.py
+@@ -41,11 +41,8 @@
+ # %% Import cv2
+ def _import_cv2():
+     # Only for 2D images required
+-    try:
+-        import cv2
+-        return cv2
+-    except:
+-        raise ImportError('cv2 must be installed manually. Try to: <pip install opencv-python> or <pip install opencv-python-headless>')
++    import cv2
++    return cv2
+ 
+ 
+ # %% Scaling

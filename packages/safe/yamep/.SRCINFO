@@ -1,0 +1,22 @@
+pkgbase = yamep
+	pkgdesc = Yet Another Markdown Editor & Preview
+	pkgver = 2.1.1
+	pkgrel = 1
+	url = https://github.com/itstomsh/yamep
+	arch = any
+	license = GPL-3.0-or-later
+	makedepends = python-build
+	makedepends = python-installer
+	makedepends = python-setuptools
+	makedepends = python-wheel
+	depends = python
+	depends = pyside6
+	depends = qt6-webengine
+	depends = python-markdown
+	depends = python-platformdirs
+	depends = python-pymdown-extensions
+	depends = python-pygments
+	source = yamep-2.1.1.tar.gz::https://github.com/itstomsh/yamep/archive/refs/tags/v2.1.1.tar.gz
+	sha256sums = c20109750caf819ec2db75e107295ded85a5d1a751e6ef419af7f11e1d8c82d7
+
+pkgname = yamep

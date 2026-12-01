@@ -1,0 +1,21 @@
+pkgbase = proton-command-center-git
+	pkgdesc = Per-game launch options, Proton selection, DLSS/FSR DLL management, native Ultra+ and RHI (ReShade/OptiScaler/DXVK) mod install, and controller navigation for Steam on Linux (git version)
+	pkgver = 1.27.0.r1.g36b59cd
+	pkgrel = 1
+	url = https://github.com/mrcgibb9876-hash/proton_command_center
+	arch = any
+	license = MIT
+	makedepends = git
+	depends = python
+	depends = xdg-utils
+	depends = curl
+	optdepends = steam: the storefront this manages (required in practice)
+	optdepends = mangohud: performance overlay toggle
+	optdepends = nvidia-utils: DLSS DLL management and driver-aware compile tracking
+	optdepends = 7zip: OptiScaler, DXVK Lilium HDR, and some shader packs (e.g. Lilium HDR Shaders) - all ship as .7z
+	provides = proton-command-center
+	conflicts = proton-command-center
+	source = proton-command-center::git+https://github.com/mrcgibb9876-hash/proton_command_center.git
+	sha256sums = SKIP
+
+pkgname = proton-command-center-git

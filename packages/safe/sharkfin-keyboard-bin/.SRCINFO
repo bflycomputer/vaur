@@ -1,0 +1,26 @@
+pkgbase = sharkfin-keyboard-bin
+	pkgdesc = Configurator for Attack Shark and other ROYUAN keyboards
+	pkgver = 0.12.1
+	pkgrel = 1
+	url = https://github.com/dniminenn/sharkfin
+	arch = x86_64
+	license = GPL-3.0-or-later
+	depends = cairo
+	depends = dbus
+	depends = gdk-pixbuf2
+	depends = glib2
+	depends = glibc
+	depends = gtk3
+	depends = hicolor-icon-theme
+	depends = libgcc
+	depends = libsoup3
+	depends = systemd-libs
+	depends = webkit2gtk-4.1
+	provides = sharkfin-keyboard
+	conflicts = sharkfin-keyboard
+	conflicts = sharkfin
+	options = !debug
+	source_x86_64 = https://github.com/dniminenn/sharkfin/releases/download/v0.12.1/sharkfin_0.12.1_amd64.deb
+	b2sums_x86_64 = 8ac43c3eb5afc7a73f0f47bb06c8e2dc4e5e54005438a26796df03e63b2defe681c9f4b24132604ef344c5590ed2fed80541cfbf05f2363aec9ae99d7342e205
+
+pkgname = sharkfin-keyboard-bin

@@ -1,0 +1,20 @@
+pkgbase = nono
+	pkgdesc = Omron LUNA-I/LUNA-88K, Sharp X68030, and NEWS NWS-1750 emulator
+	pkgver = 1.8.4
+	pkgrel = 1
+	url = http://www.pastel-flower.jp/~isaki/nono
+	arch = x86_64
+	license = custom
+	makedepends = bmake
+	makedepends = freebsd-mk
+	makedepends = gettext
+	depends = alsa-lib
+	depends = libbsd
+	depends = libkqueue
+	depends = libslirp
+	depends = termcap
+	depends = wxwidgets-gtk3
+	source = http://www.pastel-flower.jp/~isaki/nono/archive/nono-1.8.4.tar.gz
+	b2sums = 5a3766d0fcf7bd8850f0250b6038ca040051c3218508e74eb06ece850aa0aabf08847e6114db52170b19cf99e0a38dcea40d8188ab34bcb8237a74cf33c6035e
+
+pkgname = nono

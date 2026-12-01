@@ -1,0 +1,21 @@
+pkgbase = bigwebapp-manager
+	pkgdesc = BigLinux WebApps - Web applications manager with automatic icon fetching
+	pkgver = r100.g1234567
+	pkgrel = 1
+	url = https://github.com/biglinux/biglinux-webapps
+	arch = x86_64
+	license = GPL-3.0-or-later
+	makedepends = git
+	makedepends = rust
+	makedepends = cargo
+	depends = gtk4
+	depends = libadwaita
+	depends = webkitgtk-6.0
+	depends = gettext
+	depends = openssl
+	provides = biglinux-webapps
+	conflicts = biglinux-webapps
+	source = git+https://github.com/biglinux/biglinux-webapps.git
+	sha256sums = SKIP
+
+pkgname = bigwebapp-manager

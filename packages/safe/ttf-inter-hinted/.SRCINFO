@@ -1,0 +1,30 @@
+pkgbase = ttf-inter-hinted
+	pkgdesc = Inter, a typeface designed for UI legibility, tuned with fonttune (optionally Nerd Fonts patched)
+	pkgver = 4.1
+	pkgrel = 8
+	url = https://rsms.me/inter/
+	arch = any
+	license = OFL-1.1
+	makedepends = git
+	makedepends = python
+	makedepends = python-fonttools
+	makedepends = python-skia-pathops
+	makedepends = fontforge
+	makedepends = parallel
+	makedepends = ttfautohint
+	provides = inter-font
+	conflicts = inter-font
+	conflicts = interui-ttf-hinted
+	replaces = interui-ttf-hinted
+	noextract = font-patcher-3.5.1.zip
+	options = !strip
+	source = Inter-4.1.zip::https://github.com/rsms/inter/releases/download/v4.1/Inter-4.1.zip
+	source = font-patcher-3.5.1.zip::https://github.com/ryanoasis/nerd-fonts/releases/download/v3.5.1/FontPatcher.zip
+	source = LICENSE-4.1.txt::https://raw.githubusercontent.com/rsms/inter/v4.1/LICENSE.txt
+	source = fonttune::git+https://github.com/gaou-piou/fonttune.git#branch=main
+	sha256sums = 9883fdd4a49d4fb66bd8177ba6625ef9a64aa45899767dde3d36aa425756b11e
+	sha256sums = 42bcb32145499a35732274c7fc48deb434ad0d2e0e118f98527c1479c6fa251a
+	sha256sums = 262481e844521b326f5ecd053e59b98c8b2da78c8ee1bdbb6e8174305e54935a
+	sha256sums = SKIP
+
+pkgname = ttf-inter-hinted

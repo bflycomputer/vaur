@@ -1,0 +1,27 @@
+pkgbase = rustgrid-bin
+	pkgdesc = Native database GUI for SQL and Redis, built in Rust without WebView
+	pkgver = 0.1.16
+	pkgrel = 1
+	url = https://github.com/yisier/rustgrid
+	arch = x86_64
+	arch = aarch64
+	license = Apache-2.0
+	depends = glibc
+	depends = gcc-libs
+	depends = libxkbcommon
+	depends = libxkbcommon-x11
+	depends = libxcb
+	optdepends = noto-fonts: CJK fonts used by the database table view
+	optdepends = ttf-dejavu: monospace font for the editor
+	provides = rustgrid
+	conflicts = rustgrid
+	options = !strip
+	options = !debug
+	source = rustgrid-icon.png::https://raw.githubusercontent.com/yisier/rustgrid/v0.1.6/crates/rustgrid-app/assets/logo.png
+	sha256sums = e8c73449133ba38031be6d0b6c56b18f7333293794f9853000fba295eda67d34
+	source_x86_64 = RustGrid-0.1.16-linux-x64.tar.gz::https://github.com/yisier/rustgrid/releases/download/v0.1.16/RustGrid-0.1.16-linux-x64.tar.gz
+	sha256sums_x86_64 = aec0fc99942dacad64452990629c5437fab09177b2ca1f49c2af136ff97dadb1
+	source_aarch64 = RustGrid-0.1.16-linux-arm64.tar.gz::https://github.com/yisier/rustgrid/releases/download/v0.1.16/RustGrid-0.1.16-linux-arm64.tar.gz
+	sha256sums_aarch64 = d39bf0e3e2b640731e43d011488940fc4635d34da632b081eaa0ac50073034d1
+
+pkgname = rustgrid-bin

@@ -1,0 +1,20 @@
+pkgbase = screenshot-niri
+	pkgdesc = Screenshot tool for niri compositor — normal and long/scroll capture with frozen-background selection overlay (prebuilt; x86_64 auto-selects v3/generic)
+	pkgver = 0.2.2
+	pkgrel = 1
+	url = https://github.com/xander-lin/screenshot-niri
+	arch = x86_64
+	arch = aarch64
+	license = MIT
+	conflicts = screenshot-plain
+	noextract = screenshot-niri-0.2.2-x86_64.tar.gz
+	noextract = screenshot-niri-0.2.2-x86_64-generic.tar.gz
+	noextract = screenshot-niri-0.2.2-aarch64.tar.gz
+	source_x86_64 = screenshot-niri-0.2.2-x86_64.tar.gz::https://github.com/xander-lin/screenshot-niri/releases/download/v0.2.2-niri/screenshot-niri-0.2.2-x86_64.tar.gz
+	source_x86_64 = screenshot-niri-0.2.2-x86_64-generic.tar.gz::https://github.com/xander-lin/screenshot-niri/releases/download/v0.2.2-niri/screenshot-niri-0.2.2-x86_64-generic.tar.gz
+	sha256sums_x86_64 = 5db404228402a6a8b6e4b78b3095d91fc1b596032699b323fb96e134c7694c40
+	sha256sums_x86_64 = 2957a54e92e8b715cd49d87611fae9053e0245178da165a399255656f1c6383c
+	source_aarch64 = screenshot-niri-0.2.2-aarch64.tar.gz::https://github.com/xander-lin/screenshot-niri/releases/download/v0.2.2-niri/screenshot-niri-0.2.2-aarch64.tar.gz
+	sha256sums_aarch64 = 037d54fda1224145834b1051fd82421750f2c0b07ed2e8a078781d84e464266a
+
+pkgname = screenshot-niri

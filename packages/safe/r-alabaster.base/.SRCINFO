@@ -1,0 +1,27 @@
+pkgbase = r-alabaster.base
+	pkgdesc = Save Bioconductor Objects to File
+	pkgver = 1.12.1
+	pkgrel = 1
+	url = https://bioconductor.org/packages/alabaster.base
+	arch = x86_64
+	license = MIT
+	makedepends = r-rhdf5lib
+	makedepends = r-assorthead
+	depends = r-alabaster.schemas
+	depends = r-jsonlite
+	depends = r-jsonvalidate
+	depends = r-rcpp
+	depends = r-rhdf5
+	depends = r-s4vectors
+	depends = zlib
+	optdepends = r-biocstyle
+	optdepends = r-digest
+	optdepends = r-knitr
+	optdepends = r-rmarkdown
+	optdepends = r-testthat
+	optdepends = r-alabaster.matrix
+	source = https://bioconductor.org/packages/release/bioc/src/contrib/alabaster.base_1.12.1.tar.gz
+	md5sums = 1067b05a2eee6d039feacb19f80cdcb8
+	b2sums = 9d9a568c08d5ade86ef498eeaddc6f1a2d3ffb8625a2027d25e45939a5994b3e362249bfda38674eed3c298bd4d01059ce8dedfabb594db0735f494d57753a91
+
+pkgname = r-alabaster.base

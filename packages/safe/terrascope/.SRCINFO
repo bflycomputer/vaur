@@ -1,0 +1,19 @@
+pkgbase = terrascope
+	pkgdesc = Braille-rendered terminal world map with live weather and aircraft
+	pkgver = 1.0.0
+	pkgrel = 1
+	url = https://github.com/a-shygun/terrascope
+	arch = any
+	license = MIT
+	makedepends = python-build
+	makedepends = python-installer
+	makedepends = python-hatchling
+	depends = python>=3.10
+	depends = python-numpy
+	depends = python-pillow
+	depends = python-yaml
+	depends = python-pyshp
+	source = terrascope-1.0.0.tar.gz::https://github.com/a-shygun/Terrascope/archive/refs/tags/v1.0.0.tar.gz
+	sha256sums = 1ea813231f5cadb24f22554a23acd3a7d284e178c0bd6ce84fa77153244b83a2
+
+pkgname = terrascope

@@ -1,0 +1,26 @@
+pkgbase = python-wailord
+	pkgdesc = Python library to interact with ORCA (rgpkgs batch/experiment shell)
+	pkgver = 0.2.0
+	pkgrel = 1
+	url = https://pypi.org/project/wailord/
+	arch = any
+	license = GPL-3.0-only
+	makedepends = python-build
+	makedepends = python-installer
+	makedepends = python-wheel
+	makedepends = python-hatchling
+	depends = python
+	depends = python-chemparseplot
+	depends = python-click
+	depends = python-cookiecutter
+	depends = python-numpy
+	depends = python-pandas
+	depends = python-parsimonious
+	depends = python-pint
+	depends = python-pint-pandas
+	depends = python-yaml
+	depends = python-rgpycrumbs
+	source = https://files.pythonhosted.org/packages/source/w/wailord/wailord-0.2.0.tar.gz
+	sha256 = e730674e04b80c557ba1825fe392bfcb3ce144f3a40223e1ad2e3e9c47864010
+
+pkgname = python-wailord

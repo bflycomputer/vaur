@@ -1,0 +1,25 @@
+pkgbase = r-crisprscore
+	pkgdesc = On-Target and Off-Target Scoring Algorithms for CRISPR gRNAs
+	pkgver = 1.16.0
+	pkgrel = 1
+	url = https://bioconductor.org/packages/crisprScore
+	arch = any
+	license = MIT
+	checkdepends = r-testthat
+	depends = r-biocgenerics
+	depends = r-biostrings
+	depends = r-crisprscoredata
+	depends = r-iranges
+	depends = r-randomforest
+	depends = r-reticulate
+	depends = r-stringr
+	depends = r-xvector
+	optdepends = r-biocstyle
+	optdepends = r-knitr
+	optdepends = r-rmarkdown
+	optdepends = r-testthat
+	source = https://bioconductor.org/packages/release/bioc/src/contrib/crisprScore_1.16.0.tar.gz
+	md5sums = 73d4799226f7ba3505f2372b6f648942
+	b2sums = 8c745e12ecd3a6f54b8131f189d55b506b0b8c635ae489f0a55881127b699c4a5dba2d685f1aec12652672b870afc0288157a0b44f11c9f3bceb5f9b8bf02433
+
+pkgname = r-crisprscore

@@ -1,0 +1,19 @@
+pkgbase = properdocs-theme-mkdocs
+	pkgdesc = 'mkdocs' theme for ProperDocs, originally made for MkDocs
+	pkgver = 1.6.7
+	pkgrel = 1
+	url = https://github.com/missinglinkelectronics/sphinxcontrib-globalsubs
+	arch = any
+	license = BSD-2-Clause
+	checkdepends = python-nose
+	makedepends = python-hatchling
+	makedepends = python-babel
+	makedepends = python-setuptools
+	makedepends = python-build
+	makedepends = python-installer
+	source = https://files.pythonhosted.org/packages/source/p/properdocs_theme_mkdocs/properdocs_theme_mkdocs-1.6.7.tar.gz
+	sha256sums = 2ed30991f096e4824ac3af24c13775e2120dd436038b264bb1396f2f3957c017
+
+pkgname = properdocs-theme-mkdocs
+	depends = properdocs
+	depends = python-babel

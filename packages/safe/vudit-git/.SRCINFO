@@ -1,0 +1,22 @@
+pkgbase = vudit-git
+	pkgdesc = A cross-platform desktop file viewer.(Use system-wide electron)
+	pkgver = r95.daa05bb
+	pkgrel = 1
+	url = https://github.com/praharshjain/Vudit-Desktop
+	arch = any
+	license = MIT
+	makedepends = npm
+	makedepends = nvm
+	makedepends = git
+	makedepends = curl
+	makedepends = gendesk
+	makedepends = jq
+	depends = electron39
+	provides = vudit=r95.daa05bb
+	conflicts = vudit
+	source = vudit.git::git+https://github.com/praharshjain/Vudit-Desktop
+	source = vudit.sh
+	sha256sums = SKIP
+	sha256sums = 31ad33b633744f5361abd964be306cea53ae1050e760c787115f7eca60045ae6
+
+pkgname = vudit-git

@@ -1,0 +1,15 @@
+pkgbase = ccflare-git
+	pkgdesc = Open-source proxy server for the Anthropic Claude API with monitoring, load balancing, and rate limiting
+	pkgver = r198.95c4c6a
+	pkgrel = 1
+	url = https://github.com/snipeship/ccflare
+	arch = any
+	license = MIT
+	makedepends = git
+	depends = bun
+	provides = ccflare
+	conflicts = ccflare
+	source = ccflare-git::git+https://github.com/snipeship/ccflare.git
+	sha256sums = SKIP
+
+pkgname = ccflare-git

@@ -1,0 +1,37 @@
+[Unit]
+Description=mautrix-bluesky puppeting bridge
+After=network-online.target
+Requires=network-online.target
+
+[Service]
+Type=exec
+User=mautrix-bluesky
+Group=mautrix-bluesky
+WorkingDirectory=/var/lib/mautrix-bluesky
+ExecStart=/usr/bin/mautrix-bluesky -n -c /etc/mautrix-bluesky/mautrix-bluesky.yaml
+Restart=on-failure
+
+ReadWritePaths=/var/lib/mautrix-bluesky
+ReadWritePaths=/var/log/mautrix-bluesky
+NoNewPrivileges=yes
+MemoryDenyWriteExecute=true
+PrivateDevices=yes
+PrivateTmp=yes
+ProtectHome=yes
+ProtectSystem=strict
+ProtectControlGroups=true
+RestrictSUIDSGID=true
+RestrictRealtime=true
+LockPersonality=true
+ProtectKernelLogs=true
+ProtectKernelTunables=true
+ProtectHostname=true
+ProtectKernelModules=true
+PrivateUsers=true
+ProtectClock=true
+SystemCallArchitectures=native
+SystemCallErrorNumber=EPERM
+SystemCallFilter=@system-service
+
+[Install]
+WantedBy=multi-user.target

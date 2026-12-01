@@ -1,0 +1,16 @@
+pkgbase = wt-zig
+	pkgdesc = Git worktree manager with organized directory structure
+	pkgver = 0.4.8
+	pkgrel = 1
+	url = https://github.com/douglas/wt-zig
+	arch = x86_64
+	license = AGPL-3.0-or-later
+	makedepends = zig
+	depends = glibc
+	depends = git
+	provides = wt
+	conflicts = wt
+	source = wt-zig-0.4.8.tar.gz::https://github.com/douglas/wt-zig/archive/v0.4.8.tar.gz
+	sha256sums = 195e61ab777a99c0356ee80d2feefdb032eb8de4dd34feeda994ce8be38fd77c
+
+pkgname = wt-zig

@@ -1,0 +1,16 @@
+pkgbase = create-awesome-vlang-app-bin
+	pkgdesc = V-native scaffolding CLI for the V programming language (prebuilt binary)
+	pkgver = 0.2.3
+	pkgrel = 1
+	url = https://github.com/Create-Vlang-App/create-vlang-app
+	arch = x86_64
+	license = MIT
+	depends = glibc
+	provides = create-vlang-app
+	provides = create-awesome-vlang-app
+	conflicts = create-awesome-vlang-app
+	conflicts = create-vlang-app
+	source = create-vlang-app-linux-x86_64::https://github.com/Create-Vlang-App/create-vlang-app/releases/download/create-vlang-app@0.2.3/create-vlang-app-linux-x86_64
+	sha256sums = 23100b0e4f2577dfdd3d13e62adb21d55231ba2c0726632bf0089256b3a0697a
+
+pkgname = create-awesome-vlang-app-bin

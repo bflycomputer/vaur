@@ -1,0 +1,16 @@
+pkgbase = lean-ctx
+	pkgdesc = LeanCTX Engine — open-source Context Gateway for AI Systems. Context selection, supported controls, and evidence through local integration paths.
+	pkgver = 3.12.7
+	pkgrel = 1
+	url = https://leanctx.com
+	arch = x86_64
+	arch = aarch64
+	license = Apache-2.0
+	makedepends = cargo
+	makedepends = gcc
+	depends = gcc-libs
+	depends = onnxruntime
+	source = lean-ctx-3.12.7.tar.gz::https://github.com/yvgude/lean-ctx/releases/download/v3.12.7/lean-ctx-3.12.7-source.tar.gz
+	sha256sums = e5ec3bef7257e33bd171f4a71f233a719bc8072ea963014044190e5f9f473f85
+
+pkgname = lean-ctx

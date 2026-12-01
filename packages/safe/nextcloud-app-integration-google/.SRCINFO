@@ -1,0 +1,14 @@
+pkgbase = nextcloud-app-integration-google
+	pkgdesc = Google integration in Nextcloud
+	pkgver = 4.3.1
+	pkgrel = 1
+	url = https://apps.nextcloud.com/apps/integration_google
+	arch = any
+	license = AGPL-3.0-or-later
+	makedepends = nextcloud
+	makedepends = yq
+	options = !strip
+	source = https://github.com/nextcloud-releases/integration_google/releases/download/v4.3.1/integration_google-v4.3.1.tar.gz
+	sha512sums = b7f5d5117c9440e37d4151463ff5985c71174672edd5f292aa07ebf8af330cd9e7d0d4da5338bc0ff59e50f78003d28fbb004133b8d7cc1047b5b9d5c6e95477
+
+pkgname = nextcloud-app-integration-google

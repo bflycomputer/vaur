@@ -1,0 +1,19 @@
+pkgbase = mingw-w64-coin-or-coinmumps
+	pkgdesc = COIN-OR autotools harness to build MUMPS (mingw-w64)
+	pkgver = 3.0.11
+	pkgrel = 1
+	url = https://github.com/coin-or-tools/ThirdParty-MUMPS/
+	arch = any
+	groups = mingw-w64-coin-or
+	license = custom
+	makedepends = mingw-w64-configure
+	makedepends = wget
+	depends = mingw-w64-metis
+	depends = mingw-w64-lapack
+	options = !buildflags
+	options = !strip
+	options = staticlibs
+	source = https://github.com/coin-or-tools/ThirdParty-Mumps/archive/releases/3.0.11.tar.gz
+	sha256sums = 53935baf3a249dcecf0e74c7c2b546692ef1d580a72716ec42a38b8a4799dffb
+
+pkgname = mingw-w64-coin-or-coinmumps

@@ -1,0 +1,14 @@
+pkgbase = console-blanking
+	pkgdesc = Restores virtual console default blanking and powerdown after a given number of minutes (defaults: blank monitor - 5 minutes, powerdown display = 6 minutes).
+	pkgver = 0.0.1
+	pkgrel = 3
+	url = https://github.com/drankinatty/console-blanking
+	arch = i686
+	arch = x86_64
+	license = GPL-2.0+
+	provides = console-blanking.service
+	options = !emptydirs
+	source = console-blanking.service
+	sha1sums = 3c09ef3b2f3d5b08b13ed9068e915fc52a797b82
+
+pkgname = console-blanking

@@ -1,0 +1,20 @@
+pkgbase = bticino-easykit
+	pkgdesc = Unofficial client for the BTicino EASYKIT WiFi video door entry kit (live view, two-way audio, door release)
+	pkgver = 0.2.0
+	pkgrel = 1
+	url = https://github.com/deddroid/bticino-easykit
+	arch = x86_64
+	arch = aarch64
+	license = MIT
+	makedepends = cargo
+	makedepends = pkgconf
+	depends = alsa-lib
+	depends = gcc-libs
+	depends = glibc
+	depends = hicolor-icon-theme
+	conflicts = bticino-easykit-bin
+	options = !lto
+	source = bticino-easykit-0.2.0.tar.gz::https://github.com/deddroid/bticino-easykit/archive/refs/tags/v0.2.0.tar.gz
+	sha256sums = 176326cfdf6e1bab9235a12ee06d45a05e675e1d7cd538feab9ff16d139877f8
+
+pkgname = bticino-easykit

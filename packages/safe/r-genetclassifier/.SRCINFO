@@ -1,0 +1,22 @@
+pkgbase = r-genetclassifier
+	pkgdesc = Classify diseases and build associated gene networks using gene expression profiles
+	pkgver = 1.52.0
+	pkgrel = 1
+	url = https://bioconductor.org/packages/geNetClassifier
+	arch = any
+	license = GPL
+	depends = r
+	depends = r-biobase
+	depends = r-e1071
+	depends = r-ebarrays
+	depends = r-minet
+	optdepends = r-biocgenerics
+	optdepends = r-igraph
+	optdepends = r-infotheo
+	optdepends = r-leukemiaseset
+	optdepends = r-rcolorbrewer
+	optdepends = r-runit
+	source = https://bioconductor.org/packages/release/bioc/src/contrib/geNetClassifier_1.52.0.tar.gz
+	sha256sums = cbe37108f214124612f75da18a6fdd1e473a2f9e675f7d760c15478130bc7d23
+
+pkgname = r-genetclassifier

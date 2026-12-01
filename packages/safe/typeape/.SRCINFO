@@ -1,0 +1,14 @@
+pkgbase = typeape
+	pkgdesc = Fast, minimal terminal typing speed test
+	pkgver = 0.1.0
+	pkgrel = 2
+	url = https://github.com/realSUDO/typeape
+	arch = x86_64
+	license = GPL3
+	makedepends = cmake
+	makedepends = git
+	depends = gcc-libs
+	source = typeape::git+https://github.com/realSUDO/typeape
+	sha256sums = SKIP
+
+pkgname = typeape

@@ -1,0 +1,92 @@
+version = 1
+
+[[annotations]]
+path = [
+    "PKGBUILD",
+    "README.md",
+    "keys/**",
+    ".SRCINFO",
+    ".gitignore",
+    ".nvchecker.toml",
+    "*.install",
+    "*.sysusers",
+    "*sysusers.conf",
+    "*.tmpfiles",
+    "*tmpfiles.conf",
+    "*.logrotate",
+    "*.pam",
+    "*.service",
+    "*.socket",
+    "*.timer",
+    "*.desktop",
+    "*.hook",
+    "fetch-chromium-release",
+    "enable-widevine-arm64.patch",
+    "glibc-2.42-baud-rate-fix.patch",
+    "chromium-153-iamf-tools-unbundled-opus.patch",
+]
+SPDX-FileCopyrightText = "Arch Linux contributors"
+SPDX-License-Identifier = "0BSD"
+
+[[annotations]]
+path = [
+    "chromium-138-nodejs-version-check.patch",
+    "chromium-144-fix-hdr-issue.patch",
+    "chromium-145-fix-SYS_SECCOMP.patch",
+    "chromium-147-simdutf-8.0-base-char.patch",
+    "compiler-rt-adjust-paths.patch",
+    "increase-fortify-level.patch",
+    "use-oauth2-client-switches-as-default.patch",
+    "chromium-146-apply-upstream-libmuck-fix.patch",
+    "chromium-150-revert-avx-flag-change.patch",
+    "chromium-151-dont-depends-on-histograms.xml-if-it-is-not-git-checkout.patch",
+    "cef-no-libxml-visibility-patch.patch",
+    "cef-no-sysroot.patch",
+    "chromium-disable-font-tests.patch",
+    "chromium-152-unbundle-minizip-undo-unicode.patch",
+    "chromium-152-unbundle-opus-devtools.patch",
+    "cef-native-pixmaps.diff"
+]
+SPDX-FileCopyrightText = "chromium contributors"
+SPDX-License-Identifier = "BSD-3-Clause"
+
+[[annotations]]
+path = [
+    "chromium-153-hermetic-python.patch",
+    "chromium-155-use-system-esbuild.patch",
+    "chromium-156-crubit.patch",
+    "chromium-156-remove-private_verification_tokens.patch",
+    "chromium-156-revert-gn-check-includes.patch",
+    "chromium-156-typescript.patch",
+    "chromium-156-isolatedDeclarations.patch",
+]
+SPDX-FileCopyrightText = "2015-2026 The ungoogled-chromium Authors"
+SPDX-License-Identifier = "BSD-3-Clause"
+
+[[annotations]]
+path = [
+    "chromium-147-rust-1.95-bytemuck.patch",
+]
+SPDX-FileCopyrightText = "2015-2026 The void linux Authors"
+SPDX-License-Identifier = "BSD-2-Clause"
+
+[[annotations]]
+path = [
+    "chromium-150-fix-sysroot-path-error.patch",
+]
+SPDX-FileCopyrightText = "2015-2026 The Artix linux Authors"
+SPDX-License-Identifier = "BSD-2-Clause"
+
+[[annotations]]
+path = [
+    "FindCEF.cmake"
+]
+SPDX-FileCopyrightText = "Fedora Contributors"
+SPDX-License-Identifier = "MIT"
+
+[[annotations]]
+path = [
+    "chromium-149-use-of-undeclared-identifier-ERROR.patch",
+]
+SPDX-FileCopyrightText = "2003-2026 Nixpkgs/NixOS contributors"
+SPDX-License-Identifier = "MIT"

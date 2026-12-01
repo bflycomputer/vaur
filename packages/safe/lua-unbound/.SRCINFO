@@ -1,0 +1,25 @@
+pkgbase = lua-unbound
+	pkgdesc = drop-in replacement for Prosodys internal DNS library with a binding to libunbound
+	pkgver = 1.1.0
+	pkgrel = 1
+	url = https://www.zash.se/luaunbound.html
+	arch = x86_64
+	license = MIT
+	makedepends = lua
+	makedepends = lua51
+	makedepends = lua52
+	makedepends = lua53
+	makedepends = lua54
+	depends = unbound
+	source = https://code.zash.se/dl/luaunbound/luaunbound-1.1.0.tar.gz
+	sha256sums = 236159461ecc61d4cc7d3738a7adcf3680ba6f61ea6e1f8e18f2c9b5e3a90244
+
+pkgname = lua-unbound
+
+pkgname = lua51-unbound
+
+pkgname = lua52-unbound
+
+pkgname = lua53-unbound
+
+pkgname = lua54-unbound

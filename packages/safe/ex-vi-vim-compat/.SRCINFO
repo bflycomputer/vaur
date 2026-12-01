@@ -1,0 +1,13 @@
+pkgbase = ex-vi-vim-compat
+	pkgdesc = Runs neovim if vi or vim is called
+	pkgver = 1
+	pkgrel = 1
+	arch = any
+	depends = neovim
+	depends = sh
+	provides = vim
+	provides = vi
+	conflicts = vim
+	conflicts = vi
+
+pkgname = ex-vi-vim-compat

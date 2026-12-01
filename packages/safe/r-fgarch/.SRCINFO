@@ -1,0 +1,21 @@
+pkgbase = r-fgarch
+	pkgdesc = Rmetrics - Autoregressive Conditional Heteroskedastic Modelling
+	pkgver = 4052.93
+	pkgrel = 1
+	url = https://cran.r-project.org/package=fGarch
+	arch = x86_64
+	license = GPL
+	makedepends = gcc-fortran
+	depends = r
+	depends = r-cvar
+	depends = r-fastica
+	depends = r-fbasics
+	depends = r-timedate
+	depends = r-timeseries
+	optdepends = r-goftest
+	optdepends = r-runit
+	optdepends = r-tcltk
+	source = https://cran.r-project.org/src/contrib/fGarch_4052.93.tar.gz
+	sha256sums = ecd8e673f2303aaba02c9a8d3408369a6992d68ac7fc2a181fe522d299dbdecd
+
+pkgname = r-fgarch

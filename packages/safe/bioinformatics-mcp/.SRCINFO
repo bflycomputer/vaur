@@ -1,0 +1,24 @@
+pkgbase = bioinformatics-mcp
+	pkgdesc = Independent MCP servers for bioinformatics data services
+	pkgver = 0.3.0
+	pkgrel = 1
+	url = https://github.com/imjiaoyuan/bioinformatics-mcp
+	arch = any
+	license = MIT
+	checkdepends = python-pytest
+	makedepends = python-build
+	makedepends = python-installer
+	makedepends = python-hatchling>=1.32
+	makedepends = python-hatchling<2
+	depends = python>=3.10
+	depends = python-mcp>=2
+	depends = python-mcp<3
+	depends = python-httpx>=0.28.1
+	depends = python-httpx<1
+	optdepends = uv: generate client configurations that install on demand with uvx
+	source = bioinformatics-mcp-0.3.0.tar.gz::https://github.com/imjiaoyuan/bioinformatics-mcp/archive/v0.3.0.tar.gz
+	source = validate-before-request.patch
+	sha256sums = e0b04186397551ebe88282a392c7586f699852eddfdb48f02fd29c1fa482477f
+	sha256sums = 7325d21b12a94b4dc255ed66804e8fa128e7373624c49b6f9674c89dacf52ddb
+
+pkgname = bioinformatics-mcp

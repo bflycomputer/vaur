@@ -1,0 +1,31 @@
+pkgbase = lamboot-bin
+	pkgdesc = Memory-safe Rust UEFI bootloader with native BLS, multiboot-aware menu, TPM measurements, and JSON-typed installer protocol (prebuilt signed)
+	pkgver = 0.16.5
+	pkgrel = 2
+	url = https://lamco.ai/products/lamboot/
+	arch = x86_64
+	license = MIT OR Apache-2.0
+	depends = efibootmgr
+	depends = python
+	optdepends = mokutil: enroll the LamBoot signing certificate as a MOK under shim
+	optdepends = sbsigntools: re-sign LamBoot binaries with your own Secure Boot DB key
+	optdepends = tpm2-tools: read/extend PCR values for measured-boot integration
+	optdepends = shim-signed: Microsoft-signed shim for the Secure Boot chain
+	provides = lamboot=0.16.5
+	conflicts = lamboot
+	options = !strip
+	options = !debug
+	source = https://github.com/lamco-admin/lamboot/releases/download/v0.16.5/lamboot-0.16.5-x86_64.tar.gz
+	source = https://github.com/lamco-admin/lamboot/releases/download/v0.16.5/lamboot-0.16.5-x86_64.tar.gz.sha256
+	source = https://github.com/lamco-admin/lamboot/releases/download/v0.16.5/lamboot-0.16.5-x86_64.tar.gz.asc
+	source = 95-lamboot.hook
+	sha256sums = SKIP
+	sha256sums = SKIP
+	sha256sums = SKIP
+	sha256sums = SKIP
+	b2sums = 59be1503f8c8636b7b81222ef3f5302518e5fc93a5e1b4a2a95a8d2a660b45f77d3d8771ca362c19b4649c399a4ac2751c6ebed639f7b29f5e1c2c6348746424
+	b2sums = SKIP
+	b2sums = SKIP
+	b2sums = SKIP
+
+pkgname = lamboot-bin

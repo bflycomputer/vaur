@@ -1,0 +1,17 @@
+pkgbase = opencadstudio
+	pkgdesc = A CAD application built with Rust — 2D/3D drawing, DWG/DXF support, and GPU-accelerated rendering
+	pkgver = 2026.47.0
+	pkgrel = 1
+	url = https://github.com/HakanSeven12/OpenCADStudio
+	arch = x86_64
+	license = GPL-3.0-only
+	makedepends = rust
+	makedepends = cargo
+	depends = glibc
+	depends = gcc-libs
+	options = !debug
+	options = !lto
+	source = opencadstudio-2026.47.0.tar.gz::https://github.com/HakanSeven12/OpenCADStudio/archive/refs/tags/v2026.47.tar.gz
+	sha256sums = c4f4c79ee62c1bd4e54271e7c55859fa650d9511f65103202796b4a50a384165
+
+pkgname = opencadstudio

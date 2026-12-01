@@ -1,0 +1,20 @@
+pkgbase = nimsync-bin
+	pkgdesc = Sync free-first AI provider models (NVIDIA NIM, Google AI Studio, Groq, OpenRouter, AIHubMix, custom) with the OpenCode model whitelist
+	pkgver = 0.6.0
+	pkgrel = 1
+	url = https://github.com/isaacangello/nimsync
+	arch = x86_64
+	arch = aarch64
+	license = MIT
+	depends = glibc
+	provides = nimsync
+	conflicts = nimsync
+	options = !strip
+	source = nimsync-LICENSE-0.6.0::https://raw.githubusercontent.com/isaacangello/nimsync/v0.6.0/LICENSE
+	sha256sums = 75cdde8fdba948258a170beb8095fac4a0967a04e213d51a58eaafdd78c3f9ac
+	source_x86_64 = https://github.com/isaacangello/nimsync/releases/download/v0.6.0/nimsync-0.6.0-linux-x64
+	sha256sums_x86_64 = da8bdd5a997791f99d42158a40ac4da1baee43a5fd4e5b442d5d99b4925e035f
+	source_aarch64 = https://github.com/isaacangello/nimsync/releases/download/v0.6.0/nimsync-0.6.0-linux-arm64
+	sha256sums_aarch64 = a9a9fd0c70f681adbb6a0b1c38d986bd2e1d6254c213fcc4dee0ccc5141dd308
+
+pkgname = nimsync-bin

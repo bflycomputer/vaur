@@ -1,0 +1,22 @@
+pkgbase = python-fuzzy-theory
+	pkgdesc = The fuzzy-theory library provides a PyTorch interface to fuzzy set theory and fuzzy logic operations
+	pkgver = 0.1.0
+	pkgrel = 1
+	url = https://github.com/johnHostetter/fuzzy-theory
+	arch = any
+	license = MIT
+	checkdepends = python-pytest
+	makedepends = python-build
+	makedepends = python-installer
+	makedepends = python-hatchling
+	depends = python-entmax
+	depends = python-optuna
+	depends = python-sympy
+	depends = python-torchquad
+	depends = python-scienceplots
+	depends = python-natsort
+	depends = python-rough-theory
+	source = fuzzy-theory-0.1.0.tar.gz::https://github.com/johnHostetter/fuzzy-theory/archive/v0.1.0.tar.gz
+	sha512sums = a02cf48a0003c5dcd672fc86934cd8ba871ae6584c6452cbb8e793c7480115a1cbf4ae81cd0b51d1db786d0581f9ebbab1296a8654a37fb967636fe653217563
+
+pkgname = python-fuzzy-theory

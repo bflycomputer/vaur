@@ -1,0 +1,22 @@
+pkgbase = lumine-capture-bin
+	pkgdesc = Screenshot and annotation tool for Wayland with built-in OCR (prebuilt)
+	pkgver = 0.4.0
+	pkgrel = 1
+	url = https://github.com/Netflate/LumineCapture
+	arch = x86_64
+	license = MIT OR Apache-2.0
+	license = OFL-1.1
+	depends = gcc-libs
+	depends = glibc
+	depends = libpipewire
+	depends = libxkbcommon
+	depends = openssl
+	depends = zlib
+	provides = lumine-capture=0.4.0
+	conflicts = lumine-capture
+	options = !debug
+	options = !strip
+	source = lumine-capture-0.4.0-1-x86_64.pkg.tar.zst::https://github.com/Netflate/LumineCapture/releases/download/v0.4.0/lumine-capture-0.4.0-1-x86_64.pkg.tar.zst
+	sha256sums = 9f083572f42db2cbaccd0318a4ae4a018907cf3da486aa9a5d03985d36dbf0a0
+
+pkgname = lumine-capture-bin

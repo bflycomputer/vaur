@@ -1,0 +1,19 @@
+pkgbase = python-tree-sitter-c-sharp
+	pkgdesc = C# grammar for tree-sitter
+	pkgver = 0.23.5
+	pkgrel = 1
+	url = https://github.com/tree-sitter/tree-sitter-c-sharp
+	arch = x86_64
+	license = MIT
+	checkdepends = python-pytest
+	checkdepends = python-tree-sitter
+	makedepends = python-build
+	makedepends = python-installer
+	makedepends = python-setuptools
+	makedepends = python-wheel
+	depends = glibc
+	depends = python
+	source = tree-sitter-c-sharp-0.23.5.tar.gz::https://github.com/tree-sitter/tree-sitter-c-sharp/archive/v0.23.5.tar.gz
+	sha512sums = c99f7d776bd8de04ebf8fbeaa31b98f37a3c9d8ec307c8415aa2172fa281e9332f0c2d4ef230421448ade5d51c7c7032e82cd7834ac74a999dc21f2821658223
+
+pkgname = python-tree-sitter-c-sharp

@@ -1,0 +1,26 @@
+pkgbase = python-download
+	pkgdesc = Python for download.
+	pkgver = 0.0.4.1
+	pkgrel = 1
+	url = https://pypi.org/project/python-download
+	arch = any
+	license = MIT
+	makedepends = python-poetry
+	makedepends = python-build
+	makedepends = python-installer
+	makedepends = python-wheel
+	makedepends = python-setuptools
+	depends = python
+	depends = python-asynctools
+	depends = python-concurrenttools
+	depends = python-filewrap
+	depends = python-http-response
+	depends = python-urlopen
+	provides = python-download
+	conflicts = python-download
+	options = !strip
+	options = !debug
+	source = python_download-0.0.4.1.tar.gz::https://files.pythonhosted.org/packages/source/p/python_download/python_download-0.0.4.1.tar.gz
+	sha256sums = f60a4029f8e28ec0720a40dc39986f9afb01dda2c339f6c21c3a87ebc96f19a1
+
+pkgname = python-download

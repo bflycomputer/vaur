@@ -1,0 +1,16 @@
+pkgbase = python-mkl-service-bin
+	pkgdesc = Python bindings to MKL service functions - prebuilt binaries from Anaconda
+	pkgver = 2.7.2
+	pkgrel = 1
+	url = https://github.com/IntelPython/mkl-service
+	arch = x86_64
+	license = BSD-3-Clause
+	makedepends = jq
+	depends = python
+	depends = intel-oneapi-mkl
+	provides = python-mkl-service=2.7.2
+	conflicts = python-mkl-service
+	source = https://repo.anaconda.com/pkgs/main/linux-64/mkl-service-2.7.2-py314h365c7f6_0.tar.bz2
+	sha256sums = 98304befe64ebab136ec308c1e4d696d6b918d96bd5e4e12ba3f296e77bd7bdd
+
+pkgname = python-mkl-service-bin

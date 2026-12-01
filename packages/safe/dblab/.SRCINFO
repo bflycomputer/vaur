@@ -1,0 +1,17 @@
+pkgbase = dblab
+	pkgdesc = Interactive client for PostgreSQL, MySQL, SQLite3, Oracle and SQL Server
+	pkgver = 0.51.0
+	pkgrel = 1
+	url = https://github.com/danvergara/dblab
+	arch = x86_64
+	arch = i686
+	arch = aarch64
+	arch = armv7h
+	license = MIT
+	makedepends = go
+	provides = dblab
+	conflicts = dblab
+	source = dblab-0.51.0.tar.gz::https://github.com/danvergara/dblab/archive/refs/tags/v0.51.0.tar.gz
+	sha256sums = f5392eda82c747f2bcdf01eb465a437c30f6f4aa5fb709f291a6d3414ddcce01
+
+pkgname = dblab

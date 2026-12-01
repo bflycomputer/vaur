@@ -1,0 +1,18 @@
+pkgbase = tsql-git
+	pkgdesc = A modern PostgreSQL and MongoDB manager TUI
+	pkgver = 0.6.0.r0.g63e5891
+	pkgrel = 1
+	url = https://github.com/fcoury/tsql
+	arch = x86_64
+	arch = aarch64
+	license = MIT
+	makedepends = cargo
+	makedepends = tree-sitter
+	provides = tsql
+	conflicts = tsql
+	conflicts = tsql-bin
+	options = !lto
+	source = tsql::git+https://github.com/fcoury/tsql.git#branch=master
+	sha256sums = SKIP
+
+pkgname = tsql-git

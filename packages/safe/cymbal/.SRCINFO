@@ -1,0 +1,15 @@
+pkgbase = cymbal
+	pkgdesc = Language-agnostic code navigation CLI powered by tree-sitter
+	pkgver = 0.18.0
+	pkgrel = 1
+	url = https://github.com/1broseidon/cymbal
+	arch = x86_64
+	arch = aarch64
+	license = MIT
+	makedepends = go
+	makedepends = git
+	depends = glibc
+	source = cymbal-0.18.0.tar.gz::https://github.com/1broseidon/cymbal/archive/v0.18.0.tar.gz
+	sha256sums = 1265cefc42c2c7bc139175b9feffaad3effc0887917a6ba6bdea5d08f9097d53
+
+pkgname = cymbal

@@ -1,0 +1,17 @@
+pkgbase = smtty
+	pkgdesc = TTY "Steam Machine" launcher that runs Steam Gamepad UI inside gamescope
+	pkgver = 14.0
+	pkgrel = 1
+	url = https://github.com/dillacorn/smtty
+	arch = any
+	license = MIT
+	depends = bash
+	optdepends = steam: Steam client (Gamepad UI / Big Picture)
+	optdepends = gamescope: compositor wrapper used by smtty
+	optdepends = pciutils: lspci (GPU detection)
+	optdepends = curl: optional version check
+	optdepends = wget: optional version check
+	source = smtty-14.0.tar.gz::https://github.com/dillacorn/smtty/archive/refs/tags/14.0.tar.gz
+	sha256sums = 58849569963f1433d278ffafaab0445266a110e469664ef67a41cf0129ca29d0
+
+pkgname = smtty

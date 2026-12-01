@@ -1,0 +1,17 @@
+pkgbase = python-pypacker
+	pkgdesc = The fastest and simplest packet manipulation lib for Python
+	pkgver = 6.0
+	pkgrel = 2
+	url = https://gitlab.com/mike01/pypacker
+	arch = x86_64
+	license = GPL-2.0-only AND BSD-3-Clause
+	makedepends = python-setuptools
+	makedepends = python-build
+	makedepends = python-installer
+	makedepends = python-wheel
+	depends = python
+	depends = python-netifaces
+	source = https://gitlab.com/mike01/pypacker/-/archive/v6.0/pypacker-v6.0.tar.gz
+	sha256sums = fecf72a52d4078c145c1fa07cfd650e33d415a0836a98147b7588d39eb769be0
+
+pkgname = python-pypacker

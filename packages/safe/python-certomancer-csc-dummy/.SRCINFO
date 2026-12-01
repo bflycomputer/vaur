@@ -1,0 +1,21 @@
+pkgbase = python-certomancer-csc-dummy
+	pkgdesc = A Certomancer-based demo CSC server for integration tests
+	pkgver = 0.4.2
+	pkgrel = 2
+	url = https://github.com/MatthiasValvekens/certomancer_csc_dummy
+	arch = any
+	license = MIT
+	makedepends = python-build
+	makedepends = python-installer
+	makedepends = python-setuptools
+	makedepends = python-wheel
+	depends = python
+	depends = python-asn1crypto
+	depends = python-cryptography
+	depends = certomancer
+	depends = python-aiohttp
+	depends = python-pae
+	source = https://files.pythonhosted.org/packages/source/c/certomancer_csc_dummy/certomancer_csc_dummy-0.4.2.tar.gz
+	sha512sums = 4d34402e1d4e13a4089282bc95e3fa8c4867f1377404de29544828eb64c8e7e3adb0212215640a0dda3d8a41f0651f5b3e2b9a5cbea841ab6f9f0c97f4b36e90
+
+pkgname = python-certomancer-csc-dummy

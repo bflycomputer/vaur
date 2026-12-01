@@ -1,0 +1,17 @@
+pkgbase = autocrc
+	pkgdesc = Automated CRC-checking
+	pkgver = 2.0.0
+	pkgrel = 1
+	url = https://github.com/ljb/autocrc
+	arch = any
+	license = GPL-3.0-or-later
+	checkdepends = python-pytest
+	makedepends = python-build
+	makedepends = python-installer
+	makedepends = python-setuptools
+	makedepends = python-wheel
+	depends = python
+	source = https://files.pythonhosted.org/packages/source/a/autocrc/autocrc-2.0.0.tar.gz
+	sha256sums = 409e8c81df5f29ce9bbe3cec0eca8046360cf0a231b5a4b6e08f8bfe586c2061
+
+pkgname = autocrc

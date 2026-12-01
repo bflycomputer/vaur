@@ -1,0 +1,21 @@
+pkgbase = ezbar
+	pkgdesc = GPU-rendered status bar for Sway (iced + wlr-layer-shell), with pluggable widgets
+	pkgver = 0.1.17
+	pkgrel = 1
+	url = https://github.com/birdayz/ezbar
+	arch = x86_64
+	license = MIT
+	makedepends = cargo
+	depends = glibc
+	depends = gcc-libs
+	depends = libxkbcommon
+	depends = wayland
+	depends = vulkan-icd-loader
+	depends = vulkan-driver
+	optdepends = sway: the wlroots compositor ezbar targets
+	optdepends = noto-fonts-emoji: emoji glyphs in the bar
+	options = !lto
+	source = ezbar-0.1.17.tar.gz::https://github.com/birdayz/ezbar/archive/refs/tags/v0.1.17.tar.gz
+	sha256sums = 89ea72d2b83c3b0ac19b9104db5ad8559ceb16d23029eb1a5fcb82431229969e
+
+pkgname = ezbar

@@ -1,0 +1,14 @@
+pkgbase = spotifydl
+	pkgdesc = Spotifydl is a simple CLI tool for downloading Spotify music with metadata intact.
+	pkgver = 1.0.0
+	pkgrel = 1
+	url = https://github.com/bjn7/spotifydl
+	arch = x86_64
+	license = GPL3
+	depends = ffmpeg
+	depends = yt-dlp
+	options = !debug
+	source = spotifydl-1.0.0.tar.gz::https://github.com/bjn7/spotifydl/releases/download/v1.0.0/spotifydl-x86_64-unknown-linux-gnu.tar.gz
+	sha256sums = 72eb0214ae7e7ce66e815669ba3c94c269db68c7b43e8f64424084a0939f9770
+
+pkgname = spotifydl

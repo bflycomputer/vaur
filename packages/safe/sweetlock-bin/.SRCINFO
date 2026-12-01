@@ -1,0 +1,26 @@
+pkgbase = sweetlock-bin
+	pkgdesc = Screen locker for Wayland
+	pkgver = 0.1.1
+	pkgrel = 1
+	url = https://github.com/sweetwm/sweetlock
+	arch = x86_64
+	license = GPL-3.0-or-later
+	depends = glibc
+	depends = wayland
+	depends = libxkbcommon
+	depends = pam
+	depends = cairo
+	depends = pango
+	depends = glib2
+	depends = libjpeg-turbo
+	optdepends = noto-fonts: the default font
+	optdepends = fprintd: fingerprint unlock
+	optdepends = pam-u2f: security key unlock
+	provides = sweetlock=0.1.1
+	conflicts = sweetlock
+	options = !debug
+	backup = etc/pam.d/sweetlock
+	source_x86_64 = sweetlock-0.1.1-x86_64-linux.tar.xz::https://github.com/sweetwm/sweetlock/releases/download/v0.1.1/sweetlock-0.1.1-x86_64-linux.tar.xz
+	sha256sums_x86_64 = b57330e4883720393c7e27a165bfd9874229b837d0dac6581704d2204f47f2c6
+
+pkgname = sweetlock-bin

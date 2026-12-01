@@ -1,0 +1,28 @@
+pkgbase = slither
+	pkgdesc = A static analysis framework for Solidity
+	pkgver = 0.11.6
+	pkgrel = 1
+	url = https://github.com/crytic/slither
+	arch = any
+	license = AGPL-3.0-only
+	makedepends = python-build
+	makedepends = python-hatchling
+	makedepends = python-installer
+	depends = python>=3.10
+	depends = python-crytic-compile
+	depends = python-eth-abi
+	depends = python-eth-typing
+	depends = python-eth-utils
+	depends = python-packaging
+	depends = python-prettytable
+	depends = python-pycryptodome
+	depends = python-web3
+	optdepends = python-fasttext: slither-simil model training
+	optdepends = python-matplotlib: slither-simil plotting
+	optdepends = python-numpy: slither-simil analysis
+	optdepends = python-openai: OpenAI Codex integration
+	optdepends = python-scikit-learn: slither-simil plotting
+	source = slither_analyzer-0.11.6.tar.gz::https://files.pythonhosted.org/packages/source/s/slither-analyzer/slither_analyzer-0.11.6.tar.gz
+	sha256sums = 72aff6c1924a8641c1c8e4d84f9a4e6c97b5bfb3221bf71a11ffaee46d2f7da2
+
+pkgname = slither

@@ -1,0 +1,17 @@
+pkgbase = python-sxdes
+	pkgdesc = run the sep code on images with DES settings
+	pkgver = 0.3.1
+	pkgrel = 1
+	url = https://github.com/esheldon/sxdes
+	arch = x86_64
+	license = GPL3
+	checkdepends = python-pytest
+	makedepends = python-build
+	makedepends = python-installer
+	makedepends = python-setuptools
+	makedepends = python-wheel
+	depends = python-sep
+	source = sxdes-0.3.1.tar.gz::https://github.com/esheldon/sxdes/archive/0.3.1.tar.gz
+	sha512sums = adf691fba09693484e502e01c9c3a80c798cd609b0ecff11eee5395d96f1dc1aa1d8f8e512a4e09e2de9908b8919597808db2a0b490fac52a5ca8fc70de60987
+
+pkgname = python-sxdes

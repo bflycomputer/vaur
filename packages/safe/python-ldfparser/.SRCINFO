@@ -1,0 +1,24 @@
+pkgbase = python-ldfparser
+	pkgdesc = LIN Description File parser written in Python
+	pkgver = 0.26.0
+	pkgrel = 1
+	url = https://github.com/c4deszes/ldfparser
+	arch = any
+	license = MIT
+	makedepends = git
+	makedepends = python-build
+	makedepends = python-installer
+	makedepends = python-wheel
+	makedepends = python-setuptools
+	depends = python
+	depends = python-lark-parser
+	depends = python-jinja
+	depends = python-bitstruct
+	provides = python-ldfparser
+	conflicts = python-ldfparser
+	options = !strip
+	options = !debug
+	source = ldfparser::git+https://github.com/c4deszes/ldfparser.git#tag=v0.26.0
+	sha256sums = 8be407dadcd92b0be3128b770dd133accea9d30d20b4f5c521db23ebc3d97d90
+
+pkgname = python-ldfparser

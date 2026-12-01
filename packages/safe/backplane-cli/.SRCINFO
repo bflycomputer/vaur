@@ -1,0 +1,15 @@
+pkgbase = backplane-cli
+	pkgdesc = backplane-cli is a CLI tool to interact with backplane-api.
+	pkgver = 1.1.0
+	pkgrel = 0
+	url = https://github.com/openshift/backplane-cli
+	arch = any
+	license = Apache
+	makedepends = go
+	makedepends = goreleaser
+	makedepends = mockgen
+	provides = ocm-backplane
+	source = backplane-cli-1.1.0::git+https://github.com/openshift/backplane-cli#tag=v1.1.0
+	sha256sums = 5d9c4ba6c25ef64d40acaf9fdd014867d204d415c2e76326bb2afeaf1a4a5bb2
+
+pkgname = backplane-cli

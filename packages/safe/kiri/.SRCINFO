@@ -1,0 +1,27 @@
+pkgbase = kiri
+	pkgdesc = A small, fast container runtime for macOS, Windows and Linux with free Ngrok alternative
+	pkgver = 0.2.2
+	pkgrel = 1
+	url = https://runkiri.com/
+	arch = x86_64
+	arch = aarch64
+	license = Apache-2.0
+	makedepends = cargo
+	makedepends = clang
+	depends = kiri-lite
+	depends = libwebkit2gtk-4.1.so=0-64
+	depends = libgtk-3.so=0-64
+	depends = libgdk-3.so=0-64
+	depends = libgdk_pixbuf-2.0.so=0-64
+	depends = libjavascriptcoregtk-4.1.so=0-64
+	depends = libgobject-2.0.so=0-64
+	depends = libglib-2.0.so=0-64
+	depends = libgcc_s.so=1-64
+	optdepends = docker: use the docker cli with kiri
+	optdepends = docker-compose: use docker compose with kiri
+	optdepends = docker-buildx: use docker buildx with kiri
+	options = !lto
+	source = kiri-0.2.2.tar.gz::https://github.com/libracoder/kiri/archive/refs/tags/v0.2.2.tar.gz
+	sha512sums = a140491540e4985cb2fa887f975266f56274498aaa563c7c733b8a50b335cdeb5de029a386088ae1f28f9d9891d1e5917ccf7c7142c7bf20764eb22e21532e43
+
+pkgname = kiri

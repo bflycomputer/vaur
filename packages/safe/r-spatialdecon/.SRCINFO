@@ -1,0 +1,21 @@
+pkgbase = r-spatialdecon
+	pkgdesc = Deconvolution of mixed cells from spatial and/or bulk gene expression data
+	pkgver = 1.22.0
+	pkgrel = 1
+	url = https://bioconductor.org/packages/SpatialDecon
+	arch = any
+	license = MIT
+	depends = r
+	depends = r-biobase
+	depends = r-geomxtools
+	depends = r-lognormreg
+	depends = r-repmis
+	depends = r-seuratobject
+	optdepends = r-knitr
+	optdepends = r-qpdf
+	optdepends = r-rmarkdown
+	optdepends = r-testthat
+	source = https://bioconductor.org/packages/release/bioc/src/contrib/SpatialDecon_1.22.0.tar.gz
+	sha256sums = 94b1d758823c26fdd2cb72ba0f2aa0938122503b29d32b864e1a6011245cab54
+
+pkgname = r-spatialdecon

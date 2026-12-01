@@ -1,0 +1,23 @@
+pkgbase = r-apeglm
+	pkgdesc = Approximate posterior estimation for GLM coefficients
+	pkgver = 1.34.0
+	pkgrel = 1
+	url = https://bioconductor.org/packages/apeglm
+	arch = x86_64
+	license = GPL
+	depends = r
+	depends = r-emdbook
+	depends = r-genomicranges
+	depends = r-rcpp
+	depends = r-rcppeigen
+	depends = r-rcppnumerical
+	depends = r-summarizedexperiment
+	optdepends = r-airway
+	optdepends = r-deseq2
+	optdepends = r-knitr
+	optdepends = r-rmarkdown
+	optdepends = r-testthat
+	source = https://bioconductor.org/packages/release/bioc/src/contrib/apeglm_1.34.0.tar.gz
+	sha256sums = 78aae4deb507580a491204f5a9462dc154d48e96899c4f1a55a9205aea6d481a
+
+pkgname = r-apeglm

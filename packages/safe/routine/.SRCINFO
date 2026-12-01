@@ -1,0 +1,27 @@
+pkgbase = routine
+	pkgdesc = GNOME time-blocking client with local routine-server
+	pkgver = 0.2.2
+	pkgrel = 1
+	url = https://gitlab.gnome.org/wit3k/routine
+	install = routine.install
+	arch = x86_64
+	license = GPL-3.0-or-later
+	makedepends = meson
+	makedepends = ninja
+	makedepends = cargo
+	makedepends = rust
+	makedepends = pkgconf
+	makedepends = protobuf
+	makedepends = clang
+	makedepends = git
+	makedepends = dbus
+	depends = gtk4
+	depends = libadwaita
+	depends = hicolor-icon-theme
+	depends = dbus
+	conflicts = routine-bin
+	options = !lto
+	source = git+https://gitlab.gnome.org/wit3k/routine.git#tag=v0.2.2
+	sha256sums = SKIP
+
+pkgname = routine

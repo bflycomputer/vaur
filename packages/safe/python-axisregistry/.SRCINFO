@@ -1,0 +1,19 @@
+pkgbase = python-axisregistry
+	pkgdesc = easy access to the GF Axis Registry
+	pkgver = 0.4.20
+	pkgrel = 1
+	url = https://github.com/googlefonts/axisregistry
+	arch = any
+	license = Apache-2.0
+	checkdepends = python-fonttools
+	checkdepends = python-pytest
+	makedepends = python-build
+	makedepends = python-installer
+	makedepends = python-wheel
+	makedepends = python-setuptools-scm
+	depends = python
+	depends = python-gfmetadata
+	source = https://files.pythonhosted.org/packages/source/a/axisregistry/axisregistry-0.4.20.tar.gz
+	sha256sums = cbec7f114a7e2cf564be25caa24de983f98fc69cd28ae6229882f6ed79b81b6f
+
+pkgname = python-axisregistry

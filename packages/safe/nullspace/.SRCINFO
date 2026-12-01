@@ -1,0 +1,46 @@
+pkgbase = nullspace
+	pkgdesc = Tasks, notes, screen captures, voice notes and dictation from one key
+	pkgver = 1.2.1
+	pkgrel = 1
+	url = https://github.com/ieatfood314/nullspace
+	arch = x86_64
+	license = MIT
+	makedepends = git
+	makedepends = cmake
+	makedepends = vulkan-headers
+	makedepends = spirv-headers
+	depends = python
+	depends = python-pyqt6
+	depends = python-pyqt6-webengine
+	depends = qt6-svg
+	depends = qt6-imageformats
+	depends = spectacle
+	depends = libnotify
+	depends = python-gobject
+	depends = at-spi2-core
+	depends = layer-shell-qt
+	depends = python-evdev
+	depends = python-numpy
+	depends = ydotool
+	depends = wl-clipboard
+	depends = pipewire
+	depends = vulkan-icd-loader
+	depends = playerctl
+	depends = polkit
+	depends = qt6-tools
+	depends = wireplumber
+	depends = libxkbcommon
+	depends = glib2
+	optdepends = aspell-en: learn your vocabulary and mishearings
+	optdepends = kanata: stop the trigger key doing its own job too
+	provides = squelch=0.13.1
+	conflicts = squelch
+	options = !debug
+	source = nullspace-1.2.1.tar.gz::https://github.com/ieatfood314/nullspace/archive/refs/tags/desktop-v1.2.1.tar.gz
+	source = squelch-0.13.1.tar.gz::https://github.com/ieatfood314/squelch/archive/refs/tags/v0.13.1.tar.gz
+	source = whisper.cpp::git+https://github.com/ggml-org/whisper.cpp.git#commit=0c7be696371069e0baa2515ed7aa08d5a5473aa6
+	sha256sums = b4e65b2917a548dad6bc9a931477ef5a4162615ea5a808f7ac3a6819447ee430
+	sha256sums = 477fc7c474ed647776c879b0aa8174955244f22a3c769dea6d5002e2760a7ed9
+	sha256sums = SKIP
+
+pkgname = nullspace

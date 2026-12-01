@@ -1,0 +1,24 @@
+pkgbase = python-anndata
+	pkgdesc = A data structure for rectangular numeric data and sample/variable annotations.
+	pkgver = 0.12.6
+	pkgrel = 1
+	url = https://github.com/theislab/anndata
+	arch = any
+	license = BSD
+	makedepends = python-hatch-vcs
+	makedepends = python-setuptools-scm
+	makedepends = python-build
+	makedepends = python-installer
+	makedepends = python-wheel
+	depends = python-pandas
+	depends = python-scipy
+	depends = python-h5py
+	depends = python-natsort
+	depends = python-packaging
+	depends = python-array-api-compat
+	depends = python-legacy-api-wrap
+	depends = python-zarr
+	source = https://files.pythonhosted.org/packages/source/a/anndata/anndata-0.12.6.tar.gz
+	sha256sums = 8d447e7201ea790fe568203495e9fd35d63962e029d408728b164d65d2540fa7
+
+pkgname = python-anndata

@@ -1,0 +1,49 @@
+pkgbase = datamodel-code-generator
+	pkgdesc = Generate Python models from JSON Schema, OpenAPI, JSON, and YAML
+	pkgver = 0.96.0
+	pkgrel = 1
+	url = https://github.com/datamodel-code-generator/datamodel-code-generator
+	arch = any
+	license = MIT
+	checkdepends = python-pytest
+	checkdepends = python-pytest-mock
+	checkdepends = python-time-machine
+	checkdepends = python-inline-snapshot
+	checkdepends = python-msgspec
+	checkdepends = python-packaging
+	checkdepends = python-httpx
+	checkdepends = python-jsonschema
+	checkdepends = python-coverage
+	checkdepends = python-hypothesis
+	checkdepends = python-rich
+	makedepends = git
+	makedepends = python-build
+	makedepends = python-installer
+	makedepends = python-wheel
+	makedepends = python-hatchling
+	makedepends = python-hatch-vcs
+	depends = python
+	depends = python-argcomplete
+	depends = python-black
+	depends = python-genson
+	depends = python-inflect
+	depends = python-isort
+	depends = python-jinja
+	depends = python-pydantic>=2.12
+	depends = python-pydantic-core
+	depends = python-yaml
+	depends = python-typing_extensions>=4.16
+	optdepends = python-graphql-core: GraphQL input
+	optdepends = python-httpx: remote schema retrieval
+	optdepends = python-grpcio-tools: Protocol Buffers input
+	optdepends = ruff: Ruff output formatter
+	optdepends = python-watchfiles: watch mode
+	optdepends = python-msgspec: use generated msgspec models
+	optdepends = python-openapi-spec-validator: optional OpenAPI validation
+	optdepends = python-prance: optional OpenAPI validation
+	provides = python-datamodel-code-generator=0.96.0
+	conflicts = python-datamodel-code-generator
+	source = source::git+https://github.com/datamodel-code-generator/datamodel-code-generator.git#commit=2c0111e2c46bda51d02f30af2f7fb81c630614b2
+	sha256sums = SKIP
+
+pkgname = datamodel-code-generator

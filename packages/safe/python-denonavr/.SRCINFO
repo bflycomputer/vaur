@@ -1,0 +1,25 @@
+pkgbase = python-denonavr
+	pkgdesc = Automation Library for Denon (and Marantz) AVR receivers.
+	pkgver = 1.3.3
+	pkgrel = 1
+	url = https://github.com/ol-iver/denonavr
+	arch = any
+	license = MIT
+	makedepends = python-setuptools
+	makedepends = python-build
+	makedepends = python-installer
+	makedepends = python-wheel
+	depends = python-asyncstdlib>=3.10.2
+	depends = python-attrs>=21.2.0
+	depends = python-defusedxml>=0.7.1
+	depends = python-ftfy>=6.1.1
+	depends = python-httpx>=0.21.0
+	depends = python-netifaces>=0.11.0
+	depends = python-async-timeout>=5.0.1
+	depends = python-aiolimiter>=1.2.1
+	source = https://github.com/ol-iver/denonavr/archive/refs/tags/1.3.3.tar.gz
+	sha256sums = 2b5a02e6dab435e815ad71dc8759a45f9da628ad153e112b5d5552c3e7019064
+	sha512sums = 5caa1b78840777427c91105122044f7ca9bb3076ecdeb68174524f573c9fa6fc2a9579000d270451b4257e6a9cf32a50db4c83b408957bc19826dc74373259f2
+	b2sums = e198a553cb174250784dbcb0b51af067c5f0614bd21992826f1b82e97fb9a1e58d4cdab68b724a6e9229afb673265c03b2f21c0571f35d97ed28269e9a868d12
+
+pkgname = python-denonavr

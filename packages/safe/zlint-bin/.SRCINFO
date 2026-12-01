@@ -1,0 +1,20 @@
+pkgbase = zlint-bin
+	pkgdesc = A linter for the Zig programming language
+	pkgver = 0.10.0
+	pkgrel = 1
+	url = https://donisaac.github.io/zlint/
+	arch = aarch64
+	arch = x86_64
+	license = MIT
+	provides = zlint
+	conflicts = zlint
+	source = zlint-0.10.0-LICENSE::https://github.com/DonIsaac/zlint/raw/refs/tags/v0.10.0/LICENSE
+	source = zlint-0.10.0-README.md::https://github.com/DonIsaac/zlint/raw/refs/tags/v0.10.0/README.md
+	sha256sums = 2477ab33e461d9a85f7d3ff54488807bd539d1b01b553788cded68d1880aa281
+	sha256sums = 632618f23793f841fa42139db6ec88477c441776727b0ff4f4edee263e4a43fc
+	source_aarch64 = zlint-0.10.0-aarch64::https://github.com/DonIsaac/zlint/releases/download/v0.10.0/zlint-linux-aarch64
+	sha256sums_aarch64 = ec5e31eacc889540dbfa0a32f0e694199d06c16f640b832bf2a3bd8ecc07c3e3
+	source_x86_64 = zlint-0.10.0-x86_64::https://github.com/DonIsaac/zlint/releases/download/v0.10.0/zlint-linux-x86_64
+	sha256sums_x86_64 = 0b331646d5e40bec3cfcb0694c5da0b13b9de8b10af12937a777ab3144b70b65
+
+pkgname = zlint-bin

@@ -1,0 +1,39 @@
+pkgbase = python-regions
+	pkgdesc = Astropy affilated package for region handling
+	pkgver = 0.13
+	pkgrel = 1
+	url = http://astropy-regions.readthedocs.io
+	arch = i686
+	arch = x86_64
+	license = BSD-3-Clause
+	checkdepends = python-pytest-astropy-header
+	checkdepends = python-pytest-doctestplus
+	checkdepends = python-pytest-remotedata
+	checkdepends = python-gwcs
+	checkdepends = python-matplotlib
+	makedepends = python-setuptools-scm>=8.2
+	makedepends = cython>=3.1.2
+	makedepends = python-build
+	makedepends = python-installer
+	makedepends = python-numpy>=2.0
+	makedepends = python-extension-helpers>=1.4
+	makedepends = python-sphinx-astropy
+	makedepends = python-sphinx-copybutton
+	makedepends = python-sphinx_design
+	makedepends = python-astropy
+	makedepends = python-shapely
+	makedepends = graphviz
+	source = https://files.pythonhosted.org/packages/source/r/regions/regions-0.13.tar.gz
+	md5sums = 9e45729a6acdf1432bd3b774dda7e551
+
+pkgname = python-regions
+	depends = python>=3.12
+	depends = python-numpy>=2.0
+	depends = python-astropy>=7.0
+	optdepends = python-matplotlib>=3.10: Plotting support
+	optdepends = python-shapely>=2.1: Managing geometric objects
+	optdepends = python-regions-doc: Documentation for AstroPy Regions
+
+pkgname = python-regions-doc
+	pkgdesc = Documentation for AstroPy Regions
+	arch = any

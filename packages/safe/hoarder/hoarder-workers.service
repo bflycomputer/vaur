@@ -1,0 +1,20 @@
+[Unit]
+Description = Hoarder Workers
+Wants = network-online.target hoarder-browser.service meilisearch.service ollama.service
+After = network-online.target hoarder-browser.service meilisearch.service ollama.service
+
+[Service]
+User = hoarder
+Restart = on-failure
+EnvironmentFile = -/etc/hoarder/hoarder.env
+Environment = DATA_DIR=/var/lib/hoarder
+WorkingDirectory = /usr/lib/hoarder/apps/workers
+ExecStart = /usr/bin/pnpm run start:prod
+TimeoutStopSec = 5
+SyslogIdentifier = hoarder-workers
+ProtectSystem = yes
+PrivateTmp = yes
+NoNewPrivileges = yes
+
+[Install]
+WantedBy = multi-user.target

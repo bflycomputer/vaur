@@ -1,0 +1,19 @@
+pkgbase = omarchyiso
+	pkgdesc = A TUI app for creating customized Omarchy Linux ISO images
+	pkgver = 1.1.0
+	pkgrel = 1
+	url = https://github.com/tahayvr/omarchyiso
+	arch = x86_64
+	arch = aarch64
+	license = MIT
+	depends = git
+	depends = pacman
+	depends = curl
+	depends = expac
+	options = !debug
+	source_x86_64 = omarchyiso-x86_64-1.1.0.tar.gz::https://github.com/tahayvr/omarchyiso/releases/download/v1.1.0/omarchyiso-x86_64-linux.tar.gz
+	sha256sums_x86_64 = dda3e0a150188b84661f4d87e6456edce29dd96f97adf8a881becece81914a52
+	source_aarch64 = omarchyiso-aarch64-1.1.0.tar.gz::https://github.com/tahayvr/omarchyiso/releases/download/v1.1.0/omarchyiso-aarch64-linux.tar.gz
+	sha256sums_aarch64 = 2a66b25ec5a2f1d3cc3a4fb6b8fbfad3679810f013c4a61578308206f0e1dc69
+
+pkgname = omarchyiso

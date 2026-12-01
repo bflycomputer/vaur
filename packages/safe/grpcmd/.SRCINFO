@@ -1,0 +1,15 @@
+pkgbase = grpcmd
+	pkgdesc = A simple, easy-to-use, and developer-friendly CLI tool for gRPC.
+	pkgver = 0.2.1
+	pkgrel = 5
+	url = https://github.com/grpcmd/grpcmd
+	arch = x86_64
+	arch = aarch64
+	license = MIT
+	makedepends = go
+	makedepends = git
+	depends = glibc
+	source = git+https://github.com/grpcmd/grpcmd.git#commit=cf68c9e2cd82f6447444e52d0ab098f83477cf7a
+	sha256sums = SKIP
+
+pkgname = grpcmd

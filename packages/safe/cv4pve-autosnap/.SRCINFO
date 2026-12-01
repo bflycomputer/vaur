@@ -1,0 +1,21 @@
+pkgbase = cv4pve-autosnap
+	pkgdesc = Automatic snapshot tool for Proxmox VE: schedule and manage VM/LXC snapshots with retention policies
+	pkgver = 2.2.1
+	pkgrel = 1
+	url = https://github.com/Corsinvest/cv4pve-autosnap
+	arch = x86_64
+	arch = aarch64
+	arch = armv7h
+	license = GPLv3
+	provides = cv4pve-autosnap
+	conflicts = cv4pve-autosnap
+	options = !strip
+	options = !debug
+	source_x86_64 = cv4pve-autosnap-2.2.1-x86_64.zip::https://github.com/Corsinvest/cv4pve-autosnap/releases/download/v2.2.1/cv4pve-autosnap-linux-x64.zip
+	sha256sums_x86_64 = 09c4661e39c89c2a91d5edc48395b9c7ce0371b79fb7e327fa280d212e386b37
+	source_aarch64 = cv4pve-autosnap-2.2.1-aarch64.zip::https://github.com/Corsinvest/cv4pve-autosnap/releases/download/v2.2.1/cv4pve-autosnap-linux-arm64.zip
+	sha256sums_aarch64 = 0e215eec6f176f42d053a1650732e613870dc816f667b57b722e2b35477fd7e5
+	source_armv7h = cv4pve-autosnap-2.2.1-armv7h.zip::https://github.com/Corsinvest/cv4pve-autosnap/releases/download/v2.2.1/cv4pve-autosnap-linux-arm.zip
+	sha256sums_armv7h = 181a013162e99e9deb970ea1efb42db3490a7c766f9db756deecaa61dd93d71b
+
+pkgname = cv4pve-autosnap

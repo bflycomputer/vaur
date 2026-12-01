@@ -1,0 +1,35 @@
+pkgbase = r-opencpu
+	pkgdesc = Producing and Reproducing Results
+	pkgver = 2.2.15
+	pkgrel = 1
+	url = https://cran.r-project.org/package=opencpu
+	arch = any
+	license = Apache-2.0
+	depends = r-brew
+	depends = r-curl
+	depends = r-evaluate
+	depends = r-httpuv
+	depends = r-jsonlite
+	depends = r-knitr
+	depends = r-mime
+	depends = r-openssl
+	depends = r-protolite
+	depends = r-rappdirs
+	depends = r-remotes
+	depends = r-rlang
+	depends = r-sys
+	depends = r-vctrs
+	depends = r-webutils
+	depends = r-zip
+	depends = pandoc
+	optdepends = apparmor
+	optdepends = r-arrow
+	optdepends = r-haven
+	optdepends = r-pander
+	optdepends = r-svglite
+	optdepends = r-unix
+	source = https://cran.r-project.org/src/contrib/opencpu_2.2.15.tar.gz
+	md5sums = cedb76dab48151a09f4eb3c6ba19488b
+	b2sums = 16cbb0502910b1bc7ecaa32a520f3b1cf5d896d1343811cd2bfae8ae382755b1b54fae4f5a8a280e8102a1cc64fac42bdba6bdb77e1ee360fddc12c7876268f9
+
+pkgname = r-opencpu

@@ -1,0 +1,17 @@
+pkgbase = ionguard-bin
+	pkgdesc = Real-time LAN device monitor with dark UI — NEMESIS ENGINE (prebuilt binary)
+	pkgver = 0.1.1
+	pkgrel = 1
+	url = https://github.com/VanHoney-ltd/ionguard
+	arch = x86_64
+	license = MIT
+	depends = gtk3
+	depends = webkit2gtk
+	depends = fping
+	optdepends = fping: for active network sweeps
+	provides = ionguard
+	conflicts = ionguard
+	source = ionguard-bin-0.1.1.tar.gz::https://github.com/VanHoney-ltd/ionguard/releases/download/v0.1.1/ionguard-0.1.1-linux-amd64.tar.gz
+	sha256sums = e9ba6d3f5922f2c9cf7ff2b32e0392a3850c7704afc4faad543e58027a9a54fc
+
+pkgname = ionguard-bin

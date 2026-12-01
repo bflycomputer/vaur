@@ -1,0 +1,34 @@
+pkgbase = sibyl
+	pkgdesc = Persistent memory and task coordination CLI for AI coding agents
+	pkgver = 1.5.0
+	pkgrel = 1
+	url = https://github.com/hyperb1iss/sibyl
+	arch = any
+	license = Apache-2.0
+	makedepends = python-build
+	makedepends = python-hatchling
+	makedepends = python-installer
+	makedepends = python-wheel
+	depends = docker
+	depends = docker-compose
+	depends = python>=3.13
+	depends = python-dotenv
+	depends = python-httpx
+	depends = python-passlib
+	depends = python-pydantic
+	depends = python-pydantic-settings
+	depends = python-pyjwt
+	depends = python-yaml
+	depends = python-rich
+	depends = python-structlog
+	depends = python-tomli-w
+	depends = python-typer
+	depends = python-websockets
+	provides = sibyl-cli
+	conflicts = sibyl-cli
+	source = sibyl-dev-1.5.0.tar.gz::https://files.pythonhosted.org/packages/26/ee/9d8586d3f079850d8a2f6e6aaad728316909c5ba1a7d524f9e6d31766320/sibyl_dev-1.5.0.tar.gz
+	source = sibyl-core-1.5.0.tar.gz::https://files.pythonhosted.org/packages/6e/af/8db15f464733292e5bd926ba31bfe988a3c0036188e2abcc588ad1bd666b/sibyl_core-1.5.0.tar.gz
+	sha256sums = ead5e2133910fcf7576d19f936390282a9d70ab751f2570b9c82c619af054205
+	sha256sums = baa032c858ee01f9cdcea9060aaff6e2f4d801a902938fb09b81390e017978ca
+
+pkgname = sibyl

@@ -1,0 +1,21 @@
+pkgbase = hoichess
+	pkgdesc = Xboard compatible chess engine and xiangqi (Chinese chess) engine
+	pkgver = 0.22.0
+	pkgrel = 4
+	url = http://www.hoicher.de/hoichess
+	arch = i686
+	arch = x86_64
+	arch = aarch64
+	license = GPL-2.0-or-later
+	makedepends = bash
+	makedepends = gcc
+	makedepends = m4
+	makedepends = perl
+	depends = glibc
+	depends = libgcc
+	depends = libstdc++
+	depends = readline
+	source = https://salsa.debian.org/debian/hoichess/-/archive/debian/0.22.0-3/hoichess-debian-0.22.0-3.tar.gz
+	sha256sums = ee7eeed3b3d0d02ca442918939353455df9e038958bcb21eab699c6c521742ec
+
+pkgname = hoichess

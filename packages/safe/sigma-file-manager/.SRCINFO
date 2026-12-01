@@ -1,0 +1,25 @@
+pkgbase = sigma-file-manager
+	pkgdesc = "Sigma File Manager" is a free, open-source, quickly evolving, modern file manager (explorer / finder) app for Windows and Linux.
+	pkgver = 2.2.0
+	pkgrel = 1
+	url = https://github.com/aleksey-hoffman/sigma-file-manager
+	arch = x86_64
+	license = GPL-3.0-or-later
+	makedepends = git
+	makedepends = electron-builder
+	makedepends = npm
+	makedepends = node-gyp
+	depends = glibc
+	depends = libgcc
+	depends = nodejs
+	depends = zx
+	provides = sigma-file-manager
+	conflicts = sigma-file-manager
+	conflicts = sigma-file-manager-git
+	noextract = sigma-file-manager-2.2.0.tar.gz
+	options = !strip
+	options = !debug
+	source = sigma-file-manager::git+https://github.com/aleksey-hoffman/sigma-file-manager.git#tag=v2.2.0
+	sha256sums = a37f3ee26e992c7dff745cce2eedc62d3a8fe3e63ff6bd42eca1acb8c719010d
+
+pkgname = sigma-file-manager

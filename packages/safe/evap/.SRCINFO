@@ -1,0 +1,17 @@
+pkgbase = evap
+	pkgdesc = Ephemeral editing buffer with zero residue
+	pkgver = 0.1
+	pkgrel = 1
+	url = svn://svn.texas0295.top/evap
+	arch = x86_64
+	license = MIT
+	makedepends = subversion
+	makedepends = make
+	makedepends = gcc
+	provides = evap
+	conflicts = evap-git
+	options = !strip
+	source = svn+svn://svn.texas0295.top/evap/tags/v0.1
+	sha256sums = SKIP
+
+pkgname = evap

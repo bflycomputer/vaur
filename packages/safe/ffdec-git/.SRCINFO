@@ -1,0 +1,20 @@
+pkgbase = ffdec-git
+	pkgdesc = Open Source Flash SWF decompiler and editor, git version
+	pkgver = 26.3.0.r9143.8e9e591
+	pkgrel = 1
+	url = https://github.com/jindrapetrik/jpexs-decompiler
+	arch = any
+	license = GPL-3.0-or-later
+	makedepends = ant
+	makedepends = java-environment>=8
+	makedepends = git
+	depends = java-runtime>=8
+	depends = bash
+	provides = ffdec=26.3.0.r9143.8e9e591
+	conflicts = ffdec
+	source = ffdec::git+https://github.com/jindrapetrik/jpexs-decompiler#branch=dev
+	source = ffdec.desktop
+	b2sums = SKIP
+	b2sums = 8219c7198174dfd0ee66904a40cd448d43389dde9310e018d07a919590b603579bc8a0baf19361111a29706289f5f51939897a3ef60295ba5c4a7dc656133723
+
+pkgname = ffdec-git

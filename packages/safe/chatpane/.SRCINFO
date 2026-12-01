@@ -1,0 +1,24 @@
+pkgbase = chatpane
+	pkgdesc = Unofficial desktop app for Facebook Messenger
+	pkgver = 3.3.1
+	pkgrel = 1
+	url = https://chatpane.app/
+	arch = x86_64
+	arch = aarch64
+	license = MIT
+	depends = webkit2gtk-4.1
+	depends = gtk3
+	depends = hicolor-icon-theme
+	provides = carrier
+	conflicts = carrier
+	replaces = carrier
+	options = !strip
+	options = !debug
+	source = LICENSE-3.3.1::https://raw.githubusercontent.com/kristofferR/Chatpane/v3.3.1/LICENSE
+	sha256sums = 957e3579dea42e66b0d3cdea831c3b93edaaa8a3566e4115efd11959f60c0d9d
+	source_x86_64 = chatpane-3.3.1-x86_64.deb::https://github.com/kristofferR/Chatpane/releases/download/v3.3.1/Chatpane_3.3.1_lin_x64.deb
+	sha256sums_x86_64 = c256c1e4d71c2356bc67f5661f6dd8f50a82887c6600bbf6bd822c3658242bc8
+	source_aarch64 = chatpane-3.3.1-aarch64.deb::https://github.com/kristofferR/Chatpane/releases/download/v3.3.1/Chatpane_3.3.1_lin_arm.deb
+	sha256sums_aarch64 = 7a86e21c0814662c6cbe527da783f51e35b9102262fc2db1e215e481c45e5b0b
+
+pkgname = chatpane

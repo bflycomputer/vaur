@@ -1,0 +1,20 @@
+pkgbase = r-leidenalg
+	pkgdesc = Implements the Leiden Algorithm via an R Interface
+	pkgver = 1.1.8
+	pkgrel = 1
+	url = https://cran.r-project.org/package=leidenAlg
+	arch = x86_64
+	license = GPL-3.0-only
+	makedepends = gcc-fortran
+	makedepends = r-rcpparmadillo
+	makedepends = r-rcppeigen
+	depends = r-igraph
+	depends = r-rcpp
+	depends = r-sccore
+	optdepends = r-pbapply
+	optdepends = r-testthat
+	source = https://cran.r-project.org/src/contrib/leidenAlg_1.1.8.tar.gz
+	md5sums = 16ed8aff53c03363d92758d4bc069c5f
+	b2sums = 90afd24ab6b9c78216c99c1eae3a7b719d48e52cd45aeb36e5dcdfd76c62a1e0075d3a1a9537f075e7662ff182a20f2e1bae0a0fb3a33aaedef80a3fa19d7870
+
+pkgname = r-leidenalg

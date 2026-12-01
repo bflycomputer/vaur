@@ -1,0 +1,39 @@
+pkgbase = ros2-humble-navigation2
+	pkgdesc = ROS 2 Navigation2 stack - full batch (all ~39 packages)
+	pkgver = 1.1.20
+	pkgrel = 2
+	url = https://github.com/ros-navigation/navigation2
+	arch = any
+	license = Apache-2.0
+	license = BSD
+	license = MIT
+	makedepends = cmake
+	makedepends = ros2-humble-bond_core
+	makedepends = ros2-humble-smclib
+	makedepends = boost
+	makedepends = ros2-humble-angles
+	makedepends = ros2-humble-behaviortree-cpp-v3
+	makedepends = ceres-solver
+	makedepends = ros2-humble-diagnostic-updater
+	makedepends = graphicsmagick
+	makedepends = ros2-humble-cv-bridge
+	makedepends = nanoflann
+	makedepends = ompl
+	makedepends = xtensor
+	makedepends = xsimd
+	makedepends = xtl
+	makedepends = nlohmann-json
+	makedepends = benchmark
+	depends = ros2-humble
+	source = https://github.com/ros-navigation/navigation2/archive/refs/tags/1.1.20.tar.gz
+	sha256sums = c965b7a36ef48cd7f35f01c1f98883741693d195dae582232d6d0444d2eedab6
+
+pkgname = ros2-humble-nav2-graceful-controller
+
+pkgname = ros2-humble-nav2-route
+
+pkgname = ros2-humble-nav2-mppi-controller
+
+pkgname = ros2-humble-navigation2
+
+pkgname = ros2-humble-nav2-system-tests

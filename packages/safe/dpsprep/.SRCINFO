@@ -1,0 +1,25 @@
+pkgbase = dpsprep
+	pkgdesc = A DjVu to PDF converter
+	pkgver = 2.8.3
+	pkgrel = 1.314
+	url = https://github.com/kcroker/dpsprep
+	arch = any
+	license = GPL-3.0-or-later AND CC0-1.0
+	checkdepends = python-pytest
+	makedepends = python-uv-build
+	makedepends = python-build
+	makedepends = python-installer
+	makedepends = python-click-man
+	depends = python
+	depends = python-djvulibre-python
+	depends = python-click
+	depends = python-rich
+	depends = python-pillow
+	depends = python-fpdf2
+	depends = python-pdfrw
+	optdepends = ocrmypdf: Optional OCR and advanced PDF optimization
+	optdepends = jbig2enc: Advanced compression of bitonal images
+	source = https://files.pythonhosted.org/packages/source/d/dpsprep/dpsprep-2.8.3.tar.gz
+	sha256sums = 171af7ecae10c60eb8e62c1c94f049f5a657c75b08c8c37b9b315b34f07d55c8
+
+pkgname = dpsprep

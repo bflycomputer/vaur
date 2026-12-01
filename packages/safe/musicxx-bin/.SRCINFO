@@ -1,0 +1,18 @@
+pkgbase = musicxx-bin
+	pkgdesc = Audio and video player
+	pkgver = 0.86.8
+	pkgrel = 1.0
+	url = https://github.com/coolight7/musicxx
+	arch = x86_64
+	license = MIT
+	makedepends = 7zip
+	depends = gtk3
+	depends = util-linux-libs
+	depends = xz
+	provides = musicxx
+	conflicts = musicxx
+	options = !strip
+	source = musicxx-0.86.8.appimage::https://github.com/beanc904/musicxx-arch/releases/download/v0.86.8/musicxx-0.86.8.appimage
+	sha256sums = 86c51d12e434559f54c88e33e32175da9b0855d4a1f4c5bb30bb17bf5c5d9af1
+
+pkgname = musicxx-bin

@@ -1,0 +1,21 @@
+pkgbase = zls-mach
+	pkgdesc = A language server for Zig
+	pkgver = 0.16.0dev.300+f391142c
+	pkgrel = 1
+	url = https://zigtools.org/zls
+	arch = aarch64
+	arch = armv7h
+	arch = loong64
+	arch = riscv64
+	arch = i686
+	arch = x86_64
+	license = MIT
+	makedepends = git
+	depends = sh
+	depends = zig-mach
+	source = zls-versioned.sh
+	source = zls::git+https://github.com/zigtools/zls.git#commit=f391142c
+	sha256sums = b9e70d344290a58c6e8199a22232fbd2a8789cf76ddf0574f0a4ea647299ea68
+	sha256sums = 9d420af9bed20385f7bfd99a0221423011f7a75a3bb749684d3565bcb703d613
+
+pkgname = zls-mach

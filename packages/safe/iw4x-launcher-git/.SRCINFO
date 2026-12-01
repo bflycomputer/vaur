@@ -1,0 +1,22 @@
+pkgbase = iw4x-launcher-git
+	pkgdesc = Launcher/Updater for the IW4x MW2 (2009) mod
+	pkgver = 1.1.8.b.18.r2.gc3508ac
+	pkgrel = 1
+	url = https://github.com/iw4x/launcher
+	arch = x86_64
+	license = GPL3
+	makedepends = build2>=0.18
+	makedepends = git
+	makedepends = boost
+	makedepends = pkgconf
+	depends = glibc
+	depends = perl
+	provides = iw4x-launcher
+	conflicts = iw4x-launcher
+	options = !lto
+	source = launcher::git+https://github.com/iw4x/launcher.git
+	source = 0001-Restore-path-game-directory-option.patch
+	sha256sums = SKIP
+	sha256sums = 69e07c17edfdf24d87e675d16e9681ac123b32a44c3f0502c39140374c3fb261
+
+pkgname = iw4x-launcher-git

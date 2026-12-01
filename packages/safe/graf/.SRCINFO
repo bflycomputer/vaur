@@ -1,0 +1,18 @@
+pkgbase = graf
+	pkgdesc = Sovereign-native Janus-native version control for operators and agents
+	pkgver = 0.8.0.alpha
+	pkgrel = 1
+	url = https://git.sovereign-society.org/markus/graf
+	arch = x86_64
+	license = custom:LCL-1.0
+	checkdepends = bash
+	makedepends = bash
+	makedepends = git
+	makedepends = janus
+	depends = glibc
+	provides = graf
+	conflicts = graf-git
+	source = graf-0.8.0.alpha.tar.gz::https://git.sovereign-society.org/graf-vcs/graf/archive/v0.8.0-alpha.tar.gz
+	sha256sums = e1c6d8b8b0b1bedf31ff379f4f28281b295729e6aadd6bc09c6f7b4fbffc073b
+
+pkgname = graf

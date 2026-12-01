@@ -1,0 +1,22 @@
+pkgbase = osmo-hlr
+	pkgdesc = Osmocom HLR for GSUP protocol towards OsmoSGSN and OsmoCSCN
+	pkgver = 1.9.5
+	pkgrel = 1
+	url = https://osmocom.org/projects/osmo-hlr
+	arch = i686
+	arch = x86_64
+	arch = aarch64
+	arch = armv7h
+	license = AGPL-3.0-or-later
+	depends = libosmocore>=1.11.0
+	depends = libosmo-abis>=2.0.0
+	depends = talloc
+	depends = sqlite
+	provides = libosmo-gsup-client.so=0-64
+	provides = libosmo-mslookup.so=1-64
+	conflicts = osmo-hlr-git
+	backup = etc/osmocom/osmo-hlr.cfg
+	source = https://downloads.osmocom.org/releases/osmo-hlr/osmo-hlr-1.9.5.tar.bz2
+	sha256sums = 6964f132c46bd3f4903e881de1bc3725573b0317ff69e74f2ab39c110d805b30
+
+pkgname = osmo-hlr

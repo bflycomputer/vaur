@@ -1,0 +1,17 @@
+pkgbase = spackit
+	pkgdesc = Kit de herramientas y alias personalizados
+	pkgver = 1.4
+	pkgrel = 1
+	url = https://github.com/Jeicobroot-jrt/Spackit
+	install = spackit.install
+	arch = any
+	license = MIT
+	depends = python
+	depends = bash
+	depends = git
+	source = git+https://github.com/Jeicobroot-jrt/Spackit.git
+	source = setup_aliases.sh
+	sha256sums = SKIP
+	sha256sums = 0c03944cc02544ceeaecf068f5033ddafb97c28a3ec422c07e55053d3b21dcc6
+
+pkgname = spackit

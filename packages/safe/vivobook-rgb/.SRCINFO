@@ -1,0 +1,15 @@
+pkgbase = vivobook-rgb
+	pkgdesc = RGB keyboard control for ASUS Vivobook laptops via HID LampArray
+	pkgver = 0.3.0
+	pkgrel = 1
+	url = https://github.com/matcraft94/vivobook-rgb
+	install = vivobook-rgb.install
+	arch = any
+	license = MIT
+	depends = python
+	optdepends = systemd: for vrgb-default.service support
+	backup = etc/vrgb.conf
+	source = vivobook-rgb-0.3.0.tar.gz::https://github.com/matcraft94/vivobook-rgb/archive/v0.3.0.tar.gz
+	sha256sums = 1a602129a7fa40988290eb652cac48ab69aa87712abad4e70d78ae069c5d132c
+
+pkgname = vivobook-rgb

@@ -1,0 +1,19 @@
+pkgbase = krosshair
+	pkgdesc = Crosshair overlay for games on linux using Vulkan
+	pkgver = 0.6.0
+	pkgrel = 1
+	url = https://github.com/noahlyk/krosshair
+	install = krosshair.install
+	arch = x86_64
+	arch = aarch64
+	license = GPL3
+	depends = vulkan-icd-loader
+	depends = libgl
+	depends = libx11
+	options = !debug
+	source = krosshair-0.6.0-linux-x86_64.tar.gz::https://github.com/noahlyk/krosshair/releases/download/v0.6.0/krosshair-linux-x86_64.tar.gz
+	source = LICENSE-0.6.0::https://raw.githubusercontent.com/noahlyk/krosshair/v0.6.0/LICENSE
+	sha256sums = SKIP
+	sha256sums = SKIP
+
+pkgname = krosshair

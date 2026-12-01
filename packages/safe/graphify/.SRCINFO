@@ -1,0 +1,75 @@
+pkgbase = graphify
+	pkgdesc = AI coding assistant skill - turn any folder of code, docs, papers, images, or videos into a queryable knowledge graph
+	pkgver = 0.9.118
+	pkgrel = 1
+	url = https://github.com/Graphify-Labs/graphify
+	arch = any
+	license = Apache-2.0
+	license = MIT
+	makedepends = python-build
+	makedepends = python-installer
+	makedepends = python-wheel
+	makedepends = python-setuptools>=83
+	depends = python>=3.11.5
+	depends = python<3.15
+	depends = python-networkx
+	depends = python-numpy
+	depends = python-rapidfuzz
+	depends = python-yaml
+	depends = python-tree-sitter
+	depends = python-tree-sitter-python
+	depends = python-tree-sitter-javascript
+	depends = python-tree-sitter-typescript
+	depends = python-tree-sitter-go
+	depends = python-tree-sitter-rust
+	depends = python-tree-sitter-java
+	depends = python-tree-sitter-groovy
+	depends = python-tree-sitter-c
+	depends = python-tree-sitter-cpp
+	depends = python-tree-sitter-ruby
+	depends = python-tree-sitter-c-sharp
+	depends = python-tree-sitter-kotlin
+	depends = python-tree-sitter-scala
+	depends = python-tree-sitter-php
+	depends = python-tree-sitter-swift
+	depends = python-tree-sitter-lua
+	depends = python-tree-sitter-zig
+	depends = python-tree-sitter-powershell
+	depends = python-tree-sitter-elixir
+	depends = python-tree-sitter-objc
+	depends = python-tree-sitter-julia
+	depends = python-tree-sitter-verilog
+	depends = python-tree-sitter-fortran
+	depends = python-tree-sitter-bash
+	depends = python-tree-sitter-json
+	optdepends = python-mcp: Model Context Protocol (MCP) server
+	optdepends = python-starlette: Streamable HTTP MCP transport support
+	optdepends = uvicorn: Streamable HTTP MCP server support
+	optdepends = python-neo4j: Neo4j export support
+	optdepends = python-falkordb: FalkorDB export support
+	optdepends = python-pypdf>=6.21.4: PDF extraction support
+	optdepends = python-markdownify: PDF/HTML extraction support
+	optdepends = python-watchdog: File watching support
+	optdepends = python-matplotlib: SVG output support
+	optdepends = python-pillow>=13.0.0: SVG output support
+	optdepends = python-graspologic-native>=1.3.1: Leiden community detection support
+	optdepends = python-docx: Office document (.docx) support
+	optdepends = python-openpyxl: Office spreadsheet (.xlsx) support
+	optdepends = python-faster-whisper: Video transcription support
+	optdepends = yt-dlp>=2026.7.4: Video download support
+	optdepends = python-openai: OpenAI-compatible LLM backends (Kimi/Ollama/Gemini/OpenAI)
+	optdepends = python-tiktoken: Token counting for Kimi/Gemini/OpenAI backends
+	optdepends = python-anthropic: Claude direct extraction backend
+	optdepends = python-boto3: AWS Bedrock LLM backend
+	optdepends = python-tree-sitter-sql: SQL indexing support
+	optdepends = python-tree-sitter-hcl: Terraform/HCL indexing support
+	optdepends = python-tree-sitter-pascal: Pascal/Delphi indexing support
+	optdepends = python-psycopg: PostgreSQL schema introspection backend
+	optdepends = python-tree-sitter-dm: DM language indexing support
+	optdepends = robotframework>=4.0: Robot Framework (.robot/.resource) extraction support
+	provides = graphifyy
+	conflicts = graphifyy
+	source = https://files.pythonhosted.org/packages/source/g/graphifyy/graphifyy-0.9.118.tar.gz
+	sha256sums = 9f58d05244afe5852502a77d82f4adc6d9d0f03f34e15bb10237aa1deedd811f
+
+pkgname = graphify

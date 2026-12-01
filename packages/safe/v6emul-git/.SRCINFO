@@ -1,0 +1,24 @@
+pkgbase = v6emul-git
+	pkgdesc = Command-line emulator for the Vector-06C Soviet PC. Git version
+	pkgver = 1.1.0.r0.g5db448a
+	pkgrel = 1
+	url = https://github.com/parallelno/v6emul
+	arch = x86_64
+	license = MIT
+	makedepends = cmake
+	makedepends = git
+	makedepends = nlohmann-json
+	depends = glibc
+	depends = gcc-libs
+	depends = luajit
+	provides = v6emul
+	conflicts = v6emul
+	options = !debug
+	source = v6emul-git::git+https://github.com/parallelno/v6emul.git
+	source = system-deps.patch
+	source = build-fixes.patch
+	sha256sums = SKIP
+	sha256sums = bcd35d83b99d5841b7cb1f76a6f6327fa7aa759fca7cb5fddae1145771eee088
+	sha256sums = 7aba3c89f6529d855dd530052b455b6d002f94807692ff0cc2cd197237200bb7
+
+pkgname = v6emul-git

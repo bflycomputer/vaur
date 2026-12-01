@@ -1,0 +1,19 @@
+pkgbase = python-cryptodatahub
+	pkgdesc = Repository of cryptography-related data
+	pkgver = 1.6.1
+	pkgrel = 2
+	url = https://gitlab.com/coroner/CryptoDataHub
+	arch = any
+	license = MPL-2.0
+	makedepends = python-build
+	makedepends = python-installer
+	makedepends = python-setuptools
+	makedepends = python-wheel
+	depends = python-asn1crypto
+	depends = python-attrs
+	depends = python-dateutil
+	depends = python-urllib3
+	source = https://gitlab.com/coroner/CryptoDataHub/-/archive/v1.6.1/cryptodatahub-v1.6.1.tar.gz
+	sha512sums = 0388a81c4aee7feca558c9bc9c771dc5cb41d22e7447e3f6b01a9f10f11f0c6a76d1fe7aa801d8da7d795b9fba5f3856bccdfe75a3b8058ba6a16419390ae357
+
+pkgname = python-cryptodatahub

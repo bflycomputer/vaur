@@ -1,0 +1,30 @@
+# Local exact-context loader shim for llama.cpp b11028.
+diff --git a/src/llama-model-loader.cpp b/src/llama-model-loader.cpp
+index d940b1b6168db693692cd14d92b0e9dc8738c6d0..f271427323eca3753ca79e695b074824eadea33d 100644
+--- a/src/llama-model-loader.cpp
++++ b/src/llama-model-loader.cpp
+@@ -1379,6 +1379,10 @@ struct ggml_tensor * llama_model_loader::create_tensor(
+         n_created++;
+     }
++
++    if (is_lazy) {
++        lazy_tensors.push_back(tensor);
++    }
+ 
+     return tensor;
+ }
+ 
+diff --git a/src/llama-model-loader.h b/src/llama-model-loader.h
+index 9e51d0ce750503788d2236b4892b8fa3e409b478..5426c1d194a84e6cad15760b6caaaaabfd36cc3b 100644
+--- a/src/llama-model-loader.h
++++ b/src/llama-model-loader.h
+@@ -117,6 +117,9 @@ struct llama_model_loader {
+         std::set<std::string>                  tensors;
+     } lazy;
+ 
++    // Lazily-read tensors whose mapped rows can be prefetched before a gather.
++    std::vector<const ggml_tensor *> lazy_tensors;
++
+     llama_files files;
+     llama_ftype ftype;
+     llama_fver  fver;

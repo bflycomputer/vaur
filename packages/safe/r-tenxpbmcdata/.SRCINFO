@@ -1,0 +1,22 @@
+pkgbase = r-tenxpbmcdata
+	pkgdesc = PBMC data from 10X Genomics
+	pkgver = 1.30.0
+	pkgrel = 1
+	url = https://bioconductor.org/packages/TENxPBMCData
+	arch = any
+	license = CCPL:by-nc-sa
+	depends = r
+	depends = r-annotationhub
+	depends = r-experimenthub
+	depends = r-hdf5array
+	depends = r-singlecellexperiment
+	optdepends = r-biocfilecache
+	optdepends = r-biocparallel
+	optdepends = r-biocstyle
+	optdepends = r-knitr
+	optdepends = r-rmarkdown
+	optdepends = r-snow
+	source = https://bioconductor.org/packages/release/data/experiment/src/contrib/TENxPBMCData_1.30.0.tar.gz
+	sha256sums = d388233e1b4751fe3956d1039db2c389c897e22e366497aa9a742e051337fdd0
+
+pkgname = r-tenxpbmcdata

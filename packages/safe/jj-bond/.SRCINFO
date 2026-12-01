@@ -1,0 +1,18 @@
+pkgbase = jj-bond
+	pkgdesc = jujutsu TUI
+	pkgver = 0.1.9
+	pkgrel = 1
+	url = https://github.com/TD-Sky/jj-bond
+	arch = any
+	license = MIT
+	makedepends = cargo
+	depends = jujutsu
+	provides = jj-bond
+	conflicts = jj-bond-bin
+	options = !strip
+	options = !lto
+	options = !debug
+	source = jj-bond-0.1.9.tar.gz::https://github.com/TD-Sky/jj-bond/archive/v0.1.9.tar.gz
+	sha256sums = e5fbb22bdcffa8f84d3784b9a4f5e20279c79dea090ce86a0572a663014334f5
+
+pkgname = jj-bond

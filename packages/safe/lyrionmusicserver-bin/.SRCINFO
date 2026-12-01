@@ -1,0 +1,21 @@
+pkgbase = lyrionmusicserver-bin
+	pkgdesc = Slimserver for Logitech Squeezebox players. This server is also called Logitech Media Server)
+	pkgver = 9.1.1
+	pkgrel = 1
+	url = https://github.com/LMS-Community/slimserver
+	install = lyrionmusicserver.install
+	arch = i686
+	arch = x86_64
+	arch = armv7h
+	arch = aarch64
+	license = GPL-2.0-only
+	depends = perl
+	depends = zlib
+	depends = glibc
+	options = !strip
+	source = https://downloads.lms-community.org/LyrionMusicServer_v9.1.1/lyrionmusicserver-9.1.1.tgz
+	source = lyrionmusicserver-bin.service
+	sha256sums = ca59ea5c8aad106ae88a1dbfd13c7903e71942eafbed5aee4c8a61d4dad4bd4d
+	sha256sums = 3d65ec7cc57a1bc0d351a377efb2895a6f5cfe7b7b8b1a165e1de0f6af11d1a0
+
+pkgname = lyrionmusicserver-bin

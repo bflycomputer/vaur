@@ -1,0 +1,23 @@
+pkgbase = python-threejs_materials
+	pkgdesc = A db to maintain materialx definitions
+	pkgver = 1.0.3
+	pkgrel = 1
+	url = https://github.com/bernhard-42/threejs-materials
+	arch = any
+	license = Apache-2.0
+	checkdepends = python-pytest
+	makedepends = git
+	makedepends = make
+	makedepends = python-build
+	makedepends = python-installer
+	makedepends = python-wheel
+	depends = materialx
+	depends = python-requests
+	depends = openexr
+	depends = python-pillow
+	depends = python-pygltflib
+	depends = python-numpy
+	source = git+https://github.com/bernhard-42/threejs-materials#tag=v1.0.4
+	b2sums = 754337b78c1f20d63d6e7f7ff4035ab64163b102a1b817e20d058b478a8e3b20fb47527d72b3a4cca607ab159ed3fa98bdbaa998e98fb4d9442b46686806b440
+
+pkgname = python-threejs_materials

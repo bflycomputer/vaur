@@ -1,0 +1,30 @@
+[Unit]
+Description=Concrnt gateway daemon
+
+Wants=concrnt-api.service postgresql.service redis.service memcached.service
+After=postgresql.service redis.service memcached.service
+Before=concrnt-api.service
+
+[Service]
+Type=simple
+Restart=on-failure
+
+User=concrnt
+Group=concrnt
+
+SyslogIdentifier=concurrent-gateway
+
+# Port config
+Environment="CC_GATEWAY_PORT=28280"
+
+# Proxy config (http, https or socks5)
+#Environment="http_proxy=http://proxy-server:3128"
+#Environment="https_proxy=http://proxy-server:3128"
+
+ExecStart=/usr/bin/ccgateway
+
+RestrictSUIDSGID=true
+RestrictNamespaces=true
+
+[Install]
+WantedBy=multi-user.target

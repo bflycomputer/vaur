@@ -1,0 +1,29 @@
+pkgbase = archtoys-bin
+	pkgdesc = PowerToys-style tools for Linux: color picker, text extractor, screen ruler (precompiled binary)
+	pkgver = 0.8.1
+	pkgrel = 1
+	url = https://github.com/Mujtaba1i/Archtoys
+	arch = x86_64
+	license = MIT
+	depends = gcc-libs
+	depends = glibc
+	depends = fontconfig
+	depends = libx11
+	depends = libxcb
+	depends = libxcursor
+	depends = libxi
+	depends = libxkbcommon
+	depends = libxkbcommon-x11
+	depends = libglvnd
+	depends = wayland
+	depends = hicolor-icon-theme
+	optdepends = tesseract: Text Extractor (Archtoys can also install it when you turn it on)
+	optdepends = tesseract-data-eng: English for Text Extractor
+	optdepends = tesseract-data-osd: lets Text Extractor find the writing system by itself
+	provides = archtoys=0.8.1
+	conflicts = archtoys
+	options = !debug
+	source = archtoys-linux-x86_64-v0.8.1.tar.gz::https://github.com/Mujtaba1i/Archtoys/releases/download/v0.8.1/archtoys-linux-x86_64.tar.gz
+	sha256sums = e4806d15c46a7d5e962a25b479a0c80a988b29e02dc5ec3dcb221a912692379c
+
+pkgname = archtoys-bin

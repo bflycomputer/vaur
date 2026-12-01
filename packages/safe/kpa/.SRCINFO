@@ -1,0 +1,25 @@
+pkgbase = kpa
+	pkgdesc = KevinCrrl Python AUR Helper: Creado para automatizar de manera segura.
+	pkgver = 3.2.3
+	pkgrel = 1
+	url = https://github.com/KevinCrrl/kpa
+	arch = any
+	license = GPL-3.0-or-later
+	makedepends = python-setuptools
+	makedepends = python-build
+	makedepends = python-installer
+	makedepends = python-wheel
+	depends = python
+	depends = python-pyxdg
+	depends = python-jsonschema
+	depends = python-pkgbuild-parser
+	depends = python-requests
+	depends = python-typer
+	depends = python-rich
+	depends = git
+	depends = base-devel
+	optdepends = sudo: ejecutar comandos como root
+	source = https://github.com/KevinCrrl/kpa/archive/refs/tags/3.2.3/3.2.3.tar.gz
+	sha512sums = a1272de636e2e72a4ae38e42d4e712e6e80ae2f8089ba56ecdeb01c8b3295e42c8c8a5f93afbdf405ce1218b105606ecf3dc657a38a9a6dbb8bb6148c2caa89e
+
+pkgname = kpa

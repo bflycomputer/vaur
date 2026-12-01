@@ -1,0 +1,27 @@
+pkgbase = r-cyanofilter
+	pkgdesc = Phytoplankton Population Identification using Cell Pigmentation and/or Complexity
+	pkgver = 1.20.0
+	pkgrel = 1
+	url = https://bioconductor.org/packages/cyanoFilter
+	arch = any
+	license = MIT
+	depends = r
+	depends = r-biobase
+	depends = r-cytometree
+	depends = r-flowclust
+	depends = r-flowcore
+	depends = r-flowdensity
+	depends = r-ggally
+	depends = r-ggplot2
+	depends = r-mrfdepth
+	optdepends = r-dplyr
+	optdepends = r-knitr
+	optdepends = r-magrittr
+	optdepends = r-purrr
+	optdepends = r-rmarkdown
+	optdepends = r-stringr
+	optdepends = r-tidyr
+	source = https://bioconductor.org/packages/release/bioc/src/contrib/cyanoFilter_1.20.0.tar.gz
+	sha256sums = 8e99a41a993912f2c0edc7cfad79f8688bb38563948370ed6983955f7e09a866
+
+pkgname = r-cyanofilter

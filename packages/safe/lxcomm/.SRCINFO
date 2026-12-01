@@ -1,0 +1,17 @@
+pkgbase = lxcomm
+	pkgdesc = Mod browser, downloader and manager made for XCOM2(WOTC) on Linux
+	pkgver = 0.4.2
+	pkgrel = 1
+	url = https://github.com/PhantomShift/lxcomm
+	arch = x86_64
+	arch = aarch64
+	license = MIT OR Apache-2.0
+	makedepends = git
+	makedepends = cargo-nightly
+	makedepends = just
+	depends = steamcmd
+	provides = lxcomm
+	source = lxcomm-0.4.2.tar.gz::https://github.com/PhantomShift/lxcomm/archive/v0.4.2.tar.gz
+	sha256sums = ad87e97ee51676e90589603212c90c8aa93c7a8be2339ab110be3527d71bd863
+
+pkgname = lxcomm

@@ -1,0 +1,17 @@
+pkgbase = cdgcd-git
+	pkgdesc = Allow-list garbage collector for systemd-coredump dumps
+	pkgver = r5.b86633a
+	pkgrel = 1
+	url = https://github.com/futpib/cdgcd
+	arch = x86_64
+	license = GPL3
+	makedepends = rust
+	makedepends = cargo
+	makedepends = git
+	provides = cdgcd
+	conflicts = cdgcd
+	backup = etc/cdgcd.toml
+	source = git+https://github.com/futpib/cdgcd.git
+	sha256sums = SKIP
+
+pkgname = cdgcd-git

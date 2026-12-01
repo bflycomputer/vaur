@@ -1,0 +1,18 @@
+pkgbase = cerulean
+	pkgdesc = an opinionated code formatter for the Teal programming language
+	pkgver = 1.9.2
+	pkgrel = 1
+	url = https://github.com/efredriksson/cerulean
+	arch = any
+	license = MIT
+	makedepends = luarocks
+	depends = lua54
+	depends = lua54-filesystem
+	depends = lua54-tl
+	depends = teal
+	source = https://github.com/efredriksson/cerulean/archive/refs/tags/v1.9.2/cerulean-1.9.2.tar.gz
+	source = https://luarocks.org/manifests/efredriksson/cerulean-1.9.2-1.rockspec
+	sha256sums = fcb46bc903aba73b6a5db013307e7ce1795d445a4776abb3b305f6aa16b8bb9a
+	sha256sums = e2405b71c9d02dc969e84648856dedc347e08817e53c31f090a0ce4efefa4ca3
+
+pkgname = cerulean

@@ -1,0 +1,18 @@
+pkgbase = parqeye-bin
+	pkgdesc = Peek inside Parquet files right from your terminal
+	pkgver = 0.2.0
+	pkgrel = 2
+	url = https://github.com/kaushiksrini/parqeye
+	arch = x86_64
+	arch = aarch64
+	license = MIT
+	depends = glibc
+	depends = libgcc
+	provides = parqeye
+	conflicts = parqeye
+	source_x86_64 = parqeye-bin-0.2.0-x86_64.tar.xz::https://github.com/kaushiksrini/parqeye/releases/download/v0.2.0/parqeye-x86_64-unknown-linux-gnu.tar.xz
+	sha256sums_x86_64 = 7f9b444665132b827e904fc360455209f37da27417dffcbf7b0741285bd53e24
+	source_aarch64 = parqeye-bin-0.2.0-aarch64.tar.xz::https://github.com/kaushiksrini/parqeye/releases/download/v0.2.0/parqeye-aarch64-unknown-linux-gnu.tar.xz
+	sha256sums_aarch64 = 6e9eb7703697f19b84ab5d66136f0dce2a1c4bb0b374e2b0ea7f1b65d47e9727
+
+pkgname = parqeye-bin

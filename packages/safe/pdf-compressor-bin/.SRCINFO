@@ -1,0 +1,19 @@
+pkgbase = pdf-compressor-bin
+	pkgdesc = Local-first desktop PDF compressor built with Vue, Tauri, and Rust (GUI + headless CLI)
+	pkgver = 0.10.0
+	pkgrel = 1
+	url = https://github.com/cosct/pdf-compressor
+	arch = x86_64
+	license = MIT
+	makedepends = libarchive
+	depends = gtk3
+	depends = webkit2gtk-4.1
+	depends = hicolor-icon-theme
+	optdepends = libnotify: desktop notifications for the right-click quick-compress mode
+	provides = pdf-compressor
+	conflicts = pdf-compressor
+	options = !strip
+	source = pdf-compressor-bin-0.10.0.zst::https://github.com/cosct/pdf-compressor/releases/download/v0.10.0/pdf-compressor_0.10.0_amd64.pkg.tar.zst
+	sha256sums = 32df84fb82cdb8731061abd19f581ff51a5eb3e1a9573ec43bb0b53e927e5cd8
+
+pkgname = pdf-compressor-bin

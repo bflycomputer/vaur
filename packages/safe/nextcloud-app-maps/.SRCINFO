@@ -1,0 +1,19 @@
+pkgbase = nextcloud-app-maps
+	pkgdesc = OpenStreetMap layers including POIs
+	pkgver = 1.8.0
+	pkgrel = 1
+	url = https://github.com/nextcloud/maps
+	arch = any
+	license = GPL
+	makedepends = ripgrep
+	makedepends = yq
+	makedepends = composer
+	makedepends = npm
+	depends = nextcloud
+	options = !strip
+	source = nextcloud-app-maps-1.8.0.tar.gz::https://github.com/nextcloud-releases/maps/releases/download/v1.8.0/maps-v1.8.0.tar.gz
+	sha256sums = 4e44ea40268d2f942967b847840e18c37318a0d1ca1c1572e7f635ce3ac32c04
+
+pkgname = nextcloud-app-maps
+	depends = nextcloud>=
+	depends = nextcloud<

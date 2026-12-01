@@ -1,0 +1,14 @@
+pkgbase = tidal-cli-client-python
+	pkgdesc = Keyboard-first TIDAL terminal client (Python curses)
+	pkgver = 0.3.0
+	pkgrel = 1
+	url = https://github.com/pynttvi/tidal-cli-client
+	arch = any
+	license = MIT
+	depends = python
+	depends = mpv
+	depends = python-tidalapi
+	source = tidal-cli-client-python-0.3.0.tar.gz::https://github.com/pynttvi/tidal-cli-client/archive/refs/tags/v0.3.0.tar.gz
+	sha256sums = 5eb82ebbbbd76b02e28119a8c50d0795f2236322f62dc84db9e0457fad6b3564
+
+pkgname = tidal-cli-client-python

@@ -1,0 +1,18 @@
+pkgbase = ekipyt
+	pkgdesc = Minimal ve güvenli yetki aracı, onepass ve custom PAM servisi ile
+	pkgver = 1.3
+	pkgrel = 4
+	url = https://github.com/Hardcore-Team/yt-source
+	install = ekipyt.install
+	arch = x86_64
+	license = MIT
+	depends = pam
+	depends = gcc
+	source = yt.c
+	source = yt.cfg
+	source = yt.pam
+	sha256sums = d1f02036b97a6efd5b2b2d707f415d2343f7453edf006d9ffe6c83bf23757857
+	sha256sums = 146e04aa05345680dd6c220630390432bf45009fcf94a347131d9c311875027e
+	sha256sums = dc17b21c82ef63f4351cb66b8f1a3324843eef82404790773796c1f1ac6aefa3
+
+pkgname = ekipyt

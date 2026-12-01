@@ -1,0 +1,22 @@
+pkgbase = gz-msgs12
+	pkgdesc = Messages for Gazebo robot simulation.
+	pkgver = 12.0.2
+	pkgrel = 1
+	url = https://github.com/gazebosim/gz-msgs
+	arch = any
+	license = Apache-2.0
+	makedepends = cmake
+	makedepends = doxygen
+	makedepends = gz-cmake=5
+	depends = gz-math=9
+	depends = gz-tools=2
+	depends = gz-utils=4
+	depends = protobuf-c
+	depends = protobuf
+	depends = python
+	depends = tinyxml2
+	provides = gz-msgs=12
+	source = https://github.com/gazebosim/gz-msgs/archive/gz-msgs12_12.0.2.tar.gz
+	sha256sums = 886e32cc3fe57237e56a0026e1468bd26b728a58c1b867f78ba3f153483e70dc
+
+pkgname = gz-msgs12

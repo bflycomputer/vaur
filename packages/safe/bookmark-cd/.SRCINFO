@@ -1,0 +1,17 @@
+pkgbase = bookmark-cd
+	pkgdesc = Bookmark directories and move to them
+	pkgver = 1.1.0
+	pkgrel = 1
+	url = https://github.com/a1ecbr0wn/bcd
+	arch = x86_64
+	arch = aarch64
+	license = Apache-2.0
+	makedepends = cargo
+	optdepends = bash: shell integration
+	optdepends = zsh: shell integration
+	optdepends = ksh: shell integration
+	optdepends = fish: shell integration
+	source = bookmark-cd-1.1.0.tar.gz::https://static.crates.io/crates/bookmark-cd/bookmark-cd-1.1.0.crate
+	sha256sums = 2fc8a3ebbb75c72ed35a9549b032ad7c15dafab117e596a8ffc0f00544c990ca
+
+pkgname = bookmark-cd

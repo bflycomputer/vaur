@@ -1,0 +1,17 @@
+pkgbase = bannertool-git
+	pkgdesc = A tool for creating 3DS banners.
+	pkgver = r79.51dac92
+	pkgrel = 1
+	url = https://github.com/Epicpkmn11/bannertool
+	arch = x86_64
+	license = MIT
+	makedepends = git
+	makedepends = zip
+	provides = bannertool
+	conflicts = bannertool
+	source = bannertool-git::git+https://github.com/Epicpkmn11/bannertool
+	source = git+https://github.com/Steveice10/buildtools
+	sha1sums = SKIP
+	sha1sums = SKIP
+
+pkgname = bannertool-git

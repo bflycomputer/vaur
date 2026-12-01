@@ -1,0 +1,18 @@
+pkgbase = ringo-flow-bin
+	pkgdesc = Declarative telephony scenario test runner for baresip
+	pkgver = 0.14.4
+	pkgrel = 1
+	url = https://github.com/davidborzek/ringo
+	arch = x86_64
+	arch = aarch64
+	license = MIT
+	depends = opus
+	depends = spandsp
+	provides = ringo-flow
+	conflicts = ringo-flow
+	source_x86_64 = ringo-flow-0.14.4-x86_64.tar.gz::https://github.com/davidborzek/ringo/releases/download/ringo-flow-v0.14.4/ringo-flow-0.14.4-x86_64-unknown-linux-gnu.tar.gz
+	sha256sums_x86_64 = 6ac895c04817d7dcde87c33f8796fa354dcfa77e3ca8bcb692dd558af3a5da2a
+	source_aarch64 = ringo-flow-0.14.4-aarch64.tar.gz::https://github.com/davidborzek/ringo/releases/download/ringo-flow-v0.14.4/ringo-flow-0.14.4-aarch64-unknown-linux-gnu.tar.gz
+	sha256sums_aarch64 = aa952696ee88ea58e10b62ecfb2d7df7cd63bc881402a93d2eb08f7991aff961
+
+pkgname = ringo-flow-bin

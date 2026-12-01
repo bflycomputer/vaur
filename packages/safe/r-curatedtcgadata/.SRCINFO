@@ -1,0 +1,25 @@
+pkgbase = r-curatedtcgadata
+	pkgdesc = Curated Data From The Cancer Genome Atlas (TCGA) as MultiAssayExperiment Objects
+	pkgver = 1.34.0
+	pkgrel = 1
+	url = https://bioconductor.org/packages/curatedTCGAData
+	arch = any
+	license = Artistic2.0
+	depends = r
+	depends = r-annotationhub
+	depends = r-experimenthub
+	depends = r-hdf5array
+	depends = r-multiassayexperiment
+	depends = r-s4vectors
+	depends = r-summarizedexperiment
+	optdepends = r-biocstyle
+	optdepends = r-knitr
+	optdepends = r-raggedexperiment
+	optdepends = r-readr
+	optdepends = r-rmarkdown
+	optdepends = r-tcgautils
+	optdepends = r-testthat
+	source = https://bioconductor.org/packages/release/data/experiment/src/contrib/curatedTCGAData_1.34.0.tar.gz
+	sha256sums = d808728d98a2568c18c13da87d6a4c722805df33dc9b6a7669df0534ec365215
+
+pkgname = r-curatedtcgadata

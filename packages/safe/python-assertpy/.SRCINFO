@@ -1,0 +1,27 @@
+pkgbase = python-assertpy
+	pkgdesc = Fully typed fluent assertion library for Python
+	pkgver = 2.36.1
+	pkgrel = 1
+	url = https://github.com/assertpy/assertpy
+	arch = any
+	license = BSD-3-Clause
+	makedepends = python-build
+	makedepends = python-hatchling
+	makedepends = python-installer
+	makedepends = python-wheel
+	depends = python
+	optdepends = python-behave
+	optdepends = python-executing
+	optdepends = python-asttokens
+	optdepends = python-idna
+	optdepends = python-jsonpath-ng
+	optdepends = python-jsonschema
+	optdepends = python-referencing
+	optdepends = python-numpy
+	optdepends = python-pandas
+	optdepends = python-polars
+	source = python-assertpy-2.36.1.tar.gz::https://github.com/assertpy/assertpy/archive/refs/tags/v2.36.1.tar.gz
+	sha512sums = d265838a62454dad94afed88c98f41d3810607aea878f3deb90d8164bf604c255655d46b8d9327fe5e4825db49ac9618192ea3354a393369ad863cf94f227418
+	b2sums = 86282e8695e8ea5da4bcd6f6d28e37b3eaa9d753b123cc0a821fccb1f5f46e46215aaf9d0e2b375319ab8540dee53a55b0564007c4e81aff0916d13500be24c4
+
+pkgname = python-assertpy

@@ -1,0 +1,25 @@
+pkgbase = ha-localizer-bin
+	pkgdesc = Provide timezone and geolocation information to Linux systems via Home Assistant
+	pkgver = 0.2.2
+	pkgrel = 1
+	url = https://github.com/ellsclytn/ha-localizer
+	arch = x86_64
+	arch = aarch64
+	license = MIT
+	optdepends = geoclue: for ha-geoip location services
+	optdepends = systemd: for systemd service units
+	optdepends = networkd-dispatcher: for automatic timezone sync on network changes
+	options = !debug
+	backup = etc/ha-localizer.toml
+	source = https://github.com/ellsclytn/ha-localizer/archive/refs/tags/0.2.2.tar.gz
+	sha256sums = 9caa25ec560c47a69d0c8f0a1dd891c94c0eb689d155685772e1dc7f3198c07f
+	source_x86_64 = ha-localizer-ha-geoip-0.2.2-x86_64.tar.gz::https://github.com/ellsclytn/ha-localizer/releases/download/0.2.2/ha-geoip-x86_64-unknown-linux-gnu.tar.gz
+	source_x86_64 = ha-localizer-ha-timezone-sync-0.2.2-x86_64.tar.gz::https://github.com/ellsclytn/ha-localizer/releases/download/0.2.2/ha-timezone-sync-x86_64-unknown-linux-gnu.tar.gz
+	sha256sums_x86_64 = f04ec54d059f99f30dde4a908057d4d05fe296089c37d78b3a28851bee7d14a1
+	sha256sums_x86_64 = d3caab76ddce5d78fe12474ab1f96f07e844508bb3b457d51c20a48f98e4f8ba
+	source_aarch64 = ha-localizer-ha-geoip-0.2.2-aarch64.tar.gz::https://github.com/ellsclytn/ha-localizer/releases/download/0.2.2/ha-geoip-aarch64-unknown-linux-gnu.tar.gz
+	source_aarch64 = ha-localizer-ha-timezone-sync-0.2.2-aarch64.tar.gz::https://github.com/ellsclytn/ha-localizer/releases/download/0.2.2/ha-timezone-sync-aarch64-unknown-linux-gnu.tar.gz
+	sha256sums_aarch64 = e045f0bb50691e511fcaf34b2367b5fe37787fa3e5f2e901c09a8852cecc6f40
+	sha256sums_aarch64 = 72536be43ed8282897cde0de809a0ddb62d28e44450e4c2d9f50d3652641b475
+
+pkgname = ha-localizer-bin

@@ -1,0 +1,25 @@
+pkgbase = r-scds
+	pkgdesc = In-Silico Annotation of Doublets for Single Cell RNA Sequencing Data
+	pkgver = 2.0.0
+	pkgrel = 1
+	url = https://bioconductor.org/packages/scds
+	arch = any
+	license = MIT
+	depends = r
+	depends = r-dplyr
+	depends = r-proc
+	depends = r-s4vectors
+	depends = r-singlecellexperiment
+	depends = r-summarizedexperiment
+	depends = r-xgboost
+	optdepends = r-biocstyle
+	optdepends = r-cowplot
+	optdepends = r-knitr
+	optdepends = r-rmarkdown
+	optdepends = r-rsvd
+	optdepends = r-rtsne
+	optdepends = r-scater
+	source = https://bioconductor.org/packages/release/bioc/src/contrib/scds_2.0.0.tar.gz
+	sha256sums = f6b7e4c591659387a49e8c8d3d586dc6a1973341c3457737c472737d78bd2225
+
+pkgname = r-scds

@@ -1,0 +1,32 @@
+pkgbase = freej2me-plus-git
+	pkgdesc = A free J2ME emulator with libretro, awt frontends.
+	pkgver = 1.52.r1181.331ee719
+	pkgrel = 1
+	url = https://github.com/TASEmulators/freej2me-plus
+	arch = x86_64
+	license = GPL-3.0-only
+	license = custom
+	makedepends = git
+	makedepends = ant
+	makedepends = jdk11-openjdk
+	depends = java-runtime<16
+	depends = sh
+	source = git+https://github.com/TASEmulators/freej2me-plus
+	source = freej2me-plus.sh
+	source = freej2me-plus.desktop
+	md5sums = SKIP
+	md5sums = c63d23b3eee3f177363a19bf0b256ec9
+	md5sums = 172dc3882f25b3b786bfba42f16b4048
+
+pkgname = freej2me-plus-git
+	arch = any
+	provides = freej2me-plus
+	conflicts = freej2me-plus
+
+pkgname = libretro-freej2me-plus-git
+	pkgdesc = A free J2ME emulator with libretro, awt frontends. (Libretro core)
+	install = libretro-freej2me-plus.install
+	depends = java-runtime
+	depends = glibc
+	provides = libretro-freej2me-plus
+	conflicts = libretro-freej2me-plus

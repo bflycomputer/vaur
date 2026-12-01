@@ -1,0 +1,22 @@
+pkgbase = python-bytestruct
+	pkgdesc = Declarative binary records and composable codecs, using only the standard library
+	pkgver = 0.2.0
+	pkgrel = 1
+	url = https://github.com/doronz88/bytestruct
+	arch = any
+	license = MIT
+	checkdepends = python-pytest
+	makedepends = python-build
+	makedepends = python-installer
+	makedepends = python-setuptools
+	makedepends = python-flit-scm
+	makedepends = python-wheel
+	makedepends = git
+	depends = python
+	depends = python-typing_extensions
+	provides = python-bytestruct
+	conflicts = python-bytestruct
+	source = python-bytestruct::git+https://github.com/doronz88/bytestruct.git#tag=v0.2.0
+	sha256sums = f4375f58010b5972a0836356a0c09547ac544580e1bd2dc0a14872897bea9201
+
+pkgname = python-bytestruct

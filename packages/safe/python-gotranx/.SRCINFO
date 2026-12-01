@@ -1,0 +1,26 @@
+pkgbase = python-gotranx
+	pkgdesc = A declarative language describing ordinary differential equations
+	pkgver = 2.9.0
+	pkgrel = 1
+	url = https://github.com/finsberg/gotranx
+	arch = any
+	license = MIT
+	checkdepends = python-pytest-cov
+	checkdepends = cmake
+	makedepends = python-build
+	makedepends = python-installer
+	makedepends = python-setuptools
+	makedepends = python-wheel
+	depends = python-attrs
+	depends = python-lark-parser
+	depends = python-pint
+	depends = python-structlog
+	depends = python-sympy
+	depends = python-typer
+	depends = python-myokit
+	optdepends = python-clang-format-docs: for formatter support
+	optdepends = python-black: for formatter support
+	source = gotranx-2.9.0.tar.gz::https://github.com/finsberg/gotranx/archive/v2.9.0.tar.gz
+	sha512sums = 5d8daae753f3a58bceddb048aaaaba6a8ab34ab3e489ad0406b5b24ed5182eb9b238d56cff1bb39c192501c2edc5bede8fb178144f4b2e0202224c641023f235
+
+pkgname = python-gotranx

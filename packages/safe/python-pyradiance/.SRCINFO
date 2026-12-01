@@ -1,0 +1,17 @@
+pkgbase = python-pyradiance
+	pkgdesc = Python inteface for Radiance
+	pkgver = 1.3.0
+	pkgrel = 1
+	url = https://pypi.org/project/pyradiance/
+	arch = x86_64
+	license = APACHE
+	makedepends = python-build
+	makedepends = python-installer
+	makedepends = nanobind
+	makedepends = python-scikit-build-core
+	makedepends = python-wheel
+	depends = python-numpy
+	source = https://github.com/LBNL-ETA/pyradiance/archive/refs/tags/v1.3.0.tar.gz
+	md5sums = 5b3818d8dc39c8b2e38193e526a0d542
+
+pkgname = python-pyradiance

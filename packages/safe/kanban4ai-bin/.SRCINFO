@@ -1,0 +1,24 @@
+pkgbase = kanban4ai-bin
+	pkgdesc = Native kanban board CLI and TUI driven by AI coding agents (prebuilt binary)
+	pkgver = 0.8.26
+	pkgrel = 1
+	url = https://github.com/sougstron/kanban4ai
+	arch = x86_64
+	arch = aarch64
+	license = MIT
+	depends = glibc
+	depends = gcc-libs
+	optdepends = tmux: attachable background agent sessions
+	optdepends = curl: subscription limits row for claude, grok, zai, synthetic; update checks and self-update
+	optdepends = libnotify: desktop notifications through notify-send
+	optdepends = wl-clipboard: paste images under Wayland
+	optdepends = xclip: paste images under X11
+	provides = kanban4ai=0.8.26
+	conflicts = kanban4ai
+	options = !strip
+	source_x86_64 = kanban4ai-bin-0.8.26-x86_64.tar.gz::https://github.com/sougstron/kanban4ai/releases/download/v0.8.26/kanban4ai-v0.8.26-x86_64-unknown-linux-gnu.tar.gz
+	sha256sums_x86_64 = a892ead593166759b32b3a78e1e3a530718a4f087436316b6c8005d43208f10a
+	source_aarch64 = kanban4ai-bin-0.8.26-aarch64.tar.gz::https://github.com/sougstron/kanban4ai/releases/download/v0.8.26/kanban4ai-v0.8.26-aarch64-unknown-linux-gnu.tar.gz
+	sha256sums_aarch64 = b3d6085807dcbbfd9de2094ae744c6c638f0be63f60cb2a45ba04cb6ae6a200c
+
+pkgname = kanban4ai-bin

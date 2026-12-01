@@ -1,0 +1,18 @@
+pkgbase = r-rfpred
+	pkgdesc = Assign rfPred functional prediction scores to a missense variants list
+	pkgver = 1.50.0
+	pkgrel = 1
+	url = https://bioconductor.org/packages/rfPred
+	arch = x86_64
+	license = GPL
+	depends = r
+	depends = r-data.table
+	depends = r-genomeinfodb
+	depends = r-genomicranges
+	depends = r-iranges
+	depends = r-rsamtools
+	optdepends = r-biocstyle
+	source = https://bioconductor.org/packages/release/bioc/src/contrib/rfPred_1.50.0.tar.gz
+	sha256sums = 4059589ac59be2c278165c7c4b994a2c334952d8d95e596b5299faa880ac6a5b
+
+pkgname = r-rfpred

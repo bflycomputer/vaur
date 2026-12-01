@@ -1,0 +1,2339 @@
+diff --git a/autotests/integration/CMakeLists.txt b/autotests/integration/CMakeLists.txt
+index ac776a40b8..6b6f886286 100644
+--- a/autotests/integration/CMakeLists.txt
++++ b/autotests/integration/CMakeLists.txt
+@@ -201,6 +201,9 @@ endif()
+ if (TARGET K::KPipeWire)
+     integrationTest(NAME testScreencasting SRCS screencasting_test.cpp LIBS K::KPipeWire)
+ endif()
++if (PipeWire_FOUND)
++    integrationTest(NAME testScreencastDbusInterface SRCS screencast_dbus_test.cpp)
++endif()
+ 
+ if (KWIN_BUILD_ACTIVITIES)
+     integrationTest(NAME testActivities SRCS activities_test.cpp LIBS XCB::ICCCM Plasma::Activities)
+diff --git a/autotests/integration/screencast_dbus_test.cpp b/autotests/integration/screencast_dbus_test.cpp
+new file mode 100644
+index 0000000000..485ff73ccd
+--- /dev/null
++++ b/autotests/integration/screencast_dbus_test.cpp
+@@ -0,0 +1,291 @@
++/*
++    SPDX-FileCopyrightText: 2025 Jerzy Kołosowski <jerzy@kolosowscy.pl>
++    SPDX-License-Identifier: GPL-2.0-or-later
++*/
++
++#include "generic_scene_opengl_test.h"
++#include "wayland_server.h"
++#include "window.h"
++#include "workspace.h"
++
++#include <KWayland/Client/output.h>
++#include <KWayland/Client/surface.h>
++
++#include <QDBusArgument>
++#include <QDBusConnection>
++#include <QDBusMessage>
++#include <QDBusPendingReply>
++#include <QProcess>
++#include <QSignalSpy>
++
++namespace KWin
++{
++
++/**
++ * Helper to extract a nested QVariantMap from a QVariant that may contain
++ * a QDBusArgument rather than a native QVariantMap.
++ */
++static QVariantMap variantToMap(const QVariant &v)
++{
++    if (v.canConvert<QDBusArgument>()) {
++        return qdbus_cast<QVariantMap>(v);
++    }
++    return v.toMap();
++}
++
++class ScreencastDbusTest : public GenericSceneOpenGLTest
++{
++    Q_OBJECT
++
++public:
++    ScreencastDbusTest()
++        : GenericSceneOpenGLTest(QByteArrayLiteral("O2"))
++    {
++        // Make sure a PipeWire instance is available so streams can be created and
++        // appear on D-Bus. Only under CI: launching PipeWire on a developer machine
++        // would interfere with the running session (mirrors ScreencastingTest). This
++        // test inspects D-Bus metadata only and does not consume frames, so it is not
++        // affected by the PipeWire 1.2 frame-callback issue that ScreencastingTest skips.
++        if (qgetenv("KDECI_BUILD") == "TRUE") {
++            auto launch = [this](const QString &program, const QStringList &arguments = {}) {
++                QProcess *process = new QProcess(this);
++                process->setProcessChannelMode(QProcess::MergedChannels);
++                process->setProgram(program);
++                process->setArguments(arguments);
++                connect(this, &QObject::destroyed, process, [process] {
++                    process->terminate();
++                    process->waitForFinished();
++                    process->kill();
++                });
++                process->start();
++            };
++            launch(QStringLiteral("pipewire"));
++            launch(QStringLiteral("dbus-launch"), {QStringLiteral("wireplumber")});
++        }
++    }
++
++private Q_SLOTS:
++    void init();
++
++    void testGetManagedObjectsEmpty();
++    void testWindowStreamProperties();
++    void testOutputStreamProperties();
++    void testStreamRemoval();
++    void testStopMethod();
++
++private:
++    struct ManagedObject
++    {
++        // interface name -> { property name -> value }
++        QHash<QString, QVariantMap> interfaces;
++    };
++
++    QHash<QString, ManagedObject> getManagedObjects();
++    bool waitForStream(Test::ScreencastingStreamV1 *stream, quint64 &objectSerial);
++};
++
++void ScreencastDbusTest::init()
++{
++    QVERIFY(Test::setupWaylandConnection(Test::AdditionalWaylandInterface::ScreencastingV1));
++    QVERIFY(KWin::Test::screencasting());
++    Cursors::self()->hideCursor();
++}
++
++QHash<QString, ScreencastDbusTest::ManagedObject> ScreencastDbusTest::getManagedObjects()
++{
++    QHash<QString, ManagedObject> result;
++
++    auto msg = QDBusMessage::createMethodCall(
++        QStringLiteral("org.kde.KWin"),
++        QStringLiteral("/org/kde/KWin/ScreenCast"),
++        QStringLiteral("org.freedesktop.DBus.ObjectManager"),
++        QStringLiteral("GetManagedObjects"));
++    QDBusMessage reply = QDBusConnection::sessionBus().call(msg);
++    if (reply.type() == QDBusMessage::ErrorMessage || reply.arguments().isEmpty()) {
++        return result;
++    }
++
++    // Top level: a{sv} where keys are object paths, values are nested maps
++    QVariantMap objects = qdbus_cast<QVariantMap>(reply.arguments().first());
++
++    for (auto it = objects.constBegin(); it != objects.constEnd(); ++it) {
++        ManagedObject obj;
++        // Level 1: interface name -> properties map
++        QVariantMap interfaces = variantToMap(it.value());
++        for (auto ifIt = interfaces.constBegin(); ifIt != interfaces.constEnd(); ++ifIt) {
++            // Level 2: property name -> value
++            obj.interfaces[ifIt.key()] = variantToMap(ifIt.value());
++        }
++        result[it.key()] = obj;
++    }
++
++    return result;
++}
++
++bool ScreencastDbusTest::waitForStream(Test::ScreencastingStreamV1 *stream, quint64 &objectSerial)
++{
++    QSignalSpy createdSpy(stream, &Test::ScreencastingStreamV1::created);
++    QSignalSpy failedSpy(stream, &Test::ScreencastingStreamV1::failed);
++
++    if (!createdSpy.wait() && failedSpy.isEmpty()) {
++        return false;
++    }
++    if (!failedSpy.isEmpty()) {
++        return false;
++    }
++
++    // The created() signal carries the PipeWire object serial (the stable
++    // identifier the D-Bus object path and Identifier property are built from).
++    objectSerial = createdSpy.first().first().toULongLong();
++    return objectSerial > 0;
++}
++
++void ScreencastDbusTest::testGetManagedObjectsEmpty()
++{
++    auto objects = getManagedObjects();
++    QVERIFY(objects.isEmpty());
++}
++
++void ScreencastDbusTest::testWindowStreamProperties()
++{
++    Test::XdgToplevelWindow window;
++    QVERIFY(window.show(QSize(100, 50), Qt::red));
++
++    auto stream = KWin::Test::screencasting()->createWindowStream(
++        window.m_window->internalId().toString(),
++        QtWayland::zkde_screencast_unstable_v1::pointer_hidden);
++
++    quint64 objectSerial = 0;
++    if (!waitForStream(stream, objectSerial)) {
++        QSKIP("PipeWire not available");
++    }
++
++    QString expectedPath = QStringLiteral("/org/kde/KWin/ScreenCast/%1").arg(objectSerial);
++    auto objects = getManagedObjects();
++    QVERIFY(objects.contains(expectedPath));
++
++    const ManagedObject &obj = objects[expectedPath];
++
++    // Verify main ScreenCast interface
++    QVERIFY(obj.interfaces.contains(QStringLiteral("org.kde.KWin.ScreenCast")));
++    QVariantMap mainProps = obj.interfaces[QStringLiteral("org.kde.KWin.ScreenCast")];
++    QCOMPARE(mainProps[QStringLiteral("Identifier")].toString(), QString::number(objectSerial));
++    QCOMPARE(mainProps[QStringLiteral("Type")].toString(), QStringLiteral("window"));
++    QString state = mainProps[QStringLiteral("State")].toString();
++    QVERIFY(state == QStringLiteral("idle") || state == QStringLiteral("streaming") || state == QStringLiteral("paused"));
++
++    // Verify Window-specific interface
++    QVERIFY(obj.interfaces.contains(QStringLiteral("org.kde.KWin.ScreenCast.Window")));
++    QVariantMap windowProps = obj.interfaces[QStringLiteral("org.kde.KWin.ScreenCast.Window")];
++    QCOMPARE(windowProps[QStringLiteral("WindowId")].toString(), window.m_window->internalId().toString());
++    QCOMPARE(windowProps[QStringLiteral("Width")].toInt(), window.m_window->width());
++    QCOMPARE(windowProps[QStringLiteral("Height")].toInt(), window.m_window->height());
++
++    // Clean up stream before window is destroyed
++    QSignalSpy closedSpy(stream, &Test::ScreencastingStreamV1::closed);
++    stream->close();
++    closedSpy.wait();
++}
++
++void ScreencastDbusTest::testOutputStreamProperties()
++{
++    auto theOutput = KWin::Test::waylandOutputs().constFirst();
++
++    auto stream = KWin::Test::screencasting()->createOutputStream(
++        theOutput->output(),
++        QtWayland::zkde_screencast_unstable_v1::pointer_hidden);
++
++    quint64 objectSerial = 0;
++    if (!waitForStream(stream, objectSerial)) {
++        QSKIP("PipeWire not available");
++    }
++
++    QString expectedPath = QStringLiteral("/org/kde/KWin/ScreenCast/%1").arg(objectSerial);
++    auto objects = getManagedObjects();
++    QVERIFY(objects.contains(expectedPath));
++
++    const ManagedObject &obj = objects[expectedPath];
++
++    // Verify main interface
++    QVERIFY(obj.interfaces.contains(QStringLiteral("org.kde.KWin.ScreenCast")));
++    QVariantMap mainProps = obj.interfaces[QStringLiteral("org.kde.KWin.ScreenCast")];
++    QCOMPARE(mainProps[QStringLiteral("Type")].toString(), QStringLiteral("output"));
++
++    // Verify Output-specific interface
++    QVERIFY(obj.interfaces.contains(QStringLiteral("org.kde.KWin.ScreenCast.Output")));
++    QVariantMap outputProps = obj.interfaces[QStringLiteral("org.kde.KWin.ScreenCast.Output")];
++    QVERIFY(!outputProps[QStringLiteral("OutputName")].toString().isEmpty());
++    QVERIFY(outputProps[QStringLiteral("Width")].toInt() > 0);
++    QVERIFY(outputProps[QStringLiteral("Height")].toInt() > 0);
++
++    // Clean up stream
++    QSignalSpy closedSpy(stream, &Test::ScreencastingStreamV1::closed);
++    stream->close();
++    closedSpy.wait();
++}
++
++void ScreencastDbusTest::testStreamRemoval()
++{
++    Test::XdgToplevelWindow window;
++    QVERIFY(window.show(QSize(100, 50), Qt::blue));
++
++    auto stream = KWin::Test::screencasting()->createWindowStream(
++        window.m_window->internalId().toString(),
++        QtWayland::zkde_screencast_unstable_v1::pointer_hidden);
++
++    quint64 objectSerial = 0;
++    if (!waitForStream(stream, objectSerial)) {
++        QSKIP("PipeWire not available");
++    }
++
++    QString expectedPath = QStringLiteral("/org/kde/KWin/ScreenCast/%1").arg(objectSerial);
++
++    // Verify stream exists
++    QVERIFY(getManagedObjects().contains(expectedPath));
++
++    // Close the stream via Wayland
++    QSignalSpy closedSpy(stream, &Test::ScreencastingStreamV1::closed);
++    stream->close();
++    QVERIFY(closedSpy.wait());
++
++    // Verify stream is removed from D-Bus
++    QVERIFY(!getManagedObjects().contains(expectedPath));
++}
++
++void ScreencastDbusTest::testStopMethod()
++{
++    Test::XdgToplevelWindow window;
++    QVERIFY(window.show(QSize(100, 50), Qt::green));
++
++    auto stream = KWin::Test::screencasting()->createWindowStream(
++        window.m_window->internalId().toString(),
++        QtWayland::zkde_screencast_unstable_v1::pointer_hidden);
++
++    quint64 objectSerial = 0;
++    if (!waitForStream(stream, objectSerial)) {
++        QSKIP("PipeWire not available");
++    }
++
++    QString streamPath = QStringLiteral("/org/kde/KWin/ScreenCast/%1").arg(objectSerial);
++
++    // Call Stop() via D-Bus
++    QSignalSpy closedSpy(stream, &Test::ScreencastingStreamV1::closed);
++
++    auto msg = QDBusMessage::createMethodCall(
++        QStringLiteral("org.kde.KWin"),
++        streamPath,
++        QStringLiteral("org.kde.KWin.ScreenCast"),
++        QStringLiteral("Stop"));
++    QDBusConnection::sessionBus().asyncCall(msg);
++
++    // Verify the stream is closed
++    QVERIFY(closedSpy.wait());
++
++    // Verify stream is removed from D-Bus
++    QVERIFY(!getManagedObjects().contains(streamPath));
++}
++
++} // namespace KWin
++
++WAYLANDTEST_MAIN(KWin::ScreencastDbusTest)
++#include "screencast_dbus_test.moc"
+diff --git a/src/plugins/screencast/CMakeLists.txt b/src/plugins/screencast/CMakeLists.txt
+index 4dd5262d78..85dc9c1059 100644
+--- a/src/plugins/screencast/CMakeLists.txt
++++ b/src/plugins/screencast/CMakeLists.txt
+@@ -1,15 +1,51 @@
++qt_add_dbus_adaptor(SCREENCAST_DBUS_ADAPTORS
++    org.kde.KWin.ScreenCast.xml
++    screencaststreamwrapper.h
++    KWin::ScreenCastStreamDBusWrapper
++    screencastadaptor
++    ScreenCastAdaptor
++)
++
++qt_add_dbus_adaptor(SCREENCAST_DBUS_ADAPTORS
++    org.kde.KWin.ScreenCast.Window.xml
++    screencaststreamwrapper.h
++    KWin::ScreenCastStreamDBusWrapper
++    windowstreamadaptor
++    WindowStreamAdaptor
++)
++
++qt_add_dbus_adaptor(SCREENCAST_DBUS_ADAPTORS
++    org.kde.KWin.ScreenCast.Output.xml
++    screencaststreamwrapper.h
++    KWin::ScreenCastStreamDBusWrapper
++    outputstreamadaptor
++    OutputStreamAdaptor
++)
++
++qt_add_dbus_adaptor(SCREENCAST_DBUS_ADAPTORS
++    org.kde.KWin.ScreenCast.Region.xml
++    screencaststreamwrapper.h
++    KWin::ScreenCastStreamDBusWrapper
++    regionstreamadaptor
++    RegionStreamAdaptor
++)
++
+ kcoreaddons_add_plugin(screencast INSTALL_NAMESPACE "kwin/plugins")
+ target_sources(screencast PRIVATE
++    ${SCREENCAST_DBUS_ADAPTORS}
+     filteredsceneview.cpp
+     main.cpp
+     outputscreencastsource.cpp
++    pipewireconsumertracker.cpp
+     pipewirecore.cpp
+     regionscreencastsource.cpp
+     screencastbuffer.cpp
++    screencastdbusinterface.cpp
+     screencastlayer.cpp
+     screencastmanager.cpp
+     screencastsource.cpp
+     screencaststream.cpp
++    screencaststreamwrapper.cpp
+     windowscreencastsource.cpp
+ )
+ 
+@@ -20,4 +56,4 @@ ecm_qt_declare_logging_category(screencast
+     DEFAULT_SEVERITY Warning
+ )
+ 
+-target_link_libraries(screencast kwin KF6::I18n PkgConfig::PipeWire Libdrm::Libdrm)
++target_link_libraries(screencast PRIVATE kwin KF6::I18n Qt::DBus PkgConfig::PipeWire Libdrm::Libdrm)
+diff --git a/src/plugins/screencast/org.kde.KWin.ScreenCast.Output.xml b/src/plugins/screencast/org.kde.KWin.ScreenCast.Output.xml
+new file mode 100644
+index 0000000000..ad658b16f5
+--- /dev/null
++++ b/src/plugins/screencast/org.kde.KWin.ScreenCast.Output.xml
+@@ -0,0 +1,37 @@
++<!DOCTYPE node PUBLIC "-//freedesktop//DTD D-BUS Object Introspection 1.0//EN"
++"http://www.freedesktop.org/standards/dbus/1.0/introspect.dtd">
++<!--
++    SPDX-FileCopyrightText: 2025 Jerzy Kołosowski <jerzy@kolosowscy.pl>
++
++    SPDX-License-Identifier: LGPL-2.1-only OR LGPL-3.0-only OR LicenseRef-KDE-Accepted-LGPL
++-->
++<node>
++  <interface name="org.kde.KWin.ScreenCast.Output">
++    <annotation name="org.gtk.GDBus.DocString" value="Additional interface for output/monitor screencast streams (Type='output')"/>
++
++    <property name="OutputName" type="s" access="read">
++      <annotation name="org.freedesktop.DBus.Property.EmitsChangedSignal" value="const"/>
++      <annotation name="org.gtk.GDBus.DocString" value="Name of the output device (e.g., 'HDMI-1', 'eDP-1', 'DP-2')"/>
++    </property>
++
++    <property name="X" type="d" access="read">
++      <annotation name="org.freedesktop.DBus.Property.EmitsChangedSignal" value="true"/>
++      <annotation name="org.gtk.GDBus.DocString" value="Output X position in global screen coordinates"/>
++    </property>
++
++    <property name="Y" type="d" access="read">
++      <annotation name="org.freedesktop.DBus.Property.EmitsChangedSignal" value="true"/>
++      <annotation name="org.gtk.GDBus.DocString" value="Output Y position in global screen coordinates"/>
++    </property>
++
++    <property name="Width" type="d" access="read">
++      <annotation name="org.freedesktop.DBus.Property.EmitsChangedSignal" value="true"/>
++      <annotation name="org.gtk.GDBus.DocString" value="Output width in pixels. Updated when output resolution changes."/>
++    </property>
++
++    <property name="Height" type="d" access="read">
++      <annotation name="org.freedesktop.DBus.Property.EmitsChangedSignal" value="true"/>
++      <annotation name="org.gtk.GDBus.DocString" value="Output height in pixels. Updated when output resolution changes."/>
++    </property>
++  </interface>
++</node>
+diff --git a/src/plugins/screencast/org.kde.KWin.ScreenCast.Region.xml b/src/plugins/screencast/org.kde.KWin.ScreenCast.Region.xml
+new file mode 100644
+index 0000000000..5d52331426
+--- /dev/null
++++ b/src/plugins/screencast/org.kde.KWin.ScreenCast.Region.xml
+@@ -0,0 +1,37 @@
++<!DOCTYPE node PUBLIC "-//freedesktop//DTD D-BUS Object Introspection 1.0//EN"
++"http://www.freedesktop.org/standards/dbus/1.0/introspect.dtd">
++<!--
++    SPDX-FileCopyrightText: 2025 Jerzy Kołosowski <jerzy@kolosowscy.pl>
++
++    SPDX-License-Identifier: LGPL-2.1-only OR LGPL-3.0-only OR LicenseRef-KDE-Accepted-LGPL
++-->
++<node>
++  <interface name="org.kde.KWin.ScreenCast.Region">
++    <annotation name="org.gtk.GDBus.DocString" value="Additional interface for rectangular region screencast streams (Type='region')"/>
++
++    <property name="X" type="d" access="read">
++      <annotation name="org.freedesktop.DBus.Property.EmitsChangedSignal" value="const"/>
++      <annotation name="org.gtk.GDBus.DocString" value="Region X position in global screen coordinates"/>
++    </property>
++
++    <property name="Y" type="d" access="read">
++      <annotation name="org.freedesktop.DBus.Property.EmitsChangedSignal" value="const"/>
++      <annotation name="org.gtk.GDBus.DocString" value="Region Y position in global screen coordinates"/>
++    </property>
++
++    <property name="Width" type="d" access="read">
++      <annotation name="org.freedesktop.DBus.Property.EmitsChangedSignal" value="const"/>
++      <annotation name="org.gtk.GDBus.DocString" value="Region width in pixels"/>
++    </property>
++
++    <property name="Height" type="d" access="read">
++      <annotation name="org.freedesktop.DBus.Property.EmitsChangedSignal" value="const"/>
++      <annotation name="org.gtk.GDBus.DocString" value="Region height in pixels"/>
++    </property>
++
++    <property name="Scale" type="d" access="read">
++      <annotation name="org.freedesktop.DBus.Property.EmitsChangedSignal" value="const"/>
++      <annotation name="org.gtk.GDBus.DocString" value="Scale factor applied to the region (typically 1.0 for non-HiDPI, 2.0 for HiDPI displays)"/>
++    </property>
++  </interface>
++</node>
+diff --git a/src/plugins/screencast/org.kde.KWin.ScreenCast.Window.xml b/src/plugins/screencast/org.kde.KWin.ScreenCast.Window.xml
+new file mode 100644
+index 0000000000..4f47732197
+--- /dev/null
++++ b/src/plugins/screencast/org.kde.KWin.ScreenCast.Window.xml
+@@ -0,0 +1,52 @@
++<!DOCTYPE node PUBLIC "-//freedesktop//DTD D-BUS Object Introspection 1.0//EN"
++"http://www.freedesktop.org/standards/dbus/1.0/introspect.dtd">
++<!--
++    SPDX-FileCopyrightText: 2025 Jerzy Kołosowski <jerzy@kolosowscy.pl>
++
++    SPDX-License-Identifier: LGPL-2.1-only OR LGPL-3.0-only OR LicenseRef-KDE-Accepted-LGPL
++-->
++<node>
++  <interface name="org.kde.KWin.ScreenCast.Window">
++    <annotation name="org.gtk.GDBus.DocString" value="Additional interface for window screencast streams (Type='window')"/>
++
++    <property name="WindowId" type="s" access="read">
++      <annotation name="org.freedesktop.DBus.Property.EmitsChangedSignal" value="const"/>
++      <annotation name="org.gtk.GDBus.DocString" value="Window UUID as string. Can be used with KWin's window management APIs."/>
++    </property>
++
++    <property name="WindowClass" type="s" access="read">
++      <annotation name="org.freedesktop.DBus.Property.EmitsChangedSignal" value="false"/>
++      <annotation name="org.gtk.GDBus.DocString" value="X11 resource class of the window (WM_CLASS property)"/>
++    </property>
++
++    <property name="ResourceName" type="s" access="read">
++      <annotation name="org.freedesktop.DBus.Property.EmitsChangedSignal" value="false"/>
++      <annotation name="org.gtk.GDBus.DocString" value="X11 resource name of the window (WM_CLASS property)"/>
++    </property>
++
++    <property name="Caption" type="s" access="read">
++      <annotation name="org.freedesktop.DBus.Property.EmitsChangedSignal" value="true"/>
++      <annotation name="org.gtk.GDBus.DocString" value="Window title/caption. Updated when window title changes."/>
++    </property>
++
++    <property name="X" type="d" access="read">
++      <annotation name="org.freedesktop.DBus.Property.EmitsChangedSignal" value="true"/>
++      <annotation name="org.gtk.GDBus.DocString" value="Window X position in screen coordinates. May be 0 initially - wait for PropertiesChanged signal."/>
++    </property>
++
++    <property name="Y" type="d" access="read">
++      <annotation name="org.freedesktop.DBus.Property.EmitsChangedSignal" value="true"/>
++      <annotation name="org.gtk.GDBus.DocString" value="Window Y position in screen coordinates. May be 0 initially - wait for PropertiesChanged signal."/>
++    </property>
++
++    <property name="Width" type="d" access="read">
++      <annotation name="org.freedesktop.DBus.Property.EmitsChangedSignal" value="true"/>
++      <annotation name="org.gtk.GDBus.DocString" value="Window width in pixels. May be 0 initially - wait for PropertiesChanged signal."/>
++    </property>
++
++    <property name="Height" type="d" access="read">
++      <annotation name="org.freedesktop.DBus.Property.EmitsChangedSignal" value="true"/>
++      <annotation name="org.gtk.GDBus.DocString" value="Window height in pixels. May be 0 initially - wait for PropertiesChanged signal."/>
++    </property>
++  </interface>
++</node>
+diff --git a/src/plugins/screencast/org.kde.KWin.ScreenCast.xml b/src/plugins/screencast/org.kde.KWin.ScreenCast.xml
+new file mode 100644
+index 0000000000..f29440caf1
+--- /dev/null
++++ b/src/plugins/screencast/org.kde.KWin.ScreenCast.xml
+@@ -0,0 +1,41 @@
++<!DOCTYPE node PUBLIC "-//freedesktop//DTD D-BUS Object Introspection 1.0//EN"
++"http://www.freedesktop.org/standards/dbus/1.0/introspect.dtd">
++<!--
++    SPDX-FileCopyrightText: 2025 Jerzy Kołosowski <jerzy@kolosowscy.pl>
++
++    SPDX-License-Identifier: LGPL-2.1-only OR LGPL-3.0-only OR LicenseRef-KDE-Accepted-LGPL
++-->
++<node>
++  <interface name="org.kde.KWin.ScreenCast">
++    <annotation name="org.gtk.GDBus.DocString" value="Common interface present on all screencast stream objects"/>
++
++    <property name="Identifier" type="s" access="read">
++      <annotation name="org.freedesktop.DBus.Property.EmitsChangedSignal" value="const"/>
++      <annotation name="org.gtk.GDBus.DocString" value="PipeWire object serial as string. Matches the last component of the object path. Stable for the lifetime of the stream and not subject to node-id reuse."/>
++    </property>
++
++    <property name="Type" type="s" access="read">
++      <annotation name="org.freedesktop.DBus.Property.EmitsChangedSignal" value="const"/>
++      <annotation name="org.gtk.GDBus.DocString" value="Stream type: 'window', 'output', or 'region'"/>
++    </property>
++
++    <property name="State" type="s" access="read">
++      <annotation name="org.freedesktop.DBus.Property.EmitsChangedSignal" value="true"/>
++      <annotation name="org.gtk.GDBus.DocString" value="Stream state: 'idle', 'paused', or 'streaming'"/>
++    </property>
++
++    <property name="ConsumerApp" type="s" access="read">
++      <annotation name="org.freedesktop.DBus.Property.EmitsChangedSignal" value="true"/>
++      <annotation name="org.gtk.GDBus.DocString" value="Name of the application consuming this stream (e.g., 'obs', 'firefox'). May be empty if consumer is unknown or not yet connected. Updated asynchronously."/>
++    </property>
++
++    <property name="ConsumerPID" type="u" access="read">
++      <annotation name="org.freedesktop.DBus.Property.EmitsChangedSignal" value="true"/>
++      <annotation name="org.gtk.GDBus.DocString" value="Process ID of the consumer application. Zero if unknown or not yet connected. Updated asynchronously when consumer connects."/>
++    </property>
++
++    <method name="Stop">
++      <annotation name="org.gtk.GDBus.DocString" value="Stop this screencast stream. Terminates the PipeWire stream and removes the D-Bus object."/>
++    </method>
++  </interface>
++</node>
+diff --git a/src/plugins/screencast/outputscreencastsource.cpp b/src/plugins/screencast/outputscreencastsource.cpp
+index 5a44c3f7f5..8770878b86 100644
+--- a/src/plugins/screencast/outputscreencastsource.cpp
++++ b/src/plugins/screencast/outputscreencastsource.cpp
+@@ -36,6 +36,10 @@ OutputScreenCastSource::OutputScreenCastSource(LogicalOutput *output, std::optio
+             Q_EMIT closed();
+         }
+     });
++    connect(m_output, &LogicalOutput::changed, this, &OutputScreenCastSource::geometryChanged);
++    connect(Compositor::self(), &Compositor::aboutToToggleCompositing, this, [this]() {
++        Q_EMIT closed();
++    });
+ }
+ 
+ OutputScreenCastSource::~OutputScreenCastSource()
+@@ -167,6 +171,31 @@ RectF OutputScreenCastSource::mapFromGlobal(const RectF &rect) const
+     return m_output->mapFromGlobal(rect);
+ }
+ 
++QString OutputScreenCastSource::outputName() const
++{
++    return m_output ? m_output->name() : QString();
++}
++
++double OutputScreenCastSource::x() const
++{
++    return m_output ? m_output->geometryF().x() : 0.0;
++}
++
++double OutputScreenCastSource::y() const
++{
++    return m_output ? m_output->geometryF().y() : 0.0;
++}
++
++double OutputScreenCastSource::width() const
++{
++    return m_output ? m_output->geometryF().width() : 0.0;
++}
++
++double OutputScreenCastSource::height() const
++{
++    return m_output ? m_output->geometryF().height() : 0.0;
++}
++
+ } // namespace KWin
+ 
+ #include "moc_outputscreencastsource.cpp"
+diff --git a/src/plugins/screencast/outputscreencastsource.h b/src/plugins/screencast/outputscreencastsource.h
+index 7c3142b179..78baec2710 100644
+--- a/src/plugins/screencast/outputscreencastsource.h
++++ b/src/plugins/screencast/outputscreencastsource.h
+@@ -44,6 +44,15 @@ public:
+     QPointF mapFromGlobal(const QPointF &point) const override;
+     RectF mapFromGlobal(const RectF &rect) const override;
+ 
++    QString outputName() const;
++    double x() const;
++    double y() const;
++    double width() const;
++    double height() const;
++
++Q_SIGNALS:
++    void geometryChanged();
++
+ private:
+     QPointer<LogicalOutput> m_output;
+     std::optional<pid_t> m_pidToHide;
+diff --git a/src/plugins/screencast/pipewireconsumertracker.cpp b/src/plugins/screencast/pipewireconsumertracker.cpp
+new file mode 100644
+index 0000000000..6897b95a81
+--- /dev/null
++++ b/src/plugins/screencast/pipewireconsumertracker.cpp
+@@ -0,0 +1,508 @@
++/*
++    SPDX-FileCopyrightText: 2025 Jerzy Kołosowski <jerzy@kolosowscy.pl>
++    SPDX-License-Identifier: GPL-2.0-or-later
++*/
++
++#include "pipewireconsumertracker.h"
++
++#include "kwinscreencast_logging.h"
++
++#include <QQueue>
++#include <QVariantMap>
++
++#include <pipewire/keys.h>
++
++#include <algorithm>
++
++namespace KWin
++{
++
++static QVariantMap spaDictToMap(const spa_dict *dict)
++{
++    QVariantMap map;
++    if (!dict) {
++        return map;
++    }
++
++    for (uint32_t i = 0; i < dict->n_items; ++i) {
++        const spa_dict_item &item = dict->items[i];
++        if (!item.key || !item.value) {
++            continue;
++        }
++
++        QString key = QString::fromUtf8(item.key);
++        QString value = QString::fromUtf8(item.value);
++
++        if (!key.isEmpty() && !value.isEmpty()) {
++            map[key] = value;
++        }
++    }
++    return map;
++}
++
++static quint32 parsePID(const QString &pidStr)
++{
++    if (pidStr.isEmpty()) {
++        return 0;
++    }
++    bool ok;
++    quint32 pid = pidStr.toUInt(&ok);
++    return (ok && pid != 0) ? pid : 0;
++}
++
++// PipeWire uses different property keys for PID across versions
++static QString extractPIDString(const QVariantMap &props)
++{
++    QString pidStr = props.value(QString::fromUtf8(PW_KEY_APP_PROCESS_ID)).toString();
++    if (pidStr.isEmpty()) {
++        pidStr = props.value(QStringLiteral("application.process.id")).toString();
++    }
++    if (pidStr.isEmpty()) {
++        pidStr = props.value(QStringLiteral("pipewire.sec.pid")).toString();
++    }
++    return pidStr;
++}
++
++struct NodeListenerData
++{
++    PipeWireConsumerTracker *tracker;
++    pw_node *proxy;
++    spa_hook listener;
++    uint32_t nodeId;
++};
++
++struct ClientListenerData
++{
++    PipeWireConsumerTracker *tracker;
++    pw_client *proxy;
++    spa_hook listener;
++    uint32_t clientId;
++};
++
++PipeWireConsumerTracker::PipeWireConsumerTracker(pw_core *core, uint32_t nodeId, QObject *parent)
++    : QObject(parent)
++    , m_core(core)
++    , m_nodeId(nodeId)
++{
++    setupRegistry();
++}
++
++PipeWireConsumerTracker::~PipeWireConsumerTracker()
++{
++    {
++        QMutexLocker lock(&m_clientListenersMutex);
++        for (auto &[clientId, listenerData] : m_clientListeners) {
++            if (listenerData && listenerData->proxy) {
++                spa_hook_remove(&listenerData->listener);
++                pw_proxy_destroy(reinterpret_cast<pw_proxy *>(listenerData->proxy));
++            }
++        }
++        m_clientListeners.clear();
++    }
++
++    cleanupRegistry();
++}
++
++void PipeWireConsumerTracker::setupRegistry()
++{
++    if (!m_core) {
++        qCWarning(KWIN_SCREENCAST) << "Cannot setup registry: no PipeWire core";
++        return;
++    }
++
++    m_registry = pw_core_get_registry(m_core, PW_VERSION_REGISTRY, 0);
++    if (!m_registry) {
++        qCWarning(KWIN_SCREENCAST) << "Failed to get PipeWire registry";
++        return;
++    }
++
++    static const pw_registry_events registryEvents = {
++        .version = PW_VERSION_REGISTRY_EVENTS,
++        .global = [](void *data, uint32_t id, uint32_t permissions, const char *type,
++                     uint32_t version, const spa_dict *props) {
++        auto tracker = static_cast<PipeWireConsumerTracker *>(data);
++        tracker->onRegistryGlobal(id, permissions, type, version, props);
++    },
++        .global_remove = [](void *data, uint32_t id) {
++        auto tracker = static_cast<PipeWireConsumerTracker *>(data);
++        tracker->onRegistryGlobalRemove(id);
++    }};
++
++    pw_registry_add_listener(m_registry, &m_registryListener, &registryEvents, this);
++}
++
++void PipeWireConsumerTracker::cleanupRegistry()
++{
++    {
++        QMutexLocker locker(&m_nodeListenersMutex);
++        for (auto &[nodeId, listenerData] : m_nodeListeners) {
++            spa_hook_remove(&listenerData->listener);
++            pw_proxy_destroy(reinterpret_cast<pw_proxy *>(listenerData->proxy));
++        }
++        m_nodeListeners.clear();
++    }
++
++    m_allLinks.clear();
++    m_clientNodes.clear();
++    m_visitedNodes.clear();
++
++    if (m_registry) {
++        spa_hook_remove(&m_registryListener);
++        pw_proxy_destroy(reinterpret_cast<pw_proxy *>(m_registry));
++        m_registry = nullptr;
++    }
++}
++
++void PipeWireConsumerTracker::onRegistryGlobal(uint32_t id, uint32_t /*permissions*/,
++                                               const char *type, uint32_t /*version*/,
++                                               const spa_dict *props)
++{
++    QString typeStr = QString::fromUtf8(type);
++    QVariantMap propsMap = spaDictToMap(props);
++
++    QMetaObject::invokeMethod(this, [this, id, typeStr, propsMap]() {
++        handleRegistryGlobal(id, typeStr, propsMap);
++    }, Qt::QueuedConnection);
++}
++
++void PipeWireConsumerTracker::handleRegistryGlobal(uint32_t id, QString type, QVariantMap props)
++{
++    if (type == QString::fromUtf8(PW_TYPE_INTERFACE_Link)) {
++        QString inputNodeStr = props.value(QString::fromUtf8(PW_KEY_LINK_INPUT_NODE)).toString();
++        QString outputNodeStr = props.value(QString::fromUtf8(PW_KEY_LINK_OUTPUT_NODE)).toString();
++
++        if (!inputNodeStr.isEmpty() && !outputNodeStr.isEmpty()) {
++            bool okInput, okOutput;
++            uint32_t inputNode = inputNodeStr.toUInt(&okInput);
++            uint32_t outputNode = outputNodeStr.toUInt(&okOutput);
++
++            if (okInput && okOutput) {
++                m_allLinks[id] = LinkInfo{inputNode, outputNode};
++            }
++        }
++
++        checkLinkForConsumer(id, props);
++    } else if (type == QString::fromUtf8(PW_TYPE_INTERFACE_Node)) {
++        QString nodeIdStr = props.value(QString::fromUtf8(PW_KEY_OBJECT_ID)).toString();
++        if (!nodeIdStr.isEmpty()) {
++            bool ok;
++            uint32_t nodeId = nodeIdStr.toUInt(&ok);
++            if (!ok) {
++                qCWarning(KWIN_SCREENCAST) << "Invalid node ID string:" << nodeIdStr;
++                return;
++            }
++            const bool isConsumerNode = std::any_of(m_links.cbegin(), m_links.cend(),
++                                                    [nodeId](uint32_t consumerNodeId) {
++                return consumerNodeId == nodeId;
++            });
++            if (isConsumerNode) {
++                queryNodeProperties(nodeId);
++            }
++        }
++    } else if (type == QString::fromUtf8(PW_TYPE_INTERFACE_Client)) {
++        QString appName = props.value(QString::fromUtf8(PW_KEY_APP_NAME)).toString();
++        QString appBinary = props.value(QString::fromUtf8(PW_KEY_APP_PROCESS_BINARY)).toString();
++
++        if (!appName.isEmpty() || !appBinary.isEmpty()) {
++            ClientInfo clientInfo;
++            clientInfo.appName = appName;
++            clientInfo.appBinary = appBinary;
++            clientInfo.pid = parsePID(extractPIDString(props));
++            m_clientNodes[id] = clientInfo;
++        }
++    }
++}
++
++void PipeWireConsumerTracker::onRegistryGlobalRemove(uint32_t id)
++{
++    QMetaObject::invokeMethod(this, [this, id]() {
++        handleRegistryGlobalRemove(id);
++    }, Qt::QueuedConnection);
++}
++
++void PipeWireConsumerTracker::handleRegistryGlobalRemove(uint32_t id)
++{
++    if (m_links.contains(id)) {
++        m_links.remove(id);
++        m_allLinks.remove(id);
++
++        if (m_links.isEmpty()) {
++            m_consumerApp.clear();
++            m_consumerPID = 0;
++            Q_EMIT consumerDisconnected();
++        }
++    }
++
++    m_clientNodes.remove(id);
++
++    auto it = m_nodeListeners.find(id);
++    if (it != m_nodeListeners.end()) {
++        auto data = std::move(it->second);
++        m_nodeListeners.erase(it);
++        spa_hook_remove(&data->listener);
++        pw_proxy_destroy(reinterpret_cast<pw_proxy *>(data->proxy));
++    }
++
++    // A client global can disappear before its info callback fired, leaving an
++    // outstanding listener + bound proxy that would otherwise leak until teardown.
++    auto clientIt = m_clientListeners.find(id);
++    if (clientIt != m_clientListeners.end()) {
++        auto data = std::move(clientIt->second);
++        m_clientListeners.erase(clientIt);
++        spa_hook_remove(&data->listener);
++        pw_proxy_destroy(reinterpret_cast<pw_proxy *>(data->proxy));
++    }
++}
++
++void PipeWireConsumerTracker::checkLinkForConsumer(uint32_t linkId, const QVariantMap &props)
++{
++    if (props.isEmpty() || m_nodeId == 0) {
++        return;
++    }
++
++    QString outputNodeStr = props.value(QString::fromUtf8(PW_KEY_LINK_OUTPUT_NODE)).toString();
++    if (outputNodeStr.isEmpty()) {
++        return;
++    }
++
++    bool ok;
++    uint32_t outputNodeId = outputNodeStr.toUInt(&ok);
++    if (!ok) {
++        qCWarning(KWIN_SCREENCAST) << "Invalid output node ID string:" << outputNodeStr;
++        return;
++    }
++    if (outputNodeId != m_nodeId) {
++        return;
++    }
++
++    QString inputNodeStr = props.value(QString::fromUtf8(PW_KEY_LINK_INPUT_NODE)).toString();
++    if (inputNodeStr.isEmpty()) {
++        return;
++    }
++
++    uint32_t consumerNodeId = inputNodeStr.toUInt(&ok);
++    if (!ok) {
++        qCWarning(KWIN_SCREENCAST) << "Invalid input node ID string:" << inputNodeStr;
++        return;
++    }
++    m_links[linkId] = consumerNodeId;
++
++    queryNodeProperties(consumerNodeId);
++}
++
++void PipeWireConsumerTracker::queryNodeProperties(uint32_t nodeId)
++{
++    auto nodeProxy = static_cast<pw_node *>(
++        pw_registry_bind(m_registry, nodeId, PW_TYPE_INTERFACE_Node, PW_VERSION_NODE, 0));
++
++    if (!nodeProxy) {
++        qCWarning(KWIN_SCREENCAST) << "Failed to bind to consumer node" << nodeId;
++        return;
++    }
++
++    auto listenerData = std::make_unique<NodeListenerData>(NodeListenerData{this, nodeProxy, {}, nodeId});
++    NodeListenerData *listenerDataPtr = nullptr;
++
++    {
++        QMutexLocker locker(&m_nodeListenersMutex);
++        if (m_nodeListeners.contains(nodeId)) {
++            pw_proxy_destroy(reinterpret_cast<pw_proxy *>(nodeProxy));
++            return;
++        }
++        m_nodeListeners[nodeId] = std::move(listenerData);
++        listenerDataPtr = m_nodeListeners[nodeId].get();
++    }
++
++    static const pw_node_events nodeEvents = {
++        .version = PW_VERSION_NODE_EVENTS,
++        .info = [](void *data, const pw_node_info *info) {
++        auto *ld = static_cast<NodeListenerData *>(data);
++
++        if (!info || !info->props) {
++            return;
++        }
++
++        QVariantMap propsMap = spaDictToMap(info->props);
++        uint32_t nodeId = ld->nodeId;
++        QPointer<PipeWireConsumerTracker> tracker = ld->tracker;
++
++        QMetaObject::invokeMethod(ld->tracker, [tracker, nodeId, propsMap]() {
++            if (!tracker) {
++                return;
++            }
++            tracker->handleNodeInfo(nodeId, propsMap);
++        }, Qt::QueuedConnection);
++    }};
++
++    // Must be outside mutex -- PipeWire may call the callback immediately
++    pw_node_add_listener(nodeProxy, &listenerDataPtr->listener, &nodeEvents, listenerDataPtr);
++}
++
++void PipeWireConsumerTracker::queryClientProperties(uint32_t clientId)
++{
++    // Bind to get CURRENT properties -- the portal updates client properties
++    // from "xdg-desktop-portal" to the real app name after authentication
++    auto clientProxy = static_cast<pw_client *>(
++        pw_registry_bind(m_registry, clientId, PW_TYPE_INTERFACE_Client, PW_VERSION_CLIENT, 0));
++
++    if (!clientProxy) {
++        qCWarning(KWIN_SCREENCAST) << "Failed to bind to client" << clientId;
++        if (m_clientNodes.contains(clientId)) {
++            const ClientInfo &clientInfo = m_clientNodes[clientId];
++            QString app = clientInfo.appName.isEmpty() ? clientInfo.appBinary : clientInfo.appName;
++            m_consumerApp = app;
++            m_consumerPID = clientInfo.pid;
++            Q_EMIT consumerConnected(app, clientInfo.pid);
++        } else {
++            Q_EMIT consumerConnected(QString(), 0);
++        }
++        return;
++    }
++
++    auto listenerData = std::make_unique<ClientListenerData>(ClientListenerData{this, clientProxy, {}, clientId});
++    ClientListenerData *listenerDataPtr = nullptr;
++
++    {
++        QMutexLocker locker(&m_clientListenersMutex);
++        if (m_clientListeners.contains(clientId)) {
++            pw_proxy_destroy(reinterpret_cast<pw_proxy *>(clientProxy));
++            return;
++        }
++        m_clientListeners[clientId] = std::move(listenerData);
++        listenerDataPtr = m_clientListeners[clientId].get();
++    }
++
++    static const pw_client_events clientEvents = {
++        .version = PW_VERSION_CLIENT_EVENTS,
++        .info = [](void *data, const pw_client_info *info) {
++        auto *ld = static_cast<ClientListenerData *>(data);
++
++        if (!info || !info->props) {
++            return;
++        }
++
++        QVariantMap propsMap = spaDictToMap(info->props);
++        uint32_t clientId = ld->clientId;
++        QPointer<PipeWireConsumerTracker> tracker = ld->tracker;
++
++        QMetaObject::invokeMethod(ld->tracker, [tracker, clientId, propsMap]() {
++            if (!tracker) {
++                return;
++            }
++            tracker->handleClientInfo(clientId, propsMap);
++        }, Qt::QueuedConnection);
++    }};
++
++    // Must be outside mutex -- PipeWire may call the callback immediately
++    pw_client_add_listener(clientProxy, &listenerDataPtr->listener, &clientEvents, listenerDataPtr);
++}
++
++void PipeWireConsumerTracker::handleNodeInfo(uint32_t nodeId, QVariantMap props)
++{
++    QString appName = props.value(QString::fromUtf8(PW_KEY_APP_NAME)).toString();
++    QString appBinary = props.value(QString::fromUtf8(PW_KEY_APP_PROCESS_BINARY)).toString();
++    QString consumerApp = appName.isEmpty() ? appBinary : appName;
++
++    if (!consumerApp.isEmpty()) {
++        quint32 pid = parsePID(props.value(QString::fromUtf8(PW_KEY_APP_PROCESS_ID)).toString());
++        m_consumerApp = consumerApp;
++        m_consumerPID = pid;
++        qCDebug(KWIN_SCREENCAST) << "Consumer detected for node" << m_nodeId
++                                 << "app=" << consumerApp << "pid=" << pid;
++        Q_EMIT consumerConnected(consumerApp, pid);
++    } else {
++        QString clientIdStr = props.value(QString::fromUtf8(PW_KEY_CLIENT_ID)).toString();
++        if (!clientIdStr.isEmpty()) {
++            bool ok;
++            uint32_t clientId = clientIdStr.toUInt(&ok);
++            if (ok && clientId != 0) {
++                queryClientProperties(clientId);
++            } else {
++                qCWarning(KWIN_SCREENCAST) << "Invalid client.id string:" << clientIdStr;
++            }
++        } else {
++            // No app info on this node -- follow links downstream. The downstream
++            // node properties are queried asynchronously, so the consumer (if any)
++            // is resolved on a later event-loop iteration via handleNodeInfo(), not
++            // here. We therefore do not emit a "no consumer" signal at this point:
++            // ConsumerApp simply stays empty until a real consumer is resolved.
++            m_visitedNodes.clear();
++            m_visitedNodes.insert(nodeId);
++            followLinksDownstream(nodeId);
++        }
++    }
++
++    cleanupNodeListener(nodeId);
++}
++
++void PipeWireConsumerTracker::handleClientInfo(uint32_t clientId, QVariantMap props)
++{
++    QString appName = props.value(QString::fromUtf8(PW_KEY_APP_NAME)).toString();
++    QString appBinary = props.value(QString::fromUtf8(PW_KEY_APP_PROCESS_BINARY)).toString();
++    QString consumerApp = appName.isEmpty() ? appBinary : appName;
++    quint32 pid = parsePID(extractPIDString(props));
++
++    if (!consumerApp.isEmpty()) {
++        m_consumerApp = consumerApp;
++        m_consumerPID = pid;
++        qCDebug(KWIN_SCREENCAST) << "Consumer detected for node" << m_nodeId
++                                 << "app=" << consumerApp << "pid=" << pid;
++        Q_EMIT consumerConnected(consumerApp, pid);
++    } else {
++        Q_EMIT consumerConnected(QString(), 0);
++    }
++
++    {
++        QMutexLocker lock(&m_clientListenersMutex);
++        m_clientListeners.erase(clientId);
++    }
++}
++
++void PipeWireConsumerTracker::cleanupNodeListener(uint32_t nodeId)
++{
++    QMutexLocker locker(&m_nodeListenersMutex);
++    auto it = m_nodeListeners.find(nodeId);
++    if (it != m_nodeListeners.end()) {
++        // Keep the listener data alive until both the hook is removed and the proxy
++        // is destroyed. This runs in a queued event-loop slot (not inside a PipeWire
++        // callback), so synchronous destruction is safe -- matching the teardown in
++        // handleRegistryGlobalRemove() and the destructor.
++        auto data = std::move(it->second);
++        m_nodeListeners.erase(it);
++        spa_hook_remove(&data->listener);
++        pw_proxy_destroy(reinterpret_cast<pw_proxy *>(data->proxy));
++    }
++}
++
++void PipeWireConsumerTracker::followLinksDownstream(uint32_t startNodeId)
++{
++    QQueue<uint32_t> queue;
++    queue.enqueue(startNodeId);
++
++    while (!queue.isEmpty()) {
++        uint32_t nodeId = queue.dequeue();
++
++        for (auto it = m_allLinks.constBegin(); it != m_allLinks.constEnd(); ++it) {
++            const LinkInfo &link = it.value();
++            if (link.outputNode != nodeId) {
++                continue;
++            }
++
++            uint32_t downstreamNode = link.inputNode;
++            if (m_visitedNodes.contains(downstreamNode)) {
++                continue;
++            }
++            m_visitedNodes.insert(downstreamNode);
++
++            // queryNodeProperties() resolves asynchronously, so m_consumerApp is
++            // not updated within this loop. We query every reachable downstream
++            // node; whichever resolves to an application last wins (best-effort
++            // detection for multi-hop filter chains).
++            queryNodeProperties(downstreamNode);
++
++            queue.enqueue(downstreamNode);
++        }
++    }
++}
++
++} // namespace KWin
+diff --git a/src/plugins/screencast/pipewireconsumertracker.h b/src/plugins/screencast/pipewireconsumertracker.h
+new file mode 100644
+index 0000000000..dff6d39618
+--- /dev/null
++++ b/src/plugins/screencast/pipewireconsumertracker.h
+@@ -0,0 +1,107 @@
++/*
++    SPDX-FileCopyrightText: 2025 Jerzy Kołosowski <jerzy@kolosowscy.pl>
++    SPDX-License-Identifier: GPL-2.0-or-later
++*/
++
++#pragma once
++
++#include <QHash>
++#include <QMutex>
++#include <QObject>
++#include <QPointer>
++#include <QSet>
++
++#include <memory>
++#include <unordered_map>
++
++#include <pipewire/pipewire.h>
++#include <spa/utils/hook.h>
++
++namespace KWin
++{
++
++struct NodeListenerData;
++struct ClientListenerData;
++
++/**
++ * Tracks PipeWire consumer applications for screencast streams.
++ *
++ * Monitors the PipeWire graph to detect which application is consuming
++ * a screencast stream. Uses the PipeWire registry to watch for Link objects
++ * connecting the stream's output node to a consumer's input node, then
++ * queries the consumer node properties to extract application name and PID.
++ */
++class PipeWireConsumerTracker : public QObject
++{
++    Q_OBJECT
++
++public:
++    explicit PipeWireConsumerTracker(pw_core *core, uint32_t nodeId, QObject *parent = nullptr);
++    ~PipeWireConsumerTracker() override;
++
++    QString consumerApp() const
++    {
++        return m_consumerApp;
++    }
++
++    quint32 consumerPID() const
++    {
++        return m_consumerPID;
++    }
++
++Q_SIGNALS:
++    void consumerConnected(const QString &appName, quint32 pid);
++    void consumerDisconnected();
++
++private:
++    struct LinkInfo
++    {
++        uint32_t inputNode;
++        uint32_t outputNode;
++    };
++
++    struct ClientInfo
++    {
++        QString appName;
++        QString appBinary;
++        quint32 pid = 0;
++    };
++
++    void setupRegistry();
++    void cleanupRegistry();
++
++    void onRegistryGlobal(uint32_t id, uint32_t permissions, const char *type,
++                          uint32_t version, const spa_dict *props);
++    void onRegistryGlobalRemove(uint32_t id);
++
++    void handleRegistryGlobal(uint32_t id, QString type, QVariantMap props);
++    void handleRegistryGlobalRemove(uint32_t id);
++    void handleNodeInfo(uint32_t nodeId, QVariantMap props);
++
++    void checkLinkForConsumer(uint32_t linkId, const QVariantMap &props);
++    void queryNodeProperties(uint32_t nodeId);
++    void queryClientProperties(uint32_t clientId);
++    void handleClientInfo(uint32_t clientId, QVariantMap props);
++    void followLinksDownstream(uint32_t startNodeId);
++    void cleanupNodeListener(uint32_t nodeId);
++
++    pw_core *m_core;
++    uint32_t m_nodeId;
++
++    pw_registry *m_registry = nullptr;
++    spa_hook m_registryListener;
++
++    QString m_consumerApp;
++    quint32 m_consumerPID = 0;
++
++    QHash<uint32_t, ClientInfo> m_clientNodes;
++    QHash<uint32_t, uint32_t> m_links;
++    QHash<uint32_t, LinkInfo> m_allLinks;
++    QSet<uint32_t> m_visitedNodes;
++    std::unordered_map<uint32_t, std::unique_ptr<NodeListenerData>> m_nodeListeners;
++    std::unordered_map<uint32_t, std::unique_ptr<ClientListenerData>> m_clientListeners;
++    QMutex m_nodeListenersMutex;
++    QMutex m_clientListenersMutex;
++};
++
++} // namespace KWin
+diff --git a/src/plugins/screencast/regionscreencastsource.h b/src/plugins/screencast/regionscreencastsource.h
+index b9fd361e6d..389ff6bef6 100644
+--- a/src/plugins/screencast/regionscreencastsource.h
++++ b/src/plugins/screencast/regionscreencastsource.h
+@@ -44,6 +44,27 @@ public:
+     QPointF mapFromGlobal(const QPointF &point) const override;
+     RectF mapFromGlobal(const RectF &rect) const override;
+ 
++    double x() const
++    {
++        return m_region.x();
++    }
++    double y() const
++    {
++        return m_region.y();
++    }
++    double width() const
++    {
++        return m_region.width();
++    }
++    double height() const
++    {
++        return m_region.height();
++    }
++    double scale() const
++    {
++        return m_scale;
++    }
++
+ private:
+     const Rect m_region;
+     const qreal m_scale;
+diff --git a/src/plugins/screencast/screencastdbusinterface.cpp b/src/plugins/screencast/screencastdbusinterface.cpp
+new file mode 100644
+index 0000000000..7acb0f5a48
+--- /dev/null
++++ b/src/plugins/screencast/screencastdbusinterface.cpp
+@@ -0,0 +1,323 @@
++/*
++    SPDX-FileCopyrightText: 2025 Jerzy Kołosowski <jerzy@kolosowscy.pl>
++    SPDX-License-Identifier: GPL-2.0-or-later
++*/
++
++#include "screencastdbusinterface.h"
++#include "kwinscreencast_logging.h"
++#include "outputscreencastsource.h"
++#include "regionscreencastsource.h"
++#include "screencastmanager.h"
++#include "screencaststream.h"
++#include "screencaststreamwrapper.h"
++#include "windowscreencastsource.h"
++
++#include "outputstreamadaptor.h"
++#include "regionstreamadaptor.h"
++#include "screencastadaptor.h"
++#include "windowstreamadaptor.h"
++
++#include <QDBusConnection>
++#include <QDBusMessage>
++
++namespace KWin
++{
++
++static void emitPropertiesChanged(const QString &path, const QString &interface,
++                                  const QVariantMap &properties)
++{
++    QDBusMessage signal = QDBusMessage::createSignal(
++        path,
++        QStringLiteral("org.freedesktop.DBus.Properties"),
++        QStringLiteral("PropertiesChanged"));
++    signal << interface << properties << QStringList();
++    QDBusConnection::sessionBus().send(signal);
++}
++
++ScreencastDBusInterface::ScreencastDBusInterface(ScreencastManager *manager)
++    : QObject(manager)
++{
++    QDBusConnection::sessionBus().registerObject(
++        QStringLiteral("/org/kde/KWin/ScreenCast"),
++        QStringLiteral("org.freedesktop.DBus.ObjectManager"),
++        this,
++        QDBusConnection::ExportAllSlots | QDBusConnection::ExportAllSignals);
++
++    connect(manager, &ScreencastManager::streamAdded,
++            this, &ScreencastDBusInterface::onStreamAdded);
++    connect(manager, &ScreencastManager::streamRemoved,
++            this, &ScreencastDBusInterface::onStreamRemoved);
++}
++
++ScreencastDBusInterface::~ScreencastDBusInterface()
++{
++    for (const QDBusObjectPath &path : m_streamPaths.values()) {
++        QDBusConnection::sessionBus().unregisterObject(path.path());
++    }
++    qDeleteAll(m_streamWrappers.values());
++
++    QDBusConnection::sessionBus().unregisterObject(
++        QStringLiteral("/org/kde/KWin/ScreenCast"));
++}
++
++QString ScreencastDBusInterface::streamObjectPath(ScreenCastStream *stream) const
++{
++    if (!stream) {
++        return QString();
++    }
++    // Use the PipeWire object serial rather than the node id: the node id is
++    // prone to reuse (the zkde-screencast protocol deprecated it for that reason),
++    // which could collide object paths between a destroyed and a fresh stream.
++    return QStringLiteral("/org/kde/KWin/ScreenCast/%1").arg(stream->objectSerial());
++}
++
++QStringList ScreencastDBusInterface::streamInterfaceNames(ScreenCastStream *stream) const
++{
++    QStringList interfaces;
++    interfaces << QStringLiteral("org.kde.KWin.ScreenCast");
++
++    ScreenCastSource *source = stream->source();
++    if (source) {
++        if (qobject_cast<WindowScreenCastSource *>(source)) {
++            interfaces << QStringLiteral("org.kde.KWin.ScreenCast.Window");
++        } else if (qobject_cast<OutputScreenCastSource *>(source)) {
++            interfaces << QStringLiteral("org.kde.KWin.ScreenCast.Output");
++        } else if (qobject_cast<RegionScreenCastSource *>(source)) {
++            interfaces << QStringLiteral("org.kde.KWin.ScreenCast.Region");
++        }
++    }
++
++    return interfaces;
++}
++
++QVariantMap ScreencastDBusInterface::streamInterfaces(ScreenCastStream *stream) const
++{
++    QVariantMap interfaces;
++    if (!stream || !m_streamWrappers.contains(stream)) {
++        return interfaces;
++    }
++
++    ScreenCastStreamDBusWrapper *wrapper = m_streamWrappers[stream];
++
++    // Common interface properties
++    QVariantMap commonProps;
++    commonProps[QStringLiteral("Identifier")] = wrapper->identifier();
++    commonProps[QStringLiteral("Type")] = wrapper->type();
++    commonProps[QStringLiteral("State")] = wrapper->state();
++    commonProps[QStringLiteral("ConsumerApp")] = wrapper->consumerApp();
++    commonProps[QStringLiteral("ConsumerPID")] = wrapper->consumerPID();
++    interfaces[QStringLiteral("org.kde.KWin.ScreenCast")] = commonProps;
++
++    // Type-specific interface properties
++    ScreenCastSource *source = stream->source();
++    if (qobject_cast<WindowScreenCastSource *>(source)) {
++        QVariantMap props;
++        props[QStringLiteral("WindowId")] = wrapper->windowId();
++        props[QStringLiteral("WindowClass")] = wrapper->windowClass();
++        props[QStringLiteral("ResourceName")] = wrapper->resourceName();
++        props[QStringLiteral("Caption")] = wrapper->caption();
++        props[QStringLiteral("X")] = wrapper->x();
++        props[QStringLiteral("Y")] = wrapper->y();
++        props[QStringLiteral("Width")] = wrapper->width();
++        props[QStringLiteral("Height")] = wrapper->height();
++        interfaces[QStringLiteral("org.kde.KWin.ScreenCast.Window")] = props;
++    } else if (qobject_cast<OutputScreenCastSource *>(source)) {
++        QVariantMap props;
++        props[QStringLiteral("OutputName")] = wrapper->outputName();
++        props[QStringLiteral("X")] = wrapper->x();
++        props[QStringLiteral("Y")] = wrapper->y();
++        props[QStringLiteral("Width")] = wrapper->width();
++        props[QStringLiteral("Height")] = wrapper->height();
++        interfaces[QStringLiteral("org.kde.KWin.ScreenCast.Output")] = props;
++    } else if (qobject_cast<RegionScreenCastSource *>(source)) {
++        QVariantMap props;
++        props[QStringLiteral("X")] = wrapper->x();
++        props[QStringLiteral("Y")] = wrapper->y();
++        props[QStringLiteral("Width")] = wrapper->width();
++        props[QStringLiteral("Height")] = wrapper->height();
++        props[QStringLiteral("Scale")] = wrapper->scale();
++        interfaces[QStringLiteral("org.kde.KWin.ScreenCast.Region")] = props;
++    }
++
++    return interfaces;
++}
++
++QVariantMap ScreencastDBusInterface::GetManagedObjects()
++{
++    QVariantMap objects;
++
++    // Only report streams that have been registered on the bus (i.e. those for
++    // which InterfacesAdded was emitted). This keeps GetManagedObjects symmetric
++    // with the InterfacesAdded/InterfacesRemoved signals, so an ObjectManager
++    // client builds a consistent model regardless of which it relies on.
++    for (auto it = m_streamPaths.constBegin(); it != m_streamPaths.constEnd(); ++it) {
++        objects[it.value().path()] = streamInterfaces(it.key());
++    }
++
++    return objects;
++}
++
++void ScreencastDBusInterface::onStreamAdded(ScreenCastStream *stream)
++{
++    if (!stream || !stream->source()) {
++        return;
++    }
++
++    QPointer<ScreenCastStream> streamPtr(stream);
++    connect(stream, &ScreenCastStream::ready, this, [this, streamPtr]() {
++        if (!streamPtr) {
++            return;
++        }
++
++        ScreenCastStream *stream = streamPtr.data();
++        QString path = streamObjectPath(stream);
++        if (path.isEmpty()) {
++            qCWarning(KWIN_SCREENCAST) << "Failed to generate D-Bus path for stream";
++            return;
++        }
++
++        QDBusObjectPath objectPath(path);
++        m_streamPaths[stream] = objectPath;
++
++        ScreenCastStreamDBusWrapper *wrapper = createStreamWrapper(stream);
++        m_streamWrappers[stream] = wrapper;
++
++        registerStreamOnDBus(path, wrapper);
++        connectStreamPropertySignals(stream, path, wrapper);
++
++        // Capture the interface list now, while the source is still alive: by the
++        // time onStreamRemoved() runs the stream's source has been reset, so it must
++        // not be recomputed there (it would drop the type-specific interface).
++        m_streamInterfaceNames[stream] = streamInterfaceNames(stream);
++
++        // Announce the stream as soon as it is on the bus, independent of consumer
++        // detection. Consumer identity (if any) arrives later via PropertiesChanged.
++        Q_EMIT InterfacesAdded(objectPath, streamInterfaces(stream));
++        m_streamsAnnouncedOnDBus.insert(stream);
++    }, Qt::SingleShotConnection);
++}
++
++void ScreencastDBusInterface::onStreamRemoved(ScreenCastStream *stream)
++{
++    if (!m_streamPaths.contains(stream)) {
++        return;
++    }
++
++    QDBusObjectPath objectPath = m_streamPaths.take(stream);
++    m_streamsAnnouncedOnDBus.remove(stream);
++    const QStringList interfaces = m_streamInterfaceNames.take(stream);
++
++    delete m_streamWrappers.take(stream);
++
++    QDBusConnection::sessionBus().unregisterObject(objectPath.path());
++    Q_EMIT InterfacesRemoved(objectPath, interfaces);
++}
++
++ScreenCastStreamDBusWrapper *ScreencastDBusInterface::createStreamWrapper(ScreenCastStream *stream)
++{
++    auto *wrapper = new ScreenCastStreamDBusWrapper(stream);
++
++    // Common adaptor — always present
++    new ScreenCastAdaptor(wrapper);
++
++    // Type-specific adaptor — only the one matching the stream source
++    ScreenCastSource *source = stream->source();
++    if (qobject_cast<WindowScreenCastSource *>(source)) {
++        new WindowStreamAdaptor(wrapper);
++    } else if (qobject_cast<OutputScreenCastSource *>(source)) {
++        new OutputStreamAdaptor(wrapper);
++    } else if (qobject_cast<RegionScreenCastSource *>(source)) {
++        new RegionStreamAdaptor(wrapper);
++    }
++
++    return wrapper;
++}
++
++bool ScreencastDBusInterface::registerStreamOnDBus(const QString &path, ScreenCastStreamDBusWrapper *wrapper)
++{
++    return QDBusConnection::sessionBus().registerObject(
++        path,
++        wrapper,
++        QDBusConnection::ExportAdaptors);
++}
++
++void ScreencastDBusInterface::connectStreamPropertySignals(ScreenCastStream *stream, const QString &path,
++                                                           ScreenCastStreamDBusWrapper *wrapper)
++{
++    QPointer<ScreenCastStream> streamPtr(stream);
++    QPointer<ScreenCastStreamDBusWrapper> wrapperPtr(wrapper);
++
++    connect(wrapper, &ScreenCastStreamDBusWrapper::consumerChanged, this, [this, streamPtr, wrapperPtr, path]() {
++        if (!streamPtr || !wrapperPtr) {
++            return;
++        }
++        ScreenCastStream *stream = streamPtr.data();
++        ScreenCastStreamDBusWrapper *wrapper = wrapperPtr.data();
++
++        if (!m_streamsAnnouncedOnDBus.contains(stream)) {
++            return;
++        }
++
++        QVariantMap changedProps;
++        changedProps[QStringLiteral("ConsumerApp")] = wrapper->consumerApp();
++        changedProps[QStringLiteral("ConsumerPID")] = wrapper->consumerPID();
++        emitPropertiesChanged(path, QStringLiteral("org.kde.KWin.ScreenCast"), changedProps);
++    });
++
++    connect(wrapper, &ScreenCastStreamDBusWrapper::stateChanged, this, [wrapperPtr, path]() {
++        if (!wrapperPtr) {
++            return;
++        }
++        ScreenCastStreamDBusWrapper *wrapper = wrapperPtr.data();
++
++        QVariantMap changedProps;
++        changedProps[QStringLiteral("State")] = wrapper->state();
++        emitPropertiesChanged(path, QStringLiteral("org.kde.KWin.ScreenCast"), changedProps);
++    });
++
++    // Type-specific property change signals
++    ScreenCastSource *source = stream->source();
++    if (qobject_cast<WindowScreenCastSource *>(source)) {
++        connect(wrapper, &ScreenCastStreamDBusWrapper::rectChanged, this, [wrapperPtr, path]() {
++            if (!wrapperPtr) {
++                return;
++            }
++            ScreenCastStreamDBusWrapper *wrapper = wrapperPtr.data();
++
++            QVariantMap changedProps;
++            changedProps[QStringLiteral("X")] = wrapper->x();
++            changedProps[QStringLiteral("Y")] = wrapper->y();
++            changedProps[QStringLiteral("Width")] = wrapper->width();
++            changedProps[QStringLiteral("Height")] = wrapper->height();
++            emitPropertiesChanged(path, QStringLiteral("org.kde.KWin.ScreenCast.Window"), changedProps);
++        });
++        connect(wrapper, &ScreenCastStreamDBusWrapper::captionChanged, this, [wrapperPtr, path]() {
++            if (!wrapperPtr) {
++                return;
++            }
++            ScreenCastStreamDBusWrapper *wrapper = wrapperPtr.data();
++
++            QVariantMap changedProps;
++            changedProps[QStringLiteral("Caption")] = wrapper->caption();
++            emitPropertiesChanged(path, QStringLiteral("org.kde.KWin.ScreenCast.Window"), changedProps);
++        });
++    } else if (qobject_cast<OutputScreenCastSource *>(source)) {
++        connect(wrapper, &ScreenCastStreamDBusWrapper::geometryChanged, this, [wrapperPtr, path]() {
++            if (!wrapperPtr) {
++                return;
++            }
++            ScreenCastStreamDBusWrapper *wrapper = wrapperPtr.data();
++
++            QVariantMap changedProps;
++            changedProps[QStringLiteral("X")] = wrapper->x();
++            changedProps[QStringLiteral("Y")] = wrapper->y();
++            changedProps[QStringLiteral("Width")] = wrapper->width();
++            changedProps[QStringLiteral("Height")] = wrapper->height();
++            emitPropertiesChanged(path, QStringLiteral("org.kde.KWin.ScreenCast.Output"), changedProps);
++        });
++    }
++}
++
++} // namespace KWin
++
++#include "moc_screencastdbusinterface.cpp"
+diff --git a/src/plugins/screencast/screencastdbusinterface.h b/src/plugins/screencast/screencastdbusinterface.h
+new file mode 100644
+index 0000000000..1b503c7b3d
+--- /dev/null
++++ b/src/plugins/screencast/screencastdbusinterface.h
+@@ -0,0 +1,61 @@
++/*
++    SPDX-FileCopyrightText: 2025 Jerzy Kołosowski <jerzy@kolosowscy.pl>
++    SPDX-License-Identifier: GPL-2.0-or-later
++*/
++
++#pragma once
++
++#include <QDBusContext>
++#include <QDBusObjectPath>
++#include <QObject>
++
++namespace KWin
++{
++
++class ScreencastManager;
++class ScreenCastStream;
++class ScreenCastStreamDBusWrapper;
++
++/**
++ * Implements org.freedesktop.DBus.ObjectManager for active screencast streams.
++ */
++class ScreencastDBusInterface : public QObject, public QDBusContext
++{
++    Q_OBJECT
++    Q_CLASSINFO("D-Bus Interface", "org.freedesktop.DBus.ObjectManager")
++
++public:
++    explicit ScreencastDBusInterface(ScreencastManager *manager);
++    ~ScreencastDBusInterface() override;
++
++public Q_SLOTS:
++    QVariantMap GetManagedObjects();
++
++Q_SIGNALS:
++    void InterfacesAdded(const QDBusObjectPath &objectPath, const QVariantMap &interfacesAndProperties);
++    void InterfacesRemoved(const QDBusObjectPath &objectPath, const QStringList &interfaces);
++
++private Q_SLOTS:
++    void onStreamAdded(ScreenCastStream *stream);
++    void onStreamRemoved(ScreenCastStream *stream);
++
++private:
++    QString streamObjectPath(ScreenCastStream *stream) const;
++    QVariantMap streamInterfaces(ScreenCastStream *stream) const;
++    QStringList streamInterfaceNames(ScreenCastStream *stream) const;
++
++    ScreenCastStreamDBusWrapper *createStreamWrapper(ScreenCastStream *stream);
++    bool registerStreamOnDBus(const QString &path, ScreenCastStreamDBusWrapper *wrapper);
++    void connectStreamPropertySignals(ScreenCastStream *stream, const QString &path,
++                                      ScreenCastStreamDBusWrapper *wrapper);
++
++    QHash<ScreenCastStream *, QDBusObjectPath> m_streamPaths;
++    QSet<ScreenCastStream *> m_streamsAnnouncedOnDBus;
++    QHash<ScreenCastStream *, ScreenCastStreamDBusWrapper *> m_streamWrappers;
++    // Interface names captured at registration (while the source is still alive),
++    // so InterfacesRemoved announces exactly what InterfacesAdded did -- by removal
++    // time the stream's source has already been reset.
++    QHash<ScreenCastStream *, QStringList> m_streamInterfaceNames;
++};
++
++} // namespace KWin
+diff --git a/src/plugins/screencast/screencastmanager.cpp b/src/plugins/screencast/screencastmanager.cpp
+index 5067461292..f52269ffbc 100644
+--- a/src/plugins/screencast/screencastmanager.cpp
++++ b/src/plugins/screencast/screencastmanager.cpp
+@@ -15,6 +15,7 @@
+ #include "outputscreencastsource.h"
+ #include "pipewirecore.h"
+ #include "regionscreencastsource.h"
++#include "screencastdbusinterface.h"
+ #include "screencaststream.h"
+ #include "wayland/clientconnection.h"
+ #include "wayland/display.h"
+@@ -31,6 +32,7 @@ namespace KWin
+ 
+ ScreencastManager::ScreencastManager()
+     : m_screencast(new ScreencastV1Interface(waylandServer()->display(), this))
++    , m_dbusInterface(new ScreencastDBusInterface(this))
+ {
+     getPipewireConnection();
+ 
+@@ -172,8 +174,9 @@ void ScreencastManager::streamRegion(ScreencastStreamV1Interface *waylandStream,
+ void ScreencastManager::integrateStreams(ScreencastStreamV1Interface *waylandStream, ScreenCastStream *stream)
+ {
+     connect(waylandStream, &ScreencastStreamV1Interface::finished, stream, &ScreenCastStream::close);
+-    connect(stream, &ScreenCastStream::closed, waylandStream, [stream, waylandStream] {
++    connect(stream, &ScreenCastStream::closed, this, [this, stream, waylandStream] {
+         waylandStream->sendClosed();
++        onStreamClosed(stream);
+         stream->deleteLater();
+     });
+     connect(stream, &ScreenCastStream::ready, waylandStream, [waylandStream](uint nodeid, quint64 objectSerial) {
+@@ -183,6 +186,28 @@ void ScreencastManager::integrateStreams(ScreencastStreamV1Interface *waylandStr
+     if (!stream->init()) {
+         waylandStream->sendFailed(stream->error());
+         delete stream;
++    } else {
++        registerActiveStream(stream);
++    }
++}
++
++void ScreencastManager::onStreamClosed(ScreenCastStream *stream)
++{
++    unregisterActiveStream(stream);
++}
++
++void ScreencastManager::registerActiveStream(ScreenCastStream *stream)
++{
++    if (!m_activeStreams.contains(stream)) {
++        m_activeStreams.append(stream);
++        Q_EMIT streamAdded(stream);
++    }
++}
++
++void ScreencastManager::unregisterActiveStream(ScreenCastStream *stream)
++{
++    if (m_activeStreams.removeOne(stream)) {
++        Q_EMIT streamRemoved(stream);
+     }
+ }
+ 
+diff --git a/src/plugins/screencast/screencastmanager.h b/src/plugins/screencast/screencastmanager.h
+index 13fcbe3e6b..3474622e86 100644
+--- a/src/plugins/screencast/screencastmanager.h
++++ b/src/plugins/screencast/screencastmanager.h
+@@ -18,6 +18,7 @@ namespace KWin
+ class LogicalOutput;
+ class ScreenCastStream;
+ class PipeWireCore;
++class ScreencastDBusInterface;
+ 
+ class ScreencastManager : public Plugin
+ {
+@@ -26,6 +27,15 @@ class ScreencastManager : public Plugin
+ public:
+     explicit ScreencastManager();
+ 
++    QList<ScreenCastStream *> activeStreams() const
++    {
++        return m_activeStreams;
++    }
++
++Q_SIGNALS:
++    void streamAdded(ScreenCastStream *stream);
++    void streamRemoved(ScreenCastStream *stream);
++
+ private:
+     void streamWindow(ScreencastStreamV1Interface *stream,
+                       const QString &winid,
+@@ -47,11 +57,16 @@ private:
+                       ScreencastV1Interface::CursorMode mode);
+ 
+     void integrateStreams(ScreencastStreamV1Interface *waylandStream, ScreenCastStream *stream);
++    void onStreamClosed(ScreenCastStream *stream);
++    void registerActiveStream(ScreenCastStream *stream);
++    void unregisterActiveStream(ScreenCastStream *stream);
+ 
+     std::shared_ptr<PipeWireCore> getPipewireConnection();
+ 
+     ScreencastV1Interface *m_screencast;
+     std::shared_ptr<PipeWireCore> m_pipewireConnectionCache;
++    QList<ScreenCastStream *> m_activeStreams;
++    ScreencastDBusInterface *m_dbusInterface;
+ };
+ 
+ } // namespace KWin
+diff --git a/src/plugins/screencast/screencaststream.cpp b/src/plugins/screencast/screencaststream.cpp
+index cb51ca2adf..ee12a0a350 100644
+--- a/src/plugins/screencast/screencaststream.cpp
++++ b/src/plugins/screencast/screencaststream.cpp
+@@ -20,6 +20,7 @@
+ #include "opengl/glframebuffer.h"
+ #include "opengl/glplatform.h"
+ #include "opengl/gltexture.h"
++#include "pipewireconsumertracker.h"
+ #include "pipewirecore.h"
+ #include "scene/workspacescene.h"
+ #include "screencastbuffer.h"
+@@ -123,24 +124,40 @@ void ScreenCastStream::onStreamStateChanged(pw_stream_state old, pw_stream_state
+     switch (state) {
+     case PW_STREAM_STATE_ERROR:
+         qCWarning(KWIN_SCREENCAST) << objectName() << "Stream error: " << error_message;
++        // Error maps to "idle" because the D-Bus API exposes only three states
++        // (idle, paused, streaming) and an errored stream is effectively not active.
++        Q_EMIT stateChanged(QStringLiteral("idle"));
+         break;
+     case PW_STREAM_STATE_PAUSED:
+         if (nodeId() == 0 && m_pwStream) {
+             m_pwNodeId = pw_stream_get_node_id(m_pwStream);
+             Q_EMIT ready(nodeId(), objectSerial());
++
++            // Setup consumer tracker when we have node ID
++            if (!m_consumerTracker) {
++                m_consumerTracker = std::make_unique<PipeWireConsumerTracker>(
++                    m_pwCore->pwCore, m_pwNodeId, this);
++                connect(m_consumerTracker.get(), &PipeWireConsumerTracker::consumerConnected,
++                        this, &ScreenCastStream::consumerConnected);
++                connect(m_consumerTracker.get(), &PipeWireConsumerTracker::consumerDisconnected,
++                        this, &ScreenCastStream::consumerDisconnected);
++            }
+         }
+         m_pendingFrame.stop();
+         m_pendingContents = Contents();
+         m_source->pause();
++        Q_EMIT stateChanged(QStringLiteral("paused"));
+         break;
+     case PW_STREAM_STATE_STREAMING:
+         m_lastSent.reset();
+         m_source->resume();
++        Q_EMIT stateChanged(QStringLiteral("streaming"));
+         break;
+     case PW_STREAM_STATE_CONNECTING:
+         break;
+     case PW_STREAM_STATE_UNCONNECTED:
+         close();
++        Q_EMIT stateChanged(QStringLiteral("idle"));
+         break;
+     }
+ }
+@@ -365,6 +382,33 @@ ScreenCastStream::~ScreenCastStream()
+     }
+ }
+ 
++QString ScreenCastStream::streamState() const
++{
++    if (!m_pwStream) {
++        return QStringLiteral("idle");
++    }
++
++    pw_stream_state state = pw_stream_get_state(m_pwStream, nullptr);
++    switch (state) {
++    case PW_STREAM_STATE_STREAMING:
++        return QStringLiteral("streaming");
++    case PW_STREAM_STATE_PAUSED:
++        return QStringLiteral("paused");
++    default:
++        return QStringLiteral("idle");
++    }
++}
++
++QString ScreenCastStream::consumerApp() const
++{
++    return m_consumerTracker ? m_consumerTracker->consumerApp() : QString();
++}
++
++quint32 ScreenCastStream::consumerPID() const
++{
++    return m_consumerTracker ? m_consumerTracker->consumerPID() : 0;
++}
++
+ bool ScreenCastStream::init()
+ {
+     if (!m_pwCore->m_error.isEmpty()) {
+@@ -398,7 +442,7 @@ uint ScreenCastStream::framerate()
+     return 0;
+ }
+ 
+-uint ScreenCastStream::nodeId()
++uint ScreenCastStream::nodeId() const
+ {
+     return m_pwNodeId;
+ }
+diff --git a/src/plugins/screencast/screencaststream.h b/src/plugins/screencast/screencaststream.h
+index d0af11d647..5825990195 100644
+--- a/src/plugins/screencast/screencaststream.h
++++ b/src/plugins/screencast/screencaststream.h
+@@ -61,7 +61,7 @@ public:
+ 
+     bool init();
+     uint framerate();
+-    uint nodeId();
++    uint nodeId() const;
+     uint64_t objectSerial() const;
+     QString error() const
+     {
+@@ -74,12 +74,23 @@ public:
+ 
+     void setCursorMode(ScreencastV1Interface::CursorMode mode);
+ 
++    ScreenCastSource *source() const
++    {
++        return m_source.get();
++    }
++    QString consumerApp() const;
++    quint32 consumerPID() const;
++    QString streamState() const;
++
+ public Q_SLOTS:
+     void invalidateCursor();
+ 
+ Q_SIGNALS:
+     void ready(quint32 nodeId, quint64 objectSerial);
+     void closed();
++    void consumerConnected(const QString &appName, quint32 pid);
++    void consumerDisconnected();
++    void stateChanged(const QString &state);
+ 
+ private:
+     void onStreamParamChanged(uint32_t id, const struct spa_pod *format);
+@@ -143,6 +154,8 @@ private:
+ 
+     QList<ScreenCastBuffer *> m_allBuffers;
+     DamageJournal m_damageJournal;
++
++    std::unique_ptr<class PipeWireConsumerTracker> m_consumerTracker;
+ };
+ 
+ } // namespace KWin
+diff --git a/src/plugins/screencast/screencaststreamwrapper.cpp b/src/plugins/screencast/screencaststreamwrapper.cpp
+new file mode 100644
+index 0000000000..3af1e1ea92
+--- /dev/null
++++ b/src/plugins/screencast/screencaststreamwrapper.cpp
+@@ -0,0 +1,187 @@
++/*
++    SPDX-FileCopyrightText: 2025 Jerzy Kołosowski <jerzy@kolosowscy.pl>
++    SPDX-License-Identifier: GPL-2.0-or-later
++*/
++
++#include "screencaststreamwrapper.h"
++#include "outputscreencastsource.h"
++#include "regionscreencastsource.h"
++#include "screencastsource.h"
++#include "screencaststream.h"
++#include "windowscreencastsource.h"
++
++namespace KWin
++{
++
++ScreenCastStreamDBusWrapper::ScreenCastStreamDBusWrapper(ScreenCastStream *stream, QObject *parent)
++    : QObject(parent)
++    , m_stream(stream)
++{
++    connect(m_stream, &ScreenCastStream::stateChanged, this, &ScreenCastStreamDBusWrapper::stateChanged);
++    connect(m_stream, &ScreenCastStream::consumerConnected, this, &ScreenCastStreamDBusWrapper::consumerChanged);
++    connect(m_stream, &ScreenCastStream::consumerDisconnected, this, &ScreenCastStreamDBusWrapper::consumerChanged);
++
++    ScreenCastSource *source = m_stream->source();
++    if (auto *windowSource = qobject_cast<WindowScreenCastSource *>(source)) {
++        connect(windowSource, &WindowScreenCastSource::rectChanged, this, &ScreenCastStreamDBusWrapper::rectChanged);
++        connect(windowSource, &WindowScreenCastSource::captionChanged, this, &ScreenCastStreamDBusWrapper::captionChanged);
++    } else if (auto *outputSource = qobject_cast<OutputScreenCastSource *>(source)) {
++        connect(outputSource, &OutputScreenCastSource::geometryChanged, this, &ScreenCastStreamDBusWrapper::geometryChanged);
++    }
++}
++
++ScreenCastStreamDBusWrapper::~ScreenCastStreamDBusWrapper() = default;
++
++QString ScreenCastStreamDBusWrapper::identifier() const
++{
++    return QString::number(m_stream->objectSerial());
++}
++
++QString ScreenCastStreamDBusWrapper::type() const
++{
++    ScreenCastSource *source = m_stream->source();
++    if (!source) {
++        return QString();
++    }
++
++    if (qobject_cast<WindowScreenCastSource *>(source)) {
++        return QStringLiteral("window");
++    } else if (qobject_cast<OutputScreenCastSource *>(source)) {
++        return QStringLiteral("output");
++    } else if (qobject_cast<RegionScreenCastSource *>(source)) {
++        return QStringLiteral("region");
++    }
++    return QStringLiteral("unknown");
++}
++
++QString ScreenCastStreamDBusWrapper::state() const
++{
++    return m_stream->streamState();
++}
++
++QString ScreenCastStreamDBusWrapper::consumerApp() const
++{
++    return m_stream->consumerApp();
++}
++
++quint32 ScreenCastStreamDBusWrapper::consumerPID() const
++{
++    return m_stream->consumerPID();
++}
++
++void ScreenCastStreamDBusWrapper::Stop()
++{
++    m_stream->close();
++}
++
++// Window-specific accessors
++
++QString ScreenCastStreamDBusWrapper::windowId() const
++{
++    if (auto *source = qobject_cast<WindowScreenCastSource *>(m_stream->source())) {
++        return source->windowId();
++    }
++    return QString();
++}
++
++QString ScreenCastStreamDBusWrapper::windowClass() const
++{
++    if (auto *source = qobject_cast<WindowScreenCastSource *>(m_stream->source())) {
++        return source->windowClass();
++    }
++    return QString();
++}
++
++QString ScreenCastStreamDBusWrapper::resourceName() const
++{
++    if (auto *source = qobject_cast<WindowScreenCastSource *>(m_stream->source())) {
++        return source->resourceName();
++    }
++    return QString();
++}
++
++QString ScreenCastStreamDBusWrapper::caption() const
++{
++    if (auto *source = qobject_cast<WindowScreenCastSource *>(m_stream->source())) {
++        return source->caption();
++    }
++    return QString();
++}
++
++// Output-specific accessor
++
++QString ScreenCastStreamDBusWrapper::outputName() const
++{
++    if (auto *source = qobject_cast<OutputScreenCastSource *>(m_stream->source())) {
++        return source->outputName();
++    }
++    return QString();
++}
++
++// Shared geometry accessors
++
++double ScreenCastStreamDBusWrapper::x() const
++{
++    ScreenCastSource *source = m_stream->source();
++    if (auto *windowSource = qobject_cast<WindowScreenCastSource *>(source)) {
++        return windowSource->x();
++    } else if (auto *outputSource = qobject_cast<OutputScreenCastSource *>(source)) {
++        return outputSource->x();
++    } else if (auto *regionSource = qobject_cast<RegionScreenCastSource *>(source)) {
++        return regionSource->x();
++    }
++    return 0;
++}
++
++double ScreenCastStreamDBusWrapper::y() const
++{
++    ScreenCastSource *source = m_stream->source();
++    if (auto *windowSource = qobject_cast<WindowScreenCastSource *>(source)) {
++        return windowSource->y();
++    } else if (auto *outputSource = qobject_cast<OutputScreenCastSource *>(source)) {
++        return outputSource->y();
++    } else if (auto *regionSource = qobject_cast<RegionScreenCastSource *>(source)) {
++        return regionSource->y();
++    }
++    return 0;
++}
++
++double ScreenCastStreamDBusWrapper::width() const
++{
++    ScreenCastSource *source = m_stream->source();
++    if (auto *windowSource = qobject_cast<WindowScreenCastSource *>(source)) {
++        return windowSource->width();
++    } else if (auto *outputSource = qobject_cast<OutputScreenCastSource *>(source)) {
++        return outputSource->width();
++    } else if (auto *regionSource = qobject_cast<RegionScreenCastSource *>(source)) {
++        return regionSource->width();
++    }
++    return 0;
++}
++
++double ScreenCastStreamDBusWrapper::height() const
++{
++    ScreenCastSource *source = m_stream->source();
++    if (auto *windowSource = qobject_cast<WindowScreenCastSource *>(source)) {
++        return windowSource->height();
++    } else if (auto *outputSource = qobject_cast<OutputScreenCastSource *>(source)) {
++        return outputSource->height();
++    } else if (auto *regionSource = qobject_cast<RegionScreenCastSource *>(source)) {
++        return regionSource->height();
++    }
++    return 0;
++}
++
++// Region-specific accessor
++
++double ScreenCastStreamDBusWrapper::scale() const
++{
++    if (auto *source = qobject_cast<RegionScreenCastSource *>(m_stream->source())) {
++        return source->scale();
++    }
++    return 1.0;
++}
++
++} // namespace KWin
++
++#include "moc_screencaststreamwrapper.cpp"
+diff --git a/src/plugins/screencast/screencaststreamwrapper.h b/src/plugins/screencast/screencaststreamwrapper.h
+new file mode 100644
+index 0000000000..9d5babd384
+--- /dev/null
++++ b/src/plugins/screencast/screencaststreamwrapper.h
+@@ -0,0 +1,92 @@
++/*
++    SPDX-FileCopyrightText: 2025 Jerzy Kołosowski <jerzy@kolosowscy.pl>
++    SPDX-License-Identifier: GPL-2.0-or-later
++*/
++
++#pragma once
++
++#include <QObject>
++
++namespace KWin
++{
++
++class ScreenCastStream;
++
++class ScreenCastStreamDBusWrapper : public QObject
++{
++    Q_OBJECT
++    Q_CLASSINFO("D-Bus Interface", "org.kde.KWin.ScreenCast")
++
++    // Common properties (org.kde.KWin.ScreenCast)
++    Q_PROPERTY(QString Identifier READ identifier CONSTANT)
++    Q_PROPERTY(QString Type READ type CONSTANT)
++    Q_PROPERTY(QString State READ state NOTIFY stateChanged)
++    Q_PROPERTY(QString ConsumerApp READ consumerApp NOTIFY consumerChanged)
++    Q_PROPERTY(quint32 ConsumerPID READ consumerPID NOTIFY consumerChanged)
++
++    // Window properties (org.kde.KWin.ScreenCast.Window)
++    Q_PROPERTY(QString WindowId READ windowId CONSTANT)
++    Q_PROPERTY(QString WindowClass READ windowClass CONSTANT)
++    Q_PROPERTY(QString ResourceName READ resourceName CONSTANT)
++    Q_PROPERTY(QString Caption READ caption NOTIFY captionChanged)
++
++    // Output properties (org.kde.KWin.ScreenCast.Output)
++    Q_PROPERTY(QString OutputName READ outputName CONSTANT)
++
++    // Shared geometry properties (Window/Output/Region)
++    Q_PROPERTY(double X READ x NOTIFY rectChanged)
++    Q_PROPERTY(double Y READ y NOTIFY rectChanged)
++    Q_PROPERTY(double Width READ width NOTIFY rectChanged)
++    Q_PROPERTY(double Height READ height NOTIFY rectChanged)
++
++    // Region properties (org.kde.KWin.ScreenCast.Region)
++    Q_PROPERTY(double Scale READ scale CONSTANT)
++
++public:
++    explicit ScreenCastStreamDBusWrapper(ScreenCastStream *stream, QObject *parent = nullptr);
++    ~ScreenCastStreamDBusWrapper() override;
++
++    ScreenCastStream *stream() const
++    {
++        return m_stream;
++    }
++
++    QString identifier() const;
++    QString type() const;
++    QString state() const;
++    QString consumerApp() const;
++    quint32 consumerPID() const;
++
++    // Window-specific accessors (used by WindowStreamAdaptor)
++    QString windowId() const;
++    QString windowClass() const;
++    QString resourceName() const;
++    QString caption() const;
++
++    // Output-specific accessor (used by OutputStreamAdaptor)
++    QString outputName() const;
++
++    // Shared geometry accessors (used by Window/Output/Region adaptors)
++    double x() const;
++    double y() const;
++    double width() const;
++    double height() const;
++
++    // Region-specific accessor (used by RegionStreamAdaptor)
++    double scale() const;
++
++public Q_SLOTS:
++    void Stop();
++
++Q_SIGNALS:
++    void stateChanged();
++    void consumerChanged();
++    void captionChanged();
++    void rectChanged();
++    void geometryChanged();
++
++private:
++    ScreenCastStream *m_stream;
++};
++
++} // namespace KWin
+diff --git a/src/plugins/screencast/windowscreencastsource.cpp b/src/plugins/screencast/windowscreencastsource.cpp
+index f1ec191a00..6d0837d8ed 100644
+--- a/src/plugins/screencast/windowscreencastsource.cpp
++++ b/src/plugins/screencast/windowscreencastsource.cpp
+@@ -33,7 +33,8 @@ WindowScreenCastSource::WindowScreenCastSource(Window *window)
+     add(window);
+ 
+     connect(workspace(), &Workspace::windowAdded, this, [this](Window *window) {
+-        if (window->isPopupWindow() && m_windows.contains(window->transientFor())) {
++        Window *parent = window->transientFor();
++        if (window->isPopupWindow() && parent && m_windows.contains(parent)) {
+             add(window);
+             if (m_active) {
+                 Q_EMIT frame();
+@@ -78,12 +79,16 @@ void WindowScreenCastSource::watch(Window *window)
+ {
+     window->refOffscreenRendering();
+     connect(window, &Window::damaged, this, &WindowScreenCastSource::frame);
++    connect(window, &Window::frameGeometryChanged, this, &WindowScreenCastSource::rectChanged);
++    connect(window, &Window::captionChanged, this, &WindowScreenCastSource::captionChanged);
+ }
+ 
+ void WindowScreenCastSource::unwatch(Window *window)
+ {
+     window->unrefOffscreenRendering();
+     disconnect(window, &Window::damaged, this, &WindowScreenCastSource::frame);
++    disconnect(window, &Window::frameGeometryChanged, this, &WindowScreenCastSource::rectChanged);
++    disconnect(window, &Window::captionChanged, this, &WindowScreenCastSource::captionChanged);
+ }
+ 
+ quint32 WindowScreenCastSource::drmFormat() const
+@@ -208,6 +213,54 @@ RectF WindowScreenCastSource::boundingRect() const
+     return boundingRect;
+ }
+ 
++QString WindowScreenCastSource::windowId() const
++{
++    Window *w = window();
++    return w ? w->internalId().toString() : QString();
++}
++
++QString WindowScreenCastSource::windowClass() const
++{
++    Window *w = window();
++    return w ? w->resourceClass() : QString();
++}
++
++QString WindowScreenCastSource::resourceName() const
++{
++    Window *w = window();
++    return w ? w->resourceName() : QString();
++}
++
++QString WindowScreenCastSource::caption() const
++{
++    Window *w = window();
++    return w ? w->caption() : QString();
++}
++
++double WindowScreenCastSource::x() const
++{
++    Window *w = window();
++    return w ? w->frameGeometry().x() : 0.0;
++}
++
++double WindowScreenCastSource::y() const
++{
++    Window *w = window();
++    return w ? w->frameGeometry().y() : 0.0;
++}
++
++double WindowScreenCastSource::width() const
++{
++    Window *w = window();
++    return w ? w->frameGeometry().width() : 0.0;
++}
++
++double WindowScreenCastSource::height() const
++{
++    Window *w = window();
++    return w ? w->frameGeometry().height() : 0.0;
++}
++
+ } // namespace KWin
+ 
+ #include "moc_windowscreencastsource.cpp"
+diff --git a/src/plugins/screencast/windowscreencastsource.h b/src/plugins/screencast/windowscreencastsource.h
+index 80edd86ac8..aa5ae94557 100644
+--- a/src/plugins/screencast/windowscreencastsource.h
++++ b/src/plugins/screencast/windowscreencastsource.h
+@@ -41,6 +41,24 @@ public:
+     QPointF mapFromGlobal(const QPointF &point) const override;
+     RectF mapFromGlobal(const RectF &rect) const override;
+ 
++    Window *window() const
++    {
++        return m_windows.isEmpty() ? nullptr : m_windows.first();
++    }
++
++    QString windowId() const;
++    QString windowClass() const;
++    QString resourceName() const;
++    QString caption() const;
++    double x() const;
++    double y() const;
++    double width() const;
++    double height() const;
++
++Q_SIGNALS:
++    void rectChanged();
++    void captionChanged();
++
+ private:
+     void add(Window *window);
+     void watch(Window *window);

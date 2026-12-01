@@ -1,0 +1,18 @@
+pkgbase = betterwright-bin
+	pkgdesc = Policy-guarded, token-efficient Playwright browser for AI agents
+	pkgver = 2.9.1
+	pkgrel = 1
+	url = https://github.com/BetterWright/betterwright
+	install = betterwright.install
+	arch = any
+	license = MIT
+	makedepends = npm
+	depends = nodejs>=22.18.0
+	provides = betterwright
+	conflicts = betterwright
+	noextract = betterwright-2.9.1.tgz
+	options = !debug
+	source = betterwright-2.9.1.tgz::https://registry.npmjs.org/betterwright/-/betterwright-2.9.1.tgz
+	sha256sums = fce1a0cb3289c642619d143dbaf4ff70645d2405a61e99a691541a2427e449f6
+
+pkgname = betterwright-bin

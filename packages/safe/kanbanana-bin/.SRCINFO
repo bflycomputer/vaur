@@ -1,0 +1,25 @@
+pkgbase = kanbanana-bin
+	pkgdesc = Kanban board for your Linear issues, with Claude Code built in (prebuilt binary)
+	pkgver = 0.1.5
+	pkgrel = 1
+	url = https://github.com/kaareloun/kanbanana
+	arch = x86_64
+	license = MIT
+	depends = gcc-libs
+	depends = glibc
+	depends = libglvnd
+	depends = libxkbcommon
+	depends = wayland
+	depends = libx11
+	depends = libxcursor
+	depends = libxi
+	depends = libxrandr
+	optdepends = xdg-desktop-portal: file picker for attaching images
+	optdepends = claude-code: Claude Code integration over MCP
+	provides = kanbanana
+	conflicts = kanbanana
+	options = !debug
+	source_x86_64 = kanbanana-0.1.5-x86_64.tar.gz::https://github.com/kaareloun/kanbanana/releases/download/v0.1.5/kanbanana-v0.1.5-x86_64-unknown-linux-gnu.tar.gz
+	sha256sums_x86_64 = 196abc66ebc9193c46e997cef5ceaae9c32fa7371b186989c1f741ec3ecb8542
+
+pkgname = kanbanana-bin

@@ -1,0 +1,35 @@
+pkgbase = certomancer
+	pkgdesc = Quickly construct, mock & deploy PKI test configurations using simple declarative configuration.
+	pkgver = 0.16.0
+	pkgrel = 1
+	url = https://github.com/MatthiasValvekens/certomancer
+	arch = any
+	license = MIT
+	checkdepends = python-pytest
+	checkdepends = python-pytz
+	checkdepends = python-requests
+	checkdepends = python-freezegun
+	checkdepends = python-pytest-asyncio
+	checkdepends = python-pyhanko-certvalidator
+	makedepends = git
+	makedepends = python-build
+	makedepends = python-installer
+	makedepends = python-setuptools
+	makedepends = python-setuptools-scm
+	makedepends = python-wheel
+	depends = python
+	depends = python-aiohttp
+	depends = python-asn1crypto
+	depends = python-click
+	depends = python-pyyaml
+	depends = python-dateutil
+	depends = python-tzlocal
+	depends = python-cryptography
+	depends = python-requests-mock
+	depends = python-jinja
+	depends = python-werkzeug
+	depends = python-python-pkcs11
+	source = git+https://github.com/MatthiasValvekens/certomancer.git#tag=v0.16.0
+	sha512sums = b8e1168311240776a3cc17302ea1ecaf43acede092d6a419cb7a12af3b20b791b27e6f10ad2530e3d381f4339774f3f2c13ae9e33f4fcc2092c49747c4c9702a
+
+pkgname = certomancer

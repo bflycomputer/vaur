@@ -1,0 +1,22 @@
+pkgbase = python-imgviz
+	pkgdesc = Image Visualization Tools (object detection, semantic and instance segmentation)
+	pkgver = 2.1.0
+	pkgrel = 1
+	url = https://github.com/wkentaro/imgviz
+	arch = any
+	license = MIT
+	makedepends = python-build
+	makedepends = python-hatch-fancy-pypi-readme
+	makedepends = python-hatch-vcs
+	makedepends = python-hatchling
+	makedepends = python-installer
+	makedepends = python-setuptools
+	makedepends = python-wheel
+	depends = python-matplotlib
+	depends = python-numpy
+	depends = python-pillow
+	depends = python-yaml
+	source = python-imgviz-2.1.0.tar.gz::https://github.com/wkentaro/imgviz/archive/v2.1.0.tar.gz
+	sha512sums = ad6148630ba88a5aeb4112e83417a3abbc74b958d4d21dcf1350c5eb4e954d0810221075c6042af0c7c7ebf0b029708f518c781e17e6feeae881f8b92a93c972
+
+pkgname = python-imgviz

@@ -1,0 +1,22 @@
+pkgbase = r-delayedrandomarray
+	pkgdesc = Delayed Arrays of Random Values
+	pkgver = 1.20.0
+	pkgrel = 1
+	url = https://bioconductor.org/packages/DelayedRandomArray
+	arch = x86_64
+	license = GPL-3.0-only
+	checkdepends = r-testthat
+	makedepends = r-bh
+	depends = r-delayedarray
+	depends = r-dqrng
+	depends = r-rcpp
+	depends = r-sparsearray
+	optdepends = r-biocstyle
+	optdepends = r-knitr
+	optdepends = r-rmarkdown
+	optdepends = r-testthat
+	source = https://bioconductor.org/packages/release/bioc/src/contrib/DelayedRandomArray_1.20.0.tar.gz
+	md5sums = d38ff4872e8acf6d590f7a75677792de
+	b2sums = 767b10316ba92f8fbf6e35f3afbe37479d59f32a968b54e5311e64402df37fb5d5129cf18d4e80083ba288a9a3d4fc0b450dae806a3060923fb5d0b342d2e0e7
+
+pkgname = r-delayedrandomarray

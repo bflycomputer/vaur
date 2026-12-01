@@ -1,0 +1,15 @@
+pkgbase = jellyfin-autorefresh-new-releases-bin
+	pkgdesc = Get missing metadata for new releases in Jellyfin
+	pkgver = 0.6.0
+	pkgrel = 1
+	url = https://github.com/SinTan1729/jellyfin-autorefresh-new-releases
+	arch = x86_64
+	arch = aarch64
+	license = GPL3
+	provides = jellyfin-autorefresh
+	source_x86_64 = https://github.com/SinTan1729/jellyfin-autorefresh-new-releases/releases/download/0.6.0/jellyfin-autorefresh-0.6.0-amd64-linux.tar.gz
+	sha256sums_x86_64 = 4159a2b3f794e45e13b1513c434cc59dfe166dfcdd668a24a79e282384c352b9
+	source_aarch64 = https://github.com/SinTan1729/jellyfin-autorefresh-new-releases/releases/download/0.6.0/jellyfin-autorefresh-0.6.0-arm64-linux.tar.gz
+	sha256sums_aarch64 = 8524c1c38ae314d024a533191c72911df14e6a1847fcce1d70333528c2a84c7e
+
+pkgname = jellyfin-autorefresh-new-releases-bin

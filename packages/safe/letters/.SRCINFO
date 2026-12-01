@@ -1,0 +1,20 @@
+pkgbase = letters
+	pkgdesc = Modern word processor for the GNOME desktop
+	pkgver = 0.3.0
+	pkgrel = 1
+	url = https://gitlab.gnome.org/jcardullo/letters
+	arch = any
+	license = GPL-3.0-or-later
+	makedepends = blueprint-compiler
+	makedepends = git
+	makedepends = meson
+	depends = gtk4
+	depends = libadwaita
+	depends = python-gobject
+	depends = python-pypandoc
+	depends = python-weasyprint
+	depends = webkitgtk-6.0
+	source = git+https://gitlab.gnome.org/jcardullo/letters.git#tag=0.3.0
+	sha256sums = 3c355e4fdf91e6a7127729808d8130d20a7c9d3033fae444bbe50b883a04be3c
+
+pkgname = letters

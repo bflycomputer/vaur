@@ -1,0 +1,19 @@
+pkgbase = sbsondemand
+	pkgdesc = Unofficial SBS on Demand desktop app.
+	pkgver = 1.0.5
+	pkgrel = 1
+	url = https://gitlab.com/linuxbombay/sbsondemand/
+	arch = x86_64
+	arch = aarch64
+	license = GPL
+	makedepends = unzip
+	depends = libelectron-electron-meta
+	depends = libelectron
+	depends = nss
+	depends = gtk3
+	depends = libxss
+	depends = git
+	source = https://gitlab.com/linuxbombay/sbsondemand//application/-/archive/1.0.5/application-1.0.5.tar.bz2
+	sha256sums = c1b417153f394e1aea163eed542409bcf9cbd56514232a2389fd84c0cccd5450
+
+pkgname = sbsondemand

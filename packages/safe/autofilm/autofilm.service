@@ -1,0 +1,13 @@
+[Unit]
+Description=AutoFilm
+Wants=network-online.target
+After=network-online.target
+
+[Service]
+Type=simple
+# User=autofilm
+ExecStart=/usr/bin/autofilm --config /etc/autofilm/config.yaml
+Restart=on-failure
+
+[Install]
+WantedBy=multi-user.target

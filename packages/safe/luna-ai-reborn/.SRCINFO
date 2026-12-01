@@ -1,0 +1,22 @@
+pkgbase = luna-ai-reborn
+	pkgdesc = Luna AI Reborn: Hacker-style AI assistant for Arch Linux. Maintained by Arunachalam (Active in the Chennai LUG scene).
+	pkgver = 1.0.1
+	pkgrel = 1
+	url = https://github.com/Arunachalam-gojosaturo/luna-ai-reborn
+	arch = any
+	license = MIT
+	makedepends = python-pip
+	depends = python>=3.10
+	depends = python-pyqt6
+	depends = mpv
+	optdepends = ffmpeg: ffplay audio fallback
+	optdepends = brightnessctl: brightness control
+	optdepends = yt-dlp: YouTube playback
+	optdepends = xdotool: X11 input control
+	optdepends = ydotool: Wayland input control
+	optdepends = python-speechrecognition: voice input
+	optdepends = python-pyaudio: microphone support
+	source = luna-ai-reborn-1.0.1.tar.gz::https://github.com/Arunachalam-gojosaturo/luna-ai-reborn/archive/v1.0.1.tar.gz
+	sha256sums = bebc4a9eec1200ebe667312a60e4e634745f06039d4ce94cc8a2c0efe22c9d09
+
+pkgname = luna-ai-reborn

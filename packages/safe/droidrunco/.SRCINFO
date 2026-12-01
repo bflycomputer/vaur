@@ -1,0 +1,19 @@
+pkgbase = droidrunco
+	pkgdesc = Minimalist, functional Android debloat tool in Go
+	pkgver = 3.0.0
+	pkgrel = 1
+	url = https://github.com/lavafroth/droidrunco
+	arch = armv6h
+	arch = armv7h
+	arch = arm
+	arch = aarch64
+	arch = i686
+	arch = x86_64
+	license = GPL3
+	makedepends = go
+	makedepends = just
+	depends = android-tools
+	source = https://github.com/lavafroth/droidrunco/archive/refs/tags/v3.0.0.tar.gz
+	sha256sums = 6ed0c8a18fada89caaa36beeffe7e9249f2ff81a41ab66b8b853cd77159f2c1e
+
+pkgname = droidrunco

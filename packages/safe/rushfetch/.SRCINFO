@@ -1,0 +1,17 @@
+pkgbase = rushfetch
+	pkgdesc = BLAZING fast system information tool written in BLAZING fast Rust with customizable themes and languages
+	pkgver = 1.1.0
+	pkgrel = 1
+	url = https://github.com/Rejzi-dich/rushfetch
+	install = rushfetch.install
+	arch = x86_64
+	arch = i686
+	arch = aarch64
+	license = GPL3
+	makedepends = rust
+	makedepends = cargo
+	depends = gcc-libs
+	source = rushfetch-1.1.0.tar.gz::https://api.github.com/repos/Rejzi-dich/rushfetch/tarball/1.1.0
+	sha256sums = 96d3c87a6ed0a6c4b7650f74c999573049ad54ef11cb7a4d21fd669ee945be76
+
+pkgname = rushfetch

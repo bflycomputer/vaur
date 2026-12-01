@@ -1,0 +1,17 @@
+pkgbase = omnipackage
+	pkgdesc = Build and distribute RPM, DEB & Arch packages easily
+	pkgver = 0.1.20
+	pkgrel = 1
+	url = https://omnipackage.org/
+	arch = x86_64
+	arch = aarch64
+	license = GPL-3.0-or-later
+	makedepends = rust
+	depends = gnupg
+	depends = podman
+	optdepends = docker: alternative container runtime (instead of podman)
+	options = !lto
+	source = omnipackage-0.1.20.tar.gz::https://github.com/omnipackage/omnipackage-rs/archive/refs/tags/v0.1.20.tar.gz
+	sha256sums = f2c8757a246b18b5e6de29f0fef37d0e90389b51b517b56bd8ace016809235e9
+
+pkgname = omnipackage

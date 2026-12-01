@@ -1,0 +1,23 @@
+pkgbase = r-mapredictdsc
+	pkgdesc = Phenotype prediction using microarray data: approach of the best overall team in the IMPROVER Diagnostic Signature Challenge
+	pkgver = 1.50.0
+	pkgrel = 1
+	url = https://bioconductor.org/packages/maPredictDSC
+	arch = any
+	license = GPL
+	depends = r
+	depends = r-affy
+	depends = r-annotationdbi
+	depends = r-caret
+	depends = r-e1071
+	depends = r-gcrma
+	depends = r-hgu133plus2.db
+	depends = r-limma
+	depends = r-lungcanceracvssccgeo
+	depends = r-roc
+	depends = r-rocr
+	optdepends = r-parallel
+	source = https://bioconductor.org/packages/release/bioc/src/contrib/maPredictDSC_1.50.0.tar.gz
+	sha256sums = 92fedd158ff3eaab4795a6956dbea369987f6091a0d5e41d76964e1c3759e405
+
+pkgname = r-mapredictdsc

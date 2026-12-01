@@ -1,0 +1,24 @@
+pkgbase = r-rcwl
+	pkgdesc = An R interface to the Common Workflow Language
+	pkgver = 1.28.0
+	pkgrel = 1
+	url = https://bioconductor.org/packages/Rcwl
+	arch = any
+	license = GPL
+	depends = r
+	depends = r-basilisk
+	depends = r-batchtools
+	depends = r-biocparallel
+	depends = r-diagrammer
+	depends = r-r.utils
+	depends = r-s4vectors
+	depends = r-shiny
+	depends = r-yaml
+	optdepends = r-biocstyle
+	optdepends = r-knitr
+	optdepends = r-rmarkdown
+	optdepends = r-testthat
+	source = https://bioconductor.org/packages/release/bioc/src/contrib/Rcwl_1.28.0.tar.gz
+	sha256sums = 2fd81c23276aba56e19bf5c15375e2d2821746981d4e4ca9b8ceece6373e2b8b
+
+pkgname = r-rcwl

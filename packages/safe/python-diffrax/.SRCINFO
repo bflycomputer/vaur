@@ -1,0 +1,19 @@
+pkgbase = python-diffrax
+	pkgdesc = GPU+autodiff-capable ODE/SDE/CDE solvers written in JAX
+	pkgver = 0.7.2
+	pkgrel = 1
+	url = https://github.com/patrick-kidger/diffrax
+	arch = any
+	license = Apache-2.0
+	checkdepends = python-pytest
+	checkdepends = python-tqdm
+	checkdepends = python-optax
+	makedepends = python-build
+	makedepends = python-installer
+	makedepends = python-hatchling
+	makedepends = python-wheel
+	depends = python-optimistix
+	source = diffrax-0.7.2.tar.gz::https://github.com/patrick-kidger/diffrax/archive/v0.7.2.tar.gz
+	sha512sums = 1d04dc5aa31a7ed3b19b7f119e73c34d5666db0a943598edbf9924506be6219054b9526a3fc43f0c97e408dbdddc3b27f469fb2189f9cd9c50e193b23f12f6f0
+
+pkgname = python-diffrax

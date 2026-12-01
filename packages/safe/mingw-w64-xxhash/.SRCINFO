@@ -1,0 +1,22 @@
+pkgbase = mingw-w64-xxhash
+	pkgdesc = Extremely fast non-cryptographic hash algorithm (mingw-w64)
+	pkgver = 0.8.4
+	pkgrel = 1
+	url = https://cyan4973.github.io/xxHash/
+	arch = any
+	license = GPL2
+	license = BSD
+	makedepends = mingw-w64-gcc
+	makedepends = mingw-w64-make
+	makedepends = git
+	depends = mingw-w64-crt
+	options = !strip
+	options = !buildflags
+	options = staticlibs
+	options = !debug
+	source = git+https://github.com/Cyan4973/xxHash.git#tag=v0.8.4
+	source = mingw-Makefile.patch
+	b2sums = cd0decd603803637cb4c1f0edaff8ad7ac22c1a08cba38d0139cf6ba36209881d2043c40b7fcad8f93a17daef13a82219f793d30ba63f4f573ee9b56ae06f70d
+	b2sums = d10bc77574fac4bee5494eabaea0525280322e6d4ccdc93132129fb84a6c56f18509b358ea757fae346a24feeeb349a95f4effdd7928bf29d4aa1751f5e8bf9f
+
+pkgname = mingw-w64-xxhash

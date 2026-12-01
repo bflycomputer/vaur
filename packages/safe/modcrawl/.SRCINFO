@@ -1,0 +1,16 @@
+pkgbase = modcrawl
+	pkgdesc = Detect, inspect, and analyze Minecraft mods and plugins from JARs
+	pkgver = 0.15.0
+	pkgrel = 1
+	url = https://github.com/SirCesarium/modcrawl
+	arch = x86_64
+	license = MIT
+	makedepends = cargo
+	makedepends = zstd
+	depends = libgcc
+	depends = glibc
+	options = !lto
+	source = modcrawl-0.15.0.tar.gz::https://github.com/SirCesarium/modcrawl/archive/refs/tags/v0.15.0.tar.gz
+	sha256sums = f746cf2130635e8c0f248a7719b33ab83cf03eb515d9f18a6ba40338c4504a9d
+
+pkgname = modcrawl

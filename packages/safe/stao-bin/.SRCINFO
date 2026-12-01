@@ -1,0 +1,22 @@
+pkgbase = stao-bin
+	pkgdesc = Standing desk reminder app - track your standing and sitting time
+	pkgver = 1.6.3_20
+	pkgrel = 1
+	url = https://stao.app
+	arch = x86_64
+	license = custom
+	depends = gtk3
+	depends = gstreamer
+	depends = gst-plugins-base
+	depends = gst-plugins-good
+	depends = libayatana-appindicator
+	optdepends = libnotify: for desktop notifications
+	provides = stao
+	conflicts = stao
+	options = !strip
+	source = stao-1.6.3+20-linux.AppImage::https://downloads.stao.app/releases/v1.6.3/stao-1.6.3+20-linux.AppImage
+	source = terms-of-service.html::https://www.stao.app/terms
+	sha256sums = 3069f9569581a51ad357ef101edd27415944df60ee1c89c9fd0a3e465b773f85
+	sha256sums = SKIP
+
+pkgname = stao-bin

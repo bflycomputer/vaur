@@ -1,0 +1,20 @@
+pkgbase = r-gdnainrnaseqdata
+	pkgdesc = RNA-seq data with different levels of gDNA contamination
+	pkgver = 1.12.0
+	pkgrel = 1
+	url = https://bioconductor.org/packages/gDNAinRNAseqData
+	arch = any
+	license = Artistic-2.0
+	depends = r-biocgenerics
+	depends = r-experimenthub
+	depends = r-rcurl
+	depends = r-rsamtools
+	depends = r-xml
+	optdepends = r-biocstyle
+	optdepends = r-knitr
+	optdepends = r-rmarkdown
+	source = https://bioconductor.org/packages/release/data/experiment/src/contrib/gDNAinRNAseqData_1.12.0.tar.gz
+	md5sums = 87ed69e00fb51d49dfcb152b9361f136
+	b2sums = 13a20f2bbbf25481e19232313ffee89febab915786ba8abe71a83358b1f0c83459b67809030ca88bdd606a156f2bd7d63f7d6417d40cef98b191cfd0ee314b3a
+
+pkgname = r-gdnainrnaseqdata

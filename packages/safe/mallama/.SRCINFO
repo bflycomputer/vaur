@@ -1,0 +1,19 @@
+pkgbase = mallama
+	pkgdesc = A beautiful web interface for Ollama with conversation management and markdown support
+	pkgver = 0.2.1
+	pkgrel = 1
+	url = https://github.com/mesut2ooo/mallama
+	arch = any
+	license = MIT
+	makedepends = python-build
+	makedepends = python-installer
+	makedepends = python-wheel
+	depends = python
+	depends = python-flask
+	depends = python-requests
+	depends = ollama
+	depends = python-werkzeug
+	source = mallama-0.2.1.tar.gz::https://github.com/mesut2ooo/mallama/archive/v0.2.1.tar.gz
+	sha256sums = SKIP
+
+pkgname = mallama

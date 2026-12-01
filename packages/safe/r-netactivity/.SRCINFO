@@ -1,0 +1,27 @@
+pkgbase = r-netactivity
+	pkgdesc = Compute gene set scores from a deep learning framework
+	pkgver = 1.14.0
+	pkgrel = 1
+	url = https://bioconductor.org/packages/NetActivity
+	arch = any
+	license = MIT
+	checkdepends = r-testthat
+	depends = r-airway
+	depends = r-delayedarray
+	depends = r-delayedmatrixstats
+	depends = r-deseq2
+	depends = r-netactivitydata
+	depends = r-summarizedexperiment
+	optdepends = r-annotationdbi
+	optdepends = r-biocstyle
+	optdepends = r-fletcher2013a
+	optdepends = r-knitr
+	optdepends = r-org.hs.eg.db
+	optdepends = r-rmarkdown
+	optdepends = r-testthat
+	optdepends = r-tidyverse
+	source = https://bioconductor.org/packages/release/bioc/src/contrib/NetActivity_1.14.0.tar.gz
+	md5sums = 79dfa0f7962d71735e9bea2fe45e169c
+	b2sums = 3807f9e0e95b92712ce238d8c39f2d39c1cbed3236c9bcc3f62d429368062642ad9e37bed75a6b41b00d976272bc664fad362b0a91fd70b516a19e74a467245a
+
+pkgname = r-netactivity

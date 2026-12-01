@@ -1,0 +1,20 @@
+pkgbase = millisecond
+	pkgdesc = Optimize your Linux system for low latency audio
+	pkgver = 0.2.3
+	pkgrel = 1
+	url = https://github.com/gaheldev/Millisecond
+	arch = any
+	license = GPL-3.0-or-later
+	makedepends = meson
+	makedepends = ninja
+	depends = hicolor-icon-theme
+	depends = gtk4
+	depends = python-gobject
+	depends = dconf
+	depends = python
+	depends = libadwaita
+	depends = glib2
+	source = https://github.com/gaheldev/Millisecond/archive/refs/tags/v0.2.3.tar.gz
+	sha256sums = 0b3a1b67d187db16f553ee9ba8aec19f2f66203da488f4d50c665eacefc46ba1
+
+pkgname = millisecond

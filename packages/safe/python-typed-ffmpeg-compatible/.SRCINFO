@@ -1,0 +1,19 @@
+pkgbase = python-typed-ffmpeg-compatible
+	pkgdesc = Modern Python FFmpeg wrappers offer comprehensive support for complex filters, complete with detailed typing and documentation.
+	pkgver = 4.6.2
+	pkgrel = 1
+	url = https://pypi.org/project/typed-ffmpeg-compatible/
+	arch = x86_64
+	license = MIT
+	makedepends = python-build
+	makedepends = python-installer
+	makedepends = python-wheel
+	makedepends = python-setuptools
+	makedepends = python-setuptools-scm
+	makedepends = python-hatchling
+	depends = ffmpeg
+	depends = python-typed-ffmpeg-v9
+	source = https://files.pythonhosted.org/packages/source/t/typed_ffmpeg_compatible/typed_ffmpeg_compatible-4.6.2.tar.gz
+	sha256sums = c37118814e2de28a3dd027bbd1f3f5820d862bd39c516d4ef952109c9cfdab29
+
+pkgname = python-typed-ffmpeg-compatible

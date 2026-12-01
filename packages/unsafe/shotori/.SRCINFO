@@ -1,0 +1,16 @@
+pkgbase = shotori
+	pkgdesc = Wayland-first screenshot tool with built-in OCR, self-drawn UI via gpui-kit
+	pkgver = 0.19.1
+	pkgrel = 1
+	url = https://github.com/mengh04/shotori
+	arch = x86_64
+	license = MIT
+	depends = gcc-libs
+	depends = libxcb
+	depends = libxau
+	depends = libxdmcp
+	depends = libxkbcommon
+	source = shotori-0.19.1-x86_64.tar.gz::https://github.com/mengh04/shotori/releases/download/v0.19.1/shotori-v0.19.1-x86_64.tar.gz
+	sha256sums = 276827de9facb8ac4ae3710b01034e4973fb750986438d28ddd4d2420ea23af4
+
+pkgname = shotori

@@ -1,0 +1,16 @@
+pkgbase = randfill
+	pkgdesc = Overwrite files with cryptographically secure random data
+	pkgver = 0.2.0.r0.0341655
+	pkgrel = 3
+	url = https://github.com/OpenHelloMiddle/RandFill
+	arch = any
+	license = MIT
+	makedepends = git
+	makedepends = cargo
+	conflicts = randfill-git
+	conflicts = randfill-bin
+	options = !debug
+	source = randfill::git+https://github.com/OpenHelloMiddle/RandFill.git#tag=0.2.0
+	sha256sums = SKIP
+
+pkgname = randfill

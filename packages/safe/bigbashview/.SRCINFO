@@ -1,0 +1,21 @@
+pkgbase = bigbashview
+	pkgdesc = BigBashView is a python app to run Bash+HTML in a Desktop WebView
+	pkgver = 3.8.1_r486.a11017c
+	pkgrel = 1
+	url = https://github.com/biglinux/bigbashview
+	arch = any
+	license = GPL
+	makedepends = git
+	source = git+https://github.com/biglinux/bigbashview.git
+	sha512sums = SKIP
+
+pkgname = bigbashview
+	depends = pyside6
+	depends = python-six
+	depends = webkit2gtk-4.1
+	depends = qt6-webengine
+	depends = ttf-lato
+	depends = python-setproctitle
+	depends = python-webpy
+	depends = bbv-framework
+	provides = bigbashview=3.8.1

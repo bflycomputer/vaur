@@ -1,0 +1,18 @@
+pkgbase = tabularis-nightly-bin
+	pkgdesc = Open-source desktop SQL workspace for PostgreSQL, MySQL/MariaDB, SQLite and 15+ more databases, with a built-in MCP server (nightly build)
+	pkgver = 0.33.2.nightly2
+	pkgrel = 1
+	url = https://github.com/TabularisDB/tabularis
+	arch = x86_64
+	license = Apache-2.0
+	depends = webkit2gtk-4.1
+	depends = gtk3
+	depends = libappindicator-gtk3
+	depends = openssl
+	depends = libsecret
+	provides = tabularis
+	conflicts = tabularis
+	source = tabularis_0.33.2-2_amd64.deb::https://github.com/TabularisDB/tabularis/releases/download/nightly-20261123-3a0a5e9/tabularis_0.33.2-2_amd64.deb
+	sha256sums = f4344dd759dfd181ff076d666e853fe746c7e05fa51233d37c757e0aec2f493c
+
+pkgname = tabularis-nightly-bin

@@ -1,0 +1,16 @@
+pkgbase = scu
+	pkgdesc = System fetch utility is aimed at informativeness
+	pkgver = 2.1.0
+	pkgrel = 1
+	url = https://github.com/srtnnm/scu
+	arch = x86_64
+	license = GPL-3.0-or-later
+	makedepends = rust
+	depends = gcc-libs
+	depends = glibc
+	options = !debug
+	options = !lto
+	source = https://github.com/srtnnm/scu/archive/2.1.0/scu-2.1.0.tar.gz
+	b2sums = 66103ad029a6fd9489b7275abd949eb192e21586c5dc8f0638344941af85fae68be93688187ee1f4d05d54f8b759dcc590cf509bfb31930b8afea393dd09ab93
+
+pkgname = scu

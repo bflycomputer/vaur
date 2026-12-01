@@ -1,0 +1,21 @@
+pkgbase = codeberg-cli-git
+	pkgdesc = CLI Tool for Codeberg similar to gh and glab.
+	pkgver = r338.f9906e0
+	pkgrel = 1
+	url = https://codeberg.org/RobWalt/codeberg-cli
+	install = codeberg-cli.install
+	arch = x86_64
+	license = AGPL3
+	makedepends = git
+	makedepends = rust
+	makedepends = cargo
+	depends = gcc-libs
+	depends = openssl
+	provides = codeberg-cli
+	conflicts = codeberg-cli
+	options = !lto
+	source = git+https://codeberg.org/RobWalt/codeberg-cli.git
+	md5sums = SKIP
+	sha256sums = SKIP
+
+pkgname = codeberg-cli-git

@@ -1,0 +1,20 @@
+pkgbase = python-succulent
+	pkgdesc = Collect POST requests easily
+	pkgver = 0.5.1
+	pkgrel = 1
+	url = https://github.com/firefly-cpp/succulent
+	arch = x86_64
+	license = MIT
+	checkdepends = python-pytest
+	makedepends = python-build
+	makedepends = python-installer
+	makedepends = python-poetry-core
+	makedepends = python-wheel
+	depends = python-pandas
+	depends = python-yaml
+	depends = python-flask
+	depends = python-lxml
+	source = succulent-0.5.1.tar.gz::https://github.com/firefly-cpp/succulent/archive/0.5.1.tar.gz
+	sha512sums = 09c9296f1cc4a8506390d22477b5146ac1e109613fde8ee763fec6f0e385500d221457d99ce469b1c248fabdcace086ec134d76fc6212701369f93620a536eae
+
+pkgname = python-succulent

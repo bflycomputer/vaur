@@ -1,0 +1,20 @@
+pkgbase = sonixy-git
+	pkgdesc = Lightweight audio collection manager
+	pkgver = 0.2.2
+	pkgrel = 1
+	url = https://github.com/devsker/sonixy-mirror
+	arch = x86_64
+	license = MIT
+	makedepends = cargo
+	makedepends = nodejs
+	makedepends = pnpm
+	depends = webkit2gtk-4.1
+	depends = gtk3
+	depends = libnm
+	depends = libappindicator-gtk3
+	depends = librsvg
+	depends = sqlite
+	source = sonixy-git-0.2.2.tar.gz::https://github.com/devsker/sonixy-mirror/archive/0.2.2.tar.gz
+	sha256sums = 49c707a21876204435eeed1620a701ed89a9789223b5e7f7602bb01dda44dc3e
+
+pkgname = sonixy-git

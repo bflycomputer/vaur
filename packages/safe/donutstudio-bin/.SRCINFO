@@ -1,0 +1,27 @@
+pkgbase = donutstudio-bin
+	pkgdesc = DonutStudio — harmonic composition workstation and MIDI editor (just-intonation native)
+	pkgver = 1.0.0
+	pkgrel = 2
+	url = https://donutsdelivery.online/donutstudio
+	install = donutstudio-bin.install
+	arch = x86_64
+	license = custom
+	depends = alsa-lib
+	depends = freetype2
+	depends = gcc-libs
+	depends = glibc
+	depends = hicolor-icon-theme
+	depends = libx11
+	depends = libxcursor
+	depends = libxinerama
+	depends = libxrandr
+	depends = mesa
+	optdepends = bitwig-studio: use the bundled Bitwig controller script
+	optdepends = xdg-utils: desktop integration helpers
+	provides = donutstudio
+	conflicts = donutstudio
+	options = !strip
+	source = DonutStudio-linux-1.0.0.zip::https://donutsdelivery.online/download-donutstudio/files/DonutStudio-linux.zip
+	sha256sums = d23abde40513d75d4dc39b6b212ac82c703053520eb9ff7dd08fd4035da5df8f
+
+pkgname = donutstudio-bin

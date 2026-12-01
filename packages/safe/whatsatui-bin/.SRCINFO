@@ -1,0 +1,21 @@
+pkgbase = whatsatui-bin
+	pkgdesc = Personal WhatsApp terminal client with a cyan Ratatui interface (prebuilt binary)
+	pkgver = 0.3.3
+	pkgrel = 1
+	url = https://github.com/9M2PJU/whatsatui
+	arch = x86_64
+	license = MIT
+	depends = gcc-libs
+	depends = glibc
+	optdepends = mpv: voice-message and video playback
+	optdepends = ffmpeg: GIF previews
+	optdepends = xdg-utils: open links and downloaded files
+	optdepends = wl-clipboard: Wayland copy/paste
+	optdepends = xclip: X11 copy/paste
+	optdepends = xsel: X11 copy/paste alternative
+	provides = whatsatui
+	conflicts = whatsatui
+	source = whatsatui-0.3.3-x86_64.tar.gz::https://github.com/9M2PJU/whatsatui/releases/download/v0.3.3/whatsatui-0.3.3-x86_64.tar.gz
+	sha256sums = ed2eef03c0d7015f6d6379a08054e385e7d1d15d00395f9843c054c72e712637
+
+pkgname = whatsatui-bin

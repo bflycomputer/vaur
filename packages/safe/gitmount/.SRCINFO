@@ -1,0 +1,19 @@
+pkgbase = gitmount
+	pkgdesc = Read-only FUSE filesystem for git: every branch, tag and commit as plain directories
+	pkgver = 0.0.4
+	pkgrel = 1
+	url = https://github.com/OrbitZore/gitmount
+	arch = x86_64
+	license = GPL-3.0-or-later
+	checkdepends = git
+	checkdepends = python
+	makedepends = cmake
+	makedepends = ninja
+	makedepends = catch2
+	depends = fuse3
+	depends = libgit2
+	depends = gcc-libs
+	source = gitmount-0.0.4.tar.gz::https://github.com/OrbitZore/gitmount/archive/refs/tags/v0.0.4.tar.gz
+	sha256sums = 4e74e972a8506a16f45c1297c2f6bcacf2d34e505e3fbfd7dfdee39f33e9817a
+
+pkgname = gitmount

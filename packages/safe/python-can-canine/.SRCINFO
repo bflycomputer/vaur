@@ -1,0 +1,22 @@
+pkgbase = python-can-canine
+	pkgdesc = Python-can CANine
+	pkgver = 0.2.5
+	pkgrel = 1
+	url = https://pypi.org/project/python-can-canine
+	arch = any
+	license = MIT
+	makedepends = python-build
+	makedepends = python-installer
+	makedepends = python-wheel
+	makedepends = python-setuptools
+	depends = python
+	depends = python-can
+	depends = python-pyusb
+	provides = python-can-canine
+	conflicts = python-can-canine
+	options = !strip
+	options = !debug
+	source = python-can-canine-0.2.5.tar.gz::https://files.pythonhosted.org/packages/source/p/python-can-canine/python-can-canine-0.2.5.tar.gz
+	sha256sums = dfef474b51e4d1d8e5e0649247cef8e6cd9f2abfeb590db221a1b42ffc6702ae
+
+pkgname = python-can-canine

@@ -1,0 +1,20 @@
+pkgbase = python-loky
+	pkgdesc = Robust and reusable Executor for joblib
+	pkgver = 3.7.0
+	pkgrel = 1
+	url = https://github.com/joblib/loky
+	arch = x86_64
+	license = BSD-3-Clause
+	checkdepends = python-pytest
+	checkdepends = python-psutil
+	checkdepends = python-numpy
+	makedepends = python-build
+	makedepends = python-installer
+	makedepends = python-setuptools
+	makedepends = python-wheel
+	depends = python-cloudpickle
+	optdepends = python-psutil: allow early memory leak detections
+	source = https://pypi.org/packages/source/l/loky/loky-3.7.0.tar.gz
+	sha512sums = ac0ec969943efd32185c5fe55f2f038c920a67b0a542a56e22ad630a63115d0d773096e12d5c2e16b247831d2cd752c0f8400ae09417ede6018fbab97da6f2f1
+
+pkgname = python-loky

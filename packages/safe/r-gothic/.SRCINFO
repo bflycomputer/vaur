@@ -1,0 +1,27 @@
+pkgbase = r-gothic
+	pkgdesc = Binomial test for Hi-C data analysis
+	pkgver = 1.48.0
+	pkgrel = 1
+	url = https://bioconductor.org/packages/GOTHiC
+	arch = any
+	license = GPL
+	depends = r
+	depends = r-biocgenerics
+	depends = r-biocmanager
+	depends = r-biostrings
+	depends = r-bsgenome
+	depends = r-data.table
+	depends = r-genomeinfodb
+	depends = r-genomicranges
+	depends = r-ggplot2
+	depends = r-iranges
+	depends = r-rsamtools
+	depends = r-rtracklayer
+	depends = r-s4vectors
+	depends = r-shortread
+	optdepends = r-hicdatalymphoblast
+	optdepends = r-parallel
+	source = https://bioconductor.org/packages/release/bioc/src/contrib/GOTHiC_1.48.0.tar.gz
+	sha256sums = c40aa885054dc81c1f496086fe0849f7bffc40b025ce9e592f716267c6bfa887
+
+pkgname = r-gothic

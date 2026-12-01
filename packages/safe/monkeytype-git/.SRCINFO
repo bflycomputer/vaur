@@ -1,0 +1,18 @@
+pkgbase = monkeytype-git
+	pkgdesc = Generates static type annotations for Python modules by collecting runtime types
+	pkgver = v23.3.0.r27.g15e7bca
+	pkgrel = 1
+	url = https://github.com/instagram/MonkeyType
+	arch = any
+	license = BSD
+	makedepends = git
+	depends = python
+	depends = python-libcst
+	depends = python-mypy_extensions
+	depends = python-setuptools
+	provides = monkeytype
+	conflicts = monkeytype
+	source = git+https://github.com/instagram/MonkeyType
+	sha256sums = SKIP
+
+pkgname = monkeytype-git

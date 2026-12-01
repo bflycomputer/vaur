@@ -1,0 +1,14 @@
+pkgbase = stu
+	pkgdesc = TUI for AWS S3
+	pkgver = 0.7.6
+	pkgrel = 1
+	url = https://github.com/lusingander/stu
+	arch = x86_64
+	license = MIT
+	makedepends = cargo
+	depends = gcc-libs
+	options = !lto
+	source = stu-0.7.6.tar.gz::https://github.com/lusingander/stu/archive/v0.7.6.tar.gz
+	sha512sums = 487cbca6dd6b9f8951355a26ae8faaa1b236563f8244e8e7088d835d5ef1eb6d643d9db5ec55d88d141907158bd4b10892b300764fe29208292b19563b1fe5a7
+
+pkgname = stu

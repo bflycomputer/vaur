@@ -1,0 +1,33 @@
+pkgbase = protoc-gen-validate
+	pkgdesc = Protoc plugin to generate polyglot message validators
+	pkgver = 1.3.3
+	pkgrel = 1
+	url = https://github.com/bufbuild/protoc-gen-validate
+	arch = aarch64
+	arch = x86_64
+	license = Apache-2.0
+	makedepends = git
+	makedepends = go
+	depends = glibc
+	options = !debug
+	source = protoc-gen-validate::git+https://github.com/bufbuild/protoc-gen-validate.git#tag=v1.3.3
+	sha256sums = b2048d68a8cfac99bc7a7e54632632564eb6c649073663101aaffde33a87cbe5
+
+pkgname = protoc-gen-validate
+	depends = glibc
+	depends = protobuf
+
+pkgname = protoc-gen-validate-cpp
+	pkgdesc = Protoc plugin to generate polyglot message validators - cpp target
+	depends = glibc
+	depends = protoc-gen-validate=1.3.3
+
+pkgname = protoc-gen-validate-go
+	pkgdesc = Protoc plugin to generate polyglot message validators - go target
+	depends = glibc
+	depends = protoc-gen-validate=1.3.3
+
+pkgname = protoc-gen-validate-java
+	pkgdesc = Protoc plugin to generate polyglot message validators - java target
+	depends = glibc
+	depends = protoc-gen-validate=1.3.3

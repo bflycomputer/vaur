@@ -1,0 +1,18 @@
+pkgbase = gsa
+	pkgdesc = Greenbone Security Assistant - OpenVAS web frontend
+	pkgver = 28.6.0
+	pkgrel = 1
+	url = https://github.com/greenbone/gsa
+	install = gsa.install
+	arch = any
+	groups = greenbone-vulnerability-manager
+	license = AGPL-3.0-only
+	depends = gsad
+	depends = openvas-scanner
+	source = gsa-28.6.0.tar.gz::https://github.com/greenbone/gsa/releases/download/v28.6.0/gsa-dist-28.6.0.tar.gz
+	source = gsa-28.6.0.tar.gz.asc::https://github.com/greenbone/gsa/releases/download/v28.6.0/gsa-dist-28.6.0.tar.gz.asc
+	validpgpkeys = 8AE4BE429B60A59B311C2E739823FAA60ED1E580
+	sha512sums = b9f1f01a17739720433804651e09609f7e239e13b4c2ef4e64f8183bc84939222508a8242cef334e5ceb2b3d2899ae6696597b1f94dbc20b2856aeb2ed76d7c4
+	sha512sums = SKIP
+
+pkgname = gsa

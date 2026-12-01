@@ -1,0 +1,21 @@
+pkgbase = q2
+	pkgdesc = Quarto 2 [experimental]
+	pkgver = 0.47.0
+	pkgrel = 1
+	url = https://github.com/quarto-dev/q2
+	arch = x86_64
+	arch = aarch64
+	license = MIT
+	makedepends = cmake
+	makedepends = libstdc++
+	makedepends = openssl
+	makedepends = rust
+	depends = glibc
+	depends = libgcc
+	conflicts = q2-bin
+	options = !lto
+	options = !debug
+	source = q2-0.47.0.tar.gz::https://github.com/quarto-dev/q2/archive/v0.47.0.tar.gz
+	sha512sums = ce793ebc986909fdf43046172a537202e75459b3f547fd96e51a8c42f5d3a10d807a469a781ae5fc44a06c878c4dd92336d19700a1e3c91822fa5875fd377d8e
+
+pkgname = q2

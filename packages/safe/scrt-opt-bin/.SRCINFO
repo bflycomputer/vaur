@@ -1,0 +1,17 @@
+pkgbase = scrt-opt-bin
+	pkgdesc = SecureCRT
+	pkgver = 9.7.1
+	pkgrel = 3815
+	url = https://www.vandyke.com/
+	arch = x86_64
+	license = custom:VanDyke
+	depends = glibc
+	depends = openssl
+	depends = qt6-base
+	depends = qt6-multimedia
+	depends = qt6-5compat
+	provides = SecureCRT
+	source = file://scrt-9.7.1-3815.ubuntu24-64.x86_64.deb
+	sha512sums = 67b7c6e8095de0ffb846c03023698e07dde0ae34bfd6486c61a418e90ab230334ccf37d669674d286ef1e0d01e75707935e54535ca4770679ac9b8beab53e1f5
+
+pkgname = scrt-opt-bin

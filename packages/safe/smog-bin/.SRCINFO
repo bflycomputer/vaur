@@ -1,0 +1,23 @@
+pkgbase = smog-bin
+	pkgdesc = Turn data into unreadable noise.
+	pkgver = 0.3.2
+	pkgrel = 1
+	url = https://github.com/orbitbits/smog
+	install = smog.install
+	arch = x86_64
+	license = custom
+	depends = glibc
+	depends = gcc-libs
+	options = !strip
+	options = !debug
+	source = smog-0.3.2-linux-x86_64::https://raw.githubusercontent.com/orbitbits/smog/binaries/v0.3.2/smog-0.3.2-linux-x86_64
+	source = SHA256SUMS::https://raw.githubusercontent.com/orbitbits/smog/binaries/v0.3.2/SHA256SUMS
+	source = SHA256SUMS.sig::https://raw.githubusercontent.com/orbitbits/smog/binaries/v0.3.2/SHA256SUMS.sig
+	source = LICENSE::https://raw.githubusercontent.com/orbitbits/smog/main/LICENSE
+	validpgpkeys = DE28149E82A46E5182C42E716FC4906130203368
+	sha256sums = SKIP
+	sha256sums = SKIP
+	sha256sums = SKIP
+	sha256sums = b6f62366c51f557cfb766ccfa00cca1cdc10342b1b02a6313b0f410092dfefea
+
+pkgname = smog-bin

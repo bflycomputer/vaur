@@ -1,0 +1,39 @@
+pkgbase = perl-data-serializer
+	pkgdesc = Modules that serialize data structures
+	pkgver = 0.65
+	pkgrel = 2
+	url = https://metacpan.org/dist/Data-Serializer
+	arch = any
+	license = Artistic-1.0-Perl OR GPL-1.0-or-later
+	makedepends = perl-module-build>=0.35
+	makedepends = perl-pathtools
+	makedepends = perl-test-simple
+	depends = perl
+	depends = perl-autoloader
+	depends = perl-data-dumper>=2.08
+	depends = perl-digest-sha
+	depends = perl-exporter
+	depends = perl-io
+	optdepends = perl-bencode
+	optdepends = perl-config-general
+	optdepends = perl-convert-bencode
+	optdepends = perl-crypt-blowfish
+	optdepends = perl-crypt-cbc
+	optdepends = perl-data-denter
+	optdepends = perl-data-taxi
+	optdepends = perl-freezethaw
+	optdepends = perl-io-compress
+	optdepends = perl-json
+	optdepends = perl-json-xs
+	optdepends = perl-mime-base64
+	optdepends = perl-php-serialization
+	optdepends = perl-storable
+	optdepends = perl-xml-dumper
+	optdepends = perl-xml-simple
+	optdepends = perl-yaml
+	optdepends = perl-yaml-syck
+	options = !emptydirs
+	source = https://cpan.metacpan.org/authors/id/N/NE/NEELY/Data-Serializer-0.65.tar.gz
+	sha256sums = 12155a5200033d80a5f07573775f493f170072cf7b28ae3ca2d152b591971f11
+
+pkgname = perl-data-serializer

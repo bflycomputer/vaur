@@ -1,0 +1,27 @@
+pkgbase = zeldaladxhd-bin
+	pkgdesc = Open source and unofficial Links Awakening DX HD PC port
+	pkgver = v2.0.9
+	pkgrel = 2
+	url = https://gitlab.com/bighead.0/ladxhd_updated
+	arch = x86_64
+	arch = aarch64
+	license = GPL
+	makedepends = unzip
+	depends = zenity
+	depends = yad
+	depends = git
+	depends = sdl2
+	depends = sdl2_image
+	depends = sdl2_mixer
+	depends = sdl2_ttf
+	depends = openal
+	depends = libgl
+	options = !strip
+	source = https://gitlab.com/linuxbombay/zeldaladxhd/zeldaladxhd/-/archive/1.0.2.1/zeldaladxhd-1.0.2.1.tar.bz2
+	sha256sums = 6969cafeb166010d974314ee8ad6491ab111794a189a670d7963644d7ca4d53a
+	source_x86_64 = https://gitlab.com/linuxbombay/zeldaladxhd/binaries/v2.0.9/-/raw/main/LADXHD.Patcher.v2.0.9-Linux-x64.7z
+	sha256sums_x86_64 = ab9db80313aa0801a06ccf310a2586ab1f6e2fad41793936487b4626ce217b15
+	source_aarch64 = https://gitlab.com/linuxbombay/zeldaladxhd/binaries/v2.0.9/-/raw/main/LADXHD.Patcher.v2.0.9-Linux-arm64.7z
+	sha256sums_aarch64 = 778c72c6587c448955f12a2fd03fc8becc3a2c19020dc5bde84f7a43b7cf763c
+
+pkgname = zeldaladxhd-bin

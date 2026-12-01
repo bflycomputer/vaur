@@ -1,0 +1,25 @@
+pkgbase = python-nanobind-backend
+	pkgdesc = Compiled nanobind backend for extensions built in split mode
+	pkgver = 1.0.0
+	pkgrel = 1
+	url = https://github.com/wjakob/nanobind
+	arch = any
+	license = BSD-3-Clause
+	makedepends = git
+	makedepends = cmake
+	makedepends = robin-map
+	makedepends = python-scikit-build-core
+	makedepends = python-build
+	makedepends = python-installer
+	makedepends = python-setuptools
+	makedepends = python-wheel
+	depends = libgcc
+	depends = libstdc++
+	depends = python
+	optdepends = nanobind: Tiny and efficient C++/Python bindings
+	provides = python-nanobind-backend
+	conflicts = python-nanobind-backend
+	source = nanobind-backend::git+https://github.com/wjakob/nanobind.git#tag=backend-v1.0.0
+	sha256sums = e9622fcd814bbad1c5ae6a5678869adcb3445465d91cba1699ce4e126f65ec14
+
+pkgname = python-nanobind-backend

@@ -1,0 +1,20 @@
+pkgbase = logitech-k650-fix
+	pkgdesc = Fix(insert key) Logitech K650 keyboard.
+	pkgver = 0.9.3
+	pkgrel = 1
+	url = https://github.com/bokic/logitech-k650-fix
+	arch = x86_64
+	arch = i686
+	arch = pentium4
+	arch = armv7h
+	arch = aarch64
+	license = MIT
+	makedepends = gcc
+	makedepends = cmake
+	makedepends = ninja
+	depends = glibc
+	depends = systemd-libs
+	source = logitech-k650-fix-0.9.3.tar.gz::https://github.com/bokic/logitech-k650-fix/archive/refs/tags/0.9.3.tar.gz
+	sha512sums = 04e6114ea87f37f5abf79a789e9ae1c6308cd89d326686fcc26cdb8a15afe3f90d2f2aa90199e32942a24b7cdce40e54e9de6f732e79723a66b85ac86e1f64d3
+
+pkgname = logitech-k650-fix

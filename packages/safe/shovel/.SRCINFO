@@ -1,0 +1,19 @@
+pkgbase = shovel
+	pkgdesc = Fast native desktop database client built with Rust and Dioxus
+	pkgver = 0.2.3.1
+	pkgrel = 1
+	url = https://github.com/Fynth/Shovel
+	arch = x86_64
+	license = unknown
+	makedepends = pkgconf
+	makedepends = rust
+	depends = gtk3
+	depends = webkit2gtk-4.1
+	depends = xdotool
+	conflicts = shovel-git
+	options = !debug
+	options = !lto
+	source = shovel-0.2.3.1.tar.gz::https://github.com/Fynth/Shovel/archive/refs/tags/v0.2.3.1.tar.gz
+	sha256sums = e0e4e22f8ef916d103a52d6cb813d985d6fe39711f1af0824f80234148434183
+
+pkgname = shovel

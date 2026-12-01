@@ -1,0 +1,19 @@
+pkgbase = codebuff-bin
+	pkgdesc = AI coding agent for the terminal
+	pkgver = 1.0.688
+	pkgrel = 1
+	url = https://codebuff.com
+	arch = x86_64
+	arch = aarch64
+	license = Apache-2.0
+	depends = glibc
+	provides = codebuff
+	conflicts = codebuff
+	options = !strip
+	options = !debug
+	source_x86_64 = codebuff-bin-1.0.688-x86_64.tar.gz::https://codebuff.com/api/releases/download/1.0.688/codebuff-linux-x64.tar.gz
+	sha256sums_x86_64 = 2f3935a3b26915094292460ec4981051be5bfad8b961932ece863af66f1b6536
+	source_aarch64 = codebuff-bin-1.0.688-aarch64.tar.gz::https://codebuff.com/api/releases/download/1.0.688/codebuff-linux-arm64.tar.gz
+	sha256sums_aarch64 = 06ca1cfe7596b7eb7f865b911a9a0e3b332e77f3a5940424f6427df5811b9a60
+
+pkgname = codebuff-bin

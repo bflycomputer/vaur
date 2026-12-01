@@ -1,0 +1,14 @@
+pkgbase = dayrecap-git
+	pkgdesc = A notification client which prompts you to recap the the days events and log them.
+	pkgver = 0.2.0
+	pkgrel = 1
+	url = https://github.com/TreasureJim/dayrecap
+	arch = x86_64
+	license = MIT
+	makedepends = cargo
+	depends = glibc
+	depends = gcc-libs
+	source = dayrecap-git-0.2.0.tar.gz::https://github.com/TreasureJim/dayrecap/archive/v0.2.0.tar.gz
+	sha256sums = 25ce10cd0dbc8ae68f7096c2f095f27bea004e3f660da088004a8d82677a0ea7
+
+pkgname = dayrecap-git

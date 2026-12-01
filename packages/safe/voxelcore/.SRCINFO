@@ -1,0 +1,36 @@
+pkgbase = voxelcore
+	pkgdesc = Minecraft-like game engine in C++ with OpenGL
+	pkgver = 0.32.8
+	pkgrel = 1
+	url = https://github.com/MihailRis/voxelcore
+	arch = x86_64
+	license = custom
+	makedepends = cmake
+	makedepends = sed
+	depends = gcc-libs
+	depends = bash
+	depends = glibc
+	depends = libgcc
+	depends = libstdc++
+	depends = hicolor-icon-theme
+	depends = libglvnd
+	depends = zlib
+	depends = glfw
+	depends = glew
+	depends = glm
+	depends = libpng
+	depends = libvorbis
+	depends = openal
+	depends = luajit
+	depends = curl
+	depends = freetype2
+	depends = openssl
+	options = lto
+	options = strip
+	options = !debug
+	source = voxelcore-0.32.8::git+https://github.com/MihailRis/voxelcore.git#tag=v0.32.8
+	source = voxelcore.sh
+	sha256sums = cc98ad6b242241e189623731fe630079b13357ae85ae03454b7ddac4932416e4
+	sha256sums = b74faf05a669b42e743c39b62eb65078c86ae67beb06477901787a8cffd2c62c
+
+pkgname = voxelcore

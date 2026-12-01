@@ -1,0 +1,17 @@
+pkgbase = icecc3
+	pkgdesc = IceWM Control Center - Suite de herramientas gráficas para configurar IceWM
+	pkgver = 1.4.0
+	pkgrel = 1
+	url = https://github.com/debwuoldirty/icecc3
+	arch = any
+	license = GPL-2.0-or-later
+	depends = python
+	depends = gtk4
+	depends = python-gobject
+	depends = mpv
+	depends = xwinwrap
+	optdepends = polkit: para guardar archivos protegidos con contraseña
+	source = icecc3-1.4.0.tar.gz::https://github.com/debwuoldirty/icecc3/archive/refs/tags/v1.4.0.tar.gz
+	sha256sums = a3977935e5afb24533c476a9f16ffaf9a8e365a34bdf16f4e4e0b85d43afc236
+
+pkgname = icecc3

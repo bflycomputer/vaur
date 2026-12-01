@@ -1,0 +1,31 @@
+pkgbase = kotora-bin
+	pkgdesc = Anime and manga tracker for MyAnimeList and AniList: recognises the episode in your player and asks before it records it (prebuilt)
+	pkgver = 0.5.0
+	pkgrel = 1
+	url = https://kotora.moe
+	arch = x86_64
+	license = GPL-3.0-or-later
+	depends = dbus
+	depends = gcc-libs
+	depends = glibc
+	depends = hicolor-icon-theme
+	depends = libx11
+	depends = libxcursor
+	depends = libxi
+	depends = libxkbcommon
+	depends = libxkbcommon-x11
+	depends = libxrandr
+	depends = vulkan-icd-loader
+	depends = wayland
+	optdepends = vulkan-driver: GPU drawing (vulkan-radeon, vulkan-intel or nvidia-utils)
+	optdepends = mpv: a supported player
+	optdepends = vlc: a supported player
+	optdepends = mpc-qt: a supported player
+	provides = kotora=0.5.0
+	conflicts = kotora
+	options = !strip
+	options = !debug
+	source = kotora-bin-0.5.0.tar.gz::https://github.com/hanami117/kotora/releases/download/v0.5.0/kotora-0.5.0-linux-x86_64.tar.gz
+	sha256sums = 0a5d6e9d7a9f661ceb9571e44a4f2e3f55c22a7bed523a7d9c7cfdca4b55c403
+
+pkgname = kotora-bin

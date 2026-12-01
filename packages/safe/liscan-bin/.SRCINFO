@@ -1,0 +1,24 @@
+pkgbase = liscan-bin
+	pkgdesc = Clear, complete disk usage scanner for Linux (prebuilt)
+	pkgver = 1.2.0
+	pkgrel = 1
+	url = https://github.com/RamazanBerk20/LiScan
+	arch = x86_64
+	license = GPL-3.0-or-later
+	depends = gtk3
+	depends = webkit2gtk-4.1
+	depends = glib2
+	depends = polkit
+	optdepends = gvfs: scan remote locations
+	optdepends = kio: file-manager context menu integration
+	provides = liscan=1.2.0
+	conflicts = liscan
+	noextract = LiScan_1.2.0_amd64.deb
+	options = !strip
+	options = !debug
+	source_x86_64 = LiScan_1.2.0_amd64.deb::https://github.com/RamazanBerk20/LiScan/releases/download/v1.2.0/LiScan_1.2.0_amd64.deb
+	source_x86_64 = LICENSE-1.2.0::https://raw.githubusercontent.com/RamazanBerk20/LiScan/v1.2.0/LICENSE
+	sha256sums_x86_64 = d2072016cf717f1b4be6baf411681e7b7a74951dd141626876302244635ca582
+	sha256sums_x86_64 = fb981668c18a279e285fc4d83fba1e836cc84dd4daa73c9697d3cfd2d8aca6e0
+
+pkgname = liscan-bin

@@ -1,0 +1,25 @@
+pkgbase = voicefox-git
+	pkgdesc = Rust + ratatui + libmpv 驱动的键盘优先终端音乐播放器：多音源、歌词、本地音乐、下载、收藏与歌单。
+	pkgver = 0.9.1.r2.g6c4c553
+	pkgrel = 1
+	epoch = 1
+	url = https://github.com/emoeem/voicefox
+	arch = x86_64
+	arch = aarch64
+	license = MIT
+	makedepends = git
+	makedepends = cargo
+	depends = glibc
+	depends = hicolor-icon-theme
+	depends = libgcc
+	depends = mpv
+	optdepends = nodejs>=23.5.0: support for custom JS music source
+	provides = voicefox=1:0.9.1.r2.g6c4c553
+	conflicts = voicefox
+	conflicts = voicefox-bin
+	options = !lto
+	options = !debug
+	source = voicefox::git+https://github.com/emoeem/voicefox.git
+	sha512sums = SKIP
+
+pkgname = voicefox-git

@@ -1,0 +1,25 @@
+pkgbase = music-ratatui
+	pkgdesc = A terminal musicplayer build with Ratatui.
+	pkgver = 0.5.0
+	pkgrel = 1
+	url = https://gitlab.com/figr/music-ratatui
+	arch = x86_64
+	license = GPL-3.0
+	makedepends = rust
+	makedepends = cargo
+	makedepends = pkgconf
+	makedepends = git
+	makedepends = gst-plugins-base
+	makedepends = gst-plugins-good
+	makedepends = gst-plugins-bad
+	makedepends = gst-plugins-ugly
+	makedepends = gst-libav
+	depends = gcc
+	depends = sqlite
+	conflicts = music-ratatui-bin
+	conflicts = music-ratatui-bin-debug
+	options = !lto
+	source = git+https://gitlab.com/figr/music-ratatui.git#tag=v0.5.0
+	sha256sums = 2a4b18f6373777ddc1f4d10b615fca597bb7efcd2bc50e129cde053807e38a99
+
+pkgname = music-ratatui

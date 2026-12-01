@@ -1,0 +1,27 @@
+pkgbase = keymaker
+	pkgdesc = A central hub for managing all your SSH keys.
+	pkgver = 1.5.1
+	pkgrel = 1
+	url = https://github.com/tobagin/keymaker
+	arch = x86_64
+	license = GPL-3.0-or-later
+	makedepends = blueprint-compiler
+	makedepends = meson
+	makedepends = vala
+	depends = fast_float
+	depends = gtk4
+	depends = json-glib
+	depends = libadwaita
+	depends = libgee
+	depends = libsecret
+	depends = libsoup3
+	depends = openssh
+	depends = qrencode
+	depends = simdutf
+	depends = vte4
+	depends = webkitgtk-6.0
+	depends = zbar
+	source = keymaker-1.5.1.tar.gz::https://github.com/tobagin/keymaker/archive/refs/tags/v1.5.1.tar.gz
+	sha256sums = fc54ec2b5619931fd9861b0606ac96372fc6d36bff61f3ba16aedf965ff7b664
+
+pkgname = keymaker

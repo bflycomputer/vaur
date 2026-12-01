@@ -1,0 +1,17 @@
+pkgbase = pcw-backend
+	pkgdesc = Backend for ProxyCoreWrapper
+	pkgver = 0.1.3
+	pkgrel = 1
+	url = https://github.com/ProxyCoreWrapper/backend
+	arch = x86_64
+	license = MIT OR Apache-2.0
+	makedepends = git
+	makedepends = rust
+	makedepends = protobuf
+	depends = glibc
+	depends = systemd
+	options = !debug
+	source = git+https://github.com/ProxyCoreWrapper/backend.git#tag=v0.1.3
+	sha256sums = SKIP
+
+pkgname = pcw-backend

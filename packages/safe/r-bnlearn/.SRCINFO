@@ -1,0 +1,23 @@
+pkgbase = r-bnlearn
+	pkgdesc = Bayesian Network Structure Learning, Parameter Learning and Inference
+	pkgver = 5.2.1
+	pkgrel = 1
+	url = https://cran.r-project.org/package=bnlearn
+	arch = x86_64
+	license = GPL-2.0-or-later
+	depends = r
+	depends = blas
+	depends = lapack
+	optdepends = r-glmnet
+	optdepends = r-gmp
+	optdepends = r-grain
+	optdepends = r-graph
+	optdepends = r-grbase
+	optdepends = r-igraph
+	optdepends = r-rgraphviz
+	optdepends = r-rmpfr
+	source = https://cran.r-project.org/src/contrib/bnlearn_5.2.1.tar.gz
+	md5sums = 473c42a143892146bc2fa5ecc0f06da9
+	b2sums = fd9c5dab771ba72c78e071bb43b62a92ca02fb6934b15234de0b07b9f09f0c4723bbe473294cca8ae8839caaf95a3ec6b20ce96a89f0844a12fc2cd250013fea
+
+pkgname = r-bnlearn

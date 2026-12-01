@@ -1,0 +1,18 @@
+pkgbase = raven
+	pkgdesc = Static analyzer for R — a language server in your editor, a checker in CI
+	pkgver = 0.21.1
+	pkgrel = 1
+	url = https://github.com/jbearak/raven
+	arch = x86_64
+	arch = aarch64
+	license = GPL-3.0-only
+	makedepends = rust
+	depends = libgcc
+	depends = glibc
+	conflicts = raven-bin
+	options = !lto
+	options = !debug
+	source = raven-0.21.1.tar.gz::https://github.com/jbearak/raven/archive/v0.21.1.tar.gz
+	sha512sums = 75f451c9637b61ec707b1f203c0f88ab7c482b00a679efbd7e67d3da1f8a2f4d7fee16f3427ccad45703bac143732e30a6ef52886a882ce3d155b6a8c633fbd6
+
+pkgname = raven

@@ -1,0 +1,25 @@
+pkgbase = moshpits-unstable-bin
+	pkgdesc = moshpits server with post-quantum support — SSH and Mosh inspired remote terminal server (pre-compiled binary)
+	pkgver = 0.9.3
+	pkgrel = 1
+	url = https://github.com/rustyhorde/moshpit
+	install = moshpits.install
+	arch = x86_64
+	arch = aarch64
+	license = MIT
+	license = Apache-2.0
+	depends = moshpit-keygen
+	provides = moshpits
+	conflicts = moshpits
+	conflicts = moshpits-bin
+	replaces = moshpits-bin
+	source = https://github.com/rustyhorde/moshpit/releases/download/v0.9.3/dist-mps.tar.gz
+	source = mps.service
+	sha256sums = 8af079ff84260fb8a1538ccb8748cd1535e02fee967eae48a5dba7fb83de002b
+	sha256sums = SKIP
+	source_x86_64 = mps-unstable-x86_64::https://github.com/rustyhorde/moshpit/releases/download/v0.9.3/mps-unstable-x86_64-unknown-linux-musl
+	sha256sums_x86_64 = a0588e547e5966fb23aa411fc8ba0b50fc697aec59397b74023c2e19125ab81f
+	source_aarch64 = mps-unstable-aarch64::https://github.com/rustyhorde/moshpit/releases/download/v0.9.3/mps-unstable-aarch64-unknown-linux-musl
+	sha256sums_aarch64 = 0f1a5e352e684a175c5c1290a26eee9947a944d44a1adfdfff4d77cd48874ed2
+
+pkgname = moshpits-unstable-bin

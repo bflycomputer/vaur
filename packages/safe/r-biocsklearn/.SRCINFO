@@ -1,0 +1,26 @@
+pkgbase = r-biocsklearn
+	pkgdesc = interface to python sklearn via Rstudio reticulate
+	pkgver = 1.34.0
+	pkgrel = 1
+	url = https://bioconductor.org/packages/BiocSklearn
+	arch = any
+	license = Artistic2.0
+	depends = python
+	depends = python-h5py
+	depends = python-numpy
+	depends = python-pandas
+	depends = python-scikit-learn
+	depends = r
+	depends = r-basilisk
+	depends = r-reticulate
+	depends = r-summarizedexperiment
+	optdepends = r-biocstyle
+	optdepends = r-hdf5array
+	optdepends = r-knitr
+	optdepends = r-restfulse
+	optdepends = r-rmarkdown
+	optdepends = r-testthat
+	source = https://bioconductor.org/packages/release/bioc/src/contrib/BiocSklearn_1.34.0.tar.gz
+	sha256sums = 6368cbcafcd6cafcf9bc6743cc42b02f73edd48ab657dee37a3e2114ce926ffa
+
+pkgname = r-biocsklearn

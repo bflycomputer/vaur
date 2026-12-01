@@ -1,0 +1,51 @@
+pkgbase = vibetype
+	pkgdesc = Voice-to-text input method backend with IBus and Fcitx5 frontends
+	pkgver = 0.1.4
+	pkgrel = 1
+	url = https://github.com/lingzolabs/vibetype
+	arch = x86_64
+	license = MIT
+	makedepends = cmake
+	makedepends = git
+	makedepends = ninja
+	makedepends = openssl
+	makedepends = fcitx5
+	depends = gcc-libs
+	depends = glibc
+	depends = python
+	depends = curl
+	depends = alsa-utils
+	optdepends = wl-clipboard: Wayland clipboard support
+	optdepends = xclip: X11 clipboard support
+	optdepends = xdotool: X11 key simulation for auto-paste
+	source = vibetype::git+https://github.com/lingzolabs/vibetype.git#tag=v0.1.4
+	sha256sums = SKIP
+
+pkgname = vibetype
+	pkgdesc = Voice-to-text input method backend and CLI (standalone, no input method frontend)
+
+pkgname = vibetype-fcitx5
+	pkgdesc = Voice-to-text input method backend with Fcitx5 frontend
+	depends = gcc-libs
+	depends = glibc
+	depends = python
+	depends = curl
+	depends = alsa-utils
+	depends = fcitx5
+	provides = vibetype
+	conflicts = vibetype
+	conflicts = vibetype-ibus
+
+pkgname = vibetype-ibus
+	pkgdesc = Voice-to-text input method backend with IBus frontend
+	depends = gcc-libs
+	depends = glibc
+	depends = python
+	depends = curl
+	depends = alsa-utils
+	depends = ibus
+	depends = python-gobject
+	depends = gtk3
+	provides = vibetype
+	conflicts = vibetype
+	conflicts = vibetype-fcitx5

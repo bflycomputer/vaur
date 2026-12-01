@@ -1,0 +1,20 @@
+pkgbase = python-yaql
+	pkgdesc = YAQL - Yet Another Query Language
+	pkgver = 3.2.0
+	pkgrel = 1
+	url = https://yaql.readthedocs.io
+	arch = any
+	license = Apache
+	checkdepends = python-fixtures
+	checkdepends = python-testtools
+	checkdepends = python-stestr
+	makedepends = python-setuptools
+	depends = python-six
+	depends = python-pbr
+	depends = python-babel
+	depends = python-dateutil
+	depends = python-ply
+	source = https://tarballs.opendev.org/openstack/yaql/yaql-3.2.0.tar.gz
+	sha512sums = 8e650a7114babd1c30af25f7cf37cb0099033d5c202df14a26fb7d04650197c889a30ad4f6911e3cd22b24c010b611b39621040fd4f86d0b520b4b3b5d04c1d0
+
+pkgname = python-yaql

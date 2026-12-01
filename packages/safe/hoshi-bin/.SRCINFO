@@ -1,0 +1,14 @@
+pkgbase = hoshi-bin
+	pkgdesc = Hoshi desktop app
+	pkgver = 1.3.0
+	pkgrel = 1
+	url = https://github.com/hoshi-io/hoshi
+	arch = x86_64
+	license = AGPL
+	depends = gtk3
+	depends = webkit2gtk-4.1
+	depends = libmpv.so
+	source = https://github.com/hoshi-io/hoshi/releases/download/v1.3.0/hoshi-desktop-linux-v1.3.0.deb
+	sha256sums = e9ec036c6806fd2db129ca9fc7d097eab44ecffb65f85e700623e960a2258c29
+
+pkgname = hoshi-bin

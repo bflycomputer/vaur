@@ -1,0 +1,23 @@
+pkgbase = vapoursynth-plugin-vodesfunc-git
+	pkgdesc = Plugin for Vapoursynth: vodesfunc (GIT version)
+	pkgver = 1.13.0.0.g11e5e9e
+	pkgrel = 1
+	url = https://github.com/Vodes/vodesfunc
+	arch = any
+	license = MIT
+	makedepends = git
+	makedepends = python-build
+	makedepends = python-wheel
+	makedepends = python-installer
+	makedepends = python-setuptools
+	depends = vapoursynth
+	depends = vapoursynth-plugin-vsjetpack
+	depends = vapoursynth-plugin-descale-jet-git
+	depends = python-vsmuxtools
+	depends = python-jetpytools
+	provides = vapoursynth-plugin-vodesfunc
+	conflicts = vapoursynth-plugin-vodesfunc
+	source = vodesfunc::git+https://github.com/Vodes/vodesfunc.git
+	sha256sums = SKIP
+
+pkgname = vapoursynth-plugin-vodesfunc-git

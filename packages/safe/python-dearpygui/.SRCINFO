@@ -1,0 +1,32 @@
+pkgbase = python-dearpygui
+	pkgdesc = A fast and powerful Graphical User Interface Toolkit for Python with minimal dependencies
+	pkgver = 2.3.1
+	pkgrel = 1
+	url = https://github.com/hoffstadt/DearPyGui
+	arch = x86_64
+	license = MIT
+	makedepends = git
+	makedepends = cmake
+	makedepends = python-build
+	makedepends = python-installer
+	makedepends = python-setuptools
+	makedepends = python-wheel
+	depends = glibc
+	depends = gcc-libs
+	depends = libglvnd
+	depends = libx11
+	depends = libxcursor
+	depends = libxi
+	depends = libxinerama
+	depends = libxrandr
+	depends = python>=3.8
+	source = git+https://github.com/hoffstadt/DearPyGui#tag=v2.3.1
+	source = git+https://github.com/ocornut/imgui
+	source = git+https://github.com/epezent/implot
+	source = git+https://github.com/glfw/glfw
+	b2sums = 866194c0d225b49a71f9952b58f6259fba14e8c71c881ec61be1b1fdd67c7cfad9a8cc47f682bf2c07e1cc140da840a6656480266f73f0b25a00b56ff0a5c1c3
+	b2sums = SKIP
+	b2sums = SKIP
+	b2sums = SKIP
+
+pkgname = python-dearpygui

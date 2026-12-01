@@ -1,0 +1,16 @@
+pkgbase = podspawn
+	pkgdesc = Mock alternative based on OCI
+	pkgver = 1.0.2
+	pkgrel = 1
+	url = https://github.com/zvova7890/podspawn/
+	install = podspawn.install
+	arch = any
+	license = MIT
+	depends = podman
+	depends = usermode
+	depends = systemd
+	optdepends = bash-completion: Bash completion support
+	source = git+https://github.com/zvova7890/podspawn.git#tag=v1.0.2
+	sha256sums = SKIP
+
+pkgname = podspawn

@@ -1,0 +1,16 @@
+pkgbase = coni-bin
+	pkgdesc = A fast, standalone Clojure-like interpreter and language written in Go
+	pkgver = latest
+	pkgrel = 1
+	url = https://coni-lang.org
+	arch = x86_64
+	arch = aarch64
+	license = MIT
+	provides = coni
+	conflicts = coni
+	source_x86_64 = https://gitea.hellonico.info/api/packages/coni-lang/generic/coni/latest/coni-linux-x64
+	sha256sums_x86_64 = SKIP
+	source_aarch64 = https://gitea.hellonico.info/api/packages/coni-lang/generic/coni/latest/coni-linux-arm64
+	sha256sums_aarch64 = SKIP
+
+pkgname = coni-bin

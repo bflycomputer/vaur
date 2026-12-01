@@ -1,0 +1,24 @@
+pkgbase = python-wikiteam3
+	pkgdesc = Tools for downloading and preserving MediaWikis. We archive MediaWikis, from Wikipedia to tiniest wikis.
+	pkgver = 4.4.10
+	pkgrel = 1
+	url = https://github.com/saveweb/wikiteam3
+	arch = any
+	license = GPL-3.0-or-later
+	makedepends = python-build
+	makedepends = python-installer
+	makedepends = python-wheel
+	makedepends = python-uv-build
+	depends = python
+	depends = python-requests
+	depends = python-internetarchive
+	depends = python-lxml
+	depends = python-mwclient
+	depends = python-file-read-backwards
+	depends = python-slugify
+	depends = 7zip
+	depends = zstd
+	source = https://pypi.io/packages/source/w/wikiteam3/wikiteam3-4.4.10.tar.gz
+	sha256sums = 62b9a8312e1dc241a7a5a6e1a00c79d6c7e2d3ffed9f84412fda7b053d689ed1
+
+pkgname = python-wikiteam3

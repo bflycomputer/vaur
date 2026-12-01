@@ -1,0 +1,20 @@
+pkgbase = python-ibmcloudant
+	pkgdesc = Python Library for Cloudant and CouchDB Access. Successor of python-cloudant
+	pkgver = 0.11.13
+	pkgrel = 1
+	url = https://github.com/IBM/cloudant-python-sdk
+	arch = any
+	license = Apache-2.0
+	makedepends = python-setuptools
+	makedepends = python-flit
+	makedepends = python-installer
+	depends = python-ibm-cloud-sdk-core
+	depends = python-requests
+	depends = python-dateutil
+	depends = python-pyjwt
+	depends = python
+	depends = python-build
+	source = https://github.com/IBM/cloudant-python-sdk/archive/refs/tags/v0.11.13.tar.gz
+	sha256sums = 3454efbac1000b78a2409709eeac7ad63bbb77573aee23b7e9135c3c172fb356
+
+pkgname = python-ibmcloudant

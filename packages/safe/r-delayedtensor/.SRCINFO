@@ -1,0 +1,27 @@
+pkgbase = r-delayedtensor
+	pkgdesc = R package for sparse and out-of-core arithmetic and decomposition of Tensor
+	pkgver = 1.18.0
+	pkgrel = 1
+	url = https://bioconductor.org/packages/DelayedTensor
+	arch = any
+	license = Artistic2.0
+	depends = r
+	depends = r-biocsingular
+	depends = r-delayedarray
+	depends = r-delayedrandomarray
+	depends = r-einsum
+	depends = r-hdf5array
+	depends = r-irlba
+	depends = r-rtensor
+	optdepends = r-biocstyle
+	optdepends = r-dplyr
+	optdepends = r-knitr
+	optdepends = r-magrittr
+	optdepends = r-markdown
+	optdepends = r-reticulate
+	optdepends = r-rmarkdown
+	optdepends = r-testthat
+	source = https://bioconductor.org/packages/release/bioc/src/contrib/DelayedTensor_1.18.0.tar.gz
+	sha256sums = 3687662105fedfb6dbcb426aef2f1c6f25557d18d9891e7edde2a4874001f80f
+
+pkgname = r-delayedtensor

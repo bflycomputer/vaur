@@ -1,0 +1,26 @@
+pkgbase = python-microsoft-kiota-http
+	pkgdesc = Microsoft Kiota HTTP library
+	pkgver = 1.14.0
+	pkgrel = 1
+	url = https://github.com/microsoft/kiota-python
+	arch = any
+	license = MIT
+	checkdepends = python-pytest>=9.1.1
+	checkdepends = python-pytest-asyncio>=1.4.0
+	checkdepends = python-pytest-mock
+	makedepends = python-build
+	makedepends = python-flit-core>=3.2.0
+	makedepends = python-installer
+	makedepends = python-wheel
+	depends = python>=3.10.0
+	depends = python-h2
+	depends = python-httpx>=0.25.0
+	depends = python-microsoft-kiota-abstractions>=1.11.1
+	depends = python-opentelemetry-api>=1.27.0
+	depends = python-opentelemetry-sdk>=1.27.0
+	source = python-microsoft-kiota-http-1.14.0.tar.gz::https://github.com/microsoft/kiota-python/archive/refs/tags/microsoft-kiota-http-v1.14.0.tar.gz
+	source = hardcode-version.diff
+	b2sums = 28aec1608985b7f58eb425e753aaf186179ef8bf3fd0b434588adf5d1e92a790667b130d511b5a6e62ad1157e9a388449c8adaac8b99b93764e698a3e9d6f992
+	b2sums = 08deb41334a3dcc512ed36ce5fa72f0343288158e235dca230c51a3463faf2c292504b86bc108a8c9bea92f68e069e8a71e8428831730be0a96e3e3615bb9919
+
+pkgname = python-microsoft-kiota-http

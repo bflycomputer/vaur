@@ -1,0 +1,21 @@
+pkgbase = python-torch-einops-utils
+	pkgdesc = PyTorch and einops tensor utilities used by lucidrains' model libraries
+	pkgver = 0.2.9
+	pkgrel = 1
+	url = https://github.com/lucidrains/torch-einops-utils
+	arch = any
+	license = MIT
+	checkdepends = python-pytest
+	checkdepends = python-setuptools
+	makedepends = python-build
+	makedepends = python-hatchling
+	makedepends = python-installer
+	depends = python
+	depends = python-einops>=0.8.1
+	depends = python-numpy
+	depends = python-packaging
+	depends = python-pytorch>=2.5
+	source = python-torch-einops-utils-54823d08f30e7a68f33a7689669620ee85427f30.tar.gz::https://github.com/lucidrains/torch-einops-utils/archive/54823d08f30e7a68f33a7689669620ee85427f30.tar.gz
+	sha256sums = 3917ba52ba11d1c4e51c3c3d1f34082963843bba641392b38c49347c5dd57e8f
+
+pkgname = python-torch-einops-utils

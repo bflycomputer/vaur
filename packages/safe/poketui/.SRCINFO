@@ -1,0 +1,13 @@
+pkgbase = poketui
+	pkgdesc = A Pokémon Pokédex TUI built with Go and Bubble Tea
+	pkgver = 0.1.0
+	pkgrel = 1
+	url = https://github.com/DylanZM/Poke-Tui
+	arch = x86_64
+	arch = aarch64
+	license = MIT
+	makedepends = go
+	source = poketui::git+https://github.com/DylanZM/Poke-Tui.git#tag=v0.1.0
+	sha256sums = SKIP
+
+pkgname = poketui

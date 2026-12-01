@@ -1,0 +1,16 @@
+pkgbase = cairo-profiler-bin
+	pkgdesc = Profiler for Cairo programming language & Starknet
+	pkgver = 0.17.0
+	pkgrel = 1
+	url = https://github.com/software-mansion/cairo-profiler
+	arch = x86_64
+	arch = aarch64
+	license = MIT
+	provides = cairo-profiler
+	conflicts = cairo-profiler
+	source_x86_64 = https://github.com/software-mansion/cairo-profiler/releases/download/v0.17.0/cairo-profiler-v0.17.0-x86_64-unknown-linux-gnu.tar.gz
+	sha256sums_x86_64 = 9c52ea24cda77cfa3fd6a34f674394fea99f49144f8e190571fe68b88b87f2c9
+	source_aarch64 = https://github.com/software-mansion/cairo-profiler/releases/download/v0.17.0/cairo-profiler-v0.17.0-aarch64-unknown-linux-gnu.tar.gz
+	sha256sums_aarch64 = 32ed75c6b7f9966202bb215f826dbc15369db690d69c445475aff529bbdd317f
+
+pkgname = cairo-profiler-bin

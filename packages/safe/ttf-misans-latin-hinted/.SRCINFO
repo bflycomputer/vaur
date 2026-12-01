@@ -1,0 +1,22 @@
+pkgbase = ttf-misans-latin-hinted
+	pkgdesc = MiSans Latin (Latin, Greek, Cyrillic) by Xiaomi, tuned with fonttune (fontconfig-friendly weight classes, optional hinting)
+	pkgver = 4.007
+	pkgrel = 9
+	url = https://hyperos.mi.com/font/en/download/
+	arch = any
+	license = LicenseRef-MiSans
+	makedepends = git
+	makedepends = python
+	makedepends = python-fonttools
+	makedepends = ttfautohint
+	provides = ttf-misans-latin
+	conflicts = ttf-misans-latin
+	options = !strip
+	source = MiSans_Latin-4.007.zip::https://hyperos.mi.com/font-download/MiSans_Latin.zip
+	source = LICENSE.pdf::https://hyperos.mi.com/font-download/MiSans字体知识产权许可协议.pdf
+	source = fonttune::git+https://github.com/gaou-piou/fonttune.git#branch=main
+	sha256sums = d24091ccd409a4152ffcc12cd659c16df9cdcdb4c702d8ae355b321e711f0004
+	sha256sums = 4a93a27cd2bd81b3b5ecfd0a853144a876fa26938a93a68443c67d74172fcb86
+	sha256sums = SKIP
+
+pkgname = ttf-misans-latin-hinted

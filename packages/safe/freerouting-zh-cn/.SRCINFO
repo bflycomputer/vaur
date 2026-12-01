@@ -1,0 +1,29 @@
+pkgbase = freerouting-zh-cn
+	pkgdesc = Advanced PCB autorouter
+	pkgver = 2.5.0
+	pkgrel = 1
+	url = https://github.com/freerouting/freerouting
+	arch = any
+	license = GPL-3.0-only
+	makedepends = java-environment-openjdk=25
+	makedepends = git
+	depends = sh
+	depends = java-runtime=25
+	optdepends = eagle
+	optdepends = easyeda
+	optdepends = easyeda-pro
+	optdepends = easyeda-router
+	optdepends = lceda
+	optdepends = lceda-pro
+	optdepends = kicad
+	optdepends = pcb-rnd
+	provides = freerouting-zh-cn
+	provides = freerouting
+	conflicts = freerouting-zh-cn
+	conflicts = freerouting
+	options = !strip
+	options = !debug
+	source = freerouting::git+https://github.com/freerouting/freerouting.git#tag=v2.5.0
+	sha256sums = a7985995f3317dba44c6ca4208b879c65784d8f4ff33a47dd60f2aba04dc8aaf
+
+pkgname = freerouting-zh-cn

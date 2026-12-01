@@ -1,0 +1,21 @@
+pkgbase = perl-cli-osprey
+	pkgdesc = MooX::Options + MooX::Cmd + Sanity
+	pkgver = 0.09
+	pkgrel = 1
+	url = https://metacpan.org/dist/CLI-Osprey
+	arch = any
+	license = Artistic-1.0-Perl OR GPL-1.0-or-later
+	checkdepends = perl-capture-tiny
+	checkdepends = perl-test-lib
+	checkdepends = perl-test-simple
+	makedepends = perl-module-build-tiny>=0.034
+	depends = perl
+	depends = perl-getopt-long-descriptive>=0.100
+	depends = perl-module-runtime
+	depends = perl-moo
+	depends = perl-path-tiny
+	options = !emptydirs
+	source = https://cpan.metacpan.org/authors/id/A/AR/ARODLAND/CLI-Osprey-0.09.tar.gz
+	sha256sums = 8549a09fdc97981298bd8f3aa2755294acaa7939ca279d3840bebc259a46844e
+
+pkgname = perl-cli-osprey

@@ -1,0 +1,20 @@
+pkgbase = perl-catalyst-actionrole-acl
+	pkgdesc = User role-based authorization action class
+	pkgver = 0.07
+	pkgrel = 3
+	url = https://metacpan.org/release/BOBTFISH/Catalyst-ActionRole-ACL-0.07
+	arch = any
+	license = Artistic-1.0-Perl OR GPL-1.0-or-later
+	makedepends = perl-extutils-makemaker>=6.36
+	makedepends = perl-module-install
+	makedepends = perl-test-simple
+	depends = perl
+	depends = perl-catalyst-controller-actionrole
+	depends = perl-catalyst-runtime>=5.90013
+	depends = perl-moose
+	depends = perl-namespace-autoclean
+	options = !emptydirs
+	source = https://cpan.metacpan.org/authors/id/B/BO/BOBTFISH/Catalyst-ActionRole-ACL-0.07.tar.gz
+	sha256sums = 1af0fa5d6d38e8edf6b6c5349b69f03cc541b68d700aaf782196f4e3f2bbf816
+
+pkgname = perl-catalyst-actionrole-acl

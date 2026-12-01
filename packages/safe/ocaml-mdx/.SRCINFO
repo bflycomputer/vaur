@@ -1,0 +1,28 @@
+pkgbase = ocaml-mdx
+	pkgdesc = Executable code blocks inside markdown files for OCaml
+	pkgver = 2.7.0
+	pkgrel = 1
+	url = https://github.com/realworldocaml/mdx
+	arch = x86_64
+	arch = aarch64
+	license = ISC
+	checkdepends = ocaml-alcotest
+	checkdepends = ocaml-lwt
+	makedepends = dune>=3.5.0
+	makedepends = cppo>=1.1.0
+	depends = camlp-streams
+	depends = ocaml-astring
+	depends = ocaml-cmdliner>=1.1.0
+	depends = ocaml-csexp>=1.3.2
+	depends = ocaml-findlib
+	depends = ocaml-fmt>=0.8.7
+	depends = ocaml-logs>=0.7.0
+	depends = ocaml-ocaml-version>=2.3.0
+	depends = ocaml-re>=1.7.2
+	depends = ocaml>=4.08.0
+	depends = zstd
+	options = !strip
+	source = ocaml-mdx-2.7.0.tar.gz::https://github.com/realworldocaml/mdx/archive/2.7.0.tar.gz
+	b2sums = 8328abb601f8af26fd59b0ae4cebc9d645dfc4ef1df577abdd05c173dae45a635c5d5974e1cd3eccd06c9cb346bf33fd7aeb935b7087a159a5c065f3c543bf59
+
+pkgname = ocaml-mdx

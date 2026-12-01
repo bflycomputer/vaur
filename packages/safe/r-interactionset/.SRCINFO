@@ -1,0 +1,24 @@
+pkgbase = r-interactionset
+	pkgdesc = Base Classes for Storing Genomic Interaction Data
+	pkgver = 1.40.0
+	pkgrel = 1
+	url = https://bioconductor.org/packages/InteractionSet
+	arch = x86_64
+	license = GPL
+	depends = r
+	depends = r-biocgenerics
+	depends = r-genomeinfodb
+	depends = r-genomicranges
+	depends = r-iranges
+	depends = r-rcpp
+	depends = r-s4vectors
+	depends = r-summarizedexperiment
+	depends = gcc
+	optdepends = r-biocstyle
+	optdepends = r-knitr
+	optdepends = r-rmarkdown
+	optdepends = r-testthat
+	source = https://bioconductor.org/packages/release/bioc/src/contrib/InteractionSet_1.40.0.tar.gz
+	sha256sums = 8904f7cca9436a4e8b0792182c49d6d4ad6a82097bfeab30d724a690a5144595
+
+pkgname = r-interactionset

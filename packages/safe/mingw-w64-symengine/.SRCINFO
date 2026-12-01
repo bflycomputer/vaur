@@ -1,0 +1,20 @@
+pkgbase = mingw-w64-symengine
+	pkgdesc = Fast symbolic manipulation library, written in C++ (mingw-w64)
+	pkgver = 0.15.0
+	pkgrel = 1
+	url = http://sympy.org/
+	arch = any
+	license = MIT
+	makedepends = mingw-w64-cmake
+	makedepends = mingw-w64-boost
+	depends = mingw-w64-libmpc
+	depends = mingw-w64-primesieve
+	depends = mingw-w64-llvm
+	depends = mingw-w64-flint
+	options = !strip
+	options = !buildflags
+	options = staticlibs
+	source = https://github.com/symengine/symengine/releases/download/v0.15.0/symengine-0.15.0.tar.gz
+	sha256sums = 9f75f0367221abd88b9b60ef7b104b4aa1e34e99d3152c3df2bb2467bad2f04f
+
+pkgname = mingw-w64-symengine

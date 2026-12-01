@@ -1,0 +1,22 @@
+pkgbase = vpin-studio-client-bin
+	pkgdesc = Client to connect to Vpin Studio servers, an open source pinball cabinet manager
+	pkgver = 5.2.0
+	pkgrel = 1
+	url = https://github.com/syd711/vpin-studio
+	arch = x86_64
+	license = MIT
+	makedepends = unzip
+	makedepends = cmake
+	depends = zulu-jre25-fx
+	source = vpin-studio-client-bin-5.2.0.zip::https://github.com/syd711/vpin-studio/releases/download/5.2.0/VPin-Studio-Client-linux-x64.zip
+	source = vpin-studio-client.desktop
+	source = vpin-studio.png
+	source = launcher.sh
+	source = license.txt
+	sha256sums = 37f0d698cb8d38059e7609e7c51a14206c73a2bbcfcde3509461f783bb848521
+	sha256sums = da677687ce26ee9c7da8c9282254f73a2756174047d6683357f3d9b2045aef89
+	sha256sums = 2561ca46d2104ca5bed1e52df71520b51b10e2467b436a5dc50a5a9b46edb879
+	sha256sums = c39e041cb54c5f210119a4d89546cb1c202d58943b31ba34cec9f0ff42d299be
+	sha256sums = b69ce1302dc90df90637db38163ee1becbe556b316a52c0eaaf7f82cd6fbe765
+
+pkgname = vpin-studio-client-bin

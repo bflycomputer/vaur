@@ -1,0 +1,13 @@
+[Unit]
+Description=A 0-RTT QUIC Proxy with SNI camouflage 
+Documentation=https://github.com/spongebob888/shadowquic
+After=network.target
+
+[Service]
+Type=simple
+ExecStart=/usr/bin/shadowquic -c /etc/shadowquic/%i.yaml
+Restart=always
+RestartSec=5s
+
+[Install]
+WantedBy=multi-user.target

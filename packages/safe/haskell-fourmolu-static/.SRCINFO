@@ -1,0 +1,17 @@
+pkgbase = haskell-fourmolu-static
+	pkgdesc = Fourmolu is a formatter for Haskell source code. It is a fork of Ormolu, with upstream improvements continually merged.
+	pkgver = 0.20.0.0
+	pkgrel = 1
+	url = https://github.com/fourmolu/fourmolu
+	arch = x86_64
+	license = Apache
+	depends = sh
+	depends = zlib
+	depends = gmp
+	provides = haskell-fourmolu
+	conflicts = haskell-fourmolu
+	options = !strip
+	source = https://github.com/fourmolu/fourmolu/releases/download/v0.20.0.0/fourmolu-0.20.0.0-linux-x86_64.zip
+	sha256sums = c1e290f504087a6fa1a647b9c19546512fee018e465f7ec4842c985ab9e29abc
+
+pkgname = haskell-fourmolu-static

@@ -1,0 +1,21 @@
+pkgbase = scope-monitor
+	pkgdesc = A multi-platform serial monitor with user-extensible features
+	pkgver = 0.6.0
+	pkgrel = 3
+	url = https://github.com/matheuswhite/scope-rs
+	arch = x86_64
+	license = MIT OR Apache-2.0
+	makedepends = git
+	makedepends = rust
+	makedepends = pkgconf
+	depends = libgcc_s.so
+	depends = systemd-libs
+	provides = scope-monitor
+	provides = scope
+	conflicts = scope-monitor
+	conflicts = scope
+	options = !lto
+	source = scope-monitor::git+https://github.com/matheuswhite/scope-rs.git#tag=v0.6.0
+	sha256sums = 5819846536f4d3616ac19ea09d89972960f37a50b0d51d6b0fc151012959b493
+
+pkgname = scope-monitor

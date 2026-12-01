@@ -1,0 +1,14 @@
+pkgbase = tempesta
+	pkgdesc = The fastest and lightest bookmark manager CLI written in Rust
+	pkgver = 0.4.5
+	pkgrel = 1
+	url = https://github.com/x71c9/tempesta
+	arch = x86_64
+	arch = aarch64
+	license = MIT
+	makedepends = rust
+	depends = glibc
+	source = tempesta-0.4.5.tar.gz::https://codeload.github.com/x71c9/tempesta/tar.gz/refs/tags/v0.4.5
+	sha256sums = 6f27926204189a5aa31ddcdec5863fb36701d87166f990e7ca4da5ebc94114f0
+
+pkgname = tempesta

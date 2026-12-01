@@ -1,0 +1,17 @@
+pkgbase = python-unicrypto
+	pkgdesc = Unified interface for cryptographic libraries.
+	pkgver = 0.0.12
+	pkgrel = 1
+	url = https://github.com/skelsec/unicrypto
+	arch = any
+	license = MIT
+	makedepends = python-build
+	makedepends = python-installer
+	makedepends = python-wheel
+	makedepends = python-setuptools
+	depends = python
+	depends = python-pycryptodomex
+	source = python-unicrypto-0.0.12::https://github.com/skelsec/unicrypto/archive/refs/tags/0.0.12.zip
+	sha256sums = a22ba531ab77d331b20cc94c549b95eda65a399e737766bf17185bd8092ea9d9
+
+pkgname = python-unicrypto

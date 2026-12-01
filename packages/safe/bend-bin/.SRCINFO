@@ -1,0 +1,22 @@
+pkgbase = bend-bin
+	pkgdesc = Bend programming language
+	pkgver = 2.0.40
+	pkgrel = 1
+	url = https://github.com/bendlang/bend
+	arch = x86_64
+	arch = aarch64
+	license = Apache-2.0
+	depends = glibc
+	optdepends = clang: compile Bend programs to native binaries (clang 14+, 19+ for GPU programs)
+	optdepends = cuda: build GPU programs (NVRTC headers/libs at /opt/cuda) and run them on NVIDIA GPUs (needs the NVIDIA driver)
+	optdepends = libx11: build programs that open a window
+	optdepends = alsa-lib: build programs that play audio
+	provides = bend
+	conflicts = bend
+	options = !strip
+	source_x86_64 = bend-2.0.40-linux-x64.tar.gz::https://github.com/bendlang/bend/releases/download/v2.0.40/bend-2.0.40-linux-x64.tar.gz
+	sha256sums_x86_64 = c9ff8d67bd903fb6ad9a26b43d8a62c01021de82a44d55ce4a3dcd4732113d6b
+	source_aarch64 = bend-2.0.40-linux-arm64.tar.gz::https://github.com/bendlang/bend/releases/download/v2.0.40/bend-2.0.40-linux-arm64.tar.gz
+	sha256sums_aarch64 = 2f42a6fa34ecdaa71ae105e5fa734f9a07e129d333e45448ab6d2ff03a837570
+
+pkgname = bend-bin

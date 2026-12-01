@@ -1,0 +1,500 @@
+#!/bin/bash
+# /usr/bin/skywire-update
+# Skywire auto-updater: builds as unprivileged user, installs as root
+#
+# Two install strategies, selected by UPDATE_CHANNEL:
+#   binary       (default) — downloads the prebuilt develop-latest binary from
+#                            the rolling CI GitHub pre-release, rebuilt on every
+#                            push to develop. No toolchain, no build user, no
+#                            Go caches. amd64, arm64 and arm only.
+#   source-build (opt-in)  — compiles skywire from source via `go install`.
+#                            Needs the Go toolchain, GOPROXY=direct git reach
+#                            for every dep, several GB of disk and ~2min CPU.
+#                            The default on other architectures.
+set -eE  # -E so the ERR trap propagates into functions
+
+# Source configuration from /etc/skywire.conf if it exists
+SKYENV=${SKYENV:-/etc/skywire.conf}
+[[ -f "$SKYENV" ]] && source "$SKYENV"
+
+# UPDATE_CHANNEL controls what to install:
+#   "binary"          = download the prebuilt develop-latest binary (default)
+#   "binary-develop"  = same as "binary"
+#   "develop"         = latest develop branch commit (source-build)
+#   "latest"          = latest tagged release version (source-build)
+#   "<commit-hash>"   = pin to a specific commit (source-build)
+#
+# NOTE: the old "stable" channel (resolve a CI-promoted SHA from the
+# skywire-commit branch via `go run .../cmd/skywire-commit@skywire-commit`) was
+# removed — it depended on a fragile repo-side branch-promotion workflow and was
+# the wrong approach. Track develop with "binary", or build it with "develop".
+if [[ -z "${UPDATE_CHANNEL:-}" ]]; then
+    case "$(uname -m)" in
+        x86_64|aarch64|arm64|armv7l|armv6l|armhf|arm) UPDATE_CHANNEL=binary ;;
+        *) UPDATE_CHANNEL=develop ;;
+    esac
+fi
+
+# GOPROXY_MODE pins the Go module proxy behavior for source builds. Left unset
+# (the default) the updater tries GOPROXY=direct FIRST (fresh branch-tip
+# resolution) and automatically FALLS BACK to the default module proxy
+# (proxy.golang.org) if the direct fetch fails — e.g. GitHub's git endpoints are
+# flaky/unreachable. That fallback is the whole point: previously a direct
+# failure aborted the update outright and stranded the host, when proxy.golang.org
+# would have served the module fine. Override to force a single mode, no fallback:
+#   "direct"    = only fetch directly from git
+#   "proxy"     = only use the default proxy (never direct)
+GOPROXY_MODE=${GOPROXY_MODE:-}
+
+# WASM_MODULE_UPDATE=true keeps the js/wasm module beside the binary
+# (/opt/skywire/bin/skywire.wasm.gz) at the rolling release's on every run of
+# the binary channel. Only the host other visors fetch the module from sets
+# it; everywhere else the visor refreshes its copy when the desk is opened.
+WASM_MODULE_UPDATE=${WASM_MODULE_UPDATE:-false}
+
+# DISK_MIN_MB is the minimum free space (in MB) required on the relevant
+# filesystem before an update runs — the source-build path needs several GB
+# for the module + build cache, and even the binary path needs room for the
+# download + decompressed binary. Below this we abort LOUDLY instead of
+# failing deep inside a build/download with a cryptic exit 1. Tune it (or set
+# to 0 to disable the check) via DISK_MIN_MB in /etc/skywire.conf.
+DISK_MIN_MB=${DISK_MIN_MB:-2048}
+
+# Loud failure. With `set -e` a bare non-zero exit surfaces in journalctl as
+# just "exited status=1" with no clue why. fail() prints a one-line reason on
+# stderr and exits; the ERR trap catches anything that slips past an explicit
+# check (a step whose stderr got swallowed by runuser, an unexpected non-zero)
+# and names the step + line so `journalctl -u skywire-update` shows WHY.
+_step="startup"
+fail() {
+    echo "skywire-update: $*" >&2
+    exit 1
+}
+on_err() {
+    echo "skywire-update: FAILED during '${_step}' (line ${BASH_LINENO[0]})" >&2
+}
+trap on_err ERR
+
+# Early free-space precheck. Walks up to the nearest existing ancestor so df
+# resolves a real mountpoint even when the target dir doesn't exist yet.
+# Applies to BOTH channels.
+check_disk() {
+    local _path="$1"
+    while [ ! -d "$_path" ] && [ "$_path" != "/" ]; do
+        _path=$(dirname "$_path")
+    done
+    [ "$DISK_MIN_MB" -gt 0 ] 2>/dev/null || return 0
+    local _free_mb
+    _free_mb=$(df -Pm "$_path" 2>/dev/null | awk 'NR==2 {print $4}')
+    if [ -n "$_free_mb" ] && [ "$_free_mb" -lt "$DISK_MIN_MB" ]; then
+        fail "insufficient disk space on $_path: ${_free_mb} MB free, need >= ${DISK_MIN_MB} MB (tune DISK_MIN_MB in $SKYENV)"
+    fi
+}
+
+# Current installed version. Capture the full version string so the
+# comparison handles BOTH pseudo-versions (v1.3.53-0.20260512235804-116448e5c2c0,
+# develop tip) AND clean tags (v1.3.53, after a release). The previous
+# regex-only extraction returned "none" on clean tags and broke the early-exit
+# path, causing a restart every cycle even on no-op updates. Read once here —
+# both the source-build and binary paths compare against it.
+CURRENT=$(skywire -b 2>/dev/null | head -1 | tr -d '[:space:]' || echo "none")
+[ -z "$CURRENT" ] && CURRENT="none"
+
+# Shared post-install steps. Run identically after either path installs a new
+# binary to /opt/skywire/bin/skywire.
+post_install() {
+    # Run autoconfig unconditionally. It's idempotent — with no flags it
+    # only regenerates /opt/skywire/skywire.json from /etc/skywire.conf,
+    # which keeps the JSON in sync with the freshly-installed binary's
+    # schema. Doesn't write to /etc/skywire.conf without explicit flags
+    # (see cmd/skywire/commands/autoconfig.go). Operators who want it
+    # suppressed can set NOAUTOCONFIG=true in /etc/skywire.conf — autoconfig
+    # bails cleanly on that.
+    #
+    # Previously this only ran when systemctl is-active matched, which
+    # meant dev/custom-supervised setups (the visor running outside
+    # systemd) got the new binary on disk but no skywire.json regen.
+    # Splitting the conditions lets autoconfig run universally while
+    # the systemd restart still only fires when there's an active unit
+    # to restart.
+    echo "Running autoconfig..."
+    skywire autoconfig 2>/dev/null || skywire-autoconfig 2>/dev/null || true
+
+    # Restart only if running via systemd. Manually-supervised instances
+    # (dev work, custom restart loops) are left untouched — the operator
+    # picks up the new binary on their own restart cycle.
+    if systemctl is-active --quiet skywire 2>/dev/null; then
+        echo "Restarting skywire service..."
+        systemctl restart skywire
+    fi
+
+    # Restart operator-configured dependent services (RESTART_SERVICES in
+    # /etc/skywire.conf) — standalone systemd units that link against or
+    # depend on the skywire binary (e.g. a separate dmsgweb SOCKS5 proxy).
+    # Reached ONLY when a new binary was actually installed: the no-op
+    # early-exits above (proxy-version match, post-build NEW==CURRENT) mean
+    # this never fires on a daily no-op tick, and it's not part of autoconfig
+    # so a bare `skywire autoconfig` never restarts them either. Each unit is
+    # restarted only if currently active (inactive/unknown units are skipped);
+    # a failed restart is logged but does not fail the update. Independent of
+    # the skywire-service gate above, so it works when the visor is supervised
+    # outside systemd but the dependent service is a systemd unit.
+    if [ "${#RESTART_SERVICES[@]}" -gt 0 ] 2>/dev/null; then
+        for _svc in "${RESTART_SERVICES[@]}"; do
+            [ -z "$_svc" ] && continue
+            if systemctl is-active --quiet "$_svc" 2>/dev/null; then
+                echo "Restarting dependent service: $_svc"
+                systemctl restart "$_svc" 2>/dev/null || echo "  warning: failed to restart $_svc"
+            else
+                echo "Skipping $_svc (not active or not installed)"
+            fi
+        done
+    fi
+}
+
+# Binary channel: download a prebuilt binary from the rolling CI pre-release
+# instead of compiling from source. Needs no Go toolchain and no build user.
+# Assets are published by skycoin/skywire CI (.github/workflows/publish-binary.yml)
+# to the develop-latest pre-release tag on every merge to develop:
+#   https://github.com/skycoin/skywire/releases/download/develop-latest/skywire-linux-<arch>.zst
+#   https://github.com/skycoin/skywire/releases/download/develop-latest/SHA256SUMS
+# install_wasm_module brings the js/wasm module beside the binary up to the
+# one published at $1, checked against the sha256 in its manifest.
+install_wasm_module() {
+    local _base="$1" _dir=/opt/skywire/bin _want _have
+    _step="check the js/wasm module"
+    if ! curl -fsSL --retry 2 --retry-delay 2 --connect-timeout 15 --max-time 30 \
+        -o "${_BIN_TMPDIR}/skywire.wasm.json" "${_base}/skywire.wasm.json"; then
+        echo "warning: no skywire.wasm.json at ${_base}; module left as is"
+        return 0
+    fi
+    _want=$(grep -oE '"sha256":"[0-9a-f]{64}"' "${_BIN_TMPDIR}/skywire.wasm.json" | grep -oE '[0-9a-f]{64}' || true)
+    if [ -z "$_want" ]; then
+        echo "warning: unreadable skywire.wasm.json at ${_base}; module left as is"
+        return 0
+    fi
+    _have=$(sha256sum "${_dir}/skywire.wasm.gz" 2>/dev/null | cut -d' ' -f1 || true)
+    [ "$_want" = "$_have" ] && return 0
+
+    _step="download the js/wasm module"
+    curl -fsSL --retry 3 --retry-delay 2 --connect-timeout 20 --max-time 600 \
+        -o "${_BIN_TMPDIR}/skywire.wasm.gz" "${_base}/skywire.wasm.gz" \
+        || fail "download of skywire.wasm.gz from ${_base} failed"
+    [ "$(sha256sum "${_BIN_TMPDIR}/skywire.wasm.gz" | cut -d' ' -f1)" = "$_want" ] \
+        || fail "checksum mismatch for skywire.wasm.gz — refusing to install it"
+    install -Dm644 "${_BIN_TMPDIR}/skywire.wasm.gz" "${_dir}/skywire.wasm.gz"
+    install -Dm644 "${_BIN_TMPDIR}/skywire.wasm.json" "${_dir}/skywire.wasm.json"
+    echo "Installed the js/wasm module ${_want:0:12}"
+}
+
+install_binary() {
+    _step="architecture detection"
+    local _uarch _arch
+    _uarch=$(uname -m)
+    case "$_uarch" in
+        x86_64)                    _arch="amd64" ;;
+        aarch64|arm64)             _arch="arm64" ;;
+        armv7l|armv6l|armhf|arm)   _arch="arm" ;;
+        *) fail "unsupported architecture '$_uarch' — no prebuilt binary asset (use a source-build channel instead)" ;;
+    esac
+
+    local _tag="develop-latest"
+    local _base="https://github.com/skycoin/skywire/releases/download/${_tag}"
+    local _asset="skywire-linux-${_arch}.zst"
+
+    # tools the binary path needs — fail clearly if the package deps somehow
+    # aren't present rather than dying mid-pipe.
+    command -v curl >/dev/null 2>&1 || fail "curl not found (install curl)"
+    command -v zstd >/dev/null 2>&1 || fail "zstd not found (install zstd)"
+
+    check_disk /opt/skywire
+
+    _BIN_TMPDIR=$(mktemp -d)
+    trap 'rm -rf "$_BIN_TMPDIR"' EXIT  # clean the download dir on any exit
+
+    # Before the commit gate: the module moves on its own schedule.
+    if [ "$WASM_MODULE_UPDATE" = true ]; then
+        install_wasm_module "$_base"
+    fi
+
+    # Pre-download commit gate. Ask the GitHub release API what commit the
+    # rolling pre-release was built from and compare it to the commit our
+    # installed binary reports. If they match there is no newer develop commit,
+    # so skip the (tens-of-MB) binary download + decompress that we would
+    # otherwise do every cycle just to read a version that has not moved.
+    #
+    # Uses the GitHub API over curl (already a dependency). Deliberately NOT
+    # `go list -m github.com/skycoin/skywire@develop`: the module proxy cannot
+    # resolve a branch name (returns 404), so that path needs GOPROXY=direct,
+    # i.e. the git binary — a dependency this package otherwise avoids. And NOT
+    # git ls-remote for the same reason. Best-effort: any network/parse failure
+    # (empty _remote_commit) falls through to the normal download, which still
+    # checksum-verifies and re-checks the version before installing.
+    _step="check develop-latest commit"
+    local _api_url _remote_commit _installed_commit
+    _api_url="https://api.github.com/repos/skycoin/skywire/releases/tags/${_tag}"
+    # Accept the commit from either the release's target_commitish or its notes'
+    # "commit <sha>" line, so a workflow wording tweak can't silently break the
+    # gate. First full 40-hex SHA wins.
+    _remote_commit=$(curl -fsSL --retry 2 --retry-delay 2 --connect-timeout 15 --max-time 30 "$_api_url" 2>/dev/null \
+        | grep -oE '(target_commitish"[^"]*"|commit )[0-9a-f]{40}' | grep -oE '[0-9a-f]{40}' | head -1)
+    # CURRENT (skywire -b) ends in the build commit — a Go pseudo-version
+    # "…-<12hex>" (or a git-describe "…-g<hex>"); take the trailing hex run.
+    _installed_commit=$(printf '%s' "$CURRENT" | grep -oE '[0-9a-f]{7,40}$' | head -1)
+    if [ -n "$_remote_commit" ] && [ -n "$_installed_commit" ] \
+       && [ "${_remote_commit#"$_installed_commit"}" != "$_remote_commit" ]; then
+        echo "develop-latest is at commit ${_remote_commit:0:12} — already installed (still $CURRENT); skipping binary download"
+        exit 0
+    fi
+
+    _step="download SHA256SUMS"
+    echo "Fetching prebuilt skywire ($_arch) from ${_tag} ..."
+    curl -fsSL --retry 3 --retry-delay 2 --connect-timeout 20 --max-time 300 \
+        -o "${_BIN_TMPDIR}/SHA256SUMS" "${_base}/SHA256SUMS" \
+        || fail "download of SHA256SUMS from ${_base} failed (network down, or tag ${_tag} not published?)"
+
+    _step="download ${_asset}"
+    curl -fsSL --retry 3 --retry-delay 2 --connect-timeout 20 --max-time 300 \
+        -o "${_BIN_TMPDIR}/${_asset}" "${_base}/${_asset}" \
+        || fail "download of ${_asset} from ${_base} failed"
+
+    _step="checksum verification"
+    local _sumline
+    _sumline=$(grep -E "[[:space:]]\*?${_asset}\$" "${_BIN_TMPDIR}/SHA256SUMS" || true)
+    [ -n "$_sumline" ] || fail "no SHA256SUMS entry for ${_asset} — refusing to install unverified binary"
+    # sha256sum -c matches the filename in the checksum line against the cwd,
+    # so run it from the temp dir where the .zst lives.
+    ( cd "$_BIN_TMPDIR" && echo "$_sumline" | sha256sum -c - ) >/dev/null 2>&1 \
+        || fail "checksum mismatch for ${_asset} — refusing to install corrupted/tampered binary"
+
+    _step="decompress"
+    zstd -d -f -q -o "${_BIN_TMPDIR}/skywire" "${_BIN_TMPDIR}/${_asset}" \
+        || fail "zstd decompression of ${_asset} failed"
+    chmod +x "${_BIN_TMPDIR}/skywire"
+
+    # Version-change guard: mirror the source-build NEW==CURRENT check. The
+    # downloaded binary is native-arch, so `-b` runs here; if it reports the
+    # same version we're already running, skip the autoconfig + restart.
+    local _new
+    _new=$("${_BIN_TMPDIR}/skywire" -b 2>/dev/null | head -1 | tr -d '[:space:]' || echo "")
+    if [ -n "$_new" ] && [ "$_new" = "$CURRENT" ]; then
+        echo "Downloaded binary reports no version change (still $CURRENT) — skipping install + restart"
+        exit 0
+    fi
+
+    _step="install"
+    echo "Updating skywire ($UPDATE_CHANNEL): $CURRENT -> ${_new:-$_tag}"
+    install -Dm755 "${_BIN_TMPDIR}/skywire" /opt/skywire/bin/skywire
+
+    echo "Skywire updated to ${_new:-$_tag} (binary channel, $_arch)"
+    post_install
+}
+
+# ---------------------------------------------------------------------------
+# Binary channel: short-circuit the whole source-build machinery below. Needs
+# no build user, no Go toolchain, no cache pruning.
+# ---------------------------------------------------------------------------
+case "$UPDATE_CHANNEL" in
+  binary|binary-develop)
+    install_binary
+    exit 0
+    ;;
+esac
+
+# ---------------------------------------------------------------------------
+# Source-build channels (develop, latest, <commit>). Everything below compiles from source.
+# ---------------------------------------------------------------------------
+BUILD_USER="skywire-build"
+BUILD_HOME="/var/lib/${BUILD_USER}"
+BUILD_GOPATH="${BUILD_HOME}/go"
+BUILD_GOCACHE="${BUILD_HOME}/.cache/go-build"
+
+# Ensure build user exists
+if ! id "$BUILD_USER" &>/dev/null; then
+    echo "Build user $BUILD_USER does not exist. Run: useradd -r -m -d $BUILD_HOME -s /usr/sbin/nologin $BUILD_USER"
+    exit 1
+fi
+
+# Prune Go caches before exit. Reason: without this, BUILD_HOME
+# grows unbounded — every update writes new build-cache entries
+# under .cache/go-build, and every dep version ever fetched stays
+# in the module cache under go/pkg/mod. Real-world observation:
+# 56 GB accumulated over a year of daily runs on a single host.
+#
+# Policy:
+#   - Build cache + test cache + fuzz cache: always cleaned. They
+#     rebuild incrementally without network, and their contents
+#     are per-build-graph object files that don't carry useful
+#     state between updates. The 13 GB observed in the wild was
+#     almost entirely build cache.
+#   - Module cache: cleaned ONLY when it exceeds MODCACHE_CAP_MB
+#     (default 3000 MB / 3 GB). Below the cap we leave it alone so
+#     successive updates reuse the resolved dep graph and the
+#     network hit is just the delta. At the cap we accept the
+#     re-download cost to keep disk bounded. Operators can tune
+#     the cap via MODCACHE_CAP_MB in /etc/skywire.conf — set to 0
+#     to disable modcache pruning entirely.
+#
+# We run on EVERY exit (success, no-op, failure) so a half-populated
+# cache from an interrupted build still gets cleaned next tick.
+# Errors from `go clean` are swallowed (||true) so the cleanup can't
+# fail the parent script — by the time the trap fires the install +
+# restart is already done.
+MODCACHE_CAP_MB=${MODCACHE_CAP_MB:-3000}
+cleanup_caches() {
+    # Remove any temp dir the binary path created (no-op on source runs).
+    [ -n "${_BIN_TMPDIR:-}" ] && rm -rf "$_BIN_TMPDIR" || true
+
+    # Always-clean caches.
+    runuser -u "$BUILD_USER" -- env \
+        GOPATH="$BUILD_GOPATH" GOCACHE="$BUILD_GOCACHE" \
+        go clean -cache -testcache -fuzzcache 2>/dev/null || true
+
+    # Modcache: cap-driven prune.
+    if [ "$MODCACHE_CAP_MB" -gt 0 ] 2>/dev/null; then
+        local _modcache="${BUILD_GOPATH}/pkg/mod"
+        if [ -d "$_modcache" ]; then
+            local _size_mb
+            _size_mb=$(du -sm "$_modcache" 2>/dev/null | cut -f1)
+            if [ -n "$_size_mb" ] && [ "$_size_mb" -gt "$MODCACHE_CAP_MB" ]; then
+                echo "Pruning module cache (${_size_mb} MB > cap ${MODCACHE_CAP_MB} MB)"
+                runuser -u "$BUILD_USER" -- env \
+                    GOPATH="$BUILD_GOPATH" GOCACHE="$BUILD_GOCACHE" \
+                    go clean -modcache 2>/dev/null || true
+            fi
+        fi
+    fi
+}
+trap cleanup_caches EXIT
+
+# Early free-space precheck for the source-build path — the module + build
+# cache under BUILD_HOME is what runs the filesystem out of space.
+check_disk "$BUILD_HOME"
+
+# Resolve the target commit
+case "$UPDATE_CHANNEL" in
+  develop)
+    TARGET="develop"
+    ;;
+  latest)
+    TARGET="latest"
+    ;;
+  *)
+    TARGET="$UPDATE_CHANNEL"
+    ;;
+esac
+
+# Fast git-free pre-check for the develop branch. Ask the GitHub API for the
+# branch HEAD commit and compare it to the commit our installed binary reports.
+# This short-circuits the `go list` resolution below — which needs
+# GOPROXY=direct (i.e. the git binary), or is up to 30 min stale via the module
+# proxy — so an up-to-date host in steady state never invokes git or the module
+# system at all: no build, no resolve, just one small API call. Only a genuinely
+# new HEAD (or a non-develop target) falls through to the resolve + build.
+# Best-effort: any network/parse failure just leaves it to the go-list gate.
+if [ "$TARGET" = "develop" ]; then
+    _dev_head=$(curl -fsSL --retry 2 --retry-delay 2 --connect-timeout 15 --max-time 30 \
+        "https://api.github.com/repos/skycoin/skywire/commits/develop" 2>/dev/null \
+        | grep -oE '"sha"[[:space:]]*:[[:space:]]*"[0-9a-f]{40}"' | grep -oE '[0-9a-f]{40}' | head -1)
+    _inst_commit=$(printf '%s' "$CURRENT" | grep -oE '[0-9a-f]{7,40}$' | head -1)
+    if [ -n "$_dev_head" ] && [ -n "$_inst_commit" ] \
+       && [ "${_dev_head#"$_inst_commit"}" != "$_dev_head" ]; then
+        echo "develop HEAD is at commit ${_dev_head:0:12} — already installed (still $CURRENT); nothing to build"
+        exit 0
+    fi
+fi
+
+# Resolve branch/tag to a commit for the no-op early-exit. GOPROXY=direct by
+# default (proxy.golang.org caches branch-tip -> SHA for up to 30 min, so a
+# fresh develop HEAD can be invisible for half an hour under the proxy).
+# GOPROXY_MODE=proxy forces cached resolution instead. If a direct resolve
+# fails here, PROXY_VERSION is simply left empty: no early-exit, and the build
+# below proceeds with its own direct->proxy fallback.
+if [ "$TARGET" = "develop" ] || [ "$TARGET" = "latest" ]; then
+    _goproxy_env="GOPROXY=direct"
+    [ "$GOPROXY_MODE" = "proxy" ] && _goproxy_env=""
+    # Run as BUILD_USER with proper GOPATH/GOCACHE. Previously this
+    # ran as root with no GOPATH, which caused `go list -m -json` to
+    # fail silently (2>/dev/null swallows the error), leaving
+    # PROXY_VERSION empty. The early-exit was then skipped and the
+    # install + restart fired every cycle even when develop HEAD was
+    # unchanged — visible as repeated "Updating: <hash> -> develop"
+    # log lines with the same hash on each side of the arrow.
+    # Capture the FULL version string ("v1.3.54-0.<timestamp>-<hash>"),
+    # not just the trailing commit hash. CURRENT comes from "skywire -b"
+    # as the complete version line; comparing hash-suffix-only against
+    # the full string was always inequal, so the early-exit never fired
+    # and we paid a full rebuild every tick. The post-build NEW==CURRENT
+    # check on the install side correctly bails, so this is purely a
+    # CPU/IO waste fix — but on hosts with a short OnCalendar override
+    # (e.g. */5min), the wasted rebuilds add up.
+    PROXY_VERSION=$(runuser -u "$BUILD_USER" -- env \
+        GOPATH="$BUILD_GOPATH" GOCACHE="$BUILD_GOCACHE" $_goproxy_env \
+        go list -m -json "github.com/skycoin/skywire@${TARGET}" 2>/dev/null \
+        | grep -oP '"Version":\s*"\K[^"]+' || echo "")
+    if [ -n "$PROXY_VERSION" ] && [ "$PROXY_VERSION" = "$CURRENT" ]; then
+        echo "Skywire is up to date at $CURRENT"
+        exit 0
+    fi
+fi
+
+SHORT=${TARGET:0:12}
+echo "Updating skywire ($UPDATE_CHANNEL): $CURRENT -> $SHORT"
+
+# Build as unprivileged user. Branch-tip targets (develop/latest) resolve
+# fastest with GOPROXY=direct (proxy.golang.org caches branch-tip -> SHA for up
+# to 30 min); pinned-SHA targets work with either since content-addressed
+# fetches are deterministic. We try direct FIRST, then automatically fall back
+# to the default module proxy if direct fails — the whole point of the fix:
+# when GitHub's git endpoints are flaky a direct fetch aborts the update, but
+# proxy.golang.org still serves the module so the host updates anyway.
+# GOPROXY_MODE=direct|proxy forces a single mode with no fallback.
+#
+# runuser swallows the child's stderr on failure, so a bare failure would
+# surface in journalctl as only "exited status=1"; go_install() runs one
+# attempt and the caller reports a clear reason on total failure.
+go_install() {  # $1 = GOPROXY env assignment ("" = default proxy)
+    runuser -u "$BUILD_USER" -- env \
+        GOPATH="$BUILD_GOPATH" \
+        GOCACHE="$BUILD_GOCACHE" \
+        GOFLAGS=-trimpath \
+        $1 \
+        go install "github.com/skycoin/skywire@${TARGET}"
+}
+_step="go install github.com/skycoin/skywire@${TARGET}"
+case "$GOPROXY_MODE" in
+  direct)
+    go_install "GOPROXY=direct" \
+        || fail "go install of ${TARGET} failed (GOPROXY_MODE=direct, no proxy fallback — toolchain, git reach, or disk; see 'journalctl -u skywire-update')"
+    ;;
+  proxy)
+    go_install "" \
+        || fail "go install of ${TARGET} failed (GOPROXY_MODE=proxy — toolchain, proxy reach, or disk; see 'journalctl -u skywire-update')"
+    ;;
+  *)
+    if ! go_install "GOPROXY=direct"; then
+        echo "skywire-update: GOPROXY=direct fetch failed for ${TARGET}; falling back to the default module proxy (proxy.golang.org)" >&2
+        go_install "" \
+            || fail "go install of ${TARGET} failed via BOTH direct and the default proxy (toolchain, disk, or network — see 'journalctl -u skywire-update')"
+    fi
+    ;;
+esac
+
+# Defense in depth: even if the early-exit above missed the no-op
+# case (network glitch on the resolver, regex drift, etc.), don't
+# install + restart when the freshly-built binary reports the same
+# version as what's running. Compare full version strings so this
+# works on both pseudo-versions and clean tags — same shape as the
+# CURRENT extraction above.
+NEW=$("${BUILD_GOPATH}/bin/skywire" -b 2>/dev/null | head -1 | tr -d '[:space:]' || echo "")
+if [ -n "$NEW" ] && [ "$NEW" = "$CURRENT" ]; then
+    echo "Build produced no version change (still $CURRENT) — skipping install + restart"
+    exit 0
+fi
+
+# Install as root
+install -Dm755 "${BUILD_GOPATH}/bin/skywire" /opt/skywire/bin/skywire
+
+echo "Skywire updated to $SHORT"
+
+post_install

@@ -1,0 +1,21 @@
+pkgbase = python-signxml
+	pkgdesc = Python XML Signature and XAdES library
+	pkgver = 5.3.1
+	pkgrel = 1
+	url = https://github.com/XML-Security/signxml
+	arch = any
+	license = Apache-2.0
+	checkdepends = python-pytest
+	makedepends = python-build
+	makedepends = python-installer
+	makedepends = python-hatchling
+	makedepends = python-hatch-vcs
+	depends = python
+	depends = python-certifi
+	depends = python-cryptography
+	depends = python-lxml
+	optdepends = python-pyinstaller: collect signxml data files when freezing apps
+	source = signxml-5.3.1.tar.gz::https://files.pythonhosted.org/packages/source/s/signxml/signxml-5.3.1.tar.gz
+	sha256sums = 01ca1d5b7d5829d1622ae3a7ce3d312d3fb28a67297d79c0cfa662fb80a722c8
+
+pkgname = python-signxml

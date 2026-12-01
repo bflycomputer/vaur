@@ -1,0 +1,18 @@
+pkgbase = ocd-bin
+	pkgdesc = CLI for open-compute - self-hosted Cloudflare Workers-compatible platform
+	pkgver = 0.4.0
+	pkgrel = 1
+	url = https://open-compute.dev
+	arch = x86_64
+	arch = aarch64
+	license = Apache-2.0
+	depends = gcc-libs
+	depends = glibc
+	provides = ocd
+	conflicts = ocd
+	source_x86_64 = ocd-v0.4.0-linux-x64::https://github.com/elliothux/open-compute/releases/download/v0.4.0/ocd-v0.4.0-linux-x64
+	sha256sums_x86_64 = 75e85beb26a900af87f6d091e6efa620a176cf7411ba98be72be9aaa02a4e5f2
+	source_aarch64 = ocd-v0.4.0-linux-arm64::https://github.com/elliothux/open-compute/releases/download/v0.4.0/ocd-v0.4.0-linux-arm64
+	sha256sums_aarch64 = 052a7e73656d2ba9eebdc133d2111d96e76f74f8ab024ed142e92c4462590b6c
+
+pkgname = ocd-bin

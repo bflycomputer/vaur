@@ -1,0 +1,14 @@
+pkgbase = linkwarden-obsidian-sync
+	pkgdesc = Keeps a directory of Obsidian notes in sync with your saved Linkwarden links
+	pkgver = 2.6.8
+	pkgrel = 1
+	url = https://github.com/alrayyes/linkwarden-obsidian-sync
+	arch = x86_64
+	arch = aarch64
+	license = GPL-3.0-only
+	makedepends = go
+	options = !debug
+	source = linkwarden-obsidian-sync-2.6.8.tar.gz::https://github.com/alrayyes/linkwarden-obsidian-sync/archive/v2.6.8.tar.gz
+	sha256sums = 7b64f2c30dd767dc3efa24b0aafbc337db7a4a78005a969a03667c30cdad69cc
+
+pkgname = linkwarden-obsidian-sync

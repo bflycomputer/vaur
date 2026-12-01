@@ -1,0 +1,14 @@
+pkgbase = tofu-bin
+	pkgdesc = Offline, encrypted TOTP manager for the terminal. Trust On First Use.
+	pkgver = 0.0.3
+	pkgrel = 1
+	url = https://github.com/Thecloudff7/tofu
+	arch = x86_64
+	license = MIT
+	provides = tofu
+	conflicts = tofu
+	conflicts = tofu-git
+	source = tofu-0.0.3::https://github.com/Thecloudff7/tofu/releases/download/v0.0.3/tofu-linux-x64
+	sha256sums = 8baad1d3b5830792de3c507cd354f7a3516c134aff33e43bee3befb9e76b6f40
+
+pkgname = tofu-bin

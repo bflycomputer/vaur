@@ -1,0 +1,24 @@
+pkgbase = rataplay
+	pkgdesc = A high-performance Rust TUI for YouTube playback and management (Binary Release)
+	pkgver = 1.6.0
+	pkgrel = 1
+	url = https://github.com/mojahid8238/Rataplay
+	arch = x86_64
+	license = GPL3
+	depends = glibc
+	depends = gcc-libs
+	depends = openssl
+	depends = mpv
+	depends = yt-dlp
+	provides = rataplay
+	conflicts = rataplay-git
+	options = !strip
+	options = !debug
+	source = rataplay::https://github.com/mojahid8238/Rataplay/releases/download/v1.6.0/rataplay
+	source = LICENSE::https://github.com/mojahid8238/Rataplay/raw/v1.6.0/LICENSE
+	source = rataplay.1::https://github.com/mojahid8238/Rataplay/raw/v1.6.0/man/rataplay.1
+	sha256sums = 201ff8c3244795b65c8471a44f777c590b2598c5f636ad5778bd0907b7dbe41c
+	sha256sums = e57f1c320b8cf8798a7d2ff83a6f9e06a33a03585f6e065fea97f1d86db84052
+	sha256sums = 92b356bce654ec6bec4a088c45912117e0ab870aabeb087e3af2aef13cec1edb
+
+pkgname = rataplay

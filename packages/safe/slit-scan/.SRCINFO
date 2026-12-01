@@ -1,0 +1,26 @@
+pkgbase = slit-scan
+	pkgdesc = Streaming slit-scan animations from images, videos and a camera
+	pkgver = 0.2.2
+	pkgrel = 1
+	url = https://github.com/flajann2/slit-scan-cpp
+	arch = x86_64
+	arch = aarch64
+	license = MIT
+	makedepends = cmake
+	makedepends = ninja
+	makedepends = vtk
+	makedepends = hdf5
+	depends = gtkmm-4.0
+	depends = opencv
+	depends = yaml-cpp
+	depends = libzip
+	depends = ffmpeg
+	depends = freetype2
+	depends = glibmm-2.68
+	depends = libsigc++-3.0
+	depends = gcc-libs
+	depends = glibc
+	source = slit-scan-0.2.2.tar.gz::https://github.com/flajann2/slit-scan-cpp/archive/refs/tags/v0.2.2.tar.gz
+	sha256sums = 2b8e9254a284f442de28b39ffba0a25ad7bc97073227ac3a77e74b20a81a04fe
+
+pkgname = slit-scan

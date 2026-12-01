@@ -1,0 +1,15 @@
+pkgbase = dae-bin-x64-v2
+	pkgdesc = A Linux lightweight and high-performance transparent proxy solution based on eBPF.
+	pkgver = 1.0.0
+	pkgrel = 3
+	url = https://github.com/daeuniverse/dae
+	arch = x86_64
+	license = AGPL
+	depends = glibc
+	provides = dae
+	conflicts = dae
+	backup = etc/dae/config.dae
+	source = https://github.com/daeuniverse/dae/releases/download/v1.0.0/dae-linux-x86_64_v2_sse.zip
+	sha256sums = 0a973667d88af3f9a4c8bf300005507d111a4b036db1ccf5c54156e7122fe4ee
+
+pkgname = dae-bin-x64-v2

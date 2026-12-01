@@ -1,0 +1,27 @@
+pkgbase = pawtop
+	pkgdesc = A custom Discord desktop app with PawsomeVencord pre-installed
+	pkgver = 3.3.2
+	pkgrel = 1
+	url = https://github.com/enzomtpYT/Pawtop
+	arch = x86_64
+	arch = aarch64
+	license = GPL3
+	makedepends = bun
+	makedepends = cmake
+	makedepends = gcc
+	makedepends = nodejs
+	makedepends = npm
+	depends = electron44
+	optdepends = libnotify: Notifications
+	optdepends = xdg-utils: Open links, files, etc
+	optdepends = xdg-desktop-portal: Screensharing with Wayland
+	conflicts = pawtop-bin
+	options = !strip
+	source = https://github.com/enzomtpYT/Pawtop/archive/refs/tags/v3.3.2.tar.gz
+	source = pawtop.desktop
+	source = pawtop.sh
+	sha256sums = dc70b933ccb2625fa7c3d336c14e89988cc1c3a352973e7dc69fe0add0b48685
+	sha256sums = a95ff89d3fd1767cb9144ddebb90094bb3d2cdea2c9b0943514ec1cca8716fbf
+	sha256sums = ef70c9e6a8c8232a0b6c2e731e89b40349144af1eff5d3448c838ba7f5c36418
+
+pkgname = pawtop

@@ -1,0 +1,14 @@
+pkgbase = nextcloud-app-integration-dropbox
+	pkgdesc = Dropbox integration into Nextcloud
+	pkgver = 5.0.0
+	pkgrel = 1
+	url = https://github.com/eneiluj/integration_dropbox
+	arch = any
+	license = AGPL-3.0-or-later
+	makedepends = nextcloud
+	makedepends = yq
+	options = !strip
+	source = https://github.com/nextcloud-releases/integration_dropbox/releases/download/v5.0.0/integration_dropbox-v5.0.0.tar.gz
+	sha512sums = 6ed56985d7739fa78801fc4445cf4def5f3d471ae1152fd84cec90e9731f40dd22e9ff4f48df60dc11eea9cd77983d3227c73df430f5b7a9f43a11403799acf0
+
+pkgname = nextcloud-app-integration-dropbox

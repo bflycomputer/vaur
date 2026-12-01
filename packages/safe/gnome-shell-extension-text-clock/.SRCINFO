@@ -1,0 +1,16 @@
+pkgbase = gnome-shell-extension-text-clock
+	pkgdesc = A simple text clock for the GNOME Shell top panel
+	pkgver = 1.1.4
+	pkgrel = 1
+	url = https://github.com/wtbenica/text-clock
+	install = gnome-shell-extension-text-clock.install
+	arch = any
+	license = GPL-3.0-or-later
+	makedepends = unzip
+	makedepends = curl
+	depends = gnome-shell>=45
+	noextract = gnome-shell-extension-text-clock-1.1.4.zip
+	source = gnome-shell-extension-text-clock-1.1.4.zip::https://github.com/wtbenica/text-clock/releases/download/v1.1.4/text-clock@benica.dev.zip
+	sha256sums = 52f53353a79d5d9e4530551ff188992913dd5e89cc7b401b3bca33d618ed8f50
+
+pkgname = gnome-shell-extension-text-clock

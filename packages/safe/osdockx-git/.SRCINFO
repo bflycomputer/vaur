@@ -1,0 +1,24 @@
+pkgbase = osdockx-git
+	pkgdesc = A skeuomorphic dock application
+	pkgver = 0.1.0.r0
+	pkgrel = 2
+	epoch = 1
+	url = https://github.com/pruefsumme/osdockx
+	arch = x86_64
+	license = MIT
+	makedepends = cargo
+	makedepends = git
+	makedepends = pkgconf
+	depends = gtk4
+	provides = osdockx
+	conflicts = osdockx
+	conflicts = osdockx-bin
+	options = !debug
+	source = osdockx::git+https://github.com/pruefsumme/osdockx.git
+	source = dev.pruefsumme.OSDockX.desktop
+	source = LICENSE
+	sha256sums = SKIP
+	sha256sums = 009651b21f3f5f15c48f06affd56b56fe9ccb6b110135cdcf5aca70794c36836
+	sha256sums = f3e94904dd4b20fb4ff46c00c1090186c64295ce017fb428433637021a1bf1de
+
+pkgname = osdockx-git

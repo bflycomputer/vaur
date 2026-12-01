@@ -1,0 +1,14 @@
+pkgbase = riscv32-gnu-toolchain-glibc-llvm-bin
+	pkgdesc = GNU toolchain for riscv32 Linux, including GCC and clang.
+	pkgver = 2026.10.29
+	pkgrel = 1
+	url = https://github.com/riscv-collab/riscv-gnu-toolchain
+	arch = x86_64
+	license = GPL2
+	provides = riscv32-gnu-toolchain-glibc-bin
+	conflicts = riscv32-gnu-toolchain-glibc-bin
+	options = !strip
+	source = riscv32-gnu-toolchain-glibc-llvm-bin-2026.10.29-riscv32-glibc-ubuntu-24.04-llvm.tar.xz::https://github.com/riscv-collab/riscv-gnu-toolchain/releases/download/2026.10.29/riscv32-glibc-ubuntu-24.04-llvm.tar.xz
+	sha512sums = f89fe9f665ca301adb54e2935fee0c7c84014d8a0856b8ab723f01cc76afd7a6db8fa7cffefcef4f5b67bf0f8d018a6008d0a0fe72d2d98d70ae1b1dc38c5268
+
+pkgname = riscv32-gnu-toolchain-glibc-llvm-bin

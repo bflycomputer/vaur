@@ -1,0 +1,23 @@
+pkgbase = noon-main
+	pkgdesc = PharmaRacist's Perspective of a Desktop - Main package
+	pkgver = 2.1
+	pkgrel = 1
+	url = https://github.com/PharmaRacist/Noon
+	install = noon-main.install
+	arch = any
+	license = MIT
+	depends = noon-apps
+	depends = noon-dev
+	depends = noon-hyprland
+	depends = noon-python
+	depends = noon-services
+	depends = noon-looks
+	depends = noon-utils
+	depends = ntfs-3g
+	depends = uv
+	optdepends = noon-nvidia: NVIDIA GPU support
+	optdepends = noon-nvidia-legacy: Legacy NVIDIA GPU support
+	source = https://github.com/PharmaRacist/Noon/archive/refs/heads/main.tar.gz
+	sha256sums = SKIP
+
+pkgname = noon-main

@@ -1,0 +1,23 @@
+pkgbase = r-tin
+	pkgdesc = Transcriptome instability analysis
+	pkgver = 1.44.0
+	pkgrel = 1
+	url = https://bioconductor.org/packages/TIN
+	arch = any
+	license = Artistic2.0
+	depends = r
+	depends = r-aroma.affymetrix
+	depends = r-data.table
+	depends = r-impute
+	depends = r-squash
+	depends = r-stringr
+	depends = r-wgcna
+	optdepends = r-affxparser
+	optdepends = r-aroma.light
+	optdepends = r-biocgenerics
+	optdepends = r-knitr
+	optdepends = r-runit
+	source = https://bioconductor.org/packages/release/bioc/src/contrib/TIN_1.44.0.tar.gz
+	sha256sums = 49e3898974b28a351a0eab66481d2544ff66022fa6b41c4075645719a5ace615
+
+pkgname = r-tin

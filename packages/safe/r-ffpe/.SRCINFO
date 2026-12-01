@@ -1,0 +1,21 @@
+pkgbase = r-ffpe
+	pkgdesc = Quality assessment and control for FFPE microarray expression data
+	pkgver = 1.56.0
+	pkgrel = 1
+	url = https://bioconductor.org/packages/ffpe
+	arch = any
+	license = GPL
+	depends = r
+	depends = r-affy
+	depends = r-biobase
+	depends = r-biocgenerics
+	depends = r-lumi
+	depends = r-methylumi
+	depends = r-sfsmisc
+	depends = r-ttr
+	optdepends = r-ffpeexampledata
+	optdepends = r-genefilter
+	source = https://bioconductor.org/packages/release/bioc/src/contrib/ffpe_1.56.0.tar.gz
+	sha256sums = 7598bf81a6ea91dc036f0f88579be75153b91a81fb00520203899b949fe597b5
+
+pkgname = r-ffpe

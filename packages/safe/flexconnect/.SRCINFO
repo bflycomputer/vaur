@@ -1,0 +1,20 @@
+pkgbase = flexconnect
+	pkgdesc = Flexible cross-platform AnyConnect client
+	pkgver = 2.0.2
+	pkgrel = 1
+	url = https://github.com/nanakusa-electronics/FlexConnect
+	arch = x86_64
+	arch = aarch64
+	license = custom:Proprietary
+	makedepends = go
+	makedepends = git
+	makedepends = pkgconf
+	depends = systemd
+	depends = gtk3
+	depends = libayatana-appindicator
+	depends = libnotify
+	conflicts = flexconnect-git
+	source = flexconnect-2.0.2.tar.gz::https://github.com/nanakusa-electronics/FlexConnect/archive/refs/tags/v2.0.2.tar.gz
+	sha256sums = 9050f1b3d096ef61928c304300a1e2cac20f1dd522671d72524fdbe62951e261
+
+pkgname = flexconnect

@@ -1,0 +1,26 @@
+pkgbase = r-methylsig
+	pkgdesc = MethylSig: Differential Methylation Testing for WGBS and RRBS Data
+	pkgver = 1.24.4
+	pkgrel = 1
+	url = https://bioconductor.org/packages/methylSig
+	arch = any
+	license = GPL
+	depends = r
+	depends = r-bsseq
+	depends = r-delayedarray
+	depends = r-delayedmatrixstats
+	depends = r-dss
+	depends = r-genomeinfodb
+	depends = r-genomicranges
+	depends = r-iranges
+	depends = r-s4vectors
+	optdepends = r-biocstyle
+	optdepends = r-bsseqdata
+	optdepends = r-covr
+	optdepends = r-knitr
+	optdepends = r-rmarkdown
+	optdepends = r-testthat
+	source = https://bioconductor.org/packages/release/bioc/src/contrib/methylSig_1.24.4.tar.gz
+	sha256sums = a8c6cbffbdb56bd1536b663975aa02c4169e598e492863f3bb210b3a8fedd402
+
+pkgname = r-methylsig

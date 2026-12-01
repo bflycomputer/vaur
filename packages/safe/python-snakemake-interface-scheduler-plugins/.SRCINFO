@@ -1,0 +1,16 @@
+pkgbase = python-snakemake-interface-scheduler-plugins
+	pkgdesc = Stable interface for interactions between Snakemake and its scheduler plugins
+	pkgver = 2.0.2
+	pkgrel = 2
+	url = https://github.com/snakemake/snakemake-interface-scheduler-plugins
+	arch = any
+	license = MIT
+	makedepends = python-build
+	makedepends = python-installer
+	makedepends = python-wheel
+	makedepends = python-hatchling
+	depends = python-snakemake-interface-common
+	source = snakemake-interface-scheduler-plugins-2.0.2.tar.gz::https://github.com/snakemake/snakemake-interface-scheduler-plugins/archive/refs/tags/v2.0.2.tar.gz
+	sha256sums = d582b20e8f963a70d917b4648802fcd058975b3062ab94d7c57134964fa4a747
+
+pkgname = python-snakemake-interface-scheduler-plugins

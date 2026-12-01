@@ -1,0 +1,22 @@
+pkgbase = inferno-aoip
+	pkgdesc = Inferno - unofficial implementation of the Dante protocol
+	pkgver = 0.5.4
+	pkgrel = 1
+	url = https://gitlab.com/lumifaza/inferno
+	arch = i686
+	arch = x86_64
+	arch = armv6h
+	arch = armv7h
+	license = GPL
+	license = AGPL
+	makedepends = cargo
+	optdepends = statime: a modern PTP daemon for linux written in rust. (preferred)
+	optdepends = linuxptp: a older PTP daemon that also works with inferno
+	source = inferno-aoip::git+https://gitlab.com/lumifaza/inferno.git#tag=04c0efe05aff5e3c90a22160c7f2da24160c3293
+	source = pipewire-inferno.conf
+	source = pipewire-override.conf
+	b2sums = d3d55150f2a2875a59cf9509cfb368030ac39aed43d446779939594b8a6bcfd7d71799b4cebfab74fa39db8258f59c306edb22b5812560fb44d054d4f41a1c29
+	b2sums = 0bcaef1062d4f645c7e8a1120593cac40974fb6c7687ea2b2023368344e4b43cd3606555aa6b31ca3e7aa5e80460457e16af6a09fb22ce30c6fdc64c0f7504ff
+	b2sums = e2c9212395c6f7abfc0cb77288baf41fa89d200e5228a64008300f7cca382a714c70d37de8d26d973d0a91c41a1f215ae96f3f31bd956c0e9ec6fb1de232ec72
+
+pkgname = inferno-aoip

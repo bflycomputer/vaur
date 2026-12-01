@@ -1,0 +1,15 @@
+pkgbase = curl-inject-opt
+	pkgdesc = run a command with modified CURL options
+	pkgver = 0.2.4
+	pkgrel = 1
+	url = http://github.com/de-vri-es/curl-inject-opt
+	arch = x86_64
+	arch = i686
+	license = BSD-2-Clause
+	makedepends = cargo
+	depends = glibc
+	depends = libgcc
+	source = curl-inject-opt-0.2.4.tar.gz::https://github.com/de-vri-es/curl-inject-opt/archive/v0.2.4.tar.gz
+	sha512sums = 8fedd1a08cf5bec48ff363a09a19936892a8088579ed69de4d5f2dbfc547846a8f152746edddcbe4cd5cd794385d1ebebd27e38cfd1961c9896a6dbfc9c3a9fe
+
+pkgname = curl-inject-opt

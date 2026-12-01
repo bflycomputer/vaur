@@ -1,0 +1,22 @@
+pkgbase = udon
+	pkgdesc = Minimalistic CLI based End to End Encrypted (E2EE) message passing tool/service.
+	pkgver = 0.065
+	pkgrel = 1
+	epoch = 1
+	url = https://github.com/treedavies/udon
+	arch = any
+	license = GPL
+	depends = openssl
+	depends = python-psutil
+	depends = python-beautifulsoup4
+	depends = python-cffi
+	depends = python-cryptography
+	depends = python-daemon
+	depends = protobuf
+	depends = python-grpcio
+	depends = python-grpcio-tools
+	depends = grpc
+	source = https://github.com/treedavies/udon/archive/refs/tags/udon-v0.065.tar.gz
+	sha256sums = 4c4eead2d9cb534ca102ec9003590ea3939a1d4b91acc3dccec07d9401f6bf29
+
+pkgname = udon

@@ -1,0 +1,19 @@
+pkgbase = ognibuild
+	pkgdesc = Detect and invoke build systems
+	pkgver = 0.2.23
+	pkgrel = 1
+	epoch = 1
+	url = https://github.com/jelmer/ognibuild
+	arch = x86_64
+	license = GPL-2.0-or-later
+	makedepends = cargo
+	depends = breezy
+	depends = glibc
+	depends = libgcc
+	depends = python
+	depends = xz
+	depends = zlib
+	source = ognibuild-0.2.23.tar.gz::https://github.com/jelmer/ognibuild/archive/refs/tags/v0.2.23.tar.gz
+	sha256sums = bbf0854cfc8ed02318ba55c4f7641f8b18fb1175765c9c31c3db30d05cbfb206
+
+pkgname = ognibuild

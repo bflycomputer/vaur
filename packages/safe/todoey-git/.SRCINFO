@@ -1,0 +1,16 @@
+pkgbase = todoey-git
+	pkgdesc = A terminal-based Todoist client built with Go and Bubble Tea
+	pkgver = r1.7b95ccc
+	pkgrel = 1
+	url = https://github.com/paulfarrow/todoey
+	arch = x86_64
+	arch = aarch64
+	license = GPL-3.0-or-later
+	makedepends = go
+	makedepends = git
+	provides = todoey
+	conflicts = todoey
+	source = todoey-git::git+https://github.com/paulfarrow/todoey.git
+	sha256sums = SKIP
+
+pkgname = todoey-git

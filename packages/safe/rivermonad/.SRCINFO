@@ -1,0 +1,63 @@
+pkgbase = rivermonad
+	pkgdesc = xmonad-style tiling window manager for the river Wayland compositor
+	pkgver = 0.4.5
+	pkgrel = 1
+	url = https://github.com/prietus/rivermonad
+	arch = x86_64
+	arch = aarch64
+	license = BSD-3-Clause
+	depends = river>=0.4
+	depends = ghc
+	depends = ghc-libs
+	depends = haskell-network
+	depends = libxkbcommon
+	optdepends = foot: the default terminal
+	optdepends = fuzzel: the default launcher (mod-p)
+	optdepends = kanshi: monitor resolution and scale, started by the session
+	optdepends = libnotify: notifications when the configuration fails to compile
+	source = rivermonad-0.4.5.tar.gz::https://github.com/prietus/rivermonad/archive/v0.4.5.tar.gz
+	sha256sums = afebbdc75d17b3ee32adbf70f619a6974ea6c9901a97264743a6e55e1e5a6eac
+
+pkgname = rivermonad
+	optdepends = foot: the default terminal
+	optdepends = fuzzel: the default launcher (mod-p)
+	optdepends = kanshi: monitor resolution and scale, started by the session
+	optdepends = libnotify: notifications when the configuration fails to compile
+	optdepends = rivermonad-dotfiles: a complete desktop configuration (run rivermonad-setup)
+
+pkgname = rivermonad-dotfiles
+	pkgdesc = A complete river + rivermonad desktop: bar, living wallpaper, widgets, launcher, screenshots
+	arch = any
+	depends = rivermonad=0.4.5
+	depends = waymobar>=0.5.0
+	depends = bgmonad
+	depends = hasklets
+	depends = shotlet>=0.1.1
+	depends = locklet
+	depends = spacelet
+	depends = polkit-gnome
+	depends = cliphist
+	depends = gammastep
+	depends = geoclue
+	depends = foot
+	depends = fuzzel
+	depends = mako
+	depends = kanshi
+	depends = libnotify
+	depends = grim
+	depends = slurp
+	depends = swappy
+	depends = wl-clipboard
+	depends = wf-recorder
+	depends = wtype
+	depends = unicode-emoji
+	depends = wireplumber
+	depends = xdg-desktop-portal-wlr
+	depends = xdg-desktop-portal-gtk
+	depends = inter-font
+	depends = noto-fonts-emoji
+	depends = ttf-material-symbols-variable
+	optdepends = powerline-fonts: Ubuntu Mono derivative Powerline, the font of foot.ini
+	optdepends = glib2: dark GTK themes set by rivermonad-setup (gsettings)
+	optdepends = firefox: the browser on Super+B
+	optdepends = waybar: the alternative bar (needs the rivermonad modules, see contrib/waybar)

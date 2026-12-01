@@ -1,0 +1,26 @@
+diff --git a/sidebarsubtitles.lua b/sidebarsubtitles.lua
+index 2665353..21b1601 100644
+--- a/sidebarsubtitles.lua
++++ b/sidebarsubtitles.lua
+@@ -315,7 +315,7 @@ local function getPath(key)
+ 
+     local fullPath
+     local isWindows = package.config:sub(1, 1) ~= '/'
+-    local seperator = isWindows and "//" or "\\"
++    local seperator = isWindows and "\\" or "/"
+ 
+     if key == "cache" then
+ 
+@@ -382,7 +382,11 @@ local function initSidebarWhenSubtitlesLoaded()
+ 
+     if not os.rename(tempPath, tempPath) then
+ 
+-        runCommand({"powershell", "-NoProfile", "-Command", "mkdir", tempPath})
++        if isWindows then
++            runCommand({"powershell", "-NoProfile", "-Command", "mkdir", tempPath})
++        else
++            runCommand({"mkdir", "-p", tempPath})
++        end
+     end
+ 
+     local args = {}

@@ -1,0 +1,18 @@
+pkgbase = getparty
+	pkgdesc = HTTP download manager with multi-parts
+	pkgver = 1.29.2
+	pkgrel = 1
+	url = https://github.com/vbauerster/getparty.git
+	arch = x86_64
+	arch = i686
+	arch = aarch64
+	license = BSD-3-Clause
+	makedepends = git
+	makedepends = go
+	depends = glibc
+	provides = getparty
+	conflicts = getparty-bin
+	source = getparty::git+https://github.com/vbauerster/getparty.git#tag=v1.29.2
+	b2sums = 66c2ac2fdb4adaab5d006ca40ab7a4eff26c0cbf38b4a874155fbd0a6c7e409001c02c3a8d0cdd1709ca0ba3b07bdd5540d1f4781469727d3f1e15c0889b4289
+
+pkgname = getparty

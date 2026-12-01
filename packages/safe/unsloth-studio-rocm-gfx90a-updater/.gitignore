@@ -1,0 +1,17 @@
+# 默认忽略全部内容，再逐项排除（白名单）需要提交的文件
+*
+
+# --- 需要提交的文件 ---
+# 本包不走 lilac，.SRCINFO 正常跟踪维护（AUR 必需；更新 PKGBUILD 后
+# makepkg --printsrcinfo 重新生成并一并提交）
+!.gitignore
+!.SRCINFO
+!PKGBUILD
+!README.md
+!LICENSE
+!nvchecker.toml
+!amd_pytorch.py
+!unsloth-updater.sh
+!unsloth-updater.service
+!unsloth-updater.timer
+!unsloth-studio-rocm-gfx90a-updater.install

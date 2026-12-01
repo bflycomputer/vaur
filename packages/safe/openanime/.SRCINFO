@@ -1,0 +1,27 @@
+pkgbase = openanime
+	pkgdesc = Unofficial OpenAnime Linux client - Compiled from source (WebGPU/Vulkan support)
+	pkgver = 1.2.0
+	pkgrel = 1
+	url = https://github.com/tuanapi/OpenAnime-Linux
+	arch = x86_64
+	arch = aarch64
+	license = MIT
+	makedepends = nodejs
+	makedepends = npm
+	makedepends = git
+	depends = gtk3
+	depends = nss
+	depends = libxss
+	depends = alsa-lib
+	depends = libxtst
+	depends = libxkbfile
+	depends = libxkbcommon
+	depends = libcups
+	depends = mesa
+	provides = openanime
+	conflicts = openanime-bin
+	options = !debug
+	source = git+https://github.com/tuanapi/OpenAnime-Linux.git#tag=v1.2.0-1
+	sha256sums = SKIP
+
+pkgname = openanime

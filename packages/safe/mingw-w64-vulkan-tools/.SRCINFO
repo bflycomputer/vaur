@@ -1,0 +1,22 @@
+pkgbase = mingw-w64-vulkan-tools
+	pkgdesc = Vulkan Utilities and Tools (mingw-w64)
+	pkgver = 1.4.341
+	pkgrel = 1
+	url = https://www.khronos.org/vulkan/
+	arch = any
+	license = custom
+	makedepends = mingw-w64-cmake
+	makedepends = python
+	makedepends = mingw-w64-vulkan-headers
+	makedepends = mingw-w64-glslang
+	makedepends = mingw-w64-spirv-tools
+	makedepends = mingw-w64-wine
+	makedepends = mingw-w64-volk
+	depends = mingw-w64-vulkan-icd-loader
+	options = !buildflags
+	options = staticlibs
+	options = !strip
+	source = https://github.com/KhronosGroup/Vulkan-Tools/archive/v1.4.341.tar.gz
+	sha256sums = a7d94a95e8c4b4331ab291638b16d1ce622cee9a1e65389790af3d3fbe2f98b7
+
+pkgname = mingw-w64-vulkan-tools

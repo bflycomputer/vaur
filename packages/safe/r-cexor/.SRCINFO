@@ -1,0 +1,26 @@
+pkgbase = r-cexor
+	pkgdesc = An R package to uncover high-resolution protein-DNA interactions in ChIP-exo replicates
+	pkgver = 1.50.0
+	pkgrel = 1
+	url = https://bioconductor.org/packages/CexoR
+	arch = any
+	license = GPL
+	depends = r
+	depends = r-genomation
+	depends = r-genomeinfodb
+	depends = r-genomicranges
+	depends = r-idr
+	depends = r-iranges
+	depends = r-rcolorbrewer
+	depends = r-rsamtools
+	depends = r-rtracklayer
+	depends = r-s4vectors
+	optdepends = r-biocgenerics
+	optdepends = r-biocstyle
+	optdepends = r-knitr
+	optdepends = r-rmarkdown
+	optdepends = r-runit
+	source = https://bioconductor.org/packages/release/bioc/src/contrib/CexoR_1.50.0.tar.gz
+	sha256sums = abe640d0478a7ab4113f214d35e1a14f9cc1e32347caa0def4c70213ac77e256
+
+pkgname = r-cexor

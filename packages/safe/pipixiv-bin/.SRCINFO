@@ -1,0 +1,21 @@
+pkgbase = pipixiv-bin
+	pkgdesc = 一个使用Compose Multiplatform开发的第三方Pixiv客户端，支持国内直连
+	pkgver = 2.7.0
+	pkgrel = 1
+	url = https://github.com/darriousliu/PiPixiv
+	arch = x86_64
+	license = MIT
+	depends = glibc
+	depends = gcc-libs
+	depends = glib2
+	depends = gtk3
+	depends = libx11
+	depends = libxcb
+	depends = freetype2
+	depends = fontconfig
+	depends = mesa-utils
+	options = !debug
+	source = https://github.com/darriousliu/PiPixiv/releases/download/v2.7.0/PiPixiv-v2.7.0-linux-x86_64.tar.gz
+	sha256sums = d5ff02d5c2a2275d3158c70d35b7170dea3ff82e05598c22cf0cccda12864014
+
+pkgname = pipixiv-bin

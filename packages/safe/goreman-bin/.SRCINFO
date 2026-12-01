@@ -1,0 +1,17 @@
+pkgbase = goreman-bin
+	pkgdesc = Procfile-based process manager (like foreman, written in Go)
+	pkgver = 0.3.19
+	pkgrel = 1
+	url = https://github.com/mattn/goreman
+	arch = x86_64
+	arch = aarch64
+	license = MIT
+	depends = glibc
+	provides = goreman
+	conflicts = goreman
+	source_x86_64 = goreman-bin-0.3.19-x86_64.tar.gz::https://github.com/mattn/goreman/releases/download/v0.3.19/goreman_v0.3.19_linux_amd64.tar.gz
+	sha256sums_x86_64 = 3a295da503fc2113620c723f2be26f1322818f53575cf85c31a605d76e97f585
+	source_aarch64 = goreman-bin-0.3.19-aarch64.tar.gz::https://github.com/mattn/goreman/releases/download/v0.3.19/goreman_v0.3.19_linux_arm64.tar.gz
+	sha256sums_aarch64 = c09b580cd8c1f8a3e90928e02608f3ead02c87656368261f7f0514f724507b93
+
+pkgname = goreman-bin

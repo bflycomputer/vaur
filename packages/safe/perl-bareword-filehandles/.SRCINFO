@@ -1,0 +1,23 @@
+pkgbase = perl-bareword-filehandles
+	pkgdesc = disables bareword filehandles
+	pkgver = 0.007
+	pkgrel = 1
+	url = https://metacpan.org/dist/bareword-filehandles
+	arch = x86_64
+	license = Artistic-1.0-Perl OR GPL-1.0-or-later
+	checkdepends = perl-extutils-makemaker
+	checkdepends = perl-pathtools
+	checkdepends = perl-test-simple
+	makedepends = perl-extutils-depends
+	makedepends = perl-extutils-makemaker
+	makedepends = perl-test-simple
+	depends = perl-b-hooks-op-check
+	depends = perl-if
+	depends = perl-xsloader
+	depends = perl>=5.8.1
+	optdepends = perl-cpan-meta
+	options = !emptydirs
+	source = https://cpan.metacpan.org/authors/id/I/IL/ILMARI/bareword-filehandles-0.007.tar.gz
+	sha256sums = 4134533716d87af8fff56e250c488ad06df0a7bff48e7cf7de63ff6bc8d9c17f
+
+pkgname = perl-bareword-filehandles

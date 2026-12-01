@@ -1,0 +1,27 @@
+pkgbase = arte-ogre
+	pkgdesc = GPU-native, non-destructive image editor
+	pkgver = 1.9.0
+	pkgrel = 1
+	url = https://github.com/visorcraft/Arte-Ogre
+	arch = x86_64
+	license = GPL-3.0-only
+	makedepends = cargo
+	makedepends = pkgconf
+	depends = gcc-libs
+	depends = glibc
+	depends = hicolor-icon-theme
+	depends = lcms2
+	depends = libx11
+	depends = libxcursor
+	depends = libxi
+	depends = libxkbcommon
+	depends = libxkbcommon-x11
+	depends = vulkan-icd-loader
+	depends = wayland
+	options = !lto
+	source = arte-ogre-1.9.0.tar.gz::https://github.com/visorcraft/Arte-Ogre/archive/refs/tags/v1.9.0.tar.gz
+	source = arte-ogre.desktop
+	sha256sums = 93b53d9c8126a3e9574ef5405778a3a9e58d366c3cf6da9adc8441c26f45a5c1
+	sha256sums = e31bb5f9f760ed48130d3a40b071858334cccdc207bb7bc06746e311d19e73f3
+
+pkgname = arte-ogre

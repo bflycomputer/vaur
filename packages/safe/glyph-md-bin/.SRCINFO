@@ -1,0 +1,18 @@
+pkgbase = glyph-md-bin
+	pkgdesc = A modern, cross-platform markdown viewer
+	pkgver = 0.28.0
+	pkgrel = 1
+	url = https://glyph-md.github.io
+	arch = x86_64
+	arch = aarch64
+	license = MIT
+	depends = webkit2gtk-4.1
+	depends = gtk3
+	provides = glyph
+	conflicts = glyph
+	source_x86_64 = https://github.com/hamidfzm/glyph/releases/download/v0.28.0/Glyph_0.28.0_amd64.deb
+	source_aarch64 = https://github.com/hamidfzm/glyph/releases/download/v0.28.0/Glyph_0.28.0_arm64.deb
+	sha256sums_x86_64 = c874fe3ca2416eb78578354365b34ec6b54d517848f2183091baa769d392baa3
+	sha256sums_aarch64 = 13c61239cfa884f59ca99a039915e729240ed2f842dd0740b0954d1bd1bae815
+
+pkgname = glyph-md-bin

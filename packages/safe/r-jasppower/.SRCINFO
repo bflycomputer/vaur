@@ -1,0 +1,17 @@
+pkgbase = r-jasppower
+	pkgdesc = Power Module for JASP
+	pkgver = 0.96.0
+	pkgrel = 1
+	url = https://github.com/jasp-stats/jaspPower
+	arch = any
+	groups = r-jasp
+	groups = r-jaspextra
+	license = GPL
+	depends = r
+	depends = r-pwr
+	depends = r-jaspbase
+	depends = r-jaspgraphs
+	source = jaspPower_0.96.0.tar.gz::https://github.com/jasp-stats/jaspPower/archive/refs/tags/v0.96.0.tar.gz
+	sha256sums = 88e3b3514cb6f2bedb20d139bb375e60b90eb504af72d3ef950fd934d6606e2e
+
+pkgname = r-jasppower

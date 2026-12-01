@@ -1,0 +1,26 @@
+pkgbase = r-ttgsea
+	pkgdesc = Tokenizing Text of Gene Set Enrichment Analysis
+	pkgver = 1.20.0
+	pkgrel = 1
+	url = https://bioconductor.org/packages/ttgsea
+	arch = any
+	license = Artistic2.0
+	depends = r
+	depends = r-data.table
+	depends = r-diagrammer
+	depends = r-keras
+	depends = r-purrr
+	depends = r-stopwords
+	depends = r-text2vec
+	depends = r-textstem
+	depends = r-tm
+	depends = r-tokenizers
+	optdepends = r-fgsea
+	optdepends = r-knitr
+	optdepends = r-reticulate
+	optdepends = r-rmarkdown
+	optdepends = r-testthat
+	source = https://bioconductor.org/packages/release/bioc/src/contrib/ttgsea_1.20.0.tar.gz
+	sha256sums = 8ee26dee624f7d174dc97fe6474d7783aa32f1d40bd9f4bda81a2760ec613ed9
+
+pkgname = r-ttgsea

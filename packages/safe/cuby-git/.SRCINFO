@@ -1,0 +1,21 @@
+pkgbase = cuby-git
+	pkgdesc = A Rubik's cube app.
+	pkgver = release.r31.g945d47e
+	pkgrel = 1
+	url = https://github.com/Cuby-Project/Cuby-Client
+	arch = any
+	license = MIT
+	makedepends = npm
+	makedepends = nvm
+	makedepends = git
+	makedepends = gendesk
+	makedepends = jq
+	depends = electron26-bin
+	provides = cuby=release
+	conflicts = cuby
+	source = cuby.git::git+https://github.com/Cuby-Project/Cuby-Client.git
+	source = cuby.sh
+	sha256sums = SKIP
+	sha256sums = dfcd6603d29c7b8d88e019b517a2e5c1a7b5ab905a0961a8b81adfa508b258b8
+
+pkgname = cuby-git

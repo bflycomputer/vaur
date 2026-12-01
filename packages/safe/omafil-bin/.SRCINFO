@@ -1,0 +1,26 @@
+pkgbase = omafil-bin
+	pkgdesc = File manager that follows your Omarchy theme
+	pkgver = 0.2.4
+	pkgrel = 1
+	url = https://github.com/dawitlabs/omafil
+	arch = x86_64
+	license = MIT
+	depends = webkit2gtk-4.1
+	depends = gtk3
+	depends = poppler
+	depends = udisks2
+	depends = xdg-utils
+	depends = libnotify
+	depends = libarchive
+	depends = glib2
+	depends = wl-clipboard
+	optdepends = omarchy: theme and editor integration
+	provides = omafil
+	conflicts = omafil
+	conflicts = omafil-git
+	options = !debug
+	options = !strip
+	source = omafil-0.2.4-x86_64.tar.gz::https://github.com/dawitlabs/omafil/releases/download/v0.2.4/omafil-0.2.4-x86_64.tar.gz
+	sha256sums = 2453277d6ec339206348c3c31bc2afc0355551ec324e1949dadf1cffd6bf9be1
+
+pkgname = omafil-bin

@@ -1,0 +1,23 @@
+pkgbase = vesselix-bin
+	pkgdesc = Lightweight local-first Docker dashboard
+	pkgver = 0.1.1
+	pkgrel = 1
+	url = https://github.com/mavxa/Vesselix
+	arch = x86_64
+	arch = aarch64
+	arch = armv7h
+	license = MIT
+	depends = docker
+	provides = vesselix
+	conflicts = vesselix
+	conflicts = vesselix-git
+	source = vesselix.service
+	sha256sums = 26b1ff5ece3a4b0c0b679ab03abaf4080882e91d987ab5b2cb313b62fd745704
+	source_x86_64 = vesselix-0.1.1-linux-x86_64.tar.gz::https://github.com/mavxa/Vesselix/releases/download/v0.1.1/vesselix-v0.1.1-linux-x86_64.tar.gz
+	sha256sums_x86_64 = 41f3f5ae3aa630f4d9ff6444b7501124e9682062afc3c39bbe7ff3519e2431f5
+	source_aarch64 = vesselix-0.1.1-linux-aarch64.tar.gz::https://github.com/mavxa/Vesselix/releases/download/v0.1.1/vesselix-v0.1.1-linux-aarch64.tar.gz
+	sha256sums_aarch64 = 158087bf1db1311f488efede7f787e38750ce818251cb00e2f46b65d64f56adb
+	source_armv7h = vesselix-0.1.1-linux-armv7h.tar.gz::https://github.com/mavxa/Vesselix/releases/download/v0.1.1/vesselix-v0.1.1-linux-armv7h.tar.gz
+	sha256sums_armv7h = 4759f935dfca7fcb7677d7c43c48a73222fea5f2cf04cc1eedce8b67e48958dc
+
+pkgname = vesselix-bin

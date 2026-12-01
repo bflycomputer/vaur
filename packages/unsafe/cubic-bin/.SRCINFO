@@ -1,0 +1,42 @@
+pkgbase = cubic-bin
+	pkgdesc = Wizard to create a customized Ubuntu Live ISO image. Cubic (Custom Ubuntu ISO Creator) is a GUI wizard to create a customized Live ISO image for Ubuntu and Debian based distributions.
+	pkgver = 2026.08.108
+	pkgrel = 1
+	url = https://github.com/PJ-Singh-001/Cubic
+	install = cubic-bin.install
+	arch = any
+	license = GPL-3.0-or-later
+	depends = bash-completion
+	depends = binwalk>=2.1.1
+	depends = cdrtools
+	depends = gtksourceview3
+	depends = gtksourceview4
+	depends = hicolor-icon-theme
+	depends = mkinitcpio
+	depends = libisoburn>=1.4.8
+	depends = polkit>=124
+	depends = python>=3.6.
+	depends = python-gobject
+	depends = python-magic>=0.4.15
+	depends = python-packaging>=17.1
+	depends = python-pydbus>=0.6.0
+	depends = python-pyicu>=1.9.8
+	depends = qemu-audio-jack
+	depends = rsync
+	depends = squashfs-tools
+	depends = syslinux>=6.03
+	depends = python-argcomplete
+	depends = python-pexpect
+	depends = python-psutil
+	depends = python-pyinotify
+	depends = python-yaml
+	depends = vte3
+	depends = dpkg
+	options = !strip
+	options = !emptydirs
+	source = cubic_2026.08.108-release~202608210008~ubuntu22.04.1_all.deb
+	source = cubic_wizard.patch
+	sha512sums = c1ea54e3b000264ab9d1a85af0ff535e0b89f3bb7b4560310061da9fe144f465607b2cecdfe310c17e26ecc2ee8c440b6cb9ec6705b0d04f0517cba160e81825
+	sha512sums = cec84fa3efaec5523d33d6b16f6fe68e7ed8a69ed157bec2fbe6eac9388c3f8c629d3ad243944911283a07423b04a8dc20db7c97174bd8d477361da95e62abc1
+
+pkgname = cubic-bin

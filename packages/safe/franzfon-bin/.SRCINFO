@@ -1,0 +1,25 @@
+pkgbase = franzfon-bin
+	pkgdesc = FRANZFON VoIP Softphone (prebuilt binary from vendor)
+	pkgver = 1.11.2
+	pkgrel = 1
+	url = https://franzfon.de
+	arch = x86_64
+	license = MIT
+	license = custom
+	options = !strip
+	options = !emptydirs
+	depends = gtk3
+	depends = libnotify
+	depends = nss
+	depends = libxss
+	depends = libxtst
+	depends = xdg-utils
+	depends = at-spi2-core
+	depends = util-linux-libs
+	depends = libsecret
+	depends = alsa-lib
+	optdepends = libayatana-appindicator: system tray icon support
+	source = FRANZFON-1.11.2-amd64.deb::https://franzfon.de/updates/linux/FRANZFON-1.11.2-amd64.deb
+	sha512sums = f33c02e6d31ebaf568de1a8d96ec0ea49caa2d4635fd708334d3cfdc505f79be228a52313ab3bb8310593dbf608c6688127250b8583e534731bee3574610cf49
+
+pkgname = franzfon-bin

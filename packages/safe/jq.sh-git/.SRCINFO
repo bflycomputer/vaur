@@ -1,0 +1,22 @@
+pkgbase = jq.sh-git
+	pkgdesc = jq-in-shell integration library
+	pkgver = 2.0.0.r0.g95d9fa4
+	pkgrel = 1
+	url = https://gitlab.com/stefanwimmer128/jq.sh
+	arch = any
+	license = MPL2
+	checkdepends = shellcheck
+	checkdepends = shellspec
+	makedepends = git
+	makedepends = getoptions-ng
+	makedepends = yq
+	depends = sh
+	depends = jq
+	depends = moreutils
+	optdepends = yq: Adds support for yq, xq and tomlq
+	provides = jq.sh
+	conflicts = jq.sh
+	source = jq.sh::git+https://gitlab.com/stefanwimmer128/jq.sh.git
+	sha256sums = SKIP
+
+pkgname = jq.sh-git

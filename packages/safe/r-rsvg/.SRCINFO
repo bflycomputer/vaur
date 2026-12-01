@@ -1,0 +1,28 @@
+pkgbase = r-rsvg
+	pkgdesc = Render SVG Images into PDF, PNG, (Encapsulated) PostScript, or Bitmap Arrays
+	pkgver = 2.7.0
+	pkgrel = 1
+	url = https://cran.r-project.org/package=rsvg
+	arch = x86_64
+	license = MIT
+	checkdepends = r-magick
+	checkdepends = r-png
+	checkdepends = r-testthat
+	depends = cairo
+	depends = glib2
+	depends = librsvg
+	depends = r
+	optdepends = r-ggplot2
+	optdepends = r-knitr
+	optdepends = r-magick
+	optdepends = r-png
+	optdepends = r-rmarkdown
+	optdepends = r-spelling
+	optdepends = r-svglite
+	optdepends = r-testthat
+	optdepends = r-webp
+	source = https://cran.r-project.org/src/contrib/rsvg_2.7.0.tar.gz
+	md5sums = ca3fd0083f2d37e453805fe2d986a4f3
+	b2sums = c8751b376595968e0c996dedf7eccfe32411d12359b83617df6c03ef64589bf82239e01cce7eac8bc58895e9143790361fa35c83a250488b51e64239ffe034d1
+
+pkgname = r-rsvg

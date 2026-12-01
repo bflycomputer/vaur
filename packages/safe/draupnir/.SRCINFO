@@ -1,0 +1,27 @@
+pkgbase = draupnir
+	pkgdesc = A Matrix moderation bot
+	pkgver = 3.2.0
+	pkgrel = 1
+	url = https://github.com/the-draupnir-project/Draupnir
+	arch = x86_64
+	license = AFL-3.0
+	license = Apache-2.0
+	license = CC-BY-SA-4.0
+	license = CC0-1.0
+	makedepends = git
+	makedepends = gcc
+	makedepends = nodejs-lts-krypton
+	makedepends = corepack
+	makedepends = npm
+	depends = nodejs-lts-krypton
+	depends = node-gyp
+	depends = nodejs-bindings
+	conflicts = draupnir
+	options = !debug
+	options = !zipman
+	options = !purge
+	options = lto
+	source = draupnir::git+https://github.com/the-draupnir-project/Draupnir.git#tag=v3.2.0
+	sha256sums = dbad9d17440d180bd68eb7a0ae78c105c4b6b442c6b5bd80b8f29c3697a15d01
+
+pkgname = draupnir

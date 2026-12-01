@@ -1,0 +1,19 @@
+pkgbase = ia-get-bin
+	pkgdesc = File downloader for archive.org
+	pkgver = 0.1.4
+	pkgrel = 1
+	url = https://github.com/wimpysworld/ia-get
+	arch = x86_64
+	arch = aarch64
+	license = MIT
+	depends = gcc-libs
+	depends = glibc
+	provides = ia-get
+	conflicts = ia-get
+	options = !strip
+	source_x86_64 = https://github.com/wimpysworld/ia-get/releases/download/0.1.4/ia-get-0.1.4-x86_64-unknown-linux-gnu.tar.gz
+	sha256sums_x86_64 = 96bc1c5b8e7dfae9e6fb6362f2c80884b90d837e1486c835cfac8c98ffd57186
+	source_aarch64 = https://github.com/wimpysworld/ia-get/releases/download/0.1.4/ia-get-0.1.4-aarch64-unknown-linux-gnu.tar.gz
+	sha256sums_aarch64 = 31e6bdb8d2b6b5dfd4797b4f9f3aa6ea29253d0e615597077d1f3c1b1054ce5f
+
+pkgname = ia-get-bin

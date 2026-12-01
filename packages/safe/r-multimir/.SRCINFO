@@ -1,0 +1,25 @@
+pkgbase = r-multimir
+	pkgdesc = Integration of multiple microRNA-target databases with their disease and drug associations
+	pkgver = 1.34.0
+	pkgrel = 1
+	url = https://bioconductor.org/packages/multiMiR
+	arch = any
+	license = MIT
+	checkdepends = r-testthat
+	depends = r-annotationdbi
+	depends = r-biocgenerics
+	depends = r-dplyr
+	depends = r-purrr
+	depends = r-rcurl
+	depends = r-tibble
+	depends = r-xml
+	optdepends = r-biocstyle
+	optdepends = r-edger
+	optdepends = r-knitr
+	optdepends = r-rmarkdown
+	optdepends = r-testthat
+	source = https://bioconductor.org/packages/release/bioc/src/contrib/multiMiR_1.34.0.tar.gz
+	md5sums = d005ef6d82b7adc890760c02eb7f2969
+	b2sums = 410aace2953ec43b3f19fa5cae9ce025845f3965e0c9a8e1bfc67ebe1c6287c3dab72b0cfa912845ae426518ef979822c9fda337db374c12694fe36e7d725199
+
+pkgname = r-multimir

@@ -1,0 +1,13 @@
+post_install() {
+    udevadm control --reload-rules
+    udevadm trigger --subsystem-match=input
+    echo ""
+    echo ">>> z13gui-plus installed disabled so it can coexist with upstream."
+    echo ">>> After selecting the Plus controller, enable the GUI with:"
+    echo ">>>   systemctl --user enable --now z13gui-plus.service"
+}
+
+post_upgrade() {
+    udevadm control --reload-rules
+    udevadm trigger --subsystem-match=input
+}

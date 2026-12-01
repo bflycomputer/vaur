@@ -1,0 +1,37 @@
+pkgbase = python-spherical_geometry
+	pkgdesc = Python based tools for spherical geometry
+	pkgver = 1.4.0
+	pkgrel = 1
+	url = http://www.stsci.edu/resources/software_hardware/stsci_python
+	arch = i686
+	arch = x86_64
+	license = BSD-3-Clause
+	checkdepends = python-pytest-astropy-header
+	checkdepends = python-gwcs
+	makedepends = python-setuptools-scm>=3.6
+	makedepends = python-build
+	makedepends = python-installer
+	makedepends = qd>=2.3.24
+	makedepends = python-numpy>=2.0.0
+	makedepends = python-sphinx-automodapi
+	makedepends = python-numpydoc
+	source = https://files.pythonhosted.org/packages/source/s/spherical_geometry/spherical_geometry-1.4.0.tar.gz
+	source = fix_typo.patch
+	source = fix_doc_warning.patch
+	source = revert-inside-png-path.patch
+	md5sums = 7c2b1b9968218df419838b156252e97c
+	md5sums = 376f76ebdf3c52048a113c386c091210
+	md5sums = fed5395d45a2275ccd5e0d63956ecddf
+	md5sums = ad61482f989d4df861753edc5af0f920
+
+pkgname = python-spherical_geometry
+	depends = python>=3.11
+	depends = python-numpy>=1.25
+	depends = qd>=2.3.24
+	depends = python-astropy>=5.2.0
+	optdepends = python-astropy>=5.2.0: wcs
+	optdepends = python-spherical_geometry-doc: Documentation for Spherical Geometry Toolkit
+
+pkgname = python-spherical_geometry-doc
+	pkgdesc = Documentation for Python Spherical Geometry Toolkit
+	arch = any

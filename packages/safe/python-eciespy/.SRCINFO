@@ -1,0 +1,17 @@
+pkgbase = python-eciespy
+	pkgdesc = Elliptic Curve Integrated Encryption Scheme for secp256k1 in Python
+	pkgver = 0.4.7
+	pkgrel = 1
+	url = https://github.com/ecies/py
+	arch = any
+	license = MIT
+	makedepends = python-build
+	makedepends = python-installer
+	makedepends = python-poetry-core
+	makedepends = python-wheel
+	depends = python-coincurve
+	depends = python-eth-keys
+	source = py-0.4.7.tar.gz::https://github.com/ecies/py/archive/v0.4.7.tar.gz
+	sha512sums = 953ea57946f65e2be8072a21b5a1787bb79b9efa9a26d5c35a592543b1d0fd29255e377dbcb8db38b0a40a9dc773f3b8bc951ea2a3c59e003a9c0e0dd348f54e
+
+pkgname = python-eciespy

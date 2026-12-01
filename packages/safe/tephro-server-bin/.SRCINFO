@@ -1,0 +1,26 @@
+pkgbase = tephro-server-bin
+	pkgdesc = Self-hosted group chat server: text, voice, video and screen sharing in one binary (release build)
+	pkgver = 0.24.0
+	pkgrel = 1
+	url = https://tephro.chat
+	arch = x86_64
+	arch = aarch64
+	license = AGPL-3.0-or-later
+	provides = tephro-server
+	conflicts = tephro-server
+	options = !strip
+	options = !debug
+	source = tephro-server.service
+	source = tephro-server@.service
+	source = tephro-server.sysusers
+	source = tephro-server.tmpfiles
+	sha256sums = 3ebba40ea53fcb7a071c46e2f176732fcde797d596b15520ad93278438bc0c26
+	sha256sums = dcf28b77b8404f020330827acf5c827f610a816d3d2189d1af584b896028d045
+	sha256sums = cd0cfdf2590d83d352a028e6ad1bf9c7bcddfabc43bce665d74ba4b2b3dcbde7
+	sha256sums = d2058578c4b27880a4fd6cedfe3956e9591c7afd240e11f8c78b55b4f3ceb57e
+	source_x86_64 = tephro-0.24.0-linux-amd64::https://gitlab.com/encenillo/tephro/-/releases/server%2Fv0.24.0/downloads/tephro-0.24.0-linux-amd64
+	sha256sums_x86_64 = 9e063793b06780498bd8f497ba5028664f806bc7db60982e03883fa72aa8b555
+	source_aarch64 = tephro-0.24.0-linux-arm64::https://gitlab.com/encenillo/tephro/-/releases/server%2Fv0.24.0/downloads/tephro-0.24.0-linux-arm64
+	sha256sums_aarch64 = 97e7e8cc03a0fedb8ba62a6dae16997c3ed49468723349efd16a9e977eb88d10
+
+pkgname = tephro-server-bin

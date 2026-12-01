@@ -1,0 +1,26 @@
+pkgbase = aros-tools-bin
+	pkgdesc = Reproducible host-side build and development tools for AROS
+	pkgver = 0.6.17
+	pkgrel = 1
+	url = https://github.com/metaneutrons/aros-tools
+	arch = x86_64
+	arch = aarch64
+	license = GPL-3.0-or-later
+	depends = glibc
+	depends = gcc-libs
+	depends = ca-certificates
+	depends = cmake
+	depends = curl
+	depends = git
+	depends = ninja
+	depends = patch
+	depends = python
+	provides = aros-tools
+	conflicts = aros-tools
+	options = !strip
+	source_x86_64 = https://github.com/metaneutrons/aros-tools/releases/download/v0.6.17/aros-tools-v0.6.17-x86_64-unknown-linux-gnu.tar.gz
+	sha256sums_x86_64 = edc2709c81c8e7e5027edd49de26449a84bd37be078eab32bc9172666bf84086
+	source_aarch64 = https://github.com/metaneutrons/aros-tools/releases/download/v0.6.17/aros-tools-v0.6.17-aarch64-unknown-linux-gnu.tar.gz
+	sha256sums_aarch64 = b8168c3e07e6d14a1d54c46db948f0b2ca6890c58882514c03c74f0f1f717838
+
+pkgname = aros-tools-bin

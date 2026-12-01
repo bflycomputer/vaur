@@ -1,0 +1,30 @@
+pkgbase = xilinx-qdma-git
+	pkgdesc = Xilinx PCI Express Multi Queue DMA (QDMA) driver for high-performance direct memory access (DMA) via PCI Express with UltraScale+ devices and beyond
+	pkgver = 20260504
+	pkgrel = 1
+	url = https://xilinx.github.io/dma_ip_drivers/master/QDMA/linux-kernel/html/index.html
+	arch = i686
+	arch = x86_64
+	license = BSD-3-Clause AND GPL-2.0-only
+	makedepends = linux-headers=6.19.11.arch1-1
+	makedepends = git
+	depends = linux=6.19.11.arch1-1
+	depends = libaio
+	source = git+https://github.com/Xilinx/dma_ip_drivers.git
+	source = patch_access_common_h
+	source = patch_app_dmaxfer
+	source = patch_driver_makefile
+	source = patch_driver_src_makefile
+	source = patch_driver_thread_c
+	source = patch_driver_xdev_h
+	source = patch_makefile
+	sha256sums = SKIP
+	sha256sums = 35d2c2b2dae14426e40fcd7b8f8f06513283356b40a8cfbd2b76c0a718250ca9
+	sha256sums = 130b0a798d950bba2234774e5a76db5114cc968e3a742edd39e42b0b69ce4f28
+	sha256sums = 892b02660a049562697f71f443767a12c25da5303969af059d865b099b174dee
+	sha256sums = 5751c45e82f9c20b1f5f407f4f74a2214ba9fabde209176960ae8dce62fd1867
+	sha256sums = 5be29e1916e604dac0f808b728bd2fbfec6102a6e2b8cf0cc8a47de7c4525ccc
+	sha256sums = b19c92ec8c1bb33186823f4c4a60d1408f1f7be77990642678f4f53f1097e382
+	sha256sums = 395d581f1bd23ae35aab0a627292703f489aa094eddbab89a80b0bfd20dd4e7e
+
+pkgname = xilinx-qdma-git

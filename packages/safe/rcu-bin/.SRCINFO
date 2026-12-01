@@ -1,0 +1,15 @@
+pkgbase = rcu-bin
+	pkgdesc = reMarkable Connection Utility (RCU)
+	pkgver = 4.0.34
+	pkgrel = 2
+	url = http://www.davisr.me/projects/rcu/
+	arch = x86_64
+	license = AGPL3
+	depends = gcc-libs
+	depends = zlib
+	source = local://rcu-4.0.34-archlinux.tar.gz
+	source = rcu.desktop
+	sha256sums = 2f9ae6456966cb56acfdc014ec1bfa736e28ed3485dba91a3c2e46aa0d6256e9
+	sha256sums = b2c876686d260b2b55553e00d0870e55d1f4fd23b60ba88e6767770e4aae1c5c
+
+pkgname = rcu-bin

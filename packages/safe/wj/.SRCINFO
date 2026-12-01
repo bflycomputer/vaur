@@ -1,0 +1,19 @@
+pkgbase = wj
+	pkgdesc = Cross-project daily task & time tracker via an append-only TSV event log
+	pkgver = 0.12.30
+	pkgrel = 1
+	url = https://github.com/Katestheimeno/wj
+	arch = x86_64
+	arch = aarch64
+	license = Apache-2.0
+	makedepends = go
+	depends = bash
+	depends = gawk
+	depends = git
+	depends = sed
+	depends = util-linux
+	depends = coreutils
+	source = wj-0.12.30.tar.gz::https://github.com/Katestheimeno/wj/archive/refs/tags/v0.12.30.tar.gz
+	sha256sums = 4b547c10f9fec21f86ee2ba0296c4a05c574857858092ff9af0185baa3dd93b7
+
+pkgname = wj

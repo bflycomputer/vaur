@@ -1,0 +1,24 @@
+pkgbase = argos
+	pkgdesc = Light weight front-end for Mopidy music server
+	pkgver = 1.18.1
+	pkgrel = 1
+	url = https://github.com/orontee/argos
+	install = argos.install
+	arch = x86_64
+	license = GPL-3.0-or-later
+	makedepends = git
+	makedepends = meson
+	makedepends = python
+	depends = glib2
+	depends = gobject-introspection-runtime
+	depends = gtk3
+	depends = python-aiohttp
+	depends = python-colorlog
+	depends = python-expandvars
+	depends = python-gobject
+	depends = python-pyxdg
+	depends = python-zeroconf
+	source = argos-1.18.1.tar.gz::https://github.com/orontee/argos/archive/refs/tags/v1.18.1.tar.gz
+	sha256sums = 6d76c7af7807a62c8aa462f0ec7699cc2bb4474ce5e4323c2827e456f816cf87
+
+pkgname = argos

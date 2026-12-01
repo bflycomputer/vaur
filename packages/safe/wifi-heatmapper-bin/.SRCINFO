@@ -1,0 +1,19 @@
+pkgbase = wifi-heatmapper-bin
+	pkgdesc = Measure Wi-Fi signal strength and throughput and draw heat maps on a floor plan (prebuilt AppImage)
+	pkgver = 0.9.0
+	pkgrel = 1
+	url = https://github.com/hnykda/wifi-heatmapper
+	arch = x86_64
+	license = MIT
+	depends = fuse2
+	depends = webkit2gtk-4.1
+	depends = networkmanager
+	depends = iw
+	optdepends = iperf3: throughput (speed) measurement against an iperf3 server
+	provides = wifi-heatmapper
+	conflicts = wifi-heatmapper
+	options = !strip
+	source_x86_64 = wifi-heatmapper-bin-0.9.0.AppImage::https://github.com/hnykda/wifi-heatmapper/releases/download/v0.9.0/WiFi.Heatmapper_0.9.0_amd64.AppImage
+	sha256sums_x86_64 = b4091465ad7f78c260ffa51e66237f3efd5c72046d77345a5cb72794a5dbd3bc
+
+pkgname = wifi-heatmapper-bin

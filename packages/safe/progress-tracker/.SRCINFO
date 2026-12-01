@@ -1,0 +1,25 @@
+pkgbase = progress-tracker
+	pkgdesc = Simple kanban-style task organiser made in Adwaita style
+	pkgver = 1.7.2
+	pkgrel = 1
+	url = https://github.com/smolBlackCat/progress-tracker
+	arch = x86_64
+	license = MIT
+	makedepends = cmake
+	makedepends = catch2
+	makedepends = git
+	depends = libadwaita
+	depends = gtkmm-4.0
+	depends = tinyxml2
+	depends = glib2
+	depends = glibc
+	depends = gcc-libs
+	depends = hicolor-icon-theme
+	depends = libsigc++-3.0
+	depends = glibmm-2.68
+	depends = spdlog
+	depends = fmt
+	source = progress-tracker-1.7.2::git+https://github.com/smolBlackCat/progress-tracker.git#tag=v1.7.2
+	sha256sums = SKIP
+
+pkgname = progress-tracker

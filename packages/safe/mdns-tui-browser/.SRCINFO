@@ -1,0 +1,17 @@
+pkgbase = mdns-tui-browser
+	pkgdesc = A terminal-based mDNS service browser
+	pkgver = 1.48.0
+	pkgrel = 1
+	url = https://github.com/hrzlgnm/mdns-tui-browser
+	arch = x86_64
+	license = MIT
+	makedepends = cargo
+	makedepends = cargo-auditable
+	makedepends = git
+	makedepends = rust
+	options = !strip
+	options = !emptydirs
+	source = mdns-tui-browser-1.48.0.tar.gz::https://github.com/hrzlgnm/mdns-tui-browser/archive/refs/tags/v1.48.0.tar.gz
+	sha256sums = b3de6fa2ea5e287c55c27d1bfd999d9a4d599b961e63cc4eb9f0573518a65044
+
+pkgname = mdns-tui-browser

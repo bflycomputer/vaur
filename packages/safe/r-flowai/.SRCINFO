@@ -1,0 +1,24 @@
+pkgbase = r-flowai
+	pkgdesc = Automatic and interactive quality control for flow cytometry data
+	pkgver = 1.42.0
+	pkgrel = 1
+	url = https://bioconductor.org/packages/flowAI
+	arch = any
+	license = GPL
+	depends = r
+	depends = r-changepoint
+	depends = r-flowcore
+	depends = r-ggplot2
+	depends = r-knitr
+	depends = r-plyr
+	depends = r-rcolorbrewer
+	depends = r-reshape2
+	depends = r-rmarkdown
+	depends = r-scales
+	optdepends = r-biocstyle
+	optdepends = r-shiny
+	optdepends = r-testthat
+	source = https://bioconductor.org/packages/release/bioc/src/contrib/flowAI_1.42.0.tar.gz
+	sha256sums = 447f6eda2b187e1334b7ad83b2d9972f31525c38ef2f65915bec1bb0f47e597e
+
+pkgname = r-flowai

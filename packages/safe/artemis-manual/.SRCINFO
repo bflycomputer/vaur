@@ -1,0 +1,22 @@
+pkgbase = artemis-manual
+	pkgdesc = Radio Signals Recognition Manual
+	pkgver = 4.2.0
+	pkgrel = 2
+	url = https://github.com/AresValley/Artemis
+	arch = any
+	license = GPL-3.0-only
+	makedepends = python-build
+	makedepends = python-installer
+	makedepends = python-setuptools
+	makedepends = python-wheel
+	depends = hicolor-icon-theme
+	depends = pyside6
+	depends = python
+	depends = python-packaging
+	depends = python-peewee
+	depends = python-requests
+	depends = qt6-multimedia
+	source = artemis-manual-4.2.0.tar.gz::https://github.com/AresValley/Artemis/archive/v4.2.0.tar.gz
+	sha256sums = 8bad04d4c6297a5890ad70915d2b92e557409acaf7908aacbb55ec5586eac6a9
+
+pkgname = artemis-manual

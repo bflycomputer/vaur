@@ -1,0 +1,18 @@
+pkgbase = athens
+	pkgdesc = A proxy server for the Go Modules download API
+	pkgver = 0.20.0
+	pkgrel = 1
+	url = https://github.com/gomods/athens
+	arch = x86_64
+	arch = aarch64
+	license = MIT
+	makedepends = git
+	makedepends = go
+	depends = glibc
+	source = athens::git+https://github.com/gomods/athens#commit=cf5846b?signed
+	source = athens.service
+	validpgpkeys = 968479A1AFF927E37D1A566BB5690EEEBB952194
+	b2sums = 4ad05d694c6f5c6475224d9b65695d6bbeaeb2a29619151e689e07c378c457007e8b55dab125e6af7b27a6e0800b74618010e6e2edc5cc063bf440c90d0d1e17
+	b2sums = 06e0bd59d00f8b2ff462a297a502b8fd78e4742c62c847b146d92eea4e777430256d6b458f33af862a00eeb55a489567adf87e53cd72998e23eb7e7c45abaf59
+
+pkgname = athens

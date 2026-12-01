@@ -1,0 +1,33 @@
+version = 1
+
+[[annotations]]
+path = [
+    "PKGBUILD",
+    "README.md",
+    "keys/**",
+    ".SRCINFO",
+    ".nvchecker.toml",
+    "*.install",
+    "*.sysusers",
+    "*.tmpfiles",
+    "*.logrotate",
+    "*.pam",
+    "*.service",
+    "*.socket",
+    "*.timer",
+    "*.desktop",
+    "*.hook",
+]
+SPDX-FileCopyrightText = "Arch Linux contributors"
+SPDX-License-Identifier = "0BSD"
+
+[[annotations]]
+path = [
+    "0001-Allow-to-override-Qt-platformtheme.patch",
+    "0001-Don-t-terminate-session-on-logout.patch",
+    "0001-Load-mouse-and-touchpad-managers-only-on-X11.patch",
+    "0001-Start-kglobalacceld-on-login.patch",
+    "fix-build.patch",
+]
+SPDX-FileCopyrightText = "cutefish-core contributors"
+SPDX-License-Identifier = "GPL-3.0-or-later"

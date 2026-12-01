@@ -1,0 +1,14 @@
+pkgbase = pypy3-dill
+	pkgdesc = serialize all of python
+	pkgver = 0.4.1
+	pkgrel = 1
+	url = https://github.com/uqfoundation/dill
+	arch = any
+	license = MIT
+	makedepends = pypy3-setuptools
+	depends = pypy3
+	optdepends = python-objgraph: graph support
+	source = https://github.com/uqfoundation/dill/archive/0.4.1/dill-0.4.1.tar.gz
+	sha512sums = 288a1dd6b72db0d45a00373851ab819366576d970876aac1cc0c79966b182420368c05e8e38316a60938fea1cc714800aa2a491a30dd454e0ddad8e1134217e4
+
+pkgname = pypy3-dill

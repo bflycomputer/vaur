@@ -1,0 +1,20 @@
+pkgbase = r-repviz
+	pkgdesc = Replicate oriented Visualization of a genomic region
+	pkgver = 1.28.0
+	pkgrel = 1
+	url = https://bioconductor.org/packages/RepViz
+	arch = any
+	license = GPL
+	depends = r
+	depends = r-biomart
+	depends = r-genomicranges
+	depends = r-iranges
+	depends = r-rsamtools
+	depends = r-s4vectors
+	optdepends = r-knitr
+	optdepends = r-rmarkdown
+	optdepends = r-testthat
+	source = https://bioconductor.org/packages/release/bioc/src/contrib/RepViz_1.28.0.tar.gz
+	sha256sums = 9d62b0e2bce229ad3f664b0201f265be5296190ddac3e92af4f9d42ee7f67dda
+
+pkgname = r-repviz

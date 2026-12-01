@@ -1,0 +1,16 @@
+pkgbase = maestro-dev
+	pkgdesc = End-to-end testing for Mobile and Web apps
+	pkgver = 2.12.1
+	pkgrel = 1
+	url = https://maestro.dev
+	arch = any
+	license = Apache-2.0
+	depends = java-runtime-headless>=17
+	depends = bash
+	provides = maestro
+	conflicts = maestro-bin
+	conflicts = maestro
+	source = maestro-2.12.1.zip::https://github.com/mobile-dev-inc/maestro/releases/download/cli-2.12.1/maestro.zip
+	sha256sums = 54dbb0716425626604973cbb374c585ca30272375d9ce15177a1152765ddd9d7
+
+pkgname = maestro-dev

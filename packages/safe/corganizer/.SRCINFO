@@ -1,0 +1,17 @@
+pkgbase = corganizer
+	pkgdesc = A blazing fast CLI tool to automatically organize your cluttered files
+	pkgver = 2.0.0
+	pkgrel = 1
+	url = https://github.com/zedxihan/corganizer
+	arch = x86_64
+	arch = aarch64
+	license = MIT
+	makedepends = gcc
+	makedepends = make
+	depends = glibc
+	provides = corganizer
+	conflicts = corganizer-git
+	source = https://github.com/zedxihan/corganizer/archive/refs/tags/v2.0.0.tar.gz
+	sha256sums = 365d5d0eb183a6971380011e7c23576069aa06a397b0a6ef2cd800c58c1059e5
+
+pkgname = corganizer

@@ -1,0 +1,15 @@
+pkgbase = sonido
+	pkgdesc = A sleek, terminal-based music player written in Rust
+	pkgver = 1.10.0
+	pkgrel = 1
+	url = https://github.com/desyatkoff/sonido
+	arch = x86_64
+	license = GPL-3.0-or-later
+	makedepends = rust
+	depends = gcc-libs
+	depends = glibc
+	depends = alsa-lib
+	source = https://github.com/desyatkoff/sonido/archive/refs/tags/v1.10.0.tar.gz
+	sha256sums = 527340b591628df37f4f4d6788fa2d4b6191d42fdbb9d1a1e45250ceb202d37d
+
+pkgname = sonido

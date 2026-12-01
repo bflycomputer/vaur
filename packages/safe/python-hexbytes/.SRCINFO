@@ -1,0 +1,16 @@
+pkgbase = python-hexbytes
+	pkgdesc = Python bytes subclass that decodes hex, with a readable console output
+	pkgver = 2.0.0
+	pkgrel = 1
+	url = https://github.com/ethereum/hexbytes
+	arch = any
+	license = MIT
+	makedepends = python-build
+	makedepends = python-installer
+	makedepends = python-setuptools
+	makedepends = python-wheel
+	depends = python
+	source = hexbytes-2.0.0.tar.gz::https://github.com/ethereum/hexbytes/archive/v2.0.0.tar.gz
+	sha512sums = 2e0e3b22f59f3cd342c13277cc70cbb225d6534a3db763b67e115165d8db96000067435eb9e9913786cf5be4eb19cb46428bf0a48b1f0447322daddd31225aea
+
+pkgname = python-hexbytes

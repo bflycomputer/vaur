@@ -1,0 +1,25 @@
+pkgbase = tinspec-bin
+	pkgdesc = Request-testing tool for backend developers — spec-driven endpoints, request chains, automated auth
+	pkgver = 0.1.0preview.11
+	pkgrel = 1
+	url = https://tinspec.dev
+	arch = x86_64
+	license = AGPL-3.0-only
+	depends = webkit2gtk-4.1
+	depends = gtk3
+	depends = cairo
+	depends = gdk-pixbuf2
+	depends = glib2
+	depends = hicolor-icon-theme
+	depends = libsoup3
+	depends = openssl
+	optdepends = xdg-desktop-portal-gtk: native file/folder pickers
+	optdepends = org.freedesktop.secrets: store auth secrets in the system keyring
+	provides = tinspec
+	conflicts = tinspec
+	options = !strip
+	options = !debug
+	source = https://tinspec.dev/releases/Tinspec_0.1.0-preview.11_amd64.deb
+	sha256sums = ad3a28f353dcb5d344f70bbfc03541f8414c10f4bdef36c78e784a12c704d272
+
+pkgname = tinspec-bin

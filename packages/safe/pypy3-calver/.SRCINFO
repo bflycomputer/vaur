@@ -1,0 +1,15 @@
+pkgbase = pypy3-calver
+	pkgdesc = Setuptools extension for CalVer package versions
+	pkgver = 2025.10.20
+	pkgrel = 1
+	url = https://github.com/di/calver
+	arch = any
+	license = Apache-2.0
+	makedepends = pypy3-build
+	makedepends = pypy3-installer
+	makedepends = pypy3-setuptools
+	depends = pypy3
+	source = calver-2025.10.20.tar.gz::https://github.com/di/calver/archive/2025.10.20.tar.gz
+	sha512sums = 248add922c0dbbb13928dd5568494715a515fe0815057115751d668c77f55aa7e0a258018ac2c2af853b363a0d0ea59652f636f6f72f8665d0ca6ac036311ba3
+
+pkgname = pypy3-calver

@@ -1,0 +1,18 @@
+pkgbase = python-machine68k
+	pkgdesc = Cython binding for a m68k system emulator
+	pkgver = 0.4.1
+	pkgrel = 1
+	url = https://github.com/cnvogelg/machine68k
+	arch = x86_64
+	license = GPL-2.0-only
+	makedepends = cython
+	makedepends = python-build
+	makedepends = python-installer
+	makedepends = python-setuptools
+	makedepends = python-setuptools-scm
+	makedepends = python-wheel
+	depends = python
+	source = machine68k-0.4.1.tar.gz::https://files.pythonhosted.org/packages/source/m/machine68k/machine68k-0.4.1.tar.gz
+	sha256sums = a58ae3f0f5f32639296e7eaf564f2aa96852462078e35b0c6d8e714d2510a9cb
+
+pkgname = python-machine68k

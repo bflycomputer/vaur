@@ -1,0 +1,24 @@
+pkgbase = python-nllw
+	pkgdesc = Simultaneous Machine Translation (SimulMT) with NLLB model optimization — NoLanguageLeftWaiting
+	pkgver = 0.1.6
+	pkgrel = 2
+	url = https://github.com/QuentinFuxa/NoLanguageLeftWaiting
+	arch = any
+	license = MIT
+	makedepends = python-build
+	makedepends = python-installer
+	makedepends = python-setuptools
+	makedepends = python-setuptools-scm
+	makedepends = python-wheel
+	depends = python
+	depends = python-pytorch
+	depends = python-transformers
+	depends = python-huggingface-hub
+	depends = python-pandas
+	optdepends = python-ctranslate2: faster CPU/GPU inference backend
+	optdepends = python-textual: interactive demo TUI
+	optdepends = python-bertviz: attention visualization
+	source = https://files.pythonhosted.org/packages/d5/8f/6f34851f73156bb0289d962d1588de49bf5170dc1ff245c086f90e2b6076/nllw-0.1.6.tar.gz
+	sha256sums = b68196b9a7e8f981fc5b57b3cea5e7db166e3dfd0371ab0444e1046d735541c6
+
+pkgname = python-nllw

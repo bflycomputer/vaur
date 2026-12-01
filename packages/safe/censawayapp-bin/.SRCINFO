@@ -1,0 +1,17 @@
+pkgbase = censawayapp-bin
+	pkgdesc = Censaway VPN Client
+	pkgver = 1.3.3
+	pkgrel = 1
+	url = https://github.com/Censaway/CensawayApp
+	arch = x86_64
+	license = MIT
+	depends = webkit2gtk
+	depends = gtk3
+	depends = libayatana-appindicator
+	provides = censaway
+	options = !strip
+	options = !debug
+	source = censawayapp-bin-1.3.3::https://github.com/Censaway/CensawayApp/releases/download/v1.3.3/Censaway_v1.3.3_linux_amd64
+	sha256sums = 5539e646e7761465285cb81f59192dee3586e274733c508b9d5c5b89caf3efc0
+
+pkgname = censawayapp-bin

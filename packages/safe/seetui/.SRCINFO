@@ -1,0 +1,16 @@
+pkgbase = seetui
+	pkgdesc = see (Service Event Extraction) is a TUI based tool to lookup logs from services (systemd)
+	pkgver = 0.1.7
+	pkgrel = 1
+	url = https://github.com/NustyFrozen/SEE
+	arch = x86_64
+	arch = aarch64
+	arch = riscv64
+	license = GPL-3.0
+	makedepends = cargo
+	provides = seetui
+	conflicts = seetui-git
+	source = seetui-0.1.7.tar.gz::https://github.com/NustyFrozen/SEE/archive/refs/tags/0.1.7.tar.gz
+	sha256sums = 2e1b82a5dc74df72a61d2ad4c1d117d8f1789472c88b3896dc80f5d84d703655
+
+pkgname = seetui

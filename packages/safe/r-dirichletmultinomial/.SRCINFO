@@ -1,0 +1,21 @@
+pkgbase = r-dirichletmultinomial
+	pkgdesc = Dirichlet-Multinomial Mixture Model Machine Learning for Microbiome Data
+	pkgver = 1.54.1
+	pkgrel = 1
+	url = https://bioconductor.org/packages/DirichletMultinomial
+	arch = x86_64
+	license = LGPL
+	depends = r
+	depends = r-biocgenerics
+	depends = r-iranges
+	depends = r-s4vectors
+	depends = gsl
+	optdepends = r-lattice
+	optdepends = r-mass
+	optdepends = r-parallel
+	optdepends = r-rcolorbrewer
+	optdepends = r-xtable
+	source = https://bioconductor.org/packages/release/bioc/src/contrib/DirichletMultinomial_1.54.1.tar.gz
+	sha256sums = 4cd1e9dda0010c64d1b3f114d100b893d4c1fbe123dfcfca242c937ca8bb6d6e
+
+pkgname = r-dirichletmultinomial

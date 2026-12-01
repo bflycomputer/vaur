@@ -1,0 +1,19 @@
+pkgbase = gputaskman-bin
+	pkgdesc = An htop for what is inside your GPU: per-process VRAM, engines and LLM buffer breakdown
+	pkgver = 0.4.5
+	pkgrel = 1
+	url = https://github.com/shanselman/gputaskman
+	arch = x86_64
+	arch = aarch64
+	license = MIT
+	depends = zlib
+	optdepends = nvidia-utils: NVIDIA telemetry via NVML (AMD/Intel GPUs use DRM fdinfo, no extra deps)
+	provides = gputaskman=0.4.5
+	conflicts = gputaskman
+	options = !debug
+	source_x86_64 = gputaskman-0.4.5-x86_64.tar.gz::https://github.com/shanselman/gputaskman/releases/download/v0.4.5/gputaskman-0.4.5-linux-x64.tar.gz
+	sha256sums_x86_64 = acf640b0d2782c63614744cd970eaa9112353261e7e1fd514abbc983d203762f
+	source_aarch64 = gputaskman-0.4.5-aarch64.tar.gz::https://github.com/shanselman/gputaskman/releases/download/v0.4.5/gputaskman-0.4.5-linux-arm64.tar.gz
+	sha256sums_aarch64 = 28050ddf6041bfb26700b63fa67ae4c9b65a50dd80bd73b84f5c2fddf40bd16e
+
+pkgname = gputaskman-bin

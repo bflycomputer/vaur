@@ -1,0 +1,19 @@
+pkgbase = open-idea-server-bin
+	pkgdesc = OpenIDEA server - headless ACP agent backend for the OpenIDEA IDE
+	pkgver = 0.1.50
+	pkgrel = 1
+	url = https://github.com/l0ng-ai/openidea
+	arch = x86_64
+	arch = aarch64
+	license = Apache-2.0
+	depends = glibc
+	provides = openidea-server
+	conflicts = openidea-server
+	options = !strip
+	options = !debug
+	source_x86_64 = openidea-server-linux-x86_64.gz::https://github.com/l0ng-ai/openidea/releases/download/v0.1.50/openidea-server-linux-x86_64.gz
+	sha256sums_x86_64 = 85e2809b2742d083c6fbea73c89d4092cb01804cc1ba2c03ddeff30eddd427ca
+	source_aarch64 = openidea-server-linux-aarch64.gz::https://github.com/l0ng-ai/openidea/releases/download/v0.1.50/openidea-server-linux-aarch64.gz
+	sha256sums_aarch64 = 8c7efa8051909e53a5bcecc8e6c05e54b7e6d6687fa404af4f1a17a4bcaa4a42
+
+pkgname = open-idea-server-bin

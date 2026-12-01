@@ -1,0 +1,11 @@
+[Unit]
+Description=Miasma headless server
+
+[Service]
+RuntimeDirectory=miasma
+ExecStart=/usr/bin/miasma -f /etc/miasma.yaml
+ExecStop=/usr/bin/kill -INT $MAINPID
+User=miasma
+
+[Install]
+WantedBy=multi-user.target

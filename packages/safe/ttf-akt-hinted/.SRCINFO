@@ -1,0 +1,34 @@
+pkgbase = ttf-akt-hinted
+	pkgdesc = Akt (Google Fonts), a grotesque sans with a wght axis (100-900), Greek and Cyrillic, tuned with fonttune (optionally static / Nerd Fonts patched)
+	pkgver = 1.100
+	pkgrel = 3
+	url = https://fonts.google.com/specimen/Akt
+	arch = any
+	license = OFL-1.1
+	makedepends = git
+	makedepends = python
+	makedepends = python-fonttools
+	makedepends = python-skia-pathops
+	makedepends = fontforge
+	makedepends = parallel
+	makedepends = ttfautohint
+	provides = ttf-akt
+	conflicts = ttf-akt
+	noextract = font-patcher-3.5.1.zip
+	options = !strip
+	source = AktVF.ttf::https://raw.githubusercontent.com/google/fonts/d36f78e60bb8424f6c2a2eb9b4bd717cd4d77651/ofl/akt/Akt%5Bwght%5D.ttf
+	source = OFL.txt::https://raw.githubusercontent.com/google/fonts/d36f78e60bb8424f6c2a2eb9b4bd717cd4d77651/ofl/akt/OFL.txt
+	source = font-patcher-3.5.1.zip::https://github.com/ryanoasis/nerd-fonts/releases/download/v3.5.1/FontPatcher.zip
+	source = measure.py
+	source = README.md
+	source = FEATURES.md
+	source = fonttune::git+https://github.com/gaou-piou/fonttune.git#branch=main
+	sha256sums = 3da5013ec56bf5a83cccd1d5601b89fa58a6cda5b3fd0e5f8d18ee3690272c05
+	sha256sums = a27d7054c92711c58325a652f1968c92d1825a48bf745d50df802ec3d0ebb642
+	sha256sums = 42bcb32145499a35732274c7fc48deb434ad0d2e0e118f98527c1479c6fa251a
+	sha256sums = 3ad4eb1296ca40b68d32fe5220fe03cb0c8b0d7725b1f179d3df2176430b0ff8
+	sha256sums = a0f68e4811361745856bee3198ec61b1ee56a562018fcc6fb007035b58dbfd76
+	sha256sums = 40344e90c0229cb35fba40afda4feb56bbb1d03c38668a1c31770503eb1f7427
+	sha256sums = SKIP
+
+pkgname = ttf-akt-hinted

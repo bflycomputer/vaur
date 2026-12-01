@@ -1,0 +1,16 @@
+pkgbase = sjtu-canvas-helper-appimage
+	pkgdesc = SJTU Canvas Helper - 帮助您更快速便捷地使用上海交通大学课程平台 (AppImage)
+	pkgver = 2.0.5
+	pkgrel = 4
+	url = https://github.com/Young-Lord/SJTU-Canvas-Helper
+	arch = x86_64
+	license = MIT
+	makedepends = fuse2
+	depends = hicolor-icon-theme
+	depends = zlib
+	noextract = SJTU.Canvas.Helper_2.0.5_amd64.AppImage
+	options = !strip
+	source = SJTU.Canvas.Helper_2.0.5_amd64.AppImage::https://github.com/Young-Lord/SJTU-Canvas-Helper/releases/download/app-v2.0.5/SJTU.Canvas.Helper_2.0.5_amd64.AppImage
+	sha256sums = 17a855f46ba11e51b8daae271ceb6ba45c8e720b88fee82a8a0d5f04f3583596
+
+pkgname = sjtu-canvas-helper-appimage

@@ -1,0 +1,27 @@
+pkgbase = oxiroute-bin
+	pkgdesc = Pingora-based HTTP, TCP, and RTMP proxy runtime (prebuilt, profile-guided release binaries)
+	pkgver = 7.1.1
+	pkgrel = 1
+	url = https://github.com/brauliobo/oxiroute
+	install = oxiroute.install
+	arch = x86_64
+	license = Apache-2.0
+	depends = ca-certificates
+	depends = gcc-libs
+	depends = glibc
+	depends = systemd>=257
+	optdepends = certbot: provide certificate lineages consumed by configured Certbot sources
+	provides = oxiroute=7.1.1
+	conflicts = oxiroute
+	noextract = oxiroute-7.1.1-1-x86_64.pkg.tar.zst
+	options = !debug
+	options = !strip
+	options = !zipman
+	options = !purge
+	backup = etc/oxiroute/oxiroute.env
+	backup = etc/oxiroute/oxiroute.kdl
+	backup = etc/oxiroute/oxiroute.lua
+	source = oxiroute-7.1.1-1-x86_64.pkg.tar.zst::https://github.com/brauliobo/oxiroute/releases/download/v7.1.1/oxiroute-7.1.1-1-x86_64.pkg.tar.zst
+	sha256sums = 521c41f2df47c0ebfeb12b523f4bb2d7ad7d3d0b56ff2ef168f4725f8f47cb1e
+
+pkgname = oxiroute-bin

@@ -1,0 +1,22 @@
+pkgbase = evillimiter-ng
+	pkgdesc = Evil Limiter Next Generation.
+	pkgver = 3.0.3
+	pkgrel = 1
+	url = https://github.com/KevinCrrl/evillimiter-ng
+	arch = any
+	license = GPL-2.0-only
+	makedepends = python-build
+	makedepends = python-installer
+	makedepends = python-wheel
+	makedepends = python-hatchling
+	depends = python
+	depends = python-scapy
+	depends = python-rich
+	depends = python-netaddr
+	depends = python-psutil
+	depends = python-prompt_toolkit
+	depends = nftables
+	source = https://github.com/KevinCrrl/evillimiter-ng/archive/refs/tags/3.0.3/3.0.3.tar.gz
+	sha512sums = d31a14ad4668b22a5bb4ff1c84575ffb6ccce5e6e8f81e921fac6de865970d560b46b0aa44a0a9aea5beac50e0f4b3bfe8cf8743f8064f09a45fd04bd2db459e
+
+pkgname = evillimiter-ng

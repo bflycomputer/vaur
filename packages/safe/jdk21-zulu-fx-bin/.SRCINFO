@@ -1,0 +1,25 @@
+pkgbase = jdk21-zulu-fx-bin
+	pkgdesc = Azul Zulu JDK 21 with JavaFX
+	pkgver = 21.54.201
+	pkgrel = 1
+	url = https://www.azul.com/downloads
+	install = jdk21-zulu-fx-bin.install
+	arch = x86_64
+	arch = aarch64
+	license = custom
+	depends = java-runtime-common
+	depends = java-environment-common
+	provides = java-environment=21
+	provides = java-environment-openjdk=21
+	provides = java-runtime=21
+	provides = java-runtime-openjdk=21
+	provides = java-runtime-headless=21
+	provides = java-runtime-headless-openjdk=21
+	provides = java-openjfx=21
+	options = !strip
+	source_x86_64 = https://cdn.azul.com/zulu/bin/zulu21.54.201-ca-fx-jdk21.0.13.1-linux_x64.tar.gz
+	sha256sums_x86_64 = 0666c4f91f6bf39f25e8b3ef784f2905a3cb6c1a6a9411d668e589077317ebb5
+	source_aarch64 = https://cdn.azul.com/zulu/bin/zulu21.54.201-ca-fx-jdk21.0.13.1-linux_aarch64.tar.gz
+	sha256sums_aarch64 = 818b76430c376983a12892974aeb7ed8143d3eee9c70d5589dcab04088864202
+
+pkgname = jdk21-zulu-fx-bin

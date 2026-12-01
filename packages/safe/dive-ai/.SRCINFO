@@ -1,0 +1,23 @@
+pkgbase = dive-ai
+	pkgdesc = Dive is an open-source MCP Host Desktop Application that seamlessly integrates with any LLMs supporting function calling capabilities. ✨
+	pkgver = 0.14.1
+	pkgrel = 1
+	url = https://github.com/OpenAgentPlatform/Dive
+	install = dive-ai.install
+	arch = x86_64
+	license = MIT
+	depends = cairo
+	depends = desktop-file-utils
+	depends = gdk-pixbuf2
+	depends = glib2
+	depends = gtk3
+	depends = hicolor-icon-theme
+	depends = libsoup
+	depends = pango
+	depends = webkit2gtk-4.1
+	options = !strip
+	options = !debug
+	source_x86_64 = https://github.com/OpenAgentPlatform/Dive/releases/download/v0.14.1/dive_0.14.1_amd64.deb
+	sha256sums_x86_64 = 9602e5d9fd065dadc08048708f84e979f353d08677194fad90138502cb71426a
+
+pkgname = dive-ai

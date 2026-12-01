@@ -1,0 +1,16 @@
+pkgbase = osqp-eigen
+	pkgdesc = Simple Eigen-C++ wrapper for OSQP library
+	pkgver = 0.11.2
+	pkgrel = 1
+	url = https://robotology.github.io/osqp-eigen
+	arch = x86_64
+	license = BSD-3-Clause
+	checkdepends = catch2
+	makedepends = cmake
+	depends = eigen
+	depends = osqp
+	source = osqp-eigen-0.11.2.tar.gz::https://github.com/robotology/osqp-eigen/archive/v0.11.2.tar.gz
+	sha512sums = 44047c6336e093a6ab06ffbe621e00c0295bd66f2e8463293dd0be0b13c84040bcf07fbf1a974ca01627a958d7f99503da4a8b7424095802081a0b10a56753af
+	b2sums = 215437fe2c4e5bc727748d98b5b5039daae36ae7415c1a0a56c42ab71c6d87c7d0c2f634440519eafdb8bbe5888ec011603c279f013dddb5b3a5f883284bc61d
+
+pkgname = osqp-eigen

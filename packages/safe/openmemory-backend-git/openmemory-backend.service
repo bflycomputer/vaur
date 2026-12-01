@@ -1,0 +1,18 @@
+[Unit]
+Description=OpenMemory backend (HTTP API + MCP)
+After=network.target
+
+# Fail fast with a clear reason if user config is missing
+ConditionPathExists=%E/openmemory/openmemory.env
+
+[Service]
+Type=simple
+ExecStart=/usr/bin/openmemory-backend
+Restart=on-failure
+RestartSec=2
+
+# Environment configuration (mandatory per-user config)
+EnvironmentFile=%E/openmemory/openmemory.env
+
+[Install]
+WantedBy=default.target

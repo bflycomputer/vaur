@@ -1,0 +1,21 @@
+pkgbase = python-spandrel
+	pkgdesc = Library for loading and running pre-trained PyTorch models
+	pkgver = 0.4.2
+	pkgrel = 1
+	url = https://github.com/chaiNNer-org/spandrel
+	arch = any
+	license = MIT
+	makedepends = python-build
+	makedepends = python-installer
+	makedepends = python-setuptools
+	makedepends = python-wheel
+	depends = python-pytorch
+	depends = python-torchvision
+	depends = python-safetensors
+	depends = python-numpy
+	depends = python-einops
+	depends = python-typing_extensions
+	source = python-spandrel-0.4.2.tar.gz::https://github.com/chaiNNer-org/spandrel/archive/refs/tags/v0.4.2.tar.gz
+	sha256sums = 1c382c2ef8ebb5fce30d6d0fcf9641a0bd5113881d861896a27645829afc97df
+
+pkgname = python-spandrel

@@ -1,0 +1,21 @@
+pkgbase = r-simffpe
+	pkgdesc = NGS Read Simulator for FFPE Tissue
+	pkgver = 1.24.0
+	pkgrel = 1
+	url = https://bioconductor.org/packages/SimFFPE
+	arch = any
+	license = LGPL
+	depends = r
+	depends = r-biostrings
+	depends = r-doparallel
+	depends = r-dplyr
+	depends = r-foreach
+	depends = r-genomicranges
+	depends = r-iranges
+	depends = r-rsamtools
+	depends = r-truncnorm
+	optdepends = r-biocstyle
+	source = https://bioconductor.org/packages/release/bioc/src/contrib/SimFFPE_1.24.0.tar.gz
+	sha256sums = d1b5a773d504139dfb5447f759bb85a3b58e3053144a3472a99ff965dd0db4b9
+
+pkgname = r-simffpe

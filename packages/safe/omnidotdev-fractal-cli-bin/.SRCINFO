@@ -1,0 +1,22 @@
+pkgbase = omnidotdev-fractal-cli-bin
+	pkgdesc = CLI for Fractal, the Omni deployment platform (pre-built)
+	pkgver = 0.1.0.14
+	pkgrel = 1
+	url = https://fractal.omni.dev
+	arch = x86_64
+	arch = aarch64
+	license = Apache-2.0
+	depends = glibc
+	depends = libgcc
+	provides = omnidotdev-fractal-cli
+	conflicts = omnidotdev-fractal-cli
+	conflicts = fractal
+	options = !debug
+	source = omnidotdev-fractal-cli-bin-0.1.0.14-LICENSE.md::https://raw.githubusercontent.com/omnidotdev/fractal-cli/cli-v14/LICENSE.md
+	sha256sums = 64d90764a9baac9d5f0797d6d9a7dfb26823396df09c872557e971cf76cc0a92
+	source_x86_64 = omnidotdev-fractal-cli-bin-0.1.0.14::https://github.com/omnidotdev/fractal-cli/releases/download/cli-v14/fractal-linux-amd64
+	sha256sums_x86_64 = 214858ad092fa00e6f4309dba0adee0aa81e4733eb80499fab72cdd7efee1142
+	source_aarch64 = omnidotdev-fractal-cli-bin-0.1.0.14::https://github.com/omnidotdev/fractal-cli/releases/download/cli-v14/fractal-linux-arm64
+	sha256sums_aarch64 = 4aaeac643cb2fd4da5b95e6de8ce41f23c366b29bcfc7889fa42849d9bcc361a
+
+pkgname = omnidotdev-fractal-cli-bin

@@ -1,0 +1,20 @@
+pkgbase = daftar-cli-bin
+	pkgdesc = The command line and TUI of Daftar, for an Obsidian vault in a Git repository
+	pkgver = 0.31.0
+	pkgrel = 1
+	url = https://github.com/parham-alvani/notes-linux
+	arch = x86_64
+	arch = aarch64
+	license = GPL-3.0-only
+	depends = gcc-libs
+	depends = glibc
+	optdepends = git: syncing the vault
+	provides = daftar-cli
+	conflicts = daftar-cli
+	conflicts = daftar-bin
+	source_x86_64 = https://github.com/parham-alvani/notes-linux/releases/download/v0.31.0/daftar-cli-0.31.0-x86_64-unknown-linux-gnu.tar.gz
+	sha256sums_x86_64 = f8b3ce80c46f2582f49a41a486c27c99fab7cd72d28ffba7f8034455645abb02
+	source_aarch64 = https://github.com/parham-alvani/notes-linux/releases/download/v0.31.0/daftar-cli-0.31.0-aarch64-unknown-linux-gnu.tar.gz
+	sha256sums_aarch64 = b01642b8204dfd2059b350065919ec3e37dab9f5c67a0ed1bb8051b3b0dc1b93
+
+pkgname = daftar-cli-bin

@@ -1,0 +1,15 @@
+pkgbase = cognito-local
+	pkgdesc = Local emulator for Amazon Cognito
+	pkgver = 5.3.0
+	pkgrel = 2
+	url = https://github.com/jagregory/cognito-local
+	arch = x86_64
+	license = MIT
+	makedepends = npm
+	depends = nodejs
+	provides = cognito-local
+	conflicts = cognito-local-git
+	source = cognito-local-5.3.0.tar.gz::https://github.com/jagregory/cognito-local/archive/refs/tags/v5.3.0.tar.gz
+	sha256sums = 52a1f2b14dbe2e6906585d89aecc8f9dd99d6a96ffa3a115e314ab5c2cc7a03d
+
+pkgname = cognito-local

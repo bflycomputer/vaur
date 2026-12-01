@@ -1,0 +1,28 @@
+pkgbase = wendy-agent
+	pkgdesc = Wendy Agent - Runs on target devices for remote debugging and deployment
+	pkgver = 2026.11.15_074641
+	pkgrel = 1
+	url = https://wendy.dev
+	arch = x86_64
+	arch = aarch64
+	license = custom:proprietary
+	depends = containerd
+	depends = xdg-dbus-proxy
+	depends = dbus
+	depends = systemd
+	depends = ca-certificates
+	optdepends = nerdctl: CLI for managing containerd containers
+	optdepends = networkmanager: Wi-Fi support via NetworkManager
+	optdepends = connman: Wi-Fi support via ConnMan
+	optdepends = bluez: Bluetooth support
+	optdepends = v4l2loopback-dkms>=0.15.0: Virtual camera support
+	provides = wendy-agent
+	conflicts = wendy-agent-git
+	backup = etc/wendy-agent/config.json
+	backup = etc/default/wendy-agent
+	source_x86_64 = wendy-agent-2026.11.15-074641-x86_64.tar.gz::https://github.com/wendylabsinc/wendy-agent/releases/download/2026.11.15-074641/wendy-agent-linux-amd64-2026.11.15-074641.tar.gz
+	sha256sums_x86_64 = f648ac43674ba17910505c049a1b6ac710813e21afbaa443279c151841c525c5
+	source_aarch64 = wendy-agent-2026.11.15-074641-aarch64.tar.gz::https://github.com/wendylabsinc/wendy-agent/releases/download/2026.11.15-074641/wendy-agent-linux-arm64-2026.11.15-074641.tar.gz
+	sha256sums_aarch64 = be9cf6560ae87e9c8f0f1fa9c96844b5b4bd332f7b7ca81b022fa90fb7cb3e31
+
+pkgname = wendy-agent

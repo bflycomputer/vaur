@@ -1,0 +1,23 @@
+pkgbase = progit-bin
+	pkgdesc = Agent-first work ledger — JSON CLI for agents, status/board/ui for managers, local-first issues
+	pkgver = 0.10.0_beta
+	pkgrel = 1
+	url = https://progit.dev
+	arch = x86_64
+	license = LicenseRef-LCL-1.0
+	depends = gcc-libs
+	depends = openssl
+	optdepends = minisign: for signature verification
+	provides = progit
+	conflicts = progit
+	source = https://git.sovereign-society.org/ProGit/progit/releases/download/v0.10.0-beta/prog-0.10.0-beta-x86_64-unknown-linux-gnu.tar.gz
+	source = https://git.sovereign-society.org/ProGit/progit/releases/download/v0.10.0-beta/prog-0.10.0-beta-x86_64-unknown-linux-gnu.tar.gz.minisig
+	source = https://git.sovereign-society.org/ProGit/progit/releases/download/v0.10.0-beta/SHA256SUMS
+	source = https://git.sovereign-society.org/ProGit/progit/releases/download/v0.10.0-beta/SHA256SUMS.minisig
+	validpgpkeys = RWR0ND/cWMOlrPp+L7tQUO53UwSMgtsqBeGW5zKID/of5GNkz4aNtkZk
+	sha256sums = 2999cd8cdc5126eeca68c7dc8e1324a712f2db2c6fda9904bf77fcb4582e890c
+	sha256sums = SKIP
+	sha256sums = 594836fa336d6743e0c3aad1775f3c9baacfe0dbdd81445b95b3405afdcfc008
+	sha256sums = SKIP
+
+pkgname = progit-bin

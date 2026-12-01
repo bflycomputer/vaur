@@ -1,0 +1,15 @@
+pkgbase = chphp
+	pkgdesc = Manage multiple PHP installations on Arch Linux and install via php.new
+	pkgver = 0.1.1
+	pkgrel = 1
+	url = https://github.com/isaacangello/chphp
+	arch = any
+	license = MIT
+	depends = bash
+	depends = curl
+	depends = coreutils
+	optdepends = sudo: required to replace /usr/bin/php when running as a normal user
+	source = https://github.com/isaacangello/chphp/archive/refs/tags/v0.1.1.tar.gz
+	sha256sums = 35549bdf27c3fa3fd85b5bd17e604c3d331d4d218874f046c3308a040d5f33e2
+
+pkgname = chphp

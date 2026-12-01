@@ -1,0 +1,17 @@
+pkgbase = subrandr
+	pkgdesc = A subtitle rendering library
+	pkgver = 1.4.0
+	pkgrel = 1
+	url = https://github.com/afishhh/subrandr
+	arch = x86_64
+	license = MPL-2.0
+	makedepends = cargo
+	depends = gcc-libs
+	depends = glibc
+	provides = subrandr
+	provides = libsubrandr.so
+	conflicts = subrandr
+	source = subrandr-1.4.0.tar.gz::https://github.com/afishhh/subrandr/archive/v1.4.0.tar.gz
+	b2sums = eeec506f486b48851dbd8df278b5d5826b75745627059130401cb24ffd22b7c1f36c2d541c83777167a2ddefd629600c085733a32dae50e211912a24b402ac76
+
+pkgname = subrandr

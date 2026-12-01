@@ -1,0 +1,14 @@
+pkgbase = monitui
+	pkgdesc = A delightfully minimal TUI for wrangling Hyprland monitors
+	pkgver = 0.2.4
+	pkgrel = 1
+	url = https://github.com/nathaniel-fargo/monitui
+	arch = x86_64
+	license = MIT
+	makedepends = cargo
+	depends = gcc-libs
+	depends = hyprland
+	source = monitui-0.2.4.tar.gz::https://static.crates.io/crates/monitui/monitui-0.2.4.crate
+	sha256sums = 3332a43629115fe9b5049d4c9251f539e6ad8c64a97c5aaf36b91f637a7c677b
+
+pkgname = monitui

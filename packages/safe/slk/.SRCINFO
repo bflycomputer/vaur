@@ -1,0 +1,14 @@
+pkgbase = slk
+	pkgdesc = A blazingly fast Slack TUI
+	pkgver = 0.42.1
+	pkgrel = 1
+	url = https://github.com/gammons/slk
+	arch = x86_64
+	license = MIT
+	makedepends = git
+	makedepends = go
+	depends = glibc
+	source = git+https://github.com/gammons/slk#tag=v0.42.1
+	b2sums = 1df9989d59dba40d53ff35f759b790111a9225db17392bee35be705e81022937cd1468cb033622aff326fb1b95ddf4db208e605e0b05ea346befe183841db3ef
+
+pkgname = slk

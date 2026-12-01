@@ -1,0 +1,34 @@
+pkgbase = kalign3
+	pkgver = 4.0.0
+	pkgrel = 1
+	url = https://github.com/TimoLassmann/kalign
+	arch = x86_64
+	license = Apache-2.0
+	makedepends = cmake
+	makedepends = gcc-libs
+	makedepends = python-build
+	makedepends = python-installer
+	makedepends = python-wheel
+	makedepends = python-scikit-build-core
+	makedepends = pybind11
+	makedepends = python-numpy
+	makedepends = python-biopython
+	source = kalign3-4.0.0.tar.gz::https://github.com/TimoLassmann/kalign/archive/refs/tags/v4.0.0.tar.gz
+	sha256sums = 3292ac61a6d2af195e5100650b26cf87dcab75d14167ce39d5b4d5b78ebe5b77
+
+pkgname = kalign3
+	pkgdesc = A fast and accurate multiple sequence alignment algorithm (v3)
+	depends = glibc
+	depends = gcc-libs
+	depends = libgomp
+	depends = libgcc
+	provides = kalign
+
+pkgname = python-kalign3
+	pkgdesc = Python wrapper for the Kalign multiple sequence alignment engine
+	depends = python
+	depends = python-numpy
+	depends = gcc-libs
+	depends = libgomp
+	depends = libgcc
+	depends = python-biopython

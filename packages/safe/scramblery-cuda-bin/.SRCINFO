@@ -1,0 +1,23 @@
+pkgbase = scramblery-cuda-bin
+	pkgdesc = Desktop app for image and video scrambling with various methods including Fourier phase scramble: Entire image/video or just detected facial area.CUDA version.
+	pkgver = 4.4.0
+	pkgrel = 1
+	url = https://github.com/altunenes/scramblery
+	arch = x86_64
+	license = MIT
+	depends = gstreamer
+	depends = gst-plugins-base-libs
+	depends = fontconfig
+	depends = gtk3
+	depends = cuda
+	provides = scramblery=4.4.0
+	conflicts = scramblery
+	conflicts = scramblery-openvino
+	conflicts = scramblery-webgpu
+	conflicts = scramblery-migraphx
+	source = scramblery-cuda-4.4.0.deb::https://github.com/altunenes/scramblery/releases/download/v4.4.0/scramblery-cuda_4.4.0_amd64.deb
+	source = LICENSE-4.4.0::https://raw.githubusercontent.com/altunenes/scramblery/v4.4.0/LICENSE
+	sha256sums = 785b4a9dff296bd184e7bf70c5f31e090454e16343513b78f9037cb0cbe33835
+	sha256sums = 8b1ba204bb69a0ade2bfcf65ef294a920f6bb361b317dba43c7ef29d96332b9b
+
+pkgname = scramblery-cuda-bin

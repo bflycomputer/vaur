@@ -1,0 +1,27 @@
+pkgbase = evolution-quill
+	pkgdesc = AI assistant for Evolution mail — summarize messages and draft replies (Gemini, Claude, OpenAI)
+	pkgver = 0.4.1
+	pkgrel = 1
+	url = https://gitlab.com/gnuruzzi/evolution-quill
+	arch = x86_64
+	license = LGPL-2.1-or-later
+	makedepends = cmake
+	makedepends = pkgconf
+	depends = evolution>=3.58
+	depends = binutils
+	depends = libsoup3
+	depends = json-glib
+	depends = libsecret
+	depends = gtk3
+	depends = libcamel-1.2.so
+	depends = libedataserver-1.2.so
+	depends = libsoup-3.0.so
+	depends = libjson-glib-1.0.so
+	depends = libsecret-1.so
+	depends = libgtk-3.so
+	depends = libgdk-3.so
+	optdepends = rebuild-detector: detect broken library links in installed packages after upgrades (checkrebuild)
+	source = evolution-quill-0.4.1.tar.gz::https://gitlab.com/gnuruzzi/evolution-quill/-/archive/v0.4.1/evolution-quill-v0.4.1.tar.gz
+	sha256sums = ba6a8f39a0b4d3a6ef0869e819f19c3342cebdf60490fdb81f6607e0cd9dd3d3
+
+pkgname = evolution-quill

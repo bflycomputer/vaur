@@ -1,0 +1,20 @@
+pkgbase = lerc-bin
+	pkgdesc = Limited Error Raster Compression library
+	pkgver = 4.3.0
+	pkgrel = 1
+	url = https://github.com/Esri/lerc
+	arch = x86_64
+	license = Apache-2.0
+	makedepends = patchelf
+	depends = glibc
+	depends = libgcc
+	depends = libstdc++
+	provides = lerc
+	provides = libLerc.so
+	conflicts = lerc
+	source = https://github.com/Esri/lerc/archive/refs/tags/v4.3.0/lerc-4.3.0.tar.gz
+	source = lerc-4.3.0-all.zip::https://github.com/Esri/lerc/releases/download/v4.3.0/bin.zip
+	sha256sums = 28d74992e0bc0f13ecdda1dd9ca3b40b1a87009369b9ec5a599853f6f311fee7
+	sha256sums = 8afec44ed9ebd5667ac1194e4da9de02edea283bad556ae7d1082bd50601f4c0
+
+pkgname = lerc-bin

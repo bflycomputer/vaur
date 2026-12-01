@@ -1,0 +1,21 @@
+pkgbase = colm-git
+	pkgdesc = A programming language designed for the analysis and transformation of computer languages
+	pkgver = 0.15.0.r75.g0164c85d
+	pkgrel = 2
+	url = https://www.colm.net/open-source/colm/
+	arch = i686
+	arch = x86_64
+	license = MIT
+	makedepends = git
+	makedepends = asciidoc
+	makedepends = fig2dev
+	depends = glibc
+	depends = libgcc
+	depends = libstdc++
+	provides = colm=0.15.0.r75.g0164c85d
+	conflicts = colm
+	options = staticlibs
+	source = git+https://github.com/adrian-thurston/colm-suite.git
+	sha256sums = SKIP
+
+pkgname = colm-git

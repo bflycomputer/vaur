@@ -1,0 +1,30 @@
+pkgbase = tt-smi
+	pkgdesc = Tenstorrent console based hardware information program
+	pkgver = 6.8.1
+	pkgrel = 1
+	url = https://github.com/tenstorrent/tt-smi
+	arch = any
+	license = Apache
+	makedepends = python-build
+	makedepends = python-installer
+	makedepends = python-wheel
+	depends = python-distro
+	depends = python-elasticsearch
+	depends = python-psutil
+	depends = python-pyyaml
+	depends = python-rich
+	depends = python-textual
+	depends = python-requests
+	depends = python-tqdm
+	depends = python-pydantic
+	depends = python-importlib_resources
+	depends = python-luwen
+	depends = python-linkify-it-py
+	depends = python-tt-tools-common
+	depends = python-tomli
+	provides = tt-smi=6.8.0
+	conflicts = tt-smi
+	source = tt-smi::git+https://github.com/tenstorrent/tt-smi.git#tag=v6.8.1
+	sha256sums = d1451930bdf79c9dd71516856690f813bfc6b92469d6ff66ceb82b5e46281ba2
+
+pkgname = tt-smi

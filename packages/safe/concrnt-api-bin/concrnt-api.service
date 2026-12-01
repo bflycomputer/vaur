@@ -1,0 +1,28 @@
+[Unit]
+Description=Concrnt API daemon
+Wants=concrnt-gateway.service
+After=concrnt-gateway.service
+
+[Service]
+Type=simple
+Restart=on-failure
+
+User=concrnt
+Group=concrnt
+
+SyslogIdentifier=concrnt-api
+
+# Port config
+Environment="CC_API_PORT=28281"
+
+# Proxy config (http, https or socks5)
+#Environment="http_proxy=http://proxy-server:3128"
+#Environment="https_proxy=http://proxy-server:3128"
+
+ExecStart=/usr/bin/ccapi
+
+RestrictSUIDSGID=true
+RestrictNamespaces=true
+
+[Install]
+WantedBy=multi-user.target

@@ -1,0 +1,23 @@
+pkgbase = http-remote-pc-control
+	pkgdesc = HTTP remote PC control tool
+	pkgver = 3.1.1
+	pkgrel = 1
+	url = https://github.com/akoidan/http-remote-pc-control
+	install = http-remote-pc-control.install
+	arch = x86_64
+	license = MIT
+	depends = libxtst
+	depends = xcb-util-wm
+	depends = dbus
+	optdepends = openssl: generate TLS certificates on first start
+	options = !strip
+	source = http-remote-pc-control-v3.1.1::https://github.com/akoidan/http-remote-pc-control/releases/download/v3.1.1/http-remote-pc-control.elf
+	source = openapi.json-v3.1.1::https://github.com/akoidan/http-remote-pc-control/releases/download/v3.1.1/openapi.json
+	source = http-remote-pc-control.service
+	source = http-remote-pc-control.install
+	sha256sums = c97cb9c1983576f376b9af48a48a1bb0df8a591e87d83b075dc34fd29c7bd4c3
+	sha256sums = b8a4385595f2ad29b24cd1a1cd5391336f8814559c0264194f8ae629190e663b
+	sha256sums = b6b805ff081dfd4bfe1272ca23ac93b914dc226949cb7cfea91196a9932f42a1
+	sha256sums = 4532a585abda240273e3244ae5adfafaa6c2492a346de166c13972f66db34f3b
+
+pkgname = http-remote-pc-control

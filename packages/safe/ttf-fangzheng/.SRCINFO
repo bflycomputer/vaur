@@ -1,0 +1,24 @@
+pkgbase = ttf-fangzheng
+	pkgdesc = FangZheng GBK fonts;方正字体
+	pkgver = 20170101
+	pkgrel = 1
+	url = https://www.foundertype.com/heji_i/42.html
+	arch = any
+	license = custom
+	depends = fontconfig
+	depends = xorg-fonts-encodings
+	depends = xorg-mkfontscale
+	depends = xorg-mkfontdir
+	provides = ttf-fangzheng
+	source = https://imgcdn.umiwi.com/ttf/fangzhengfangsong_gbk.ttf
+	source = https://imgcdn.umiwi.com/ttf/fangzhengkaiti_gbk.ttf
+	source = https://cdn1.foundertype.com/Public/Uploads/ttf/FZHTK.TTF
+	source = https://cdn1.foundertype.com/Public/Uploads/ttf/FZSSK.TTF
+	source = license.html::https://www.foundertype.com/index.php/About/bookAuth/key/my_grfs.html
+	sha256sums = ef84cfa29b89f5cb7936306ddec54819d7667fec6d028b820cf80794635c043f
+	sha256sums = 6527f1a53414d9d1dcdb64f7f26cc451ef7ab2c57a2a2b1a06e5255e97f2d894
+	sha256sums = 5be63dbc864f04b012f83db53b2e0ea4a2c70311c4a42cc33c6206ae9cd47ef0
+	sha256sums = 00fdbfb433aaf4c00dd02b79319bbfe94ffca399dba1be9e6455e4bb650e0273
+	sha256sums = SKIP
+
+pkgname = ttf-fangzheng

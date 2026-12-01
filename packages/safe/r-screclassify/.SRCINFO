@@ -1,0 +1,23 @@
+pkgbase = r-screclassify
+	pkgdesc = scReClassify: post hoc cell type classification of single-cell RNA-seq data
+	pkgver = 1.18.0
+	pkgrel = 1
+	url = https://bioconductor.org/packages/scReClassify
+	arch = any
+	license = GPL
+	depends = r
+	depends = r-e1071
+	depends = r-randomforest
+	depends = r-singlecellexperiment
+	depends = r-summarizedexperiment
+	optdepends = r-biocstyle
+	optdepends = r-dplyr
+	optdepends = r-dt
+	optdepends = r-knitr
+	optdepends = r-mclust
+	optdepends = r-rmarkdown
+	optdepends = r-testthat
+	source = https://bioconductor.org/packages/release/bioc/src/contrib/scReClassify_1.18.0.tar.gz
+	sha256sums = 7f2a31200ae789fa0577a916b0362adff0f2e0da71f8ed10d1823cde881079fc
+
+pkgname = r-screclassify

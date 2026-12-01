@@ -1,0 +1,18 @@
+pkgbase = oapi-bin
+	pkgdesc = OpenAPI command-line client written in Rust (prebuilt binary)
+	pkgver = 0.1.2
+	pkgrel = 1
+	url = https://github.com/lloydzhou/oapi
+	arch = x86_64
+	arch = aarch64
+	license = MIT
+	depends = ca-certificates
+	provides = oapi
+	conflicts = oapi
+	options = !strip
+	source_x86_64 = oapi-linux-amd64::https://github.com/lloydzhou/oapi/releases/download/v0.1.2/oapi-linux-amd64
+	sha256sums_x86_64 = abbc1b235695cdb777cb9799e22761f7ca0bbdb4e6575e6f5ab4ed09c85c0015
+	source_aarch64 = oapi-linux-arm64::https://github.com/lloydzhou/oapi/releases/download/v0.1.2/oapi-linux-arm64
+	sha256sums_aarch64 = 649d7788218594de9760049494ea2128a2235ecc0238b975d8bddb78e1159bb4
+
+pkgname = oapi-bin

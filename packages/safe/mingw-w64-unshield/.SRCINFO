@@ -1,0 +1,23 @@
+pkgbase = mingw-w64-unshield
+	pkgdesc = Extracts CAB files from InstallShield installers (mingw-w64)
+	pkgver = 1.6.2
+	pkgrel = 1
+	url = https://github.com/twogood/unshield
+	arch = any
+	license = custom
+	makedepends = mingw-w64-gcc
+	makedepends = mingw-w64-cmake
+	depends = mingw-w64-crt
+	depends = mingw-w64-zlib
+	depends = mingw-w64-openssl
+	options = !buildflags
+	options = !strip
+	options = !libtool
+	options = staticlibs
+	options = !debug
+	source = unshield-1.6.2.tar.gz::https://github.com/twogood/unshield/archive/1.6.2.tar.gz
+	source = mingw.patch
+	sha256sums = a937ef596ad94d16e7ed2c8553ad7be305798dcdcfd65ae60210b1e54ab51a2f
+	sha256sums = 30105fa4629c7fc9e9c5313d93b8ec182b91f3e996942c360cef8159634dea7f
+
+pkgname = mingw-w64-unshield

@@ -1,0 +1,18 @@
+pkgbase = rowel-bin
+	pkgdesc = Free Offline-first Password Manager.
+	pkgver = 1.1.2
+	pkgrel = 1
+	url = https://rowel.app/
+	arch = x86_64
+	license = GPL-3.0-or-later
+	depends = gtk3
+	depends = gdk-pixbuf2
+	depends = webkit2gtk-4.1
+	depends = libayatana-indicator
+	depends = libappindicator
+	provides = rowel=1.1.2
+	conflicts = rowel
+	source = rowel-1.1.2.deb::https://github.com/fwdai/rowel/releases/download/v1.1.2/Rowel_1.1.2_amd64.deb
+	sha256sums = 7affe2c516ba3fe8beb72d9a5d0909a61401d2404bb4217bfdf1c442dc194832
+
+pkgname = rowel-bin

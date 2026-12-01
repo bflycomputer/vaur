@@ -1,0 +1,32 @@
+pkgbase = r-forecast
+	pkgdesc = Forecasting Functions for Time Series and Linear Models
+	pkgver = 9.0.2
+	pkgrel = 1
+	url = https://cran.r-project.org/package=forecast
+	arch = x86_64
+	license = GPL
+	depends = r
+	depends = r-colorspace
+	depends = r-fracdiff
+	depends = r-ggplot2
+	depends = r-generics
+	depends = r-lmtest
+	depends = r-magrittr
+	depends = r-rcpp
+	depends = r-rcpparmadillo
+	depends = r-timedate
+	depends = r-tseries
+	depends = r-urca
+	depends = r-zoo
+	optdepends = r-forectheta
+	optdepends = r-knitr
+	optdepends = r-methods
+	optdepends = r-rmarkdown
+	optdepends = r-rticles
+	optdepends = r-seasonal
+	optdepends = r-testthat
+	optdepends = r-uroot
+	source = https://cran.r-project.org/src/contrib/forecast_9.0.2.tar.gz
+	sha256sums = 86dadffb846903b83fa6471d4e33d29e37435cc492641963a5b1daa925150653
+
+pkgname = r-forecast

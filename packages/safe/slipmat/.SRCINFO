@@ -1,0 +1,46 @@
+pkgbase = slipmat
+	pkgver = 0.12.0
+	pkgrel = 1
+	url = https://github.com/SoftARV/Slipmat
+	arch = x86_64
+	arch = aarch64
+	license = GPL-3.0-or-later
+	makedepends = cargo
+	makedepends = nodejs
+	makedepends = npm
+	makedepends = git
+	makedepends = pkgconf
+	makedepends = librsvg
+	makedepends = gtk4
+	makedepends = libadwaita
+	makedepends = libpulse
+	options = !debug
+	options = !lto
+	source = slipmat-0.12.0.tar.gz::https://github.com/SoftARV/Slipmat/archive/refs/tags/v0.12.0.tar.gz
+	sha256sums = 9cc4b9528a34132a015b36e63813f03c5971ef4ff498d8226fefaf9fe1b32b54
+
+pkgname = slipmat-daemon
+	pkgdesc = Slipmat's playback daemon and hidden Chromium sidecar
+	depends = gtk3
+	depends = nss
+	depends = alsa-lib
+	depends = libcups
+	depends = libxkbcommon
+	depends = mesa
+	depends = libdrm
+	depends = libseccomp
+	depends = libpulse
+
+pkgname = slipmat
+	pkgdesc = A native GNOME client for Apple Music
+	depends = slipmat-daemon=0.12.0-1
+	depends = gtk4
+	depends = libadwaita
+	depends = librsvg
+	depends = hicolor-icon-theme
+
+pkgname = climat
+	pkgdesc = Winamp-style Apple Music in a terminal; needs a graphical session
+	depends = slipmat-daemon=0.12.0-1
+	depends = libpulse
+	depends = hicolor-icon-theme

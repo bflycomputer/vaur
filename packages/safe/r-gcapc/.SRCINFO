@@ -1,0 +1,27 @@
+pkgbase = r-gcapc
+	pkgdesc = GC Aware Peak Caller
+	pkgver = 1.36.0
+	pkgrel = 1
+	url = https://bioconductor.org/packages/gcapc
+	arch = any
+	license = GPL
+	depends = r
+	depends = r-biocgenerics
+	depends = r-biostrings
+	depends = r-bsgenome
+	depends = r-genomeinfodb
+	depends = r-genomicalignments
+	depends = r-genomicranges
+	depends = r-iranges
+	depends = r-matrixstats
+	depends = r-rsamtools
+	depends = r-s4vectors
+	optdepends = r-biocstyle
+	optdepends = r-bsgenome.hsapiens.ucsc.hg19
+	optdepends = r-bsgenome.mmusculus.ucsc.mm10
+	optdepends = r-knitr
+	optdepends = r-rmarkdown
+	source = https://bioconductor.org/packages/release/bioc/src/contrib/gcapc_1.36.0.tar.gz
+	sha256sums = 0535cda89f20cb2ebc3d1a7f014c483834906146ced9298077eee9d6cc600ef9
+
+pkgname = r-gcapc

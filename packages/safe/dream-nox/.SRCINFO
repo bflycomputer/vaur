@@ -1,0 +1,27 @@
+pkgbase = dream-nox
+	pkgdesc = A software radio for AM and Digital Radio Mondiale (DRM), w/o GUI
+	pkgver = 2.2.4
+	pkgrel = 4
+	url = https://github.com/wwek/dream
+	arch = i686
+	arch = x86_64
+	arch = aarch64
+	license = GPL-2.0-or-later
+	makedepends = git
+	depends = libfdk-aac
+	depends = faad2
+	depends = libpulse
+	depends = fftw
+	depends = opus
+	depends = libsndfile
+	depends = speexdsp
+	depends = hamlib
+	depends = libpcap
+	depends = qt5-base
+	depends = faac>=1.31
+	provides = dream
+	conflicts = dream
+	source = dream::git+https://github.com/wwek/dream#tag=v2.2.4
+	sha256sums = 5830ec297aa0c7e725e72b1b3ff49218acf0840dce756adc58246b122305ab6d
+
+pkgname = dream-nox

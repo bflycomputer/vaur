@@ -1,0 +1,27 @@
+pkgbase = sunshine-store
+	pkgdesc = Microsoft-Store-style app shop for Arch: pacman, AUR, Flatpak, AppImage and Snap with an instant, always-available catalogue and related-software discovery
+	pkgver = 0.4.1
+	pkgrel = 1
+	url = https://github.com/tak0dan/sunshine-store
+	arch = any
+	license = GPL-3.0-or-later
+	depends = python
+	depends = python-pyqt6
+	depends = polkit
+	depends = pacman
+	optdepends = libjxl: icons of repository apps
+	optdepends = qt6-imageformats: extra image formats
+	optdepends = archlinux-appstream-data: app names, icons and categories for repository packages
+	optdepends = yay: install AUR packages
+	optdepends = flatpak: install Flatpak apps
+	optdepends = wine: run Windows apps and games
+	optdepends = umu-launcher: run Windows games with Proton
+	optdepends = pacman-contrib: count of pending updates (checkupdates)
+	optdepends = icoutils: program icons for Windows apps
+	optdepends = snapd: install Snap packages
+	optdepends = inter-font: interface font
+	optdepends = ttf-cormorant: heading font
+	source = sunshine-store-0.4.1.tar.gz::https://codeload.github.com/tak0dan/sunshine-store/tar.gz/refs/tags/v0.4.1
+	sha256sums = 002ea1e3a525278b429aa109e9d74667368456041ae929a86b24afccfeb0bba8
+
+pkgname = sunshine-store

@@ -1,0 +1,15 @@
+pkgbase = pgschema
+	pkgdesc = Declarative schema migration CLI for Postgres (Terraform-style)
+	pkgver = 1.15.0
+	pkgrel = 1
+	url = https://github.com/pgplex/pgschema
+	arch = x86_64
+	arch = aarch64
+	license = Apache-2.0
+	makedepends = go
+	depends = glibc
+	conflicts = pgschema-bin
+	source = pgschema-1.15.0.tar.gz::https://github.com/pgplex/pgschema/archive/v1.15.0.tar.gz
+	sha256sums = 082fa8b8cd924e6586d9e1b82c21cf65eb2594082e7f59ae0b6297e8b9d8abd4
+
+pkgname = pgschema

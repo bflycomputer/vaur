@@ -1,0 +1,19 @@
+pkgbase = python-qt-reactor
+	pkgdesc = Twisted Qt Integration for Qt4 and Qt5 using qtpy
+	pkgver = 0.6.1
+	pkgrel = 00
+	url = https://github.com/frmdstryr/qt-reactor
+	arch = any
+	license = MIT
+	makedepends = python-build
+	makedepends = python-installer
+	makedepends = python-setuptools
+	makedepends = python-setuptools-scm
+	makedepends = python-wheel
+	depends = python
+	depends = python-qtpy
+	depends = python-twisted
+	source = https://github.com/frmdstryr/qt-reactor/archive/refs/tags/v0.6.1.tar.gz
+	sha256sums = 12c0ef7266f72685cf962932eb3b7b60df98a330c7b50fee236aee7b02ad3e1a
+
+pkgname = python-qt-reactor

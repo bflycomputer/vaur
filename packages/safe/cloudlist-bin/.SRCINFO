@@ -1,0 +1,22 @@
+pkgbase = cloudlist-bin
+	pkgdesc = Tool for listing Assets from multiple Cloud Providers
+	pkgver = 1.5.1
+	pkgrel = 1
+	url = https://docs.projectdiscovery.io/tools/cloudlist
+	arch = aarch64
+	arch = armv7h
+	arch = i686
+	arch = x86_64
+	license = MIT
+	provides = cloudlist
+	conflicts = cloudlist
+	source_aarch64 = https://github.com/projectdiscovery/cloudlist/releases/download/v1.5.1/cloudlist_1.5.1_linux_arm64.zip
+	sha256sums_aarch64 = 52b0b776023dae4079d1ae2633a724f2949f35f39137800a00c5bc9d45430870
+	source_armv7h = https://github.com/projectdiscovery/cloudlist/releases/download/v1.5.1/cloudlist_1.5.1_linux_arm.zip
+	sha256sums_armv7h = ea58256bfc99d90fdc45afb36c9af62fc85548a200401da1fb38c4edeadd5c7c
+	source_i686 = https://github.com/projectdiscovery/cloudlist/releases/download/v1.5.1/cloudlist_1.5.1_linux_386.zip
+	sha256sums_i686 = 7872eb3d2004905a57531abaf777dbbd49694d9f1f86cf9a95c2dc65bb47d603
+	source_x86_64 = https://github.com/projectdiscovery/cloudlist/releases/download/v1.5.1/cloudlist_1.5.1_linux_amd64.zip
+	sha256sums_x86_64 = 5bd58f5c3df8f730ea57219627e4970378dde2ca067185278812a4c75b958578
+
+pkgname = cloudlist-bin

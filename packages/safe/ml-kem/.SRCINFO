@@ -1,0 +1,17 @@
+pkgbase = ml-kem
+	pkgdesc = Pure C implementation of ML-KEM (FIPS 203)
+	pkgver = 1.0.2
+	pkgrel = 2
+	url = https://github.com/kstzv/ml-kem
+	arch = x86_64
+	license = MIT
+	license = GPL2
+	makedepends = make
+	makedepends = gcc
+	depends = glibc
+	options = !lto
+	options = !strip
+	source = https://github.com/kstzv/ml-kem/archive/refs/tags/v1.0.2.tar.gz
+	sha256sums = SKIP
+
+pkgname = ml-kem

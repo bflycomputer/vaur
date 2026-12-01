@@ -1,0 +1,15 @@
+pkgbase = multiworld-gg-bin
+	pkgdesc = MultiworldGG Multi-Game Randomizer and Server - Fork of Archipelago
+	pkgver = 0.7.280
+	pkgrel = 1
+	url = https://github.com/MultiworldGG/MultiworldGG
+	arch = x86_64
+	license = GPL-3.0
+	depends = python
+	optdepends = xdg-terminal-exec: Better terminal support
+	provides = multiworld-gg
+	conflicts = multiworld-gg
+	source = https://github.com/MultiworldGG/MultiworldGG/releases/download/0.7.280/MultiworldGG_0.7.280_linux-x86_64.tar.gz
+	sha256sums = 9d93fe0a79797d8c8f775186a23e4e68a104ada3099200a535bbbac8831b62ee
+
+pkgname = multiworld-gg-bin

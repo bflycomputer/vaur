@@ -1,0 +1,22 @@
+pkgbase = gopherus-svn
+	pkgdesc = Gopher client
+	pkgver = 1.2.2.r271
+	pkgrel = 1
+	url = http://gopherus.sourceforge.net
+	arch = x86_64
+	arch = i686
+	license = BSD-2-Clause
+	makedepends = subversion
+	depends = glibc
+	depends = ncurses
+	depends = hicolor-icon-theme
+	provides = gopherus
+	conflicts = gopherus
+	source = gopherus::svn://svn.code.sf.net/p/gopherus/code
+	source = gopherus.desktop
+	source = LICENSE
+	sha256sums = SKIP
+	sha256sums = c30160937ee338232192721d944d1258fb2f69502a8f58a6239bcf3024fd0227
+	sha256sums = 34faddf64b63c84f0bdb12321515bce3314f9192662f57707bedf79fc1dd123d
+
+pkgname = gopherus-svn

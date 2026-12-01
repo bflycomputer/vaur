@@ -1,0 +1,15 @@
+pkgbase = cekhalal
+	pkgdesc = Terminal UI for searching Malaysia's official JAKIM halal directory (MyeHalal)
+	pkgver = 0.2.0
+	pkgrel = 1
+	url = https://github.com/numan89/cekhalal
+	arch = x86_64
+	arch = aarch64
+	license = MIT
+	makedepends = cargo
+	depends = gcc-libs
+	depends = openssl
+	source = cekhalal-0.2.0.tar.gz::https://github.com/numan89/cekhalal/archive/refs/tags/v0.2.0.tar.gz
+	sha256sums = 8ede95e88f8322d7f622df50635eb43a466db2ad522da655acb0d82f9420cd09
+
+pkgname = cekhalal

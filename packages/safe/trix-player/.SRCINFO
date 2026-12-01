@@ -1,0 +1,17 @@
+pkgbase = trix-player
+	pkgdesc = A beautiful, keyboard-driven terminal music player for Linux (Binary).
+	pkgver = 1.5.0
+	pkgrel = 1
+	url = https://github.com/RIZAmohammadkhan/TerminalMusicPlayer
+	arch = x86_64
+	license = MIT
+	depends = alsa-lib
+	depends = gcc-libs
+	depends = glibc
+	depends = yt-dlp
+	options = !strip
+	options = !debug
+	source = trix-player-1.5.0.tar.xz::https://github.com/RIZAmohammadkhan/TerminalMusicPlayer/releases/download/v1.5.0/trix-player-x86_64-unknown-linux-gnu.tar.xz
+	sha256sums = eaf568898085445e8db16c794f36f489100832cf2d3532569caf9fdc74cb4d6c
+
+pkgname = trix-player

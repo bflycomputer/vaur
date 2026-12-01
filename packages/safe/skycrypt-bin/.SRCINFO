@@ -1,0 +1,19 @@
+pkgbase = skycrypt-bin
+	pkgdesc = A lightweight desktop wrapper for SkyCrypt built with Rust and Tauri (precompiled binary).
+	pkgver = 0.1.8
+	pkgrel = 1
+	url = https://github.com/GrishMahat/SkyCrypt-desktop
+	arch = x86_64
+	license = MIT
+	depends = webkit2gtk-4.1
+	depends = gtk3
+	depends = librsvg
+	depends = libayatana-appindicator
+	depends = libsoup3
+	depends = hicolor-icon-theme
+	provides = skycrypt
+	conflicts = skycrypt
+	source = skycrypt_0.1.8_amd64.deb::https://github.com/GrishMahat/SkyCrypt-desktop/releases/download/v0.1.8/SkyCrypt.Desktop_0.1.8_amd64.deb
+	sha256sums = f14bc5cd5c56abb40599c54964173ce710f84e04fd5409cb1dc8430f37620246
+
+pkgname = skycrypt-bin

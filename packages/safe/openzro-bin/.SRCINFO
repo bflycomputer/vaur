@@ -1,0 +1,19 @@
+pkgbase = openzro-bin
+	pkgdesc = openZro client — zero-trust mesh networking (prebuilt binary)
+	pkgver = 0.53.1.alpha.103
+	pkgrel = 1
+	url = https://openzro.io
+	arch = x86_64
+	arch = aarch64
+	license = BSD-3-Clause
+	depends = iptables
+	depends = ca-certificates
+	optdepends = wireguard-tools: kernel WireGuard interface management
+	provides = openzro
+	conflicts = openzro
+	source_x86_64 = openzro-0.53.1-alpha.103-x86_64.tar.gz::https://github.com/openzro/openzro/releases/download/v0.53.1-alpha.103/openzro_0.53.1-alpha.103_linux_amd64.tar.gz
+	sha256sums_x86_64 = 6178062f9138cedf509c472661dd37e23fd0563b195d8812f644f4362769331b
+	source_aarch64 = openzro-0.53.1-alpha.103-aarch64.tar.gz::https://github.com/openzro/openzro/releases/download/v0.53.1-alpha.103/openzro_0.53.1-alpha.103_linux_arm64.tar.gz
+	sha256sums_aarch64 = 8caaf0e7d7b64bb265a876afc34db80cf442f98c04b1fd33493f5c80e1278ec9
+
+pkgname = openzro-bin

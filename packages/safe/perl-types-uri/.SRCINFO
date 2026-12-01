@@ -1,0 +1,25 @@
+pkgbase = perl-types-uri
+	pkgdesc = type constraints and coercions for URIs
+	pkgver = 0.007
+	pkgrel = 1
+	url = https://metacpan.org/release/TOBYINK/Types-URI-0.007
+	arch = any
+	license = Artistic-1.0-Perl OR GPL-1.0-or-later
+	checkdepends = perl-test-requires
+	checkdepends = perl-test-simple
+	makedepends = perl-extutils-makemaker>=6.17
+	depends = perl-type-tiny
+	depends = perl-types-path-tiny
+	depends = perl-types-uuid
+	depends = perl-uri
+	depends = perl-uri-fromhash
+	depends = perl>=5.8.0
+	optdepends = perl-attean
+	optdepends = perl-iri
+	optdepends = perl-moose
+	optdepends = perl-rdf-trine
+	options = !emptydirs
+	source = https://cpan.metacpan.org/authors/id/T/TO/TOBYINK/Types-URI-0.007.tar.gz
+	sha256sums = 4c159ff53c5c383eb8eedf93d6310b26bcc83ae0547560968e65c57926df0304
+
+pkgname = perl-types-uri

@@ -1,0 +1,15 @@
+pkgbase = pypy3-build
+	pkgdesc = A simple, correct PEP 517 build frontend
+	pkgver = 1.6.1
+	pkgrel = 1
+	url = https://build.pypa.io
+	arch = any
+	license = MIT
+	makedepends = pypy3-installer
+	makedepends = pypy3-flit-core
+	depends = pypy3-packaging
+	depends = pypy3-pyproject-hooks
+	source = build-1.6.1.tar.gz::https://github.com/pypa/build/archive/1.6.1.tar.gz
+	sha512sums = 83a3a49fc92bdd717ad64fe3772489ba72c7f362484e7bb9baf7f5a68a167c876abe1222778691599e40f021c993223b9336437bcfab752d754b110651e2e11b
+
+pkgname = pypy3-build

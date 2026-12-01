@@ -1,0 +1,18 @@
+pkgbase = thinkorswim
+	pkgdesc = Schwab thinkorswim trading platform
+	pkgver = 1991.3.0
+	pkgrel = 1
+	url = https://www.schwab.com/trading/thinkorswim/download
+	arch = x86_64
+	license = LicenseRef-thinkorswim
+	depends = bash
+	depends = jre21-openjdk
+	conflicts = thinkorswim-bin
+	options = !strip
+	options = !debug
+	source = thinkorswim_installer-1991.3.0.sh::https://tosmediaserver.schwab.com/installer/InstFiles/thinkorswim_installer.sh
+	source = thinkorswim.desktop
+	sha256sums = 37f846f2f2826f634970d03eb77555dce58f4cc3eebc4212f548214ad1310be0
+	sha256sums = 84335a6eff765144ceb77db702c3eaf5933644dca1aefaa09ffbb84ac4ff457a
+
+pkgname = thinkorswim

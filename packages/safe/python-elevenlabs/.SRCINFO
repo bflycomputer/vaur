@@ -1,0 +1,17 @@
+pkgbase = python-elevenlabs
+	pkgdesc = ElevenLabs API module - generate realistic, captivating speech in a wide range of languages
+	pkgver = 2.77.0
+	pkgrel = 1
+	url = https://github.com/elevenlabs/elevenlabs-python
+	arch = any
+	license = MIT
+	makedepends = git
+	makedepends = python-poetry
+	depends = python
+	depends = python-httpx
+	depends = python-pydantic
+	depends = python-websockets
+	source = python-elevenlabs-2.77.0.tar.gz::https://github.com/elevenlabs/elevenlabs-python/archive/v2.77.0.tar.gz
+	sha256sums = 5e0e6a85d3bc93777c9848c3850a4d55ef38d145b8695b42f0adc86478be692a
+
+pkgname = python-elevenlabs

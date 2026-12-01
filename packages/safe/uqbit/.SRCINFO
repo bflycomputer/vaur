@@ -1,0 +1,27 @@
+pkgbase = uqbit
+	pkgdesc = uQ's torrent app: a Qt Quick front-end for qBittorrent-nox that follows the uQ theme
+	pkgver = 0.6.1
+	pkgrel = 1
+	url = https://github.com/asafelobotomy/uqbit
+	arch = x86_64
+	arch = aarch64
+	license = GPL-3.0-or-later
+	makedepends = cmake
+	makedepends = ninja
+	makedepends = qt6-tools
+	depends = qbittorrent-nox
+	depends = qt6-base
+	depends = qt6-declarative
+	depends = qt6-svg
+	depends = glibc
+	depends = gcc-libs
+	depends = zlib
+	depends = hicolor-icon-theme
+	optdepends = qt6-wayland: run natively on Wayland
+	optdepends = python: search through search plugins
+	optdepends = networkmanager: find the VPN for the kill switch (else by interface name)
+	optdepends = uq: Torrents page in uQ Settings, bar icon and quick settings tile
+	source = uqbit-0.6.1.tar.gz::https://github.com/asafelobotomy/uqbit/archive/refs/tags/v0.6.1.tar.gz
+	sha256sums = f64d8d0e32d50145dfd2ffe0420eedffa673cfeda431f6fb7298b4ccedde8919
+
+pkgname = uqbit

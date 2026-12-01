@@ -1,0 +1,26 @@
+pkgbase = netbsd-gcc-cross-bin
+	pkgdesc = A GCC cross-compiler targeting NetBSD
+	pkgver = 15.2.0
+	pkgrel = 20260304
+	url = https://github.com/AmanoTeam/Dakini
+	arch = i686
+	arch = x86_64
+	arch = aarch64
+	arch = armv7h
+	license = LGPL-3.0
+	provides = netbsd-gcc-cross
+	conflicts = netbsd-gcc-cross
+	options = !strip
+	options = !debug
+	options = !docs
+	options = staticlibs
+	source_i686 = https://github.com/AmanoTeam/Dakini/releases/download/gcc-15/i386-unknown-linux-gnu.tar.xz
+	sha256sums_i686 = SKIP
+	source_x86_64 = https://github.com/AmanoTeam/Dakini/releases/download/gcc-15/x86_64-unknown-linux-gnu.tar.xz
+	sha256sums_x86_64 = SKIP
+	source_aarch64 = https://github.com/AmanoTeam/Dakini/releases/download/gcc-15/aarch64-unknown-linux-gnu.tar.xz
+	sha256sums_aarch64 = SKIP
+	source_armv7h = https://github.com/AmanoTeam/Dakini/releases/download/gcc-15/arm-unknown-linux-gnueabihf.tar.xz
+	sha256sums_armv7h = SKIP
+
+pkgname = netbsd-gcc-cross-bin

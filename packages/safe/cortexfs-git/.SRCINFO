@@ -1,0 +1,27 @@
+pkgbase = cortexfs-git
+	pkgdesc = FUSE filesystem interface for agent runtimes
+	pkgver = 0.1.21.r871.g32cd6ad
+	pkgrel = 1
+	url = https://github.com/LIghtJUNction/cortexfs
+	install = cortexfs.install
+	arch = x86_64
+	arch = aarch64
+	license = MIT
+	makedepends = git
+	makedepends = pkgconf
+	makedepends = rust
+	depends = bubblewrap>=0.10.0
+	depends = ca-certificates
+	depends = curl
+	depends = fuse3
+	depends = libsecret
+	depends = systemd
+	depends = util-linux
+	provides = cortexfs
+	provides = cortex-cli
+	conflicts = cortexfs
+	conflicts = cortex-cli
+	source = git+https://github.com/LIghtJUNction/cortexfs.git#branch=main
+	sha256sums = SKIP
+
+pkgname = cortexfs-git

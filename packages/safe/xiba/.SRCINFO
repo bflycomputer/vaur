@@ -1,0 +1,19 @@
+pkgbase = xiba
+	pkgdesc = A Baldur's Gate 3 mod manager for Linux
+	pkgver = 0.1.4
+	pkgrel = 1
+	url = https://gitlab.com/saghm/xiba-mod-manager
+	arch = x86_64
+	license = Apache-2.0
+	makedepends = cargo
+	depends = gcc-libs
+	optdepends = libx11: X11 display support
+	optdepends = libxkbcommon-x11: X11 keyboard support
+	optdepends = libxkbcommon: Wayland keyboard support
+	optdepends = wayland: native Wayland display support
+	optdepends = vulkan-driver: Vulkan rendering backend
+	optdepends = opengl-driver: OpenGL rendering fallback
+	source = xiba-0.1.4.tar.gz::https://gitlab.com/saghm/xiba-mod-manager/-/archive/v0.1.4/xiba-mod-manager-v0.1.4.tar.gz
+	sha512sums = 9bc56a87778573ac601e6d378d14038ce6948e56a5f0dcda2ec3c790f2cba9b0edcfe38325e2fb903bb3b6d06987332c8722162f65c91e92a8d8a57b8759aa33
+
+pkgname = xiba

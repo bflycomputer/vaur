@@ -1,0 +1,26 @@
+pkgbase = pvetui-bin
+	pkgdesc = A terminal user interface (TUI) for Proxmox VE
+	pkgver = 1.4.5
+	pkgrel = 1
+	url = https://github.com/devnullvoid/pvetui
+	license = MIT
+	optdepends = kitty: Better terminal support
+	optdepends = alacritty: Better terminal support
+	depends = glibc
+	conflicts = pvetui
+	conflicts = pvetui-git
+	provides = pvetui
+	arch = aarch64
+	source_aarch64 = pvetui-bin_1.4.5_aarch64.tar.gz::https://github.com/devnullvoid/pvetui/releases/download/v1.4.5/pvetui_1.4.5_linux_arm64.tar.gz
+	sha256sums_aarch64 = 31f109fff61c5ee8cbc1e286fc07894b2bcdb6aee946cf6d995eeb21955b6fd7
+	arch = armv7h
+	source_armv7h = pvetui-bin_1.4.5_armv7h.tar.gz::https://github.com/devnullvoid/pvetui/releases/download/v1.4.5/pvetui_1.4.5_linux_armv7.tar.gz
+	sha256sums_armv7h = cc79fbca3299b9e3024498136699aa5d2e494579e9e5624cfae2aaf6e98316e6
+	arch = i686
+	source_i686 = pvetui-bin_1.4.5_i686.tar.gz::https://github.com/devnullvoid/pvetui/releases/download/v1.4.5/pvetui_1.4.5_linux_386.tar.gz
+	sha256sums_i686 = f1ed12721184e20447c0a586dba4830884958f2ee8809da0d3fde22cf5dac752
+	arch = x86_64
+	source_x86_64 = pvetui-bin_1.4.5_x86_64.tar.gz::https://github.com/devnullvoid/pvetui/releases/download/v1.4.5/pvetui_1.4.5_linux_amd64.tar.gz
+	sha256sums_x86_64 = 0e8142c4c06bedcf699cd75832d6e5d3bd5497c47381235c2a4a059d43d2f1f7
+	
+pkgname = pvetui-bin

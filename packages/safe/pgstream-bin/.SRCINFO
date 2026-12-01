@@ -1,0 +1,17 @@
+pkgbase = pgstream-bin
+	pkgdesc = PostgreSQL replication with DDL changes (prebuilt)
+	pkgver = 1.6.0
+	pkgrel = 1
+	url = https://github.com/xataio/pgstream
+	arch = x86_64
+	arch = aarch64
+	license = Apache-2.0
+	depends = postgresql-libs
+	provides = pgstream=1.6.0
+	conflicts = pgstream
+	source_x86_64 = pgstream-1.6.0.linux.amd64::https://github.com/xataio/pgstream/releases/download/v1.6.0/pgstream.linux.amd64
+	sha256sums_x86_64 = f9da5d0c299139db5236b63bdbd5cc20f6e1267db989c51d6444f429150c158b
+	source_aarch64 = pgstream-1.6.0.linux.arm64::https://github.com/xataio/pgstream/releases/download/v1.6.0/pgstream.linux.arm64
+	sha256sums_aarch64 = cd4cca3a4b6bd705a762bfdfcd1ac99c01189ec39048d607854e1068df40f969
+
+pkgname = pgstream-bin

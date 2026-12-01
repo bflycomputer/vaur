@@ -1,0 +1,38 @@
+#Maintainer: sukanka <su975853527 AT gmail.com>
+_pkgname=jaspGraphs
+_pkgver=0.96.0
+pkgname=r-${_pkgname,,}
+pkgver=0.96.0
+pkgrel=1
+pkgdesc="Custom Graphs for JASP"
+arch=('any')
+url="https://github.com/jasp-stats/${_pkgname}"
+license=('GPL')
+depends=(r
+'r-jsonlite'
+'r-lifecycle'
+'r-ggplot2'
+'r-gridextra'
+'r-rlang'
+'r-scales'
+'r-viridislite'
+'r-rcolorbrewer'
+'r-htmlwidgets'
+'r-plotly'
+)
+groups=(r-jasp r-jaspbase)
+optdepends=('r-testthat')
+source=("${_pkgname}_${_pkgver}.tar.gz::${url}/archive/refs/tags/v${_pkgver}.tar.gz")
+sha256sums=('45d02e60b78481c2e7d761da53d20aa243eecca8162fe0f1fc93e618f98ff1d7')
+
+
+build() {
+
+  R CMD INSTALL ${_pkgname}_${_pkgver}.tar.gz -l "${srcdir}"
+}
+
+package() {
+  install -dm0755 "${pkgdir}/usr/lib/R/library"
+  cp -a --no-preserve=ownership "${_pkgname}" "${pkgdir}/usr/lib/R/library"
+  # we may or may not need this link.
+}

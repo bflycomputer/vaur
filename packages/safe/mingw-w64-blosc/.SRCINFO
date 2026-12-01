@@ -1,0 +1,20 @@
+pkgbase = mingw-w64-blosc
+	pkgdesc = A blocking, shuffling and loss-less compression library (mingw-w64)
+	pkgver = 1.21.7
+	pkgrel = 1
+	url = http://blosc.org/
+	arch = any
+	license = BSD-3-Clause
+	checkdepends = mingw-w64-wine
+	makedepends = mingw-w64-cmake
+	depends = mingw-w64-zstd
+	depends = mingw-w64-snappy
+	depends = mingw-w64-lz4
+	depends = mingw-w64-zlib
+	options = !buildflags
+	options = !strip
+	options = staticlibs
+	source = blosc-1.21.7.tar.gz::https://github.com/Blosc/c-blosc/archive/refs/tags/v1.21.7.tar.gz
+	sha256sums = 3c81252accfeeabd236fa219a8bf564c4feed9feb7a3291c227b03a00adb976f
+
+pkgname = mingw-w64-blosc

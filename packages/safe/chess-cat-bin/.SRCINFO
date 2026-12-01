@@ -1,0 +1,14 @@
+pkgbase = chess-cat-bin
+	pkgdesc = Visualize chess boards in your terminal
+	pkgver = 0.2.0
+	pkgrel = 1
+	url = https://github.com/ptsouchlos/chess-cat
+	arch = x86_64
+	license = MIT
+	provides = chess-cat
+	conflicts = chess-cat-git
+	conflicts = chess-cat
+	source = chess-cat-0.2.0-bin.tar.gz::https://github.com/ptsouchlos/chess-cat/releases/download/0.2.0/chess-cat-0.2.0-x86_64-unknown-linux-gnu.tar.gz
+	sha256sums = 21c88fdba98e6f3b9b677f7cad0dac39184406940ca1ee20862d414ae1f85236
+
+pkgname = chess-cat-bin

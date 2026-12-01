@@ -1,0 +1,16 @@
+pkgbase = mingw-w64-primesieve
+	pkgdesc = Fast prime number generator (mingw-w64)
+	pkgver = 12.18
+	pkgrel = 1
+	url = https://github.com/kimwalisch/primesieve
+	arch = any
+	license = BSD
+	makedepends = mingw-w64-cmake
+	depends = mingw-w64-crt
+	options = !buildflags
+	options = !strip
+	options = staticlibs
+	source = https://github.com/kimwalisch/primesieve/archive/v12.18.tar.gz
+	sha256sums = be8ee102fc248ef0ba8b8a39a9599ca623dfa17bbd10762b4533137db9c8f1f0
+
+pkgname = mingw-w64-primesieve

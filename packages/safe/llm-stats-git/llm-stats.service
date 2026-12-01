@@ -1,0 +1,67 @@
+# AUR-maintained (upstream packaging/llm-stats.service still uses
+# --config, which the env-only binary no longer accepts).
+#
+# Override defaults via drop-in:
+#   /etc/systemd/system/llm-stats.service.d/override.conf
+#     [Service]
+#     Environment=LISTEN_ADDR=:9090
+#     Environment=LOG_LEVEL=debug
+#
+# All env vars (full list in internal/config/config.go):
+# LISTEN_ADDR, SHUTDOWN_TIMEOUT, UPSTREAM_TIMEOUT, HEALTH_PATH,
+# METRICS_PATH, METRICS_NAMESPACE, LOG_LEVEL, LOG_FORMAT, LOG_LABELS,
+# MAX_BODY_BYTES, LLM_STATS_ALLOW_PRIVATE_HOSTS.
+
+[Unit]
+Description=llm-stats: Anthropic/OpenAI passthrough proxy + Prometheus metrics
+Documentation=https://gitlab.com/komex/llm-stats
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=simple
+
+# WorkingDirectory НЕ нужен — все пути абсолютные.
+ExecStart=/usr/bin/llm-stats
+
+# Hardening (Arch-systemd-recommended):
+NoNewPrivileges=true
+PrivateTmp=true
+ProtectSystem=strict
+ProtectHome=true
+ProtectKernelTunables=true
+ProtectKernelModules=true
+ProtectControlGroups=true
+RestrictSUIDSGID=true
+RestrictNamespaces=true
+RestrictRealtime=true
+LockPersonality=true
+MemoryDenyWriteExecute=true
+SystemCallArchitectures=native
+SystemCallFilter=@system-service
+SystemCallErrorNumber=EPERM
+
+# Limit ресурсов (default-разумные для proxy):
+LimitNOFILE=65536
+LimitNPROC=4096
+
+# Graceful shutdown: systemd шлёт SIGTERM, llm-stats ждёт
+# SHUTDOWN_TIMEOUT (default 30s) перед SIGKILL:
+TimeoutStopSec=35s
+KillMode=mixed
+KillSignal=SIGTERM
+FinalKillSignal=SIGKILL
+
+# Restart policy:
+Restart=on-failure
+RestartSec=5s
+StartLimitInterval=60s
+StartLimitBurst=3
+
+# Logging:
+StandardOutput=journal
+StandardError=journal
+SyslogIdentifier=llm-stats
+
+[Install]
+WantedBy=multi-user.target

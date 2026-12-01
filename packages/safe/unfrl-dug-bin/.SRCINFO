@@ -1,0 +1,15 @@
+pkgbase = unfrl-dug-bin
+	pkgdesc = A powerful global DNS progagation checker that can output in a variety of formats.
+	pkgver = 0.0.100
+	pkgrel = 1
+	url = https://git.unfrl.com/Unfrl/dug
+	arch = x86_64
+	license = MIT
+	provides = dug
+	conflicts = dug
+	options = !debug
+	options = !strip
+	source = https://git.unfrl.com/Unfrl/dug/releases/download/0.0.100/dug-linux-x64
+	sha256sums = 67cb6bf86f93f1731e1a68571afc05129853ce6eb87a48872a15a6c5878c26d2
+
+pkgname = unfrl-dug-bin

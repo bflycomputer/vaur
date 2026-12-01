@@ -1,0 +1,16 @@
+pkgbase = geotagging
+	pkgdesc = Photography geotagging tool to synchronize photos with gps track log (GPX)
+	pkgver = 0.7.7
+	pkgrel = 1
+	url = https://github.com/jmlich/geotagging
+	arch = x86_64
+	license = GPL3
+	makedepends = cmake
+	makedepends = git
+	makedepends = qt6-tools
+	depends = exiv2
+	depends = qt6-webengine
+	source = https://github.com/jmlich/geotagging/archive/0.7.7/geotagging-0.7.7.tar.gz
+	sha256sums = 73b09bb8803fc96d6c6e0e4630921d1885a8fd6fa5420f20023788bf4886d939
+
+pkgname = geotagging

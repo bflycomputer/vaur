@@ -1,0 +1,19 @@
+pkgbase = lume-bin
+	pkgdesc = Fast, lightweight, open-source terminal — a private, local alternative to Warp
+	pkgver = 1.5.1
+	pkgrel = 1
+	url = https://github.com/hugomyb/Lume
+	arch = x86_64
+	license = MIT
+	depends = webkit2gtk-4.1
+	depends = gtk3
+	optdepends = cloudflared: remote control over the internet (cross-network)
+	provides = lume
+	conflicts = lume
+	options = !strip
+	source = Lume_1.5.1_amd64.deb::https://github.com/hugomyb/Lume/releases/download/v1.5.1/Lume_1.5.1_amd64.deb
+	source = LICENSE::https://raw.githubusercontent.com/hugomyb/Lume/v1.5.1/LICENSE
+	sha256sums = 44b16f3120f0459d4511930139bcf04afc7922224d8f9e463f544960d5347357
+	sha256sums = SKIP
+
+pkgname = lume-bin

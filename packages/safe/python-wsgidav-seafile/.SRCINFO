@@ -1,0 +1,24 @@
+pkgbase = python-wsgidav-seafile
+	pkgdesc = Seafile webdav server
+	pkgver = 13.0.29
+	pkgrel = 1
+	url = https://github.com/haiwen/seafdav
+	arch = any
+	license = MIT
+	makedepends = python-build
+	makedepends = python-installer
+	makedepends = python-wheel
+	makedepends = python-setuptools
+	makedepends = libyaml
+	depends = python
+	depends = python-json5
+	depends = python-seafobj
+	depends = python-defusedxml
+	depends = python-jinja
+	depends = python-sqlalchemy
+	depends = python-yaml
+	conflicts = python-wsgidav
+	source = https://github.com/haiwen/seafdav/archive/v13.0.29-server.tar.gz
+	sha256sums = e9a30784cf7f500483866388516923e9d59f82626f9076c6f12adaeaff5a1ecd
+
+pkgname = python-wsgidav-seafile

@@ -1,0 +1,16 @@
+pkgbase = gimji
+	pkgdesc = Minimal local-first notes for projects, tasks, boards, calendars, and markdown
+	pkgver = 0.2.0
+	pkgrel = 1
+	url = https://github.com/skorotkiewicz/gimji
+	arch = x86_64
+	arch = aarch64
+	license = MIT
+	depends = gcc-libs
+	options = !strip
+	source_x86_64 = gimji-0.2.0-x86_64.tar.gz::https://github.com/skorotkiewicz/gimji/releases/download/v0.2.0/gimji-v0.2.0-x86_64-unknown-linux-gnu.tar.gz
+	sha256sums_x86_64 = ad3c3560bbd22c9c550919fa3c881d8fe7f7947b66bb24290505165598f3d9a1
+	source_aarch64 = gimji-0.2.0-aarch64.tar.gz::https://github.com/skorotkiewicz/gimji/releases/download/v0.2.0/gimji-v0.2.0-aarch64-unknown-linux-gnu.tar.gz
+	sha256sums_aarch64 = 51943782c95e9c3a040dd2ac967f26c2ed5953daae13f53c6c15ef1bf09fc51a
+
+pkgname = gimji

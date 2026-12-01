@@ -1,0 +1,27 @@
+pkgbase = course2md-bin
+	pkgdesc = Turn online course videos (YouTube/Bilibili/local) into image+transcript markdown/html notes
+	pkgver = 2.0.1
+	pkgrel = 1
+	url = https://github.com/mizorewww/course2md
+	arch = x86_64
+	arch = aarch64
+	license = MIT
+	depends = ffmpeg
+	depends = yt-dlp
+	depends = aria2
+	optdepends = llama-cpp: local GPU/CPU ASR via llama-server
+	optdepends = ggml-vulkan: GPU ASR via Vulkan (also install the Vulkan driver for your GPU)
+	optdepends = ggml-cuda: alternative GPU ASR backend for NVIDIA GPUs
+	optdepends = intel-npu-driver: Intel Core Ultra NPU acceleration driver
+	optdepends = openvino-intel-npu-plugin: Intel Core Ultra NPU OpenVINO plugin
+	optdepends = python-openvino: OpenVINO Python runtime for NPU
+	provides = course2md
+	conflicts = course2md
+	source = LICENSE-2.0.1::https://github.com/mizorewww/course2md/raw/v2.0.1/LICENSE
+	sha256sums = f588737788750da8ab407e66c13f5004f8933176307add92f64b6c458f486212
+	source_x86_64 = course2md-bin-2.0.1-x86_64::https://github.com/mizorewww/course2md/releases/download/v2.0.1/course2md-linux-x86_64
+	sha256sums_x86_64 = 3899be0f2006251187519fce79e78fc9f9a6c4bc944dd78b9d1954876ece219a
+	source_aarch64 = course2md-bin-2.0.1-aarch64::https://github.com/mizorewww/course2md/releases/download/v2.0.1/course2md-linux-aarch64
+	sha256sums_aarch64 = 06c4618994972be2984bee677ca0205dc1789266a725ad97424bdf12a9e05d41
+
+pkgname = course2md-bin

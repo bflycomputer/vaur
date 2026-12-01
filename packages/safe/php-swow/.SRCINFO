@@ -1,0 +1,28 @@
+pkgbase = php-swow
+	pkgdesc = Swow coroutine IO extension for PHP
+	pkgver = 1.6.2
+	pkgrel = 0
+	url = https://github.com/swow/swow
+	arch = x86_64
+	arch = arm64
+	license = APACHE
+	makedepends = php
+	makedepends = php-legacy
+	makedepends = postgresql-libs
+	depends = glibc
+	source = swow-1.6.2.tar.gz::https://github.com/swow/swow/archive/refs/tags/v1.6.2.tar.gz
+	sha512sums = 103536d0366b64ed6d4f220bebb8f5f7055d341c713a7ce9acb37efbd99839a49aac9732e5cf15b35da2144c654d61a7ac6c00fd17dd5d478af7a338df460ffb
+
+pkgname = php-swow
+	depends = glibc
+	depends = php
+	provides = php-swow
+	conflicts = php-swow
+	backup = etc/php/conf.d/swow.ini
+
+pkgname = php-legacy-swow
+	depends = glibc
+	depends = php-legacy
+	provides = php-legacy-swow
+	conflicts = php-legacy-swow
+	backup = etc/php-legacy/conf.d/swow.ini

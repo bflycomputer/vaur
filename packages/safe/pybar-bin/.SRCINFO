@@ -1,0 +1,19 @@
+pkgbase = pybar-bin
+	pkgdesc = Statusbar for Sway and Hyprland
+	pkgver = 2.2.0
+	pkgrel = 1
+	url = https://github.com/thnikk/pybar
+	arch = x86_64
+	license = MIT
+	depends = gtk4-layer-shell
+	optdepends = libpulse: for volume module
+	optdepends = libvirt: for virtual machine module
+	optdepends = git: for git module
+	optdepends = docker: for docker module
+	optdepends = networkmanager: for network module
+	provides = pybar
+	conflicts = pybar
+	source = pybar-bin-2.2.0.zip::https://github.com/thnikk/pybar/releases/download/v2.2.0/pybar-arch.zip
+	sha256sums = 85c727768d7573303d106465fa0d834ddc6982e8e74918a074997e74a28e4733
+
+pkgname = pybar-bin

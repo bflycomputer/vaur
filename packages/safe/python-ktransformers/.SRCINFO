@@ -1,0 +1,27 @@
+pkgbase = python-ktransformers
+	pkgver = 0.6.2
+	pkgrel = 1
+	url = https://kvcache.ai
+	arch = x86_64
+	arch = aarch64
+	license = Apache-2.0
+	makedepends = git
+	makedepends = ninja
+	makedepends = python-build
+	makedepends = python-cmake
+	makedepends = python-cpufeature
+	makedepends = python-installer
+	makedepends = python-packaging
+	makedepends = python-setuptools
+	makedepends = python-wheel
+	makedepends = pybind11
+	depends = python-pytorch
+	optdepends = python-flash-attn
+	optdepends = python-pytest
+	optdepends = python-psutil
+	source = ktransformers::git+https://github.com/kvcache-ai/ktransformers.git#tag=v0.6.2
+	sha256sums = SKIP
+
+pkgname = python-kt-kernel
+	pkgdesc = High-performance kernel operations for KTransformers (AMX/AVX/KML optimizations)
+	optdepends = python-sglang-kt

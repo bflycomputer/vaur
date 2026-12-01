@@ -1,0 +1,15 @@
+[Unit]
+Description=WayKey Automation Engine (AutoHotkey alternative for Wayland)
+After=graphical-session.target
+PartOf=graphical-session.target
+
+[Service]
+Type=simple
+ExecStart=/usr/bin/node /opt/waykey/run.js
+Restart=on-failure
+RestartSec=3
+Environment=NODE_ENV=production
+Environment=UV_THREADPOOL_SIZE=128
+
+[Install]
+WantedBy=default.target

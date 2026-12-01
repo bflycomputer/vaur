@@ -1,0 +1,34 @@
+pkgbase = ni-wine
+	pkgdesc = Native Instruments software under Wine: setup, launch and product management
+	pkgver = 2.6.0
+	pkgrel = 1
+	url = https://github.com/selimbucher/native-instruments
+	arch = x86_64
+	license = GPL-3.0-or-later
+	checkdepends = python-pytest
+	makedepends = git
+	makedepends = python-build
+	makedepends = python-installer
+	makedepends = python-wheel
+	makedepends = python-setuptools
+	makedepends = mingw-w64-gcc
+	depends = python
+	depends = wine>=11
+	depends = winetricks
+	depends = cabextract
+	depends = 7zip
+	depends = msitools
+	depends = alsa-lib
+	depends = procps-ng
+	depends = xorg-server-xvfb
+	depends = zenity
+	depends = xdg-utils
+	depends = desktop-file-utils
+	depends = hicolor-icon-theme
+	optdepends = wine-staging: recommended Wine build for Native Instruments
+	optdepends = xdotool: repositions off-screen windows on X11 desktops
+	optdepends = yad: nicer-looking setup progress dialog
+	source = ni-wine::git+https://github.com/selimbucher/native-instruments.git#commit=dcbe9ac83cc301c7aeee18c0ffe1ac47e4f82491
+	sha256sums = SKIP
+
+pkgname = ni-wine

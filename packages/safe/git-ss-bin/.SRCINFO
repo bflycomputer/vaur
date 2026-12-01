@@ -1,0 +1,20 @@
+pkgbase = git-ss-bin
+	pkgdesc = A Git plugin for sharing temporary snapshot branches.
+	pkgver = 0.3.1
+	pkgrel = 1
+	url = https://github.com/rijuyuezhu/git-ss
+	arch = x86_64
+	arch = aarch64
+	license = MIT
+	depends = git
+	provides = git-ss
+	conflicts = git-ss
+	options = !strip
+	source = LICENSE-0.3.1::https://github.com/rijuyuezhu/git-ss/raw/v0.3.1/LICENSE
+	sha256sums = d9c5c3f4f9e4429b77f047f8b1740c17302b831611421a5a343e75203bea6c27
+	source_x86_64 = git-ss-0.3.1-x86_64::https://github.com/rijuyuezhu/git-ss/releases/download/v0.3.1/git-ss-x86_64-unknown-linux-musl
+	sha256sums_x86_64 = d954e4d2f395fee478779f0dbb3e8ce90df8f2f5b102065058bfef69de853d29
+	source_aarch64 = git-ss-0.3.1-aarch64::https://github.com/rijuyuezhu/git-ss/releases/download/v0.3.1/git-ss-aarch64-unknown-linux-musl
+	sha256sums_aarch64 = 23c7c82c9aedd825768610a24fe070e09967f53f9c5717182785eac48a41b593
+
+pkgname = git-ss-bin

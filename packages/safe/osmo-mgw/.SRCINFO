@@ -1,0 +1,21 @@
+pkgbase = osmo-mgw
+	pkgdesc = Osmocom's Media Gateway for 2G and 3G circuit-switched mobile networks
+	pkgver = 1.16.1
+	pkgrel = 1
+	url = https://osmocom.org/projects/osmo-mgw/
+	arch = i686
+	arch = x86_64
+	arch = aarch64
+	arch = armv7h
+	license = GPL-2.0-or-later AND AGPL-3.0-or-later
+	depends = libosmocore>=1.14.2
+	depends = libosmo-abis>=2.2.0
+	depends = libosmo-netif>=1.8.0
+	depends = talloc
+	provides = libosmo-mgcp-client.so=16-64
+	conflicts = osmo-mgw-git
+	backup = etc/osmocom/osmo-mgw.cfg
+	source = https://downloads.osmocom.org/releases/osmo-mgw/osmo-mgw-1.16.1.tar.bz2
+	sha256sums = 7a4d1f4eb3521f955ec99bedf8f615d3bc37253a24d891f0305a482f74ec244c
+
+pkgname = osmo-mgw

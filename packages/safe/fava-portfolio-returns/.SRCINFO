@@ -1,0 +1,26 @@
+pkgbase = fava-portfolio-returns
+	pkgdesc = Show portfolio returns in Fava
+	pkgver = 2.7.0
+	pkgrel = 1
+	url = https://github.com/andreasgerstmayr/fava-portfolio-returns
+	arch = any
+	license = GPL-2.0-only
+	makedepends = esbuild
+	makedepends = npm
+	makedepends = python-build
+	makedepends = python-hatch-vcs
+	makedepends = python-hatchling
+	makedepends = python-installer
+	makedepends = python-wheel
+	depends = beancount
+	depends = fava
+	depends = python
+	depends = python-dateutil
+	depends = python-numpy
+	depends = python-pandas
+	depends = python-protobuf
+	depends = python-scipy
+	source = fava-portfolio-returns-2.7.0.tar.gz::https://github.com/andreasgerstmayr/fava-portfolio-returns/archive/refs/tags/v2.7.0.tar.gz
+	sha256sums = 3b5b6c42c03cb3463296e3f33d43ca6128b642dcf4b66c4a8dcf490ff271ba2f
+
+pkgname = fava-portfolio-returns

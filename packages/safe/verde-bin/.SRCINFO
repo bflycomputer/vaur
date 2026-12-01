@@ -1,0 +1,27 @@
+pkgbase = verde-bin
+	pkgdesc = Desktop GUI for coding agents like Codex and OpenCode
+	pkgver = 0.1.130
+	pkgrel = 1
+	url = https://github.com/JonathanRiche/verde
+	arch = x86_64
+	license = MIT
+	depends = gcc-libs
+	depends = glibc
+	depends = zlib
+	depends = vulkan-icd-loader
+	depends = glib2
+	depends = libglvnd
+	depends = libsoup3
+	depends = wpewebkit>=2.52
+	optdepends = codex: local Codex CLI integration
+	optdepends = opencode: local OpenCode CLI integration
+	provides = verde
+	conflicts = verde
+	conflicts = verde-git
+	options = !strip
+	source = verde-bin-0.1.130.tar.gz::https://github.com/JonathanRiche/verde/releases/download/v0.1.130/verde-v0.1.130-linux-x86_64.tar.gz
+	source = LICENSE::https://raw.githubusercontent.com/JonathanRiche/verde/v0.1.130/LICENSE
+	sha256sums = 6fd24cbdef152b47fd692060e53a5c703ed4112b0623574cfbddcf655e4e21de
+	sha256sums = 9952749c80ab34ca65ef1b4e8653dcf5760361aecc44dfd7dc398d991e7d9f3e
+
+pkgname = verde-bin

@@ -1,0 +1,34 @@
+pkgbase = python-insightface1
+	pkgdesc = InsightFace Python Library (version 1.0)
+	pkgver = 1.0.1
+	pkgrel = 1
+	url = https://github.com/deepinsight/insightface
+	arch = i686
+	arch = x86_64
+	arch = aarch64
+	arch = armv7h
+	license = MIT
+	makedepends = cython
+	makedepends = python-build
+	makedepends = python-installer
+	makedepends = python-numpy
+	makedepends = python-setuptools
+	makedepends = python-wheel
+	depends = python-numpy
+	depends = python-onnx
+	depends = python-onnxruntime
+	depends = python-opencv
+	depends = python-requests
+	depends = python-scikit-image
+	depends = python-scipy
+	depends = python-tqdm
+	optdepends = pyside6: for GUI
+	optdepends = python-reportlab: for GUI
+	optdepends = cython: for face3D
+	optdepends = python-albumentations: for face3D
+	provides = python-insightface=1.0.1
+	conflicts = python-insightface
+	source = insightface-1.0.1.tar.gz::https://files.pythonhosted.org/packages/source/i/insightface/insightface-1.0.1.tar.gz
+	sha256sums = 27af24891bbba470cb3573b366a0fcca8989fc8503c9f8f281e8cba6fd716075
+
+pkgname = python-insightface1

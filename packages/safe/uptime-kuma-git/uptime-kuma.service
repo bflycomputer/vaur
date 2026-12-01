@@ -1,0 +1,20 @@
+[Unit]
+Description=Uptime-Kuma - A uptime monitor
+Documentation=https://github.com/louislam/uptime-kuma
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+DynamicUser=yes
+StateDirectory=uptime-kuma
+WorkingDirectory=/usr/lib/node_modules/uptime-kuma/
+ExecStart=/usr/bin/node ./server/server.js --data-dir=/var/lib/uptime-kuma
+StateDirectory=uptime-kuma
+EnvironmentFile=/etc/uptime-kuma.env
+Restart=on-failure
+
+AmbientCapabilities=CAP_NET_RAW
+CapabilityBoundingSet=CAP_NET_RAW
+
+[Install]
+WantedBy=multi-user.target

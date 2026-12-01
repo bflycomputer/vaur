@@ -1,0 +1,23 @@
+pkgbase = hypr-taskspace
+	pkgdesc = Task-centric Hyprland control plane with Omarchy and Waybar integration
+	pkgver = 0.2.0
+	pkgrel = 1
+	url = https://github.com/jsimonrichard/hypr-taskspace
+	install = hypr-taskspace.install
+	arch = x86_64
+	arch = aarch64
+	license = MIT
+	makedepends = cargo
+	makedepends = pkgconf
+	depends = gcc-libs
+	depends = glibc
+	depends = gtk3
+	depends = hyprland
+	optdepends = waybar: CFFI taskspace/workspace module
+	optdepends = chromium: helper extension for tab restore
+	options = !strip
+	options = !lto
+	source = hypr-taskspace-0.2.0.tar.gz::https://github.com/jsimonrichard/hypr-taskspace/archive/refs/tags/v0.2.0.tar.gz
+	sha256sums = 60ac3c09e672d206ee7546c267b7c905e4d1764ee671a37f826438812fe9f6f2
+
+pkgname = hypr-taskspace

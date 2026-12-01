@@ -1,0 +1,15 @@
+pkgbase = pesde
+	pkgdesc = A package manager for the Luau programming language supporting multiple runtimes including Roblox and Lune
+	pkgver = 0.7.4
+	pkgrel = 1
+	url = https://github.com/pesde-pkg/pesde
+	install = post.install
+	arch = x86_64
+	arch = aarch64
+	license = MIT
+	makedepends = cargo
+	options = !lto
+	source = pesde-0.7.4.tar.gz::https://github.com/pesde-pkg/pesde/archive/refs/tags/v0.7.4+registry.0.2.3.tar.gz
+	sha256sums = aa00b75db4c5a1e4450d2c7c334c9290365db94b82cc71cb001e4a58ab338b0d
+
+pkgname = pesde

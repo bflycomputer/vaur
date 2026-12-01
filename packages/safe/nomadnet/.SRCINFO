@@ -1,0 +1,14 @@
+pkgbase = nomadnet
+	pkgdesc = Off-grid, resilient mesh communication with strong encryption
+	pkgver = 1.5.1
+	pkgrel = 1
+	url = https://reticulum.network/
+	arch = any
+	license = MIT
+	makedepends = python-setuptools
+	depends = python-lxmf
+	depends = python-urwid
+	source = nomadnet-1.5.1::https://files.pythonhosted.org/packages/source/n/nomadnet/nomadnet-1.5.1.tar.gz
+	sha256sums = fc340de0f14b313ebfe81f07ac1c836a84077766308b73f2df358134b71deed6
+
+pkgname = nomadnet

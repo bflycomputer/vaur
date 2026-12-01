@@ -1,0 +1,16 @@
+pkgbase = r-feather
+	pkgdesc = R Bindings to the Feather 'API'
+	pkgver = 0.4.0
+	pkgrel = 1
+	url = https://cran.r-project.org/package=feather
+	arch = x86_64
+	license = Apache
+	depends = r
+	depends = r-arrow
+	optdepends = r-hms
+	optdepends = r-testthat
+	optdepends = r-tibble
+	source = https://cran.r-project.org/src/contrib/feather_0.4.0.tar.gz
+	sha256sums = 427d80378b5acbb2aa096d9c4b5d61a1acb0dae38b8df29a2adde06fe13bee7f
+
+pkgname = r-feather

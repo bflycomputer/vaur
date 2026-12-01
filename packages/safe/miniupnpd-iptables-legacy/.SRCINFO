@@ -1,0 +1,28 @@
+pkgbase = miniupnpd-iptables-legacy
+	pkgdesc = Lightweight UPnP IGD daemon (iptables-legacy backend)
+	pkgver = 2.3.11
+	pkgrel = 1
+	url = http://miniupnp.free.fr
+	arch = i686
+	arch = x86_64
+	license = BSD-3-Clause
+	makedepends = git
+	makedepends = lsb-release
+	makedepends = libcap-ng
+	makedepends = procps-ng
+	makedepends = util-linux
+	depends = glibc
+	depends = iptables
+	depends = libcap-ng.so
+	depends = libnetfilter_conntrack
+	depends = util-linux-libs
+	provides = miniupnpd=2.3.11
+	conflicts = miniupnpd
+	backup = etc/miniupnpd/miniupnpd.conf
+	source = miniupnpd-2.3.11-src.tar.gz::https://github.com/miniupnp/miniupnp/releases/download/miniupnpd_2_3_11/miniupnpd-2.3.11.tar.gz
+	source = miniupnpd-2.3.11-src.tar.gz.sig::https://github.com/miniupnp/miniupnp/releases/download/miniupnpd_2_3_11/miniupnpd-2.3.11.tar.gz.sig
+	validpgpkeys = 751E9FF6944A3B36A5432216DB511043A31ACAAF
+	sha256sums = 91994b127da735b2c97f19992e34420648c0e8c4ace8a4bcb0596e7685c48678
+	sha256sums = SKIP
+
+pkgname = miniupnpd-iptables-legacy

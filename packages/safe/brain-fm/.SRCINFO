@@ -1,0 +1,18 @@
+pkgbase = brain-fm
+	pkgdesc = Unofficial Brain.fm desktop app (Tauri) with MPRIS media-key support and a system tray
+	pkgver = 0.1.2
+	pkgrel = 1
+	url = https://github.com/AlpSha/brain-fm-linux
+	arch = x86_64
+	license = MIT
+	makedepends = cargo
+	makedepends = pkgconf
+	depends = webkit2gtk-4.1
+	depends = gtk3
+	depends = libayatana-appindicator
+	depends = hicolor-icon-theme
+	options = !lto
+	source = brain-fm-0.1.2.tar.gz::https://github.com/AlpSha/brain-fm-linux/archive/refs/tags/v0.1.2.tar.gz
+	sha256sums = 69190aed7ce7bee0c63ae8b185f853f48975cc6af7bbced9c2ed1f844d755be5
+
+pkgname = brain-fm

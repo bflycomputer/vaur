@@ -1,0 +1,27 @@
+pkgbase = python-pygments-git
+	pkgdesc = Python syntax highlighter (Git)
+	pkgver = 0
+	pkgrel = 1
+	url = https://pygments.org/
+	arch = any
+	license = BSD-2-Clause
+	checkdepends = python-lxml
+	checkdepends = python-pytest
+	makedepends = python-build
+	makedepends = python-hatchling
+	makedepends = python-installer
+	makedepends = python-setuptools
+	makedepends = python-sphinx
+	makedepends = python-wcag-contrast-ratio
+	makedepends = python-wheel
+	depends = python
+	provides = pygmentize
+	provides = python-pygments
+	conflicts = pygmentize
+	conflicts = python-pygments
+	replaces = pygmentize
+	replaces = python-pygments
+	source = git+https://github.com/pygments/pygments.git
+	b2sums = SKIP
+
+pkgname = python-pygments-git

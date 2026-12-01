@@ -1,0 +1,18 @@
+pkgbase = tesler-bin
+	pkgdesc = TesLEr - The Tesla Sentinel Viewer.(Prebuilt version.Use system-wide electron)
+	pkgver = 1.0.0
+	pkgrel = 1
+	url = https://github.com/j-catania/TeslaSentinelViewer
+	arch = x86_64
+	license = MIT
+	depends = electron42
+	provides = tesler=1.0.0
+	conflicts = tesler
+	source = tesler-1.0.0-x86_64.AppImage::https://github.com/j-catania/TeslaSentinelViewer/releases/download/v1.0.0/TesLEr-1.0.0.AppImage
+	source = LICENSE-1.0.0::https://raw.githubusercontent.com/j-catania/TeslaSentinelViewer/v1.0.0/LICENSE
+	source = tesler.sh
+	sha256sums = fc0cfc6ab04ef360cf16ba1c370ad8f7712c5beaf4f18de9b5d6fd43726a17c5
+	sha256sums = 29eee3e9d9c5dd67213ec3ab4a7eef57a1224750e2e9aab3a278177a9444a355
+	sha256sums = a774c2f54fbbeeaac3cefc0f7250796d30c86d27f0fd40b7eaf9c0fdb021623d
+
+pkgname = tesler-bin

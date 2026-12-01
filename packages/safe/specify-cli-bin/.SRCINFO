@@ -1,0 +1,24 @@
+pkgbase = specify-cli-bin
+	pkgdesc = Specify CLI, part of GitHub Spec Kit — bootstrap projects for Spec-Driven Development (SDD)
+	pkgver = 1.4.3
+	pkgrel = 1
+	url = https://github.com/github/spec-kit
+	arch = any
+	license = MIT
+	makedepends = python-installer
+	depends = python
+	depends = python-typer
+	depends = python-click
+	depends = python-rich
+	depends = python-platformdirs
+	depends = python-readchar
+	depends = python-yaml
+	depends = python-packaging
+	depends = python-pathspec
+	depends = python-json5
+	provides = specify-cli
+	conflicts = specify-cli
+	source = specify_cli-1.4.3-py3-none-any.whl::https://files.pythonhosted.org/packages/de/ea/0b45367df9b4b1a0b438dc5871984fc82004af0e52d927797ad1353364fe/specify_cli-1.4.3-py3-none-any.whl
+	sha256sums = 62d56f777092d53e17ce4c8bfa0ed09afb5dc6bf0c756278d811399c3e2c8045
+
+pkgname = specify-cli-bin

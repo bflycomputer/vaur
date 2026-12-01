@@ -1,0 +1,23 @@
+pkgbase = lwe
+	pkgdesc = Linux dynamic wallpaper shell for Wallpaper Engine content
+	pkgver = 0.9.11
+	pkgrel = 1
+	url = https://github.com/YangYuS8/lwe
+	arch = x86_64
+	license = Apache-2.0
+	depends = cairo
+	depends = desktop-file-utils
+	depends = gdk-pixbuf2
+	depends = glib2
+	depends = gtk3
+	depends = hicolor-icon-theme
+	depends = libsoup3
+	depends = mpv
+	depends = pango
+	depends = webkit2gtk-4.1
+	provides = lwe
+	conflicts = lwe-git
+	source = lwe_0.9.11_amd64.deb::https://github.com/YangYuS8/lwe/releases/download/v0.9.11/lwe_0.9.11_amd64.deb
+	sha256sums = SKIP
+
+pkgname = lwe

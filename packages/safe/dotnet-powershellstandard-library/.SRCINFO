@@ -1,0 +1,14 @@
+pkgbase = dotnet-powershellstandard-library
+	pkgdesc = Reference assembly for PowerShell modules that run on Windows PowerShell 5.1 and PowerShell 7 (NuGet package)
+	pkgver = 5.1.1
+	pkgrel = 2
+	url = https://github.com/PowerShell/PowerShellStandard
+	arch = any
+	license = MIT
+	makedepends = dotnet-build-deps-10.0
+	makedepends = git
+	source = git+https://github.com/PowerShell/PowerShellStandard.git#commit=b69d5e6a5107287a5981db515bae4d5631278f76
+	sha512sums = e06ea3440792c4c7ad1cffa48cfff9f11434edc88344b200b1f4aa828d2fd0a81e5ff57f9b20f22838e74cec8997f23a88c559adc07ca355443b37e5fe3b447d
+	b2sums = 88d59ba95cf513d89e59dab0a1e7869c2dd7f28e8073160335689c5f685325be210039875504f992778a00fef531b6fc00d8b2744e6ff8b3ab5c4289e15433c1
+
+pkgname = dotnet-powershellstandard-library

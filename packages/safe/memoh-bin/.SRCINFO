@@ -1,0 +1,25 @@
+pkgbase = memoh-bin
+	pkgdesc = Give your agent a cloud computer - cloud-first multi-agent platform where every agent has its own desktop, files and network, running 24/7
+	pkgver = 2026.11.23.2
+	pkgrel = 1
+	url = https://memoh.ai
+	arch = x86_64
+	license = custom
+	makedepends = libarchive
+	depends = alsa-lib
+	depends = avahi
+	depends = dbus
+	depends = gtk3
+	depends = libnotify
+	depends = nss
+	depends = libxss
+	depends = libxtst
+	depends = xdg-utils
+	depends = at-spi2-core
+	depends = util-linux-libs
+	depends = libsecret
+	optdepends = libappindicator: system tray support
+	source = Memoh-2026.11.23-2-linux-amd64.deb::https://desktopresource.memoh.ai/Memoh-2026.11.23-2-linux-amd64.deb
+	sha256sums = c282875f7405a4a035f95fc7243f06148c71e533addcf7796f1748ae00d49439
+
+pkgname = memoh-bin

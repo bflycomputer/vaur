@@ -1,0 +1,29 @@
+pkgbase = chaostictool
+	pkgdesc = Terminal and desktop interfaces for authorized security testing
+	pkgver = 2.2.4
+	pkgrel = 1
+	url = https://github.com/Chaos-Tic/Chaostic-Tool
+	install = chaostictool.install
+	arch = any
+	license = GPL-3.0-or-later
+	makedepends = cmake
+	depends = python>=3.11
+	depends = python-rich>=13.7
+	depends = python-prompt_toolkit>=3.0
+	depends = ca-certificates
+	depends = pyside6>=6.8
+	depends = python-psutil
+	depends = python-dnspython
+	depends = python-py7zr
+	depends = python-pyte
+	depends = python-keyring
+	optdepends = python-cryptography: encrypted API-key file store
+	provides = chaostictool-desktop=2.2.4
+	conflicts = chaostictool-desktop
+	conflicts = chaostictool-cli
+	replaces = chaostictool-desktop
+	replaces = chaostictool-cli
+	source = chaostictool-2.2.4.tar.gz::https://github.com/Chaos-Tic/Chaostic-Tool/archive/refs/tags/v2.2.4.tar.gz
+	sha256sums = fde9fa472abd685c54ee4c1e2eb66c2a4e5034ce06619d1e051a73e794bc2456
+
+pkgname = chaostictool

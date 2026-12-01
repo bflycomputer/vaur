@@ -1,0 +1,17 @@
+pkgbase = ketch
+	pkgdesc = Fast, stateless CLI for web search, code search, library docs, and scraping
+	pkgver = 0.14.0.r1.obscura.1
+	pkgrel = 1
+	url = https://github.com/Algorant/ketch
+	arch = x86_64
+	arch = aarch64
+	license = MIT
+	makedepends = go
+	optdepends = obscura-browser-bin: lightweight rendered-page fallback for JavaScript pages and suitable HTTP 403 responses
+	optdepends = chromium: optional full browser renderer for layout-dependent pages
+	optdepends = github-cli: GitHub code search authentication via gh auth token
+	options = !debug
+	source = ketch-0.14.0.r1.obscura.1.tar.gz::https://github.com/Algorant/ketch/archive/refs/tags/v0.14.0-obscura.1.tar.gz
+	sha256sums = 4ae9674b262534e3349c0c198fb23d526a9c415cea8ac804e0efe86604b87fb4
+
+pkgname = ketch

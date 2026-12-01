@@ -1,0 +1,21 @@
+pkgbase = python-k3str
+	pkgdesc = String operation utilities for encoding conversion
+	pkgver = 0.1.12
+	pkgrel = 1
+	url = https://github.com/pykit3/k3str
+	arch = any
+	license = MIT
+	checkdepends = python-pytest
+	checkdepends = python-k3ut
+	makedepends = git
+	makedepends = python-build
+	makedepends = python-installer
+	makedepends = python-setuptools
+	makedepends = python-wheel
+	depends = python
+	provides = python-k3str
+	conflicts = python-k3str
+	source = k3str::git+https://github.com/pykit3/k3str.git#tag=v0.1.12
+	sha256sums = 3a895ee0d9d76cfcf6aafd2037aa10a75e00810fb3efd6b5cc428341992a2fe0
+
+pkgname = python-k3str

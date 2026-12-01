@@ -1,0 +1,17 @@
+pkgbase = r5-wallet-bin
+	pkgdesc = Open source community implementation of the R5 Network GUI desktop wallet in TypeScript/Electron.(Prebuilt version.Use system-wide electron)
+	pkgver = 1.0.4_beta
+	pkgrel = 1
+	url = https://r5.network/
+	arch = x86_64
+	license = GPL-3.0-or-later
+	depends = electron35
+	provides = r5-wallet=1.0.4_beta
+	conflicts = r5-wallet
+	options = !emptydirs
+	source = r5-wallet-1.0.4_beta.deb::https://github.com/r5-labs/r5-wallet/releases/download/v1.0.4-beta/r5_desktop_wallet_104_linux_x86-64.deb
+	source = r5-wallet.sh
+	sha256sums = e181b166da8a4db7432e2b2c101e3670b04ae99d383053ad2134789ab86a1f86
+	sha256sums = a774c2f54fbbeeaac3cefc0f7250796d30c86d27f0fd40b7eaf9c0fdb021623d
+
+pkgname = r5-wallet-bin

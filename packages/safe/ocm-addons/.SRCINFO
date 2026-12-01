@@ -1,0 +1,17 @@
+pkgbase = ocm-addons
+	pkgdesc = A plug-in for the ocm-cli which provides commands for working with add-ons for managed OpenShift.
+	pkgver = 0.8.0
+	pkgrel = 0
+	url = https://github.com/mt-sre/ocm-addons
+	arch = any
+	license = Apache
+	makedepends = go
+	makedepends = goreleaser
+	makedepends = go-yq
+	makedepends = ginkgo-git
+	makedepends = lichen
+	provides = ocm-addons
+	source = ocm-addons-0.8.0::git+https://github.com/mt-sre/ocm-addons#tag=v0.8.0
+	sha256sums = 58d29c8f614c0c39c4943e6c0285e878d50af00f3755e8a4f40c57e944626e82
+
+pkgname = ocm-addons

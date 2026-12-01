@@ -1,0 +1,23 @@
+pkgbase = dockerman-ce-bin
+	pkgdesc = Lightweight Docker management UI built with Tauri and React
+	pkgver = 6.4.0
+	pkgrel = 1
+	url = https://dockerman.app
+	arch = x86_64
+	license = LicenseRef-Proprietary
+	depends = dbus
+	depends = gtk3
+	depends = libayatana-appindicator
+	depends = openssl
+	depends = polkit
+	depends = webkit2gtk-4.1
+	depends = xz
+	optdepends = docker: manage the local Docker engine
+	optdepends = trivy: image vulnerability scanning
+	provides = dockerman
+	conflicts = dockerman
+	options = !strip
+	source = Dockerman_6.4.0_amd64.deb::https://github.com/ZingerLittleBee/dockerman.app/releases/download/app-v6.4.0/Dockerman_6.4.0_amd64.deb
+	sha256sums = b5f1c14453712cbe7d74da9763b71d85f962c60b666baaf2fc8933888d6d4b27
+
+pkgname = dockerman-ce-bin

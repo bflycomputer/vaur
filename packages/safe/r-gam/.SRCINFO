@@ -1,0 +1,16 @@
+pkgbase = r-gam
+	pkgdesc = Generalized Additive Models
+	pkgver = 1.22.7
+	pkgrel = 1
+	url = https://cran.r-project.org/package=gam
+	arch = x86_64
+	license = GPL
+	makedepends = gcc-fortran
+	depends = r
+	depends = r-foreach
+	optdepends = r-interp
+	optdepends = r-testthat
+	source = https://cran.r-project.org/src/contrib/gam_1.22-7.tar.gz
+	sha256sums = d513964b0cb63e11e76466cae775e75b559386d4ea6dee41612c35b85125eebc
+
+pkgname = r-gam

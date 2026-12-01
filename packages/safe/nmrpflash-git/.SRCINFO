@@ -1,0 +1,16 @@
+pkgbase = nmrpflash-git
+	pkgdesc = Netgear Unbrick Utility
+	pkgver = 0.9.27.r4.g8bf7ddc
+	pkgrel = 2
+	url = https://github.com/jclehner/nmrpflash
+	arch = x86_64
+	license = GPL-3.0-or-later
+	makedepends = make
+	makedepends = git
+	depends = libpcap
+	depends = libnl>=3
+	depends = hicolor-icon-theme
+	source = nmrpflash::git+https://github.com/jclehner/nmrpflash.git
+	sha256sums = SKIP
+
+pkgname = nmrpflash-git

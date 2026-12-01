@@ -1,0 +1,15 @@
+pkgbase = tmux-language-server
+	pkgdesc = tmux's language server
+	pkgver = 0.1.2
+	pkgrel = 1
+	url = https://github.com/Freed-Wu/tmux-language-server
+	arch = any
+	license = GPL3
+	makedepends = uv
+	makedepends = python-installer
+	depends = python-lsp-tree-sitter
+	depends = python-tree-sitter-tmux
+	source = https://files.pythonhosted.org/packages/source/t/tmux_language_server/tmux_language_server-0.1.2.tar.gz
+	sha256sums = 333b69c75be1e7efd27c77e3e7e018d03f0dc102d21857009bb6b0e6be52e803
+
+pkgname = tmux-language-server

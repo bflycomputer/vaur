@@ -1,0 +1,27 @@
+pkgbase = r-gseamining
+	pkgdesc = Make Biological Sense of Gene Set Enrichment Analysis Outputs
+	pkgver = 1.22.0
+	pkgrel = 1
+	url = https://bioconductor.org/packages/GSEAmining
+	arch = any
+	license = GPL
+	depends = r
+	depends = r-dendextend
+	depends = r-dplyr
+	depends = r-ggplot2
+	depends = r-ggwordcloud
+	depends = r-gridextra
+	depends = r-rlang
+	depends = r-stringr
+	depends = r-tibble
+	depends = r-tidytext
+	optdepends = r-biocstyle
+	optdepends = r-clusterprofiler
+	optdepends = r-knitr
+	optdepends = r-rmarkdown
+	optdepends = r-testthat
+	optdepends = r-tm
+	source = https://bioconductor.org/packages/release/bioc/src/contrib/GSEAmining_1.22.0.tar.gz
+	sha256sums = 2dc91a20535e6b9bde09a8fc700e1bcce381888e5b41ddbba8f61c1c7fe31a1b
+
+pkgname = r-gseamining

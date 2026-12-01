@@ -1,0 +1,20 @@
+pkgbase = reactphysics3d
+	pkgdesc = Physics engine
+	pkgver = 0.10.2
+	pkgrel = 1
+	url = https://www.reactphysics3d.com
+	arch = x86_64
+	license = Zlib
+	makedepends = cmake
+	makedepends = doxygen
+	makedepends = git
+	source = git+https://github.com/DanielChappuis/reactphysics3d#tag=v0.10.2
+	source = reactphysics3d.pc
+	b2sums = 83de412abf2d46eb9334697399de9238fecb89b0171c7b29e372d440776cedfb440c8f670711e2841b1194937d85640b29842774187fb04dc9a38dcee4d3feda
+	b2sums = 05a7ffbe133de300240946ea601cf04df8fa54c8fab26ff087979c76416158c12d3d744055aa784cbc39820a31b534114bdf879380abdae819adea42b5844317
+
+pkgname = reactphysics3d
+	depends = gcc-libs
+
+pkgname = reactphysics3d-docs
+	pkgdesc = Physics engine (documentation)

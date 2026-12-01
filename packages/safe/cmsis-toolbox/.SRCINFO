@@ -1,0 +1,17 @@
+pkgbase = cmsis-toolbox
+	pkgdesc = CMSIS Toolbox for ARM Cortex-M software development
+	pkgver = 2.15.0
+	pkgrel = 1
+	url = https://github.com/Open-CMSIS-Pack/cmsis-toolbox
+	arch = x86_64
+	license = Apache
+	depends = arm-none-eabi-binutils
+	depends = arm-none-eabi-gcc
+	depends = arm-none-eabi-gdb
+	depends = arm-none-eabi-newlib
+	source = cmsis-toolbox-linux-amd64.tar.gz::https://github.com/Open-CMSIS-Pack/cmsis-toolbox/releases/download/2.15.0/cmsis-toolbox-linux-amd64.tar.gz
+	source = cmsis-toolbox.sh
+	sha256sums = d3308c232e0ea0944edf7347cd0655971390d188623384334cc90ae28cc194f6
+	sha256sums = ec235e9755441204824c02334a1851bcbde687e660beb9ccf9e1edbff7541422
+
+pkgname = cmsis-toolbox

@@ -1,0 +1,23 @@
+pkgbase = calt-git
+	pkgdesc = Context-aware LLM Translator (CALT).(Use system-wide electron)
+	pkgver = 0.1.2.r2.g9364a1d
+	pkgrel = 1
+	url = https://github.com/CyrusCKF/translator
+	arch = any
+	license = MIT
+	makedepends = npm
+	makedepends = nvm
+	makedepends = git
+	makedepends = curl
+	makedepends = gendesk
+	makedepends = jq
+	depends = electron31
+	depends = ollama
+	provides = calt=0.1.2
+	conflicts = calt
+	source = calt.git::git+https://github.com/CyrusCKF/translator.git
+	source = calt.sh
+	sha256sums = SKIP
+	sha256sums = a774c2f54fbbeeaac3cefc0f7250796d30c86d27f0fd40b7eaf9c0fdb021623d
+
+pkgname = calt-git

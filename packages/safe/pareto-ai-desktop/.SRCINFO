@@ -1,0 +1,24 @@
+pkgbase = pareto-ai-desktop
+	pkgdesc = Pareto AI: local AI model router with a spend and quality console (desktop app with system tray and gateway)
+	pkgver = 0.1.3
+	pkgrel = 1
+	url = https://github.com/mohamadkhani/pareto-ai
+	arch = x86_64
+	license = MIT
+	makedepends = cargo
+	makedepends = git
+	makedepends = rust
+	makedepends = pkgconf
+	makedepends = nodejs
+	makedepends = pnpm
+	depends = webkit2gtk-4.1
+	depends = gtk3
+	depends = libayatana-appindicator
+	depends = hicolor-icon-theme
+	conflicts = pareto-ai
+	conflicts = pareto-ai-bin
+	options = !lto
+	source = pareto-ai-desktop-0.1.3.tar.gz::https://github.com/mohamadkhani/pareto-ai/archive/refs/tags/v0.1.3.tar.gz
+	b2sums = 2954a856a1c9750d12846f96b14fd4577a3d9a5ba690e8511840fa13b08f20cb8b245bfe304045d3a1ec0d1191d6a9d15d12582bbfb5f610ea95e10306248f9e
+
+pkgname = pareto-ai-desktop

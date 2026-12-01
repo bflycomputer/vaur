@@ -1,0 +1,18 @@
+pkgbase = python-fastcore
+	pkgdesc = Python supercharged for the fastai library
+	pkgver = 2.2.33
+	pkgrel = 1
+	url = https://github.com/fastai/fastcore
+	arch = any
+	license = Apache-2.0
+	makedepends = python-build
+	makedepends = python-installer
+	makedepends = python-setuptools
+	depends = python
+	depends = python-matplotlib
+	depends = python-numpy
+	depends = python-pillow
+	source = fastcore-2.2.33.tar.gz::https://github.com/fastai/fastcore/archive/refs/tags/2.2.33.tar.gz
+	sha512sums = df34494a136a1211a21d2451154832765f0da728bd467f5a9706d4f9e4cb45c40ebb8f452e623fa6a585d10d8bc3fac74e9c46dcb7ebc6177e4b2e15eb69bd56
+
+pkgname = python-fastcore

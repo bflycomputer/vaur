@@ -1,0 +1,23 @@
+pkgbase = utumno
+	pkgdesc = Minimal Quickshell shell for Wayland compositors, lighter sibling of quickshell-d77
+	pkgver = 0.4.1
+	pkgrel = 1
+	url = https://github.com/dani-77/utumno
+	arch = any
+	license = MIT
+	makedepends = rsync
+	depends = quickshell
+	depends = power-profiles-daemon
+	depends = alsa-utils
+	depends = alsa-tools
+	depends = brightnessctl
+	depends = wireless_tools
+	depends = eww
+	depends = dgop
+	optdepends = upower: battery widget
+	optdepends = networkmanager: network widget
+	optdepends = matugen: wallpaper-based color palette
+	source = utumno-0.4.1.tar.gz::https://github.com/dani-77/utumno/archive/refs/tags/0.4.1.tar.gz
+	sha256sums = 6196f6bd080c04f3b646a87f6b882a15c0144352c25a6549586e8be4a1bbb555
+
+pkgname = utumno

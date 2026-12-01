@@ -1,0 +1,14 @@
+pkgbase = tasky-git
+	pkgdesc = A sleek, powerful CLI task management tool
+	pkgver = V0.6.r16.5a3e86e
+	pkgrel = 1
+	url = https://github.com/shahriaarrr/Tasky
+	arch = x86_64
+	license = GPL-3.0-or-later
+	makedepends = git
+	makedepends = go
+	options = !lto
+	source = tasky-git::git+https://github.com/shahriaarrr/Tasky.git
+	sha256sums = SKIP
+
+pkgname = tasky-git

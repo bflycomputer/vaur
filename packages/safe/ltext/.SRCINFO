@@ -1,0 +1,17 @@
+pkgbase = ltext
+	pkgdesc = Text-file templating utility that treats files as higher-order functions
+	pkgver = 0.2.2
+	pkgrel = 1
+	url = https://github.com/ltext/ltext
+	arch = x86_64
+	arch = aarch64
+	license = BSD-3-Clause
+	checkdepends = diffutils
+	makedepends = cargo
+	depends = glibc
+	depends = libgcc
+	options = !debug
+	source = ltext-0.2.2.tar.gz::https://github.com/ltext/ltext/archive/v0.2.2.tar.gz
+	sha256sums = 9c92592217b2db678beda46545adfe5d8a9c4d75d788aca02956b79bcac78288
+
+pkgname = ltext

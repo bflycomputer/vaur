@@ -1,0 +1,18 @@
+[matlab-jre-meta]
+source = "container"
+registry = "docker.io"
+container = "mathworks/matlab"
+from_pattern = 'r'
+to_pattern = 'R'
+
+# source = 'jq'
+# url = 'https://api.github.com/repos/mathworks-ref-arch/container-images/contents/matlab-deps'
+# filter = '.[].name'
+# include_regex = 'r20\d{2}[ab]'
+# from_pattern = 'r'
+# to_pattern = 'R'
+
+# source = 'regex'
+# url = 'https://www.mathworks.com/support/requirements/openjdk.html'
+# regex = 'R20\\d{2}[ab]'
+# user_agent = 'Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/133.0.0.0 Safari/537.36'

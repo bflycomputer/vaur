@@ -1,0 +1,18 @@
+pkgbase = python-bayesicfitting
+	pkgdesc = A Python Toolbox for Bayesian fitting
+	pkgver = 3.2.5
+	pkgrel = 1
+	url = https://github.com/dokester/BayesicFitting
+	arch = any
+	license = GPL-3.0-or-later
+	makedepends = python-setuptools
+	makedepends = python-build
+	makedepends = python-installer
+	source = https://files.pythonhosted.org/packages/source/b/bayesicfitting/bayesicfitting-3.2.5.tar.gz
+	sha256sums = 3ca14e1e1dc4f3534ab9b4d902d88e03a42630367dfeab96b304d43ef150f710
+
+pkgname = python-bayesicfitting
+	depends = python-astropy>=2.0
+	depends = python-matplotlib>=2.0
+	depends = python-scipy>=1.0
+	depends = python-future

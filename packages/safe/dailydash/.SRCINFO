@@ -1,0 +1,18 @@
+pkgbase = dailydash
+	pkgdesc = Terminal-based Head-Up Display for focus-driven developers
+	pkgver = 1.0.3
+	pkgrel = 1
+	url = https://github.com/SyreeseOfficial/DailyDash
+	arch = any
+	license = MIT
+	depends = python
+	depends = python-rich
+	depends = python-psutil
+	depends = python-requests
+	depends = python-pygame
+	depends = python-plyer
+	optdepends = libnotify: Desktop notifications on Linux
+	source = https://github.com/SyreeseOfficial/DailyDash/archive/refs/tags/v1.0.3.tar.gz
+	sha256sums = 9032b1daa9528f507c162776d1e84efffb62a1f8c9a8ee9ba2e413a601dbbc93
+
+pkgname = dailydash

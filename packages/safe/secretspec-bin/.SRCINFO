@@ -1,0 +1,19 @@
+pkgbase = secretspec-bin
+	pkgdesc = Declarative secrets, every environment, any provider
+	pkgver = 0.20.0
+	pkgrel = 1
+	url = https://github.com/cachix/secretspec
+	arch = x86_64
+	arch = aarch64
+	license = Apache-2.0
+	depends = dbus
+	provides = secretspec
+	conflicts = secretspec
+	options = !strip
+	options = !debug
+	source_x86_64 = secretspec-0.20.0-x86_64-unknown-linux-gnu.tar.xz::https://github.com/cachix/secretspec/releases/download/v0.20.0/secretspec-x86_64-unknown-linux-gnu.tar.xz
+	sha256sums_x86_64 = 34d34c148c465c809df5475261698295bd9117e5277d6793ec797026d4262114
+	source_aarch64 = secretspec-0.20.0-aarch64-unknown-linux-gnu.tar.xz::https://github.com/cachix/secretspec/releases/download/v0.20.0/secretspec-aarch64-unknown-linux-gnu.tar.xz
+	sha256sums_aarch64 = 25b83dbc7b851bb340f3841a19d046a1639029f191858e0b3f11e2ebb62336f2
+
+pkgname = secretspec-bin

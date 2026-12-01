@@ -1,0 +1,15 @@
+pkgbase = python-ntc-templates
+	pkgdesc = TextFSM templates for parsing show commands of network devices
+	pkgver = 9.3.0
+	pkgrel = 1
+	url = https://github.com/networktocode/ntc-templates
+	arch = any
+	license = Apache-2.0
+	makedepends = python-build
+	makedepends = python-installer
+	makedepends = python-poetry-core
+	depends = python-textfsm
+	source = https://github.com/networktocode/ntc-templates/releases/download/v9.3.0/ntc_templates-9.3.0.tar.gz
+	sha512sums = 6678c79d4ddb368d865d7a48d6fbb15fa7036990f36721d3b97e6fc9c0387ef0da1abc04de407c225cf8c10a89c66d21d728fb496fb8d5852749fa4a19e0e4bf
+
+pkgname = python-ntc-templates

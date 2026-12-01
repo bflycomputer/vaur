@@ -1,0 +1,14 @@
+pkgbase = grype
+	pkgdesc = A vulnerability scanner for container images and filesystems.
+	pkgver = 0.122.1
+	pkgrel = 1
+	url = https://github.com/anchore/grype
+	arch = aarch64
+	arch = x86_64
+	license = Apache-2.0
+	makedepends = go
+	depends = glibc
+	source = grype-0.122.1.tar.gz::https://github.com/anchore/grype/archive/refs/tags/v0.122.1.tar.gz
+	sha256sums = d801d084d24d19cd916a3cb4aaa1e12b26833f50698cd968c9ff815a0e7839b4
+
+pkgname = grype

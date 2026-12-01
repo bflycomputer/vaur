@@ -1,0 +1,25 @@
+pkgbase = bifrost-go-git
+	pkgdesc = A beads-like agent task list framework (Go implementation)
+	pkgver = 1.1.4
+	pkgrel = 1
+	url = https://github.com/devzeebo/bifrost
+	arch = x86_64
+	arch = aarch64
+	license = MIT
+	makedepends = go
+	makedepends = git
+	makedepends = make
+	makedepends = nodejs
+	makedepends = npm
+	depends = glibc
+	provides = bf
+	provides = bifrost-server
+	provides = bifrost-go
+	conflicts = bf
+	conflicts = bifrost-server
+	conflicts = bifrost-go
+	backup = etc/bifrost/server.yaml
+	source = bifrost::git+https://github.com/devzeebo/bifrost.git
+	sha256sums = SKIP
+
+pkgname = bifrost-go-git

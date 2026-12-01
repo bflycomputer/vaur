@@ -1,0 +1,21 @@
+pkgbase = r-river
+	pkgdesc = R package for RIVER (RNA-Informed Variant Effect on Regulation)
+	pkgver = 1.36.0
+	pkgrel = 1
+	url = https://bioconductor.org/packages/RIVER
+	arch = any
+	license = GPL
+	depends = r
+	depends = r-biobase
+	depends = r-ggplot2
+	depends = r-glmnet
+	depends = r-proc
+	optdepends = r-biocstyle
+	optdepends = r-devtools
+	optdepends = r-knitr
+	optdepends = r-rmarkdown
+	optdepends = r-testthat
+	source = https://bioconductor.org/packages/release/bioc/src/contrib/RIVER_1.36.0.tar.gz
+	sha256sums = 45bf86a65b2eb0a74cb33da2613b3e3b8ec29ca905a4c9d1e3d0f1b674b91888
+
+pkgname = r-river

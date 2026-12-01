@@ -1,0 +1,23 @@
+pkgbase = rayshot
+	pkgdesc = Fast screenshot and annotation tool for Linux (GNOME/Wayland)
+	pkgver = 0.4.3
+	pkgrel = 1
+	url = https://github.com/paranoica/rayshot
+	install = rayshot.install
+	arch = x86_64
+	license = MIT
+	makedepends = cargo
+	makedepends = glib2
+	depends = wl-clipboard
+	depends = xdg-desktop-portal
+	depends = vulkan-icd-loader
+	optdepends = gnome-shell: instant capture and the Print hotkey through the bundled extension
+	optdepends = tesseract: copy the text in a selection (Ctrl+Shift+C)
+	optdepends = tesseract-data-eng: English text recognition
+	optdepends = tesseract-data-rus: Russian text recognition
+	provides = rayshot
+	conflicts = rayshot-git
+	source = rayshot-0.4.3.tar.gz::https://github.com/paranoica/rayshot/archive/refs/tags/v0.4.3.tar.gz
+	sha256sums = 6a35e450e43b2160ef0234da24be5b2715534207343328cb410485d8b1d47e5c
+
+pkgname = rayshot

@@ -1,0 +1,43 @@
+pkgbase = mesa-aliveos
+	pkgdesc = Open-source OpenGL and VA-API drivers (AliveOS patched Mesa, prebuilt release)
+	pkgver = 26.3.1
+	pkgrel = 2
+	url = https://github.com/Twilight0/mesa-aliveos
+	arch = x86_64
+	license = MIT AND BSD-3-Clause AND SGI-B-2.0
+	depends = expat
+	depends = glibc
+	depends = libdrm
+	depends = libelf
+	depends = libgcc
+	depends = libglvnd
+	depends = libstdc++
+	depends = libx11
+	depends = libxcb
+	depends = libxext
+	depends = libxshmfence
+	depends = libxxf86vm
+	depends = llvm-libs
+	depends = lm_sensors
+	depends = spirv-tools
+	depends = wayland
+	depends = zlib
+	depends = zstd
+	optdepends = opengl-man-pages: for the OpenGL API man pages
+	provides = mesa=1:26.3.1-2
+	provides = libva-mesa-driver=1:26.3.1-2
+	provides = mesa-libgl=1:26.3.1-2
+	provides = libva-driver
+	provides = opengl-driver
+	conflicts = mesa
+	conflicts = libva-mesa-driver
+	conflicts = mesa-libgl
+	replaces = libva-mesa-driver<1:24.2.7-1
+	replaces = mesa-libgl<17.0.1-2
+	noextract = mesa-aliveos-26.3.1-2-x86_64.pkg.tar.zst
+	options = !strip
+	options = !debug
+	source = https://github.com/Twilight0/mesa-aliveos/releases/download/v26.3.1-2/mesa-aliveos-26.3.1-2-x86_64.pkg.tar.zst
+	sha256sums = 018233d94e28ed254ff9a0ca5b2726f3e430d9140a2d9992ab93e978ac8d5818
+
+pkgname = mesa-aliveos

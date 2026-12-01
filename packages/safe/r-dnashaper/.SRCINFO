@@ -1,0 +1,23 @@
+pkgbase = r-dnashaper
+	pkgdesc = High-throughput prediction of DNA shape features
+	pkgver = 1.40.0
+	pkgrel = 1
+	url = https://bioconductor.org/packages/DNAshapeR
+	arch = x86_64
+	license = GPL
+	depends = r
+	depends = r-biostrings
+	depends = r-fields
+	depends = r-genomicranges
+	depends = r-rcpp
+	optdepends = r-annotationhub
+	optdepends = r-bsgenome.hsapiens.ucsc.hg19
+	optdepends = r-bsgenome.scerevisiae.ucsc.saccer3
+	optdepends = r-caret
+	optdepends = r-knitr
+	optdepends = r-rmarkdown
+	optdepends = r-testthat
+	source = https://bioconductor.org/packages/release/bioc/src/contrib/DNAshapeR_1.40.0.tar.gz
+	sha256sums = 4581935281062a80169be4e33c96820a07bea2e0ff1a39388468ff6c251bfe5c
+
+pkgname = r-dnashaper

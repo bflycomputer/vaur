@@ -1,0 +1,23 @@
+pkgbase = enzo
+	pkgdesc = Terminal video player with a graphical interface
+	pkgver = 1.3.0
+	pkgrel = 1
+	url = https://github.com/MiguelRegueiro/enzo
+	arch = x86_64
+	license = MIT
+	makedepends = cargo
+	makedepends = pkgconf
+	depends = ffmpeg
+	depends = freetype2
+	depends = fribidi
+	depends = gcc-libs
+	depends = glibc
+	depends = harfbuzz
+	depends = hicolor-icon-theme
+	depends = libpulse
+	conflicts = enzo-bin
+	options = !lto
+	source = enzo-1.3.0.crate::https://static.crates.io/crates/enzo/enzo-1.3.0.crate
+	sha256sums = d39e9818c4391d8dfffce5e2fb41f566d9f7257a2996329ef8d82b22b8cb4c7b
+
+pkgname = enzo

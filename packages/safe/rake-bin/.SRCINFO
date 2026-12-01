@@ -1,0 +1,21 @@
+pkgbase = rake-bin
+	pkgdesc = Configuration-driven build tool that runs Rakefile.toml targets (pre-compiled binary)
+	pkgver = 0.7.5
+	pkgrel = 1
+	url = https://github.com/rustyhorde/cargo-rake
+	arch = x86_64
+	arch = aarch64
+	license = MIT
+	license = Apache-2.0
+	provides = rake
+	conflicts = rake
+	options = !strip
+	options = !debug
+	source = https://git.jasonozias.com/dl/cargo-rake/v0.7.5/dist-rake.tar.gz
+	sha256sums = 4169182c033f0af55f7161205dfd52d2a8f66d817f0e1c2fea7fec1cd43678dc
+	source_x86_64 = rake-x86_64::https://git.jasonozias.com/dl/cargo-rake/v0.7.5/rake-x86_64-unknown-linux-musl
+	sha256sums_x86_64 = 861250c60945a3bb696d1eb3ed12ba792d19568f7887c390e14b3baee987a00a
+	source_aarch64 = rake-aarch64::https://git.jasonozias.com/dl/cargo-rake/v0.7.5/rake-aarch64-unknown-linux-musl
+	sha256sums_aarch64 = 2bdeb7d6431f81b6f3f411c30c0647b5024ce05eb5d3a0d437ad6b2d36773728
+
+pkgname = rake-bin

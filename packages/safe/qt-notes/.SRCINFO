@@ -1,0 +1,17 @@
+pkgbase = qt-notes
+	pkgdesc = Qt 6 desktop sticky notes application with per-note encryption
+	pkgver = 0.1.2
+	pkgrel = 1
+	url = https://github.com/jswysnemc/qt-notes
+	arch = x86_64
+	license = MIT
+	makedepends = cmake
+	makedepends = ninja
+	makedepends = qt6-tools
+	depends = qt6-base
+	depends = libsodium
+	depends = libsecret
+	source = qt-notes-0.1.2.tar.gz::https://github.com/jswysnemc/qt-notes/archive/refs/tags/v0.1.2.tar.gz
+	sha256sums = d59aafbb536c3a3ea427526d6a8edb9a28830cf7f9d6946d770209069e1a0c64
+
+pkgname = qt-notes

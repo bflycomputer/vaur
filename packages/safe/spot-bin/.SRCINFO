@@ -1,0 +1,20 @@
+pkgbase = spot-bin
+	pkgdesc = TOML+CSS dialog runtime for Wayland (layer-shell overlays), prebuilt binary
+	pkgver = 0.6.0
+	pkgrel = 1
+	url = https://github.com/KopyTKG/spot
+	arch = x86_64
+	license = MIT
+	depends = glibc
+	depends = gtk4
+	depends = gtk4-layer-shell
+	provides = spot
+	conflicts = spot
+	conflicts = spot-git
+	noextract = spot-linux-x64-0.6.0
+	source = spot-linux-x64-0.6.0::https://github.com/KopyTKG/spot/releases/download/v0.6.0/spot-linux-x64
+	source = spot-0.6.0.tar.gz::https://github.com/KopyTKG/spot/archive/refs/tags/v0.6.0.tar.gz
+	sha256sums = 6ba71a72748aac8cb71a25ca7fdf0ec7d65b316f0ee9577fea52d512fd7b6ea1
+	sha256sums = 181cf4e83bcbed0f51af60115224f9aba087ce0a75533c2c10b8cf6cb2c90e81
+
+pkgname = spot-bin

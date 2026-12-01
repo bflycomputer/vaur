@@ -1,0 +1,18 @@
+pkgbase = doas-sudo-shim-git
+	pkgdesc = Sudo wrapper which wields doas
+	pkgver = 0.2.0.r0.gefd3413
+	pkgrel = 1
+	url = https://github.com/jirutka/doas-sudo-shim
+	arch = any
+	license = ISC
+	makedepends = git
+	makedepends = asciidoctor
+	depends = opendoas
+	provides = sudo
+	provides = doas-sudo-shim
+	conflicts = sudo
+	conflicts = doas-sudo-shim
+	source = doas-sudo-shim::git+https://github.com/jirutka/doas-sudo-shim.git
+	sha256sums = SKIP
+
+pkgname = doas-sudo-shim-git

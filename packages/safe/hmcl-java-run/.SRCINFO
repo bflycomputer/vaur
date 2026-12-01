@@ -1,0 +1,19 @@
+pkgbase = hmcl-java-run
+	pkgdesc = An unofficial build of HMCL that uses aur/archlinux-java-run to select java versions
+	pkgver = 3.16.4
+	pkgrel = 1
+	url = https://github.com/HMCL-dev/HMCL
+	arch = any
+	license = GPL3
+	makedepends = java-environment>=17
+	makedepends = gradle
+	depends = java-runtime>=17
+	depends = hicolor-icon-theme
+	depends = archlinux-java-run
+	optdepends = java-openjfx>=17: Java that supports javaFX
+	provides = hmcl
+	conflicts = hmcl
+	source = HMCL-release-3.16.4.tar.gz::https://github.com/HMCL-dev/HMCL/archive/refs/tags/release-3.16.4.tar.gz
+	sha256sums = f2846ee8167f8128ebebf9ad64c8b1c07a939cd816f6eeb8be0cc271a340dd94
+
+pkgname = hmcl-java-run

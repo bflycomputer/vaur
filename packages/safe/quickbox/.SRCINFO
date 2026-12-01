@@ -1,0 +1,21 @@
+pkgbase = quickbox
+	pkgdesc = GTK4 GUI for managing QEMU virtual machines via quickemu
+	pkgver = 1.3.10
+	pkgrel = 2
+	url = https://github.com/musqz/quickbox
+	arch = any
+	license = MIT
+	depends = python
+	depends = python-gobject
+	depends = gtk4
+	depends = quickemu
+	depends = rsync
+	depends = xdg-utils
+	optdepends = libnotify: desktop notifications
+	optdepends = parted: format disk
+	optdepends = gtk3: system tray icon
+	optdepends = virt-viewer: SPICE display backend support
+	source = quickbox-1.3.10.tar.gz::https://github.com/musqz/quickbox/archive/refs/tags/v1.3.10.tar.gz
+	sha256sums = 10e77329e7ef4f81fbf05e141846e255d7bbb58f59f147efe59e140ecd00e679
+
+pkgname = quickbox

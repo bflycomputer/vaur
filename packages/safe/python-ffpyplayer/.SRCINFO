@@ -1,0 +1,21 @@
+pkgbase = python-ffpyplayer
+	pkgdesc = A Cython implementation of an FFmpeg based player
+	pkgver = 4.5.4
+	pkgrel = 1
+	url = https://matham.github.io/ffpyplayer/
+	arch = aarch64
+	arch = x86_64
+	license = LGPL-3.0-only
+	makedepends = cython>=3.1.8
+	makedepends = python-build
+	makedepends = python-installer
+	makedepends = python-setuptools
+	makedepends = python-wheel
+	depends = ffmpeg4.4
+	depends = glibc
+	depends = python>=3.7
+	depends = sdl2
+	source = python-ffpyplayer-4.5.4.tar.gz::https://github.com/matham/ffpyplayer/archive/refs/tags/v4.5.4.tar.gz
+	sha256sums = 89d29596fd6574b12e638b85669e0a59f7e063c2bab5a71040034b5e789791ff
+
+pkgname = python-ffpyplayer

@@ -1,0 +1,20 @@
+pkgbase = mopac
+	pkgdesc = Molecular Orbital PACkage
+	pkgver = 23.2.5
+	pkgrel = 1
+	url = https://github.com/openmopac/mopac
+	arch = x86_64
+	license = Apache-2.0
+	makedepends = cmake
+	makedepends = gcc-fortran
+	makedepends = python
+	makedepends = python-numpy
+	depends = blas
+	depends = lapack
+	provides = mopac
+	conflicts = mopac7
+	replaces = mopac7
+	source = mopac-23.2.5.tar.gz::https://github.com/openmopac/mopac/archive/v23.2.5.tar.gz
+	sha256sums = febb957baed8445a60660859cd2b845dc166ecf48a03c6d55babe86e88cc0470
+
+pkgname = mopac

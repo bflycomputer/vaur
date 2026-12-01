@@ -1,0 +1,19 @@
+pkgbase = object0-bin
+	pkgdesc = FOSS desktop S3 bucket manager built with Tauri
+	pkgver = 1.5.0
+	pkgrel = 1
+	url = https://github.com/sayedhfatimi/object0
+	arch = x86_64
+	license = MIT
+	depends = cairo
+	depends = desktop-file-utils
+	depends = glib2
+	depends = hicolor-icon-theme
+	depends = libsoup3
+	depends = pango
+	depends = webkit2gtk-4.1
+	options = !strip
+	source_x86_64 = object0-1.5.0.deb::https://github.com/sayedhfatimi/object0/releases/download/v1.5.0/object0_1.5.0_linux_x64_installer.deb
+	sha256sums_x86_64 = 78ff7205ec5ebeaa14aa83f0a6a54dbcd2a4b25a60fe6f38c89771851464f08b
+
+pkgname = object0-bin

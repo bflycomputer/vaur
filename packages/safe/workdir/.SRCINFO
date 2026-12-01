@@ -1,0 +1,20 @@
+pkgbase = workdir
+	pkgdesc = Work with multiple directories and run commands without navigating manually.
+	pkgver = 2026.03.21
+	pkgrel = 1
+	url = https://github.com/dseichter/Workdir
+	arch = any
+	license = GPL-3.0-only
+	makedepends = python-build
+	makedepends = python-installer
+	makedepends = python-wheel
+	makedepends = python-setuptools
+	depends = python>=3.12
+	depends = pyside6
+	depends = python-urllib3
+	depends = python-packaging
+	options = !debug
+	source = workdir-2026.03.21.tar.gz::https://github.com/dseichter/Workdir/archive/refs/tags/v2026-03-21.tar.gz
+	sha256sums = cc83c23165b2e99f33a02cf3ef90a41e91b56c44225ef3094378de4a9d238727
+
+pkgname = workdir

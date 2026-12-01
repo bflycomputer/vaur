@@ -1,0 +1,21 @@
+pkgbase = sysadmin-vim
+	pkgdesc = Minimalistic yet powerful Vim configuration for sysadmins. Pre-configured with essential plugins and sane defaults.
+	pkgver = 1.0.1
+	pkgrel = 1
+	url = https://github.com/rtXrtXrtX/sysadmin-vim
+	arch = any
+	license = MIT
+	makedepends = curl
+	depends = gvim
+	depends = git
+	depends = curl
+	depends = python
+	depends = cmake
+	depends = gcc
+	optdepends = python: for YouCompleteMe Python support
+	optdepends = nodejs: for YouCompleteMe JavaScript support
+	optdepends = go: for YouCompleteMe Go support
+	source = sysadmin-vim-1.0.1.tar.gz::https://github.com/rtXrtXrtX/sysadmin-vim/archive/v1.0.1.tar.gz
+	sha256sums = deba6beeaf426420ab0ba86be334ef85a2506c0ffc9bafe61e9d5d9d161231a7
+
+pkgname = sysadmin-vim

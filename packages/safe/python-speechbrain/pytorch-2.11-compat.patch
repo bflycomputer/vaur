@@ -1,0 +1,11 @@
+--- a/speechbrain/nnet/RNN.py
++++ b/speechbrain/nnet/RNN.py
+@@ -2105,7 +2105,7 @@
+         if input_size is None:
+             if len(input_shape) > 3:
+                 self.reshape = True
+-            input_size = torch.prod(torch.tensor(input_shape[2:]))
++            input_size = torch.prod(torch.tensor(input_shape[2:])).item()
+ 
+         layers = []
+         for layer in range(self.num_layers):

@@ -1,0 +1,26 @@
+pkgbase = spice-git
+	pkgdesc = SPICE server
+	pkgver = 0.16.0.r111.g20cd2c19
+	pkgrel = 1
+	url = https://www.spice-space.org
+	arch = x86_64
+	arch = aarch64
+	license = LGPL-2.1-only
+	makedepends = git
+	makedepends = meson
+	makedepends = python-pyparsing
+	makedepends = glib2-devel
+	makedepends = libcacard
+	makedepends = spice-protocol-git
+	depends = pixman
+	depends = gst-plugins-base-libs
+	depends = opus
+	depends = libjpeg-turbo
+	provides = spice
+	conflicts = spice
+	source = git+https://gitlab.freedesktop.org/spice/spice.git
+	source = git+https://gitlab.freedesktop.org/spice/spice-common.git
+	sha256sums = SKIP
+	sha256sums = SKIP
+
+pkgname = spice-git

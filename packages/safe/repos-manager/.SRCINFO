@@ -1,0 +1,23 @@
+pkgbase = repos-manager
+	pkgdesc = Clone and update every Git repo you can access on GitHub, GitLab, Forgejo, Bitbucket, Sourcehut, OneDev, Radicle and plain git servers
+	pkgver = 1.1.1
+	pkgrel = 1
+	url = https://github.com/Dxsk/repos-manager
+	arch = x86_64
+	arch = aarch64
+	license = MIT
+	makedepends = cargo
+	depends = git
+	depends = gcc-libs
+	depends = glibc
+	optdepends = github-cli: GitHub provider
+	optdepends = glab: GitLab provider
+	optdepends = tea: Forgejo, Gitea and Gogs login
+	optdepends = hut: Sourcehut provider
+	optdepends = openssh: plain git server discovery
+	conflicts = repos-manager-bin
+	options = !lto
+	source = repos-manager-1.1.1.tar.gz::https://github.com/Dxsk/repos-manager/archive/refs/tags/v1.1.1.tar.gz
+	sha256sums = 464664966fb29bd05b09c495d79a93579e414c53a1b8dcaa93e42169ed5da701
+
+pkgname = repos-manager

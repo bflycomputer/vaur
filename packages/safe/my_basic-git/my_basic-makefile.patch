@@ -1,0 +1,18 @@
+diff '--color=auto' -u -r -N my_basic/makefile my_basic-makefile/makefile
+--- my_basic/makefile	2026-10-09 17:30:50.542278276 +0000
++++ my_basic-makefile/makefile	2026-10-09 17:38:11.501182541 +0000
+@@ -18,11 +18,11 @@
+ 	cc -Os -c shell/main.c -Wno-unused-result -o main_arm.o -target arm64-apple-macos11
+ else
+ my_basic: my_basic.o main.o
+-	cc -o output/my_basic my_basic.o main.o -lm -lrt
++	cc $(LDFLAGS) -o output/my_basic my_basic.o main.o -lm -lrt
+ my_basic.o: core/my_basic.c core/my_basic.h
+-	cc -Os -c core/my_basic.c -Wno-multichar -Wno-overflow -Wno-unused-result
++	cc $(CFLAGS) -Os -c core/my_basic.c -Wno-multichar -Wno-overflow -Wno-unused-result
+ main.o: shell/main.c core/my_basic.h
+-	cc -Os -c shell/main.c -Wno-unused-result
++	cc $(CFLAGS) -Os -c shell/main.c -Wno-unused-result
+ endif
+ 
+ clean:

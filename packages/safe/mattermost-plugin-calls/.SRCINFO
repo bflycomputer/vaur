@@ -1,0 +1,17 @@
+pkgbase = mattermost-plugin-calls
+	pkgdesc = enables voice calling and screen sharing functionality in Mattermost channels
+	pkgver = 1.12.6
+	pkgrel = 1
+	epoch = 1
+	url = https://github.com/mattermost/mattermost-plugin-calls
+	arch = x86_64
+	license = MIT
+	makedepends = jq
+	options = !strip
+	source = https://github.com/mattermost/mattermost-plugin-calls/releases/download/v1.12.6/mattermost-plugin-calls-v1.12.6-linux-amd64.tar.gz
+	source = https://github.com/mattermost/mattermost-plugin-calls/releases/download/v1.12.6/mattermost-plugin-calls-v1.12.6-linux-amd64.tar.gz.asc
+	validpgpkeys = C55881B80F69E863B85AD5D1D1B54B47A5CEFEC4
+	sha256sums = c990503779a56bb62e84f52ab664a73069843a577d7d3344b24cd835da35326b
+	sha256sums = SKIP
+
+pkgname = mattermost-plugin-calls

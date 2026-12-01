@@ -1,0 +1,23 @@
+pkgbase = ely-pdf-bin
+	pkgdesc = ElyPDF, part of Ely Office - PDF reading and editing with OCR (prebuilt upstream package)
+	pkgver = 0.1.15
+	pkgrel = 1
+	url = https://github.com/ELY-Open-Source/ElyOffice
+	arch = x86_64
+	license = MIT
+	depends = glibc
+	depends = libgcc
+	depends = libstdc++
+	depends = libxcb
+	depends = vulkan-icd-loader
+	depends = wayland
+	provides = ely-pdf
+	conflicts = ely-pdf
+	options = !strip
+	options = !debug
+	source = LICENSE::https://github.com/ELY-Open-Source/ElyOffice/raw/v0.1.15/LICENSE
+	sha256sums = 6f90eb4b2f3d6354ac31cdf330a711d9e43d8c95b968dc046f49443db956b2c1
+	source_x86_64 = ely-pdf-0.1.15-1-x86_64.pkg.tar.zst::https://github.com/ELY-Open-Source/ElyOffice/releases/download/v0.1.15/ely-pdf-0.1.15-1-x86_64.pkg.tar.zst
+	sha256sums_x86_64 = f7bea776c075c5441544d0e0facbc40578a497bdfc214c5617f7f372a0eabb54
+
+pkgname = ely-pdf-bin

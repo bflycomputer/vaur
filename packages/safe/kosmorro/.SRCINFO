@@ -1,0 +1,25 @@
+pkgbase = kosmorro
+	pkgdesc = A program to calculate the ephemerides
+	pkgver = 1.0.2
+	pkgrel = 1
+	url = https://kosmorro.space
+	arch = any
+	license = AGPL
+	makedepends = python-poetry-core
+	makedepends = python-build
+	makedepends = python-installer
+	makedepends = python-wheel
+	makedepends = ruby-ronn
+	depends = python
+	depends = python-kosmorrolib>=1.0.0
+	depends = python-termcolor
+	depends = python-tabulate
+	depends = python-dateutil
+	depends = python-babel
+	depends = python-pytz
+	depends = python-argcomplete
+	optdepends = texlive-bin: PDF creation support
+	source = kosmorro-v1.0.2.tar.gz::https://codeload.github.com/Kosmorro/kosmorro/tar.gz/v1.0.2
+	sha256sums = e1f97f20a9f804a4d78a20a51820de307d2b8761b6fbe110a7c5e137e12df27f
+
+pkgname = kosmorro

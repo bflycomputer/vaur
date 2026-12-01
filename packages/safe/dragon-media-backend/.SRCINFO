@@ -1,0 +1,26 @@
+pkgbase = dragon-media-backend
+	pkgdesc = Qt C++ library intended for desktop music players
+	pkgver = 0.90.0
+	pkgrel = 1
+	url = https://invent.kde.org/libraries/dragon-media-backend
+	arch = x86_64
+	license = BSD-3-Clause
+	makedepends = extra-cmake-modules
+	makedepends = libpipewire
+	makedepends = libpulse
+	depends = ffmpeg
+	depends = kissfft
+	depends = sdl3
+	depends = kcoreaddons
+	depends = ki18n
+	depends = kio
+	depends = qt6-base
+	depends = qt6-declarative
+	optdepends = libpipewire: PipeWire integration
+	optdepends = libpulse: PulseAudio integration
+	source = https://invent.kde.org/libraries/dragon-media-backend/-/archive/v0.90.0/dragon-media-backend-v0.90.0.tar.gz
+	source = https://github.com/mborgerding/kissfft/blob/f3fd3a58f1b98972d0f06a1db775a984198cb788/kissfft.hh
+	sha256sums = 023436aaca935a570a825bb2981f79c0c03cfa35402728f46210c5c0de6dfc31
+	sha256sums = 0a31467599b981d784f53a944c19e6991aa96eee703ab424d648e436b2718a8d
+
+pkgname = dragon-media-backend

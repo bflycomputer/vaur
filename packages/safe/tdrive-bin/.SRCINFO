@@ -1,0 +1,19 @@
+pkgbase = tdrive-bin
+	pkgdesc = TDrive-compatible Telegram-backed cloud drive client — prebuilt binary
+	pkgver = 0.3.1
+	pkgrel = 2
+	url = https://github.com/Coobyk/tdrive
+	arch = x86_64
+	license = MIT
+	depends = fuse3
+	depends = openssl
+	depends = fontconfig
+	depends = libxcb
+	depends = libxkbcommon
+	depends = wayland
+	provides = tdrive
+	conflicts = tdrive
+	source = tdrive-linux-x86_64-$pkgver.tar.gz::https://github.com/Coobyk/tdrive/releases/download/v$pkgver/tdrive-linux-x86_64-$pkgver.tar.gz
+	sha256sums = 5148bc3b5e50b074494eaebea1b291b112e451294adf8d53eb9fc55956495099
+
+pkgname = tdrive-bin

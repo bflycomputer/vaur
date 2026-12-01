@@ -1,0 +1,16 @@
+pkgbase = pg_background
+	pkgdesc = Execute arbitrary SQL in background worker processes for PostgreSQL
+	pkgver = 2.0.5
+	pkgrel = 1
+	url = https://github.com/vibhorkum/pg_background
+	arch = x86_64
+	license = PostgreSQL
+	makedepends = make
+	makedepends = gcc
+	makedepends = clang
+	makedepends = llvm
+	depends = postgresql
+	source = pg_background-2.0.5.tar.gz::https://github.com/vibhorkum/pg_background/archive/refs/tags/v2.0.5.tar.gz
+	sha256sums = e636c280b7455cdec822f8d97a386ab584ec527015d10462f8d80d20454fcc51
+
+pkgname = pg_background

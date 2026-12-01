@@ -1,0 +1,31 @@
+pkgbase = rockboxd-bin
+	pkgdesc = A modern, network-enabled music player platform built on Rockbox technology (prebuilt binaries)
+	pkgver = 2026.09.13
+	pkgrel = 1
+	url = https://github.com/tsirysndr/rockboxd
+	arch = x86_64
+	arch = aarch64
+	license = GPL-2.0-only
+	makedepends = patchelf
+	depends = glibc
+	depends = gcc-libs
+	depends = alsa-lib
+	depends = dbus
+	depends = libffi
+	optdepends = bluez: Bluetooth audio device support
+	optdepends = snapcast: synchronised multi-room audio via snapserver
+	provides = rockboxd=2026.09.13
+	provides = rockbox=2026.09.13
+	conflicts = rockboxd
+	conflicts = rockbox
+	conflicts = rockbox-zig
+	conflicts = rockbox-zig-bin
+	replaces = rockbox-zig-bin
+	options = !strip
+	options = !debug
+	source_x86_64 = rockboxd-2026.09.13-x86_64.tar.gz::https://github.com/tsirysndr/rockboxd/releases/download/2026.09.13/rockbox_2026.09.13_amd64-linux.tar.gz
+	sha256sums_x86_64 = 22052e98906c63acd045c853a9304c9ca5dccdd37aa7627369766cff2473597d
+	source_aarch64 = rockboxd-2026.09.13-aarch64.tar.gz::https://github.com/tsirysndr/rockboxd/releases/download/2026.09.13/rockbox_2026.09.13_aarch64-linux.tar.gz
+	sha256sums_aarch64 = 6b3c7a48593219e7fc25a1d7deeb9cac2540b998d1febe17d3ec9b732b7e9c22
+
+pkgname = rockboxd-bin

@@ -1,0 +1,17 @@
+pkgbase = radiq
+	pkgdesc = A weapon-select-wheel-style radial application launcher for Hyprland
+	pkgver = 0.1.1
+	pkgrel = 1
+	url = https://github.com/israrkhan-cys/radiq
+	arch = x86_64
+	license = MIT
+	makedepends = cmake
+	makedepends = git
+	depends = qt6-base
+	depends = qt6-declarative
+	depends = layer-shell-qt
+	depends = hyprland
+	source = radiq-0.1.1.tar.gz::https://github.com/israrkhan-cys/radiq/archive/refs/tags/v0.1.1.tar.gz
+	sha256sums = 1cf2832ccd917604ca5c443c8aee65c0be63cc0754ecdd69f5a5b599fc2181a7
+
+pkgname = radiq

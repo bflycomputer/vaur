@@ -1,0 +1,16 @@
+pkgbase = sudostamp
+	pkgdesc = Approve sudo with your Android phone's fingerprint (computer side: pairing and PAM setup)
+	pkgver = 1.7.0
+	pkgrel = 1
+	url = https://gitlab.com/ritwick7/sudostamp
+	arch = any
+	license = MIT
+	depends = bash
+	depends = python
+	depends = openssh
+	depends = pam_rssh
+	optdepends = fprintd: try this computer's own fingerprint reader first when at the desk
+	source = sudostamp-v1.7.0.tar.gz::https://gitlab.com/ritwick7/sudostamp/-/archive/v1.7.0/sudostamp-v1.7.0.tar.gz
+	sha256sums = e0e392c7a9c779f1fe4236383377892f5b058102f2288fc675942dc2aa60ab06
+
+pkgname = sudostamp

@@ -1,0 +1,21 @@
+pkgbase = python-pysylph
+	pkgdesc = PyO3 bindings and Python interface to sylph, an ultrafast method for containment ANI querying and taxonomic profiling.
+	pkgver = 0.1.3
+	pkgrel = 1
+	url = https://github.com/althonos/pysylph
+	arch = i686
+	arch = pentium4
+	arch = x86_64
+	arch = armv7h
+	arch = aarch64
+	license = MIT
+	makedepends = python-setuptools
+	makedepends = python-build
+	makedepends = python-installer
+	makedepends = python-maturin
+	makedepends = cargo
+	depends = python
+	source = https://files.pythonhosted.org/packages/source/p/pysylph/pysylph-0.1.3.tar.gz
+	sha256sums = 4e5edeb334ba3efacff16a097d165494f78b019466e74d85ee1673993b05c548
+
+pkgname = python-pysylph

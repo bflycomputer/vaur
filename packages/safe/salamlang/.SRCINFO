@@ -1,0 +1,25 @@
+pkgbase = salamlang
+	pkgdesc = General-purpose systems programming language with a built-in DSL
+	pkgver = 0.6.16
+	pkgrel = 1
+	url = https://github.com/SalamLang/Salam
+	arch = x86_64
+	arch = aarch64
+	license = GPL-3.0-or-later
+	makedepends = clang
+	makedepends = llvm
+	makedepends = lld
+	depends = zlib
+	depends = zstd
+	provides = salam=0.6.16
+	conflicts = salam-bin
+	options = !strip
+	options = !debug
+	source = salam-0.6.16.tar.gz::https://github.com/SalamLang/Salam/archive/refs/tags/v0.6.16.tar.gz
+	sha256sums = 9a3f7d2c7e8bdda61b67fa68ae1aaac7e1bab0838f5423a65a9ee8a74da4c781
+	source_x86_64 = salam-seed-0.6.12-x86_64.tar.gz::https://github.com/SalamLang/Salam/releases/download/v0.6.12/salam-0.6.12-linux-x86_64.tar.gz
+	sha256sums_x86_64 = 88d3915ea91c6ee54bc1a92a9ba0d6a0855c0ca4f90e8a6d17cf00d31b138b38
+	source_aarch64 = salam-seed-0.6.12-aarch64.tar.gz::https://github.com/SalamLang/Salam/releases/download/v0.6.12/salam-0.6.12-linux-aarch64.tar.gz
+	sha256sums_aarch64 = a112e9ec1c80d0afe61f017ae6c1a422f0f63a17d4101ab125f734943c0e5420
+
+pkgname = salamlang

@@ -1,0 +1,20 @@
+pkgbase = hireferry-cli-bin
+	pkgdesc = Command-line client for HireFerry (hfy)
+	pkgver = 0.1.4
+	pkgrel = 1
+	url = https://github.com/TokenNotIncluded/hireferry
+	arch = x86_64
+	arch = aarch64
+	license = AGPL-3.0-or-later
+	depends = ca-certificates
+	optdepends = xdg-utils: open browser for interactive login
+	provides = hireferry-cli
+	conflicts = hireferry-cli
+	options = !strip
+	options = !debug
+	source_x86_64 = https://github.com/TokenNotIncluded/hireferry/releases/download/cli-v0.1.4/hireferry-cli-0.1.4-x86_64-unknown-linux-musl.tar.gz
+	sha256sums_x86_64 = 9141b1a137d256b18e8f99bb7fc0039e968ef60144140d95f0d454cca445cf9c
+	source_aarch64 = https://github.com/TokenNotIncluded/hireferry/releases/download/cli-v0.1.4/hireferry-cli-0.1.4-aarch64-unknown-linux-musl.tar.gz
+	sha256sums_aarch64 = 07c19740735fc8f6bb02ce3b9e6aa5fe407bf34c44b14023ec31ca3619042d5a
+
+pkgname = hireferry-cli-bin

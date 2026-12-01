@@ -1,0 +1,14 @@
+pkgbase = inspect-deps
+	pkgdesc = Static ELF dependency analyzer with optional pacman integration
+	pkgver = 1.2.1
+	pkgrel = 1
+	url = https://github.com/Kam1k4dze/inspect-deps
+	arch = x86_64
+	license = MIT
+	makedepends = cmake
+	depends = glibc
+	optdepends = pacman: for package resolution
+	source = inspect-deps-1.2.1.tar.gz::https://github.com/Kam1k4dze/inspect-deps/archive/refs/tags/v1.2.1.tar.gz
+	sha256sums = a1461dd9fd7ea2f127404a8d969504365187704d8fe3880443b5f862228d638a
+
+pkgname = inspect-deps

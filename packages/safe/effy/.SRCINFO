@@ -1,0 +1,20 @@
+pkgbase = effy
+	pkgdesc = A small and friendly terminal FFmpeg helper that simplifies common tasks
+	pkgver = 0.11.0
+	pkgrel = 1
+	url = https://projects.annimon.com/projects/effy/
+	arch = x86_64
+	arch = aarch64
+	license = MIT
+	makedepends = cargo
+	depends = ffmpeg
+	depends = gcc-libs
+	depends = glibc
+	optdepends = wl-clipboard: copy commands on Wayland
+	optdepends = xclip: copy commands on X11
+	optdepends = xsel: copy commands on X11 (xclip alternative)
+	options = !debug
+	source = effy-0.11.0.tar.gz::https://github.com/aNNiMON/effy/archive/refs/tags/v0.11.0.tar.gz
+	b2sums = ba6c192ce91b4da19bb8d96e6d10b741e761909388a242b40937010a0a9fc15b9add11959793671023b3dd84b8eb4fee6399d8a3dbb8f03e6ff4461ea8fd5612
+
+pkgname = effy

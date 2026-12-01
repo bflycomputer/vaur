@@ -1,0 +1,25 @@
+pkgbase = r-spsimseq
+	pkgdesc = Semi-parametric simulation tool for bulk and single-cell RNA sequencing data
+	pkgver = 1.22.0
+	pkgrel = 1
+	url = https://bioconductor.org/packages/SPsimSeq
+	arch = any
+	license = GPL
+	depends = r
+	depends = r-edger
+	depends = r-fitdistrplus
+	depends = r-hmisc
+	depends = r-limma
+	depends = r-mvtnorm
+	depends = r-phyloseq
+	depends = r-singlecellexperiment
+	depends = r-wgcna
+	optdepends = r-biocstyle
+	optdepends = r-knitr
+	optdepends = r-lsd
+	optdepends = r-rmarkdown
+	optdepends = r-testthat
+	source = https://bioconductor.org/packages/release/bioc/src/contrib/SPsimSeq_1.22.0.tar.gz
+	sha256sums = 3a2131795f41733f93d731330993d3b86cd71db1e61c722eca5b4ace3fa4afc5
+
+pkgname = r-spsimseq

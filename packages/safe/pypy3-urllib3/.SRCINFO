@@ -1,0 +1,15 @@
+pkgbase = pypy3-urllib3
+	pkgdesc = HTTP library with thread-safe connection pooling, file post, and more
+	pkgver = 2.8.0
+	pkgrel = 1
+	url = https://github.com/urllib3/urllib3
+	arch = any
+	license = MIT
+	makedepends = pypy3-build
+	makedepends = pypy3-installer
+	makedepends = pypy3-hatch-vcs
+	depends = pypy3
+	source = urllib3-2.8.0.tar.gz::https://github.com/urllib3/urllib3/archive/2.8.0.tar.gz
+	sha512sums = cc263e675c3409a4d474b1f618669435479ea819824d1971b8583892dbf27cf2ee4ba21acf23a1762134c6e7fd35a99697e063e4625a86e0879da4cb643739cc
+
+pkgname = pypy3-urllib3

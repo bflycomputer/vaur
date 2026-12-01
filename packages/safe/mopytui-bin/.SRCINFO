@@ -1,0 +1,18 @@
+pkgbase = mopytui-bin
+	pkgdesc = A feature-rich TUI client for Mopidy with cover art rendering (prebuilt binary)
+	pkgver = 0.2.2
+	pkgrel = 1
+	url = https://github.com/prietus/mopytui
+	arch = x86_64
+	license = MIT
+	depends = gcc-libs
+	depends = glibc
+	optdepends = mopidy: server this client connects to
+	optdepends = chafa: better halfblocks rendering on terminals without Kitty/iTerm2/Sixel
+	provides = mopytui
+	conflicts = mopytui
+	conflicts = mopytui-git
+	source = mopytui-0.2.2-x86_64.tar.gz::https://github.com/prietus/mopytui/releases/download/v0.2.2/mopytui-linux-x86_64.tar.gz
+	sha256sums = 5b5f8859a77ddfe115d9788215c8a4f851dd3ca4be071c1258ce849b9714ef5b
+
+pkgname = mopytui-bin

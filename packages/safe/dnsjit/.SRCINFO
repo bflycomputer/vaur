@@ -1,0 +1,19 @@
+pkgbase = dnsjit
+	pkgdesc = Engine for capturing, parsing and replaying DNS
+	pkgver = 1.5.1
+	pkgrel = 2
+	url = https://www.dns-oarc.net/tools/dnsjit
+	arch = x86_64
+	license = GPL3
+	makedepends = autoconf
+	depends = luajit
+	depends = libpcap
+	depends = lmdb
+	depends = gnutls
+	depends = libck
+	depends = lz4
+	depends = zstd
+	source = https://www.dns-oarc.net/files/dnsjit/dnsjit-1.5.1.tar.gz
+	sha512sums = ab52a6ab66cb99038287cdeaba7c8154790d3b1a91c213799dd6ce327a25f0ec3b2ade64727115a9c9f51ccbdba94d50b7dd079337407a887a350ae366e08571
+
+pkgname = dnsjit

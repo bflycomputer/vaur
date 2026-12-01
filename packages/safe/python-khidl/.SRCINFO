@@ -1,0 +1,20 @@
+pkgbase = python-khidl
+	pkgdesc = A Simple CLI for downloading game soundtracks
+	pkgver = 1.4.2
+	pkgrel = 1
+	url = https://github.com/qwerinope/khidl
+	arch = any
+	license = MIT
+	makedepends = python-build
+	makedepends = python-installer
+	makedepends = python-setuptools
+	makedepends = python-wheel
+	depends = python-requests
+	depends = python-tqdm
+	depends = python-beautifulsoup4
+	depends = python-jsonschema
+	depends = python-prettytable
+	source = https://github.com/qwerinope/khidl/archive/refs/tags/v1.4.2.zip
+	sha256sums = 75e25225382d9847becb9886cc1ad085295a710bd17a67bf4f25df8874b291e1
+
+pkgname = python-khidl

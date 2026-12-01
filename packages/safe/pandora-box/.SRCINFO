@@ -1,0 +1,25 @@
+pkgbase = pandora-box
+	pkgdesc = A Simple Mihomo GUI. 一个简易的 Mihomo 桌面客户端.
+	pkgver = 1.0.26
+	pkgrel = 1
+	url = https://github.com/snakem982/Pandora-Box
+	arch = aarch64
+	arch = x86_64
+	license = GPL-3.0-only
+	makedepends = gendesk
+	makedepends = npm
+	makedepends = nvm
+	makedepends = go
+	makedepends = git
+	makedepends = wget
+	makedepends = jq
+	makedepends = zip
+	depends = electron45
+	source = pandora-box-1.0.26.tar.gz::https://github.com/snakem982/Pandora-Box/archive/refs/tags/v1.0.26.tar.gz
+	source = pandora-box.js
+	source = pandora-box.sh
+	sha256sums = d0c95244cf81d63717253593e97522a50ad39f9fa94fe14d4078d5b805f948de
+	sha256sums = 562897be8a17076176f8d985c0d7bc1c685f2e7c9b3a932339ce015963243627
+	sha256sums = ace275e253744ca62d2572776df26b947f3c89616239985003126db635fc300e
+
+pkgname = pandora-box

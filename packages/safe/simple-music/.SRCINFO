@@ -1,0 +1,19 @@
+pkgbase = simple-music
+	pkgdesc = Light music.轻音乐.(Use system-wide electron)
+	pkgver = 0.6.10
+	pkgrel = 1
+	url = https://simple-music.netlify.app/
+	arch = any
+	license = MIT
+	makedepends = gendesk
+	makedepends = pnpm
+	makedepends = nvm
+	makedepends = curl
+	depends = electron39
+	conflicts = simple-music
+	source = simple-music-0.6.10.tar.gz::https://github.com/joey2217/simple-music/archive/refs/tags/v0.6.10.tar.gz
+	source = simple-music.sh
+	sha256sums = 1ef702bcc86c24363428eaf6b0965b662a2c2d7adcfc74d44a08781ae0e0431b
+	sha256sums = 31ad33b633744f5361abd964be306cea53ae1050e760c787115f7eca60045ae6
+
+pkgname = simple-music

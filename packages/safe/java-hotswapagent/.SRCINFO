@@ -1,0 +1,14 @@
+pkgbase = java-hotswapagent
+	pkgdesc = Java unlimited redefinition of classes at runtime.
+	pkgver = 2.0.4
+	pkgrel = 1
+	url = https://github.com/HotswapProjects/HotswapAgent
+	arch = any
+	license = GPL2
+	depends = java-runtime
+	provides = java-hotswapagent
+	conflicts = java-hotswapagent
+	source = java-hotswapagent-2.0.4.jar::https://github.com/HotswapProjects/HotswapAgent/releases/download/RELEASE-2.0.4/hotswap-agent-2.0.4.jar
+	sha256sums = 7ed7646da48ee408732a1c3625712a40d1e8381a9a75545caacbd06cbb5bdc95
+
+pkgname = java-hotswapagent

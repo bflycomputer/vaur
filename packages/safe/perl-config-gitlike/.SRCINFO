@@ -1,0 +1,18 @@
+pkgbase = perl-config-gitlike
+	pkgdesc = git-compatible config file parsing
+	pkgver = 1.18
+	pkgrel = 1
+	url = https://metacpan.org/release/ALEXMV/Config-GitLike-1.18
+	arch = any
+	license = Artistic-1.0-Perl OR GPL-1.0-or-later
+	checkdepends = perl-test-exception
+	checkdepends = perl-test-simple
+	makedepends = perl-extutils-makemaker>=6.59
+	depends = perl-moo
+	depends = perl-moox-types-mooselike
+	depends = perl>=5.8.0
+	options = !emptydirs
+	source = https://cpan.metacpan.org/authors/id/A/AL/ALEXMV/Config-GitLike-1.18.tar.gz
+	sha256sums = f7ae7440f3adab5b9ff9aa57216d84fd4a681009b9584e32da42f8bb71e332c5
+
+pkgname = perl-config-gitlike

@@ -1,0 +1,32 @@
+pkgbase = spotifast-git
+	pkgdesc = Native Spotify client
+	pkgver = 0.17.2
+	pkgrel = 1
+	url = https://github.com/crmne/spotifast
+	install = spotifast-git.install
+	arch = x86_64
+	arch = aarch64
+	license = MIT
+	checkdepends = procps-ng
+	makedepends = git
+	makedepends = cargo
+	makedepends = cmake
+	makedepends = clang
+	depends = dbus
+	depends = alsa-lib
+	depends = libpipewire
+	depends = libglvnd
+	depends = libxkbcommon
+	depends = wayland
+	depends = libx11
+	optdepends = libxkbcommon-x11: keyboard handling in X11 sessions
+	optdepends = pipewire-pulse: PipeWire as the PulseAudio server
+	provides = spotifast=0.17.2
+	conflicts = spotifast
+	conflicts = spotifast-bin
+	options = !debug
+	options = !lto
+	source = spotifast-git::git+https://github.com/crmne/spotifast.git
+	sha256sums = SKIP
+
+pkgname = spotifast-git

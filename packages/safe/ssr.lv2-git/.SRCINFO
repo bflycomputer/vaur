@@ -1,0 +1,17 @@
+pkgbase = ssr.lv2-git
+	pkgdesc = A sympathetic string resonator.
+	pkgver = r10.e1999da
+	pkgrel = 1
+	url = https://github.com/jpcima/ssr
+	arch = x86_64
+	groups = lv2-plugins
+	license = MIT
+	makedepends = git
+	depends = pkgconf
+	depends = cairo
+	depends = jack
+	depends = mesa
+	source = ssr.lv2-git::git+https://github.com/jpcima/ssr
+	md5sums = SKIP
+
+pkgname = ssr.lv2-git

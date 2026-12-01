@@ -1,0 +1,24 @@
+pkgbase = python-alibabacloud-credentials
+	pkgdesc = The alibabacloud credentials module of alibabaCloud Python SDK.
+	pkgver = 1.0.9
+	pkgrel = 2
+	url = https://github.com/aliyun/credentials-python
+	arch = any
+	license = Apache-2.0
+	makedepends = git
+	makedepends = python-build
+	makedepends = python-installer
+	makedepends = python-setuptools
+	makedepends = python-wheel
+	depends = python
+	depends = python-aiofiles
+	depends = python-requests
+	depends = python-apscheduler
+	depends = python-alibabacloud-tea
+	depends = python-alibabacloud-credentials-api
+	provides = python-alibabacloud-credentials
+	conflicts = python-alibabacloud-credentials
+	source = alibabacloud-credentials::git+https://github.com/aliyun/credentials-python.git#tag=v1.0.9
+	sha256sums = f3a786bb7459580e254ca299406112eb1e18b9925fae291aa57b73d09cb01d04
+
+pkgname = python-alibabacloud-credentials

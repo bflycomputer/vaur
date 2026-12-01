@@ -1,0 +1,17 @@
+pkgbase = nodtool
+	pkgdesc = CLI tool for reading GameCube and Wii disc images
+	pkgver = 1.4.4
+	pkgrel = 2
+	url = https://github.com/encounter/nod
+	arch = aarch64
+	arch = i686
+	arch = x86_64
+	license = MIT OR Apache-2.0
+	makedepends = cargo
+	makedepends = git
+	depends = glibc
+	depends = libgcc
+	source = nod::git+https://github.com/encounter/nod.git#tag=v1.4.4
+	sha256sums = 77a0b2b28bc69c804875bd035f47c33eb21425c7c175bea88670cc300861e151
+
+pkgname = nodtool

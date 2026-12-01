@@ -1,0 +1,23 @@
+pkgbase = tiledb
+	pkgdesc = The Universal Storage Engine
+	pkgver = 2.30.1
+	pkgrel = 1
+	url = https://tiledb.com/
+	arch = x86_64
+	license = MIT
+	makedepends = git
+        makedepends = cmake
+	depends = lz4
+	depends = bzip2
+	depends = zstd
+	depends = zlib
+	depends = libwebp
+        depends = spdlog
+        depends = curl
+        depends = openssl
+        depends = aws-sdk-cpp
+        depends = vcpkg
+	source = tiledb-2.30.1.tar.gz::https://github.com/TileDB-Inc/TileDB/archive/refs/tags/2.30.1.tar.gz
+	sha256sums = 36381f9eaa2a6defc8990aa1a95d1f0e87971748a50bf6fb705bf032ac7384cf
+
+pkgname = tiledb

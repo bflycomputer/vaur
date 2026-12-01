@@ -1,0 +1,20 @@
+pkgbase = skirk-desktop
+	pkgdesc = Socks over Google Drive
+	pkgver = 0.1.60
+	pkgrel = 1
+	url = https://github.com/ShahabSL/Skirk
+	arch = any
+	license = MIT
+	makedepends = git
+	makedepends = go
+	makedepends = make
+	makedepends = npm
+	makedepends = cargo
+	depends = gtk3
+	depends = webkit2gtk-4.1
+	provides = skirk
+	conflicts = skirk
+	source = git+https://github.com/ShahabSL/Skirk.git#tag=v0.1.60
+	sha256sums = f8c24ae19d15e38e9cdb586ccccdefc56c7434590b57ad4cb565407150fc7c43
+
+pkgname = skirk-desktop

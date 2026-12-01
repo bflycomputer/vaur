@@ -1,0 +1,21 @@
+pkgbase = reolink-cli-bin
+	pkgdesc = The CLI for devices manufactured by Reolink
+	pkgver = 0.21.0
+	pkgrel = 1
+	url = https://github.com/reolink/reolink-cli
+	arch = x86_64
+	arch = aarch64
+	license = custom: proprietary
+	depends = glibc
+	optdepends = npm: set up the reolink AI-agent skill via `npx skills add`
+	provides = reolink-cli
+	provides = reolink-gateway
+	conflicts = reolink-cli
+	conflicts = reolink-gateway
+	options = !strip
+	source_x86_64 = reolink-cli-bin-0.21.0-x86_64.tar.gz::https://github.com/reolink/reolink-cli/releases/download/v0.21.0/reolink-cli-0.21.0-external-linux-x86_64.tar.gz
+	sha256sums_x86_64 = 5ffab9501ead8bdaaee229c60676faa76727817224aa7d275bacdbc860640908
+	source_aarch64 = reolink-cli-bin-0.21.0-aarch64.tar.gz::https://github.com/reolink/reolink-cli/releases/download/v0.21.0/reolink-cli-0.21.0-external-linux-arm64.tar.gz
+	sha256sums_aarch64 = 7e542777f88c8fc47c69d1de8738241dae3c179acea253c07bfcde1b25506402
+
+pkgname = reolink-cli-bin

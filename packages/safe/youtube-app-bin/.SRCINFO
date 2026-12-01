@@ -1,0 +1,20 @@
+pkgbase = youtube-app-bin
+	pkgdesc = Unoffical YouTube linux desktop client with ad blocking and performance tweaks (Prebuilt version.Use system-wide electron)
+	pkgver = 2.0.1
+	pkgrel = 1
+	url = https://github.com/cx051/YouTube-App
+	arch = x86_64
+	license = ISC
+	depends = electron41
+	provides = youtube-app=2.0.1
+	conflicts = youtube-app
+	options = !emptydirs
+	options = !strip
+	source = youtube-app-2.0.1.deb::https://github.com/cx051/YouTube-App/releases/download/2.0.1/youtube_2.0.1_amd64.deb
+	source = LICENSE-2.0.1::https://raw.githubusercontent.com/cx051/YouTube-App/2.0.1/LICENSE
+	source = youtube-app.sh
+	sha256sums = 728271677006e75aad9592945ca3a55c4c997f7838850b3b651539fe9e69d3fd
+	sha256sums = ef6167f39ce8ea8fe037da2ef01e45b47a32cede9622d1f70d5c6cf1b1c10490
+	sha256sums = a774c2f54fbbeeaac3cefc0f7250796d30c86d27f0fd40b7eaf9c0fdb021623d
+
+pkgname = youtube-app-bin

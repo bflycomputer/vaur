@@ -1,0 +1,24 @@
+pkgbase = next-ai-draw-io-bin
+	pkgdesc = Next AI Powered Draw.io (Desktop version). Built for system-wide electron.
+	pkgver = 0.5.1
+	pkgrel = 3
+	url = https://github.com/DayuanJiang/next-ai-draw-io
+	arch = x86_64
+	arch = aarch64
+	license = Apache-2.0
+	makedepends = asar
+	depends = electron39
+	depends = hicolor-icon-theme
+	provides = next-ai-draw-io
+	conflicts = next-ai-draw-io
+	conflicts = next-ai-draw-io-bin-autoupdate
+	options = !strip
+	options = !emptydirs
+	source = next-ai-draw-io.sh
+	sha256sums = 83c45b7af305f75c312c9cf75a08c7b997a2484ebcd31943f1f0ace20457adac
+	source_x86_64 = https://github.com/DayuanJiang/next-ai-draw-io/releases/download/v0.5.1/next-ai-draw-io_0.5.1_amd64.deb
+	sha256sums_x86_64 = c7f7dc66a958938c6a2d7386b3483fe6490a0489cf23935daac7664840bf79f8
+	source_aarch64 = https://github.com/DayuanJiang/next-ai-draw-io/releases/download/v0.5.1/next-ai-draw-io_0.5.1_arm64.deb
+	sha256sums_aarch64 = 9a452ff5a4b0e451848d5d91cba793632e9250abede1cea74023c4fbdb94b435
+
+pkgname = next-ai-draw-io-bin

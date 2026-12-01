@@ -1,0 +1,25 @@
+pkgbase = posprint-bin
+	pkgdesc = Designer for POS-print documents with live preview and USB ESC/POS printing (prebuilt binary)
+	pkgver = 0.5.9
+	pkgrel = 1
+	url = https://git.timfalken.com/timfa/posprint
+	arch = x86_64
+	license = MIT
+	depends = gcc-libs
+	depends = libxkbcommon
+	depends = libxcb
+	depends = openssl
+	depends = dbus
+	depends = wayland
+	depends = libx11
+	depends = fontconfig
+	depends = freetype2
+	depends = libglvnd
+	provides = posprint=0.5.9
+	conflicts = posprint
+	options = !strip
+	options = !debug
+	source = posprint-0.5.9-x86_64.tar.gz::https://git.timfalken.com/timfa/posprint/-/releases/0.5.9/assets/posprint-0.5.9-x86_64.tar.gz
+	sha256sums = 112ccb90e72d378b637041341195c872a086f8bf4df789c843ed9e681174fe4f
+
+pkgname = posprint-bin

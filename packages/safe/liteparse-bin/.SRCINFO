@@ -1,0 +1,23 @@
+pkgbase = liteparse-bin
+	pkgdesc = Fast local document parser for PDF, DOCX, XLSX, PPTX, and images with built-in OCR
+	pkgver = 2.21.0
+	pkgrel = 1
+	url = https://developers.llamaindex.ai/liteparse/
+	arch = x86_64
+	arch = aarch64
+	license = Apache-2.0
+	depends = gcc-libs
+	depends = glibc
+	optdepends = tesseract-data-eng: English OCR language data
+	optdepends = libreoffice-fresh: DOCX, XLSX, and PPTX document conversion
+	optdepends = imagemagick: image format conversion
+	optdepends = ghostscript: PostScript and EPS document conversion
+	provides = liteparse
+	conflicts = liteparse
+	options = !debug
+	source_x86_64 = liteparse-bin-2.21.0-x86_64.tar.gz::https://github.com/run-llama/liteparse/releases/download/crates-v2.21.0/lit-linux-x64.tar.gz
+	sha256sums_x86_64 = 17fa11540f0f7203138fba6f1b9c96f6700c630c9a0309525348d659c345817e
+	source_aarch64 = liteparse-bin-2.21.0-aarch64.tar.gz::https://github.com/run-llama/liteparse/releases/download/crates-v2.21.0/lit-linux-arm64.tar.gz
+	sha256sums_aarch64 = 4f16b376612d3e3d231775629f8717080aaf9762fe2b295fec2d213a1ab3a952
+
+pkgname = liteparse-bin

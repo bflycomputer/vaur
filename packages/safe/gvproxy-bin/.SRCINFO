@@ -1,0 +1,11 @@
+pkgbase = gvproxy-bin
+	pkgdesc = A new network stack based on gVisor - gvproxy
+	pkgver = 0.9.0
+	pkgrel = 0
+	url = https://github.com/containers/gvisor-tap-vsock/
+	arch = x86_64
+	license = Apache
+	source = gvproxy-0.9.0::https://github.com/containers/gvisor-tap-vsock/releases/download/v0.9.0/gvproxy-linux-amd64
+	sha256sums = 95c0ee5b5e5d401094ed58ac2f984ba5e935c2cb416c8752329fcfacb721aa9a
+
+pkgname = gvproxy-bin

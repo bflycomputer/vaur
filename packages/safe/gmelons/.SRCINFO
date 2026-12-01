@@ -1,0 +1,18 @@
+pkgbase = gmelons
+	pkgdesc = Melon Café FM player written with GJS
+	pkgver = 2
+	pkgrel = 1
+	url = https://git.sr.ht/~conger/gmelons
+	arch = any
+	license = ISC
+	makedepends = esbuild
+	depends = gjs
+	depends = gtk4
+	depends = libadwaita
+	depends = gstreamer
+	depends = gst-plugins-base
+	depends = gst-plugins-good
+	source = https://git.sr.ht/~conger/gmelons/archive/v2.tar.gz
+	sha256sums = 7a146c6f2bc3a47a10fea279f4a7e3cc958b877ae755a7884538a9b8ab322426
+
+pkgname = gmelons

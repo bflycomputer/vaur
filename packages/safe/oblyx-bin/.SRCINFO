@@ -1,0 +1,16 @@
+pkgbase = oblyx-bin
+	pkgdesc = Convert GoodNotes notebooks to SVG, PDF, PNG, and Notability .ntb (CLI, prebuilt binary)
+	pkgver = 0.2.1
+	pkgrel = 1
+	url = https://github.com/Coobyk/oblyx
+	arch = x86_64
+	license = MIT
+	depends = gcc-libs
+	optdepends = poppler: rasterize PDF page backgrounds for SVG/PNG output
+	optdepends = oblyx-gui-bin: graphical interface
+	provides = oblyx
+	conflicts = oblyx
+	source = oblyx-linux-x64-0.2.1.tar.gz::https://github.com/Coobyk/oblyx/releases/download/v0.2.1/oblyx-0.2.1-linux-x64.tar.gz
+	sha256sums = 4c052d64d5c059c7f2a9352dea3389dfd102bd7dc81996a24f236912c61e0220
+
+pkgname = oblyx-bin

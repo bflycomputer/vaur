@@ -1,0 +1,20 @@
+pkgbase = ultra-tracker-bin
+	pkgdesc = Track athlete times in ultra marathons.
+	pkgver = 1.2.1
+	pkgrel = 1
+	url = https://github.com/barcradio/ultra-tracker
+	arch = aarch64
+	arch = x86_64
+	license = MIT
+	depends = electron43
+	provides = ultra-tracker=1.2.1
+	conflicts = ultra-tracker
+	options = !emptydirs
+	source = ultra-tracker.sh
+	sha256sums = bd5358d8f323d3c2c2f0733364ee4ea55f551dd86ba0be2a76846210b60897fc
+	source_aarch64 = ultra-tracker-1.2.1-aarch64.deb::https://github.com/barcradio/ultra-tracker/releases/download/v1.2.1/ultra-tracker_1.2.1_arm64.deb
+	sha256sums_aarch64 = b5e2bd98cce0c67543b221407034e094adc9f4ade86f7950cbd3051af04e9fe5
+	source_x86_64 = ultra-tracker-1.2.1-x86_64.deb::https://github.com/barcradio/ultra-tracker/releases/download/v1.2.1/ultra-tracker_1.2.1_amd64.deb
+	sha256sums_x86_64 = 982a0b952d9a14d40cf0d3a8493aaadb9c3dcbea625295024f2d514ad2a496cf
+
+pkgname = ultra-tracker-bin

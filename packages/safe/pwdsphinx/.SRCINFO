@@ -1,0 +1,23 @@
+pkgbase = pwdsphinx
+	pkgdesc = SPHINX: A Password Store that Perfectly Hides from Itself (No Xaggeration)
+	pkgver = 2.0.4
+	pkgrel = 1
+	url = https://github.com/stef/pwdsphinx
+	arch = x86_64
+	license = GPL-3.0-or-later
+	makedepends = python-build
+	makedepends = python-installer
+	makedepends = python-wheel
+	makedepends = python-setuptools
+	depends = python-securestring
+	depends = python-pysodium
+	depends = python-pyoprf
+	depends = python-qrcodegen
+	depends = python-pyequihash
+	source = pwdsphinx-2.0.4.tar.gz::https://github.com/stef/pwdsphinx/archive/refs/tags/v2.0.4.tar.gz
+	source = https://github.com/stef/pwdsphinx/releases/download/v2.0.4/pwdsphinx-2.0.4.tar.gz.asc
+	validpgpkeys = AABDE16CB6AF5CD10A28DFF2970DEB6694D50988
+	b2sums = 918ee20c4af6c67268ba799dcbcc14076f611c1f1c05fbb1a4f37140223ea28c0090229cf3e477c72b21b65b789a4267161d09e139490644b983409d1b3117a3
+	b2sums = SKIP
+
+pkgname = pwdsphinx

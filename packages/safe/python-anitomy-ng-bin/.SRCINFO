@@ -1,0 +1,20 @@
+pkgbase = python-anitomy-ng-bin
+	pkgdesc = Anime video filename parser (pure-Rust port of Anitomy, pyo3 bindings)
+	pkgver = 1.0.9
+	pkgrel = 1
+	url = https://github.com/tylergibbs2/anitomy-ng
+	arch = x86_64
+	arch = aarch64
+	license = MPL2
+	depends = python
+	provides = python-anitomy-ng
+	conflicts = python-anitomy-ng
+	noextract = anitomy_ng-1.0.9-cp39-abi3-manylinux_2_17_x86_64.manylinux2014_x86_64.whl
+	noextract = anitomy_ng-1.0.9-cp39-abi3-manylinux_2_17_aarch64.manylinux2014_aarch64.whl
+	options = !strip
+	source_x86_64 = https://files.pythonhosted.org/packages/ac/2d/ff1bddbc9a5f31efa134582bafb65f889fad63c2e85a04a9d69fb0d26926/anitomy_ng-1.0.9-cp39-abi3-manylinux_2_17_x86_64.manylinux2014_x86_64.whl
+	sha256sums_x86_64 = fc9cf211880aebf44c8298df44c48301b3e276317c265f14d053ee83a68fab81
+	source_aarch64 = https://files.pythonhosted.org/packages/a3/50/5a542e769b08dfa1f14725a90d929016b447be947fff395e54a222cab9c7/anitomy_ng-1.0.9-cp39-abi3-manylinux_2_17_aarch64.manylinux2014_aarch64.whl
+	sha256sums_aarch64 = 8a5b18d80966e1325e38e0b71aaef5e1449b76e0128e9cc0290d77a0057349b1
+
+pkgname = python-anitomy-ng-bin

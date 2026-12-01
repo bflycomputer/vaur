@@ -1,0 +1,19 @@
+pkgbase = vigil-local
+	pkgdesc = Monitors hosts behind a firewall and reports their status to Vigil.
+	pkgver = 1.4.0
+	pkgrel = 1
+	url = https://github.com/valeriansaliou/vigil-local
+	arch = x86_64
+	arch = armv7h
+	license = MPL-2.0
+	makedepends = cargo
+	options = !lto
+	backup = etc/vigil-local.cfg
+	source = vigil-local.service
+	source = vigil-local.sysusers
+	source = vigil-local-1.4.0.tar.gz::https://github.com/valeriansaliou/vigil-local/archive/v1.4.0.tar.gz
+	sha512sums = f43d7a780a3d65d2d0f24841f4d9a2601d54e539b6f60ee64697c45317b1cc6903e9025becbd11551046bf16478b9185533cc056c62b8c0ceb6d3b0a31c519c4
+	sha512sums = 537ab1d322dade4d321da59e18653c08384b46c41ef63acde3a60bf58e31e6a50e9eab73b885daf319b8500a22cbcd6d20e19f3c714f7cce050e0a6d20d6d8e7
+	sha512sums = 3bfd1dfa85704d358e1a7bd0f391480be4cb40274534329e1ea2f5ea5c33583098f492b049dc34f4ec704c8e9ae4849b587426a95600db26cb40444bfbdc1653
+
+pkgname = vigil-local

@@ -1,0 +1,26 @@
+pkgbase = r-anvilbilling
+	pkgdesc = Provide functions to retrieve and report on usage expenses in NHGRI AnVIL (anvilproject.org).
+	pkgver = 1.22.0
+	pkgrel = 1
+	url = https://bioconductor.org/packages/AnVILBilling
+	arch = any
+	license = Artistic2.0
+	depends = r
+	depends = r-bigrquery
+	depends = r-dbi
+	depends = r-dplyr
+	depends = r-dt
+	depends = r-ggplot2
+	depends = r-lubridate
+	depends = r-magrittr
+	depends = r-plotly
+	depends = r-shiny
+	depends = r-shinytoastr
+	optdepends = r-biocstyle
+	optdepends = r-knitr
+	optdepends = r-rmarkdown
+	optdepends = r-testthat
+	source = https://bioconductor.org/packages/release/bioc/src/contrib/AnVILBilling_1.22.0.tar.gz
+	sha256sums = 2c34545d7999c8f6d93fe2de1e8fd7975bb8e393cdd5bcb5ec113b213df4fff1
+
+pkgname = r-anvilbilling

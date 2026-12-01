@@ -1,0 +1,23 @@
+pkgbase = azion-cli-bin
+	pkgdesc = Efficient creation and management of applications on Azion Edge Platform
+	pkgver = 4.26.2
+	pkgrel = 1
+	url = https://github.com/aziontech/azion
+	arch = x86_64
+	arch = aarch64
+	arch = i686
+	arch = armv7h
+	license = MIT
+	depends = glibc
+	provides = azion-cli
+	conflicts = azion-cli
+	source_x86_64 = azion-cli-bin-4.26.2-x86_64.zip::https://github.com/aziontech/azion/releases/download/4.26.2/azion_4.26.2_linux_amd64.zip
+	sha256sums_x86_64 = 16c8152b2fcbaacca0ae00c538355675259a2f5df7faecff56c9eeb79be7d672
+	source_aarch64 = azion-cli-bin-4.26.2-aarch64.zip::https://github.com/aziontech/azion/releases/download/4.26.2/azion_4.26.2_linux_arm64.zip
+	sha256sums_aarch64 = 7130b2c640694959116c50af127fd85b69e40dd25d5e224c9245cc31fcffad25
+	source_i686 = azion-cli-bin-4.26.2-i686.zip::https://github.com/aziontech/azion/releases/download/4.26.2/azion_4.26.2_linux_386.zip
+	sha256sums_i686 = 31d4a66a537bb7f5ff0e04902aaf335efbeb4daf92d4ed33929c20c7aec0e057
+	source_armv7h = azion-cli-bin-4.26.2-armv7h.zip::https://github.com/aziontech/azion/releases/download/4.26.2/azion_4.26.2_linux_armv7.zip
+	sha256sums_armv7h = 6502d4477944f564931dee6fec74173576ab69bd7007f95849205116caf73945
+
+pkgname = azion-cli-bin

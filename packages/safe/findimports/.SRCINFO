@@ -1,0 +1,17 @@
+pkgbase = findimports
+	pkgdesc = Python module import analysis tool
+	pkgver = 3.0.0
+	pkgrel = 1
+	url = https://github.com/mgedmin/findimports
+	arch = any
+	license = MIT
+	checkdepends = python-pytest
+	makedepends = python-build
+	makedepends = python-installer
+	makedepends = python-wheel
+	makedepends = python-setuptools
+	depends = python
+	source = https://files.pythonhosted.org/packages/source/f/findimports/findimports-3.0.0.tar.gz
+	sha256sums = 91c8b9962bccfc856562033089fb63ea41186419f0a3500e97449e85f301f615
+
+pkgname = findimports

@@ -1,0 +1,15 @@
+pkgbase = webhookd-bin
+	pkgdesc = A very simple webhook server launching shell scripts
+	pkgver = 1.22.1
+	pkgrel = 1
+	url = https://github.com/ncarlier/webhookd
+	arch = x86_64
+	arch = aarch64
+	license = MIT
+	depends = glibc
+	provides = webhookd
+	conflicts = webhookd
+	source_x86_64 = webhookd-1.22.1-x86_64.tgz::https://github.com/ncarlier/webhookd/releases/download/v1.22.1/webhookd-linux-amd64.tgz
+	sha256sums_x86_64 = 7a1f4edd1e47c93851074e39ed5f2634c0b0734e8d9d4200d570ec04df0bee29
+
+pkgname = webhookd-bin

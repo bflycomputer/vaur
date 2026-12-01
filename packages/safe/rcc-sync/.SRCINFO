@@ -1,0 +1,16 @@
+pkgbase = rcc-sync
+	pkgdesc = Explicit, non-destructive local <-> OneDrive sync tool for Rogue Community College
+	pkgver = 1.2.1
+	pkgrel = 1
+	url = https://github.com/Skeome/rcc-sync
+	arch = any
+	license = MIT
+	depends = bash
+	depends = rsync
+	depends = diffutils
+	depends = tar
+	optdepends = libnewt: for full-screen TUI support
+	source = rcc-sync-1.2.1.tar.gz::https://github.com/Skeome/rcc-sync/archive/refs/tags/v1.2.1.tar.gz
+	sha256sums = c914b1c057d028f895947efd8b162df9f9b2d2c426d47c41083d9f3f6cd8bf41
+
+pkgname = rcc-sync

@@ -1,0 +1,20 @@
+pkgbase = kolimi-server
+	pkgdesc = Pure-Rust, single-binary self-hosted cloud: files, WebDAV, CalDAV/CardDAV, sync
+	pkgver = 0.7.2
+	pkgrel = 1
+	url = https://github.com/chaitanyayeleti/kolimi
+	arch = x86_64
+	arch = aarch64
+	license = AGPL-3.0-or-later
+	makedepends = cargo
+	makedepends = rust
+	makedepends = git
+	depends = glibc
+	depends = gcc-libs
+	provides = kolimi
+	conflicts = kolimi-git
+	options = !lto
+	source = kolimi-server-0.7.2.tar.gz::https://github.com/chaitanyayeleti/kolimi/archive/refs/tags/v0.7.2.tar.gz
+	sha256sums = 8742053527d36bea2a0b3c250cedc9b2d5236774c8c4015d665eaef4a3aa0095
+
+pkgname = kolimi-server

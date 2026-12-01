@@ -1,0 +1,25 @@
+pkgbase = libwmf-git
+	pkgdesc = A library for reading vector images in Microsoft's native Windows Metafile Format
+	pkgver = 0.2.15.r39.g94b932d
+	pkgrel = 1
+	url = https://github.com/caolanm/libwmf
+	arch = i686
+	arch = x86_64
+	license = GPL-2.0-or-later
+	makedepends = git
+	makedepends = gtk2
+	makedepends = libxt
+	depends = glibc
+	depends = expat
+	depends = freetype2
+	depends = gsfonts
+	depends = libjpeg-turbo
+	depends = libx11
+	optdepends = gdk-pixbuf2: for pixbuf loader
+	provides = libwmf=0.2.15.r39.g94b932d
+	conflicts = libwmf
+	options = staticlibs
+	source = git+https://github.com/caolanm/libwmf.git
+	sha256sums = SKIP
+
+pkgname = libwmf-git

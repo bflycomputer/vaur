@@ -1,0 +1,19 @@
+pkgbase = rigtop-bin
+	pkgdesc = System monitor for workstations, laptops and NAS with storage health, per-process GPU memory
+	pkgver = 0.36.2
+	pkgrel = 1
+	url = https://github.com/akivajp/rigtop
+	arch = x86_64
+	arch = aarch64
+	license = MIT OR Apache-2.0
+	depends = glibc
+	depends = libgcc
+	provides = rigtop
+	conflicts = rigtop
+	options = !debug
+	source_x86_64 = rigtop-bin-0.36.2-x86_64.tar.gz::https://github.com/akivajp/rigtop/releases/download/v0.36.2/rigtop-v0.36.2-x86_64-unknown-linux-gnu.tar.gz
+	sha256sums_x86_64 = c4849d2d00757167d8b50c196be15fbdbd252c8a7fefa229fdbadf61d751016e
+	source_aarch64 = rigtop-bin-0.36.2-aarch64.tar.gz::https://github.com/akivajp/rigtop/releases/download/v0.36.2/rigtop-v0.36.2-aarch64-unknown-linux-gnu.tar.gz
+	sha256sums_aarch64 = df99440ac3c1e47f049b95af0c1dd6e7f54f7f04356d70c299a8ed7e328847d9
+
+pkgname = rigtop-bin

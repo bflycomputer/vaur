@@ -1,0 +1,22 @@
+pkgbase = hyprism-git
+	pkgdesc = A multiplatform Hytale launcher with mod manager and more!
+	pkgver = r533.dd1ed9a
+	pkgrel = 1
+	url = https://github.com/HyPrismTeam/HyPrism
+	arch = x86_64
+	license = GPL-3.0-only
+	makedepends = dotnet-sdk>=10
+	makedepends = npm
+	makedepends = nodejs
+	makedepends = git
+	depends = gtk3
+	depends = nss
+	depends = alsa-lib
+	provides = hyprism
+	conflicts = hyprism
+	conflicts = hyprism-bin
+	options = !strip
+	source = hyprism-git::git+https://github.com/HyPrismTeam/HyPrism.git#branch=dev
+	sha256sums = SKIP
+
+pkgname = hyprism-git

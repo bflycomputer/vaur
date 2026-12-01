@@ -1,0 +1,29 @@
+pkgbase = libzippp-git
+	pkgdesc = C++ wrapper for libzip.
+	pkgver = 7.1.1.10.1.18+r516.20260609.7ed7b6e
+	pkgrel = 1
+	url = https://github.com/ctabin/libzippp
+	arch = i686
+	arch = x86_64
+	arch = armv7h
+	arch = armv8h
+	arch = aarch64
+	license = BSD-3-Clause
+	makedepends = cmake
+	makedepends = git
+	makedepends = bzip2
+	makedepends = libzip
+	makedepends = xz
+	makedepends = zlib
+	makedepends = zstd
+	depends = gcc-libs
+	depends = glibc
+	depends = libzip.so
+	provides = libzippp=7.1.1.10.1.18+r516.20260609.7ed7b6e
+	provides = libzippp.so
+	conflicts = libzippp
+	options = emptydirs
+	source = libzippp::git+https://github.com/ctabin/libzippp.git
+	sha256sums = SKIP
+
+pkgname = libzippp-git

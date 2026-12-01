@@ -1,0 +1,21 @@
+pkgbase = rustledger-bin
+	pkgdesc = Fast, pure Rust implementation of Beancount double-entry accounting (pre-built binary)
+	pkgver = 0.24.0
+	pkgrel = 1
+	url = https://github.com/rustledger/rustledger
+	arch = x86_64
+	arch = aarch64
+	license = GPL-3.0-only
+	depends = glibc
+	depends = libgcc
+	source = LICENSE-0.24.0::https://raw.githubusercontent.com/rustledger/rustledger/v0.24.0/LICENSE
+	sha256sums = SKIP
+	source_x86_64 = rustledger-bin-0.24.0-x86_64.tar.gz::https://github.com/rustledger/rustledger/releases/download/v0.24.0/rustledger-v0.24.0-x86_64-unknown-linux-gnu.tar.gz
+	sha256sums_x86_64 = 5497e984db59f0fee562d6d4aabff029b5f7dc0d084b25c261da822903a8e809
+	source_aarch64 = rustledger-bin-0.24.0-aarch64.tar.gz::https://github.com/rustledger/rustledger/releases/download/v0.24.0/rustledger-v0.24.0-aarch64-unknown-linux-gnu.tar.gz
+	sha256sums_aarch64 = 867bb84650689a3e846c34aa5138009aaf9d91a3ce7c05427cc0cee7286a37ca
+
+pkgname = rustledger-bin
+	pkgdesc = Fast, pure Rust implementation of Beancount double-entry accounting (pre-built binary)
+	provides = rustledger=0.24.0
+	conflicts = rustledger

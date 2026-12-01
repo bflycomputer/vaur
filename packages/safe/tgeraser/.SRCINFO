@@ -1,0 +1,20 @@
+pkgbase = tgeraser
+	pkgdesc = Delete all your messages from chats and channels on Telegram
+	pkgver = 1.6.2
+	pkgrel = 1
+	url = https://github.com/en9inerd/tgeraser
+	arch = any
+	license = MIT
+	makedepends = python-build
+	makedepends = python-installer
+	makedepends = python-wheel
+	depends = python
+	depends = python-docopt
+	depends = python-pyaes
+	depends = python-pyasn1
+	depends = python-rsa
+	depends = python-telethon
+	source = https://files.pythonhosted.org/packages/source/t/tgeraser/tgeraser-1.6.2.tar.gz
+	sha256sums = 88492f75884b362b87187a0160d245d13bff0662b1bb45925d56e9b2cdaf1602
+
+pkgname = tgeraser

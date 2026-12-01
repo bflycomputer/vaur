@@ -1,0 +1,14 @@
+pkgbase = bookmark-plus
+	pkgdesc = A bookmark manager for your favorite shell
+	pkgver = 1.2.0
+	pkgrel = 1
+	url = https://devan.gg/bookmark
+	arch = x86_64
+	arch = aarch64
+	license = MIT
+	source_x86_64 = bookmark-linux-amd64-1.2.0.tar.gz::https://github.com/imdevan/bookmark/releases/download/v1.2.0/bookmark-linux-amd64.tar.gz
+	sha256sums_x86_64 = 7da8be425c4b15fc5396ff27a25fa932f4812178c651b0a5e0cc0f7f9b1f8aed
+	source_aarch64 = bookmark-linux-arm64-1.2.0.tar.gz::https://github.com/imdevan/bookmark/releases/download/v1.2.0/bookmark-linux-arm64.tar.gz
+	sha256sums_aarch64 = dca1a12d22a2dbd9639d2d0eeb1cb834c77b7bdf68b82f9a167c6900c61e82d9
+
+pkgname = bookmark-plus

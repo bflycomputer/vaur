@@ -1,0 +1,23 @@
+pkgbase = e-search
+	pkgdesc = 识屏 · 搜索
+	pkgver = 15.8.0
+	pkgrel = 2
+	url = https://github.com/xushengfeng/eSearch
+	install = e-search.install
+	arch = x86_64
+	license = GPL3
+	depends = electron43
+	depends = at-spi2-core
+	depends = hicolor-icon-theme
+	depends = libnotify
+	depends = libsecret
+	depends = libxss
+	depends = libxtst
+	depends = util-linux-libs
+	conflicts = e-search-git
+	options = !strip
+	options = !emptydirs
+	source = https://github.com/xushengfeng/eSearch/releases/download/15.8.0/eSearch_15.8.0.aur
+	sha512sums = 0574f08c38e07a3b69cd00414a7e2b7941247230098af803ab1d4806370826b1981c2d6c541434a7896b7bf3e1f3a5216eb1283e5f3859352144d83ae75a7957
+
+pkgname = e-search

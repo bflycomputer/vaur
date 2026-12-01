@@ -1,0 +1,16 @@
+pkgbase = vapoursynth-plugin-fftspectrum-rs-git
+	pkgdesc = Plugin for Vapoursynth: fftspectrum-rs (GIT version)
+	pkgver = 1.0.13.2.gdae5257
+	pkgrel = 1
+	url = https://github.com/sgt0/vapoursynth-fftspectrum-rs
+	arch = x86_64
+	license = MIT
+	makedepends = cargo
+	depends = vapoursynth>=75
+	provides = vapoursynth-plugin-fftspectrum-rs
+	conflicts = vapoursynth-plugin-fftspectrum-rs
+	options = debug
+	source = fftspectrum-rs::git+https://github.com/sgt0/vapoursynth-fftspectrum-rs.git
+	sha256sums = SKIP
+
+pkgname = vapoursynth-plugin-fftspectrum-rs-git

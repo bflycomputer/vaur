@@ -1,0 +1,27 @@
+pkgbase = tcode-bin
+	pkgdesc = A native desktop app for the coding agents you already use.
+	pkgver = 0.5.0
+	pkgrel = 1
+	url = https://github.com/Tryanks/tcode
+	arch = x86_64
+	arch = aarch64
+	license = MIT
+	depends = alsa-lib
+	depends = fontconfig
+	depends = libx11
+	depends = libxcb
+	depends = libxkbcommon
+	depends = libxkbcommon-x11
+	depends = mesa
+	depends = vulkan-icd-loader
+	depends = wayland
+	optdepends = nvidia-utils: NVIDIA GPU Vulkan support
+	optdepends = vulkan-intel: Intel GPU Vulkan support
+	optdepends = vulkan-radeon: AMD GPU Vulkan support
+	optdepends = webkit2gtk-4.1: side-panel preview browser (everything else works without it)
+	source_x86_64 = tcode-0.5.0-linux-x64.tar.gz::https://github.com/Tryanks/tcode/releases/download/v0.5.0/tcode-0.5.0-linux-x64.tar.gz
+	sha256sums_x86_64 = dced43031221b6447a3f87408d3930b85603fb72d33ce922f5f052bf56acb97e
+	source_aarch64 = tcode-0.5.0-linux-arm64.tar.gz::https://github.com/Tryanks/tcode/releases/download/v0.5.0/tcode-0.5.0-linux-arm64.tar.gz
+	sha256sums_aarch64 = 2391dcf701b535d613e51bbd4beec38b70f25a3901cf9d1be2dc22ed602185fd
+
+pkgname = tcode-bin

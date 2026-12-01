@@ -1,0 +1,18 @@
+pkgbase = stirlitz
+	pkgdesc = Text and files encryption program
+	pkgver = 1.1
+	pkgrel = 2
+	url = https://github.com/ProfessorNavigator/stirlitz
+	arch = x86_64
+	license = GPL-3.0-only
+	makedepends = cmake
+	makedepends = pkgconf
+	makedepends = gcc
+	makedepends = doxygen
+	depends = qt6-base
+	depends = libgcrypt
+	provides = stirlitz
+	source = https://github.com/ProfessorNavigator/stirlitz/archive/refs/tags/v1.1.tar.gz
+	sha256sums = 43894a06b179c199bd5a8349911aa867d7bba8f10a279902919bb46526bfdd3d
+
+pkgname = stirlitz

@@ -1,0 +1,26 @@
+pkgbase = omarchy-screenshot
+	pkgdesc = Qt 6 screenshot and annotation tool for Omarchy and Hyprland
+	pkgver = 0.1.12
+	pkgrel = 1
+	url = https://github.com/manateelazycat/omarchy-screenshot
+	arch = x86_64
+	arch = aarch64
+	license = GPL-3.0-only
+	license = MIT
+	makedepends = cmake
+	makedepends = pkgconf
+	makedepends = qt6-tools
+	makedepends = python
+	makedepends = wayland-protocols
+	depends = qt6-base
+	depends = qt6-declarative
+	depends = qt6-wayland
+	depends = layer-shell-qt
+	depends = grim
+	depends = wl-clipboard
+	depends = hyprland
+	depends = wayland
+	source = omarchy-screenshot-0.1.12.tar.gz::https://github.com/manateelazycat/omarchy-screenshot/archive/v0.1.12.tar.gz
+	sha256sums = 882fef51e09e2f5e6cedc570044324b1b2d577a055884cb4e5dd15f9295e3a18
+
+pkgname = omarchy-screenshot

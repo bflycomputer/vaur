@@ -1,0 +1,24 @@
+pkgbase = globus-cli
+	pkgdesc = A command line interface to Globus
+	pkgver = 3.44.0
+	pkgrel = 1
+	url = https://github.com/globus/globus-cli
+	arch = any
+	license = Apache-2.0
+	checkdepends = python-pytest
+	checkdepends = python-responses
+	checkdepends = python-ruamel-yaml
+	makedepends = python-build
+	makedepends = python-flit-core
+	makedepends = python-installer
+	makedepends = python-wheel
+	depends = python
+	depends = python-globus-sdk
+	depends = python-click
+	depends = python-jmespath
+	depends = python-packaging
+	depends = python-requests
+	source = globus-cli-3.44.0.tar.gz::https://github.com/globus/globus-cli/archive/3.44.0.tar.gz
+	sha256sums = 324b9d35e2ececc2ac3a34fc18b5c5b01a1701424edfb285b41df93761271de3
+
+pkgname = globus-cli

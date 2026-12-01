@@ -1,0 +1,27 @@
+pkgbase = r-igvr
+	pkgdesc = igvR: integrative genomics viewer
+	pkgver = 1.32.0
+	pkgrel = 1
+	url = https://bioconductor.org/packages/igvR
+	arch = any
+	license = MIT
+	depends = r
+	depends = r-biocgenerics
+	depends = r-browserviz
+	depends = r-genomicalignments
+	depends = r-genomicranges
+	depends = r-httpuv
+	depends = r-httr
+	depends = r-rcolorbrewer
+	depends = r-rtracklayer
+	depends = r-variantannotation
+	optdepends = r-biocstyle
+	optdepends = r-knitr
+	optdepends = r-motifdb
+	optdepends = r-rmarkdown
+	optdepends = r-runit
+	optdepends = r-seqlogo
+	source = https://bioconductor.org/packages/release/bioc/src/contrib/igvR_1.32.0.tar.gz
+	sha256sums = 7933dbae6da04043e1d701749566406b4fa0de3ec632650d554d5e1596fa25b1
+
+pkgname = r-igvr

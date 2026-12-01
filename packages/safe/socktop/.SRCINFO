@@ -1,0 +1,15 @@
+pkgbase = socktop
+	pkgdesc = A remote system monitor with a rich TUI interface
+	pkgver = 1.60.1
+	pkgrel = 1
+	url = https://github.com/jasonwitty/socktop
+	arch = x86_64
+	license = MIT
+	makedepends = cargo
+	makedepends = mesa
+	depends = gcc-libs
+	options = !lto
+	source = socktop-1.60.1.tar.gz::https://github.com/jasonwitty/socktop/archive/v1.60.1.tar.gz
+	sha256sums = 5ec9a5c2fa83a8e185a7b88640ce793af6b456292d852e69aaacc1fe0da61288
+
+pkgname = socktop

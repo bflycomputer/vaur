@@ -1,0 +1,23 @@
+pkgbase = gowitness-bin
+	pkgdesc = Web screenshot utility using Chrome Headless (binary release)
+	pkgver = 3.2.0
+	pkgrel = 1
+	url = https://github.com/sensepost/gowitness
+	arch = x86_64
+	arch = armv7h
+	arch = aarch64
+	license = GPL-3.0-only
+	depends = chromium
+	provides = gowitness
+	conflicts = gowitness
+	options = !strip
+	source = LICENSE::https://github.com/sensepost/gowitness/raw/3.2.0/LICENSE
+	sha256sums = 8ceb4b9ee5adedde47b31e975c1d90c73ad27b6b165a1dcd80c7c545eb65b903
+	source_x86_64 = gowitness-3.2.0-x86_64::https://github.com/sensepost/gowitness/releases/download/3.2.0/gowitness-3.2.0-linux-amd64
+	sha256sums_x86_64 = d315bf505691ea64a87f6231a757acfee0a94c024ab3531f35b3c52dad15895e
+	source_armv7h = gowitness-3.2.0-armv7h::https://github.com/sensepost/gowitness/releases/download/3.2.0/gowitness-3.2.0-linux-arm
+	sha256sums_armv7h = bee9838858c51fe82b8375c4744b447cf2115c5a20db0893c7588e90ba42dd2e
+	source_aarch64 = gowitness-3.2.0-aarch64::https://github.com/sensepost/gowitness/releases/download/3.2.0/gowitness-3.2.0-linux-arm64
+	sha256sums_aarch64 = bea4bc2b7935909267540ab75b23fe840aa0ac971dd743a7300ed967449addf3
+
+pkgname = gowitness-bin

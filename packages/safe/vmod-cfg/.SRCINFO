@@ -1,0 +1,22 @@
+pkgbase = vmod-cfg
+	pkgdesc = Config VMOD for Varnish
+	pkgver = 9.1.0
+	pkgrel = 2
+	url = https://github.com/carlosabalde/libvmod-cfg
+	arch = x86_64
+	license = BSD-2-Clause
+	makedepends = autoconf
+	makedepends = automake
+	makedepends = libtool
+	makedepends = autoconf-archive
+	makedepends = pkg-config
+	makedepends = python-docutils
+	makedepends = jemalloc
+	makedepends = xxd
+	depends = varnish=9.1.0-2
+	depends = curl
+	depends = luajit
+	source = vmod-cfg-9.1-22.1.tar.gz::https://github.com/carlosabalde/libvmod-cfg/archive/refs/tags/9.1-22.1.tar.gz
+	sha512sums = 6f19fdaa1b8e79f54cb61baca66fe653e1691f9974cbe656b12b4291060a988ca280ae00ce96e6a006a6f253dcb11a26562da85c2f81f8866e75a41f817f22f7
+
+pkgname = vmod-cfg

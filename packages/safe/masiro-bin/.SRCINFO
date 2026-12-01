@@ -1,0 +1,22 @@
+pkgbase = masiro-bin
+	pkgdesc = A third-party Masiro client based on Flutter.(Prebuilt version)一个基于 Flutter 的第三方真白萌客户端
+	pkgver = 47cc934
+	pkgrel = 1
+	url = https://github.com/qixiaoo/masiro
+	arch = x86_64
+	license = GPL-3.0-only
+	makedepends = gendesk
+	depends = gtk3
+	depends = libayatana-appindicator
+	depends = libayatana-indicator
+	depends = libdbusmenu-glib
+	depends = ayatana-ido
+	provides = masiro=47cc934
+	conflicts = masiro
+	noextract = masiro-47cc934.zip
+	source = masiro-47cc934.zip::https://github.com/qixiaoo/masiro/releases/download/47cc934/masiro-47cc934-linux.zip
+	source = masiro.sh
+	sha256sums = 4696ad8c989b6bfcf28402db394ca6458f2cda5c3f9a7f02e9afb183e8970288
+	sha256sums = f003b130010311751a619cae8188af15f003369d71c59f7b34bbc26c98e615d5
+
+pkgname = masiro-bin

@@ -1,0 +1,18 @@
+pkgbase = lua-rs
+	pkgdesc = A Lua 5.5 interpreter written in pure Rust
+	pkgver = 0.26.3
+	pkgrel = 1
+	url = https://github.com/CppCXY/lua-rs
+	arch = x86_64
+	arch = i686
+	license = MIT
+	makedepends = cargo
+	depends = glibc
+	depends = libgcc
+	source = https://github.com/CppCXY/lua-rs/archive/refs/tags/0.26.3/lua-rs-0.26.3.tar.gz
+	sha256sums = e2f27431c43a81a4c0400e3371bd4b41b4164945be3c8532b09a13eccb160e07
+
+pkgname = lua-rs
+	depends = glibc
+	depends = libgcc
+	depends = libgcc_s.so

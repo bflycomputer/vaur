@@ -1,0 +1,15 @@
+pkgbase = liboprf
+	pkgdesc = library providing OPRF and Threshold OPRF based on libsodium
+	pkgver = 0.9.4
+	pkgrel = 1
+	url = https://github.com/stef/liboprf
+	arch = x86_64
+	license = LGPL-3.0-or-later
+	depends = libsodium
+	source = liboprf-0.9.4.tar.gz::https://github.com/stef/liboprf/archive/refs/tags/v0.9.4.tar.gz
+	source = https://github.com/stef/liboprf/releases/download/v0.9.4/liboprf-0.9.4.tar.gz.asc
+	validpgpkeys = AABDE16CB6AF5CD10A28DFF2970DEB6694D50988
+	b2sums = b743b519900e320cf263f0c6989e80feb2f21ab511cc2447e8eb21e2610a5b24dc0f8f42ecc1a995d3359eadd71bdc6656eeb0d44b7bd4560fb73871b2b41d5c
+	b2sums = SKIP
+
+pkgname = liboprf

@@ -1,0 +1,22 @@
+pkgbase = jwtop-bin
+	pkgdesc = JWT operations CLI - decode, verify, create, sign, and exploit JWTs.
+	pkgver = 0.10.0
+	pkgrel = 1
+	url = https://github.com/cerberauth/jwtop
+	license = MIT
+	conflicts = jwtop
+	provides = jwtop
+	arch = aarch64
+	source_aarch64 = jwtop-bin_0.10.0_aarch64.tar.gz::https://github.com/cerberauth/jwtop/releases/download/v0.10.0/jwtop_Linux_arm64.tar.gz
+	sha256sums_aarch64 = 72777cb3aeeddae99b13674f5e979c5e7cdf62d071aaea762d75f71f0e38c57f
+	arch = armv7h
+	source_armv7h = jwtop-bin_0.10.0_armv7h.tar.gz::https://github.com/cerberauth/jwtop/releases/download/v0.10.0/jwtop_Linux_armv7.tar.gz
+	sha256sums_armv7h = 08b1a109e739e3330f9ca3bfce36228666303510aaf2de4fbd483ec0b57521f4
+	arch = i686
+	source_i686 = jwtop-bin_0.10.0_i686.tar.gz::https://github.com/cerberauth/jwtop/releases/download/v0.10.0/jwtop_Linux_i386.tar.gz
+	sha256sums_i686 = e23c7e25d0798a042b4f895391fcabe5fc5f42d51db8aa2137a6a35eccf6ead3
+	arch = x86_64
+	source_x86_64 = jwtop-bin_0.10.0_x86_64.tar.gz::https://github.com/cerberauth/jwtop/releases/download/v0.10.0/jwtop_Linux_x86_64.tar.gz
+	sha256sums_x86_64 = fc08f477380f3047b10bae0d6b42fc57f7513da70b8ed32c7f9f017545ee3fa3
+	
+pkgname = jwtop-bin

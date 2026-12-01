@@ -1,0 +1,18 @@
+pkgbase = nexus-open
+	pkgdesc = Linux controller for Corsair iCUE Nexus display device
+	pkgver = 0.3.8
+	pkgrel = 1
+	url = https://github.com/mantonx/nexus-open
+	install = nexus-open.install
+	arch = x86_64
+	license = MIT
+	depends = libayatana-appindicator
+	depends = gtk3
+	depends = libgl
+	depends = libgles
+	depends = libegl
+	options = !debug
+	source = nexus-open-0.3.8.tar.gz::https://github.com/mantonx/nexus-open/releases/download/v0.3.8/nexus-open-0.3.8-linux-amd64.tar.gz
+	sha256sums = 4a14c99623759bf5afee31b92b0f3c1d631cb3429f28ba3d13b4a44acc7f303e
+
+pkgname = nexus-open

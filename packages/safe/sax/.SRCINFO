@@ -1,0 +1,15 @@
+pkgbase = sax
+	pkgdesc = A simple but smart archiving and extraction tool
+	pkgver = 1.0.2
+	pkgrel = 1
+	url = https://github.com/rahmerh/sax
+	arch = x86_64
+	license = MIT
+	makedepends = cargo
+	depends = gcc-libs
+	conflicts = sax-git
+	options = !lto
+	source = sax-1.0.2.tar.gz::https://github.com/rahmerh/sax/archive/refs/tags/v1.0.2.tar.gz
+	sha256sums = 5ec98803874cfb2851a08126c13bd4de2cd19c1fab507fb88a55052783644838
+
+pkgname = sax

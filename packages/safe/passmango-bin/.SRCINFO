@@ -1,0 +1,15 @@
+pkgbase = passmango-bin
+	pkgdesc = A offline CLI password manager with high levels of encryption
+	pkgver = 1.1
+	pkgrel = 1
+	url = https://github.com/kebabcode1/PassmanGO
+	arch = x86_64
+	arch = aarch64
+	license = MIT
+	depends = xclip
+	provides = passmango
+	conflicts = passmango
+	source = https://github.com/kebabcode1/PassmanGO/releases/download/v1.1/PassmanGO
+	sha256sums = SKIP
+
+pkgname = passmango-bin

@@ -1,0 +1,22 @@
+pkgbase = plex-tui
+	pkgdesc = Standalone Plex terminal UI with mpv playback
+	pkgver = 0.17.33
+	pkgrel = 1
+	url = https://github.com/so1omon563/plex-tui
+	arch = any
+	license = MIT
+	makedepends = python-build
+	makedepends = python-hatchling
+	makedepends = python-installer
+	makedepends = python-wheel
+	depends = mpv
+	depends = python
+	depends = python-pillow
+	depends = python-platformdirs
+	depends = python-plexapi
+	depends = python-rich
+	depends = python-textual
+	source = plex-tui-0.17.33.tar.gz::https://github.com/so1omon563/plex-tui/archive/refs/tags/v0.17.33.tar.gz
+	sha256sums = e0341e77b30a934edc37552b068b76c6bb036c90f100ba99a21b91d69eb470ff
+
+pkgname = plex-tui

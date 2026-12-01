@@ -1,0 +1,17 @@
+pkgbase = kdedimmer
+	pkgdesc = Click-through screen dimmer overlay for KDE Plasma Wayland
+	pkgver = 1.1.0
+	pkgrel = 1
+	url = https://github.com/Ekats/kdedimmer
+	arch = x86_64
+	license = GPL-3.0-or-later
+	makedepends = cmake
+	depends = qt6-base
+	depends = qt6-wayland
+	depends = layer-shell-qt
+	depends = wayland
+	depends = kstatusnotifieritem
+	source = kdedimmer-1.1.0.tar.gz::https://github.com/Ekats/kdedimmer/archive/v1.1.0.tar.gz
+	sha256sums = 163e4f0a1d5353c042cc81642af558d7f2e7ebb26b3d0506ba45d9133e3f49aa
+
+pkgname = kdedimmer

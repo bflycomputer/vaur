@@ -1,0 +1,18 @@
+pkgbase = ryl
+	pkgdesc = Fast YAML linter and formatter
+	pkgver = 0.30.0
+	pkgrel = 1
+	url = https://github.com/owenlamont/ryl
+	arch = x86_64
+	arch = aarch64
+	arch = armv7h
+	arch = powerpc64le
+	license = MIT OR Apache-2.0
+	makedepends = cargo
+	depends = glibc
+	depends = libgcc
+	options = !lto
+	source = ryl-0.30.0.tar.gz::https://github.com/owenlamont/ryl/archive/refs/tags/v0.30.0.tar.gz
+	sha256sums = 6c005e39d0952dec7b937a0e9efb27a381979621a880ae6dee29777a641a94af
+
+pkgname = ryl

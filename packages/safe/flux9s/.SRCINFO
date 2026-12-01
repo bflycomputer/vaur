@@ -1,0 +1,16 @@
+pkgbase = flux9s
+	pkgdesc = A K9s-inspired terminal UI for monitoring Flux resources in real-time
+	pkgver = 1.5.4
+	pkgrel = 1
+	url = https://github.com/dgunzy/flux9s
+	arch = x86_64
+	arch = aarch64
+	license = Apache-2.0
+	makedepends = cargo
+	depends = glibc
+	depends = libgcc
+	options = !lto
+	source = flux9s-1.5.4.tar.gz::https://github.com/dgunzy/flux9s/archive/refs/tags/v1.5.4.tar.gz
+	sha256sums = adaac2fbda9ccf8acdcbe8430082e5fa480412bbef2f3be6f497ae29654c2e4d
+
+pkgname = flux9s

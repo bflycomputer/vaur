@@ -1,0 +1,25 @@
+pkgbase = floci-cli-bin
+	pkgdesc = Command-line interface for Floci local cloud emulators
+	pkgver = 1.0.0
+	pkgrel = 1
+	url = https://github.com/floci-io/floci-cli
+	arch = x86_64
+	arch = aarch64
+	license = MIT
+	depends = glibc
+	depends = zlib
+	optdepends = docker: run and manage Floci emulator containers
+	optdepends = bash: using shell completions
+	provides = floci-cli
+	conflicts = floci-cli
+	noextract = floci-1.0.0
+	options = !strip
+	options = !debug
+	source = floci-cli-bin-1.0.0-LICENSE.txt::https://raw.githubusercontent.com/floci-io/floci-cli/1.0.0/LICENSE
+	sha256sums = 76ab864e89fba40a87ed6ad64ca0abab6957e98c419930916db8825fd6109d8a
+	source_x86_64 = floci-1.0.0::https://github.com/floci-io/floci-cli/releases/download/1.0.0/floci-linux-amd64
+	sha256sums_x86_64 = abad8107f8ffba56f0e3af8c82710cfccee0dc61ba015699030e7a5029353714
+	source_aarch64 = floci-1.0.0::https://github.com/floci-io/floci-cli/releases/download/1.0.0/floci-linux-arm64
+	sha256sums_aarch64 = d2d22b5f6150b4e800248bccc65c386ec6d18b0cc57a6e64aa2884fe196f2218
+
+pkgname = floci-cli-bin

@@ -1,0 +1,21 @@
+pkgbase = ecapture
+	pkgdesc = capture SSL/TLS text content without CA cert using eBPF
+	pkgver = 2.11.0
+	pkgrel = 1
+	url = https://github.com/gojue/ecapture
+	arch = x86_64
+	arch = aarch64
+	license = Apache-2.0
+	makedepends = clang
+	makedepends = go
+	makedepends = bpf
+	makedepends = git
+	makedepends = linux-headers
+	makedepends = libelf
+	makedepends = llvm
+	makedepends = pkgconf
+	depends = glibc
+	source = ecapture::git+https://github.com/gojue/ecapture#tag=v2.11.0
+	sha256sums = aa0cff9eee0722fdb6105a8d1025f245f4246e5da33cbf62d244247941902a08
+
+pkgname = ecapture

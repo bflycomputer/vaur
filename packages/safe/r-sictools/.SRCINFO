@@ -1,0 +1,23 @@
+pkgbase = r-sictools
+	pkgdesc = Find SNV/Indel differences between two bam files with near relationship
+	pkgver = 1.42.0
+	pkgrel = 1
+	url = https://bioconductor.org/packages/SICtools
+	arch = x86_64
+	license = GPL
+	depends = r
+	depends = r-biostrings
+	depends = r-doparallel
+	depends = r-genomicranges
+	depends = r-iranges
+	depends = r-matrixstats
+	depends = r-plyr
+	depends = r-rsamtools
+	depends = r-stringr
+	optdepends = r-biocgenerics
+	optdepends = r-knitr
+	optdepends = r-runit
+	source = https://bioconductor.org/packages/release/bioc/src/contrib/SICtools_1.42.0.tar.gz
+	sha256sums = 263486321c7e9dae6fb4e3129ab112a27dc09e6f87e46cf9816be074deafcc6c
+
+pkgname = r-sictools

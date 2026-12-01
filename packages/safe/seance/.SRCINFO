@@ -1,0 +1,32 @@
+pkgbase = seance
+	pkgdesc = Scrolling terminal multiplexer for running multiple AI coding agents side by side
+	pkgver = 0.1.7
+	pkgrel = 1
+	url = https://github.com/no1msd/seance
+	arch = x86_64
+	license = MIT
+	makedepends = zig>=0.16.0
+	makedepends = zig<0.17.0
+	makedepends = ncurses
+	makedepends = pkg-config
+	depends = gtk4
+	depends = libadwaita
+	depends = libnotify
+	depends = libcanberra
+	depends = libx11
+	depends = wayland
+	depends = libglvnd
+	depends = fontconfig
+	depends = glib2
+	depends = pango
+	depends = cairo
+	depends = bash
+	depends = hicolor-icon-theme
+	depends = freetype2
+	depends = harfbuzz
+	depends = oniguruma
+	options = !debug
+	source = seance-0.1.7-src.tar.gz::https://github.com/no1msd/seance/releases/download/v0.1.7/seance-0.1.7-src.tar.gz
+	sha256sums = 3e3cb0dbb6a18bdc90f8dd1f7bad2ad15244e8ba55a9427447f145e15142119e
+
+pkgname = seance

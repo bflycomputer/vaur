@@ -1,0 +1,20 @@
+pkgbase = vcvrack-not-things
+	pkgdesc = not-things VCV Rack modules
+	pkgver = 2.0.8
+	pkgrel = 1
+	url = https://github.com/not-things-modular/not-things-vcv
+	arch = aarch64
+	arch = x86_64
+	groups = pro-audio
+	groups = vcvrack-plugins
+	license = GPL-3.0-or-later
+	makedepends = git
+	makedepends = nlohmann-json
+	makedepends = simde
+	makedepends = zstd
+	depends = gcc-libs
+	depends = vcvrack
+	source = git+https://github.com/not-things-modular/not-things-vcv#tag=v2.0.8
+	sha256sums = 099f481961e9421bc8b409f8c4d95bdbf9e65c941a06518e010dda848490ec1b
+
+pkgname = vcvrack-not-things

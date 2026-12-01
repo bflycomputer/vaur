@@ -1,0 +1,26 @@
+pkgbase = email-client
+	pkgdesc = A CLI email client for Arch Linux
+	pkgver = 2.0.0
+	pkgrel = 2
+	url = https://github.com/Student-Team-Projects/email-client
+	arch = x86_64
+	license = GPL3
+	makedepends = base-devel
+	makedepends = cmake
+	makedepends = make
+	makedepends = gcc
+	makedepends = git
+	makedepends = pkgconf
+	depends = gcc-libs
+	depends = openssl
+	depends = icu
+	depends = gnutls
+	depends = ncurses
+	depends = libffi
+	depends = sqlite
+	depends = libxml2
+	depends = vmime
+	source = https://github.com/Student-Team-Projects/Email-Client/archive/refs/tags/2.0.0.tar.gz
+	sha256sums = fb7a83c4f3f7146cd249aada58e11d33797e3c8638313d7de87c7c206454745f
+
+pkgname = email-client

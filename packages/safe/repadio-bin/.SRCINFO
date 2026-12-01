@@ -1,0 +1,19 @@
+pkgbase = repadio-bin
+	pkgdesc = Pure-Rust audio player built with Symphonia and CPAL on the Repose GUI framework
+	pkgver = 0.4.8
+	pkgrel = 1
+	url = https://github.com/mlm-games/repadio
+	arch = x86_64
+	arch = aarch64
+	license = GPL-3.0-or-later
+	provides = repadio
+	conflicts = repadio
+	options = !strip
+	source = icon.svg::https://raw.githubusercontent.com/mlm-games/repadio/main/others/packaging/icon.svg
+	sha256sums = SKIP
+	source_x86_64 = repadio-0.4.8-x86_64-unknown-linux-gnu.tar.gz::https://github.com/mlm-games/repadio/releases/download/v0.4.8/repadio-0.4.8-x86_64-unknown-linux-gnu.tar.gz
+	sha256sums_x86_64 = 85da0a6b659507d86cb3ef56af4c325f2d2422d2fd0aaa507f20557bbbb02c06
+	source_aarch64 = repadio-0.4.8-aarch64-unknown-linux-gnu.tar.gz::https://github.com/mlm-games/repadio/releases/download/v0.4.8/repadio-0.4.8-aarch64-unknown-linux-gnu.tar.gz
+	sha256sums_aarch64 = aac0a52a4fbd81585db1d4719e3430d5fcb5e0eb8a7daad6c57e92cb2766a164
+
+pkgname = repadio-bin

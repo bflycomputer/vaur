@@ -1,0 +1,14 @@
+pkgbase = zed-cn
+	pkgdesc = zed-loc (Zed 汉化) github-TC999/zed-loc
+	pkgver = 20261016
+	pkgrel = 1
+	url = https://github.com/TC999/zed-loc
+	arch = x86_64
+	license = custom:Copyright (c) 2015 Abner Lee All Rights Reserved.
+	provides = zed-cn
+	conflicts = zed-cn
+	options = !debug
+	source = zed-cn-20261016.tar.gz::https://github.com/TC999/zed-loc/releases/download/20261016/zed-linux-x86_64.tar.gz
+	sha512sums = e2fd011b8ff46fa155ecfb70b423af7a7734481dde32effeb5dc207415ed714ea054b9635f6f7a5edd275c378a200921f8c0c145c881d43c18bb22ddad546070
+
+pkgname = zed-cn

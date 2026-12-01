@@ -1,0 +1,20 @@
+pkgbase = r-ruvseq
+	pkgdesc = Remove Unwanted Variation from RNA-Seq Data
+	pkgver = 1.46.0
+	pkgrel = 1
+	url = https://bioconductor.org/packages/RUVSeq
+	arch = any
+	license = Artistic2.0
+	depends = r
+	depends = r-biobase
+	depends = r-edaseq
+	depends = r-edger
+	optdepends = r-biocstyle
+	optdepends = r-deseq2
+	optdepends = r-knitr
+	optdepends = r-rcolorbrewer
+	optdepends = r-zebrafishrnaseq
+	source = https://bioconductor.org/packages/release/bioc/src/contrib/RUVSeq_1.46.0.tar.gz
+	sha256sums = eeb2f1ccddaff13cf06d66478bdd8df124a797f0d9f0bbae6f28391c83fe2367
+
+pkgname = r-ruvseq

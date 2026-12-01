@@ -1,0 +1,15 @@
+pkgbase = folklore-bin
+	pkgdesc = Viewer for superlore docs — desktop and web app, one codebase
+	pkgver = 0.4.0
+	pkgrel = 1
+	url = https://github.com/PiyushXCoder/folklore
+	arch = x86_64
+	license = MIT
+	depends = webkit2gtk-4.1
+	depends = gtk3
+	provides = folklore
+	conflicts = folklore
+	source = folklore_0.4.0_amd64.deb::https://github.com/PiyushXCoder/folklore/releases/download/v0.4.0/folklore_0.4.0_amd64.deb
+	sha256sums = cea2f59b6712ee86521b93969b13c5ffb8e77f688ee360be591e98305db17ac3
+
+pkgname = folklore-bin

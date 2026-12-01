@@ -1,0 +1,16 @@
+pkgbase = rofi-vscode-mode
+	pkgdesc = A Rofi mode to open Visual Studio Code workspaces
+	pkgver = 0.13.1
+	pkgrel = 1
+	url = https://github.com/fuljo/rofi-vscode-mode
+	arch = x86_64
+	license = MIT
+	makedepends = make
+	makedepends = pkg-config
+	makedepends = cargo
+	depends = rofi
+	depends = sqlite
+	source = rofi-vscode-mode-0.13.1.tar.gz::https://github.com/fuljo/rofi-vscode-mode/archive/v0.13.1.tar.gz
+	sha256sums = dfa9faf925f576bc9bc2e33d2df53fe1a2747dba3a8b8984d1787a884035c6ee
+
+pkgname = rofi-vscode-mode

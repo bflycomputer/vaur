@@ -1,0 +1,63 @@
+pkgbase = nvidia-open-egpu
+	pkgdesc = NVIDIA open kernel modules with thunderbolt 4 force egpu and hotplug patches
+	pkgver = 620.70.06
+	pkgrel = 1
+	epoch = 1
+	url = https://github.com/NVIDIA/open-gpu-kernel-modules
+	install = nvidia-open-egpu.install
+	arch = x86_64
+	license = MIT AND GPL-2.0-only
+	options = !buildflags
+	options = !lto
+	options = !strip
+	source = https://download.nvidia.com/XFree86/NVIDIA-kernel-module-source/NVIDIA-kernel-module-source-620.70.06.tar.xz
+	source = 110-nvidia-open-change-dkms-conf.patch
+	source = 120-nvidia-open-linux-rt-gift.patch
+	source = 130-nvidia-open-reproducible-build.patch
+	source = 140-nvidia-open-gcc-sls.patch
+	source = 160-nvidia-open-thunderbolt-egpu-hotplug.patch
+	source = 170-nvidia-open-force-external-gpu.patch
+	source = 180-nvidia-open-bar1-unmap-overhang.patch
+	source = 190-nvidia-open-bar1-kernel-client-contiguous.patch
+	source = 200-nvidia-open-rebar-failure-nonfatal.patch
+	source = 210-nvidia-open-bar1-mapping-reuse.patch
+	source = 220-nvidia-open-procfs-external-gpu.patch
+	source = nvidia-egpu-hotplug.rules
+	source = nvidia-egpu-hotplug.sh
+	sha256sums = d65c8bbea3abebc64f83119e4fb7ecb6601fc43d718dbecbec8e3758a246355e
+	sha256sums = 70a13159e43b78df1fb03601cd594d9c39893e8351b0318daa7a3cf1fd692738
+	sha256sums = b0f62a78f749ff3a104197c12b6d885352adcf35fb5ecf00c4cd4c51b4195e45
+	sha256sums = 5340f33cdd19024a4501fee3d475af152c39f277d44422c65d447db263a0d501
+	sha256sums = 22aa6f5be5d3c23762230df4322b1edabb16217c6b40b95b63fbe92753c33e30
+	sha256sums = 4bfc22d234fa1b1a51c2e030d610bf6f75aa276a61c3c0f495d46d20662aed17
+	sha256sums = fb18cacdf323f985208dae3fcd174c9f6aad42a77d06229be082849a9d7d9f42
+	sha256sums = 7762f80d131ed1a8fee86f46d86d33a3a01f9a9fd1d6a66f95336df42aa0e5a1
+	sha256sums = 954254e280f819cd14b06abb219700b9b93aee4c4e50ecd01b76297fbe064c09
+	sha256sums = de65235573dce384ee4b865f4164c67af84fd11a78c4f58f7ce8d52d77c12a91
+	sha256sums = 85c9dd29bca475e4d8d816191bb36d4a8c67f76a074c67c2928a0683ca3fef42
+	sha256sums = e40eb621ef6832f7bd3f577e1c041e9fc280334040f8dc4b3c8fb32d83c6648c
+	sha256sums = 570f66dd11212511193ddadf606dcda611a72584b3bf86c6e55273a6b7945567
+	sha256sums = dfbdc05ccc3af945d8429b46f06f3b6b81ecf27144dd21272109f3912e7e27b0
+
+pkgname = nvidia-open-egpu
+	depends = libglvnd
+	depends = linux
+	depends = nvidia-utils>=620.70.06
+	provides = nvidia-open=620.70.06
+	provides = NVIDIA-MODULE
+	conflicts = nvidia-open
+	conflicts = nvidia-open-dkms
+	conflicts = nvidia-open-egpu-dkms
+	conflicts = NVIDIA-MODULE
+
+pkgname = nvidia-open-egpu-dkms
+	pkgdesc = NVIDIA open kernel modules with thunderbolt 4 force egpu and hotplug patches
+	depends = dkms
+	depends = libglvnd
+	depends = nvidia-utils>=620.70.06
+	provides = nvidia-open=620.70.06
+	provides = NVIDIA-MODULE
+	conflicts = nvidia-open
+	conflicts = nvidia-open-dkms
+	conflicts = nvidia-open-egpu
+	conflicts = NVIDIA-MODULE

@@ -1,0 +1,15 @@
+pkgbase = hf-mount
+	pkgdesc = Mount Hugging Face Buckets and repos as local filesystems. No download, no copy, no waiting.
+	pkgver = 0.6.1
+	pkgrel = 1
+	url = https://github.com/huggingface/hf-mount
+	arch = x86_64
+	arch = aarch64
+	license = Apache-2.0
+	makedepends = rust>=1.89
+	makedepends = cargo
+	depends = fuse3
+	source = hf-mount-0.6.1.tar.gz::https://github.com/huggingface/hf-mount/archive/refs/tags/v0.6.1.tar.gz
+	sha256sums = 833ef94e2e2c0bc433ba8630a9f14621efc5c214598d32a4d69674fe2ab9a8ba
+
+pkgname = hf-mount

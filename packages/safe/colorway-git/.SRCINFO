@@ -1,0 +1,23 @@
+pkgbase = colorway-git
+	pkgdesc = Generate color pairings
+	pkgver = 1.2.0.r69.g1133f31
+	pkgrel = 1
+	url = https://github.com/lainsce/colorway
+	arch = x86_64
+	license = GPL-3.0-or-later
+	checkdepends = appstream-glib
+	checkdepends = libadwaita
+	checkdepends = xorg-server-xvfb
+	makedepends = git
+	makedepends = meson
+	makedepends = python-gobject
+	makedepends = vala
+	depends = gtk4
+	depends = libgee
+	depends = libhelium
+	provides = colorway
+	conflicts = colorway
+	source = git+https://github.com/lainsce/colorway.git
+	sha512sums = SKIP
+
+pkgname = colorway-git

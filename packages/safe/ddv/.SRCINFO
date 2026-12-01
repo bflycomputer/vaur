@@ -1,0 +1,21 @@
+pkgbase = ddv
+	pkgdesc = terminal user interface DynamoDB Viewer
+	pkgver = 0.3.1
+	pkgrel = 1
+	url = https://github.com/lusingander/ddv
+	arch = i686
+	arch = x86_64
+	arch = aarch64
+	license = MIT
+	makedepends = rust
+	makedepends = cargo
+	makedepends = clang
+	makedepends = lld
+	makedepends = llvm
+	makedepends = pkgconf
+	depends = glibc
+	depends = gcc-libs
+	source = https://github.com/lusingander/ddv/archive/refs/tags/v0.3.1/ddv-0.3.1.tar.gz
+	sha256sums = 394292f00f1b8c62f545d5590c5cbcfb3fc42b120fed1a7ac3f19bec123d6977
+
+pkgname = ddv

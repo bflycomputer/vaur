@@ -1,0 +1,24 @@
+pkgbase = r-pipeframe
+	pkgdesc = Pipeline framework for bioinformatics in R
+	pkgver = 1.28.0
+	pkgrel = 1
+	url = https://bioconductor.org/packages/pipeFrame
+	arch = any
+	license = GPL
+	depends = r
+	depends = r-biostrings
+	depends = r-bsgenome
+	depends = r-digest
+	depends = r-genomeinfodb
+	depends = r-magrittr
+	depends = r-rmarkdown
+	depends = r-visnetwork
+	optdepends = r-biocmanager
+	optdepends = r-bsgenome.hsapiens.ucsc.hg19
+	optdepends = r-knitr
+	optdepends = r-rtracklayer
+	optdepends = r-testthat
+	source = https://bioconductor.org/packages/release/bioc/src/contrib/pipeFrame_1.28.0.tar.gz
+	sha256sums = 7dfd7dbaec4abcd6dc2dea21adf5a65dcc000a71d0c68763c06a6b783b98bbcd
+
+pkgname = r-pipeframe

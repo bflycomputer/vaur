@@ -1,0 +1,24 @@
+pkgbase = r-ipath
+	pkgdesc = iPath pipeline for detecting perturbed pathways at individual level
+	pkgver = 1.18.0
+	pkgrel = 1
+	url = https://bioconductor.org/packages/iPath
+	arch = x86_64
+	license = GPL
+	depends = r
+	depends = r-biocparallel
+	depends = r-ggplot2
+	depends = r-ggpubr
+	depends = r-matrixstats
+	depends = r-mclust
+	depends = r-rcpp
+	depends = r-rcpparmadillo
+	depends = r-survminer
+	depends = gcc
+	optdepends = r-biocstyle
+	optdepends = r-knitr
+	optdepends = r-rmarkdown
+	source = https://bioconductor.org/packages/release/bioc/src/contrib/iPath_1.18.0.tar.gz
+	sha256sums = d88e3e502aa03e5d88d6376a9b04677030cd9a681eda45a39e5df9d47a078039
+
+pkgname = r-ipath

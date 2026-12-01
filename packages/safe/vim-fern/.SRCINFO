@@ -1,0 +1,18 @@
+pkgbase = vim-fern
+	pkgdesc = General purpose asynchronous tree viewer
+	pkgver = 1.59.3
+	pkgrel = 1
+	url = https://github.com/lambdalisue/fern.vim
+	arch = any
+	groups = vim-plugins
+	license = MIT
+	checkdepends = vim-themis
+	optdepends = gomi: trash-bin functionality
+	optdepends = trash-cli: trash-bin functionality
+	provides = neovim-fern
+	replaces = neovim-fern
+	source = vim-fern-1.59.3.tar.gz::https://github.com/lambdalisue/fern.vim/archive/v1.59.3.tar.gz
+	sha256sums = 285da55595e7307a2b200594636beef307bd2b3cd0e21695e1485444f5ff13c7
+
+pkgname = vim-fern
+	depends = vim-plugin-runtime

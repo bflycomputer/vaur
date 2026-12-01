@@ -1,0 +1,22 @@
+pkgbase = python-spsdk-pylint-plugins
+	pkgdesc = PyLint plugins coverity SPSDK-specific coding rules.
+	pkgver = 0.2.6
+	pkgrel = 2
+	url = https://pypi.org/project/spsdk-pylint-plugins
+	arch = any
+	groups = spsdk-plugins
+	license = BSD-3-Clause
+	makedepends = python-build
+	makedepends = python-installer
+	makedepends = python-setuptools
+	makedepends = python-wheel
+	depends = python
+	depends = python-astroid
+	depends = python-pylint
+	provides = spsdk-pylint-plugins
+	conflicts = spsdk-pylint-plugins
+	replaces = spsdk-pylint-plugins
+	source = spsdk_pylint_plugins-0.2.6.tar.gz::https://files.pythonhosted.org/packages/source/s/spsdk-pylint-plugins/spsdk_pylint_plugins-0.2.6.tar.gz
+	sha512sums = 1303b42ffa45b3a9c21ed7b7d047614b5990056dc695029b935667a19d3122d8601efe14b393840a0eb709e337ce33de0ecd4b99525b4adb5e83e651b5f82a89
+
+pkgname = python-spsdk-pylint-plugins

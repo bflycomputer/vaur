@@ -1,0 +1,25 @@
+pkgbase = modde-bin
+	pkgdesc = Cross-platform game mod manager
+	pkgver = 0.6.0
+	pkgrel = 1
+	url = https://codeberg.org/caniko/rs-modde
+	arch = x86_64
+	license = GPL-3.0-only
+	makedepends = patchelf
+	depends = dbus
+	depends = gcc-libs
+	depends = glibc>=2.38
+	depends = libxkbcommon
+	depends = openssl
+	depends = sqlite
+	depends = vulkan-icd-loader
+	depends = wayland
+	provides = modde
+	conflicts = modde
+	conflicts = modde-git
+	source = modde-0.6.0-x86_64-linux.tar.gz::https://codeberg.org/caniko/rs-modde/releases/download/0.6.0/modde-0.6.0-x86_64-linux.tar.gz
+	source = rs-modde-0.6.0.tar.gz::https://codeberg.org/caniko/rs-modde/releases/download/0.6.0/rs-modde-0.6.0.tar.gz
+	sha256sums = f4c1f6e1d3099d9bd130500e049d76d719ad59611da84b15c01e9def95735643
+	sha256sums = 55d0459033de7fa66e5c951894471fe1f52c9eeee94dc1538d7fbe2f7bc17f71
+
+pkgname = modde-bin

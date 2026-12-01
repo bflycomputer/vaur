@@ -1,0 +1,17 @@
+pkgbase = librecal-gui
+	pkgdesc = GUI application for the LibreCAL, a 4-port eCal module
+	pkgver = 0.3.0
+	pkgrel = 1
+	url = https://github.com/jankae/LibreCAL
+	arch = x86_64
+	license = GPL-3.0-only
+	makedepends = qt6-tools
+	depends = qt6-base
+	depends = qt6-charts
+	depends = qt6-svg
+	provides = librecal-udev
+	conflicts = librecal-udev
+	source = https://github.com/jankae/LibreCAL/archive/refs/tags/v0.3.0.tar.gz
+	sha256sums = 46a41f0eb8c75128232cef7e4ac2b3e622de824ec3b475441de0d06c465c7b40
+
+pkgname = librecal-gui

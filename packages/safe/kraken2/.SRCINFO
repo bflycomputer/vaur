@@ -1,0 +1,21 @@
+pkgbase = kraken2
+	pkgdesc = Improved vesion of kraken ultrafast metagenomic sequence classification tool. https://doi.org/10.1186/s13059-019-1891-0
+	pkgver = 2.17.1
+	pkgrel = 1
+	url = https://github.com/DerrickWood/kraken2
+	arch = i686
+	arch = x86_64
+	license = MIT
+	depends = glibc
+	depends = gcc-libs
+	depends = blast+
+	depends = perl
+	depends = bash
+	depends = python
+	depends = zlib
+	source = kraken2-2.17.1.tar.gz::https://github.com/DerrickWood/kraken2/archive/refs/tags/v2.17.1.tar.gz
+	source = Makefile.patch
+	sha256sums = 4dc64ead045b5ae9180731c260046aa37b6642244be085a9ba9b15db78ab442d
+	sha256sums = 651cd0bd76cfd5af915f20271338f9ccc5e159e7704ccfe1b232ef372ead5594
+
+pkgname = kraken2

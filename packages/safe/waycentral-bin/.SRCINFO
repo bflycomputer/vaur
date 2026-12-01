@@ -1,0 +1,23 @@
+pkgbase = waycentral-bin
+	pkgdesc = Centralized Program for Waybar Custom Modules (clock, updates, volume, music, network, GPU, tray, ...) with a C library
+	pkgver = 1.4.1
+	pkgrel = 1
+	url = https://github.com/TheElevatedOne/waycentral
+	arch = x86_64
+	license = GPL-3.0-or-later
+	depends = glibc
+	depends = pacman
+	depends = curl
+	depends = json-c
+	depends = libpulse
+	depends = systemd-libs
+	depends = gtk3
+	optdepends = hwdata: GPU names
+	optdepends = nvidia-utils: NVIDIA GPU statistics
+	provides = waycentral=1.4.1
+	provides = libwaycentral.so
+	conflicts = waycentral
+	source = waycentral-1.4.1.tar.gz::https://github.com/TheElevatedOne/waycentral/releases/download/1.4.1/waycentral-1.4.1.tar.gz
+	sha256sums = 19db7e8c9898ed91edd3663e20b8474d29253d7bd5723c75bad4507591a7ac3f
+
+pkgname = waycentral-bin

@@ -1,0 +1,23 @@
+pkgbase = incrementum-bin
+	pkgdesc = A Spaced Repetition System built with Tauri
+	pkgver = 2.7.0
+	pkgrel = 1
+	url = https://github.com/melpomenex/incrementum-tauri
+	arch = x86_64
+	license = Apache-2.0
+	depends = webkit2gtk-4.1
+	depends = gtk3
+	depends = libappindicator-gtk3
+	depends = librsvg
+	depends = gcc-libs
+	depends = glibc
+	depends = zstd
+	provides = incrementum
+	conflicts = incrementum
+	options = !strip
+	options = !lto
+	options = !debug
+	source = https://github.com/melpomenex/incrementum-tauri/releases/download/v2.7.0/incrementum-2.7.0-1-x86_64.pkg.tar.zst
+	sha256sums = 74739fa253bf71d85a548f163ee7f8e0ace05346227f454ff7d0e988fa4a1061
+
+pkgname = incrementum-bin

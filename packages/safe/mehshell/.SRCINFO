@@ -1,0 +1,17 @@
+pkgbase = mehshell
+	pkgdesc = Fast parallel zsh prompt engine for bromigOS
+	pkgver = 0.2.6
+	pkgrel = 1
+	url = https://github.com/bromigos-org/mehshell
+	arch = x86_64
+	arch = aarch64
+	license = MIT
+	license = Unicode-3.0
+	makedepends = go
+	depends = zsh
+	conflicts = mehshell-bin
+	options = !debug
+	source = mehshell-0.2.6.tar.gz::https://github.com/bromigos-org/mehshell/archive/refs/tags/v0.2.6.tar.gz
+	sha256sums = 0737453f451f9743c66e3073d4813717c792d79091579fb958dfb53cdb8267f9
+
+pkgname = mehshell

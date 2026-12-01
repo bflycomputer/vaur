@@ -1,0 +1,22 @@
+pkgbase = neocities-deploy-bin
+	pkgdesc = Command-line tool for deploying your Neocities site (prebuilt statically-linked binary)
+	pkgver = 0.1.27
+	pkgrel = 1
+	url = https://github.com/kugland/neocities-deploy
+	arch = x86_64
+	arch = i686
+	arch = aarch64
+	arch = armv7h
+	license = GPL-3.0-or-later
+	source = neocities-deploy-0.1.27.tar.gz::https://github.com/kugland/neocities-deploy/archive/refs/tags/v0.1.27.tar.gz
+	sha256sums = 5e6dcf195446abec4553396e4bb06288b58c19a052ada4bd23417c602ef20623
+	source_x86_64 = neocities-deploy-0.1.27-bin-x86_64.tar.gz::https://github.com/kugland/neocities-deploy/releases/download/v0.1.27/neocities-deploy-Linux-x86_64-musl.tar.gz
+	sha256sums_x86_64 = 51e50e2da54811ed04c6683bc983bf7eb92da4c3658882e4d4ec14d456135c76
+	source_i686 = neocities-deploy-0.1.27-bin-i686.tar.gz::https://github.com/kugland/neocities-deploy/releases/download/v0.1.27/neocities-deploy-Linux-i686-musl.tar.gz
+	sha256sums_i686 = cdf74fac96e5ae829740ea2f59e67d6540650ece6e018c8d7f07b7ffbacd7b4b
+	source_aarch64 = neocities-deploy-0.1.27-bin-aarch64.tar.gz::https://github.com/kugland/neocities-deploy/releases/download/v0.1.27/neocities-deploy-Linux-aarch64-musl.tar.gz
+	sha256sums_aarch64 = 2190b56548d28c47aec90659532a364bc646e3fbfb265a56950feda8d6ec5654
+	source_armv7h = neocities-deploy-0.1.27-bin-arm.tar.gz::https://github.com/kugland/neocities-deploy/releases/download/v0.1.27/neocities-deploy-Linux-arm-musl.tar.gz
+	sha256sums_armv7h = d3baf8260a543d74ae122e61acaf36cacedd0ad068bf3d16ced98abc09ee0e55
+
+pkgname = neocities-deploy-bin

@@ -1,0 +1,19 @@
+pkgbase = carafe
+	pkgdesc = A KDE Plasma-native game launcher for Windows games via Proton/UMU
+	pkgver = 0.2.0
+	pkgrel = 1
+	url = https://github.com/SlowNicoFish/carafe
+	arch = x86_64
+	license = MIT
+	makedepends = cmake
+	makedepends = extra-cmake-modules
+	makedepends = ninja
+	depends = qt6-base
+	depends = qt6-declarative
+	depends = kirigami
+	depends = kcoreaddons
+	depends = umu-launcher
+	source = carafe-0.2.0.tar.gz::https://github.com/SlowNicoFish/carafe/archive/refs/tags/v0.2.0.tar.gz
+	sha256sums = 797f1a1b14c6df60e7adfdde09d8de66d4230e3a81edf3a74c5102ab3024ec0c
+
+pkgname = carafe

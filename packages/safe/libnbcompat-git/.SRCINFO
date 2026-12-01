@@ -1,0 +1,18 @@
+pkgbase = libnbcompat-git
+	pkgdesc = Portable NetBSD compatibility library
+	pkgver = 1.0.2.r0.g4700b022
+	pkgrel = 1
+	epoch = 1
+	url = https://github.com/archiecobbs/libnbcompat
+	arch = x86_64
+	license = BSD
+	makedepends = autoconf
+	makedepends = automake
+	makedepends = libtool
+	depends = glibc
+	provides = libnbcompat=1:1.0.2.r0.g4700b022
+	conflicts = libnbcompat
+	source = git+https://github.com/archiecobbs/libnbcompat.git
+	sha256sums = SKIP
+
+pkgname = libnbcompat-git

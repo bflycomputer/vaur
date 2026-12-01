@@ -1,0 +1,21 @@
+pkgbase = vouch
+	pkgdesc = Modern, cross-platform Steam authenticator for the desktop
+	pkgver = 0.1.8
+	pkgrel = 1
+	url = https://github.com/Monodesu/Vouch
+	arch = x86_64
+	arch = aarch64
+	license = AGPL-3.0
+	makedepends = dotnet-sdk
+	depends = dotnet-runtime
+	depends = fontconfig
+	depends = libx11
+	options = !strip
+	source = vouch-0.1.8.tar.gz::https://github.com/Monodesu/Vouch/archive/refs/tags/v0.1.8.tar.gz
+	source = wrapper.sh
+	source = Vouch.desktop
+	sha256sums = 9b2e58e7a31736045b0701e6f881141208ab58c72d1c36058002b28df42ca69c
+	sha256sums = 16008d6ec7f72e16d55a1fe9c0b73ad710d3cc0a646bdd14f30f13096a18e755
+	sha256sums = 35a1d8b090de2659a74bc061a4c12e6eb7ed0658cc09e54044bf9fe5ffab50fa
+
+pkgname = vouch

@@ -1,0 +1,23 @@
+pkgbase = pluto-photos-bin
+	pkgdesc = Desktop photo library manager with face detection, smart albums, map view, and cloud import
+	pkgver = 2.6.2
+	pkgrel = 1
+	url = https://plutophotos.com
+	arch = x86_64
+	license = LicenseRef-Proprietary
+	depends = gtk3
+	depends = nss
+	depends = alsa-lib
+	depends = libxss
+	optdepends = libappindicator-gtk3: tray icon support
+	provides = pluto-photos
+	conflicts = pluto-photos
+	options = !strip
+	options = !debug
+	source = pluto-photos-2.6.2.AppImage::https://plutophotos.com/downloads/pluto-photos-2.6.2.AppImage
+	source = pluto-photos.desktop
+	noextract = pluto-photos-2.6.2.AppImage
+	sha256sums = ed425a00a35f8864a3c3d0a3fba4c4909ae8a6006180199ac576a612b6ccfd9e
+	sha256sums = 39dbd52edef2592f66dfb7fbbf471b62f547457288565e23759584f74606b46b
+
+pkgname = pluto-photos-bin

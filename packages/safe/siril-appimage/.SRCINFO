@@ -1,0 +1,22 @@
+pkgbase = siril-appimage
+	pkgdesc = Siril is an astronomical image processing tool
+	pkgver = 1.4.5
+	pkgrel = 1
+	url = https://siril.org
+	arch = x86_64
+	license = GPL3
+	optdepends = libpng: PNG import
+	optdepends = libjpeg-turbo: JPEG import and export
+	optdepends = libtiff: TIFF import and export
+	optdepends = libraw: DSLR RAW images import
+	optdepends = ffms2: films native support as image sequences and import
+	optdepends = libcurl-gnutls: check for updates
+	optdepends = gnuplot: photometry graphs creation
+	provides = siril
+	conflicts = siril
+	options = !strip
+	options = !debug
+	source_x86_64 = https://free-astro.org/download/Siril-1.4.5-x86_64.AppImage
+	sha512sums_x86_64 = 8b9c4f40b7ec3b1dca366dfa0df2b6d1def7850350ce2873716f715d4e611d657b2814536315f5fbdfeeb7fbae4bfb1525bd4fe968ee100729b5ea0fa0d9359e
+
+pkgname = siril-appimage

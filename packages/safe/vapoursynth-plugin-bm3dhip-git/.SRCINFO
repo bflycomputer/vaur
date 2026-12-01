@@ -1,0 +1,22 @@
+pkgbase = vapoursynth-plugin-bm3dhip-git
+	pkgdesc = Plugin for Vapoursynth: bm3dhip (GIT version)
+	pkgver = 2.16.2.g8c16009
+	pkgrel = 1
+	url = https://github.com/WolframRhodium/VapourSynth-BM3DCUDA
+	arch = x86_64
+	license = GPL
+	makedepends = git
+	makedepends = cmake
+	makedepends = vapoursynth-api3-headers
+	makedepends = rocm-toolchain
+	depends = vapoursynth
+	depends = rocm-hip-sdk
+	depends = rocm-device-libs
+	depends = libxml2-legacy
+	provides = vapoursynth-plugin-bm3dhip
+	conflicts = vapoursynth-plugin-bm3dhip
+	options = !debug
+	source = bm3dhip::git+https://github.com/WolframRhodium/VapourSynth-BM3DCUDA
+	sha256sums = SKIP
+
+pkgname = vapoursynth-plugin-bm3dhip-git

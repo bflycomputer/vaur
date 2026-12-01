@@ -1,0 +1,17 @@
+pkgbase = r-pasilla
+	pkgdesc = Data package with per-exon and per-gene read counts of RNA-seq samples of Pasilla knock-down by Brooks et al., Genome Research 2011.
+	pkgver = 1.40.0
+	pkgrel = 1
+	url = https://bioconductor.org/packages/pasilla
+	arch = any
+	license = LGPL
+	depends = r
+	depends = r-dexseq
+	optdepends = r-biocstyle
+	optdepends = r-knitr
+	optdepends = r-rmarkdown
+	optdepends = r-roxygen2
+	source = https://bioconductor.org/packages/release/data/experiment/src/contrib/pasilla_1.40.0.tar.gz
+	sha256sums = 75122d45eb2c415d3e94d1b9bc9e4f6978c4504ef7e70f6bfeccb20547cb3db5
+
+pkgname = r-pasilla

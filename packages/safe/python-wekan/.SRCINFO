@@ -1,0 +1,19 @@
+pkgbase = python-wekan
+	pkgdesc = Client for interacting with the WeKan® REST-API
+	pkgver = 0.4.0
+	pkgrel = 1
+	url = https://github.com/bastianwenske/python-wekan
+	arch = any
+	license = BSD-3-Clause
+	makedepends = python-setuptools
+	makedepends = python-build
+	makedepends = python-installer
+	makedepends = cython
+	makedepends = git
+	depends = python
+	depends = python-dateutil
+	depends = python-requests
+	source = python-wekan-0.4.0.tar.gz::https://github.com/bastianwenske/python-wekan/archive/refs/tags/0.4.0.tar.gz
+	sha256sums = 0c973d0473d648a5e1259b3064c0743a061edf69f20b07c24eacf04ee71f9023
+
+pkgname = python-wekan

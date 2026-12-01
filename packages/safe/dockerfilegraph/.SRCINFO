@@ -1,0 +1,15 @@
+pkgbase = dockerfilegraph
+	pkgdesc = Visualize your multi-stage Dockerfiles
+	pkgver = 0.21.0
+	pkgrel = 3
+	url = https://github.com/patrickhoefler/dockerfilegraph
+	arch = x86_64
+	arch = aarch64
+	license = MIT
+	makedepends = go
+	makedepends = git
+	depends = glibc
+	source = git+https://github.com/patrickhoefler/dockerfilegraph.git#commit=45dee19aaecc20ac50179a5f44659dd00883230d
+	sha256sums = SKIP
+
+pkgname = dockerfilegraph

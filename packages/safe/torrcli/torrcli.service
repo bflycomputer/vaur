@@ -1,0 +1,19 @@
+[Unit]
+Description=torrcli torrent daemon
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=simple
+ExecStart=__PYTHON__ -m torrcli.daemon.daemon
+Restart=on-failure
+RestartSec=2s
+User=__USER__
+KillSignal=SIGINT
+TimeoutStopSec=30s
+StandardOutput=journal
+StandardError=journal
+SyslogIdentifier=torrcli
+
+[Install]
+WantedBy=multi-user.target

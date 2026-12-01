@@ -1,0 +1,16 @@
+pkgbase = r-gss
+	pkgdesc = General Smoothing Splines
+	pkgver = 3.0.0
+	pkgrel = 1
+	url = https://cran.r-project.org/package=gss
+	arch = x86_64
+	license = GPL-2.0-or-later
+	makedepends = gcc-fortran
+	depends = blas
+	depends = lapack
+	depends = r
+	source = https://cran.r-project.org/src/contrib/gss_3.0-0.tar.gz
+	md5sums = 4afb0a00b943cb43a56946684ceee949
+	b2sums = 0e77beb06e6449e5c4bbad8d54dcfa316571020cbcfeb9072d2c37a3a382d8bb48e19b0cd21a0ae0573dbf43f75ab8a0e6c18c0dcefc0a908c77b8ec9a66acfc
+
+pkgname = r-gss

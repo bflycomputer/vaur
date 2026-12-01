@@ -1,0 +1,17 @@
+pkgbase = manboster
+	pkgdesc = Manboster: Your personal AI agent manbo lobster!
+	pkgver = 0.2.3
+	pkgrel = 1
+	url = https://manboster.dev/
+	arch = x86_64
+	arch = aarch64
+	license = Apache-2.0
+	makedepends = go
+	optdepends = llama.cpp: for running local safety gatekeeper model
+	provides = manboster
+	conflicts = manboster-bin
+	conflicts = manboster-git
+	source = manboster-0.2.3.tar.gz::https://github.com/manboster/manboster/archive/v0.2.3.tar.gz
+	sha256sums = 9ba16b7f58ee3ba93b8c413d286757641d248ab57a1f4889af74cce35dfeded4
+
+pkgname = manboster

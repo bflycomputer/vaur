@@ -1,0 +1,19 @@
+pkgbase = r-sharedobject
+	pkgdesc = Sharing R objects across multiple R processes without memory duplication
+	pkgver = 1.26.2
+	pkgrel = 1
+	url = https://bioconductor.org/packages/SharedObject
+	arch = x86_64
+	license = GPL-3.0-only
+	makedepends = r-bh
+	depends = r-biocgenerics
+	depends = r-rcpp
+	optdepends = r-biocstyle
+	optdepends = r-knitr
+	optdepends = r-rmarkdown
+	optdepends = r-testthat
+	source = https://bioconductor.org/packages/release/bioc/src/contrib/SharedObject_1.26.2.tar.gz
+	md5sums = e167b551f50a3b680febbc20c05b1e4e
+	b2sums = 37037752124b56d6655ed9495620d94d691024471105c923ccdbeeea5dcc6947dc5f1525a9ac32c2fd5a0add6bc5d9abe4460e293822d0919091c97c47d79f66
+
+pkgname = r-sharedobject

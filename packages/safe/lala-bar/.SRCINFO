@@ -1,0 +1,17 @@
+pkgbase = lala-bar
+	pkgdesc = A bar with layershell
+	pkgver = 0.5.0
+	pkgrel = 1.0
+	url = https://github.com/Decodetalkers/lala-bar
+	arch = x86_64
+	arch = aarch64
+	license = MIT
+	makedepends = git
+	makedepends = ninja
+	makedepends = meson
+	makedepends = rust
+	options = !lto
+	source = lala-bar-v0.5.0.tar.gz::https://github.com/Decodetalkers/lala-bar/archive/refs/tags/v0.5.0.tar.gz
+	sha256sums = 31df78953370ab0d68a8cd5072b0ed9464701e20a8a040e7756ee433def22024
+
+pkgname = lala-bar

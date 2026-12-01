@@ -1,0 +1,18 @@
+pkgbase = python-django-easy-thumbnails
+	pkgdesc = Highly configurable thumbnail creation and caching
+	pkgver = 2.10.1
+	pkgrel = 2
+	url = https://github.com/SmileyChris/easy-thumbnails
+	arch = any
+	license = BSD
+	makedepends = python-setuptools
+	makedepends = python-build
+	makedepends = python-installer
+	makedepends = python-wheel
+	depends = python
+	depends = python-django
+	depends = python-pillow
+	source = python-django-easy-thumbnails-2.10.1::https://github.com/SmileyChris/easy-thumbnails/archive/refs/tags/2.10.1.tar.gz
+	sha256sums = f4cc71fd0d21cb63a62c6bf1b9b7eb419b7f7aa219afab512d2c08bd4b6b9a94
+
+pkgname = python-django-easy-thumbnails

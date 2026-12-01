@@ -1,0 +1,14 @@
+pkgbase = stream32-appimage
+	pkgdesc = Desktop app for nn ESP32 powered stream deck
+	pkgver = 1.15.1
+	pkgrel = 1
+	url = https://github.com/FadyFaheem/Stream32
+	arch = x86_64
+	license = MIT
+	provides = stream32
+	options = !strip
+	options = !debug
+	source = stream32-1.15.1.AppImage::https://github.com/FadyFaheem/Stream32/releases/download/v1.15.1-nightly.20260923.56/Stream32-1.15.1-nightly.20260923.56-x86_64.AppImage
+	sha256sums = b8a0ec54d406b965ee366722f2c682385c4b6242af878641b5db3788ec88df6c
+
+pkgname = stream32-appimage

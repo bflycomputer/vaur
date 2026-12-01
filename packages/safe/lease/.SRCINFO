@@ -1,0 +1,16 @@
+pkgbase = lease
+	pkgdesc = A FIFO semaphore utility that manages resource ownership by processes
+	pkgver = 1.0.6
+	pkgrel = 1
+	url = https://github.com/cherio/lease
+	arch = x86_64
+	license = MIT
+	depends = perl
+	provides = lease
+	conflicts = lease
+	source = lease-1.0.6-lease::https://raw.githubusercontent.com/cherio/lease/refs/tags/v1.0.6/lease
+	source = lease-1.0.6-lease.1::https://raw.githubusercontent.com/cherio/lease/refs/tags/v1.0.6/doc/lease.1
+	sha256sums = 020d8816256d6a70c828d63b8ed5df38519a6bb6265bee68bc967a5a8cd163cd
+	sha256sums = e85df862f9500864f8cf950ee98584a2fc04ce7c0806c0c4980adaa5c128719d
+
+pkgname = lease

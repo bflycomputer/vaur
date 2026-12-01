@@ -1,0 +1,8 @@
+# Upstream's latest tag, v2.15.1-1 becoming 2.15.1.1
+[sourcemod-smjansson]
+source = "github"
+github = "davenonymous/SMJansson"
+use_max_tag = true
+prefix = "v"
+from_pattern = '^(.+)-(\d+)$'
+to_pattern = '\1.\2'

@@ -1,0 +1,37 @@
+#Maintainer: sukanka <su975853527 AT gmail.com>
+_pkgname=jaspDistributions
+_pkgver=0.97.1
+pkgname=r-${_pkgname,,}
+pkgver=0.97.1
+pkgrel=2
+pkgdesc="Distributions Module for JASP"
+arch=('any')
+url="https://github.com/jasp-stats/${_pkgname}"
+license=('GPL')
+depends=(r
+  r-car
+  r-distributions7
+  r-fitdistrplus
+  r-ggplot2
+  r-goftest
+  r-gnorm
+  r-jaspbase
+  r-jaspgraphs
+  r-nortest
+  r-sgt
+  r-sn
+)
+groups=(r-jasp r-jaspextra)
+source=("${_pkgname}_${_pkgver}.tar.gz::${url}/archive/refs/tags/v${_pkgver}.tar.gz")
+sha256sums=('664aa08e229e4868f18297b31e96d7bdfbb451f25a6a91cfc7647cf35bd82adc')
+
+
+build() {
+
+  R CMD INSTALL ${_pkgname}_${_pkgver}.tar.gz -l "${srcdir}"
+}
+
+package() {
+  install -dm0755 "${pkgdir}/usr/lib/R/library"
+  cp -a --no-preserve=ownership "${_pkgname}" "${pkgdir}/usr/lib/R/library"
+}

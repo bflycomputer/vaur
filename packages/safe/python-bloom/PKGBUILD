@@ -1,0 +1,22 @@
+# Maintainer: Octopus118 <idlansdowne at gmail dot com>
+pkgname=python-bloom
+pkgver=0.14.4
+pkgrel=2
+pkgdesc="Bloom is a release automation tool."
+arch=('any')
+url="https://github.com/ros-infrastructure/bloom"
+license=('BSD')
+depends=('python' 'python-empy3' 'python-rosdep' 'python-vcstool')
+makedepends=('git' 'python-build' 'python-installer' 'python-wheel')
+source=("$pkgname::git+https://github.com/ros-infrastructure/bloom.git#tag=$pkgver")
+sha256sums=('98d91dcf6a4dc10d545c5e28b6281348079327e98bd9a25c7ae40b629094f4e6')
+
+build() {
+	cd "$pkgname"
+	python -m build --wheel --no-isolation
+}
+
+package() {
+	cd "$pkgname"
+	python -m installer --destdir="$pkgdir" dist/*.whl
+}

@@ -1,0 +1,14 @@
+pkgbase = tuiweather
+	pkgdesc = Simple TUI app for showing weather
+	pkgver = 1.0.2
+	pkgrel = 1
+	url = https://github.com/Detalexpl/TuiWeather
+	arch = x86_64
+	license = MIT
+	makedepends = cargo
+	depends = gcc-libs
+	depends = glibc
+	source = tuiweather-1.0.2.tar.gz::https://github.com/Detalexpl/TuiWeather/archive/refs/tags/1.0.2.tar.gz
+	sha256sums = 931ad8bef1b055956a8f715c1429d0b93bca99148c8df5c4659ac1f2eb7d7d2a
+
+pkgname = tuiweather

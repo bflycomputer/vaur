@@ -1,0 +1,24 @@
+pkgbase = gpu-screen-recorder-gpui-bin
+	pkgdesc = GPUI (Rust) frontend for gpu-screen-recorder (prebuilt binary)
+	pkgver = 5.7.12
+	pkgrel = 1
+	url = https://github.com/Coobyk/gpu-screen-recorder-gpui
+	arch = x86_64
+	license = GPL-3.0-only
+	depends = gpu-screen-recorder
+	depends = libglvnd
+	depends = vulkan-icd-loader
+	depends = wayland
+	depends = libxkbcommon
+	depends = libxkbcommon-x11
+	depends = libxcb
+	depends = libxau
+	depends = libxdmcp
+	provides = gpu-screen-recorder-gpui
+	conflicts = gpu-screen-recorder-gpui
+	options = !debug
+	options = !strip
+	source = gpu-screen-recorder-gpui-bin-5.7.12-x86_64.tar.gz::https://github.com/Coobyk/gpu-screen-recorder-gpui/releases/download/v5.7.12/gpu-screen-recorder-gpui-5.7.12-x86_64-archlinux.tar.gz
+	sha256sums = f429dce00569f70eba3b27ef2b3ee3514140e6f6717c95335751ea86fadd0b03
+
+pkgname = gpu-screen-recorder-gpui-bin

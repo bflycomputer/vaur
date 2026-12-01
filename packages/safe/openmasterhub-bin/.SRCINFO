@@ -1,0 +1,24 @@
+pkgbase = openmasterhub-bin
+	pkgdesc = Service and desktop app for the Cooler Master MasterHUB modular controller
+	pkgver = 0.8.0
+	pkgrel = 1
+	url = https://github.com/hoxton314/openmasterhub
+	install = openmasterhub.install
+	arch = x86_64
+	license = MIT
+	depends = webkit2gtk-4.1
+	depends = gtk3
+	depends = glibc
+	depends = gcc-libs
+	depends = systemd
+	optdepends = wireplumber: volume widget and volume actions (wpctl)
+	optdepends = nvidia-utils: NVIDIA GPU usage/temperature widgets
+	optdepends = curl: cover art for the now-playing widget
+	optdepends = hyprland: switch profiles by focused application
+	provides = openmasterhub
+	conflicts = openmasterhub
+	conflicts = openmasterhub-git
+	source = openmasterhub-0.8.0-x86_64.tar.gz::https://github.com/hoxton314/openmasterhub/releases/download/v0.8.0/openmasterhub-0.8.0-x86_64.tar.gz
+	sha256sums = 447d21294a290993e535fd15ac6aef68005fb413155e216b22f7304d2fc2253e
+
+pkgname = openmasterhub-bin
