@@ -1,0 +1,73 @@
+import csv
+import re
+import sys
+from pathlib import Path
+
+PACKAGES = Path(__file__).resolve().parents[1] / 'packages'
+CHECKSUMS = ('b2sums', 'sha512sums', 'sha384sums', 'sha256sums', 'sha224sums', 'sha1sums', 'md5sums', 'cksums')
+VCS = re.compile(r'^(git|hg|svn|bzr|fossil)\+|^git://')
+COMMIT = re.compile(r'#(commit|revision)=')
+SIGNATURE = re.compile(r'\.(sig|asc|sign|minisig)$', re.I)
+SKIP_IN_RECIPE = re.compile(r'^\s*\w+sums(?:_\w+)?=\([^)]*SKIP', re.M)
+
+
+def parse(srcinfo):
+    fields = {}
+    for line in srcinfo.splitlines():
+        key, separator, value = line.strip().partition(' = ')
+        if separator:
+            fields.setdefault(key, []).append(value)
+    return fields
+
+
+def remote_sources(fields):
+    for key, entries in fields.items():
+        if key != 'source' and not key.startswith('source_'):
+            continue
+        arch = key[len('source'):]
+        columns = [fields[name + arch] for name in CHECKSUMS if name + arch in fields]
+        for index, entry in enumerate(entries):
+            url = entry.split('::', 1)[-1]
+            if '://' in url:
+                yield url, any(index < len(c) and c[index] != 'SKIP' for c in columns)
+
+
+def is_pinned(url, checksummed):
+    if checksummed:
+        return True
+    if VCS.match(url):
+        return bool(COMMIT.search(url))
+    return bool(SIGNATURE.search(url.split('?', 1)[0]))
+
+
+def uncommented(text):
+    return '\n'.join(line for line in text.splitlines() if not line.lstrip().startswith('#'))
+
+
+def status(name, srcinfo, pkgbuild):
+    sources = list(remote_sources(parse(srcinfo)))
+    unpinned = [url for url, checksummed in sources if not is_pinned(url, checksummed)]
+    if name.endswith('-git'):
+        return 'git', unpinned
+    if unpinned:
+        return 'unpinned', unpinned
+    if SKIP_IN_RECIPE.search(uncommented(pkgbuild)) and ' = SKIP' not in srcinfo:
+        return 'mismatch', []
+    return ('pinned' if sources else 'local'), []
+
+
+def main(paths):
+    directories = [Path(p) for p in paths] or sorted(d for d in PACKAGES.glob('*/*') if d.is_dir())
+    out = csv.writer(sys.stdout, lineterminator='\n')
+    out.writerow(['package', 'status', 'unpinned'])
+    for directory in directories:
+        srcinfo = directory / '.SRCINFO'
+        pkgbuild = directory / 'PKGBUILD'
+        if srcinfo.is_file():
+            recipe = pkgbuild.read_text(errors='replace') if pkgbuild.is_file() else ''
+            result, unpinned = status(directory.name, srcinfo.read_text(errors='replace'), recipe)
+            out.writerow([directory.name, result, ' '.join(unpinned)])
+
+
+if __name__ == '__main__':
+    main(sys.argv[1:])
