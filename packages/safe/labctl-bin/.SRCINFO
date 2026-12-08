@@ -1,0 +1,17 @@
+pkgbase = labctl-bin
+	pkgdesc = Start remote iximiuz Labs microVM playgrounds from the command line
+	pkgver = 0.1.119
+	pkgrel = 1
+	url = https://github.com/iximiuz/labctl
+	arch = x86_64
+	arch = aarch64
+	license = Apache-2.0
+	provides = labctl
+	conflicts = labctl
+	options = !debug
+	source_x86_64 = labctl-bin-0.1.119-x86_64.tar.gz::https://github.com/iximiuz/labctl/releases/download/v0.1.119/labctl_linux_amd64.tar.gz
+	sha256sums_x86_64 = 47a84e7ef3337b89831c2e9c86a1db43408fa3c9f0437f705da9e92c1259d179
+	source_aarch64 = labctl-bin-0.1.119-aarch64.tar.gz::https://github.com/iximiuz/labctl/releases/download/v0.1.119/labctl_linux_arm64.tar.gz
+	sha256sums_aarch64 = 9489d1ced3fc33374ab179b1f2ba90b2381ccc62716f4e43a06329a48aef3faf
+
+pkgname = labctl-bin

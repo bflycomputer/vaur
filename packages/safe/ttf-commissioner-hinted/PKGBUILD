@@ -4,12 +4,12 @@ _ftapi=1       # fonttune API this PKGBUILD was written for; the build stops if 
 _commver=1.012
 _nfver=3.5.1
 pkgver="${_commver}"
-pkgrel=6
+pkgrel=7
 pkgdesc='Commissioner, a low-contrast humanist sans with Flare/Volume/Weight axes and a separate italic, tuned with fonttune (optionally static / Nerd Fonts patched)'
 arch=('any')
 url='https://github.com/kosbarts/Commissioner'
 license=('OFL-1.1')
-makedepends=('git' 'python' 'python-fonttools' 'python-skia-pathops' 'fontforge' 'parallel' 'ttfautohint' 'libarchive')
+makedepends=('git' 'python' 'python-fonttools' 'python-freetype-py' 'python-skia-pathops' 'fontforge' 'parallel' 'ttfautohint' 'libarchive')
 options=(!strip)
 provides=('ttf-commissioner')
 conflicts=('ttf-commissioner' 'ttf-commissioner-variable' 'otf-commissioner')
@@ -202,5 +202,17 @@ package() {
     python "$(_ft)/bin/fonttune" hintconf --name "$pkgname" \
       -o "$pkgdir/usr/share/fontconfig/conf.avail/80-$pkgname.conf" "$_fontdir/"*.ttf
     chmod 644 "$pkgdir/usr/share/fontconfig/conf.avail/80-$pkgname.conf"
+  fi
+
+  # Opt-in hintnone snippet (fonttune nohint): these families drawn unhinted, the
+  # outlines as designed and only anti-aliased (as macOS draws them). Every
+  # built font is named, variable ones too. Enable it by linking it into conf.d.
+  if grep -q '^nohint = true' "$srcdir/fonttune.toml"; then
+    install -d "$pkgdir/usr/share/fontconfig/conf.avail"
+    python "$(_ft)/bin/fonttune" hintconf --style none --name "$pkgname" \
+      -o "$pkgdir/usr/share/fontconfig/conf.avail/81-$pkgname-nohint.conf" "$_fontdir/"*.[ot]tf
+    chmod 644 "$pkgdir/usr/share/fontconfig/conf.avail/81-$pkgname-nohint.conf"
+    echo "==> nohint: ships conf.avail/81-$pkgname-nohint.conf (hintstyle=hintnone for these families; off until enabled):"
+    echo "    sudo ln -s /usr/share/fontconfig/conf.avail/81-$pkgname-nohint.conf /etc/fonts/conf.d/ && fc-cache -f"
   fi
 }

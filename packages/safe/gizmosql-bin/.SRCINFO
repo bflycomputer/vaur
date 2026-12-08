@@ -1,6 +1,6 @@
 pkgbase = gizmosql-bin
 	pkgdesc = A Flight SQL Server implementation with DuckDB and SQLite back-ends
-	pkgver = 1.42.3
+	pkgver = 1.42.5
 	pkgrel = 1
 	url = https://gizmodata.com/gizmosql
 	arch = x86_64
@@ -8,9 +8,9 @@ pkgbase = gizmosql-bin
 	license = Apache-2.0
 	depends = gflags
 	options = !strip
-	source_x86_64 = gizmosql-1.42.3-amd64.zip::https://github.com/gizmodata/gizmosql/releases/download/v1.42.3/gizmosql_cli_linux_amd64.zip
-	b2sums_x86_64 = 3b8d2f45b5bb2ed3c1de8ae36195b52c1059bec4caaf68be51a0d1de6337b1a269d94641c897158fa948919ab4128884ad97694eb5a2d3e19cf67899f175150d
-	source_aarch64 = gizmosql-1.42.3-arm64.zip::https://github.com/gizmodata/gizmosql/releases/download/v1.42.3/gizmosql_cli_linux_arm64.zip
-	b2sums_aarch64 = e7ad0e6c4f5acdf72114baf8ab01b68a582bfce21262a2a55ea87803e57968dbcd7783e25998d4c1c3edfb564c3fe51c3dfde9ab3c0e8d1a122696a0b3c53ff4
+	source_x86_64 = gizmosql-1.42.5-amd64.zip::https://github.com/gizmodata/gizmosql/releases/download/v1.42.5/gizmosql_cli_linux_amd64.zip
+	b2sums_x86_64 = 00af5e00ba1fbdef913a6063d3368a36fdd72997a9b308f3b90875038efcf71fd71d810577d69e200761c030456592f8d9cbfcb215162827a22129a8fd47bf67
+	source_aarch64 = gizmosql-1.42.5-arm64.zip::https://github.com/gizmodata/gizmosql/releases/download/v1.42.5/gizmosql_cli_linux_arm64.zip
+	b2sums_aarch64 = 04243b61741d641fdd56bc1f5a77a796fb92a6dfaa64b4b1496802adef9bfbb408aafd35ec9c0887a05a0ea3dc68f49fbb325a3396c37afb4418af0fb64c69cd
 
 pkgname = gizmosql-bin

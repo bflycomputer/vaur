@@ -1,0 +1,21 @@
+pkgbase = keycap-bin
+	pkgdesc = Hyprland keybinds drawn on a keyboard (GTK4), prebuilt binary
+	pkgver = 0.1.1
+	pkgrel = 1
+	url = https://github.com/TheKrewApp/keycap
+	arch = x86_64
+	license = BSD-3-Clause
+	depends = glibc
+	depends = gtk4
+	optdepends = hyprland: the binds it shows
+	provides = keycap
+	conflicts = keycap
+	conflicts = keycap-git
+	noextract = keycap-linux-x64-0.1.1
+	options = !debug
+	source = keycap-linux-x64-0.1.1::https://github.com/TheKrewApp/keycap/releases/download/v0.1.1/keycap-linux-x64
+	source = keycap-0.1.1.tar.gz::https://github.com/TheKrewApp/keycap/archive/refs/tags/v0.1.1.tar.gz
+	sha256sums = 6e581740843cb5e40641e905bb6149a31a3c2a7b79c3ef60789faafd653095e2
+	sha256sums = ba3f182d6cd56db41e17a08dd7e77a88092f0f2719a13e1ce2455930382b6221
+
+pkgname = keycap-bin

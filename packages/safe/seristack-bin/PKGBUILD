@@ -5,7 +5,7 @@ _pkgname=seristack
 pkgname=${_pkgname}-bin
 pkgdesc="A lightweight automation engine designed to bridge the gap between local task execution and remote triggers"
 
-pkgver=0.4.7
+pkgver=0.4.12
 pkgrel=1
 _pkgvername=v${pkgver}
 
@@ -22,8 +22,8 @@ conflicts=("${_pkgname}")
 
 source_x86_64=("${_pkgname}-${arch[0]}-${pkgver}.tgz::${url}/releases/download/${_pkgvername}/${_pkgname}_${pkgver}_${_barch[0]}.tar.gz")
 source_aarch64=("${_pkgname}-${arch[1]}-${pkgver}.tgz::${url}/releases/download/${_pkgvername}/${_pkgname}_${pkgver}_${_barch[1]}.tar.gz")
-sha256sums_x86_64=('64558ba3d64c1b60b83680768696616ea9d24d1dbadc3a21a933685f17de7977')
-sha256sums_aarch64=('e6ef2782e471909759190edf4fed479219afbe357442d7219ba946a0c550d0e9')
+sha256sums_x86_64=('0d0ed0287d47b41832dba1425ea768b175e0179dfcee722a1eece0904314d55d')
+sha256sums_aarch64=('6a9dc1c679721e3cfde4461cb042dec89fe3d3c29d0c4bd7da6839e3a39a110a')
 
 
 package() {

@@ -1,25 +1,20 @@
 # rootapp-bin
+# depends: DT_NEEDED union + payload strings (ASCII/UTF-16) from Root 0.9.172 x86_64 AppImage, resolved against core+extra 2026-12-07
 pkgname=rootapp-bin
-pkgver=0.9.163
-pkgrel=11
+pkgver=0.9.172
+pkgrel=6
 pkgdesc="Root App is a new Discord alternative, designed for gaming communities and large online groups"
 arch=('x86_64')
 url="https://www.rootapp.com"
 license=('LicenseRef-proprietary')
-# deps payload 2026-11-15
 depends=('alsa-lib'
-         'at-spi2-core'
-         'ca-certificates-mozilla'
-         'cairo'
+         'ca-certificates-mozilla>=3.131.1'
          'dbus'
-         'expat'
          'fontconfig'
-         'gdk-pixbuf2'
          'glib2'
          'gtk3'
          'hicolor-icon-theme'
          'krb5'
-         'libcups'
          'libgcc'
          'libglvnd'
          'libice'
@@ -29,62 +24,66 @@ depends=('alsa-lib'
          'libstdc++'
          'libva'
          'libx11'
-         'libxcb'
          'libxcomposite'
          'libxcursor'
-         'libxdamage'
          'libxext'
          'libxfixes'
          'libxi'
          'libxinerama'
          'libxkbcommon'
-         'libxkbcommon-x11'
          'libxrandr'
          'libxss'
          'libxt'
          'libxtst'
-         'mesa'
-         'nspr'
-         'nss'
-         'openssl-3'
-         'pango'
-         'pciutils'
-         'systemd-libs'
+         'openssl'
          'vulkan-icd-loader'
          'wayland'
          'xdg-utils')
 provides=('rootapp')
 conflicts=('rootapp')
-optdepends=('bluez: org.bluez Bluetooth service (bluetooth.service) for Web Bluetooth peripherals'
-            'cups: org.cups.cupsd printing service (socket-activated cups.socket) for the Chromium portal Print interface and the libcups.so.2 client'
-            'xdg-desktop-portal: file-picker and screen-share dialogs'
+optdepends=('xdg-desktop-portal: file-picker and screen-share dialogs'
             'xdg-desktop-portal-gnome: file-picker, settings and screen-share backend on GNOME'
             'xdg-desktop-portal-gtk: file-picker and settings backend on GTK desktops'
             'xdg-desktop-portal-kde: file-picker and screen-share backend on KDE Plasma'
             'xdg-desktop-portal-wlr: screen-share backend on wlroots compositors'
-            'xdg-desktop-portal-hyprland: window and region screen share plus portal global shortcuts on Hyprland'
+            'xdg-desktop-portal-hyprland: window and region screen share backend on Hyprland (the app registers global hotkeys through X11 XRecord in libuiohook, so they stay unavailable on Wayland)'
+            'xdg-desktop-portal-cosmic: xdg-desktop-portal backend on the COSMIC desktop environment'
+            'xdg-desktop-portal-dde: xdg-desktop-portal backend on the Deepin desktop environment'
+            'xdg-desktop-portal-lxqt: xdg-desktop-portal backend using Qt, KDE Frameworks and libfm-qt'
+            'xdg-desktop-portal-pantheon: xdg-desktop-portal backend on Pantheon'
+            'xdg-desktop-portal-phosh: xdg-desktop-portal backend using GTK, GNOME and Phosh'
+            'xdg-desktop-portal-wlcom: xdg-desktop-portal backend for the Kylin Wayland compositor'
+            'xdg-desktop-portal-xapp: xdg-desktop-portal backend using GTK and Cinnamon, MATE and Xfce4 infrastructure'
             'pipewire: PipeWire daemon that feeds the portal ScreenCast capture'
+            'wireplumber: PipeWire session and policy manager for voice and audio devices'
             'pipewire-pulse: PulseAudio-compatible server for voice and audio devices'
             'pipewire-alsa: ALSA client bridge to the PipeWire audio server for voice and audio devices'
             'dunst: org.freedesktop.Notifications daemon for sessions without one'
-            'gnome-keyring: org.freedesktop.secrets service for session-token and password storage on GNOME and GTK desktops'
             'gnome-shell-extension-appindicator: org.kde.StatusNotifierItem tray host on GNOME'
-            'ibus: org.freedesktop.IBus.InputContext/Portal/Service input-method service probed by the payload (Avalonia IME); Arch ships it as ibus'
-            'kwallet: Plasma 6 secret storage (ksecretd) and kwalletd6 wallet for session-token and password storage on KDE Plasma'
+            'plasma-desktop: org.kde.StatusNotifierItem tray host on KDE Plasma'
             'snixembed: StatusNotifierItem-to-XEmbed bridge for trays on minimal X11 sessions'
-            'waybar: org.kde.StatusNotifierWatcher tray host on wlroots compositors'
-            'speech-dispatcher: text-to-speech service for the Chromium libspeechd.so.2 probe (pulls libspeechd)'
-            'libvlc: LibVLC runtime probed by the Root player (libvlc.so.5, libvlccore.so.9)'
+            'waybar: org.kde.StatusNotifierItem tray host on wlroots compositors'
+            'webkit2gtk-4.1: embedded web view and web authentication dialogs (Avalonia NativeWebDialog/WebAuthenticationBroker on Linux)'
+            'ibus: input-method portal (org.freedesktop.portal.IBus) for CJK and other IME text input'
+            'fcitx5: input-method service (org.fcitx.Fcitx.InputMethod1) for CJK and other IME text input'
+            'libvlc: LibVLC runtime for the Root player (P/Invoke module libvlc, resolved through /usr/lib/libvlc.so)'
             'vlc-plugin-ffmpeg: video and stream codecs for LibVLC playback (pulls libvlc)'
             'vlc-plugin-pulse: audio output for LibVLC playback on PipeWire and PulseAudio (pulls libvlc)'
-            'curl: crash report uploads for the bundled Chromium crash handler (chrome_crashpad_handler dlopens libcurl.so.4)'
-            'nvidia-utils: hardware video decode/encode on NVIDIA GPUs (provides libcuda.so.1, libnvcuvid.so.1, libnvidia-encode.so.1, libGLX_nvidia.so.0)')
+            'nvidia-utils: hardware video decode/encode on NVIDIA GPUs (provides libcuda.so.1, libnvcuvid.so.1, libnvidia-encode.so.1, libGLX_nvidia.so.0)'
+            'intel-media-driver: Intel VA-API driver (iHD_drv_video.so) for hardware video decode through libva on Broadwell and newer'
+            'libva-intel-driver: legacy Intel VA-API driver (i965_drv_video.so) for hardware video decode through libva on Haswell and older'
+            'libva-nvidia-driver: VA-API frontend for NVIDIA NVDEC (nvidia_drv_video.so) on NVIDIA GPUs'
+            'vulkan-intel: Intel GPU Vulkan driver and ICD (provides libvulkan_intel.so for the Avalonia Vulkan renderer)'
+            'vulkan-radeon: AMD GPU Vulkan driver and ICD (provides libvulkan_radeon.so for the Avalonia Vulkan renderer)'
+            'vulkan-swrast: lavapipe software Vulkan ICD (provides libvulkan_lvp.so for the Avalonia Vulkan renderer; Mesa ships no ICD by default)'
+            'vulkan-mesa-implicit-layers: Mesa implicit Vulkan layers (libVkLayer_MESA_device_select.so, libVkLayer_MESA_anti_lag.so) for the Avalonia Vulkan renderer; picks the right GPU on hybrid/multi-GPU systems')
 options=('!strip' '!debug')
 
 source=("Root-${pkgver}-x86_64.AppImage::https://installer.rootapp.com/installer/Linux/X64/Root.AppImage")
-sha256sums=('af8ede1ca91a51e9f363e0e9f8229946412a98ac21ab13be272fbe7794f6a260')
+sha256sums=('11f31c0c4b9aac9c58f2ac581addefb01ad26fdc53e5150622b0246a58874ee2')
 prepare() {
     chmod +x "${srcdir}/Root-${pkgver}-x86_64.AppImage"
+    rm -rf "${srcdir}/squashfs-root"
     "${srcdir}/Root-${pkgver}-x86_64.AppImage" --appimage-extract
     chmod go-w squashfs-root
 
@@ -97,8 +96,7 @@ prepare() {
 
 package() {
     install -dm755 "${pkgdir}/opt/${pkgname}"
-    cp -r "${srcdir}/squashfs-root/"* "${pkgdir}/opt/${pkgname}/"
-    chmod 755 "${pkgdir}/opt/${pkgname}/AppRun"
+    cp -a "${srcdir}/squashfs-root/." "${pkgdir}/opt/${pkgname}/"
 
     rm -f "${pkgdir}/opt/${pkgname}/usr/bin/Root.dbg"
     rm -f "${pkgdir}/opt/${pkgname}/usr/bin/UpdateNix"

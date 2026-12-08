@@ -5,7 +5,7 @@
 # shellcheck disable=SC2154
 pkgbase=surge-cli
 pkgname=surge
-pkgver=0.12.4
+pkgver=0.13.1
 pkgrel=1
 pkgdesc="Surge is a blazing fast, open-source terminal (TUI) download manager built in Go"
 arch=("x86_64")
@@ -14,7 +14,7 @@ license=("MIT")
 depends=("glibc")
 makedepends=("go")
 source=("$pkgname-$pkgver.tar.gz::$url/archive/v$pkgver.tar.gz")
-sha512sums=('087934f23ce4d85f78951964de064f00599161908ecc7188a8b13f5cdddcbc21ced814796825aaad5848f3fa7afe76ea386e8161e3f81ec78816126ff95138bb')
+sha512sums=('9e3eccb4e8fc039d4114edd4acc1d6e3c2e5d0fb6a810504debe1c3e12836f1bda10482645471ae36e575443794ea959de71dff2fd6d26356a121354c2b4bd9d')
 
 provides=("surge")
 conflicts=("surge")

@@ -1,7 +1,7 @@
 # Maintainer: Guoyi Zhang <guoyizhang at malacology dot net>
 
 _pkgname=HSMMSingleCell
-_pkgver=1.32.0
+_pkgver=1.34.0
 pkgname=r-${_pkgname,,}
 pkgver=${_pkgver//-/.}
 pkgrel=1
@@ -13,8 +13,8 @@ depends=(
   r
 )
 source=("https://bioconductor.org/packages/release/data/experiment/src/contrib/${_pkgname}_${_pkgver}.tar.gz")
-md5sums=('16d05b8005598219f406af0c3dc04fc7')
-b2sums=('ba2930748acfdcb8abea1c1d51c83620a8f9a3de0f69aa9c153f20727540dd29b17d261b513175ab920e0ad335742c194505b19dd7c3d6dbb20e86c92cf2ef8c')
+md5sums=('93841bd3fcc8dc55d78b1be81b133f6c')
+b2sums=('debc3b8eb5107731845af873c173972bd4aa5cd471f093a81f1a171d56a849a3609db3240d539407be7bf7f338460535b494a5aac4ec02015c741e8db3e7236b')
 
 build() {
   mkdir build

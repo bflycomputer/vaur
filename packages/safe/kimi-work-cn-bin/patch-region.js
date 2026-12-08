@@ -39,19 +39,34 @@ function replaceOnce(re, replacement, label) {
 
 // 1. 区域判定 getter：原实现依次返回手动设置、设备区域和上次生效值。
 //    直接固定成常量，后续所有域名/环境判断都会拿到同一个区域。
+//    同时记下设备区域变量名，供下面的设备区域 getter 使用。
+let deviceVar = null;
 replaceOnce(
-  /function (_0x[0-9a-f]+)\(\) \{\n  if \(_0x[0-9a-f]+\) return _0x[0-9a-f]+;\n  if \(_0x[0-9a-f]+\) return _0x[0-9a-f]+;\n  return _0x[0-9a-f]+;\n\}/g,
-  (match, name) => `function ${name}() {\n  return "${region}";\n}`,
+  /function (_0x[0-9a-f]+)\(\) \{\n  if \((_0x[0-9a-f]+)\) return \2;\n  if \((_0x[0-9a-f]+)\) return \3;\n  return (_0x[0-9a-f]+);\n\}/g,
+  (match, name, manualVar, devVar) => {
+    deviceVar = devVar;
+    return `function ${name}() {\n  return "${region}";\n}`;
+  },
   '区域判定函数'
+);
+
+// 1b. 设备/账号区域 getter：登录页 URL 与认证流程直接读设备/账号上报的区域，
+//     不经过上面的判定函数；不固定它，zh-CN 机器上的 intl 包在登录前仍会拿到
+//     china 的登录域名。3.2.30 里该函数体只有一行 return。
+replaceOnce(
+  new RegExp(`function (_0x[0-9a-f]+)\\(\\) \\{\\n  return ${deviceVar};\\n\\}`, 'g'),
+  (match, name) => `function ${name}() {\n  return "${region}";\n}`,
+  '设备区域 getter'
 );
 
 // 2. 启动时恢复 RegionState 的种子值。初始化函数会把持久化的
 //    manual/lastEffective 读进模块变量，KimiEnv 直接使用 lastEffective 选择
 //    域名，不经过上面的 getter；不覆盖这里，zh-CN 机器上的 intl 包仍会被
 //    locale 播撒成 china，en-US 机器上的 cn 包会被播撒成 overseas。
+//    3.2.30 起两个字段改走字符串表（25051="manual", 20286="lastEffective"）。
 replaceOnce(
-  /(_0x[0-9a-f]+) = _0x[0-9a-f]+\[_0x[0-9a-f]+\(\d+\)\], (_0x[0-9a-f]+) = _0x[0-9a-f]+\["lastEffective"\];/g,
-  (match, manualVar, lastVar) => `${manualVar} = null, ${lastVar} = "${region}";`,
+  /(_0x[0-9a-f]+) = (_0x[0-9a-f]+)\[_0x[0-9a-f]+\(25051\)\], (_0x[0-9a-f]+) = \2\[_0x[0-9a-f]+\(20286\)\];/g,
+  (match, manualVar, storeVar, lastVar) => `${manualVar} = null, ${lastVar} = "${region}";`,
   '区域状态种子'
 );
 
@@ -73,8 +88,9 @@ replaceOnce(
 
 // 4. 资源路径：Electron 的 process.resourcesPath 指向系统 electron43，
 //    这里改为优先读取 KIMI_WORK_RESOURCES（由包装脚本指向独立的 /opt 前缀）。
-//    24573 是 3.2.27 混淆字符串表里 "resourcesPath" 的 id。
-const resourcesPathId = '24573';
+//    5584 是 3.2.30 混淆字符串表里 "resourcesPath" 的 id；主进程同时存在
+//    少量未混淆的 process["resourcesPath"] 字面量（installRoot 等），一并替换。
+const resourcesPathId = '5584';
 const resourcesPathRe = new RegExp(
   `process\\[(_0x[0-9a-f]+)\\(${resourcesPathId}\\)\\]`,
   'g'
@@ -88,15 +104,19 @@ source = source.replace(
   resourcesPathRe,
   `(process.env["KIMI_WORK_RESOURCES"] || process[$1(${resourcesPathId})])`
 );
+source = source.replace(
+  /process\["resourcesPath"\]/g,
+  '(process.env["KIMI_WORK_RESOURCES"] || process["resourcesPath"])'
+);
 
 // 5. 窗口类名：运行时用配置里的 appId 推导 desktop 文件名并调用
 //    app.setDesktopName()，这会覆盖 package.json 的 desktopName，
 //    两版沿用同一个 appId 时任务栏会把窗口合并到同一个应用。
-//    10689/12514 分别是 3.2.27 字符串表里 "appId" 与 ".desktop" 的 id。
+//    3.2.30 里 appId 走字面量，只有 ".desktop" 仍在字符串表（11821）。
 const desktopName =
   region === 'china' ? 'kimi-work-cn.desktop' : 'kimi-work-intl.desktop';
 replaceOnce(
-  /const (_0x[0-9a-f]+) = _0x[0-9a-f]+\[_0x[0-9a-f]+\(10689\)\] \+ _0x[0-9a-f]+\(12514\);/g,
+  /const (_0x[0-9a-f]+) = _0x[0-9a-f]+\["appId"\] \+ _0x[0-9a-f]+\(11821\);/g,
   `const $1 = "${desktopName}";`,
   'desktopName 运行时'
 );

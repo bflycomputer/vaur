@@ -1,7 +1,7 @@
 # Maintainer: Guoyi Zhang <guoyizhang at malacology dot net>
 
 _pkgname=miRcompData
-_pkgver=1.42.0
+_pkgver=1.44.0
 pkgname=r-${_pkgname,,}
 pkgver=${_pkgver//-/.}
 pkgrel=1
@@ -13,8 +13,8 @@ depends=(
   r
 )
 source=("https://bioconductor.org/packages/release/data/experiment/src/contrib/${_pkgname}_${_pkgver}.tar.gz")
-md5sums=('e3325512b9f849fcf1e332bcb36549b0')
-b2sums=('9fb44a236b9653935f1ef5fad484a02df0cbf1292228f4874742902dad78c36359b66991d987f4f326be22acbc6c4faa7bff241a8f04ceb1c3498e8d08c4d3e7')
+md5sums=('24e7431a57e1502aaa93e0cbcbc9085b')
+b2sums=('0001b001ed596b016aff82dc68b876fa3c9f158bcaa22a50feefb5806e395a3823021bcaede6e57b13a81e289228664c4086d84bf19fdcf5bc17e0e376a2eb68')
 
 build() {
   mkdir build

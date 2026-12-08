@@ -1,6 +1,6 @@
 pkgbase = kuna-bin
 	pkgdesc = Agent-first decompiler, ported from Ghidra to Rust, designed to be refined by other agents
-	pkgver = 1.1004
+	pkgver = 1.1016
 	pkgrel = 1
 	url = https://github.com/Noelo-Lab/kuna
 	arch = x86_64
@@ -13,11 +13,11 @@ pkgbase = kuna-bin
 	conflicts = kuna
 	conflicts = kuna-git
 	options = !strip
-	source = https://github.com/Noelo-Lab/kuna/releases/download/v1.1004/kuna-v1.1004-specs.tar.gz
-	sha256sums = accfca9294f4838a0361ebb6e2b3dfd18ddb188f2e63f1e54c764de6756f69a0
-	source_x86_64 = https://github.com/Noelo-Lab/kuna/releases/download/v1.1004/kuna-v1.1004-linux-x86_64.tar.gz
-	sha256sums_x86_64 = 6bcf6409f3c6832d800d49652707c9bf76e3b95056f0484e32e2822da5a5c078
-	source_aarch64 = https://github.com/Noelo-Lab/kuna/releases/download/v1.1004/kuna-v1.1004-linux-arm64.tar.gz
-	sha256sums_aarch64 = e33099069846abb6d49873dc9e2a1bf65cc579757f2e9590b3298554ccc59785
+	source = https://github.com/Noelo-Lab/kuna/releases/download/v1.1016/kuna-v1.1016-specs.tar.gz
+	sha256sums = e363adb2f60f31628b62dbab2d5a8845f0a1c5b927e119982e897974cb766bd0
+	source_x86_64 = https://github.com/Noelo-Lab/kuna/releases/download/v1.1016/kuna-v1.1016-linux-x86_64.tar.gz
+	sha256sums_x86_64 = ce218f871d6d28e73b5bb6daa15a174ed9ec088bb75bbb3dafca54b1bed44645
+	source_aarch64 = https://github.com/Noelo-Lab/kuna/releases/download/v1.1016/kuna-v1.1016-linux-arm64.tar.gz
+	sha256sums_aarch64 = 1ead869f0560d977b1a9d26870015b967cca25433617b166fc84a0e8dbab48e1
 
 pkgname = kuna-bin

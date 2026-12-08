@@ -1,6 +1,6 @@
 pkgbase = elephc
 	pkgdesc = A PHP-to-native compiler. Takes a subset of PHP and compiles it directly to native assembly, producing standalone binaries.
-	pkgver = 0.27.7
+	pkgver = 0.27.10
 	pkgrel = 1
 	url = https://elephc.dev/
 	arch = x86_64
@@ -14,7 +14,7 @@ pkgbase = elephc
 	depends = glibc
 	options = !debug
 	options = !lto
-	source = elephc-0.27.7.tar.gz::https://github.com/illegalstudio/elephc/archive/refs/tags/v0.27.7.tar.gz
-	b2sums = 25db6f66926be12b7cb6a6e339d9cbe48aa61a5b1bf14c94fc09a28fbfdbce6f81126e2ed0718c8d5981ce38f4ece8ffde70a5eaa08e2d2e3ab0c73290b75963
+	source = elephc-0.27.10.tar.gz::https://github.com/illegalstudio/elephc/archive/refs/tags/v0.27.10.tar.gz
+	b2sums = c8a1fc48ba984626bcb5d35420fb2fb7da65dc74ba972a910e9fae3cd791628af9777187728f8246ff37b0f6fc2924893010ca3cb1d55a5e918fb0de00aadb33
 
 pkgname = elephc

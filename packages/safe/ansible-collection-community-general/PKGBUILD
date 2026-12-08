@@ -6,7 +6,7 @@ _repo_name="${_collection_namespace}.${_collection_name}"
 _github_url="https://github.com/ansible-collections/${_repo_name}"
 
 pkgname="ansible-collection-${_collection_namespace}-${_collection_name}"
-pkgver=13.4.0
+pkgver=14.1.0
 pkgrel=1
 pkgdesc="Ansible Galaxy Community General Collection"
 arch=("any")
@@ -14,7 +14,7 @@ url="https://github.com/ansible-collections/${_collection_namespace}.${_collecti
 license=("GPL3")
 depends=("ansible-core")
 source=("${_github_url}/archive/${pkgver}/${_repo_name}-${pkgver}.tar.gz")
-sha256sums=('7451b21c472ca80d067609a2d10dd53c1c71d4cd257a17e00114ee254e1c7152')
+sha256sums=('b44f3e6f86255d4f94f0e630e60d1d7c2cfe72e9d3575d93fa610f9131718e43')
 
 build() {
     cd "${_repo_name}-${pkgver}"

@@ -1,18 +1,17 @@
 # Maintainer: Juliette Cordor
 pkgname=kiri
-pkgver=0.2.2
-pkgrel=1
+pkgver=0.3.0
+pkgrel=3
 pkgdesc='A small, fast container runtime for macOS, Windows and Linux with free Ngrok alternative'
 arch=('x86_64' 'aarch64')
 url='https://runkiri.com/'
 license=('Apache-2.0')
 makedepends=(
 	'cargo'
-	'clang'
 )
 depends=(
 	# provides the kiri cli, engine and daemon
-	'kiri-lite'
+	"kiri-lite=$pkgver"
 	'libwebkit2gtk-4.1.so=0-64'
 	'libgtk-3.so=0-64'
 	'libgdk-3.so=0-64'
@@ -32,9 +31,7 @@ optdepends=(
 source=(
 	"$pkgname-$pkgver.tar.gz::https://github.com/libracoder/kiri/archive/refs/tags/v$pkgver.tar.gz"
 )
-sha512sums=(
-	'a140491540e4985cb2fa887f975266f56274498aaa563c7c733b8a50b335cdeb5de029a386088ae1f28f9d9891d1e5917ccf7c7142c7bf20764eb22e21532e43'
-)
+sha512sums=('491f58a965a185eb0c123c18f426e66ab824edb206b4b95928c7f7e4498020a080bff00f2da5559af24352eabfb74f3c47807cad66a3c0f8fa9a1ceccf9fd813')
 
 prepare() {
   cd "$srcdir/$pkgname-$pkgver"
@@ -46,20 +43,22 @@ build() {
 	cd "$srcdir/$pkgname-$pkgver"
 	export RUSTUP_TOOLCHAIN=stable
 	export CARGO_TARGET_DIR=target
-	export RUSTFLAGS="-Clinker=clang"
 
-	cargo build --frozen --release -p kiri --features kiri/window
+	cargo build --frozen --release -p $pkgname --features $pkgname/window
 }
 
 check() {
 	cd "$srcdir/$pkgname-$pkgver"
 
+	# for some reason that i cant fathom, this env var being set breaks the tests
+	unset OLDPWD
+
 	export RUSTUP_TOOLCHAIN=stable
 	export CARGO_TARGET_DIR=target
-	export RUSTFLAGS="-Clinker=clang"
 
-	# tests currently failing
-	# cargo test --frozen -p kiri -p kiri-init
+	# running using multiple threads sometimes breaks a test that requires a file lock
+	# tests still failing though 🥲
+	# cargo test --workspace --frozen -j1
 }
 
 package() {

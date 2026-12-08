@@ -1,0 +1,30 @@
+post_install() {
+    cat <<'MESSAGE'
+To start XP-Pen automatically at login:
+    systemctl --user enable --now xppentablet.service
+
+Saving settings requires write access to /usr/lib/pentablet/conf/xppen.
+If your account is not in the users group, run:
+    sudo gpasswd -a "$USER" users
+Then log out and back in.
+
+If KDE restores an old PenTablet instance at login, exclude
+/usr/lib/pentablet/PenTablet from Plasma's session restoration.
+MESSAGE
+}
+
+post_upgrade() {
+    cat <<'MESSAGE'
+Restart the running XP-Pen driver to load the upgrade:
+    systemctl --user restart xppentablet.service
+For a driver launched from the menu, quit and reopen the application.
+
+Pacman preserves existing settings. Review any .pacnew files in
+/usr/lib/pentablet/conf/xppen for updated device profiles and defaults.
+MESSAGE
+}
+
+pre_remove() {
+    printf '%s\n' 'If you enabled XP-Pen autostart, clean up your user service with:' \
+        '    systemctl --user disable --now xppentablet.service'
+}

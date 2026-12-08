@@ -1,0 +1,24 @@
+pkgbase = regina-app-bin
+	pkgdesc = Regina desktop terminal for regina-core hosts (Exact build)
+	pkgver = 0.1.49
+	pkgrel = 1
+	url = https://github.com/patcito/regina
+	arch = x86_64
+	license = Apache-2.0
+	depends = glibc
+	depends = wayland
+	depends = libxkbcommon
+	depends = vulkan-icd-loader
+	depends = hicolor-icon-theme
+	optdepends = wl-clipboard: system clipboard copy and paste in the terminal
+	optdepends = vulkan-swrast: software Vulkan for machines without a GPU driver
+	optdepends = regina-core: local persistent terminal daemon (regina-core / rgn)
+	provides = regina-app
+	conflicts = regina-app
+	noextract = regina-app-0.1.49-1-x86_64.pkg.tar.zst
+	options = !strip
+	options = !debug
+	source = https://github.com/patcito/regina/releases/download/v0.1.49/regina-app-0.1.49-1-x86_64.pkg.tar.zst
+	sha256sums = 2b449fec3d6edd49f9744c8c46387a1f8334e1ad21a2e6b7fc2d3b68aa85e84e
+
+pkgname = regina-app-bin

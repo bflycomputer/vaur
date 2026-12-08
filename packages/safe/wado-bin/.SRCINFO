@@ -1,0 +1,19 @@
+pkgbase = wado-bin
+	pkgdesc = Wado programming language
+	pkgver = 0.0.48
+	pkgrel = 1
+	url = https://github.com/wado-lang/wado
+	arch = x86_64
+	arch = aarch64
+	license = MIT
+	depends = glibc
+	depends = libgcc
+	provides = wado
+	conflicts = wado
+	options = !debug
+	source_x86_64 = wado-bin-0.0.48-x86_64.tar.gz::https://github.com/wado-lang/wado/releases/download/v0.0.48/wado-linux-x86_64.tar.gz
+	sha256sums_x86_64 = dd206637b1f3d2ba87d9efdd9930bd963f95331c7aef35a128a26f505d3eb060
+	source_aarch64 = wado-bin-0.0.48-aarch64.tar.gz::https://github.com/wado-lang/wado/releases/download/v0.0.48/wado-linux-aarch64.tar.gz
+	sha256sums_aarch64 = 6b624da91420379cb5ace68dd8160f898aaf953ae7285e0e5fd9cb6c7386bf2e
+
+pkgname = wado-bin

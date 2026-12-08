@@ -3,7 +3,7 @@
 # Contributor: FederAndInk
 
 pkgname=circup
-pkgver=3.1.0
+pkgver=3.2.1
 pkgrel=2
 pkgdesc="A tool to manage/update libraries on CircuitPython devices."
 url="https://github.com/adafruit/circup"
@@ -12,7 +12,7 @@ makedepends=('python-setuptools' 'python-setuptools-scm' 'python-pip' 'python-bu
 license=('MIT')
 arch=('any')
 source=("https://files.pythonhosted.org/packages/source/${pkgname::1}/${pkgname}/${pkgname}-$pkgver.tar.gz")
-sha256sums=('1ee28df058842f39c142c42d202361cc177b22afb35e92b9583dee00a2ccbd47')
+sha256sums=('f6cb3811fbb2068270cfc5477962f21377cb5a51c974cadbf47a9ebb573db6e4')
 
 build() {
     cd "${srcdir}/${pkgname}-${pkgver}"

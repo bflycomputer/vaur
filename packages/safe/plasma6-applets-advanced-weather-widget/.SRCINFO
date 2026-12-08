@@ -1,0 +1,16 @@
+pkgbase = plasma6-applets-advanced-weather-widget
+	pkgdesc = Modern weather widget for KDE Plasma 6
+	pkgver = 1.9.1
+	pkgrel = 1
+	url = https://github.com/pnedyalkov91/advanced-weather-widget
+	arch = x86_64
+	arch = any
+	depends = qt6-location
+	depends = qt6-webengine
+	depends = qt6-graphs
+	depends = kquickcharts
+	optdepends = pipewire-audio
+	source = https://github.com/pnedyalkov91/advanced-weather-widget/archive/refs/tags/1.9.1.tar.gz
+	sha256sums = 4c2d911eaa97ca64db57a6ed655e229f26c9abc8ac2f5b6710d91dd9b9235b86
+
+pkgname = plasma6-applets-advanced-weather-widget

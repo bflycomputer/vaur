@@ -1,6 +1,6 @@
 # Maintainer: Luke Hsiao <luke@hsiao.dev>
 pkgname=openring-rs
-pkgver=0.6.6
+pkgver=0.6.8
 pkgrel=1
 pkgdesc='A tool for generating a webring from Atom/RSS feeds, written in Rust'
 arch=('x86_64' 'aarch64' 'armv7h')
@@ -17,7 +17,7 @@ conflicts=('openring' 'openring-rs-bin')
 #   subpackage is noise for AUR distribution.
 options=(!debug !lto)
 source=("$pkgname-$pkgver.tar.gz::https://github.com/lukehsiao/openring-rs/archive/v$pkgver.tar.gz")
-sha256sums=('5ffb2a20f214232defdf08b1640abb6e17142ddc22ade2525c42a1ad0daaa924')
+sha256sums=('45bdb524b5af8033fd06e13a165b5393cd22c30c55fb83728fdddeb4c3566794')
 
 prepare() {
     cd "$pkgname-$pkgver"

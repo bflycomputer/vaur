@@ -2,7 +2,7 @@
 # Contributor: ArkFlame Studios <maintainers@arkflame.dev>
 
 pkgname=flamewm-bin
-pkgver=0.1.7
+pkgver=0.2.9
 pkgrel=1
 pkgdesc='Fast Rust X11 window manager and desktop session, with a preliminary Wayland compositor'
 arch=('x86_64')
@@ -73,28 +73,51 @@ options=('!debug')
 backup=('etc/pam.d/flamewm-lock' 'etc/xdg/menus/flamewm-applications.menu')
 
 latestver() {
-  gh api repos/ArkFlame/flamewm/releases/latest --jq '.tag_name'
+  local tag
+  tag=$(gh api repos/ArkFlame/flamewm/releases/latest --jq '.tag_name')
+  # The tag carries a leading v, which pacman sorts below a bare version
+  # (0.1.9 > v0.2.5), so only the version proper is reported.
+  tag=${tag#v}
+  # A bare revision letter sorts below the unlettered release in pacman
+  # (0.1.7b < 0.1.7), so report it as a separate version component.
+  if [[ $tag =~ ^([0-9]+(\.[0-9]+)*)([a-z])$ ]]; then
+    printf '%s.%s\n' "${BASH_REMATCH[1]}" "${BASH_REMATCH[3]}"
+  else
+    printf '%s\n' "$tag"
+  fi
 }
 
-# The release tag carries a revision letter that the .deb filename does not:
-# tag 0.1.2b publishes flamewm_0.1.2_amd64.deb. pkgver keeps the tag, because
-# consecutive revisions are separately built and are byte-different payloads
-# under the same .deb filename.
-_debver=${pkgver%[a-z]}
+# Upstream tags releases vX.Y.Z (0.2.0 onward; bare X.Y.Z before) and hotfixes
+# with a revision letter (v0.1.7b), but names the .deb after the base version
+# (flamewm_0.1.7_amd64.deb). pkgver stores the revision as a dotted component so
+# pacman orders the hotfix after the base release.
+if [[ $pkgver =~ ^([0-9]+(\.[0-9]+)*)\.([a-z])$ ]]; then
+  _tag=v${BASH_REMATCH[1]}${BASH_REMATCH[3]}
+  _debver=${BASH_REMATCH[1]}
+else
+  _tag=v${pkgver}
+  _debver=$pkgver
+fi
 
 source=(
-  "flamewm-${pkgver}-amd64.deb::https://github.com/ArkFlame/flamewm/releases/download/${pkgver}/flamewm_${_debver}_amd64.deb"
-  "flamewm-lock.pam::https://raw.githubusercontent.com/ArkFlame/flamewm/${pkgver}/packaging/arch/flamewm-lock.pam"
+  "flamewm-${pkgver}-amd64.deb::https://github.com/ArkFlame/flamewm/releases/download/${_tag}/flamewm_${_debver}_amd64.deb"
+  "flamewm-lock.pam::https://raw.githubusercontent.com/ArkFlame/flamewm/${_tag}/packaging/arch/flamewm-lock.pam"
 )
-sha256sums=('e51cde5b28963907d233515ca6e6d0f7d31d4c43579cc5bc4dd2473efe036df7'
+sha256sums=('7a23d5f8c930c93faf6c9232a974139332d7458174234fbb400fb0a26d436114'
             '2f9b7a7a8a8583ed40969240ee7d0d42ffba4a44b69a7d241bd60634795a8e84')
 
 package() {
   # The .deb's data member is named after its compression, which upstream
-  # changes between releases, so the members are extracted whole and the payload
-  # is matched by prefix.
-  bsdtar -xf "${srcdir}/flamewm-${pkgver}-amd64.deb"
-  bsdtar -xf data.tar.* -C "${pkgdir}"
+  # changes between releases, so the members are extracted whole into a fresh
+  # directory and the payload is matched by prefix. The directory must be fresh:
+  # makepkg keeps $srcdir between builds, so a deb whose compression changed
+  # would land beside the previous build's member and the glob would hand bsdtar
+  # two paths, which it reads as an archive member list.
+  local _debdump="${srcdir}/deb"
+  rm -rf "${_debdump}"
+  mkdir "${_debdump}"
+  bsdtar -xf "${srcdir}/flamewm-${pkgver}-amd64.deb" -C "${_debdump}"
+  bsdtar -xf "${_debdump}"/data.tar.* -C "${pkgdir}"
 
   # The .deb stores directories 0775 and data files 0664; Arch expects 0755 and
   # 0644, and pacman -Qkk reports every group-writable directory as altered.

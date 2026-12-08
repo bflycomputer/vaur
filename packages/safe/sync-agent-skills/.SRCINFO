@@ -1,0 +1,32 @@
+pkgbase = sync-agent-skills
+	pkgdesc = Desktop GUI for sharing unchanged Agent Skills and supported native settings
+	pkgver = 0.5.3.r93.g27e710f
+	pkgrel = 1
+	url = https://github.com/Firstp1ck/sync-agent-skills
+	arch = any
+	license = MIT
+	checkdepends = desktop-file-utils
+	checkdepends = nodejs
+	makedepends = git
+	makedepends = python-build
+	makedepends = python-installer
+	makedepends = python-setuptools
+	makedepends = python-wheel
+	depends = python>=3.11
+	depends = python-yaml>=6
+	depends = python-yaml<7
+	depends = pyside6>=6.8
+	depends = pyside6<7
+	depends = qt6-declarative
+	depends = qt6-svg
+	depends = qt6-wayland
+	depends = hicolor-icon-theme
+	optdepends = nodejs: Pi/OMP saved-profile integration with separately installed supported extensions
+	provides = skill-manager=0.5.3.r93.g27e710f
+	provides = omarchy-skill-manager=0.5.3.r93.g27e710f
+	conflicts = skill-manager
+	conflicts = omarchy-skill-manager
+	source = sync-agent-skills::git+https://github.com/Firstp1ck/sync-agent-skills.git#commit=27e710f6018457bbe2f1d02675292fa0e2aa01f1
+	sha256sums = 066dcd2bfe0d9f399c860905c6fc3c7e8dad134199cccab6ab4cae9568332dad
+
+pkgname = sync-agent-skills

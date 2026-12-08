@@ -5,7 +5,7 @@ _pkgname=DotR
 pkgname=${_pkgname,,}-bin
 pkgdesc="A dotfiles manager that is as dear as a daughter"
 
-pkgver=2.4.0
+pkgver=2.7.0
 pkgrel=1
 _pkgvername=v${pkgver}
 
@@ -26,9 +26,9 @@ source=("LICENSE-${pkgver}::${_urlraw}/LICENSE"
 source_x86_64=("${_pkgname,,}-${arch[0]}-${pkgver}.tgz::${url}/releases/download/${_pkgvername}/${_pkgname,,}-${_barch[0]}.tar.gz")
 source_aarch64=("${_pkgname,,}-${arch[1]}-${pkgver}.tgz::${url}/releases/download/${_pkgvername}/${_pkgname,,}-${_barch[1]}.tar.gz")
 sha256sums=('8cd2c6449c4828698f46c481acab9f8e90e182c7a019946bf4e817e140b19799'
-            'c7f334241c3e7f8cd9428f7ef5fbc15ad214c35d1269e819ec4352efe7110a87')
-sha256sums_x86_64=('5f0c699505164c8e5895d50bde57c82c3db71e72068b83403735ee2bb6d6d7b2')
-sha256sums_aarch64=('52250994dec8c215414b4c208c3c7e82d5fe671b4016acc999b29186f70228b4')
+            '9141f0af6055cbbba20f4402a211e3a6449787fa65cb9ecb858118c6f9dcae0b')
+sha256sums_x86_64=('36483b2db1fbc03d4bfc559f580e2a83fda2d6336081b819b6a2dcf74cbaf36c')
+sha256sums_aarch64=('62ae28f06eaa06daea19e780a8634003060086e12f34088951110622495985c5')
 
 
 package() {

@@ -1,0 +1,21 @@
+pkgbase = lerd-bin
+	pkgdesc = Local PHP development environment
+	pkgver = 1.39.3
+	pkgrel = 1
+	url = https://github.com/lerd-env/lerd
+	arch = x86_64
+	arch = aarch64
+	license = MIT
+	depends = glib2
+	depends = glibc
+	depends = gtk3
+	depends = libayatana-appindicator
+	provides = lerd
+	conflicts = lerd
+	options = !debug
+	source_x86_64 = lerd-bin-1.39.3-x86_64.tar.gz::https://github.com/lerd-env/lerd/releases/download/v1.39.3/lerd_1.39.3_linux_amd64.tar.gz
+	sha256sums_x86_64 = ff2f12e67e712930d774eca62ca960a5f509b1e49da10493170fcce279436ca9
+	source_aarch64 = lerd-bin-1.39.3-aarch64.tar.gz::https://github.com/lerd-env/lerd/releases/download/v1.39.3/lerd_1.39.3_linux_arm64.tar.gz
+	sha256sums_aarch64 = 907bb1f052d47438638126b06cf06563c85632c05b7f2eab2deb79f587b027b7
+
+pkgname = lerd-bin

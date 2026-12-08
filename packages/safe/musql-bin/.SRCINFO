@@ -1,6 +1,6 @@
 pkgbase = musql-bin
 	pkgdesc = SQLite-compatible SQL, accelerated by columnar storage and a JIT compiler
-	pkgver = 0.6.0
+	pkgver = 0.9.0
 	pkgrel = 1
 	url = https://github.com/samyfodil/musql
 	arch = x86_64
@@ -10,9 +10,9 @@ pkgbase = musql-bin
 	provides = musql-convert
 	conflicts = musql
 	options = !strip
-	source_x86_64 = musql-x86_64-0.6.0.tgz::https://github.com/samyfodil/musql/releases/download/v0.6.0/musql-linux-amd64.tar.gz
-	sha256sums_x86_64 = c79441b6eafe791e49f7e53e9f325ccc67df9d37a5d3ab92fbfe733884e2e1b8
-	source_aarch64 = musql-aarch64-0.6.0.tgz::https://github.com/samyfodil/musql/releases/download/v0.6.0/musql-linux-arm64.tar.gz
-	sha256sums_aarch64 = 1bf71297f77d396cc6629dbca7351ad355470f7439e9e2ddec7e2c3ff6249610
+	source_x86_64 = musql-x86_64-0.9.0.tgz::https://github.com/samyfodil/musql/releases/download/v0.9.0/musql-linux-amd64.tar.gz
+	sha256sums_x86_64 = c1d4db9d173cfa17a4bcef27a88e4b1008c739625114338b0e8741bfa98e29bb
+	source_aarch64 = musql-aarch64-0.9.0.tgz::https://github.com/samyfodil/musql/releases/download/v0.9.0/musql-linux-arm64.tar.gz
+	sha256sums_aarch64 = 82ba534b088cdc90fef99d132a01890b01d786f4144148765b6158bff9a5065d
 
 pkgname = musql-bin

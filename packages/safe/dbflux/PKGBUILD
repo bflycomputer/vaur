@@ -1,7 +1,7 @@
 # Maintainer: Ignacio Perez <ignacio@feuer.me>
 
 pkgname=dbflux
-pkgver=0.10.1
+pkgver=0.12.1
 pkgrel=1
 pkgdesc="A fast, keyboard-first database client"
 arch=('x86_64' 'aarch64')
@@ -37,10 +37,8 @@ depends=(
 source_x86_64=("https://github.com/0xErwin1/dbflux/releases/download/v${pkgver}/dbflux-linux-amd64.tar.gz"{,.asc})
 source_aarch64=("https://github.com/0xErwin1/dbflux/releases/download/v${pkgver}/dbflux-linux-arm64.tar.gz"{,.asc})
 
-sha256sums_x86_64=('9d78f7f2552a5526c9f852194c469375c8a3b9a931df200c0b394047542161b3'
-                   'SKIP')
-sha256sums_aarch64=('0b60dffb41ea802eb62464fa3715b0f466ac173c76b889f860385d3758cf5fe3'
-                    'SKIP')
+sha256sums_x86_64=('c96a52a4076875ed26e33db4358384ec2d0cf5f78fd7223eaa3ba0977bce7a72' 'SKIP')
+sha256sums_aarch64=('83de0f2d796dcbdfe4d59731fdae102287b06666dcdd4e5e7dac12ba7306dee0' 'SKIP')
 
 validpgpkeys=('B39EB98E8860DAFB05670073A614B7D25134987A')
 

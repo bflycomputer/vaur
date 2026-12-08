@@ -1,0 +1,20 @@
+pkgbase = shotori-clipboard-uri-list
+	pkgdesc = Screenshot tool fork: the clipboard also offers text/uri-list and text/html so X11 clients can paste large images
+	pkgver = 0.19.1
+	pkgrel = 4
+	url = https://github.com/go1em/shotori
+	arch = x86_64
+	license = MIT
+	depends = gcc-libs
+	depends = libxcb
+	depends = libxau
+	depends = libxdmcp
+	depends = libxkbcommon
+	provides = shotori
+	conflicts = shotori
+	conflicts = shotori-git
+	conflicts = shotori-bin
+	source = https://github.com/go1em/shotori/releases/download/v0.19.1-clipboard4/shotori-v0.19.1-clipboard4-x86_64.tar.gz
+	sha256sums = 436a1549fd4b6a060f186c687b0d8ce35bc126d069ff1205e8a441371753fd7c
+
+pkgname = shotori-clipboard-uri-list

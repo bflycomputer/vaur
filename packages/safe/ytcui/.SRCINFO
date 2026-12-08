@@ -1,19 +1,21 @@
 pkgbase = ytcui
 	pkgdesc = A lightweight terminal-based YouTube client written in C++
-	pkgver = 4.1.0
-	pkgrel = 1
+	pkgver = 5.0.4
+	pkgrel = 3
 	url = https://github.com/MilkmanAbi/ytcui
 	arch = x86_64
 	license = MIT
 	makedepends = git
+	makedepends = cmake
 	depends = yt-dlp
 	depends = ncurses
 	depends = mpv
 	depends = curl
 	depends = libsixel
 	optdepends = chafa: thumbnail rendering on non-sixel terminals
+	conflicts = ytcui-git
 	conflicts = ytcui-bin
-	source = git+https://github.com/MilkmanAbi/ytcui.git
+	source = ytcui::git+https://github.com/MilkmanAbi/ytcui.git#tag=v5.0.4
 	b2sums = SKIP
 
 pkgname = ytcui

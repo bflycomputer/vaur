@@ -13,8 +13,8 @@
 # Based on the plex-media-server package by Maxime Gauduin.
 
 pkgname=plex-media-server-plexpass
-pkgver=1.43.5.11079
-_pkgsum=b3b13e506
+pkgver=1.43.6.11212
+_pkgsum=fa660d0cd
 pkgrel=1
 pkgdesc='The back-end media server component of Plex.'
 arch=('x86_64' 'i686' 'armv7h' 'aarch64')
@@ -43,10 +43,10 @@ sha256sums=('b7f2fb1cbedde54a79a1794ec9f35f8bdeb033a4c5453ec77944ca7fe77cd9b7'
             'c597bee0bcbb59ed791651555a904e5f7e9d2e82f6c6986b6352e5fc38e5b557'
             'b7ff6525a3c7a8be885edc85bb523095f8e25ddb38873127e2a4e97b28f2c7ad'
             '7bb97271eb2dc5d1dcb95f9763f505970d234df17f1b8d79b467b9020257915a')
-sha256sums_x86_64=('3c1939e0225b2a4774a2eda7102f90d2af3caf8a470cc91730e21670865b4562')
-sha256sums_i686=('4a6b5fe0f9b0e4a1e361984218918210eaf7812ce10c559195e5d28ffe373fbc')
-sha256sums_armv7h=('73d1cbca351c47db93d75f996c9ea91257ae04da1d0a3c2dd37ad826f7c87747')
-sha256sums_aarch64=('8af36b17f886e344140a8b47e4e2ef653f31c786d2eaa7387442f5b606200717')
+sha256sums_x86_64=('0a9965f28de2c5e95ca9fa85fe62292fea8720cd59f2d7a0088e78549e119867')
+sha256sums_i686=('f659fc05166a71214133079105a33bcb431da6e651ec17c7fcd3ec0484a3b570')
+sha256sums_armv7h=('d455a22ffb4dbbd40c07a594d3fead8bc661031c6d98a0a0d4b8e30d7a3feef5')
+sha256sums_aarch64=('5ca03664e917a21b36a50d0737662a3153d0ad38adfc248c5a1ddcc5130dd870')
 
 prepare() {
   if [[ $CARCH = armv7h ]] || [[ $CARCH = aarch64 ]]; then

@@ -2,12 +2,12 @@
 pkgname=ttf-misans-latin-hinted
 _ftapi=1       # fonttune API this PKGBUILD was written for; the build stops if main moved to another one
 pkgver=4.007
-pkgrel=9
+pkgrel=10
 pkgdesc="MiSans Latin (Latin, Greek, Cyrillic) by Xiaomi, tuned with fonttune (fontconfig-friendly weight classes, optional hinting)"
 arch=(any)
 url="https://hyperos.mi.com/font/en/download/"
 license=(LicenseRef-MiSans)
-makedepends=(git python python-fonttools ttfautohint)
+makedepends=(git python python-fonttools python-freetype-py ttfautohint)
 provides=(ttf-misans-latin)
 conflicts=(ttf-misans-latin)
 options=(!strip)
@@ -142,5 +142,18 @@ package() {
       -o "$pkgdir/usr/share/fontconfig/conf.avail/80-$pkgname.conf" \
       "$pkgdir/usr/share/fonts/$pkgname/"*.ttf
     chmod 644 "$pkgdir/usr/share/fontconfig/conf.avail/80-$pkgname.conf"
+  fi
+
+  # Opt-in hintnone snippet (fonttune nohint): these families drawn unhinted, the
+  # outlines as designed and only anti-aliased (as macOS draws them). Every
+  # built font is named, variable ones too. Enable it by linking it into conf.d.
+  if grep -q '^nohint = true' "$srcdir/fonttune.toml"; then
+    install -d "$pkgdir/usr/share/fontconfig/conf.avail"
+    python "$(_ft)/bin/fonttune" hintconf --style none --name "$pkgname" \
+      -o "$pkgdir/usr/share/fontconfig/conf.avail/81-$pkgname-nohint.conf" \
+      "$pkgdir/usr/share/fonts/$pkgname/"*.[ot]tf
+    chmod 644 "$pkgdir/usr/share/fontconfig/conf.avail/81-$pkgname-nohint.conf"
+    echo "==> nohint: ships conf.avail/81-$pkgname-nohint.conf (hintstyle=hintnone for these families; off until enabled):"
+    echo "    sudo ln -s /usr/share/fontconfig/conf.avail/81-$pkgname-nohint.conf /etc/fonts/conf.d/ && fc-cache -f"
   fi
 }

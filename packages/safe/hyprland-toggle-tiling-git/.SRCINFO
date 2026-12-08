@@ -1,13 +1,14 @@
 pkgbase = hyprland-toggle-tiling-git
 	pkgdesc = A simple program to toggle tiling and floating modes for windows in the Hyprland Wayland compositor.
-	pkgver = 1.4.3
-	pkgrel = 1.1
+	pkgver = 1.5
+	pkgrel = 1.0
 	url = https://github.com/TypoMustakes/hyprland-toggle-tiling
 	arch = x86_64
 	license = GPL3
 	makedepends = cmake
 	makedepends = git
 	depends = hyprland
+	depends = nlohmann-json
 	source = git+https://github.com/TypoMustakes/hyprland-toggle-tiling.git
 	sha256sums = SKIP
 

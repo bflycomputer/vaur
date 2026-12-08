@@ -1,0 +1,26 @@
+pkgbase = zensmu-bin
+	pkgdesc = Rust CLI, live TUI, and unprivileged GUI for AMD Ryzen SMU control and telemetry (prebuilt binary)
+	pkgver = 0.9.1
+	pkgrel = 1
+	url = https://github.com/brauliobo/zensmu
+	install = zensmu.install
+	arch = x86_64
+	license = MIT
+	depends = polkit
+	depends = gcc-libs
+	depends = glibc
+	optdepends = dkms: automatically build and install bundled ryzen_smu kernel driver on package install/upgrade
+	optdepends = ryzen_smu-dkms-git: standalone AUR DKMS package for ryzen_smu (auto-detected and left untouched if installed)
+	optdepends = libglvnd: OpenGL support for zensmu-gui
+	optdepends = libxkbcommon: keyboard support for zensmu-gui on Wayland/X11
+	optdepends = wayland: native Wayland windowing for zensmu-gui
+	optdepends = libxcb: X11 windowing for zensmu-gui
+	provides = zensmu
+	conflicts = zensmu
+	conflicts = zensmu-git
+	options = !strip
+	options = !debug
+	source = zensmu-bin-0.9.1-x86_64.tar.gz::https://github.com/brauliobo/zensmu/releases/download/v0.9.1/zensmu-v0.9.1-x86_64-unknown-linux-gnu.tar.gz
+	sha256sums = 0dbeaf14df2f92c273727c5c1286babb64f99aea17df431bfced83cfb676023b
+
+pkgname = zensmu-bin

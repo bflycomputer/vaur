@@ -1,0 +1,23 @@
+pkgbase = aino
+	pkgdesc = Offline all-in-one CLI converter for PDF, images, documents and OCR
+	pkgver = 0.1.1
+	pkgrel = 1
+	url = https://github.com/Raj-Jagadeesh-A-P/aino
+	arch = any
+	license = GPL-3.0-or-later
+	depends = python
+	depends = poppler
+	depends = qpdf
+	depends = imagemagick
+	optdepends = img2pdf: lossless image to PDF
+	optdepends = ghostscript: PDF compression and PDF/A
+	optdepends = libreoffice-fresh: Office to/from PDF
+	optdepends = python-pdf2docx: higher fidelity PDF to DOCX (AUR)
+	optdepends = tesseract: OCR
+	optdepends = ocrmypdf: higher quality PDF OCR
+	optdepends = pandoc-cli: Markdown/HTML/text to PDF
+	optdepends = typst: default PDF engine for pandoc
+	source = https://github.com/Raj-Jagadeesh-A-P/aino/archive/refs/tags/v0.1.1.tar.gz
+	sha256sums = d086d7c8cd9ce1e4e6638b7370eeba65f893f334a5eb9e0d6263e6ce8e675e9e
+
+pkgname = aino

@@ -1,7 +1,7 @@
 # Maintainer: RouHim
 
 pkgname=binvec-bin
-pkgver=1.20.37
+pkgver=1.21.1
 pkgrel=1
 pkgdesc="A simple application to convert raster graphics to vector graphics (pre-compiled)"
 arch=('x86_64' 'aarch64' 'armv7h' 'armv6h')
@@ -14,11 +14,11 @@ options=('!strip')
 
 # Source code archive for desktop files and icons
 source=("binvec-${pkgver}.tar.gz::https://github.com/RouHim/binvec/archive/refs/tags/${pkgver}.tar.gz")
-sha256sums=('2113a0880a9d6c6e3d55c43317e5c0d18f64e087d97e370c50bd146156113647')
-sha256sums_x86_64=('070ae3541b1c3307143332ba40d7ec9095aaec5fbf15cf4b226f36617261b0f7')
-sha256sums_aarch64=('fb083fdef49fc87442af948148e371202d0d10e108ecc99e542d4d17fdc131a3')
-sha256sums_armv7h=('a18873d1fa9164435647d6fb3d396eb53120e6b19e5c2fd85083e613b3cdc407')
-sha256sums_armv6h=('690a72fe5030a969716ba314461c791b9393858198dd03431ce25c8a27810a37')
+sha256sums=('342d20208e0508a54c76220602da52304e8c53b3989d9712b096aab66a8f6e80')
+sha256sums_x86_64=('e64eef7f4ff89cf269e375120a392f070d09b29424c42ed5970b01df8759c335')
+sha256sums_aarch64=('6b95f4b403f349e531e5530eb7e05771fe54e53b23646f0cac1ad51dbf724999')
+sha256sums_armv7h=('f53d775e5929c3af86a635992b2e8ff56b30c6e03573a3d88b6dcbf30ce9a5b2')
+sha256sums_armv6h=('73353eae71f0bf280790a35184f73cdb8bf580d0b6bf8a50d7240cc4d63a78cb')
 
 # Map Arch Linux architectures to Rust build targets
 source_x86_64=("binvec-${pkgver}-x86_64-unknown-linux-gnu::https://github.com/RouHim/binvec/releases/download/${pkgver}/binvec-x86_64-unknown-linux-gnu")

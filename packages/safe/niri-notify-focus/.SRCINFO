@@ -1,15 +1,16 @@
 pkgbase = niri-notify-focus
-	pkgdesc = Focus source window on notification click for the niri Wayland compositor
-	pkgver = 0.2.2
-	pkgrel = 1
+	pkgdesc = Focus source window on notification click for niri and Umbriel Wayland compositors
+	pkgver = 0.2.3
+	pkgrel = 2
 	url = https://github.com/Oaklight/niri-notify-focus
 	arch = any
 	license = MIT
 	depends = python
 	depends = python-dbus
 	depends = python-gobject
-	optdepends = niri: required Wayland compositor
-	source = niri-notify-focus-0.2.2.tar.gz::https://github.com/Oaklight/niri-notify-focus/archive/v0.2.2.tar.gz
-	sha256sums = 61cacbcea78d55d75f4f50d41576a000dd822af4bfb81f0c04e297ddb247c5ff
+	optdepends = niri: niri Wayland compositor
+	optdepends = umbriel: Umbriel Wayland compositor
+	source = niri-notify-focus-0.2.3.tar.gz::https://github.com/Oaklight/niri-notify-focus/archive/refs/tags/v0.2.3.tar.gz
+	sha256sums = 65680ada4fcc3cdbbe27dfc60ce01a51e74ff0d8922c378b416e5a248da452b7
 
 pkgname = niri-notify-focus

@@ -1,6 +1,6 @@
 pkgbase = music-assistant-desktop
 	pkgdesc = Music Assistant Desktop Companion App
-	pkgver = 0.7.2
+	pkgver = 0.8.0
 	pkgrel = 1
 	url = https://github.com/music-assistant/desktop-app
 	arch = x86_64
@@ -26,13 +26,14 @@ pkgbase = music-assistant-desktop
 	depends = openssl
 	depends = libayatana-appindicator
 	depends = webkit2gtk-4.1
+	depends = xdg-desktop-portal
 	conflicts = music-assistant-desktop-git
 	conflicts = music-assistant-desktop-bin
 	conflicts = music-assistant-companion-git
 	conflicts = music-assistant-app-git
 	conflicts = music-assistant-desktop-app-git
 	options = !lto
-	source = music-assistant-desktop-0.7.2.tar.gz::https://github.com/music-assistant/desktop-app/archive/refs/tags/0.7.2.tar.gz
-	sha256sums = 185bd211e3141a78dace1bd7671b44e7dd141ff3f2fbbc560b92286a91c38c61
+	source = music-assistant-desktop-0.8.0.tar.gz::https://github.com/music-assistant/desktop-app/archive/refs/tags/0.8.0.tar.gz
+	sha256sums = e64e1b2e30cfa085ddf49d35b004d01f4847f5ed0e62b0f836fa04f143bc7874
 
 pkgname = music-assistant-desktop

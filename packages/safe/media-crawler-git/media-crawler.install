@@ -1,0 +1,48 @@
+post_install() {
+  cat <<'EOF'
+
+MediaCrawler is licensed for non-commercial learning and research only.
+Read /usr/share/licenses/media-crawler-git/LICENSE before use.
+
+Run commands from a writable working directory. Data, browser profiles, and
+SQLite databases are stored there:
+  mkdir ~/MediaCrawler && cd ~/MediaCrawler
+  media-crawler --help
+  media-crawler-webui
+
+A systemd service running the Web UI as the "media-crawler" system user is
+installed, but NOT enabled or started — decide that yourself:
+  config:  /etc/media-crawler/media-crawler.conf  (listen host/port)
+  data:    /var/lib/media-crawler
+  start:   systemctl start media-crawler-web
+  boot:    systemctl enable media-crawler-web     (only if you want it)
+
+The Web UI listens on http://127.0.0.1:8080 by default (see the config file
+to change it). The default CDP mode requires a local Chromium-based browser.
+Playwright browser drivers are not bundled.
+EOF
+}
+
+post_upgrade() {
+  post_install
+}
+
+post_remove() {
+  cat <<'EOF'
+
+MediaCrawler data was intentionally kept on removal:
+  service data:  /var/lib/media-crawler
+                 (sqlite_tables.db, data/, browser_data/ with login profiles)
+  config:        /etc/media-crawler/media-crawler.conf
+                 (a backup= file, so pacman left it as .pacsave)
+  CLI data:      the working directory you ran media-crawler from,
+                 e.g. ~/MediaCrawler (data/, browser_data/, sqlite_tables.db)
+  system user:   "media-crawler" (sysusers-managed; left in place)
+
+Remove them yourself if you no longer need them, e.g.:
+  sudo rm -rf /var/lib/media-crawler /etc/media-crawler
+  sudo userdel media-crawler
+  rm -rf ~/MediaCrawler
+
+EOF
+}

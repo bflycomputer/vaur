@@ -1,10 +1,10 @@
 # Maintainer: Byeonghoon Yoo <bhyoo@bhyoo.com>
 
 pkgname=senpi
-pkgver=2026.11.15_4
+pkgver=2026.12.6
 pkgrel=1
 _npmver=${pkgver//_/-}
-_gitver=2026.11.15-4
+_gitver=2026.12.6
 pkgdesc='Opinionated coding agent CLI based on pi'
 arch=('x86_64' 'aarch64')
 url='https://github.com/code-yeongyu/senpi'
@@ -24,7 +24,7 @@ source=(
   "$pkgname-$_npmver-LICENSE::https://raw.githubusercontent.com/code-yeongyu/senpi/v$_gitver/LICENSE"
 )
 noextract=("$pkgname-$_npmver.tgz")
-sha256sums=('202af177bfee2b1a6b6cb21040f413d39b46208a856e565eb711d36683faca6a'
+sha256sums=('07fedf789cfe6034b6378a8210258687f04caf191683e54624cbc91214144bff'
             'b572487f123bf259487f7dab25923af16fecd08ed7a2c50964f393282dba883c')
 
 build() {
@@ -53,6 +53,7 @@ package() {
   # Keep only native helpers matching this Linux architecture.
   local _tui_native="$_target/node_modules/@earendil-works/pi-tui/native"
   local _pty_prebuilds="$_target/node_modules/@earendil-works/pi-pty/native/prebuilds"
+  local _grep_prebuilds="$_target/native/prebuilds"
   local _native_dir
 
   for _native_dir in "$_tui_native"/*; do
@@ -63,7 +64,7 @@ package() {
     [[ -d $_native_dir ]] || continue
     [[ ${_native_dir##*/} == linux-$_native_arch ]] || rm -rf "$_native_dir"
   done
-  for _native_dir in "$_pty_prebuilds"/*; do
+  for _native_dir in "$_pty_prebuilds"/* "$_grep_prebuilds"/*; do
     [[ -d $_native_dir ]] || continue
     [[ ${_native_dir##*/} == linux-$_native_arch ]] || rm -rf "$_native_dir"
   done

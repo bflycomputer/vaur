@@ -1,5 +1,5 @@
 pkgname=superset-bin
-pkgver=2.0.9
+pkgver=2.0.15
 pkgrel=1
 pkgdesc="Code Editor for the AI Agents Era - Run an army of Claude Code, Codex, etc. on your machine"
 arch=(x86_64)
@@ -12,8 +12,8 @@ conflicts=("superset-desktop-bin")
 provides=(superset-desktop)
 
 _appimage="superset-${pkgver}-${arch}.AppImage"
-source=("${_appimage}::https://github.com/ParadevAI/Paradev/releases/download/desktop-v2.0.9/superset-2.0.9-x86_64.AppImage")
-sha256sums=('4f1ffd6ac01b0fa47e4d38e270d78535a60539d2e72f2544d342aa498e0e589d')
+source=("${_appimage}::https://github.com/ParadevAI/Paradev/releases/download/desktop-v2.0.15/paradev-2.0.15-x86_64.AppImage")
+sha256sums=('0b69ae158146f9c891ebe4f8e504c2b677cd9945f514bb6d5bb741c011ca8d35')
 noextract=("${_appimage}")
 
 prepare() {
@@ -34,9 +34,11 @@ package() {
     find . -maxdepth 1 -name '*.desktop' -exec \
         install -Dm644 {} "${pkgdir}/usr/share/applications/superset-desktop.desktop" \;
 
-    sed -i "s|Exec=.*|Exec=superset-desktop %U|" \
+    # Only the first Exec=/Icon= belong to the launcher entry; desktop actions further
+    # down keep their own commands (e.g. `Exec=app --big-picture`).
+    sed -i '0,/^Exec=/s|^Exec=.*|Exec=superset-desktop %U|' \
         "${pkgdir}/usr/share/applications/superset-desktop.desktop"
-    sed -i "s|Icon=.*|Icon=superset-desktop|" \
+    sed -i '0,/^Icon=/s|^Icon=.*|Icon=superset-desktop|' \
         "${pkgdir}/usr/share/applications/superset-desktop.desktop"
     if [ -d usr/share/icons ]; then
         cp -r usr/share/icons "${pkgdir}/usr/share/"

@@ -1,0 +1,33 @@
+# Versions before 2.1 made the service run as a normal user through a drop-in.
+# The daemon now needs root, so that drop-in is removed.
+_drop_old_override() {
+  if [ -f /etc/systemd/system/controlcenter-daemon.service.d/override.conf ] && \
+     grep -q '^User=' /etc/systemd/system/controlcenter-daemon.service.d/override.conf; then
+    rm -f /etc/systemd/system/controlcenter-daemon.service.d/override.conf
+    rmdir /etc/systemd/system/controlcenter-daemon.service.d 2>/dev/null || true
+  fi
+  systemctl daemon-reload
+}
+
+post_install() {
+  _drop_old_override
+  systemctl enable --now controlcenter-daemon.service 2>/dev/null || true
+  echo
+  echo "If the ControlCenter panel runs on this machine, the daemon joins it automatically."
+  echo "For a panel elsewhere, run the join command from Settings -> Nodes -> Add node."
+}
+
+post_upgrade() {
+  _drop_old_override
+  if [ "$(vercmp "$2" 2.1.0)" -lt 0 ]; then
+    echo
+    echo "controlcenter-daemon 2.1 uses signed enrollment. Re-join this node with a new"
+    echo "join command from the panel (Settings -> Nodes -> Add node)."
+  fi
+  systemctl try-restart controlcenter-daemon.service 2>/dev/null || true
+}
+
+post_remove() {
+  rm -rf /etc/systemd/system/controlcenter-daemon.service.d
+  systemctl daemon-reload
+}

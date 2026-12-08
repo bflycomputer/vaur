@@ -1,6 +1,6 @@
 pkgbase = voisu-bin
 	pkgdesc = Voice dictation for Linux desktops (prebuilt binaries)
-	pkgver = 1.5.0
+	pkgver = 1.5.4
 	pkgrel = 1
 	url = https://github.com/Anuraj-Dev/voisu
 	install = voisu-bin.install
@@ -23,9 +23,9 @@ pkgbase = voisu-bin
 	optdepends = libei: direct Delivery of the Transcript into the focused window
 	optdepends = xdg-desktop-portal-kde: portal backend for KDE Plasma
 	optdepends = xdg-desktop-portal-hyprland: portal backend for Hyprland
-	provides = voisu=1.5.0
+	provides = voisu=1.5.4
 	conflicts = voisu
-	source = voisu-bin-1.5.0.tar.gz::https://github.com/Anuraj-Dev/voisu/releases/download/v1.5.0/voisu-1.5.0-x86_64.tar.gz
-	sha256sums = 91f2d698f168220d8123ee31f0204be9c808833b4d2a945272704c8c7c83b4b2
+	source = voisu-bin-1.5.4.tar.gz::https://github.com/Anuraj-Dev/voisu/releases/download/v1.5.4/voisu-1.5.4-x86_64.tar.gz
+	sha256sums = 0aa4ce0c8651f0970fa83260cc03ea06cb11a0a186b71d1e39619f21594a639e
 
 pkgname = voisu-bin

@@ -1,0 +1,25 @@
+pkgbase = rustzone-bin
+	pkgdesc = Native student client for DMU LearningZone (prebuilt binary)
+	pkgver = 0.7.8
+	pkgrel = 1
+	url = https://github.com/qwlp/rustzone
+	arch = x86_64
+	license = MIT
+	depends = fontconfig
+	depends = gcc-libs
+	depends = glibc
+	depends = libxcb
+	depends = libxkbcommon
+	depends = libxkbcommon-x11
+	depends = vulkan-icd-loader
+	depends = xdg-utils
+	optdepends = chromium: 1-click DMU SSO sign-in popup
+	optdepends = libsecret: store DMU credentials in the system keyring
+	optdepends = libnotify: desktop notifications for new grades, slides, and announcements
+	provides = rustzone
+	conflicts = rustzone
+	options = !strip
+	source = rustzone-0.7.8-x86_64.tar.gz::https://github.com/qwlp/rustzone/releases/download/v0.7.8/rustzone-0.7.8-x86_64.tar.gz
+	sha256sums = 89aa6ed9b703e3539f5e415448429f9a89332f5594bee00cf1404880605a3393
+
+pkgname = rustzone-bin

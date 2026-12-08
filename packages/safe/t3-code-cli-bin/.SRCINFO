@@ -1,6 +1,6 @@
 pkgbase = t3-code-cli-bin
 	pkgdesc = Self-contained T3 Code server and command-line interface
-	pkgver = 0.1.11
+	pkgver = 0.1.14
 	pkgrel = 1
 	url = https://github.com/Geequlim/aur-packages/tree/main/packages/t3-code-cli-bin
 	arch = x86_64
@@ -9,11 +9,11 @@ pkgbase = t3-code-cli-bin
 	depends = glibc
 	depends = gcc-libs
 	options = !strip
-	source = LICENSE-0.1.11::https://raw.githubusercontent.com/pingdotgg/t3code/v0.1.11/LICENSE
+	source = LICENSE-0.1.14::https://raw.githubusercontent.com/pingdotgg/t3code/v0.1.14/LICENSE
 	sha256sums = 935d8f2af0c703f9c39517ee57cc4930b19d02d533be930b63f0e82f93614b43
-	source_x86_64 = https://github.com/pingdotgg/t3code/releases/download/v0.1.11/t3-0.1.11-linux-x64.tar.gz
-	sha256sums_x86_64 = 2b691c07f5bcb5adea4a863d5324aae7db21bd6d82280cec7787836dcaa013e1
-	source_aarch64 = https://github.com/pingdotgg/t3code/releases/download/v0.1.11/t3-0.1.11-linux-arm64.tar.gz
-	sha256sums_aarch64 = 7d90a5af032fe0988a616403e0f51a6cb68eff7ed7a84bc40999cc3997dffd71
+	source_x86_64 = https://github.com/pingdotgg/t3code/releases/download/v0.1.14/t3-0.1.14-linux-x64.tar.gz
+	sha256sums_x86_64 = fa7dac81fc43fe23a0fca9aff1dfbbd3aee1c34de8081a5c3055246153ced0d2
+	source_aarch64 = https://github.com/pingdotgg/t3code/releases/download/v0.1.14/t3-0.1.14-linux-arm64.tar.gz
+	sha256sums_aarch64 = 33044030a98677fd09fc47eb2ad01eea166c53416be25fe46269c97fe27c82af
 
 pkgname = t3-code-cli-bin

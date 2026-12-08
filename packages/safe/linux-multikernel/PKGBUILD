@@ -8,11 +8,11 @@ pkgname=(
 )
 # OBS's PKGBUILD parser keeps trailing comments in values: keep these above
 # renovate: datasource=github-tags depName=multikernel/linux
-_mkver=7.0-mk5
+_mkver=7.0.14-mk6
 # renovate: datasource=github-tags depName=multikernel/daxfs
 _daxfsver=0.1.0
 pkgver=${_mkver//-/.}
-pkgrel=3
+pkgrel=2
 pkgdesc='Linux with Multikernel support'
 url='https://multikernel.io'
 arch=(x86_64)
@@ -53,14 +53,27 @@ prepare() {
   echo "-$pkgrel" > localversion.10-pkgrel
   echo "${pkgbase#linux}" > localversion.20-pkgname
 
-  # The in-tree fs/daxfs reads image format v1; kerf writes the v8 format of
-  # standalone daxfs. Swap in its sources, built in so spawned kernels can
+  # Upstream dropped in-tree fs/daxfs in mk6; kerf writes the image format of
+  # standalone daxfs. Import its sources, built in so spawned kernels can
   # mount rootfstype=daxfs without an initrd.
   echo "Importing daxfs $_daxfsver..."
-  rm fs/daxfs/*.[ch]
+  mkdir fs/daxfs
   cp ../daxfs-$_daxfsver/daxfs/*.[ch] ../daxfs-$_daxfsver/include/*.h fs/daxfs/
-  sed -i 's/^daxfs-y :=.*/daxfs-y := super.o inode.o dir.o file.o dax_mem.o validate.o pcache.o overlay.o/' \
-    fs/daxfs/Makefile
+  cat > fs/daxfs/Kconfig <<'EOF'
+config DAXFS
+	tristate "DAX-based filesystem for shared memory"
+	select DMA_SHARED_BUFFER
+	help
+	  Read-only filesystem stored in shared physical memory, backed by a
+	  dma-buf or a raw phys/size region (multikernel container images).
+EOF
+  cat > fs/daxfs/Makefile <<'EOF'
+# SPDX-License-Identifier: GPL-2.0
+obj-$(CONFIG_DAXFS) += daxfs.o
+daxfs-y := super.o inode.o dir.o file.o dax_mem.o validate.o pcache.o overlay.o
+EOF
+  sed -i '/^source "fs\/cramfs\/Kconfig"/a source "fs/daxfs/Kconfig"' fs/Kconfig
+  echo 'obj-$(CONFIG_DAXFS)		+= daxfs/' >> fs/Makefile
 
   echo "Setting config..."
   cp ../config.$CARCH .config
@@ -228,6 +241,6 @@ for _p in "${pkgname[@]}"; do
     _package${_p#$pkgbase}
   }"
 done
-sha256sums=('7edf4d86e95dd22e0ec2993125fbb6d9b845b67a6f5f8a10a7cf8d7758a874a3'
+sha256sums=('42c7e0350b645cafe94aa1b94090483b2f509da5a8a447643c1e96e84b9d5c0d'
             'd9e0f9b5aee1f1a707f9b09bac9222a21ab34afebf10eedbbb1554ed69d970ed')
-sha256sums_x86_64=('75366b057ddfafeb2c02a902aebdcbeb36ddcd56de74c82b1eadf4fac308555a')
+sha256sums_x86_64=('12251abdfbf575c46b9daa4a78b1aa75f5abab7fc67307b1f7a9ee1222f5b75f')

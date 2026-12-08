@@ -6,7 +6,7 @@ _appname=${_gitname}
 pkgname=${_gitname}-bin
 pkgdesc="End-to-end test runner for CLI tools"
 
-pkgver=0.26.1
+pkgver=0.33.0
 pkgrel=1
 _gitversion=v${pkgver}
 
@@ -29,9 +29,9 @@ _pkgsrc="${_gitname}-${pkgver}"
 source=("${_pkgsrc}-checksums.txt::${_ghurl}/releases/download/${_gitversion}/checksums.txt")
 source_x86_64=("${_pkgsrc}-${arch[0]}.tgz::${_ghurl}/releases/download/${_gitversion}/${_pkgsrc//-/_}_${_barch[0]}.tar.gz")
 source_aarch64=("${_pkgsrc}-${arch[1]}.tgz::${_ghurl}/releases/download/${_gitversion}/${_pkgsrc//-/_}_${_barch[1]}.tar.gz")
-sha256sums=('4187c8a876fc234e37f8ee10aa36f69e521690dde97d9bb8b8b6c12ab7fcfecd')
-sha256sums_x86_64=('19716175f52b40fffc866a3be709b246a74c6276112f17d92900ebdcf136ef74')
-sha256sums_aarch64=('cb969e0b54741425959ae3ee9164e363ce7e275eb5b59c7b9e8ba948825b5d8e')
+sha256sums=('bde0b3b5515465c91f02f26bc1e62b4bb0249eb3c980855e280640df9e055aa4')
+sha256sums_x86_64=('fdf6ecaf34e6c7180da8265798efc222162d68766fc66843625160642516d736')
+sha256sums_aarch64=('9c2752e66a5f48bc6484f5058fd1426428e2ff8dd17499e07027e1277feeb7f2')
 
 
 verify() {
@@ -47,7 +47,7 @@ verify() {
 prepare() {
 	cd "${srcdir}/" || exit
 
-	rm -rf git && git clone -n --depth=1 --filter=tree:0 "${_ghurl}" git
+	rm -rf git && git clone -q -n --depth=1 --filter=tree:0 --branch "${_gitversion}" "${_ghurl}" git
 
 	cd git && git sparse-checkout set --no-cone /examples && git checkout
 

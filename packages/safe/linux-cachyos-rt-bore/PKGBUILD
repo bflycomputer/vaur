@@ -156,11 +156,11 @@ fi
 
 pkgbase="linux-$_pkgsuffix"
 _major=7.3
-_minor=6
+_minor=7
 #_minorc=$((_minor+1))
 #_rcver=rc8
 pkgver=${_major}.${_minor}
-_tagrel=1
+_tagrel=2
 pkgrel=1
 #_stable=${_major}.${_minor}
 _stable=${_major}
@@ -804,7 +804,7 @@ for _p in "${pkgname[@]}"; do
     }"
 done
 
-b2sums=('67e2a98ad5df5469afae493c34a3f2155932abb94b16c016a8782790bf3a305f91c03b126555294bd4f88d74952bb997f4839b5769980dafbcad08d0579ac7ea'
+b2sums=('419c407abe8f7c67e4aac300cef906a421addc873c760724d7a2a6306af5be3d3a34e9b6f8fb54a8dcd494fa347112e50debdd92c43f87694ce256845c414e17'
         'SKIP'
         'e6fc382da6b317f14b0ffe1e22e120ea8c9efa03a95ee58360765629b7b81f89e98f04349134232215ae0ff8aa10c2200a7551a3c3aeb1e5d1fb1e4c5673f0e9'
         '355a279dea4edf0148cc6499b770bb6d07c55623ea334e6b0db52eba746454d5afafe58bbcf357c9bc53aaa1319a610cd167dba77f6c866835077aed85a2d45c'

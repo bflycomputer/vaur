@@ -1,5 +1,5 @@
 pkgname=tempesta
-pkgver=0.4.5
+pkgver=0.5.2
 pkgrel=1
 pkgdesc="The fastest and lightest bookmark manager CLI written in Rust"
 arch=('x86_64' 'aarch64')
@@ -9,7 +9,7 @@ depends=('glibc')
 makedepends=('rust')
 
 source=("$pkgname-$pkgver.tar.gz::https://codeload.github.com/x71c9/$pkgname/tar.gz/refs/tags/v$pkgver")
-sha256sums=("6f27926204189a5aa31ddcdec5863fb36701d87166f990e7ca4da5ebc94114f0")
+sha256sums=("84d3075f25347f915128736bc936a3130452d7d323cd3d304e7d05d5bea9b880")
 
 prepare() {
   cd "$pkgname-$pkgver"

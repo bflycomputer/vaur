@@ -1,12 +1,12 @@
 pkgbase = daftar-bin
 	pkgdesc = A native GTK app and a command line for an Obsidian vault in a Git repository
-	pkgver = 0.31.0
+	pkgver = 0.37.2
 	pkgrel = 1
-	url = https://github.com/parham-alvani/notes-linux
+	url = https://github.com/elcuaderno/daftar-linux
 	arch = x86_64
 	license = GPL-3.0-only
 	depends = gtk4
-	depends = libadwaita
+	depends = libadwaita>=1.7
 	depends = webkitgtk-6.0
 	depends = gtksourceview5
 	depends = vte4
@@ -27,9 +27,9 @@ pkgbase = daftar-bin
 	conflicts = daftar
 	conflicts = daftar-cli
 	conflicts = daftar-cli-bin
-	source = https://github.com/parham-alvani/notes-linux/releases/download/v0.31.0/daftar-0.31.0-x86_64.tar.gz
-	source = LICENSE-0.31.0::https://raw.githubusercontent.com/parham-alvani/notes-linux/v0.31.0/LICENSE
-	sha256sums = 01f9e2c0e1fb70490809d26d54d40aacdbed15c3e7568be9d8663e6b4430c1cd
+	source = https://github.com/elcuaderno/daftar-linux/releases/download/v0.37.2/daftar-0.37.2-x86_64.tar.gz
+	source = LICENSE-0.37.2::https://raw.githubusercontent.com/elcuaderno/daftar-linux/v0.37.2/LICENSE
+	sha256sums = cc1dc5feb450661ecae929040c71177caff74adce57114efd4612beaeb8dd5e6
 	sha256sums = 3972dc9744f6499f0f9b2dbf76696f2ae7ad8af9b23dde66d6af86c9dfb36986
 
 pkgname = daftar-bin

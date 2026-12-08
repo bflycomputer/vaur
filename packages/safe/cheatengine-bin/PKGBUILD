@@ -1,7 +1,7 @@
 # Maintainer: Yakov Till <yakov.till@gmail.com>
 pkgname=cheatengine-bin
-pkgver=7.7.1
-pkgrel=1
+pkgver=7.7.3
+pkgrel=3
 pkgdesc="Memory scanner/debugger for game hacking and reverse engineering"
 arch=('x86_64')
 url="https://cheatengine.org"
@@ -13,7 +13,7 @@ conflicts=('cheatengine')
 options=('!strip' '!debug')
 source=("CheatEngineLinux${pkgver//./}.zip::https://cheatengine.org/download/CheatEngineLinux${pkgver//./}.zip"
         "user-overlay.lua")
-sha256sums=('0fb0d9043ae856acde03b5b871a2f3627ebcf674aeacd045f86d56d91a07f177'
+sha256sums=('55cae2e853200c1f63e46f0b4a968173f8e2f1052d58cab1fcffe2fc080a33ee'
             '7b0341d55bb5e16d473783eb7a5ab29552e3a91ab3f9a3f0aa9f79cebafe29c5')
 
 _instdir="usr/lib/cheatengine"
@@ -29,7 +29,7 @@ package() {
     # Bundled shared libraries (RUNPATH=$ORIGIN + dlopen from CWD)
     for lib in libQt6Pas.so.6 liblua53.so libtcc-64.so libtcc-64-windows.so libtcc-32.so libtcc-32-windows.so libtcc-arm64.so \
                libcrypt.so.1.1.0 libcrypto.so.1.1 libssl.so.1.1 \
-               libceapi.so libceserver-extension_x86_64_linux.so libceserver-extension_x86_linux.so libceserver-extension_i386_linux.so; do
+               libceapi.so libceserver-extension_linux_x86_64.so libceserver-extension_linux_x86.so; do
         install -Dm755 "$lib" "${pkgdir}/${_instdir}/$lib"
     done
 
@@ -44,6 +44,11 @@ package() {
          -type f -exec chmod 644 {} +
     find "${pkgdir}/${_instdir}"/{autorun,Extensions,languages,badassets,lua,include} \
          -type f -name '*.so' -exec chmod 755 {} +
+
+    # The translation loader resolves Languages/<code>/, while the language scanner and
+    # the upstream archive use languages/. A case-sensitive filesystem can hold only one
+    # spelling, and without the link no translation is ever found.
+    ln -s languages "${pkgdir}/${_instdir}/Languages"
 
     # Config and data files
     install -Dm644 main.lua "${pkgdir}/${_instdir}/main.lua"
@@ -63,6 +68,21 @@ package() {
 #!/bin/sh
 pkgdir=/usr/lib/cheatengine
 userdir="${XDG_DATA_HOME:-$HOME/.local/share}/cheatengine"
+
+# Cheat Engine takes the language code from -l/--LANG/--lang, else from the LANG variable,
+# and appends it verbatim to Languages/. A locale value carries a codeset (de_DE.UTF-8)
+# that never matches a folder name, so pass the stripped form when a translation for it
+# exists. An explicit language argument wins. The in-application selector cannot: it
+# writes Languages/language.ini, which this read-only install tree cannot accept.
+for arg in "$@"; do
+    case "$arg" in --LANG|--lang|-l) lang_given=1 ;; esac
+done
+if [ -z "${lang_given:-}" ]; then
+    lang="${LC_ALL:-${LC_MESSAGES:-${LANG:-}}}"
+    lang="${lang%%@*}"
+    lang="${lang%%.*}"
+    [ -n "$lang" ] && [ -d "$pkgdir/languages/$lang" ] && set -- "$@" --LANG "$lang"
+fi
 
 if mkdir -p "$userdir/autorun" 2>/dev/null; then
     # .so symlinks for CWD-relative dlopen; never touch user-placed files/links
@@ -126,6 +146,8 @@ open('icon.png','wb').write(d[best[0]:best[0]+best[1]])
 }
 
 latestver() {
-    curl -fsSL https://cheatengine.org/downloads.php |
-        grep -aoP 'Download Cheat Engine \K[0-9]+(\.[0-9]+)+(?= For Linux)'
+    # The downloads page keeps the old Linux version label after a release;
+    # the version endpoint is what the client itself checks for updates.
+    curl -fsSL https://cheatengine.org/latestversion2.txt |
+        sed -n '3{s/\r$//;p;}'
 }

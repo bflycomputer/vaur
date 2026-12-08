@@ -1,0 +1,17 @@
+pkgbase = go-avahi-cname-bin
+	pkgdesc = Publish mDNS subdomains for your machine
+	pkgver = 3.0.0
+	pkgrel = 1
+	url = https://github.com/grishy/go-avahi-cname
+	arch = x86_64
+	arch = aarch64
+	license = MIT
+	provides = go-avahi-cname
+	conflicts = go-avahi-cname
+	options = !debug
+	source_x86_64 = go-avahi-cname-bin-3.0.0-x86_64.tar.gz::https://github.com/grishy/go-avahi-cname/releases/download/v3.0.0/go-avahi-cname_3.0.0_linux_amd64.tar.gz
+	sha256sums_x86_64 = 8e02b0764f88b1cb3f127c3520a1bf5ed572b24c0cfeb77f9df1889647fb23bd
+	source_aarch64 = go-avahi-cname-bin-3.0.0-aarch64.tar.gz::https://github.com/grishy/go-avahi-cname/releases/download/v3.0.0/go-avahi-cname_3.0.0_linux_arm64.tar.gz
+	sha256sums_aarch64 = 0128022c78c26681627d7837721f583220b3e36dba40b4f5ed7b570a839ca35b
+
+pkgname = go-avahi-cname-bin

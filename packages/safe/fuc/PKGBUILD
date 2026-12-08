@@ -2,23 +2,28 @@
 # Contributor: Antoine Lubineau <antoine@lubignon.info>
 
 pkgname=fuc
-pkgver=3.1.0
+pkgver=3.2.1
 pkgrel=1
 pkgdesc="Modern, performance focused unix commands"
 arch=('x86_64')
 url="https://github.com/SUPERCILEX/fuc"
 license=('Apache-2.0')
-depends=('gcc-libs')
-makedepends=('cargo')
-checkdepends=('cargo')
+depends=(
+	'glibc'
+	'libgcc'
+)
+makedepends=(
+	'cargo'
+	'rust'
+)
 source=("$pkgname-$pkgver.tar.gz::https://github.com/SUPERCILEX/fuc/archive/refs/tags/${pkgver}.tar.gz")
-sha256sums=('cfc1faaec08e7b2a5aec124abea12a8779cf7c2da937931964112210d2bdb576')
+sha256sums=('c9ee5227aa7344fae0444ff8d1da0c6f74240fea7226796dffc2438cc581aed3')
 
 _commands=('cpz' 'rmz')
 
 prepare() {
 	cd "$pkgname-$pkgver"
-	cargo fetch --locked --target "$(rustc -vV | sed -n 's/host: //p')"
+	cargo fetch --locked --target "$(rustc --print host-tuple)"
 	# Yeah, right
 	export RUSTC_BOOTSTRAP=1
 }

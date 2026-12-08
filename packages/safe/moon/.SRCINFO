@@ -1,17 +1,17 @@
 pkgbase = moon
 	pkgdesc = Task runner and repo management tool for the web ecosystem
-	pkgver = 2.6.5
+	pkgver = 2.6.8
 	pkgrel = 1
 	url = https://github.com/moonrepo/moon
 	arch = x86_64
 	arch = aarch64
 	license = MIT
-	makedepends = cargo
+	makedepends = rustup
 	makedepends = cmake
 	makedepends = protobuf
 	depends = glibc
 	depends = libgcc
-	source = moon-2.6.5.tar.gz::https://github.com/moonrepo/moon/archive/v2.6.5.tar.gz
-	sha256sums = 9d59064a3dc6e9356226a073f7d9bc95ce23755f8080268833c780784254cab8
+	source = moon-2.6.8.tar.gz::https://github.com/moonrepo/moon/archive/v2.6.8.tar.gz
+	sha256sums = ca8d1d03c3b607f7ae29bfb71253874b0911230586f0b017819f2f61d2d911ed
 
 pkgname = moon

@@ -1,0 +1,17 @@
+pkgbase = proxxx-bin
+	pkgdesc = TUI and CLI for Proxmox VE and Proxmox Backup Server
+	pkgver = 0.19.2
+	pkgrel = 1
+	url = https://github.com/fabriziosalmi/proxxx
+	arch = x86_64
+	arch = aarch64
+	license = MIT
+	provides = proxxx
+	conflicts = proxxx
+	options = !debug
+	source_x86_64 = proxxx-bin-0.19.2-x86_64.tar.gz::https://github.com/fabriziosalmi/proxxx/releases/download/v0.19.2/proxxx-0.19.2-x86_64-unknown-linux-musl.tar.gz
+	sha256sums_x86_64 = 9d76fa7a7f9b318c03568efc86bedfa0a74df9ef940ab0cc420634e0be423f9e
+	source_aarch64 = proxxx-bin-0.19.2-aarch64.tar.gz::https://github.com/fabriziosalmi/proxxx/releases/download/v0.19.2/proxxx-0.19.2-aarch64-unknown-linux-musl.tar.gz
+	sha256sums_aarch64 = 18dad461357ccbc508a6ae0cb1e3ed009ebad6a69a427292cdf480f91536deab
+
+pkgname = proxxx-bin

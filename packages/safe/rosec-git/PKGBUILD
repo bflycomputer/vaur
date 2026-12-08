@@ -7,16 +7,17 @@
 # Bitwarden (PM and SM), Proton Pass, KeePassXC, GNOME Keyring, and custom WASM plugins. It includes
 # an SSH agent with FUSE-mounted key files and PAM auto-unlock support.
 #
-# The release workflow renders this file by substituting 0.0.40.
+# The AUR publishing workflow renders this file by substituting 0.1.0.
 # At build time, pkgver() overrides the static version with the actual
 # git-derived version.
 
 pkgname=rosec-git
-pkgver=0.0.40
+pkgver=0.1.0
 pkgrel=1
 pkgdesc="Multi-provider Secret Service daemon with SSH agent, FUSE mount, and PAM unlock (git)"
 arch=('x86_64' 'aarch64')
 url="https://github.com/jmylchreest/rosec"
+backup=('etc/pam.d/rosec-enroll')
 license=('MIT' 'GPL-3.0-or-later')
 # Disable GCC LTO: makepkg appends -flto=auto to CFLAGS which produces
 # GCC LTO IR in vendored C static libs (zstd, ittapi, wasmtime helpers).
@@ -34,13 +35,14 @@ makedepends=(
     'pam'
 )
 optdepends=(
+    'libfido2: unlock vaults and offline snapshots with a USB security key'
     'fuse3: SSH key FUSE filesystem at $XDG_RUNTIME_DIR/rosec/ssh'
     'openssh: SSH agent support'
     'libnotify: desktop notifications on lock/unlock'
     'rosec-uhid-bin: FIDO2/WebAuthn virtual authenticator (serve passkeys to browsers)'
 )
 provides=(
-    'rosec'
+    "rosec=${pkgver}"
     'org.freedesktop.secrets'
     'rosec-provider-bitwarden-pm'
     'rosec-provider-bitwarden-sm'
@@ -83,7 +85,7 @@ pkgver() {
     #   0.0.6 < 0.0.7dev1 < 0.0.7dev5 < 0.0.7 < 0.0.8dev1
     # This gives correct prerelease ordering for free.
     local describe
-    describe=$(git describe --tags --long --match 'v[0-9]*')
+    describe=$(git describe --tags --long --match 'v[0-9]*.[0-9]*.[0-9]*' --exclude '*-*' --exclude '*+*' 2>/dev/null || true)
     if [[ $describe =~ ^v([0-9]+)\.([0-9]+)\.([0-9]+)-([0-9]+)-g([a-f0-9]+)$ ]]; then
         local major=${BASH_REMATCH[1]}
         local minor=${BASH_REMATCH[2]}
@@ -152,21 +154,25 @@ build() {
         bundles+=(--bundle "${crate}/target/wasm32-wasip1/release/${wasm}"
             "${crate}/${wasm}.policy.toml" "/usr/lib/rosec/providers/${wasm}")
     done
-    python contrib/packaged-providers.py "${bundles[@]}" > "${srcdir}/packaged-providers.json"
+    cargo run --quiet --locked --target host-tuple -p rosec-tools --no-default-features --bin rosec-package-wasm -- manifest "${bundles[@]}" > "${srcdir}/packaged-providers.json"
     export ROSEC_PACKAGED_PROVIDERS="${srcdir}/packaged-providers.json"
     cargo build --release --locked --bin rosecd --bin rosec --bin rosec-prompt --bin rosec-pam-unlock
 
     make -C contrib/pam
-
-    cd "${srcdir}/${pkgname}"
-    python contrib/package-protonpass.py --version "${pkgver}" \
-        --output "${srcdir}/protonpass-materials" --notices-only
 }
 
 check() {
     cd "${srcdir}/${pkgname}"
     export ROSEC_PACKAGED_PROVIDERS="${srcdir}/packaged-providers.json"
-    dbus-run-session -- cargo test --release --locked --workspace
+    local -a excluded_crates=(
+        rosec-uhid # AUR: rosec-uhid-git, rosec-uhid-bin
+    )
+    local -a exclude_args=()
+    local crate
+    for crate in "${excluded_crates[@]}"; do
+        exclude_args+=(--exclude "$crate")
+    done
+    dbus-run-session -- cargo test --release --locked --workspace "${exclude_args[@]}"
 }
 
 package() {
@@ -184,6 +190,8 @@ package() {
     # PAM module (native .so — stashes password in auth, forks helper in session)
     install -Dm755 contrib/pam/pam_rosec.so \
         "${pkgdir}/usr/lib/security/pam_rosec.so"
+
+    make -C contrib/pam DESTDIR="${pkgdir}" install-identity install-enrollment
 
     # PAM config snippet (include from /etc/pam.d/system-local-login or screen locker)
     install -Dm644 contrib/pam/rosec \
@@ -215,9 +223,7 @@ package() {
         "${pkgdir}/usr/lib/rosec/providers/rosec_protonpass.wasm"
     install -Dm644 rosec-protonpass/rosec_protonpass.wasm.policy.toml \
         "${pkgdir}/usr/lib/rosec/providers/rosec_protonpass.wasm.policy.toml"
-    install -dm755 "${pkgdir}/usr/share/licenses/${pkgname}/protonpass"
-    cp -r "${srcdir}/protonpass-materials/notices/." \
-        "${pkgdir}/usr/share/licenses/${pkgname}/protonpass/"
+    python contrib/protonpass-notices.py "${pkgdir}/usr/share/licenses/${pkgname}/protonpass"
 
     # Service activation files are generated at runtime by `rosec enable`
     # with the correct binary paths — no static copies shipped.

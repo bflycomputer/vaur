@@ -1,6 +1,6 @@
 pkgbase = libdigidocpp
 	pkgdesc = Library for creating, signing and verification of digitally signed documents, according to XAdES and XML-DSIG standards
-	pkgver = 4.5.1.8428
+	pkgver = 4.6.0.0.r39.g7ee5133
 	pkgrel = 1
 	url = https://www.id.ee/
 	arch = x86_64
@@ -13,10 +13,8 @@ pkgbase = libdigidocpp
 	depends = libxml2
 	depends = libxslt
 	depends = xmlsec
-	source = libdigidocpp-4.5.1.8428::git+https://github.com/open-eid/libdigidocpp.git?signed#tag=v4.5.1
-	source = open-eid-cmake::git+https://github.com/open-eid/cmake.git
+	source = libdigidocpp-4.6.0.0.r39.g7ee5133::git+https://github.com/open-eid/libdigidocpp.git?#commit=7ee5133
 	validpgpkeys = D1EBC666EFCBFBD3CFC2EBAA90C0B5E75C3B195D
-	sha256sums = 7702708c68d5013e40edf0053cd291ebbed0263f6a3a782bf4a69cacc9f36760
-	sha256sums = SKIP
+	sha256sums = 0a4efd62d145b08c05b13a29fff337c3fe9a3d1d0329c68d7f09a54e430dd85a
 
 pkgname = libdigidocpp

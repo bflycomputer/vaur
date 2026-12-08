@@ -1,0 +1,20 @@
+pkgbase = playit
+	pkgdesc = Tool to make your locally running game server public
+	pkgver = 2.1.0
+	pkgrel = 1
+	url = https://playit.gg
+	install = playit.install
+	arch = x86_64
+	arch = aarch64
+	arch = armv7h
+	arch = i686
+	license = BSD-2-Clause
+	makedepends = cargo
+	depends = logrotate
+	conflicts = playit-bin
+	conflicts = playit-bin-debug
+	options = !lto
+	source = playit-2.1.0.tar.gz::https://github.com/playit-cloud/playit-agent/archive/refs/tags/v2.1.0.tar.gz
+	sha256sums = c3b1a58c638dc4a67be338418cb117b9ae28d9e9e94d7be1e943969170fce765
+
+pkgname = playit

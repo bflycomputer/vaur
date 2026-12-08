@@ -2,27 +2,29 @@
 
 pkgbase=videoduplicatefinder-git
 pkgname=("videoduplicatefinder-git" "videoduplicatefinder-cli-git" "videoduplicatefinder-webui-git")
-pkgver=4.1.1.r6.g4ab0e82
+pkgver=4.1.1.r21.ge2e163e
 pkgrel=1
 _pkgdesc="Video Duplicate Finder is a cross-platform software to find duplicated video (and image) files on hard disk based on similiarity"
 arch=('x86_64')
 url="https://github.com/0x90d/videoduplicatefinder"
 license=('AGPL-3.0-or-later')
-_dotnetver='10.0'
+_dotnetver='11.0'
 _depends=(
     'ffmpeg'
-    "dotnet-runtime-${_dotnetver}"
+    "dotnet-runtime=${_dotnetver}"
 )
 depends=(
     "${_depends[@]}"
 )
 makedepends=(
     'git'
-    "aspnet-targeting-pack-${_dotnetver}"
-    "dotnet-sdk-${_dotnetver}"
+    "aspnet-targeting-pack=${_dotnetver}"
+    "dotnet-sdk=${_dotnetver}"
 )
-source=("git+${url}.git")
-sha256sums=('SKIP')
+source=("git+${url}.git"
+        'VDF.Web')
+sha256sums=('SKIP'
+            '01d2a2104970b78bda5833eb96a98beab574eb1e01730611c642f097e9ec7fb8')
 
 pkgver() {
     cd "videoduplicatefinder"
@@ -93,7 +95,7 @@ package_videoduplicatefinder-webui-git() {
 
     depends=(
         "${_depends[@]}"
-        "aspnet-runtime-${_dotnetver}"
+        "aspnet-runtime=${_dotnetver}"
     )
 
     find . -type d -exec install -d -m 755 {} "${pkgdir}/opt/videoduplicatefinder-webui/{}" \;
@@ -104,9 +106,11 @@ package_videoduplicatefinder-webui-git() {
     install -d -m 755 "${pkgdir}/usr/bin"
 
     # Need to cd to /opt/videoduplicatefinder-webui, won't run otherwise.
-    echo "#!/usr/bin/env bash" > "${pkgdir}/usr/bin/VDF.Web"
-    echo "trap 'popd > /dev/null 2>&1' EXIT" >> "${pkgdir}/usr/bin/VDF.Web"
-    echo "pushd /opt/videoduplicatefinder-webui > /dev/null 2>&1" >> "${pkgdir}/usr/bin/VDF.Web"
-    echo "./VDF.Web" >> "${pkgdir}/usr/bin/VDF.Web"
+    cat << EOF > "${pkgdir}/usr/bin/VDF.Web"
+#!/bin/sh
+cd /opt/videoduplicatefinder-webui
+exec ./VDF.Web
+EOF
+
     chmod +x "${pkgdir}/usr/bin/VDF.Web"
 }

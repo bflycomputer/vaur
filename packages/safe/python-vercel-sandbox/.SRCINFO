@@ -1,6 +1,6 @@
 pkgbase = python-vercel-sandbox
 	pkgdesc = Python SDK for Vercel Sandbox.
-	pkgver = 1.0.0
+	pkgver = 1.3.0
 	pkgrel = 1
 	url = https://github.com/vercel/vercel-py/tree/main/src/vercel-sandbox
 	arch = any
@@ -15,12 +15,14 @@ pkgbase = python-vercel-sandbox
 	makedepends = python-installer
 	depends = python
 	depends = python-vercel-internal-core
+	depends = python-vercel-drives
 	depends = python-vercel-oidc
 	depends = python-anyio
+	depends = python-cbor2
 	depends = python-httpx2
 	depends = python-wsproto
 	depends = python-pydantic
-	source = vercel-sandbox-1.0.0.tar.gz::https://github.com/vercel/vercel-py/archive/refs/tags/vercel-sandbox-v1.0.0.tar.gz
-	sha256sums = 7f9bed1a8b786504242afb1739945bc3c8a0f30a0936d8ccd4d885dd442685bd
+	source = vercel-sandbox-1.3.0.tar.gz::https://github.com/vercel/vercel-py/archive/refs/tags/vercel-sandbox-v1.3.0.tar.gz
+	sha256sums = 80fc3940af6ab9a06f100b37423f41968402f3f038611b95c115c1574c1b148c
 
 pkgname = python-vercel-sandbox

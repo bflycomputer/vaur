@@ -1,6 +1,6 @@
 pkgbase = dsh-desktop-git
 	pkgdesc = Cross-platform desktop shell for DeepSeek Harness: local Agent runtime, model providers, mobile phone pairing, editable PPTX generation (Linux build without the bundled Office runtime)
-	pkgver = 0.14.0
+	pkgver = 0.15.0
 	pkgrel = 1
 	url = https://github.com/dataelement/dsh-desktop
 	install = dsh-desktop-git.install
@@ -8,8 +8,10 @@ pkgbase = dsh-desktop-git
 	license = MIT
 	makedepends = git
 	makedepends = imagemagick
+	makedepends = node-gyp
 	makedepends = nodejs>=22
 	makedepends = npm
+	makedepends = python
 	depends = alsa-lib
 	depends = at-spi2-core
 	depends = brotli
@@ -28,6 +30,7 @@ pkgbase = dsh-desktop-git
 	depends = libnotify
 	depends = libpulse
 	depends = libsecret
+	depends = libvips
 	depends = libxcomposite
 	depends = libxdamage
 	depends = libxkbcommon

@@ -3,13 +3,13 @@
 # Contributor: Jonas Heinrich <onny@project-insanity.org>
 
 pkgname=invoiceninja
-pkgver=5.13.53
-pkgrel=4
+pkgver=5.14.1
+pkgrel=1
 pkgdesc='Invoices, Expenses and Tasks built with Laravel and Flutter'
 url='https://www.invoiceninja.com/'
 license=('ELv2')
 arch=('any')
-depends=('php' 'php-gd')
+depends=('php' 'php-gd' 'php-sodium')
 makedepends=('git' 'composer' 'nodejs' 'npm' 'tar')
 optdepends=(
   'mariadb: database'

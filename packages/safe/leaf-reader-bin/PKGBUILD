@@ -1,7 +1,7 @@
 # Maintainer: Yusuf Aktepe <yusuf@yusufaktepe.com>
 
 pkgname=leaf-reader-bin
-pkgver=0.16.2
+pkgver=0.20.5
 pkgrel=1
 pkgdesc="Read PDFs, markdown files and web articles in the terminal"
 arch=('x86_64' 'aarch64')
@@ -12,8 +12,8 @@ depends=('glibc' 'gcc-libs' 'alsa-lib')
 _url_raw="https://raw.githubusercontent.com/DeepanshuMishraa/leaf/v$pkgver"
 
 source=(
-    "leaf.zsh::$_url_raw/completions/_leaf"
-    "leaf.fish::$_url_raw/completions/leaf.fish"
+    "leaf-$pkgver.zsh::$_url_raw/completions/_leaf"
+    "leaf-$pkgver.fish::$_url_raw/completions/leaf.fish"
 )
 
 source_x86_64=(
@@ -24,14 +24,14 @@ source_aarch64=(
     "$pkgname-$pkgver-aarch64.tar.gz::$url/releases/download/v$pkgver/leaf-aarch64-unknown-linux-gnu.tar.gz"
 )
 
-sha256sums=('123787a91b78b35721c7fd06971875a30dfbd392027ba8cb137d3c4734c0822d'
-            '5f1a20f1e044ae6079e3d55bba8576be556faf560ce53aee1bfc13ca79da96bd')
-sha256sums_x86_64=('6c15e39753df1c4aeb85c2db246ed612ee042951586d923cd10e91d45167c1bf')
-sha256sums_aarch64=('a61edb00d513324f7d5ecfe50666ac705ad2a67df37b4123ce0e40063c80176e')
+sha256sums=('19f709f96eeff635505fd42dd758bfc0307fa9094dc11c36cba2e5a908bd960c'
+            '44a166fa8813c3f9d020631b42375c0822d8d4f9b1186c0a3c516d65df7239ea')
+sha256sums_x86_64=('ab237c6b20556e4f2c2260a9cd3759ee8284ceedce8e487b5f6a0bdfe6c51b73')
+sha256sums_aarch64=('63f07f5f1567673b2e442f92805eef1a45ec1a5ae30b305fc52cf62db81ac38c')
 
 package() {
     install -Dm755 "$srcdir/leaf" "$pkgdir/usr/bin/leaf"
     install -Dm644 "$srcdir/LICENSE" "$pkgdir/usr/share/licenses/$pkgname/LICENSE"
-    install -Dm644 "$srcdir/leaf.zsh" "$pkgdir/usr/share/zsh/site-functions/_leaf"
-    install -Dm644 "$srcdir/leaf.fish" "$pkgdir/usr/share/fish/vendor_completions.d/leaf.fish"
+    install -Dm644 "$srcdir/leaf-$pkgver.zsh" "$pkgdir/usr/share/zsh/site-functions/_leaf"
+    install -Dm644 "$srcdir/leaf-$pkgver.fish" "$pkgdir/usr/share/fish/vendor_completions.d/leaf.fish"
 }

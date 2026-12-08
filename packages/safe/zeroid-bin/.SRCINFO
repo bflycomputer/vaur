@@ -1,0 +1,17 @@
+pkgbase = zeroid-bin
+	pkgdesc = Identity management for autonomous AI agents
+	pkgver = 1.41.1
+	pkgrel = 1
+	url = https://github.com/highflame-ai/zeroid
+	arch = x86_64
+	arch = aarch64
+	license = Apache-2.0
+	provides = zeroid
+	conflicts = zeroid
+	options = !debug
+	source_x86_64 = zeroid-bin-1.41.1-x86_64.tar.gz::https://github.com/highflame-ai/zeroid/releases/download/v1.41.1/zeroid_1.41.1_linux_amd64.tar.gz
+	sha256sums_x86_64 = 45fa102856f51f0c41cad774c768cb712fb0a8503afbb1f94fca72ab0de8d6a3
+	source_aarch64 = zeroid-bin-1.41.1-aarch64.tar.gz::https://github.com/highflame-ai/zeroid/releases/download/v1.41.1/zeroid_1.41.1_linux_arm64.tar.gz
+	sha256sums_aarch64 = 45e39db30c16c88d5bc95197bf9edcd699d66eb5fdad226b12a39a7ceff87961
+
+pkgname = zeroid-bin

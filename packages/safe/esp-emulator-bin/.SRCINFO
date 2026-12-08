@@ -1,0 +1,19 @@
+pkgbase = esp-emulator-bin
+	pkgdesc = Emulator for ESP32 series SoCs
+	pkgver = 1.4.0
+	pkgrel = 1
+	url = https://github.com/espressif/esp-emulator
+	arch = x86_64
+	arch = aarch64
+	license = Apache-2.0
+	provides = esp-emulator
+	conflicts = esp-emulator
+	options = !debug
+	source = esp-emulator-bin-1.4.0-LICENSE::https://raw.githubusercontent.com/espressif/esp-emulator/v1.4.0/LICENSE
+	sha256sums = c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4
+	source_x86_64 = esp-emulator-bin-1.4.0-x86_64.tar.gz::https://github.com/espressif/esp-emulator/releases/download/v1.4.0/esp-emu-1.4.0-x86_64-unknown-linux-gnu.tar.gz
+	sha256sums_x86_64 = d08a3370075530d305dd60aa6ad032c818e7357fdfcc779c15768d688c76e66a
+	source_aarch64 = esp-emulator-bin-1.4.0-aarch64.tar.gz::https://github.com/espressif/esp-emulator/releases/download/v1.4.0/esp-emu-1.4.0-aarch64-unknown-linux-gnu.tar.gz
+	sha256sums_aarch64 = 7f9aa7fe85827109eb32af75aba95533df40fd5af709d7a403e3cbec0272af63
+
+pkgname = esp-emulator-bin

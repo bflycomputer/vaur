@@ -1,0 +1,25 @@
+pkgbase = opensave-bin
+	pkgdesc = Peer-to-peer game save sync
+	pkgver = 2.5.0
+	pkgrel = 1
+	url = https://github.com/Liquid-co/OpenSave
+	arch = x86_64
+	arch = aarch64
+	license = MIT
+	depends = gdk-pixbuf2
+	depends = glib2
+	depends = glibc
+	depends = gtk3
+	depends = libsoup3
+	depends = webkit2gtk-4.1
+	provides = opensave
+	conflicts = opensave
+	options = !debug
+	source = opensave-bin-2.5.0-LICENSE::https://raw.githubusercontent.com/Liquid-co/OpenSave/v2.5.0/LICENSE
+	sha256sums = fb7fe6dc0a8ff110a5da8e8c06dab2faa4dea4a4d73f40bf85256bfc956066cc
+	source_x86_64 = opensave-bin-2.5.0-x86_64.tar.gz::https://github.com/Liquid-co/OpenSave/releases/download/v2.5.0/opensave-linux-amd64.tar.gz
+	sha256sums_x86_64 = 9d6053c9abdfb094a8b10b403cbd9e9bb8884a8841f25d02f1a83795ed8f30e3
+	source_aarch64 = opensave-bin-2.5.0-aarch64.tar.gz::https://github.com/Liquid-co/OpenSave/releases/download/v2.5.0/opensave-linux-arm64.tar.gz
+	sha256sums_aarch64 = a4b7eb40f487833dda031577fc2ce1036f175e019814740eadd0160137fe5238
+
+pkgname = opensave-bin

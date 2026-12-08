@@ -1,7 +1,7 @@
 # Maintainer: Byeonghoon Yoo <bhyoo@bhyoo.com>
 pkgname=cloudflare-cf
 _npmname=cf
-pkgver=1.0.0_beta.32
+pkgver=1.0.0_rc.7
 _npmver=${pkgver/_/-}
 pkgrel=1
 pkgdesc="Agentic command-line interface for the entire Cloudflare API"
@@ -10,7 +10,7 @@ url="https://github.com/cloudflare/cf"
 license=('MIT OR Apache-2.0')
 # workerd (via miniflare) and sharp ship prebuilt ELF files linked against
 # glibc, libgcc_s and libstdc++.
-depends=('nodejs>=22' 'glibc' 'libgcc' 'libstdc++')
+depends=('nodejs>=22.23.0' 'glibc' 'libgcc' 'libstdc++')
 makedepends=('npm')
 optdepends=('cloudflared: use the system binary for tunnels instead of a downloaded copy'
             'xdg-utils: open the browser for OAuth login')
@@ -18,7 +18,7 @@ optdepends=('cloudflared: use the system binary for tunnels instead of a downloa
 conflicts=('cloudfoundry-cli' 'cloudfoundry6-cli')
 source=("$_npmname-$_npmver.tgz::https://registry.npmjs.org/$_npmname/-/$_npmname-$_npmver.tgz")
 noextract=("$_npmname-$_npmver.tgz")
-sha256sums=('fc1a9a881bffa4237d43ff831e79c97c16459574c75ecee073272e7cffb6c5c9')
+sha256sums=('c052b64b907bc9c9de7fb7a8601da66be0ced6d7013a506473b74a0bd5ef59f5')
 # Keep the bundled prebuilt workerd and sharp binaries untouched.
 options=('!strip' '!debug')
 

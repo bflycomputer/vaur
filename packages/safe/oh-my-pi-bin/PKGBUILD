@@ -1,7 +1,7 @@
 # Maintainer: Bin Jin <bjin@protonmail.com>
 
 pkgname=oh-my-pi-bin
-pkgver=18.20.3
+pkgver=19.4.9
 pkgrel=1
 pkgdesc="Coding agent with the IDE wired in (release binary)"
 arch=('x86_64' 'aarch64')
@@ -23,12 +23,12 @@ optdepends=(
 provides=("oh-my-pi")
 conflicts=("oh-my-pi")
 options=('!strip')
-source=("LICENSE-${pkgver}::https://raw.githubusercontent.com/can1357/oh-my-pi/v${pkgver}/LICENSE")
-source_x86_64=("omp-${pkgver}::https://github.com/can1357/oh-my-pi/releases/download/v${pkgver}/omp-linux-x64")
-source_aarch64=("omp-${pkgver}::https://github.com/can1357/oh-my-pi/releases/download/v${pkgver}/omp-linux-arm64")
+source=("LICENSE-${pkgver}-${pkgrel}::https://raw.githubusercontent.com/can1357/oh-my-pi/v${pkgver}/LICENSE")
+source_x86_64=("omp-${pkgver}-${pkgrel}::https://github.com/can1357/oh-my-pi/releases/download/v${pkgver}/omp-linux-x64")
+source_aarch64=("omp-${pkgver}-${pkgrel}::https://github.com/can1357/oh-my-pi/releases/download/v${pkgver}/omp-linux-arm64")
 sha256sums=('16c45f9d667442781f03fa198914cc39abcaa48ec5ed8f644643e554ca2fbf63')
-sha256sums_x86_64=('f34ec9b0f0c368f1937701e2fe111b3c29a7cf53314a642448b3c6cf2925d85a')
-sha256sums_aarch64=('eaa8c4d324b8a54835b3194ba6cb17f849393dd8142745f3a25f70e982a68aa8')
+sha256sums_x86_64=('c75620e4733fb5d49cb2d0690c50758c2594bce64e6c30604b7adc3e9cb5c156')
+sha256sums_aarch64=('3a7e970e4e258cf9cf2e8e0dcef7551aa1bda78525cbdbd6b04600dc8597af2a')
 
 _install_completions() {
     local _omp_bin="$1"
@@ -51,7 +51,7 @@ _install_completions() {
 }
 
 package() {
-    install -Dm755 "${srcdir}/omp-${pkgver}" "${pkgdir}/usr/bin/omp"
+    install -Dm755 "${srcdir}/omp-${pkgver}-${pkgrel}" "${pkgdir}/usr/bin/omp"
     _install_completions "${pkgdir}/usr/bin/omp"
-    install -Dm644 "${srcdir}/LICENSE-${pkgver}" "${pkgdir}/usr/share/licenses/${pkgname}/LICENSE"
+    install -Dm644 "${srcdir}/LICENSE-${pkgver}-${pkgrel}" "${pkgdir}/usr/share/licenses/${pkgname}/LICENSE"
 }

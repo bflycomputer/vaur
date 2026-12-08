@@ -4,7 +4,7 @@
 # 词库已内置）。
 
 pkgname=wowtype-core
-pkgver=0.7.4
+pkgver=0.7.18
 pkgrel=4
 pkgdesc='WeChat-style pinyin input method for fcitx5, with bundled dictionaries and language model'
 arch=('x86_64')
@@ -18,14 +18,14 @@ provides=('wowtype')
 install="$pkgname.install"
 
 # gh-proxy.com 前缀用于国内加速；换镜像只需 export GH_MIRROR=https://另一镜像/
-_gh_mirror="${GH_MIRROR:-https://gh-proxy.com/}"
+_gh_mirror="${GH_MIRROR:-https://ghfast.top/}"
 _gh_mirror="${_gh_mirror%/}/"
 _pkgfile="wowtype-$pkgver-1-x86_64.pkg.tar.zst"
 source=(
   "$_pkgfile::${_gh_mirror}https://github.com/Gloridust/WowType/releases/download/v$pkgver/$_pkgfile"
 )
 # checksum 由 aur-auto-update 定期跟随 releases/latest 更新
-sha256sums=('dfcdb18419867bde68f1f0e9932aa0a48f532704bb67f8b88e76fbcf94e6b845')
+sha256sums=('24044b2ae01b6f4ef9dea8ae6896b375a5a768634bd988f846b7e8a0f18538bf')
 
 package() {
   # 官方 .pkg.tar.zst 已被 makepkg 自动解压到 srcdir，只把 usr/ 树收进 pkgdir

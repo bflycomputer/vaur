@@ -1,0 +1,26 @@
+pkgbase = jukebox-cli
+	pkgdesc = Music player that lives in the terminal. Local music, YouTube search and live radio in one queue. Download only when you choose.
+	pkgver = 2.0.1
+	pkgrel = 1
+	url = https://github.com/funstuie-bit/JukeboxCli
+	arch = x86_64
+	license = MIT
+	makedepends = sh
+	makedepends = npm
+	makedepends = gcc
+	makedepends = make
+	makedepends = pkgconf
+	depends = nodejs
+	depends = projectm-pulseaudio
+	depends = libpulse
+	depends = qt5-base
+	depends = mpv
+	provides = jukeboxcli
+	options = !strip
+	options = emptydirs
+	options = staticlibs
+	options = zipman
+	source = jukebox-cli-2.0.1.tgz::https://github.com/funstuie-bit/JukeboxCli/archive/v2.0.1.tar.gz
+	b2sums = af6caa8826b77ea8a7acd9d46e999f420a714ea85b5ad615b5e1a0b6aa410d0342de1bd475f77dc9cb9b97ed5eea28a8dc46f5f5af576e8a4b4ad0d389089fa0
+
+pkgname = jukebox-cli

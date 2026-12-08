@@ -5,7 +5,7 @@
 # Contributor: Sir-Photch <sir-photch@posteo.me>
 
 pkgname=litellm
-pkgver=1.109.1
+pkgver=1.112.3
 pkgrel=1
 pkgdesc='Library to easily interface with LLM API providers.'
 arch=('x86_64' 'aarch64')
@@ -39,11 +39,22 @@ depends=('python'
 makedepends=('python-maturin'
              'python-build'
              'python-installer')
-optdepends=('gunicorn: proxy'
+optdepends=('python-nemo-switchyard: switchyard'
+
+            'python-litellm-proxy: proxy'
+            'python-sqlalchemy: proxy'
+            'python-alembic: proxy'
+            'python-psycopg: proxy'
+            'python-casbin: proxy'
+            'gunicorn: proxy'
             'uvicorn: proxy'
             'python-granian: proxy'
             'python-uvloop: proxy'
             'python-fastapi: proxy'
+            'python-opentelemetry-api: proxy'
+            'python-opentelemetry-sdk: proxy'
+            'python-opentelemetry-exporter-otlp: proxy'
+            'python-opentelemetry-instrumentation-fastapi: proxy'
             'python-starlette: proxy'
             'python-backoff: proxy'
             'python-pyyaml: proxy'
@@ -51,6 +62,7 @@ optdepends=('gunicorn: proxy'
             'python-orjson: proxy'
             'python-hiredis: proxy'
             'python-apscheduler: proxy'
+            'python-tzdata: proxy'
             'python-fastapi-sso: proxy'
             'python-pyjwt: proxy'
             'python-python-multipart: proxy'
@@ -73,6 +85,7 @@ optdepends=('gunicorn: proxy'
             'python-soundfile: proxy'
             'python-pyroscope-io: proxy'
             'python-expression: proxy'
+            'python-semver: proxy'
             
             'python-rich: cli'
             'python-pyyaml: cli'
@@ -108,7 +121,8 @@ optdepends=('gunicorn: proxy'
 
             'python-google-cloud-speech: stt-vertex-chirp'
 
-            'python-nvidia-riva-client: stt-nvidia-riva'
+            'python-grpcio: stt-nvidia-riva'
+            'python-protobuf: stt-nvidia-riva'
             'python-soundfile: stt-nvidia-riva'
             'python-audioread: stt-nvidia-riva'
             'python-numpy: stt-nvidia-riva'
@@ -141,9 +155,9 @@ optdepends=('gunicorn: proxy'
             'python-llm-sandbox: proxy-runtime'
             'python-detect-secrets: proxy-runtime')
 provides=("python-${pkgname}")
-options=(!lto !strip)
+options=('!lto' '!strip')
 source=("$pkgname-$pkgver.tar.gz::$url/archive/refs/tags/v$pkgver.tar.gz")
-sha256sums=('008277b20c6404c7c1a24d2e1bb739cc091c1ff56e2ddf9efe5865ac0704729f')
+sha256sums=('f7201d7234667ebc5fe61a43de57866c7ffe67dca8f6464b7192c23c4f3bc4dc')
 
 prepare() {
   cd "$pkgname-$pkgver"

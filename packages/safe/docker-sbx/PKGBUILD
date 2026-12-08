@@ -1,6 +1,6 @@
 # Maintainer: Joschka Thurner <git@joschkathurner.de>
 pkgname=docker-sbx
-pkgver=0.53.0
+pkgver=0.55.0
 pkgrel=1
 pkgdesc="Docker sandboxes - run AI coding agents in isolated microVM sandboxes"
 arch=('x86_64' 'aarch64')
@@ -16,10 +16,10 @@ optdepends=(
 provides=('sbx')
 conflicts=('sbx')
 options=('!debug')
-source_x86_64=("https://github.com/docker/sbx-releases/releases/download/v${pkgver}/DockerSandboxes-linux-amd64.tar.gz")
-sha256sums_x86_64=('a8e171ed331e2485ff8d46978d7bf9e74929769acacb6759c15a0a665a3b7bb2')
-source_aarch64=("https://github.com/docker/sbx-releases/releases/download/v${pkgver}/DockerSandboxes-linux-arm64.tar.gz")
-sha256sums_aarch64=('615a8045fe4d9860d5d1bb30df0189e33b5e3deb22aef820b2947d4b0697438b')
+source_x86_64=("${pkgname}-${pkgver}-x86_64.tar.gz::https://github.com/docker/sbx-releases/releases/download/v${pkgver}/DockerSandboxes-linux-amd64.tar.gz")
+sha256sums_x86_64=('82ba500e0da1c139bcef077f16a31840e04b19a0e29e32de50b0fc8e55fcec04')
+source_aarch64=("${pkgname}-${pkgver}-aarch64.tar.gz::https://github.com/docker/sbx-releases/releases/download/v${pkgver}/DockerSandboxes-linux-arm64.tar.gz")
+sha256sums_aarch64=('ac105f946256bc9cf3ae321962c403e120ae3d1840468d504f26d522961cd1ae')
 
 package() {
     # sbx locates its helper binaries at runtime via a path relative to its
@@ -31,9 +31,7 @@ package() {
 
     install -Dm755 "$srcdir/docker-sbx/docker-docklet" \
         "$pkgdir/usr/lib/${pkgname}/libexec/docker-docklet"
-    install -Dm755 "$srcdir/docker-sbx/containerd-shim-nerdbox-v1" \
-        "$pkgdir/usr/lib/${pkgname}/libexec/containerd-shim-nerdbox-v1"
-    # GPU trampoline shim is only shipped in the amd64 upstream tarball.
+    # GPU trampoline shim (shipped in both arches since 0.55.0; guarded anyway).
     if [[ -f "$srcdir/docker-sbx/containerd-shim-nerdbox-gpu-v1" ]]; then
         install -Dm755 "$srcdir/docker-sbx/containerd-shim-nerdbox-gpu-v1" \
             "$pkgdir/usr/lib/${pkgname}/libexec/containerd-shim-nerdbox-gpu-v1"
@@ -42,14 +40,15 @@ package() {
         "$pkgdir/usr/lib/${pkgname}/libexec/mkfs.erofs"
     install -Dm755 "$srcdir/docker-sbx/mkfs.ext4" \
         "$pkgdir/usr/lib/${pkgname}/libexec/mkfs.ext4"
-    # Kernel/rootfs filenames vary by arch (e.g. nerdbox-kernel-x86_64 vs.
-    # nerdbox-kernel-arm64_4k), so install whatever upstream shipped.
-    for f in "$srcdir"/docker-sbx/nerdbox-kernel-* "$srcdir"/docker-sbx/nerdbox-rootfs-*.erofs \
+    # amd64 embeds its kernel in docker-docklet; arm64 ships external
+    # nerdbox-kernel-* files. Install whatever upstream shipped (nullglob so
+    # a missing pattern is skipped).
+    shopt -s nullglob
+    for f in "$srcdir"/docker-sbx/nerdbox-kernel-* \
              "$srcdir"/docker-sbx/sailor-rootfs-*.erofs; do
         install -Dm644 "$f" "$pkgdir/usr/lib/${pkgname}/libexec/$(basename "$f")"
     done
-    install -Dm755 "$srcdir/docker-sbx/libsailor.so" \
-        "$pkgdir/usr/lib/${pkgname}/libexec/lib/libsailor.so"
+    shopt -u nullglob
 
     install -Dm644 "$srcdir/docker-sbx/apparmor-profile" \
         "$pkgdir/etc/apparmor.d/docker-sbx-nerdbox-shim"

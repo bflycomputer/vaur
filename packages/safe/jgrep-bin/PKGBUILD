@@ -1,12 +1,12 @@
 # Maintainer: Tino Gohl <tuvbunn2@googlemail.com>
 pkgname=jgrep-bin
-pkgver=1.0.12
+pkgver=1.0.23
 pkgrel=1
 pkgdesc="grep for JSON with jq-style filter expressions (prebuilt binary)"
 arch=('x86_64')
 url="https://github.com/subnix-work/jgrep-tinox"
 license=('Apache-2.0')
-depends=('glibc' 'gc' 'zlib' 'openssl')
+depends=('glibc' 'zlib' 'openssl')
 provides=("jgrep=$pkgver")
 conflicts=('jgrep')
 # jgrep-bin and jgrep install the same binary at /usr/bin/jgrep.
@@ -18,7 +18,7 @@ conflicts=('jgrep')
 # reason). Disable it here too.
 options=('!debug')
 source=("https://github.com/subnix-work/jgrep-tinox/releases/download/v${pkgver}/jgrep-${pkgver}-linux-x86_64.tar.gz")
-sha256sums=('64ee0853f3adb3109cb9db7341a25d38d1645f12fa03d350eb4a79b4b8677f14')
+sha256sums=('29e956a5a4a94ea13b01bab963c6a5ae2af05f40d64e10ecd6c810562b41bcfd')
 
 package() {
   cd "$srcdir"

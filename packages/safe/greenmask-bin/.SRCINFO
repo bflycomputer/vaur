@@ -1,6 +1,6 @@
 pkgbase = greenmask-bin
 	pkgdesc = PostgreSQL dump, anonymization and restore tool (prebuilt)
-	pkgver = 0.2.27
+	pkgver = 0.3.1
 	pkgrel = 1
 	url = https://github.com/GreenmaskIO/greenmask
 	arch = x86_64
@@ -11,19 +11,19 @@ pkgbase = greenmask-bin
 	arch = powerpc64le
 	license = Apache-2.0
 	depends = postgresql-libs
-	provides = greenmask=0.2.27
+	provides = greenmask=0.3.1
 	conflicts = greenmask
-	source_x86_64 = greenmask-0.2.27-amd64.tar.gz::https://github.com/GreenmaskIO/greenmask/releases/download/v0.2.27/greenmask-linux-amd64.tar.gz
-	sha256sums_x86_64 = 8e80881880c263a7d89ee70209964702d9219c71e7376f8734372630feb5284d
-	source_aarch64 = greenmask-0.2.27-arm64.tar.gz::https://github.com/GreenmaskIO/greenmask/releases/download/v0.2.27/greenmask-linux-arm64.tar.gz
-	sha256sums_aarch64 = 61daa1d3caaecbf41d660cb496f6d5872bb8fc9c087bf05170eb8adade7aec44
-	source_armv7h = greenmask-0.2.27-armv7.tar.gz::https://github.com/GreenmaskIO/greenmask/releases/download/v0.2.27/greenmask-linux-armv7.tar.gz
-	sha256sums_armv7h = 32728ed222169601f8f157fa88e68c8278ccd2009f8693e3988b9ec4e3d19532
-	source_armv6h = greenmask-0.2.27-armv6.tar.gz::https://github.com/GreenmaskIO/greenmask/releases/download/v0.2.27/greenmask-linux-armv6.tar.gz
-	sha256sums_armv6h = bed013e9efb88fcb2dd5924d663a475fe16119c375d83567f22c068ce050012c
-	source_riscv64 = greenmask-0.2.27-riscv64.tar.gz::https://github.com/GreenmaskIO/greenmask/releases/download/v0.2.27/greenmask-linux-riscv64.tar.gz
-	sha256sums_riscv64 = fe304835409446eaab7a98a0317f914dd2f2e76332c4eb94685d9a400d5f1cc1
-	source_powerpc64le = greenmask-0.2.27-ppc64le.tar.gz::https://github.com/GreenmaskIO/greenmask/releases/download/v0.2.27/greenmask-linux-ppc64le.tar.gz
-	sha256sums_powerpc64le = df4fbd0456b900bf3a380ce7e10e699ca331b778b01b9e1f20a26f475d000405
+	source_x86_64 = greenmask-0.3.1-amd64.tar.gz::https://github.com/GreenmaskIO/greenmask/releases/download/v0.3.1/greenmask-linux-amd64.tar.gz
+	sha256sums_x86_64 = d19d48adb5c217a2d1b60a1cf09b6a92b04e431a67f27a043ef41cc5e25d685c
+	source_aarch64 = greenmask-0.3.1-arm64.tar.gz::https://github.com/GreenmaskIO/greenmask/releases/download/v0.3.1/greenmask-linux-arm64.tar.gz
+	sha256sums_aarch64 = 388378c698bbc99f3ec55edecdef1492eb9f7b60d603233f6a18090d1fef4a4f
+	source_armv7h = greenmask-0.3.1-armv7.tar.gz::https://github.com/GreenmaskIO/greenmask/releases/download/v0.3.1/greenmask-linux-armv7.tar.gz
+	sha256sums_armv7h = 482809ad08eeb437d9135e7dcdca38d6199b932f545a50cacbf28e463b6403d3
+	source_armv6h = greenmask-0.3.1-armv6.tar.gz::https://github.com/GreenmaskIO/greenmask/releases/download/v0.3.1/greenmask-linux-armv6.tar.gz
+	sha256sums_armv6h = f66e80d0c61f3419d9af35384c4b7c821fe86081cafec5c3d3804418b7011183
+	source_riscv64 = greenmask-0.3.1-riscv64.tar.gz::https://github.com/GreenmaskIO/greenmask/releases/download/v0.3.1/greenmask-linux-riscv64.tar.gz
+	sha256sums_riscv64 = 43951e99fff577e38a48149a296df3172914b2e55164af3d64ed711eb9b81afd
+	source_powerpc64le = greenmask-0.3.1-ppc64le.tar.gz::https://github.com/GreenmaskIO/greenmask/releases/download/v0.3.1/greenmask-linux-ppc64le.tar.gz
+	sha256sums_powerpc64le = 105b72486126490f11fa3f8b1b5322c3a524e5e64f10a515c5c94fe04dc4f611
 
 pkgname = greenmask-bin

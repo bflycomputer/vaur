@@ -1,7 +1,7 @@
 # Maintainer: Goldbro233 <bowensun_06@outlook.com>
 
 pkgname=wlan-auto-login-bin
-pkgver=0.1.1
+pkgver=2.1.0
 pkgrel=1
 pkgdesc='CLI and TUI for automatic Student_CX campus Wi-Fi login (prebuilt binary)'
 arch=('x86_64')
@@ -15,7 +15,7 @@ conflicts=('wlanlogin')
 options=('!debug')
 install=wlan-auto-login-bin.install
 source=("$pkgname-$pkgver-$CARCH.tar.gz::$url/releases/download/v$pkgver/wlanlogin-linux-$CARCH.tar.gz")
-sha256sums=('fc73c6297b59c7bf105e6ae59a2ed3038d6328d2f98852d3821f51c281cc676c')
+sha256sums=('fef5015a239fdbf1fecc0e535872de465646f5e13b46feaf4335df6c2db497da')
 
 package() {
     install -Dm755 wlanlogin "$pkgdir/usr/bin/wlanlogin"

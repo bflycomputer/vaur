@@ -3,12 +3,13 @@
 # Contributor: Seth Murphy <seth.murphy18@gmail.com>
 
 pkgname='expandrive-bin'
-pkgver='2025.11.21.808'
+pkgver='2026.11.06.916'
 pkgrel='1'
 pkgdesc='A utility for managing multiple cloud storage services'
 arch=('x86_64')
 url='https://www.expandrive.com/'
-license=('custom:proprietary')
+license=('LicenseRef-proprietary')
+options=('!strip' '!debug')
 depends=(
     'alsa-lib'
     'at-spi2-core'
@@ -23,9 +24,11 @@ depends=(
 )
 
 source=('LICENSE'
-    "https://corp.hosted-by-files.com/builds/ExpanDrive/${pkgver}/linux/ExpanDrive_${pkgver%.*}_amd64.deb")
+    'expandrive.sh'
+    "ExpanDrive_${pkgver}_amd64.deb::https://www.expandrive.com/api/download/expandrive?platform=linux&ext=deb")
 sha256sums=('0d764524f7d542d267cc68a7fdfa07ebd3146e784aa89fc157fceb800001d823'
-    'b558f56dfcd9c7486d2498695847e06edf16960e7a1056f67345dce48d73036a')
+    '1bf5eeb30ec66a2256417bc56a45ebd3ad10b5338792da9d667b744dc50ee870'
+    '493aa2d100efbb707f379dbc3e0f208df8fe63312a2344bf095371fcd28d5e85')
 
 prepare() {
     # Create the package directory, if it doesn't already exist
@@ -50,14 +53,9 @@ package() {
 
     # Install the LICENSE file in the correct place
     install -Dm644 LICENSE "$pkgdir/usr/share/licenses/$pkgname/LICENSE"
-}
 
-post_install() {
-    # Link the ExpanDrive binary to /usr/local/bin
-    ln -sf '/opt/ExpanDrive/expandrive' '/usr/local/bin/expandrive'
-}
-
-pre_remove() {
-    # Remove ExpanDrive from /usr/local/bin
-    rm -f '/usr/local/bin/expandrive'
+    # Launcher wrapper (native Wayland when available) and desktop entry pointing to it
+    install -Dm755 expandrive.sh "$pkgdir/usr/bin/expandrive"
+    sed -i 's|^Exec=/opt/ExpanDrive/expandrive|Exec=/usr/bin/expandrive|' \
+        "$pkgdir/usr/share/applications/expandrive.desktop"
 }

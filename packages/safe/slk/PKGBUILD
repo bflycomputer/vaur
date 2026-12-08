@@ -1,7 +1,7 @@
 # Maintainer: Frederik Schwan <freswa at archlinux dot org>
 
 pkgname=slk
-pkgver=0.42.1
+pkgver=0.53.0
 pkgrel=1
 pkgdesc=' A blazingly fast Slack TUI '
 arch=(x86_64)
@@ -15,7 +15,7 @@ makedepends=(
   go
 )
 source=(git+$url#tag=v$pkgver)
-b2sums=('1df9989d59dba40d53ff35f759b790111a9225db17392bee35be705e81022937cd1468cb033622aff326fb1b95ddf4db208e605e0b05ea346befe183841db3ef')
+b2sums=('42ed13631301c8ecde91a5679c98fc1c8587ec1275fd735e13b46d7cfa642729de558a24ad8a712aceb5272a4f89258e92c41d925817860aa306a9fcc09626e1')
 
 prepare(){
   cd ${pkgname}

@@ -1,23 +1,23 @@
 pkgbase = boxplayer-bin
 	pkgdesc = Unified cloud drive management, smart media library, media servers, and high-speed downloads.多网盘文件管理、媒体库、媒体服务器、AI Agent、音乐播放器和电子书阅读器，放在同一个跨平台桌面App里.
-	pkgver = 5.0.43
+	pkgver = 6.0.4
 	pkgrel = 1
-	url = https://www.xbyvideohub.com/
+	url = https://www.boxplayer.cc
 	arch = aarch64
 	arch = x86_64
 	license = GPL-3.0-only
-	depends = electron40
-	depends = nodejs
-	provides = boxplayer=5.0.43
+	makedepends = imagemagick
+	depends = gtk3
+	depends = gdk-pixbuf2
+	depends = webkit2gtk-4.1
+	depends = libayatana-indicator
+	depends = libappindicator
+	depends = libpulse
+	provides = boxplayer=6.0.4
 	conflicts = boxplayer
-	options = !emptydirs
-	source = boxplayer.js
-	source = boxplayer.sh
-	sha256sums = 562897be8a17076176f8d985c0d7bc1c685f2e7c9b3a932339ce015963243627
-	sha256sums = d1e4e7e73d690e97039739dd1bf8f1eb046c2fd7e44305b15008ad842a503904
-	source_aarch64 = boxplayer-5.0.43-aarch64.pacman::https://github.com/gaozhangmin/boxplayer/releases/download/v5.0.43/boxplayer-5.0.43-linux-aarch64.pacman
-	sha256sums_aarch64 = b18a8e6420ee5b9e1668e2569a5044730136af643a8249414a5e91d0486c70be
-	source_x86_64 = boxplayer-5.0.43-x86_64.pacman::https://github.com/gaozhangmin/boxplayer/releases/download/v5.0.43/boxplayer-5.0.43-linux-x64.pacman
-	sha256sums_x86_64 = 7a45ac5487709843bc26ac07d8a14614b78f4e2fafa10aa870bb22df2eb89605
+	source_aarch64 = boxplayer-6.0.4-aarch64.deb::https://github.com/gaozhangmin/boxplayer/releases/download/v6.0.4/boxplayer-6.0.4-linux-arm64.deb
+	sha256sums_aarch64 = 896922b5e8b682246cdd0135ebbff9682fc56ad732a2b37a309845c2c3723438
+	source_x86_64 = boxplayer-6.0.4-x86_64.deb::https://github.com/gaozhangmin/boxplayer/releases/download/v6.0.4/boxplayer-6.0.4-linux-amd64.deb
+	sha256sums_x86_64 = dde86511396c9aaa42dfad0172caf3141fb6917152ae11dc5ebc8bf3870727a1
 
 pkgname = boxplayer-bin

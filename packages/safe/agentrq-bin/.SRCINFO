@@ -1,0 +1,17 @@
+pkgbase = agentrq-bin
+	pkgdesc = Human-in-the-loop realtime task manager for AI agents
+	pkgver = 0.22.8
+	pkgrel = 1
+	url = https://github.com/agentrq/agentrq
+	arch = x86_64
+	arch = aarch64
+	license = AGPL-3.0-only
+	provides = agentrq
+	conflicts = agentrq
+	options = !debug
+	source_x86_64 = agentrq-bin-0.22.8-x86_64.tar.gz::https://github.com/agentrq/agentrq/releases/download/v0.22.8/agentrq_0.22.8_linux_amd64.tar.gz
+	sha256sums_x86_64 = bba5a3eee2a3ce8a7ba9b90f2d69862d5ab729f53d9463a1fc1c14edffc19bd7
+	source_aarch64 = agentrq-bin-0.22.8-aarch64.tar.gz::https://github.com/agentrq/agentrq/releases/download/v0.22.8/agentrq_0.22.8_linux_arm64.tar.gz
+	sha256sums_aarch64 = 370d7dbae1d3f73e85c13eac30f4359f984e4681da85f1823a3e73243c214973
+
+pkgname = agentrq-bin

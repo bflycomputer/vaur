@@ -7,7 +7,7 @@ _archive_suffix=cli
 pkgname=${_pkgname}-bin
 pkgdesc="A fast, configurable and intuitive fuzzy searcher"
 
-pkgver=0.1.7
+pkgver=0.2.6
 pkgrel=1
 _pkgvername=v${pkgver}
 
@@ -28,11 +28,11 @@ source=("COMPLETION-${pkgver}.zsh::${_urlraw}/${_pkgname}-${_archive_suffix}/ass
 		"COMPLETION-${pkgver}.fish::${_urlraw}/${_pkgname}-${_archive_suffix}/assets/completions/${_execname}.fish")
 source_x86_64=("${_pkgname}-${arch[0]}-${pkgver}.txz::${url}/releases/download/${_pkgvername}/${_pkgname}-${_archive_suffix}-${_barch[0]}.tar.xz")
 source_aarch64=("${_pkgname}-${arch[1]}-${pkgver}.txz::${url}/releases/download/${_pkgvername}/${_pkgname}-${_archive_suffix}-${_barch[1]}.tar.xz")
-sha256sums=('ae1c44f41348eb4f0c541a041418f99918d631ebfc52755f4f69f62a15f259d3'
-            '998ad899f8a50344a69f11c05eaf46881f7ed76a60d92b3da19bd333b33f5124'
-            '6c6bf4bef7bbca3c48b16d8e4a6bb43bdab25cefc8da24446f3a80ea4d786b46')
-sha256sums_x86_64=('c0036d9e3ca8d1de40b8a67efedc80f031170c005e81474b228c39eb0f971114')
-sha256sums_aarch64=('4c7dc483946d2b35c0bbe8aca8e637af552d1f00764c16197e7380c74fcd458c')
+sha256sums=('cd3bce9ea4203857df2ae6230cfb8167958deb33da0c1143cbc6aa2d2198d86b'
+            '3b8d16373a6cff0f012fef7213b72d0417816b89b32ddf990936d276b640663c'
+            'de1498f0bbc93466da8b116bd40c52c76c19fd26b40fc073891a123682cb41b6')
+sha256sums_x86_64=('95a427857d812b10682f75112c3dd3260383d6bec27a87f16871143900bc05f2')
+sha256sums_aarch64=('bf056fa3ef59ba02a9fe014ff938d4fca3f63d1a556de5de5c8177c358a6782c')
 
 
 case ${CARCH} in

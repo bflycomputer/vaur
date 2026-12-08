@@ -1,0 +1,16 @@
+pkgbase = spm-arch
+	pkgdesc = Simple Package Manager - Interactive fzf tui for Arch package management
+	pkgver = 3.0.3
+	pkgrel = 1
+	url = https://github.com/adelmonte/Simple_Package_Manager
+	install = spm.install
+	arch = any
+	license = GPL-3.0-or-later
+	depends = fzf
+	depends = yay
+	provides = spm
+	conflicts = spm
+	source = spm-arch-3.0.3.tar.gz::https://github.com/adelmonte/Simple_Package_Manager/releases/download/v3.0.3/spm-3.0.3.tar.gz
+	sha256sums = a724da747ec7ee955f03a1a5d9c1d2995c159601d27b9e7bdaca0e8afd61b4cd
+
+pkgname = spm-arch

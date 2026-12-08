@@ -7,25 +7,23 @@
 # Lever never intercept execution.
 
 pkgname=synara
-pkgver=1.6.0
+pkgver=1.8.1
 pkgrel=1
 pkgdesc="Minimal desktop GUI for coding agents (Codex, Claude, Cursor, and more)"
 arch=('x86_64')
 url="https://trysynara.com"
 license=('MIT')
-depends=('zlib' 'glibc' 'hicolor-icon-theme')
+depends=('zlib' 'glibc')
 conflicts=('synara-bin')
 options=('!strip' '!debug')
 source=(
   "Synara-${pkgver}-x86_64.AppImage::https://github.com/Emanuele-web04/synara/releases/download/v${pkgver}/Synara-${pkgver}-x86_64.AppImage"
   "synara.desktop"
-  "synara-code.svg"
   "LICENSE::https://raw.githubusercontent.com/Emanuele-web04/synara/v${pkgver}/LICENSE"
 )
 sha256sums=(
-  'e995c100af1b5a8481769b775a597765bfef7de60d712b5d54072437456bb7f0'
-  '18edbd09c38d58bcde63c2fb93f670f8d2eaeca84a1baa0d398fac3ade78ae56'
-  '426cd0c3bacd826957099cb20609c6aeb62445c8203b515924b998623a646fad'
+  '945d1157cb991e14f4553f2e8a729dd09ce3e29e0951925733be7af64345d9a1'
+  'd89fa8f91daac926ee4d51a1ff5bb9d96d19059ca1a0e01147c786ea157f5b5b'
   '305724dd050ca7ded99c662de813d755bc4ec3887c4543a37159c6662ca36d1b'
 )
 
@@ -58,10 +56,6 @@ EOF
 
   install -Dm644 synara.desktop \
     "${pkgdir}/usr/share/applications/synara.desktop"
-  install -Dm644 synara-code.svg \
-    "${pkgdir}/usr/share/icons/hicolor/scalable/apps/synara-code.svg"
-  install -Dm644 synara-code.svg \
-    "${pkgdir}/usr/share/pixmaps/synara-code.svg"
   install -Dm644 LICENSE \
     "${pkgdir}/usr/share/licenses/${pkgname}/LICENSE"
 }

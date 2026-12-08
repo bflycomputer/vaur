@@ -6,7 +6,7 @@
 # Contributor: Matheus <matheusgwdl@protonmail.com>
 
 pkgname="dprint-plugin-typescript"
-pkgver="0.101.0"
+pkgver="0.104.1"
 pkgrel="1"
 pkgdesc="TypeScript and JavaScript code formatting plugin for dprint."
 arch=("any")
@@ -15,7 +15,7 @@ license=("MIT")
 depends=("dprint")
 makedepends=("rust" "rust-wasm")
 source=("${pkgname}-v${pkgver}.tar.gz::${url}/archive/refs/tags/${pkgver}.tar.gz")
-sha512sums=("da46252f9315251b90c582292924fac07473ca43a3f60d67eb12d9ee7797f692480eaf88b669582966a8112c547e6dfe2ea513078dc7dd031f4e0662408a7c37")
+sha512sums=("81962f6163f6bac80ece5ee587d549fcd1d50eb2b4bc392633dbb1c7c76d3bcb124bac05b319b4a58e3aab3c0495b9781a84fb0acdab2b4d77d71a9cdcbe318b")
 
 prepare()
 {

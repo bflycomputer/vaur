@@ -6,7 +6,7 @@ _execname=cjsh
 pkgname=${_execname}-bin
 pkgdesc="POSIX shell scripting meets Modern Shell Features"
 
-pkgver=1.5.12
+pkgver=2.0.0
 pkgrel=1
 _appversion=v${pkgver}
 
@@ -27,26 +27,22 @@ options=('!strip')
 
 install="${_execname}.install"
 
-source=("WHAT-TO-KNOW-${pkgver}.md::${_ghurlraw}/docs/getting-started/what-to-know.md"
-        "HOOKS-${pkgver}.md::${_ghurlraw}/docs/reference/hooks.md"
-        "EDITING-${pkgver}.md::${_ghurlraw}/docs/reference/editing.md"
-        "COMMANDS-${pkgver}.md::${_ghurlraw}/docs/reference/commands.md"
-        "FEATURES-${pkgver}.md::${_ghurlraw}/docs/reference/features.md"
-        "COMPLETIONS-${pkgver}.md::${_ghurlraw}/docs/reference/completions.md"
-        "NON-POSIX-FEATURES-${pkgver}.md::${_ghurlraw}/docs/reference/non-posix-features.md"
-        "LANGUAGE-COMPATIBILITY-${pkgver}.md::${_ghurlraw}/docs/reference/language-compatibility.md")
+source=("LANGUAGE-COMPATIBILITY-${pkgver}.md::${_ghurlraw}/docs/reference/language-compatibility.md"
+        "CONFIGURING-${pkgver}.md::${_ghurlraw}/docs/how-to/configuring.md"
+        "SCRIPTING-${pkgver}.md::${_ghurlraw}/docs/how-to/scripting.md"
+        "USING-${pkgver}.md::${_ghurlraw}/docs/how-to/using-cjsh.md"
+        "EDITING-${pkgver}.md::${_ghurlraw}/docs/how-to/editing.md"
+        "INSTALL-${pkgver}.md::${_ghurlraw}/docs/how-to/install.md")
 source_x86_64=("${_execname}-${arch[0]}-${pkgver}.tgz::${_ghurl}/releases/download/${_appversion}/${_execname}-${_appversion}-${_barch[0]}.tar.gz")
 source_aarch64=("${_execname}-${arch[1]}-${pkgver}.tgz::${_ghurl}/releases/download/${_appversion}/${_execname}-${_appversion}-${_barch[1]}.tar.gz")
-sha256sums=('83bf7a41fe45471798fa9db47090a5e62de0b0935a6392ef3db23411c20b5728'
-            '366afd8fe2cfeb98b00e8964de4b23bf333d0a309fc8b9c8563c305aede1f1b9'
-            '3bdd35f9b43f90d6902af5dd435addb3d23d3138445e9a559d9011cf5a4910f0'
-            '9af6d3cb12414e5722af7b69273ced507cf0a4c7a5da80fb2235ba391c1e20f7'
-            '98c99d803dd90456592d0edf884b5f3426cb8daaf47cef2af2cf15eb08fdb4a7'
-            '9350242d058d08f89d5153b6461ab20a62d1019590a595f0618e96bf2b60e88a'
-            'eda9c39b6f7bb47be6cf10b0a1446f8fcd5705847ef10f3d602af0b1a30e1103'
-            '191c2c32842f9d28a525ec9b7aefcafb985a5731c0abe1a156e090fe943ab54b')
-sha256sums_x86_64=('d48f753f0d64fad1c5311c1a55019f746cfb83db933ed36b368ab21dd88e0ffc')
-sha256sums_aarch64=('7cbefe33dc7c77fda0ce338eccb603596389f48f88540d786d03eab30dbe9b55')
+sha256sums=('eb95410c8c674285312e860488ce854ab297d94adf59e8134ba1d059ed3dc1af'
+            '36c2f00c57c8fa26e4f879253d4feb86db07acb076bc2dd82c00490184decb74'
+            '892d7ee677070c71d4d861f5e70a99183aad59b2598c55cbdbc032d0d507f0ce'
+            '7fe3100b7868f5f07fd67119f1a204333a32901890aab55ae05b0db9161a8af2'
+            '7d114280bdd25a2e5498bcb29dd038467a36d916741f85f605cdcf171975b6ee'
+            '598e03cbdedf88c272877b8c5b852fcdf47d293958f8bc224010e14571766ac9')
+sha256sums_x86_64=('e7ca19663a5e051454b467793cd40a50b7e03023036bb64ee4e0f5e9e194bfe1')
+sha256sums_aarch64=('9e19899d69bf580cb90d4f5c8e9fa379e3403667ecf5966af232aa0cee6e6002')
 
 
 case ${CARCH} in
@@ -64,15 +60,13 @@ package() {
 
 	install -Dm755 "${_execname}" "${pkgdir}/usr/bin/${_execname}"
 
-	install -Dm644 "README.md" "${pkgdir}/usr/share/doc/${pkgname}/README.md"
-	install -Dm644 "../HOOKS-${pkgver}.md" "${pkgdir}/usr/share/doc/${pkgname}/HOOKS.md"
-	install -Dm644 "../EDITING-${pkgver}.md" "${pkgdir}/usr/share/doc/${pkgname}/EDITING.md"
-	install -Dm644 "../COMMANDS-${pkgver}.md" "${pkgdir}/usr/share/doc/${pkgname}/COMMANDS.md"
-	install -Dm644 "../FEATURES-${pkgver}.md" "${pkgdir}/usr/share/doc/${pkgname}/FEATURES.md"
-	install -Dm644 "../COMPLETIONS-${pkgver}.md" "${pkgdir}/usr/share/doc/${pkgname}/COMPLETIONS.md"
-	install -Dm644 "../WHAT-TO-KNOW-${pkgver}.md" "${pkgdir}/usr/share/doc/${pkgname}/WHAT-TO-KNOW.md"
-	install -Dm644 "../NON-POSIX-FEATURES-${pkgver}.md" "${pkgdir}/usr/share/doc/${pkgname}/NON-POSIX-FEATURES.md"
 	install -Dm644 "../LANGUAGE-COMPATIBILITY-${pkgver}.md" "${pkgdir}/usr/share/doc/${pkgname}/LANGUAGE-COMPATIBILITY.md"
+	install -Dm644 "../CONFIGURING-${pkgver}.md" "${pkgdir}/usr/share/doc/${pkgname}/CONFIGURING.md"
+	install -Dm644 "../SCRIPTING-${pkgver}.md" "${pkgdir}/usr/share/doc/${pkgname}/SCRIPTING.md"
+	install -Dm644 "../EDITING-${pkgver}.md" "${pkgdir}/usr/share/doc/${pkgname}/EDITING.md"
+	install -Dm644 "../USING-${pkgver}.md" "${pkgdir}/usr/share/doc/${pkgname}/USING.md"
+	install -Dm644 "README.md" "${pkgdir}/usr/share/doc/${pkgname}/README.md"
 
 	install -Dm644 "LICENSE" "${pkgdir}/usr/share/licenses/${pkgname}/LICENSE"
+	install -Dm644 "THIRD_PARTY_NOTICES" "${pkgdir}/usr/share/licenses/${pkgname}/THIRD_PARTY_NOTICES"
 }

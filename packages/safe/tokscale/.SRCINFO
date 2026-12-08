@@ -1,21 +1,19 @@
 pkgbase = tokscale
 	pkgdesc = CLI tool and TUI for tracking token usage and costs from AI coding agents
-	pkgver = 4.7.0
+	pkgver = 4.25.0
 	pkgrel = 1
 	url = https://github.com/junhoyeo/tokscale
 	arch = x86_64
 	license = MIT
 	makedepends = cargo
-	makedepends = rust
-	makedepends = openssl
 	makedepends = pkg-config
 	depends = glibc
-	depends = gcc-libs
+	depends = libgcc
 	provides = tokscale
 	conflicts = tokscale-bin
 	conflicts = tokscale-git
 	options = !lto
-	source = tokscale-4.7.0.tar.gz::https://github.com/junhoyeo/tokscale/archive/refs/tags/v4.7.0.tar.gz
-	b2sums = 6e9bdfe6fa1de12b5bf8da496848aadcb139a24a6f30b9fad8b4f2c2ea7186faea8618efdca890e069fdf2ea16a86b1718479d951775a516cfa22fb6fd998c31
+	source = tokscale-4.25.0.tar.gz::https://github.com/junhoyeo/tokscale/archive/refs/tags/v4.25.0.tar.gz
+	b2sums = b8926d528e08a6d8fa62b2f5d595f6aed8ef39302bb98e8af7e2820e58428b3475c2786046461758fe44f3025988ac6595dbf0cb61d3363d16535dafdf55934c
 
 pkgname = tokscale

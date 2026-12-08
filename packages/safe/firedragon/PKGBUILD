@@ -3,9 +3,9 @@
 _pkgname=firedragon
 __pkgname=$_pkgname
 _rdns=org.garudalinux.$__pkgname
-_pkgver=13.12.0
+_pkgver=13.14.1
 _branding=dr460nized
-_gentoo=firefox-160-patches-02.tar.xz
+_gentoo=firefox-161-patches-01.tar.xz
 _gentoo_exclude=(0014-bgo-940031-wasm-support-firefox-155.patch)
 
 pkgname=$__pkgname
@@ -48,7 +48,6 @@ depends=(alsa-lib
   ttf-font)
 makedepends=(cbindgen
   clang
-  corepack
   diffutils
   imake
   jack
@@ -58,6 +57,7 @@ makedepends=(cbindgen
   nasm
   nodejs
   onnxruntime
+  pnpm
   python
   rust
   unzip
@@ -84,11 +84,11 @@ install=$_pkgname.install
 noextract=($_gentoo)
 source=($_pkgname-v$_pkgver.source.tar.xz::$url/-/releases/v$_pkgver/downloads/$_pkgname.source.tar.xz
   https://dev.gentoo.org/~juippis/mozilla/patchsets/$_gentoo)
-sha256sums=('16444c9b55fc9c3e1aad036a3fc0fddd86d38dad2c2955fd7400e8cce17f0fa3'
-  '97eecbcc2ffa265402f5cb2ae42d46007c17ce2f37fa57523037002b6a1b13f2')
+sha256sums=('e7c691eaf399d0d0a32f87906acd77d24a5960a1ac63295078811d5d11880879'
+  '1581b48d63f7da35f78d6bd25eb039761cf814de5d5d0a08fd5dc7b7e915be02')
 
 prepare() {
-  mkdir -p mozbuild bin
+  mkdir -p mozbuild pnpm
   cd $_pkgname-v$_pkgver
 
   for patch in $(tar -tf "$srcdir/$_gentoo" --wildcards '*.patch' $(printf -- '--exclude=%s' "${_gentoo_exclude[@]}")); do
@@ -102,30 +102,25 @@ prepare() {
     -e 's/7b15213f4ca1c0241fddd0483397a68ceeafe33029d3056ac83b58d56833649b/5c1d506a889fe866baa6b65438def12cdb531443b12f53ee923ce41a9a95aacc/' \
     -i third_party/rust/bindgen/.cargo-checksum.json
 
-  echo ". \"\$topsrcdir/browser/$_pkgname/mozconfig/edition/$_pkgname-$_branding.mozconfig\"" > ../mozconfig
   export FIREDRAGON_EDITION=$_branding
 
   if [ $CARCH = x86_64 ]; then
-    echo ". \"\$topsrcdir/browser/$_pkgname/mozconfig/target/linux-x64.mozconfig\"" >> ../mozconfig
     export FIREDRAGON_TARGET=linux-x64
   elif [ $CARCH = aarch64 ]; then
-    echo ". \"\$topsrcdir/browser/$_pkgname/mozconfig/target/linux-arm64.mozconfig\"" >> ../mozconfig
     export FIREDRAGON_TARGET=linux-arm64
   fi
 
-  export COREPACK_HOME="$srcdir"/corepack
   export PNPM_HOME="$srcdir"/pnpm
-  export PATH="$srcdir"/bin:"$PATH"
-
-  corepack enable --install-directory "$srcdir"/bin
 
   pushd browser/$_pkgname > /dev/null
-  corepack install
   pnpm install --frozen-lockfile
   pnpm all:build
   popd > /dev/null
 
   cat >> ../mozconfig << END
+. "\$topsrcdir/browser/$_pkgname/mozconfig/edition/$_pkgname-$_branding.mozconfig"
+. "\$topsrcdir/browser/$_pkgname/mozconfig/target/$FIREDRAGON_TARGET.mozconfig"
+
 ac_add_options --enable-linker=lld
 ac_add_options --disable-bootstrap
 ac_add_options --with-wasi-sysroot=/usr/share/wasi-sysroot
@@ -185,7 +180,7 @@ END
 
     echo "Building optimized browser..."
     cat > .mozconfig ../mozconfig - << END
-ac_add_options --enable-lto=cross,full
+ac_add_options --enable-lto=cross
 ac_add_options --enable-profile-use=cross
 ac_add_options --with-pgo-profile-path=${PWD@Q}/merged.profdata
 ac_add_options --with-pgo-jarlog=${PWD@Q}/jarlog

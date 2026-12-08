@@ -2,11 +2,11 @@
 #
 # The AUR package: emobie built from a tagged release's source. The release
 # workflow writes the published copy (version and checksum filled in, plus
-# .SRCINFO and emobie.install) into its `aur` artifact; packaging/arch/PKGBUILD
-# is the same build for a local makepkg.
+# .SRCINFO and emobie.install) into its `aur` artifact. For a local build, run
+# scripts/aur-files.sh vX.Y.Z in an Arch container, or makepkg from a copy.
 
 pkgname=emobie
-pkgver=0.9.5
+pkgver=0.11.5
 pkgrel=1
 pkgdesc="Compact emoji palette with macros and optional text expansion"
 arch=('x86_64')
@@ -26,9 +26,12 @@ optdepends=(
   'wl-clipboard: externally-verified Wayland clipboard for reliable Expand paste; copying emoji from uQ'"'"'s look=see>do_'
   'uq: emoji search in uQ'"'"'s look=see>do_ (type :) and following uQ'"'"'s theme'
   'acl: setfacl for instant keyboard access after Grant without logout'
+  'noto-fonts: characters for every font style (script, fraktur, circled and the rest)'
 )
 source=("$pkgname-$pkgver.tar.gz::$url/archive/refs/tags/v$pkgver.tar.gz")
-sha256sums=('ef49c54bfbf80a4ea4d5ea8d47444e6f87f9f540676b1e97bb8b7527dcf6dc78')
+sha256sums=('cfa4c02609dc28cb7fca06eb66b3eaefb146f4011b74e9442786eee78d810e04')
+
+conflicts+=('uq<0.3.41')  # uq-compat: from uQ's compat/family.toml
 
 prepare() {
   cd "$pkgname-$pkgver"
@@ -62,20 +65,14 @@ package() {
     "$pkgdir/usr/lib/systemd/user/emobie-inputd.service"
   install -Dm755 packaging/setup-input-access.sh \
     "$pkgdir/usr/share/emobie/setup-input-access.sh"
-  install -Dm755 packaging/bootstrap-inputd-host.sh \
-    "$pkgdir/usr/share/emobie/bootstrap-inputd-host.sh"
   install -Dm644 packaging/udev/99-emobie-input.rules \
     "$pkgdir/usr/share/emobie/99-emobie-input.rules"
   install -Dm644 packaging/udev/98-emobie-keyboard-read.rules \
     "$pkgdir/usr/share/emobie/98-emobie-keyboard-read.rules"
   install -Dm644 packaging/polkit/io.github.asafelobotomy.emobie.inputd.policy \
     "$pkgdir/usr/share/polkit-1/actions/io.github.asafelobotomy.emobie.inputd.policy"
-  install -Dm644 packaging/selinux/emobie-inputd.te \
-    "$pkgdir/usr/share/emobie/selinux/emobie-inputd.te"
-  install -Dm644 flatpak/io.github.asafelobotomy.emobie.desktop \
+  install -Dm644 packaging/io.github.asafelobotomy.emobie.desktop \
     "$pkgdir/usr/share/applications/io.github.asafelobotomy.emobie.desktop"
-  ln -s io.github.asafelobotomy.emobie.desktop \
-    "$pkgdir/usr/share/applications/emobie.desktop"
   for pair in \
     "16:16x16.png" "22:22x22.png" "24:24x24.png" "32:32x32.png" \
     "48:48x48.png" "64:64x64.png" "128:128x128.png" "256:256x256.png" \
@@ -85,7 +82,7 @@ package() {
     install -Dm644 "src-tauri/icons/$file" \
       "$pkgdir/usr/share/icons/hicolor/${size}x${size}/apps/io.github.asafelobotomy.emobie.png"
   done
-  install -Dm644 flatpak/io.github.asafelobotomy.emobie.metainfo.xml \
+  install -Dm644 packaging/io.github.asafelobotomy.emobie.metainfo.xml \
     "$pkgdir/usr/share/metainfo/io.github.asafelobotomy.emobie.metainfo.xml"
   install -Dm644 LICENSE "$pkgdir/usr/share/licenses/$pkgname/LICENSE"
 }

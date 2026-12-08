@@ -1,18 +1,18 @@
 pkgbase = logtalk
 	pkgdesc = Object-Oriented Logic Programming Language
-	pkgver = 3.92.0
+	pkgver = 3.102.0
 	pkgrel = 1
-	url = http://logtalk.org/
+	url = https://logtalk.org/
 	install = logtalk.install
 	arch = x86_64
-	arch = i686
-	license = APACHE
+	license = Apache-2.0
+	makedepends = swi-prolog
 	depends = bash
 	optdepends = swi-prolog: Prolog backend for logtalk
 	optdepends = gprolog: Prolog backend for logtalk
 	optdepends = yap: Prolog backend for logtalk
 	provides = logtalk
-	source = https://logtalk.org/files/logtalk-3.92.0.tar.bz2
-	sha256sums = acf7eff0fb9d3a6c565ef07b5364ac27a36a1b70c0f7488d9fda2fe6f7a3a651
+	source = https://logtalk.org/files/logtalk-3.102.0.tar.bz2
+	sha256sums = 32813ad9ce4f99427fea3cdac04f49ae571b0bc2cd12360e5632c5eb98a8fd18
 
 pkgname = logtalk

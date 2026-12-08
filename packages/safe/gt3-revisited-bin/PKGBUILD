@@ -1,8 +1,8 @@
+# Maintainer: n0yd <deehark87 at gmail dot com>
 
-# Maintainer: Dylan Harkleroad <deehark87@gmail.com>
 
 pkgname=gt3-revisited-bin
-pkgver=0.6.6
+pkgver=0.9.4
 pkgrel=1
 pkgdesc="Open reimplementation of the Gran Turismo 3 A-Spec engine"
 arch=('x86_64')
@@ -15,9 +15,8 @@ optdepends=(
 )
 provides=('gt3-revisited')
 conflicts=('gt3-revisited')
-source=("$url/releases/download/v${pkgver}/gt3r-linux-$CARCH.tar.gz" "gt3r.png::https://raw.githubusercontent.com/sxdot/GT3-revisited/master/gt3r.png")
-sha256sums=('3af647720340a06f40dbfc851eabde7fec46c6f15bd8fe1f618563c9d6f82889'
-            '60736ba89a11a51688e010119ad6b87d59732cadb041da28e7424b96168f3bfa')
+source=("$url/releases/download/v${pkgver}/gt3r-linux-$CARCH.tar.gz")
+sha256sums=('3f992c5f73b60daa4ad9f5b6009b5ea212a1f126cd4c796618538021a77bcc45')
 
 package() {
   cd "$srcdir/gt3r-v${pkgver}-linux-$CARCH"
@@ -43,7 +42,7 @@ package() {
     "$pkgdir/usr/share/applications/gt3r.desktop"
 
   # Application icon
-  install -Dm644 "$srcdir/gt3r.png" \
+  install -Dm644 share/icons/hicolor/1024x1024/apps/gt3r.png \
   "$pkgdir/usr/share/icons/hicolor/1024x1024/apps/gt3r.png"
 
   # Documentation
@@ -55,6 +54,9 @@ package() {
 
   install -Dm644 share/doc/gt3r/Barlow-OFL.txt \
     "$pkgdir/usr/share/doc/$pkgname/Barlow-OFL.txt"
+
+  install -Dm644 share/doc/gt3r/PromptFont-OFL.txt \
+    "$pkgdir/usr/share/doc/$pkgname/PromptFont-OFL.txt"
 
   # License
   install -Dm644 share/doc/gt3r/LICENSE \

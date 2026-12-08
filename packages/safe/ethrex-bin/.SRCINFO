@@ -1,0 +1,23 @@
+pkgbase = ethrex-bin
+	pkgdesc = Minimal, modular Ethereum protocol implementation in Rust
+	pkgver = 33.0.0
+	pkgrel = 1
+	url = https://github.com/lambdaclass/ethrex
+	arch = x86_64
+	arch = aarch64
+	license = Apache-2.0
+	depends = glibc
+	depends = libgcc
+	depends = libstdc++
+	depends = openssl-3
+	provides = ethrex
+	conflicts = ethrex
+	options = !debug
+	source = ethrex-bin-33.0.0-LICENSE::https://raw.githubusercontent.com/lambdaclass/ethrex/v33.0.0/LICENSE-APACHE
+	sha256sums = c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4
+	source_x86_64 = ethrex-bin-33.0.0-x86_64::https://github.com/lambdaclass/ethrex/releases/download/v33.0.0/ethrex-linux-x86_64
+	sha256sums_x86_64 = 2148bc7c27b4739f073d06dbea68a081a6882bf092db8a263aaf6d81754baca9
+	source_aarch64 = ethrex-bin-33.0.0-aarch64::https://github.com/lambdaclass/ethrex/releases/download/v33.0.0/ethrex-linux-aarch64
+	sha256sums_aarch64 = 5e68a9b168c14a82382392ef36ecb243ae18770fb63560e8489e1485be3de004
+
+pkgname = ethrex-bin

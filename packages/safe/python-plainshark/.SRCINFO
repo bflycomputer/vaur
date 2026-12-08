@@ -1,0 +1,18 @@
+pkgbase = python-plainshark
+	pkgdesc = Turn plain English into Wireshark/tshark display filters, offline
+	pkgver = 0.1.4
+	pkgrel = 1
+	url = https://github.com/aashish-thapa/plainshark
+	arch = any
+	license = Apache-2.0
+	makedepends = python-build
+	makedepends = python-installer
+	makedepends = python-wheel
+	makedepends = python-setuptools
+	depends = python
+	optdepends = wireshark-cli: grep pcaps and watch live traffic
+	optdepends = llama.cpp: serve the local model for offline `ask`
+	source = https://files.pythonhosted.org/packages/source/p/plainshark/plainshark-0.1.4.tar.gz
+	sha256sums = c4353ee1718cd9e29a05e56565334ae521a412875440dc6c1058ee78e197ca6c
+
+pkgname = python-plainshark

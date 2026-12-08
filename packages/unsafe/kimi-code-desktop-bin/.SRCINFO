@@ -1,0 +1,25 @@
+pkgbase = kimi-code-desktop-bin
+	pkgdesc = Kimi Code Desktop - GUI client for the Kimi Code agent (prebuilt binary)
+	pkgver = 1.6.0
+	pkgrel = 1
+	url = https://kimi.com/code
+	arch = x86_64
+	arch = aarch64
+	license = LicenseRef-proprietary
+	depends = gtk3
+	depends = libnotify
+	depends = nss
+	depends = libxss
+	depends = libxtst
+	depends = libsecret
+	depends = at-spi2-core
+	depends = xdg-utils
+	optdepends = libappindicator-gtk3: tray icon
+	noextract = KimiCode-1.6.0-linux-amd64.deb
+	options = !strip
+	source_x86_64 = KimiCode-1.6.0-linux-amd64.deb::https://code.kimi.com/kimi-code/desktop/binaries/1.6.0/KimiCode-1.6.0-linux-amd64.deb
+	sha512sums_x86_64 = 95db094212d20a0e200df46a73050ad1aef9e2253a8fdc6255398d41f2d874aca737c11893f5e9d3cc2869939030c60d8b8f9c500c2ba3bf9181398368e20141
+	source_aarch64 = kimi-code-desktop-bin-1.6.0-1-aarch64.pkg.tar.zst::https://github.com/collegeming/aur-release/releases/download/aur-built-latest/kimi-code-desktop-bin-1.6.0-1-aarch64.pkg.tar.zst
+	sha256sums_aarch64 = 592a051c29ce88f9ba7094d8afa45b595efddedc087d478c06e61c81e5ebabfd
+
+pkgname = kimi-code-desktop-bin

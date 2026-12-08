@@ -6,9 +6,9 @@
 pkgname=kwin-osd-bottom
 provides=(kwin)
 conflicts=(kwin)
-pkgver=6.8.3
+pkgver=6.8.4
 _dirver=$(echo $pkgver | cut -d. -f1-3)
-pkgrel=1.1
+pkgrel=1
 pkgdesc='An easy to use, but flexible, Wayland compositor (with the OSD placed at the bottom of the screen)'
 arch=(x86_64)
 url='https://kde.org/plasma-desktop/'
@@ -97,7 +97,7 @@ groups=(
 source=(
   https://download.kde.org/stable/plasma/$_dirver/kwin-$pkgver.tar.xz{,.sig}
 )
-sha256sums=('fd5cb783f220ea4526a9afee2f72b582c3e87ef7f91b19bc5c7a6662ffe7fbdc'
+sha256sums=('f5aab060c861f0961b747585da631d7bd781052d5096335af2afbec535daad2b'
             'SKIP')
 validpgpkeys=('E0A3EB202F8E57528E13E72FD7574483BB57B18D'  # Jonathan Esk-Riddell <jr@jriddell.org>
               '58743C0A93487794BC44ECE873C3D7758E7A544A'  # Bhushan Shah <bshah@kde.org>

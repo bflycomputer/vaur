@@ -6,7 +6,7 @@ _appname=(netdoc{,-sim})
 pkgname=${_gitname}-bin
 pkgdesc="A network troubleshooting TUI that turns interface, DNS, TCP, TLS, HTTP, proxy, and path-MTU checks into one plain-English diagnosis"
 
-pkgver=2.2.1
+pkgver=2.4.4
 pkgrel=1
 _gitversion=v${pkgver}
 
@@ -32,18 +32,18 @@ source_x86_64=("${_appname[0]}-${arch[0]}-${pkgver}::${_ghurl}/releases/download
 			   "${_appname[1]}-${arch[0]}-${pkgver}::${_ghurl}/releases/download/${_gitversion}/${_appname[1]}_${pkgver}_${_barch[0]}")
 source_aarch64=("${_appname[0]}-${arch[1]}-${pkgver}::${_ghurl}/releases/download/${_gitversion}/${_appname[0]}_${pkgver}_${_barch[1]}"
 				"${_appname[1]}-${arch[1]}-${pkgver}::${_ghurl}/releases/download/${_gitversion}/${_appname[1]}_${pkgver}_${_barch[1]}")
-sha256sums=('bad7a635351aeb0c9197ce1267db6a41b6beeac63dcbfb354d0b50ede9e6f64f'
+sha256sums=('0d30902ddb076a1dec4a96f42ba0f552a8277f68acd2206cd5cc9c7399a05ce7'
             'c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4')
-sha256sums_x86_64=('84c598bccec48e9318c028a616156266c467e706b44e70382392c286dafe6d26'
-                   'bec4d8a84e6ec35d8815e7e153b3776bf1ef23fef693054499f1cd98f8ef79d3')
-sha256sums_aarch64=('ac339ce622fefc00a30a51e36332b1c58d015bba003bb31ae2c13b39dc58a059'
-                    'eac9d30db5fcf7482a292ea4acb5d118848a46471787d05ade19c18b0e3880e6')
+sha256sums_x86_64=('6da9dcad860df2564293b407d42ab69cac87c6ab4630677ce46dce9fae272eb5'
+                   '8cbf6e02756b6dc6d62dc326d56e6277e829b035fe3e609c11833342a0709017')
+sha256sums_aarch64=('af8870a3e9140ca4a67fbbd977d02f3abb85ddc3686f774881f42b33a1865f2d'
+                    'fb9aa1361057de38f5f9e73eb6bbbdd3af993ad9b7bd3594f5fc9f8be199b8e7')
 
 
 prepare() {
 	cd "${srcdir}/" || exit
 
-	rm -rf git && git clone -n --depth=1 --filter=tree:0 "${_ghurl}" git
+	rm -rf git && git clone -q -n --depth=1 --filter=tree:0 --branch "${_gitversion}" "${_ghurl}" git
 
 	cd git && git sparse-checkout set --no-cone /packaging && git checkout
 

@@ -1,13 +1,14 @@
 pkgbase = raveo-ttf-hinted
 	pkgdesc = Raveo, a warmer modification of Inter with redrawn glyphs, tuned with fonttune, optionally Nerd Fonts patched
 	pkgver = 1.1
-	pkgrel = 7
+	pkgrel = 8
 	url = https://github.com/jakubfoglar/raveo
 	arch = any
 	license = custom:OFL
 	makedepends = git
 	makedepends = python
 	makedepends = python-fonttools
+	makedepends = python-freetype-py
 	makedepends = python-skia-pathops
 	makedepends = fontforge
 	makedepends = parallel

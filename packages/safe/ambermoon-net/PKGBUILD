@@ -1,14 +1,14 @@
 # Maintainer: Fabian Hartmann <worldwidefab+arch gmail com>
 _pkgname='Ambermoon.net'
 pkgname=ambermoon-net
-pkgver=1.15.1
+pkgver=1.17.0
 pkgrel=1
 epoch=
 pkgdesc="C# rewrite of the 1993 Amiga RPG Ambermoon"
 arch=('x86_64')
 url="https://github.com/Pyrdacor/Ambermoon.net"
 license=('GPL-3.0-only')
-depends=('glibc' 'gcc-libs' 'libxkbcommon' 'libglvnd' 'openal')
+depends=('glibc' 'gcc-libs' 'libxkbcommon' 'libglvnd' 'openal' 'hicolor-icon-theme')
 # Build targets net8.0 and net9.0. The 'dotnet-sdk' meta-package
 # (currently 10.x as of 2026-05) successfully builds these via
 # backward compatibility. If a future .NET release breaks the build,
@@ -18,7 +18,7 @@ provides=("ambermoon-net=${pkgver}")
 conflicts=("ambermoon-net-bin")
 options=('!strip')
 source=("${pkgname}-${pkgver}.tar.gz::${url}/archive/refs/tags/v${pkgver}.tar.gz")
-sha256sums=('471506f8333a4355369eb35d4b2a3c783eb975c0cd084b111a75d3d0975305f0')
+sha256sums=('0fcb0893039beb01ce0c6a4266cbe4f29d24be9a208470d4c937545de94e0bd6')
 
 build() {
 	cd "${_pkgname}-${pkgver}"
@@ -60,6 +60,12 @@ EOF
 	# License
 	install -Dm644 "${srcdir}/${_pkgname}-${pkgver}/LICENSE" "${pkgdir}/usr/share/licenses/${pkgname}/LICENSE"
 
+	# Icons
+	for size in 16 32 48 128 256 512; do
+		install -Dm644 "${srcdir}/${_pkgname}-${pkgver}/Icons/linux/ambermoon-icon_${size}x${size}.png" \
+			"${pkgdir}/usr/share/icons/hicolor/${size}x${size}/apps/ambermoon-net.png"
+	done
+
 	# Desktop entry
 	install -d "${pkgdir}/usr/share/applications/"
 	cat > "${pkgdir}/usr/share/applications/ambermoon-net.desktop" <<EOF
@@ -68,6 +74,7 @@ Type=Application
 Name=Ambermoon.net
 Comment=$pkgdesc
 Exec=ambermoon-net
+Icon=ambermoon-net
 Terminal=false
 Categories=Game;RolePlaying;
 EOF

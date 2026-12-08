@@ -1,7 +1,7 @@
 # Maintainer: Damon Petta <d at disassemble dot net>
 
 pkgname=batdoc
-pkgver=1.7.1
+pkgver=1.8.1
 pkgrel=1
 pkgdesc='cat(1) for doc, docx, xls, xlsx, pptx, pdf, and image files (OCR) -- renders to markdown with bat'
 arch=('x86_64')
@@ -13,7 +13,7 @@ makedepends=('cargo')
 # bitcode that rust-lld cannot link (undefined ring_core_* symbols).
 options=('!lto')
 source=("$pkgname-$pkgver.tar.gz::$url/archive/v$pkgver.tar.gz")
-b2sums=('bcaa85d9d998e596fc8558393efcd2ffe0d4240eab8a61a172c407aede70df104d3a17060a0b130196ec0c56f47a26bd0b901f44119a65c4fe16841c6e5f53e9')
+b2sums=('b2fc43caee530bf6da0c7747e53441d7bbdbc725a16bd33b3272e30581a598b83676c927701f3b6d36ddfa205978c781147c6f3fa1e4d038c9e5e46cfe59d1f9')
 
 prepare() {
     cd "$pkgname-$pkgver"

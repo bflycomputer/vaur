@@ -1,0 +1,46 @@
+pkgbase = tata-bin
+	pkgdesc = Grade Canvas assignments with AI, and stay in control
+	pkgver = 2.7.0
+	pkgrel = 1
+	url = https://github.com/TeddyHuang-00/TATA
+	arch = x86_64
+	arch = aarch64
+	license = MIT
+	options = !debug
+	source_x86_64 = tata-cli-2.7.0-x86_64.tar.xz::https://github.com/TeddyHuang-00/TATA/releases/download/v2.7.0/tata-cli-x86_64-unknown-linux-gnu.tar.xz
+	source_x86_64 = tata-app-2.7.0-x86_64.tar.xz::https://github.com/TeddyHuang-00/TATA/releases/download/v2.7.0/tata-app-x86_64-unknown-linux-gnu.tar.xz
+	sha256sums_x86_64 = 76fc4671ee2099169a8ccbb4efa992962c16af8bbd0f8ec8b600992fdb34d98b
+	sha256sums_x86_64 = 1bd4e1079f74885cb92a296c992fc77b313889870a650c4159c22420ff716996
+	source_aarch64 = tata-cli-2.7.0-aarch64.tar.xz::https://github.com/TeddyHuang-00/TATA/releases/download/v2.7.0/tata-cli-aarch64-unknown-linux-gnu.tar.xz
+	source_aarch64 = tata-app-2.7.0-aarch64.tar.xz::https://github.com/TeddyHuang-00/TATA/releases/download/v2.7.0/tata-app-aarch64-unknown-linux-gnu.tar.xz
+	sha256sums_aarch64 = 93fb1ebeac90eaf92e6d980515c67018f05d18c955a5b15b84dc5395d0bc5e77
+	sha256sums_aarch64 = 8ca38b0e0a6912820784e043cb32e460dbc45f0678a53737554eb21c2dc02866
+
+pkgname = tata-bin
+	pkgdesc = Grade Canvas assignments with AI, and stay in control (desktop app and command-line tool)
+	depends = tata-cli-bin=2.7.0
+	depends = tata-gui-bin=2.7.0
+	provides = tata
+	conflicts = tata
+
+pkgname = tata-cli-bin
+	pkgdesc = Grade Canvas assignments with AI, and stay in control (command-line tool and MCP server)
+	depends = gcc-libs
+	depends = glibc
+	provides = tata-cli
+	conflicts = tata-cli
+
+pkgname = tata-gui-bin
+	pkgdesc = Grade Canvas assignments with AI, and stay in control (desktop app)
+	depends = gcc-libs
+	depends = glibc
+	depends = libxcb
+	depends = libxkbcommon
+	depends = libxkbcommon-x11
+	depends = vulkan-icd-loader
+	depends = fontconfig
+	optdepends = wayland: Wayland sessions
+	optdepends = vulkan-driver: GPU rendering
+	optdepends = libreoffice-fresh: render Word and PowerPoint submissions as images
+	provides = tata-gui
+	conflicts = tata-gui

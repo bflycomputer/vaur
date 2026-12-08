@@ -1,6 +1,6 @@
 pkgbase = cine
 	pkgdesc = Video Player for Linux
-	pkgver = 1.8.8
+	pkgver = 1.9.3
 	pkgrel = 1
 	url = https://github.com/diegopvlk/Cine
 	arch = any
@@ -14,7 +14,9 @@ pkgbase = cine
 	depends = mpv
 	depends = python-gobject
 	depends = python-mpv
-	source = Cine-1.8.8.tar.gz::https://github.com/diegopvlk/Cine/archive/refs/tags/v1.8.8.tar.gz
-	sha256sums = 49ffde93a9c5f596f07611c3e1cfe7458dd8017eff9a61fb22b367e7ad5ab82a
+	depends = python-pillow
+	optdepends = yt-dlp
+	source = Cine-1.9.3.tar.gz::https://github.com/diegopvlk/Cine/archive/refs/tags/v1.9.3.tar.gz
+	sha256sums = 9c658308d8381b5b9aca14119aff20a3d00cd9b263a72167146351b8889f76c0
 
 pkgname = cine

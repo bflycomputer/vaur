@@ -1,6 +1,6 @@
 pkgbase = muster-bin
 	pkgdesc = MCP tool management and workflow proxy
-	pkgver = 5.65.1
+	pkgver = 5.69.0
 	pkgrel = 1
 	url = https://github.com/giantswarm/muster
 	arch = x86_64
@@ -9,9 +9,9 @@ pkgbase = muster-bin
 	provides = muster
 	conflicts = muster
 	conflicts = muster-git
-	source_x86_64 = muster-5.65.1-x86_64::https://github.com/giantswarm/muster/releases/download/v5.65.1/muster-linux-amd64
-	sha512sums_x86_64 = 85e5154cde4c4508ee1fbefddf6b55c90ce563988b3caa7c89ecda7abedd07733d67477e5f96c8fa17750efdb7c8366332c8faca77fa710f7d964fc47e7c47ea
-	source_aarch64 = muster-5.65.1-aarch64::https://github.com/giantswarm/muster/releases/download/v5.65.1/muster-linux-arm64
-	sha512sums_aarch64 = 8fe5e4b159d4aa435a6cd066e6e1a5cb6bb6ddefedc7e1c24d81864e01343f52d1790da1b38af636474ae71524526373cf0c0ec0959b3e2d029d9fcf481b1acd
+	source_x86_64 = muster-5.69.0-x86_64::https://github.com/giantswarm/muster/releases/download/v5.69.0/muster-linux-amd64
+	sha512sums_x86_64 = 0a4572a3a61d9e3ca923105465cabe7d3a8ed38f5e168a447644ad48c7c0d0e62226eec0c81aefee057b311b183c1e28fef03db0f05e066034db546aa80e5dcd
+	source_aarch64 = muster-5.69.0-aarch64::https://github.com/giantswarm/muster/releases/download/v5.69.0/muster-linux-arm64
+	sha512sums_aarch64 = 2466a7f15e8e985aab3c8abbcb6a6b32c7ea55c5ef5768e4e512d3b30c02d66d84cc780d3ead0ee4eb74164c23cb4b70dee1527a437ee9e8439fd836ace418c3
 
 pkgname = muster-bin

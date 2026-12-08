@@ -1,31 +1,37 @@
 pkgbase = aerial-lock-git
-	pkgdesc = Wayland session lock with video backgrounds and an idle/session companion
-	pkgver = 0.1.4.r0.g2675185
-	pkgrel = 3
+	pkgdesc = Wayland video session lock with idle integration and automatic content service
+	pkgver = 0.4.2.r0.g5549b00
+	pkgrel = 8
 	url = https://github.com/atmosphera-dev/aerial-lock
 	install = aerial-lock-git.install
 	arch = x86_64
-	license = GPL-3.0-or-later
+	license = GPL-3.0-or-later AND OFL-1.1
 	makedepends = git
+	makedepends = cmake
+	makedepends = ninja
+	makedepends = qt6-shadertools>=6.12
 	makedepends = wayland-protocols
 	depends = quickshell>=0.3
 	depends = quickshell<0.4
 	depends = qt6-mpvqml>=0.2.0
 	depends = qt6-5compat
-	depends = qt6-base
-	depends = qt6-declarative
+	depends = qt6-base>=6.12
+	depends = qt6-declarative>=6.12
+	depends = qt6-svg>=6.12
 	depends = pam
 	depends = wayland
 	depends = bash
 	depends = glibc
 	depends = libgcc
 	depends = libstdc++
-	optdepends = curl: remote video pack downloader
-	optdepends = python: remote video pack downloader
-	optdepends = tar: remote video pack downloader
+	depends = libxkbcommon
+	depends = xkeyboard-config
+	depends = dbus
+	depends = libarchive
+	depends = ffmpeg
 	optdepends = procps-ng: signal-unlock examples
-	optdepends = qt6-niriqml: focused-output selection on niri
-	optdepends = systemd: aerial-idle user service and logind integration
+	optdepends = systemd: content user service, optional tray and idle/logind integration
+	optdepends = xdg-desktop-portal: settings file and folder choosers, links and desktop appearance
 	optdepends = elogind: logind integration without systemd (unverified)
 	provides = aerial-lock
 	conflicts = aerial-lock

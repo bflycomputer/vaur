@@ -1,13 +1,11 @@
 pkgbase = lib32-pam
 	pkgdesc = Pluggable Authentication Modules
-	pkgver = 1.7.2
+	pkgver = 1.7.4
 	pkgrel = 1
 	url = http://linux-pam.org
 	arch = x86_64
 	license = GPL2
-	makedepends = fop
 	makedepends = git
-	makedepends = lib32-flex
 	makedepends = meson
 	makedepends = w3m
 	depends = lib32-audit
@@ -17,9 +15,9 @@ pkgbase = lib32-pam
 	depends = lib32-systemd
 	depends = pam
 	options = !emptydirs
-	source = git+https://github.com/linux-pam/linux-pam.git?signed#tag=v1.7.2
+	source = git+https://github.com/linux-pam/linux-pam.git?signed#tag=v1.7.4
 	validpgpkeys = 296D6F29A020808E8717A8842DB5BD89A340AEB7
 	validpgpkeys = 7BECFE3AF7B280BB52FF77F104BA4521C996DDE1
-	b2sums = 7fac16161ee8abab8639f5661badcf29536f0df71fec085075b657f91264fa7e616ae74c60e77fd8503d767517847dda877f583f20ca354e2ba45a381d89c998
+	b2sums = 717186ec9f86e2d22663e792abaefb57c5f7d3e239e450c47033f9eccb6b987a4ed02b55e9d6d582906f08fcf744b359b0b061467533ba65e090c82edf89fe95
 
 pkgname = lib32-pam

@@ -5,11 +5,11 @@
 
 pkgname=anker-launcher-bin
 _pkgname=anker-launcher
-pkgver=0.1.30
+pkgver=0.1.37
 pkgrel=1
 pkgdesc="Desktop client for AnkerGames (upstream AppImage)"
 arch=('x86_64')
-url="https://github.com/zororver/anker-launcher"
+url="https://ankergames.net/launcher"
 license=('LicenseRef-proprietary')
 # The AppImage bundles WebKitGTK, GTK3, GLib, libsoup, aria2, and ludusavi;
 # these are the base system libraries needed to run the AppRun runtime and launcher.
@@ -18,9 +18,9 @@ optdepends=('xdg-utils: desktop integration and browser URL opening')
 provides=("anker-launcher=${pkgver}")
 conflicts=('anker-launcher')
 options=('!strip' '!debug')
-source=("${pkgname}-${pkgver}.AppImage::${url}/releases/download/v${pkgver}/AnkerLauncher-${pkgver}-x86_64.AppImage")
+source=("${pkgname}-${pkgver}.AppImage::https://ankergames.net/api/v1/launcher-files/v${pkgver}/AnkerLauncher-${pkgver}-x86_64.AppImage")
 noextract=("${pkgname}-${pkgver}.AppImage")
-sha256sums=('8fa554f24316fe05dd156dde9094b9aba5450edaf6819187288f898fa2c07b0c')
+sha256sums=('ada12dbefb8db1ed4bb992642ca20061202cf94147ff52912e235645113515cc')
 
 prepare() {
   chmod +x "$srcdir/${pkgname}-${pkgver}.AppImage"

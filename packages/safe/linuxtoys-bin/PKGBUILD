@@ -1,13 +1,14 @@
 pkgname='linuxtoys-bin'
-pkgver='7.10.4'
+pkgver='7.2026.1205.0'
 pkgrel=1
-arch=('x86_64')
-depends=(bash git jq curl wget zenity appstream archlinux-appstream-data python python-gobject python-requests gtk3 vte3 sudo util-linux adwaita-icon-theme xapp-symbolic-icons webp-pixbuf-loader shared-mime-info)
+arch=('x86_64' 'aarch64')
+depends=(bash git jq curl wget appstream archlinux-appstream-data python python-gobject python-requests gtk3 vte3 polkit util-linux adwaita-icon-theme xapp-symbolic-icons webp-pixbuf-loader shared-mime-info)
+optdepends=('sudo: legacy password fallback')
 makedepends=(rust cargo maturin python pkgconf patchelf gtk3)
 conflicts=(linuxtoys)
 provides=("linuxtoys=$pkgver")
 source=("https://github.com/psygreg/linuxtoys/releases/download/${pkgver}/linuxtoys-${pkgver}.tar.xz")
-sha256sums=('93dd41395f8e09c6efab6dfb09ec9ad2912a9d4e894994b0aedd730c2751a605')
+sha256sums=('11ff0bce7152a767d4e173379450016523e9d33bc548a413ea92530c406eb4da')
 options=(!lto)
 
 build() {

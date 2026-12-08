@@ -1,8 +1,8 @@
 # Maintainer: SteamedFish <steamedfish@hotmail.com>
 
 pkgname=onair
-pkgver=4.5.0
-pkgrel=1
+pkgver=5.1
+pkgrel=3
 pkgdesc="SDR receiver for digital TV (DVB-T/T2, DVB-S/S2, ATSC), DAB+, FM, DRM, ADS-B, GNSS and DMR"
 arch=('x86_64' 'aarch64')
 url="https://github.com/adswill/OnAir"
@@ -26,6 +26,7 @@ optdepends=('codec2: FreeDV and M17 speech (dlopened at run time, searched in /u
             'zenity: file dialogs'
             'ardopcf-bin: external ARDOP TNC for Winlink and ARDOP HF sessions (run it separately; OnAir talks to its 8515/8516 ports)'
             'vara-hf: external VARA HF modem for Winlink HF sessions, run under Wine'
+            'speech-dispatcher: "Speak the interface" screen reader (libspeechd.so.2, dlopened at run time; needs a speech engine such as espeak-ng)'
             'soapyrtlsdr: RTL-SDR support through SoapySDR'
             'soapyairspy: Airspy support through SoapySDR'
             'soapysdrplay: SDRplay support through SoapySDR'
@@ -33,6 +34,7 @@ optdepends=('codec2: FreeDV and M17 speech (dlopened at run time, searched in /u
             'onair-avsplus: AVS+ (Guangdian) video for Chinese DTMB TV, decoded natively (dlopened at run time)'
             'faad2: HE-AAC SBR/PS decoding for DAB/DAB+ (dlopened at run time)'
             'libfdk-aac: xHE-AAC (USAC) decoding for DRM (dlopened at run time)'
+            'liblc3: Auracast (Bluetooth LE Audio broadcast) sound (dlopened at run time)'
             'wireshark-qt: View > Wireshark output (pcapng files and the onair-extcap live capture)'
             'wireshark-cli: tshark, the same Wireshark output without the GUI'
             'alsa-lib: ALSA audio output (dlopened at run time)'
@@ -48,12 +50,19 @@ optdepends=('codec2: FreeDV and M17 speech (dlopened at run time, searched in /u
             'libsdrplay: native SDRplay driver (dlopened at run time)'
             'limesuite: native LimeSDR / Lime radios driver (dlopened at run time)'
             'airspyhf-git: native Airspy HF+ driver (dlopened at run time; AUR only, no stable package)'
+            'libperseus-sdr-git: Microtelecom Perseus HF receiver (dlopened at run time; AUR only, no stable package)'
             'libsecret: store credentials for the plugin store (dlopened at run time)')
 conflicts=('onair-bin')
 source=("$pkgname-$pkgver.tar.gz::https://github.com/adswill/OnAir/archive/refs/tags/v$pkgver.tar.gz")
-sha256sums=('84ba5b03d1669a658331c1c030200628a488b3af3713d7886d59ddafac906e70')
+sha256sums=('205a258eab30656690b78ed2cfd83b1995832aae7836e074ab176a25864ded85')
 
 prepare() {
+    # 5.1 changed the GitHub archive top-level directory from
+    # OnAir-$pkgver to OnAir-SDR-$pkgver; normalize it so the rest of the
+    # PKGBUILD keeps using one path.
+    if [[ -d "OnAir-SDR-$pkgver" && ! -e "OnAir-$pkgver" ]]; then
+        mv "OnAir-SDR-$pkgver" "OnAir-$pkgver"
+    fi
     # The udev-rule / blacklist fix-it hints tell the user to run
     # install-udev-rules.sh, which only exists in the source tree (the official
     # .deb has the same dangling hint). The package already installs
@@ -66,6 +75,11 @@ prepare() {
     # 4.2.0 added the Help > Hardware page (app/panels/hardware_ui.cpp) with two
     # more of these hints; upstream adds new wording faster than we rewrite it.
     local src="OnAir-$pkgver"
+    # 5.1 crash: ui2_shell modeList() builds std::string from tr(m.sub);
+    # four built-in modes leave sub null, so guard it (the new UI aborts with
+    # "basic_string: construction from null is not valid").
+    sed -i 's/const std::string subFull = hid ? std::string() : std::string(tr(m.sub));/const std::string subFull = (hid || !m.sub) ? std::string() : std::string(tr(m.sub));/' "$src/app/ui/ui2_shell.cpp"
+    grep -qF 'const std::string subFull = (hid || !m.sub)' "$src/app/ui/ui2_shell.cpp" || return 1
     grep -rq 'install-udev-rules' "$src/app" "$src/core" --include='*.cpp' --include='*.h' || {
         echo 'onair: no dangling udev-script hints found, nothing to rewrite'
         return 0
@@ -73,6 +87,9 @@ prepare() {
     local cmd='sudo udevadm control --reload-rules \&\& sudo udevadm trigger --subsystem-match=usb'
     local f
     while IFS= read -r f; do
+        # 5.1 renamed the project to "OnAir SDR"; normalize only the hint
+        # lines so the long-standing rewrites below still match.
+        sed -i '/install-udev-rules/s/OnAir SDR/OnAir/g' "$f"
         sed -i \
             -e "s|sudo ./install-udev-rules.sh   # in the OnAir folder; then unplug and replug the radio|$cmd   # the onair package already installed the udev rules; then unplug and replug the radio|g" \
             -e "s|Install OnAir's udev rules (install-udev-rules.sh), then unplug and replug the radio.|Reload the udev rules installed by the onair package, then unplug and replug the radio.|g" \

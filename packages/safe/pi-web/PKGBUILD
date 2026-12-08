@@ -1,8 +1,8 @@
 # Maintainer: Orion-zhen <https://github.com/Orion-zhen>
 
 pkgname=pi-web
-pkgver=0.17.0
-pkgrel=2
+pkgver=0.21.0
+pkgrel=1
 pkgdesc='Local browser UI for the pi coding agent'
 arch=('any')
 url='https://github.com/agegr/pi-web'
@@ -24,7 +24,7 @@ source=(
   "${pkgname}-${pkgver}.tar.gz::https://github.com/agegr/pi-web/archive/refs/tags/v${pkgver}.tar.gz"
 )
 
-sha256sums=('86ebf2af05c2caf8d83cec9c4e2e9e0cc1f97e3f49e66d15548bb7ab249a1f29')
+sha256sums=('359882e413d018da0d2a47cbdf9d78b860e9fcc0a3ebc648bed33271e039824e')
 
 build() {
   cd "${pkgname}-${pkgver}"
@@ -34,7 +34,7 @@ build() {
     --no-audit \
     --no-fund
 
-  NEXT_TELEMETRY_DISABLED=1 npm run build
+  CI=1 NEXT_TELEMETRY_DISABLED=1 npm run build
 }
 
 package() {

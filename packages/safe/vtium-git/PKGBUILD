@@ -17,8 +17,8 @@
 
 pkgbase=vtium-git
 pkgname=vtium-git
-pkgver=0.1.0alpha.11.r0.g373d0cd
-pkgrel=1
+pkgver=0.1.0alpha.14.r0.gd8cc8b5
+pkgrel=2
 pkgdesc='Terminal for the Linux console, drawn through KMS/DRM (git main)'
 arch=('x86_64')
 url='https://github.com/vtium/vtium'
@@ -97,8 +97,14 @@ package_vtium-git() {
 # The console's features while VTIUM_FEATURES is unset, and the default of
 # hwaccel: the build for an ordinary desktop or laptop, with right-to-left
 # text, seat mode through libseat and logind, the frame filters that draw a
-# look's effects, and the GPU path on by default (ADR-1500 D8).
-_features='images logind gpu bidi libseat filters'
+# look's effects, faster scrolling on the CPU (scroll-pan), the privilege
+# split that runs most of vtium without root (split), a process of its own
+# for each console, which reads that console's programs' output as the
+# account vtium-session (session-processes), and the GPU path on by default
+# (ADR-1500 D8). With split, make install also stages the sysusers file
+# vtium-split.conf, which creates the accounts the split runs as,
+# vtium-session among them.
+_features='images logind gpu bidi libseat filters scroll-pan split session-processes'
 _hwaccel=on
 
 # Everything below is the same in vtium-git/PKGBUILD and vtium/PKGBUILD;
@@ -122,13 +128,16 @@ _installs_fonts() {
   grep -q '^font-files-check:' "$srcdir/vtium/Makefile"
 }
 
-# _cache_pinned PINS DIR links each source that vtium's pin file PINS names
-# into $srcdir/cache/vtium/DIR. vtium's tools look for their sources in
-# $XDG_CACHE_HOME/vtium/DIR, and _make points XDG_CACHE_HOME at
-# $srcdir/cache, so the tools find every source there and download nothing.
-# makepkg has already checked each source's SHA-256, and the tools check it
-# again against the pin. When the tree pins a source this recipe does not
-# download, the build stops here and names it.
+# _cache_pinned PINS DIR copies each source that vtium's pin file PINS names
+# into $srcdir/cache/vtium/DIR. A copy, not a link: make cullet-mono runs
+# FontForge in a container where docker or podman works, and the container
+# mounts the cache alone, so a link to $srcdir would point nowhere there.
+# vtium's tools look for their sources in $XDG_CACHE_HOME/vtium/DIR, and
+# _make points XDG_CACHE_HOME at $srcdir/cache, so the tools find every
+# source there and download nothing. makepkg has already checked each
+# source's SHA-256, and the tools check it again against the pin. When the
+# tree pins a source this recipe does not download, the build stops here and
+# names it.
 _cache_pinned() {
   local file cache=$srcdir/cache/vtium/$2
   mkdir -p "$cache"
@@ -137,7 +146,7 @@ _cache_pinned() {
       printf "vtium's %s pins %s, which this recipe does not download\n" "$1" "$file" >&2
       return 1
     fi
-    ln -sf "$srcdir/$file" "$cache/$file"
+    cp -f --reflink=auto "$srcdir/$file" "$cache/$file"
   done
 }
 
@@ -207,6 +216,19 @@ build() {
 # with the font, and rgb-license.txt is the license of X.Org's color names.
 _package_console() {
   _make install DESTDIR="$pkgdir" PKGNAME="$pkgname"
+  # With split, vtium's drawing process runs as the account vtium, and in
+  # seat mode it takes its seat from seatd, whose socket it reaches only
+  # through the socket's group. Arch's seatd gives its socket the group seat,
+  # and each distribution names that group itself, so the line that adds
+  # vtium to it belongs to this package and not to the sysusers file vtium
+  # ships (ADR-1400 D4, "The accounts"). Without it, vtium runs as one
+  # process under seatd.
+  if [[ -f $pkgdir/usr/lib/sysusers.d/vtium-split.conf ]]; then
+    printf '%s\n' "# The account vtium joins seatd's group, seat, so that vtium's drawing" \
+      '# process can take its seat from seatd (ADR-1400 D4, "The accounts").' \
+      'm vtium seat' |
+      install -Dm644 /dev/stdin "$pkgdir/usr/lib/sysusers.d/vtium-seatd.conf"
+  fi
   install -Dm644 -t "$pkgdir/usr/share/licenses/$pkgname" "$srcdir/vtium/COPYING" \
     "$srcdir/vtium/crates/vtium-font/data/OFL-1.1.txt" \
     "$srcdir/vtium/crates/vtium-term/gen-color-names/src/rgb-license.txt"

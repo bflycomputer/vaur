@@ -2,7 +2,7 @@
 # Maintained at: https://github.com/matt-h/aur-pkgbuilds or https://codeberg.org/matt/aur-pkgbuilds
 
 pkgname=phpantom_lsp
-pkgver=0.11.1
+pkgver=1.1.0
 pkgrel=1
 pkgdesc="Fast PHP language server with deep type intelligence."
 url="https://phpantom-dev.github.io/phpantom_lsp/"
@@ -17,7 +17,7 @@ depends=(
 makedepends=('cargo')
 options=(!lto)
 source=("$pkgname-$pkgver.tar.gz::https://github.com/PHPantom-dev/${pkgname}/archive/refs/tags/$pkgver.tar.gz")
-b2sums=('78565cd863478ecccd63cdcca85e5f06ea130b88703031b86de08bb3b748f3d3204849248e47da5d6613280172f41068f9b8806bbdeacd58a4626fe312602251')
+b2sums=('42de205322e66d3c888b4af2544ef293e36a613624b49eaf80f0c58389bd17064eb222c7f0a165f6855ce6db8ea2e3d4f7694aa87cad62cae73b80d1c00253d6')
 
 prepare() {
   cd "${srcdir}/${pkgname}-$pkgver"
@@ -35,7 +35,8 @@ build() {
 check() {
   cd "${srcdir}/${pkgname}-$pkgver"
   export RUSTUP_TOOLCHAIN=stable
-  cargo test --frozen
+  export CARGO_TARGET_DIR=target
+  cargo test --frozen --release
 }
 
 package() {

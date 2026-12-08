@@ -1,0 +1,20 @@
+pkgbase = okf-agent-memory-bin
+	pkgdesc = Git-native persistent memory for AI coding agents
+	pkgver = 0.9.1
+	pkgrel = 1
+	url = https://github.com/okf-memory/okf-agent-memory
+	arch = x86_64
+	arch = aarch64
+	license = MIT
+	depends = glibc
+	provides = okf-agent-memory
+	conflicts = okf-agent-memory
+	options = !debug
+	source = okf-agent-memory-bin-0.9.1-LICENSE::https://raw.githubusercontent.com/okf-memory/okf-agent-memory/v0.9.1/LICENSE
+	sha256sums = 8de41d98bcdfca0d6a0399820f4d79e0738ff53a5fb04d605d1ecad7871cbafb
+	source_x86_64 = okf-agent-memory-bin-0.9.1-x86_64::https://github.com/okf-memory/okf-agent-memory/releases/download/v0.9.1/okf-linux-amd64
+	sha256sums_x86_64 = 0f3659a7b066b32c51c170d19f42a51cf714f642f7fe8632896f400feed517e5
+	source_aarch64 = okf-agent-memory-bin-0.9.1-aarch64::https://github.com/okf-memory/okf-agent-memory/releases/download/v0.9.1/okf-linux-arm64
+	sha256sums_aarch64 = b96d3a2b1d8228e59c410e9479ab66d298b39f70175b3147f1d5d07b1816397b
+
+pkgname = okf-agent-memory-bin

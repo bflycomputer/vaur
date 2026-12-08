@@ -1,7 +1,7 @@
 # Maintainer: chadsr <git at ross dot ch>
 
 pkgname=sheprd
-pkgver=20261115.1 # renovate: datasource=github-releases depName=sheprd-labs/sheprd
+pkgver=20261205.1 # renovate: datasource=github-releases depName=sheprd-labs/sheprd
 pkgrel=1
 pkgdesc="Native GPUI client for an installed Herdr daemon (formerly herdr-gpui)"
 arch=('x86_64' 'aarch64')
@@ -19,11 +19,12 @@ depends=(
 	'vulkan-icd-loader'
 	'hicolor-icon-theme'
 )
-makedepends=('cargo' 'fontconfig' 'freetype2' 'sqlite') # -sys build scripts probe pkg-config
+makedepends=('cargo' 'fontconfig' 'freetype2') # -sys build scripts probe pkg-config
+checkdepends=('openssh')
 optdepends=(
 	'xdg-utils: open URLs in your browser'
 	'git: remote workspaces and unpushed-work checks'
-	'openssh: remote workspaces and git over SSH'
+	'openssh: remote workspaces and fleet/desktop pairing'
 	'wl-clipboard: clipboard on Wayland'
 	'xclip: clipboard on X11'
 	'vulkan-radeon: Vulkan driver for AMD GPUs'
@@ -34,7 +35,7 @@ conflicts=('herdr-gpui' "$pkgname-bin")
 replaces=('herdr-gpui')
 options=('!lto')
 source=("$pkgname-$pkgver.tar.gz::$url/archive/refs/tags/v$pkgver.tar.gz")
-b2sums=('3453e6de35262d05f98853c577f87e01dfe5b86b57e238d6dc677f26bd78e66ed3b132c60dee9a45c42cbf559cc97daa112ea88142b5155b6af9e90d43be5d36')
+b2sums=('cd78d65ed8489e98689fd8d93e70d6a903cbb212d879136242fed763514d6c7c67561950bbfe17f4f6c219b1ab32a029de4745f9c2372d262e9d943fa47ed0cd')
 
 prepare() {
 	cd "$pkgname-$pkgver"
@@ -60,6 +61,7 @@ check() {
 	cd "$pkgname-$pkgver"
 	export CARGO_TARGET_DIR=target
 	export GIT_CEILING_DIRECTORIES="$srcdir"
+	export USER="${USER:-$(id -un)}" # some test depend on USER being set
 
 	cargo test --frozen --release -p sheprd-gpui --test cli
 	cargo test --frozen --release --lib \

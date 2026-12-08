@@ -12,7 +12,9 @@ depends=('gtkmm-4.0' 'opencv' 'yaml-cpp' 'libzip' 'ffmpeg' 'freetype2'
          'glibmm-2.68' 'libsigc++-3.0' 'gcc-libs' 'glibc')
 # Arch's OpenCV CMake config references the VTK and HDF5 targets, so
 # find_package(OpenCV) fails without them at build time.
-makedepends=('cmake' 'ninja' 'git' 'vtk' 'hdf5')
+# Hekate, the command-line parser, is header-only: needed to build,
+# not to run. It comes from the AUR (hekate or hekate-git).
+makedepends=('cmake' 'ninja' 'git' 'vtk' 'hdf5' 'hekate>=0.3')
 provides=("$_pkgname")
 conflicts=("$_pkgname")
 source=("$_pkgname::git+https://github.com/flajann2/slit-scan-cpp.git")
@@ -29,11 +31,12 @@ pkgver() {
 }
 
 build() {
-  cmake -B build -S "$_pkgname" -G Ninja \
+  cmake --fresh -B build -S "$_pkgname" -G Ninja \
     -DCMAKE_BUILD_TYPE=None \
     -DCMAKE_INSTALL_PREFIX=/usr \
     -DENABLE_PLAYGROUND=OFF \
-    -DSLITSCAN_REGENERATE_UI=OFF
+    -DSLITSCAN_REGENERATE_UI=OFF \
+    -DSLITSCAN_HEKATE=SYSTEM
   cmake --build build
 }
 

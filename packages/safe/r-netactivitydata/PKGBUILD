@@ -1,7 +1,7 @@
 # Maintainer: Pekka Ristola <pekkarr [at] protonmail [dot] com>
 
 _pkgname=NetActivityData
-_pkgver=1.14.0
+_pkgver=1.16.0
 pkgname=r-${_pkgname,,}
 pkgver=${_pkgver//-/.}
 pkgrel=1
@@ -17,8 +17,8 @@ optdepends=(
   r-knitr
 )
 source=("https://bioconductor.org/packages/release/data/experiment/src/contrib/${_pkgname}_${_pkgver}.tar.gz")
-md5sums=('8dea1b308034c62cc57ac7fe7b409d25')
-b2sums=('87fea8ae44ceb831f55eec384189ebf5a1b31b8e0899fc470232762b4885bdbb59cc92d4ebefb5cee5aa66d111865be6cacc8519bfa71f72502090b29d2594d7')
+md5sums=('73e99327b9b54da86c2cc1578fa8c81f')
+b2sums=('3a82034e4bba666ac05068715271b43bda68beaca210b034232a60ff632b699a2c33098f94357820e2f95fc19686b2fbb740458377b64008bd330fb0c9470274')
 
 build() {
   mkdir build

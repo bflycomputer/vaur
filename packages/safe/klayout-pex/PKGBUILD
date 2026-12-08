@@ -1,6 +1,6 @@
 # Maintainer: Torleif Skår <torleif.skaar AT gmail DOT com>
 pkgname=klayout-pex
-pkgver=0.11.1
+pkgver=0.14.0
 pkgrel=1
 pkgdesc="Parasitic Extraction (PEX) tool for KLayout"
 arch=("any")
@@ -42,19 +42,16 @@ optdepends=(
 )
 options=()
 source=("${pkgname}::git+${_git_url}#tag=v${pkgver}")
-b2sums=('25acfe35e6f0b12638301aaa3fe5c654993dc64d593f4d6d13e9349cd95cc02dd26ff6a517a72625eb70c79c2f5359435302703c730c3d7ef44cb1c90031d4c6')
+b2sums=('76361d7e799711bd069e23c55001a19492e9e6566b02d4988663691e2748ed73fb2d34ef0d8b830bf692e2757987452ba1020b2a1aa0e09e5dbd4126ee9d96fa')
 
 build() {
 	cd ${pkgname}
 
 	# Generate protobuf files
-	python -m grpc_tools.protoc \
-		--proto_path=protos \
-		--python_out=klayout_pex_protobuf \
-		$(find protos -name '*.proto')
+	python scripts/build/generate_protobuf.py
 
 	# Generate tech files
-	python scripts/gen_tech_pb  klayout_pex_protobuf
+	python scripts/gen_tech_pb kpex_protobuf
 
 	# Build package
 	python -m build --wheel --no-isolation
@@ -103,6 +100,7 @@ check() {
 		"fastercap/physical_input_test.py"
 		"fastercap/execution_lifecycle_test.py"
 		"fastercap/numerical_report_test.py"
+		"fastercap/exported_surface_regression_test.py"
 		# Netlist
 		"netlist/coupling_test.py"
 		"netlist/grounding_test.py"
@@ -119,6 +117,8 @@ check() {
 		"rcx25/coupling_cli_test.py"
 		"rcx25/coupling_test.py"
 		"rcx25/rcx25_coupling_test.py"
+		# PEX25D
+		"pex25d/conformal_band_validation_test.py"
 		# General
 		"resistance_corner_data_test.py"
 		"resistance_corner_data_test.py"
@@ -136,6 +136,7 @@ check() {
 		"calibration/prepare_test.py"
 		"calibration/solve_collect_test.py"
 		"calibration/targets_test.py"
+		"calibration/length_fit_test.py"
 	)
 
 	# Make the string for pytest

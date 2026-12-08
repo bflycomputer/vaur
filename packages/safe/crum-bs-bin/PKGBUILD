@@ -2,7 +2,7 @@
 
 pkgname=crum-bs-bin
 _pkgname=crumbs
-pkgver=0.8.4
+pkgver=0.9.1
 pkgrel=1
 pkgdesc="Find and remove app leftovers, caches and system bloat (static binary)"
 arch=('x86_64')
@@ -18,8 +18,10 @@ options=('!strip' '!debug')
 # unpacks it to $_pkgname-$pkgver/, so the binary has a different name.
 source=("$_pkgname-$pkgver.tar.gz::$url/releases/download/v$pkgver/$_pkgname-$pkgver.tar.gz")
 source_x86_64=("$_pkgname-$pkgver-$CARCH-linux-musl::$url/releases/download/v$pkgver/$_pkgname-$pkgver-$CARCH-linux-musl")
-sha256sums=('4c9774d9e82f4656cd74c5a120e86199d6a79977acce0970e20e67ca13ab3f14')
-sha256sums_x86_64=('6a304a12563be3bec8781507a7d0aeefb654ac53ce47b8e9484c44f80cc35615')
+sha256sums=('524f23e80124126178c26b8eb10b22cbe072da78d6c7b8c7415340d74e1ec1fc')
+sha256sums_x86_64=('09097f4497ab7047e7f56929bccbe231ec37f2e2ced5ca0b2210e4c0f81914da')
+
+conflicts+=('uq<0.3.41')  # uq-compat: from uQ's compat/family.toml
 
 package() {
     install -Dm755 "$_pkgname-$pkgver-$CARCH-linux-musl" "$pkgdir/usr/bin/$_pkgname"
@@ -27,5 +29,7 @@ package() {
     install -Dm644 LICENSE "$pkgdir/usr/share/licenses/$pkgname/LICENSE"
     # uQ integration (inert without uQ): uq/README.md says what each file adds.
     install -Dm644 -t "$pkgdir/usr/share/uq/launcher/actions" uq/launcher/actions/*.appaction
+    # Dolphin's "Uninstall with crumbs…" on AppImages and launchers.
+    install -Dm644 packaging/kio/crumbs-uninstall.desktop "$pkgdir/usr/share/kio/servicemenus/crumbs-uninstall.desktop"
     install -Dm644 -t "$pkgdir/usr/share/uq/settings/pages/crumbs" uq/pages/crumbs/*
 }

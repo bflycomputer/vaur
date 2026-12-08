@@ -1,6 +1,6 @@
 pkgbase = linux-pf
 	pkgdesc = pf-kernel
-	pkgver = 7.3.pf6
+	pkgver = 7.4.pf4
 	pkgrel = 1
 	url = https://pfkernel.natalenko.name
 	arch = x86_64
@@ -26,10 +26,10 @@ pkgbase = linux-pf
 	makedepends = zstd
 	options = !debug
 	options = !strip
-	source = https://codeberg.org/pf-kernel/linux/archive/d6b883dac65d6256aa348ed1016022d4dfe9e10b.tar.gz
+	source = https://codeberg.org/pf-kernel/linux/archive/0638bccc73b7722c3eb84b7fbea2d3701d7ff136.tar.gz
 	source = config
 	b2sums = SKIP
-	b2sums = f2c027b674eb65ae645a6ad3ce1cdcd54e228277e8bbda4d96a2f5f5da8bd82ef060f4e4a9784a84652c9b99a70ee5b65be743e18962f3a4e75931fd5085c660
+	b2sums = 3333916207433ad8b047809a952a342f4ce0085c725f382a76cfdef2874fcfffeb67278aa8487aa18658288246e3a540f09b9043640670b37316ecbb79853d33
 
 pkgname = linux-pf
 	pkgdesc = The pf-kernel and modules

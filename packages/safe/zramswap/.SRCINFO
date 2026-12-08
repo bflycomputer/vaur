@@ -1,17 +1,14 @@
 pkgbase = zramswap
-	pkgdesc = Sets up zram-based swap devices on boot
-	pkgver = 7
-	pkgrel = 2
-	url = http://en.wikipedia.org/wiki/ZRam
+	pkgdesc = Set up swap in zram to compress memory (zram-tools)
+	pkgver = 0.3.7
+	pkgrel = 1
+	url = https://wiki.archlinux.org/title/Zram
 	arch = any
-	license = GPL
-	depends = bash
-	backup = etc/zramswap.conf
-	source = zramctrl
-	source = zramswap.conf
-	source = zramswap.service
-	md5sums = fb633774fb523b7107ca62b2647aec89
-	md5sums = 2137bd73c7d87a6ded0011a8f27f478e
-	md5sums = a746969adc521826c14b0796968f3ca6
+	license = ISC
+	provides = zram-tools
+	options = !debug
+	backup = etc/default/zramswap
+	source = https://deb.debian.org/debian/pool/main/z/zram-tools/zram-tools_0.3.7-1_all.deb
+	sha256sums = 2c14b4bf37f84197cd0f6b8928d3b44009e524ef9a0b26bbd8028d65e746af6a
 
 pkgname = zramswap

@@ -1,69 +1,50 @@
-opentubex (0.38.1) stable; urgency=medium
+opentubex (0.38.5) stable; urgency=medium
+
+  [ Highlights ]
+  * Settings are easier to find your way around: General has tabs, related
+    settings link to each other, technical options fold away under Advanced
+    options, labels say what they change, and search also finds settings by what
+    they do or by words like "ads" and "dark mode".
 
   [ New features ]
-  * Follow conferences on media.ccc.de, search its talks, and watch them like
-    media from the other supported platforms. Conference links open their page
-    in the app.
-  * Subscription imports can sort channels into groups, from group names after
-    the channel title in a .csv file or from the folders of an .opml file. The
-    group editor can also select or clear all channels matching a search.
-  * The player can take timestamp notes once you enable them in the player
-    settings: press N or use the player menu to write a note that links to the
-    current moment, then copy it as Markdown or add it to an Obsidian vault on
-    desktop.
-  * The app font setting now includes Libron, a serif font designed for
-    comfortable reading.
-  * Any video comment can now be watched for replies with the bell button next
-    to it, also without a YouTube account, and comments you post are watched
-    automatically. The comment settings list the watched comments, and selecting
-    one opens it highlighted.
-  * The extra thumbnail action button can now play a video next, add it to the
-    queue, open it in a background tab, or mark it as seen.
-  * Playlists that remove videos once watched can use their own removal
-    threshold instead of the watched percentage threshold from the Privacy
-    settings.
+  * Twitch chat can show badges next to names, such as those of moderators,
+    VIPs, and subscribers. Turn them on in the chat settings.
+  * A new "Switch to new tabs" setting in General makes "Open in a New Tab"
+    switch to the tab instead of opening it in the background.
+  * Twitch videos now show their chapters, which you can jump to, along with how
+    much of them is muted and when they expire. Hovering their thumbnails
+    previews them.
+  * You can now choose which types of content the New subscription feed shows,
+    such as only videos and live streams.
+  * A new "Minimum views in search results" setting under Focus hides videos
+    with fewer views and loads more results to make up for them.
+  * The Twitch page has a Following tab that shows which of the channels you
+    follow are live, followed by the rest.
+  * Data saver in Playback lowers video quality, thumbnails and buffering with
+    one choice, and Hide distractions in Focus hides recommendations, or also
+    comments, counts and Shorts, at once.
 
   [ Improvements ]
-  * With autoplay on, the next and previous buttons and media controls,
-    including Bluetooth and car controls, now skip between recommended videos
-    outside a playlist.
-  * Searching for the address of a Twitch, SoundCloud, Odysee, Rumble, or
-    PeerTube channel now opens its channel page instead of playing it. Links to
-    Twitch, SoundCloud, Odysee, and Rumble channels in About tabs and
-    descriptions open the channel page too.
-  * Number fields have − and + buttons that work the same in every browser when
-    you use a mouse. Firefox no longer treats letters typed into number fields
-    as an empty value.
-  * Long comment sections below a video no longer slow down each time you load
-    more comments.
-  * Tapping outside the open search on phones now just closes it, instead of
-    also opening whatever was underneath.
-  * yt-dlp now ignores its configuration files, so a file in the download folder
-    can no longer change what it does. Set download options in Additional yt-dlp
-    arguments instead.
-  * The mini player now has previous and next buttons and a progress bar you can
-    click or drag to seek.
-  * Channel pages from platforms other than YouTube open faster, and going back
-    to one shows it right away, where you left off. Refreshing followed PeerTube
-    channels no longer waits for slow instances.
+  * Videos played with yt-dlp start sooner, and OpenTubeX now warns when the
+    yt-dlp it uses is too old for YouTube playback.
+  * Search filters now appear as compact filter chips with icons instead of
+    radio button columns, and downloads show their progress with a wavy progress
+    indicator.
+  * Refreshing subscriptions retries channels that fail, for example with HTTP
+    404 or 500, after the other channels and only lists them as errors when they
+    fail again.
+  * Subscription groups can use any emoji as their icon, and groups in both
+    subscriptions and the Tab Organizer have more icons to choose from.
+  * Long reply threads stay readable on phones and in narrow windows: replies
+    use smaller avatars, and replies stop indenting after three levels.
+  * Videos resume sooner after seeking when Parallel Segment Loading is turned
+    on.
 
   [ Fixed bugs ]
-  * Importing a file of the wrong kind no longer freezes the app. Choosing
-    FreeTube's subscription cache as a subscriptions file now explains which
-    file to pick instead.
-  * The queue keeps playing the next video while the window is minimized.
-  * The Picture-in-Picture window now stays above other windows and shows on all
-    virtual desktops on KDE Plasma Wayland, without a window rule.
-  * High-quality videos no longer stop with a playback error after playing for a
-    while.
-  * Videos in background tabs, such as ones you open in the background or tabs
-    restored at startup, load about twice as fast again, and use much less CPU
-    while you watch something else.
-  * Clicking a tab switches to it again when the custom title bar is turned on.
-  * Subscription Shorts keep loading, in date order, while YouTube's RSS feeds
-    are down or rate limited, instead of listing channels that could not be
-    refreshed.
-  * The Share Video button next to a Short now opens the full share menu instead
-    of a cut-off panel.
+  * Twitch channel pages no longer show no videos or clips when Twitch briefly
+    fails to send them, and refreshing followed Twitch channels no longer drops
+    their videos or clips for the same reason.
+  * Videos and comments load on connections that YouTube limits, such as Tor,
+    where they often failed with HTTP 403.
 
- -- OpenTubeX contributors <info@opentubex.org>  Sun, 15 Nov 2026 22:08:01 +0000
+ -- OpenTubeX contributors <info@opentubex.org>  Thu, 03 Dec 2026 23:43:46 +0000

@@ -4,7 +4,7 @@
 # linux-broadcast-bin package.
 pkgname=linux-broadcast-cuda
 _pkgname=linux-broadcast
-pkgver=0.4.0
+pkgver=0.6.0
 pkgrel=1
 # Debian revision baked into the upstream .deb filename by build-cuda-addon.sh.
 _debrev=1
@@ -19,7 +19,7 @@ optdepends=(
 )
 provides=("${_pkgname}-cuda=$pkgver")
 source=("${_pkgname}-cuda-$pkgver.deb::$url/releases/download/v$pkgver/${_pkgname}-cuda_${pkgver}-${_debrev}_amd64.deb")
-sha256sums=('2d38f60f9b9276b54c6633dd667983500ca2fc7970d6c47f7625c4a591f9f367')
+sha256sums=('9336b61852dd36e7ba54e83f43c71f7f728186680cee87a9780e57f92bf596e1')
 options=('!strip')
 
 package() {

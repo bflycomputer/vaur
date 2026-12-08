@@ -1,0 +1,17 @@
+pkgbase = stackdriver_exporter-bin
+	pkgdesc = Prometheus exporter for Google Stackdriver
+	pkgver = 0.20.0
+	pkgrel = 1
+	url = https://github.com/prometheus-community/stackdriver_exporter
+	arch = x86_64
+	arch = aarch64
+	license = Apache-2.0
+	provides = stackdriver_exporter
+	conflicts = stackdriver_exporter
+	options = !debug
+	source_x86_64 = stackdriver_exporter-bin-0.20.0-x86_64.tar.gz::https://github.com/prometheus-community/stackdriver_exporter/releases/download/v0.20.0/stackdriver_exporter-0.20.0.linux-amd64.tar.gz
+	sha256sums_x86_64 = 1bbd1454e555bbd478597e0697d98db34f4b9aa27ce34d9d7ede3e7186277d04
+	source_aarch64 = stackdriver_exporter-bin-0.20.0-aarch64.tar.gz::https://github.com/prometheus-community/stackdriver_exporter/releases/download/v0.20.0/stackdriver_exporter-0.20.0.linux-arm64.tar.gz
+	sha256sums_aarch64 = f69e75a5952227f7d44b4dc5e4f0340d921b8b8fe7f7d14b7849bdec928392b9
+
+pkgname = stackdriver_exporter-bin

@@ -1,0 +1,19 @@
+pkgbase = colab-playground-bin
+	pkgdesc = Desktop app for the Google Colab CLI with GPU sessions, cost guards and port forwarding
+	pkgver = 0.7.0
+	pkgrel = 1
+	url = https://github.com/scarletkc/colab-playground
+	arch = x86_64
+	license = MIT
+	depends = glibc
+	depends = libgcc
+	depends = libxcb
+	depends = libxkbcommon
+	depends = libxkbcommon-x11
+	provides = colab-playground
+	conflicts = colab-playground
+	options = !debug
+	source_x86_64 = colab-playground-bin-0.7.0-x86_64.tar.gz::https://github.com/scarletkc/colab-playground/releases/download/v0.7.0/colab-playground-x86_64-unknown-linux-gnu.tar.gz
+	sha256sums_x86_64 = a3e498060fe00a4f5a916542ea5579e9ba4a124674e8e7fa108bc889bcb6f1fc
+
+pkgname = colab-playground-bin

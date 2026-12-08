@@ -1,7 +1,7 @@
 # Maintainer: agony <27015 at riseup dot net>
 
 pkgname=jdk-temurin-ea-bin
-pkgver=28+25
+pkgver=28+27
 pkgrel=1
 _major=${pkgver%%+*}
 pkgdesc="Temurin ${_major} early access build, OpenJDK binaries by Adoptium"
@@ -46,10 +46,10 @@ source=('java.desktop'
         "java-icon24-${pkgver}.png::${_icons}/java-icon24.png"
         "java-icon32-${pkgver}.png::${_icons}/java-icon32.png"
         "java-icon48-${pkgver}.png::${_icons}/java-icon48.png")
-source_x86_64=("${_release}/OpenJDK-jdk_x64_${_file}")
-source_aarch64=("${_release}/OpenJDK-jdk_aarch64_${_file}")
-source_powerpc64le=("${_release}/OpenJDK-jdk_ppc64le_${_file}")
-source_riscv64=("${_release}/OpenJDK-jdk_riscv64_${_file}")
+source_x86_64=("${_release}/OpenJDK${_major}U-jdk_x64_${_file}")
+source_aarch64=("${_release}/OpenJDK${_major}U-jdk_aarch64_${_file}")
+source_powerpc64le=("${_release}/OpenJDK${_major}U-jdk_ppc64le_${_file}")
+source_riscv64=("${_release}/OpenJDK${_major}U-jdk_riscv64_${_file}")
 sha256sums=('e269163fa682197c04252ca202f1239965dfe842173e154cf75df954edb0314f'
             '31ab0695198b879fce8284e3705cd3e6866d9aabdf8e22caa5cffdefd4eaebde'
             '75cd709a4500df8dd027d615358890ec8d2642c35e10be3e3f4739671626ba5e'
@@ -57,10 +57,10 @@ sha256sums=('e269163fa682197c04252ca202f1239965dfe842173e154cf75df954edb0314f'
             'c9079bc3676873b39967861c24036074bf6d224442994b4c4ce79e888602fcd5'
             '8b2491d0b5cbc67075dcae4d29c8a92b9ab813d9eca05a2f16ee3b3efb970e65'
             'e15912c341217081f40f73a89203c765e501470ef3a01099c1995139214ff4d6')
-sha256sums_x86_64=('cc1bf0bb2055818fced61cce28e599ab77a56027bae18f63a7f613dc2543e826')
-sha256sums_aarch64=('4fe5fee417c5f3e5582ab6082f0a27de45d9b1c64fa12b358908e97cf5f21c12')
-sha256sums_powerpc64le=('ea9fb4615b3d1e1fc252dd422497f8948bcfcb715dcd1fc2ea0ddbe459293d33')
-sha256sums_riscv64=('c3cbab8fba34a9ca7a9d1f71164a4e5019770c07f42e5ab37dc78db3c079fa5e')
+sha256sums_x86_64=('d777e2e98788a2726a6ef3bc9a0be85494a6286c3b56861f141d8b731c751d24')
+sha256sums_aarch64=('01f1c22e6f43e02a957ded21e64109f49f5b9f38dc95bc0ca3d3cb88fa44963b')
+sha256sums_powerpc64le=('05187041058e51893b9d3ad4da36bc3eb59fed62cae41a4c4222af8d5fb3c140')
+sha256sums_riscv64=('2c3ee59ee279a622661854e5218758428cd57de7a9a5b9d1b8e4f50957781ec4')
 
 # No major version in the directory name, so the default set with
 # archlinux-java survives the move of the tip to a new major

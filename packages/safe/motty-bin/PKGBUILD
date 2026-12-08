@@ -1,7 +1,7 @@
-# Maintainer: hup2c <huping@cmict.chinamobile.com>
+# Maintainer: hup2c <hup@dr.com>
 
 pkgname=motty-bin
-pkgver=0.4.25
+pkgver=0.4.67
 pkgrel=1
 pkgdesc='SSH, SFTP, port forwarding, VNC/RDP and AI assistant in one native window'
 arch=('x86_64' 'aarch64')
@@ -31,12 +31,12 @@ options=('!strip' '!debug')
 _upstream=motty
 _release="https://github.com/t8y2/${_upstream}/releases/download/v${pkgver}"
 
-source=('LICENSE')
+source=("LICENSE::https://raw.githubusercontent.com/t8y2/${_upstream}/v${pkgver}/LICENSE")
 source_x86_64=("${_upstream}-${pkgver}-linux-amd64.tar.gz::${_release}/${_upstream}-${pkgver}-linux-amd64.tar.gz")
 source_aarch64=("${_upstream}-${pkgver}-linux-arm64.tar.gz::${_release}/${_upstream}-${pkgver}-linux-arm64.tar.gz")
 sha256sums=('cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30')
-sha256sums_x86_64=('4c835e5fae649f33edfdc1c967f52cb7f4be1c62dadb39a8cb7ae252c239a6b8')
-sha256sums_aarch64=('1a525ad1b5003d305050b6721cd6ca45e83f0088808ad3ed6054bd1b19f1a28a')
+sha256sums_x86_64=('1a5d9e44d51cbb464ca71825db2f3a93fed6bae1b5f069567187a0ade5166dd6')
+sha256sums_aarch64=('bfae651849473a61213d27a91e93d82023dfdc2d023e6ceb7a30063781c0521a')
 
 package() {
   if [[ $CARCH == 'x86_64' ]]; then

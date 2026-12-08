@@ -1,7 +1,7 @@
 # Maintainer: Guoyi Zhang <guoyizhang at malacology dot net>
 
 _pkgname=SNAGEEdata
-_pkgver=1.48.0
+_pkgver=1.50.0
 pkgname=r-${_pkgname,,}
 pkgver=${_pkgver//-/.}
 pkgrel=1
@@ -18,8 +18,8 @@ optdepends=(
   r-snagee
 )
 source=("https://bioconductor.org/packages/release/data/experiment/src/contrib/${_pkgname}_${_pkgver}.tar.gz")
-md5sums=('3c99d24a905f80d8563ceaf9175da859')
-b2sums=('e4e720df7ac6bd8cdd39fbdac76a595fb4df4c3523040f9255ff5ad50814bc251ccf37508640f881888eb9583fe2c30ca6b25cafa88f73bee948fb150721f8e0')
+md5sums=('1cf627572ff931f4f14c3d189b39972d')
+b2sums=('4c0e5ce685133822d543fbd6a50857af09cf965fbcfc65f0531abb0c71588119268cfbcc90ad2c0eb4d232a6259add01473f3c2f5d7099afdcc47141f6c8ac99')
 
 build() {
   mkdir build

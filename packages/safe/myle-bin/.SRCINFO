@@ -1,0 +1,18 @@
+pkgbase = myle-bin
+	pkgdesc = Command-line tool for the Myle API
+	pkgver = 0.2.0
+	pkgrel = 1
+	url = https://developers.myleapp.fr/en/guides/cli
+	arch = x86_64
+	arch = aarch64
+	license = Apache-2.0
+	provides = myle
+	conflicts = myle
+	options = !strip
+	options = !debug
+	source_x86_64 = https://github.com/myleapp/api/releases/download/v0.2.0/myle-0.2.0-x86_64-unknown-linux-musl.tar.gz
+	sha256sums_x86_64 = 097e398962f83c08a0af39e2f6859ee882ad70a50833605ce7c4acb5d3e52030
+	source_aarch64 = https://github.com/myleapp/api/releases/download/v0.2.0/myle-0.2.0-aarch64-unknown-linux-musl.tar.gz
+	sha256sums_aarch64 = 3738e5a099c333447438f086269122db6ce09dbd91772357bbda06b8414f331d
+
+pkgname = myle-bin

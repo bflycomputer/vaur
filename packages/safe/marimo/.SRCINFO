@@ -1,6 +1,6 @@
 pkgbase = marimo
 	pkgdesc = A reactive Python notebook that's reproducible, git-friendly, and deployable as scripts or apps
-	pkgver = 0.25.2
+	pkgver = 0.26.1
 	pkgrel = 1
 	url = https://github.com/marimo-team/marimo
 	arch = any
@@ -18,7 +18,6 @@ pkgbase = marimo
 	depends = python-starlette
 	depends = python-multipart
 	depends = python-websockets
-	depends = python-loro
 	depends = python-docutils
 	depends = python-psutil
 	depends = python-itsdangerous
@@ -45,7 +44,7 @@ pkgbase = marimo
 	optdepends = ruff: Formatting
 	optdepends = marimo-lens: Inspect and select notebook outputs
 	options = !debug
-	source = https://files.pythonhosted.org/packages/source/m/marimo/marimo-0.25.2.tar.gz
-	b2sums = 361b4a7a522037adde75ac8f95a30b2caec6d5695c36f44a96d0da6523bffde769b74d1f04680f1b33dfe31b74e6abaaf6e24048b0fefdaef6c474d2c9d342c2
+	source = https://files.pythonhosted.org/packages/source/m/marimo/marimo-0.26.1.tar.gz
+	b2sums = eddc1f5027bbde29bb1e16a536242749d3525259b2620e73df7b81082a5b2a8008e3a036f063bd350418813d2e943601d669f6da8c5f04114564f46bc132fa76
 
 pkgname = marimo

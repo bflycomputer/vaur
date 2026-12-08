@@ -1,0 +1,17 @@
+pkgbase = immich-kiosk-bin
+	pkgdesc = Highly configurable slideshows for displaying Immich assets on browsers and devices
+	pkgver = 0.48.1
+	pkgrel = 1
+	url = https://github.com/damongolding/immich-kiosk
+	arch = x86_64
+	arch = aarch64
+	license = AGPL-3.0-only
+	provides = immich-kiosk
+	conflicts = immich-kiosk
+	options = !debug
+	source_x86_64 = immich-kiosk-bin-0.48.1-x86_64.tar.gz::https://github.com/damongolding/immich-kiosk/releases/download/v0.48.1/immich-kiosk_Linux_x86_64.tar.gz
+	sha256sums_x86_64 = c9d2fbcc5fe7ccb002c5c9c605e7f5fe86ecd80598af6813f3d2922251574afc
+	source_aarch64 = immich-kiosk-bin-0.48.1-aarch64.tar.gz::https://github.com/damongolding/immich-kiosk/releases/download/v0.48.1/immich-kiosk_Linux_arm64.tar.gz
+	sha256sums_aarch64 = 9c86e9e3269284750593359227ec8f58f743f5f732034b618ab54d4ebb9d6b61
+
+pkgname = immich-kiosk-bin

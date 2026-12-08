@@ -1,0 +1,17 @@
+pkgbase = lazyskills-bin
+	pkgdesc = Manage AI agent skills from a TUI
+	pkgver = 1.2.1
+	pkgrel = 1
+	url = https://github.com/alvinunreal/lazyskills
+	arch = x86_64
+	arch = aarch64
+	license = MIT
+	provides = lazyskills
+	conflicts = lazyskills
+	options = !debug
+	source_x86_64 = lazyskills-bin-1.2.1-x86_64.tar.gz::https://github.com/alvinunreal/lazyskills/releases/download/v1.2.1/lazyskills_Linux_x86_64.tar.gz
+	sha256sums_x86_64 = 2276ee632e236a7563e8a44f319485a679004413a768173065dc9d369cc30719
+	source_aarch64 = lazyskills-bin-1.2.1-aarch64.tar.gz::https://github.com/alvinunreal/lazyskills/releases/download/v1.2.1/lazyskills_Linux_arm64.tar.gz
+	sha256sums_aarch64 = 386da4cd173daf93562c4233795a5828ed535abc0627a540e2f57533b352d090
+
+pkgname = lazyskills-bin

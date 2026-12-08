@@ -1,18 +1,17 @@
 pkgbase = ygrep-bin
 	pkgdesc = grep for YAML with jq-style filter expressions (prebuilt binary)
-	pkgver = 1.0.12
+	pkgver = 1.0.23
 	pkgrel = 1
 	url = https://github.com/subnix-work/jgrep-tinox
 	arch = x86_64
 	license = Apache-2.0
 	depends = glibc
-	depends = gc
 	depends = zlib
 	depends = openssl
-	provides = ygrep=1.0.12
+	provides = ygrep=1.0.23
 	conflicts = ygrep
 	options = !debug
-	source = https://github.com/subnix-work/jgrep-tinox/releases/download/v1.0.12/ygrep-1.0.12-linux-x86_64.tar.gz
-	sha256sums = 71004efe347458e3510b3eab0ca7626c81fae2e6a1b7fc25b810ff08897e1d13
+	source = https://github.com/subnix-work/jgrep-tinox/releases/download/v1.0.23/ygrep-1.0.23-linux-x86_64.tar.gz
+	sha256sums = 4d1d8d89e044778c7693cfef1cd36efcbfd7aa3e9e49d0c4b9ddcb8154877f8d
 
 pkgname = ygrep-bin

@@ -4,7 +4,7 @@
 # pkgver is the Cargo.toml version with '-rc.N' written 'rcN' (pacman forbids '-');
 # scripts/bump-version.sh keeps them in step.
 pkgname=uq
-pkgver=0.3.39
+pkgver=0.3.86
 pkgrel=1
 _tag=${pkgver/rc/-rc.}
 # The uq-hyprland-pin this release's config/hypr/base.lua is tested with: equal to
@@ -14,22 +14,21 @@ _pin=0.56.2
 pkgdesc="Themeable Hyprland desktop: shell, theme and layout daemon, CLI and base config"
 arch=(x86_64)
 url="https://github.com/asafelobotomy/uq"
-license=(MIT)
-depends=("uq-hyprland-pin>=$_pin" dbus glib2 shared-mime-info qt6ct gcc-libs 'quickshell>=0.3.1' 'quickshell<0.4' brightnessctl upower systemd noto-fonts-emoji gnome-keyring
+license=(MIT CC0-1.0)
+depends=("uq-hyprland-pin>=$_pin" dbus glib2 shared-mime-info gcc-libs 'quickshell>=0.3.1' 'quickshell<0.4' upower systemd noto-fonts-emoji gnome-keyring
   kirigami qqc2-desktop-style qt6-declarative kvantum polkit kcolorscheme kconfig
-  plasma-integration papirus-icon-theme adw-gtk-theme inter-font ttf-jetbrains-mono
-  xdg-desktop-portal-gtk libnotify)
+  plasma-integration papirus-icon-theme uq-icons adw-gtk-theme inter-font ttf-jetbrains-mono
+  xdg-desktop-portal-gtk xdg-desktop-portal-hyprland libnotify hyprsunset libxkbcommon xkeyboard-config
+  kio-admin)
 install=uq.install
 makedepends=(cargo qt6-base qt6-declarative kcolorscheme kconfig)
 checkdepends=(lua qt6-declarative)
 optdepends=(
-  'plasma5-integration: Qt 5 apps follow the uQ theme (with kvantum-qt5)'
-  'kvantum-qt5: the uQ widget style for Qt 5 apps'
+  'qt6ct: Qt apps follow the uQ theme where plasma-integration is not installed'
   'kyko: default terminal (SUPER+Return)'
   'kitty: terminal used where kyko is not installed'
   'bibata-cursor-theme: cursor theme used by every uQ theme'
   'wireplumber: volume keys and the Sound settings page'
-  'playerctl: media keys'
   'networkmanager: network status in the shell and the Network settings page'
   'scdr: CPU priorities for the focused app and builds (enable scdr-session; uQ starts it)'
   'tailscale: exit-node and VPN status in the shell'
@@ -43,16 +42,27 @@ optdepends=(
   'xzram: the Memory and swap page in Settings'
   'scale_tail: the Tailscale page and quick-settings tile'
   'reelo: the default media player, themed like uQ, with the Media player page'
+  'udisks2: open, format and eject drives in uQportal and other file managers'
+  'ntfsprogs: format, rename and check Windows (NTFS) drives'
+  'exfatprogs: format, rename and check exFAT drives (USB sticks, SD cards)'
+  'dosfstools: format, rename and check FAT32 drives'
+  'uqportal: uQ-themed file picker and Open with dialog for Firefox, Brave, Electron and Flatpak apps'
   'greetd: the uQ login screen (run0 uqctl greeter enable)'
-  'kwallet-pam: unlock KDE Wallet at the uQ login screen'
+  'uq-wallpapers: the uQ wallpaper collection (CC0), with time-of-day and season slideshows'
   'networkmanager-openvpn: OpenVPN connections on the Network settings page'
-  'sound-theme-freedesktop: the test sound on the Sound settings page'
+  'sound-theme-freedesktop: sounds for names uQ'"'"'s own sound packs leave out'
+  'libcanberra: event sounds in GTK and other apps that follow the sound theme'
   'xorg-xrandr: tells X11 apps which display is the main one'
   'grim: screenshots (Print)'
-  'slurp: pick an area for a screenshot (Print)'
+  'slurp: pick an area for a screenshot when the uQ shell is not running'
+  'gpu-screen-recorder: screen recording (Shift+Print)'
+  'wf-recorder: screen recording where gpu-screen-recorder is not installed'
+  'ffmpeg: a still of each screen recording in its preview'
   'wl-clipboard: copy screenshots to the clipboard (Copy in the preview)'
-  'uqview: Mark up and Open in the screenshot preview; the image viewer'
-  'kate: KWrite, a plain text editor'
+  'uqview: Mark up and Open in the screenshot preview; the image and PDF viewer'
+  'uqword: the text editor and notes, themed like uQ, with the Text editor page'
+  'uqtasks: the task manager the system monitor opens, with the Task manager page'
+  'uqexec: Windows programs installed and run in their own sandbox, with the Windows apps page'
 )
 # Keep !lto: rustc links with lld, and makepkg's LTO flags make the cxx-qt C++ objects unreadable to it.
 options=(!lto)
@@ -61,7 +71,9 @@ backup=(etc/pam.d/uq-greetd etc/pam.d/uq-greeter etc/pam.d/uq-lock etc/pam.d/uq-
 # (so its checksum) can change. The release workflow uploads exactly this file and prints its sum.
 source=("$pkgname-$_tag.tar.gz::$url/releases/download/v$_tag/$pkgname-$_tag.tar.gz")
 # The release asset's sha256 for this tag; update it with pkgver at each release (docs/releasing.md).
-sha256sums=('b1162da05a84b411e45e5dbc489f54a4877ffdc41162b09f1ee829301179bcc7')
+sha256sums=('4de5ddb2c9387451e5d02c9cca02398558182406eb62084da4f458bc571f798d')
+
+conflicts+=('bindle<0.1.47' 'kyko<1.3.3' 'oysterav<0.5.0' 'uqbit<0.6.1' 'uqview<0.1.6')  # uq-compat: from uQ's compat/family.toml
 
 prepare() {
   cd "$srcdir/$pkgname-$_tag"
@@ -73,7 +85,7 @@ build() {
   cd "$srcdir/$pkgname-$_tag"
   export RUSTUP_TOOLCHAIN=stable
   export CARGO_TARGET_DIR=target
-  cargo build --frozen --release -p uqd -p uqctl -p uqlip -p uq-settings -p uq-settings-helper
+  cargo build --frozen --release -p uqd -p uqctl -p uqlip -p uqpad -p uq-settings -p uq-settings-helper
 }
 
 # The full suite (cargo plus ~950 QML tests, about a minute) runs in CI before every tag, so builds
@@ -100,11 +112,15 @@ package() {
   install -Dm755 target/release/uqd "$pkgdir/usr/bin/uqd"
   install -Dm755 target/release/uqctl "$pkgdir/usr/bin/uqctl"
   install -Dm755 target/release/uqlip "$pkgdir/usr/bin/uqlip"
+  install -Dm755 target/release/uqpad "$pkgdir/usr/bin/uqpad"
   install -Dm755 scripts/uq-dev "$pkgdir/usr/bin/uq-dev"
   # The uQ session entry: runs `uqctl setup` on first login, then Hyprland.
   install -Dm755 packaging/uq-session "$pkgdir/usr/bin/uq-session"
   install -Dm755 packaging/uq-screenshot "$pkgdir/usr/bin/uq-screenshot"
+  install -Dm755 packaging/uq-record "$pkgdir/usr/bin/uq-record"
   install -Dm644 packaging/org.uq.Screenshot.desktop "$pkgdir/usr/share/applications/org.uq.Screenshot.desktop"
+  # Dolphin's "Set as wallpaper" on pictures (kyko, oysterAV and crumbs ship their own entries).
+  install -Dm644 packaging/kio/uq-set-wallpaper.desktop "$pkgdir/usr/share/kio/servicemenus/uq-set-wallpaper.desktop"
   install -Dm644 packaging/uq.desktop "$pkgdir/usr/share/wayland-sessions/uq.desktop"
   install -Dm644 config/hypr/base.lua "$pkgdir/usr/share/uq/hypr/base.lua"
   install -dm755 "$pkgdir/usr/share/uq"
@@ -114,6 +130,10 @@ package() {
   rm -rf "$pkgdir/usr/share/uq/templates/provider/target" \
     "$pkgdir/usr/share/uq/templates/provider/Cargo.lock" \
     "$pkgdir/usr/share/uq/templates/provider/.gitignore"
+  # uQ's sound packs (freedesktop sound themes; many names are symlinks to a shared sound).
+  install -dm755 "$pkgdir/usr/share/sounds"
+  cp -a --no-preserve=ownership sounds/uq sounds/uq-* "$pkgdir/usr/share/sounds/"
+  install -Dm644 sounds/CREDITS.md "$pkgdir/usr/share/licenses/$pkgname/SOUNDS.md"
   # Every theme variant's tokens.json, rendered by uqd's renderer, for the greeter (it never reads
   # a home directory). The themes loader skips this rendered/ directory.
   target/release/uqctl render-themes --themes themes --templates templates \
@@ -134,6 +154,15 @@ package() {
   install -Dm644 packaging/greeter/greeter.toml "$pkgdir/etc/uq/greeter.toml"
   install -Dm644 packaging/greeter/greetd-uq.conf "$pkgdir/usr/lib/systemd/system/greetd.service.d/uq.conf"
   install -Dm644 packaging/tmpfiles/uq-greeter.conf "$pkgdir/usr/lib/tmpfiles.d/uq-greeter.conf"
+  # The user that folder belongs to, for a system without greetd (which makes the same user).
+  install -Dm644 packaging/sysusers/uq-greeter.conf "$pkgdir/usr/lib/sysusers.d/uq-greeter.conf"
+  # The greeter user gets no PipeWire, WirePlumber or portals (it plays no sound and opens no files).
+  for u in pipewire.socket pipewire.service pipewire-pulse.socket pipewire-pulse.service \
+      wireplumber.service xdg-desktop-portal.service xdg-desktop-portal-gtk.service \
+      xdg-desktop-portal-hyprland.service xdg-document-portal.service xdg-permission-store.service; do
+    install -Dm644 packaging/greeter/not-for-greeter.conf \
+      "$pkgdir/usr/lib/systemd/user/$u.d/uq-not-for-greeter.conf"
+  done
   # The boot and shutdown banner (off until enabled: systemctl enable uq-banner-boot uq-banner-shutdown).
   install -Dm755 packaging/banner/uq-banner "$pkgdir/usr/lib/uq/uq-banner"
   install -Dm644 packaging/banner/uq-banner-boot.service "$pkgdir/usr/lib/systemd/system/uq-banner-boot.service"
@@ -145,6 +174,10 @@ package() {
   install -Dm755 target/release/uq-settings "$pkgdir/usr/bin/uq-settings"
   install -Dm644 packaging/org.uq.Settings.desktop "$pkgdir/usr/share/applications/org.uq.Settings.desktop"
   install -Dm644 packaging/dbus/org.uq.Settings1.service "$pkgdir/usr/share/dbus-1/services/org.uq.Settings1.service"
+  # uqd's Background portal backend: apps asking to start at login or run in the background.
+  install -Dm644 packaging/portal/uqd.portal "$pkgdir/usr/share/xdg-desktop-portal/portals/uqd.portal"
+  install -Dm644 packaging/dbus/org.freedesktop.impl.portal.desktop.uqd.service \
+    "$pkgdir/usr/share/dbus-1/services/org.freedesktop.impl.portal.desktop.uqd.service"
   # uq-settings-helper: uQ's only root-side code. D-Bus-activated on the system bus, hardened
   # by its systemd unit, and every method checks its own polkit action before it writes.
   install -Dm755 target/release/uq-settings-helper "$pkgdir/usr/lib/uq/uq-settings-helper"
@@ -153,16 +186,21 @@ package() {
   install -Dm644 packaging/uq-settings-helper.service "$pkgdir/usr/lib/systemd/system/uq-settings-helper.service"
   install -Dm644 packaging/polkit/org.uq.settings.policy "$pkgdir/usr/share/polkit-1/actions/org.uq.settings.policy"
   install -Dm644 packaging/polkit/49-uq-greeter-theme.rules "$pkgdir/usr/share/polkit-1/rules.d/49-uq-greeter-theme.rules"
+  install -Dm644 packaging/udev/90-uq-drives.rules "$pkgdir/usr/lib/udev/rules.d/90-uq-drives.rules"
   # The helper's unit makes these writable only if they exist.
   install -dm755 "$pkgdir/etc/uq" "$pkgdir/etc/systemd/logind.conf.d"
   # Plugin settings pages are read from here (one directory per page); uQ ships only uqlip's.
   install -dm755 "$pkgdir/usr/share/uq/settings/pages"
   # uqlip's own page (the clipboard history).
   install -Dm644 -t "$pkgdir/usr/share/uq/settings/pages/uqlip" uq/pages/uqlip/*
+  # uqpad's own page (game controllers and the on-screen keyboard).
+  install -Dm644 -t "$pkgdir/usr/share/uq/settings/pages/uqpad" uq/pages/uqpad/*
   install -Dm644 packaging/uqd.service "$pkgdir/usr/lib/systemd/user/uqd.service"
   install -Dm644 packaging/uq-shell.service "$pkgdir/usr/lib/systemd/user/uq-shell.service"
   install -Dm644 packaging/uqlip.service "$pkgdir/usr/lib/systemd/user/uqlip.service"
+  install -Dm644 packaging/uqpad.service "$pkgdir/usr/lib/systemd/user/uqpad.service"
   install -Dm644 packaging/uq-lock.service "$pkgdir/usr/lib/systemd/user/uq-lock.service"
+  install -Dm644 packaging/uq-lock-guard.service "$pkgdir/usr/lib/systemd/user/uq-lock-guard.service"
   install -Dm755 packaging/uq-lock-run "$pkgdir/usr/lib/uq/uq-lock-run"
   install -Dm644 packaging/pam/uq-greetd "$pkgdir/etc/pam.d/uq-greetd"
   install -Dm644 packaging/pam/uq-greeter "$pkgdir/etc/pam.d/uq-greeter"

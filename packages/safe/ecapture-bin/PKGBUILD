@@ -2,7 +2,7 @@
 
 _pkgname=ecapture
 pkgname=${_pkgname}-bin
-pkgver="2.11.0"
+pkgver="2.12.1"
 pkgrel="1"
 pkgdesc="Capturing SSL/TLS plaintext without a CA certificate using eBPF. (Binary package from GitHub Releases)"
 arch=('x86_64' 'aarch64')
@@ -15,8 +15,8 @@ source_x86_64=("https://github.com/gojue/ecapture/releases/download/v${pkgver}/e
 source_aarch64=("https://github.com/gojue/ecapture/releases/download/v${pkgver}/ecapture-v${pkgver}-linux-arm64.tar.gz")
 
 # https://github.com/gojue/ecapture/releases/download/v$pkgver/checksum-v$pkgver.txt
-sha256sums_x86_64=('dff4df67422f9e920cd3fff5f5d344c1c43cffa33039efd8a9a302fdfd6e229d')
-sha256sums_aarch64=('570d33dfbf665273ba1fefeccd147fff1048dbed60c110e0f560db31da56eb92')
+sha256sums_x86_64=('1546164463f1fd37c6fc331f930e583344b0c556422ac11a4b03cd9dfaed4cb8')
+sha256sums_aarch64=('26bcc95219e7860b3a88a4079473cd6b625583d5b3e2269ad5a42ef6fa2d8345')
 
 package() {
     case "${CARCH}" in

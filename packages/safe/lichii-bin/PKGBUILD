@@ -3,7 +3,7 @@
 # https://github.com/Felitendo/PKGBUILDS
 
 pkgname=lichii-bin
-pkgver=228
+pkgver=457
 pkgrel=1
 pkgdesc="Experimental Nintendo Switch and Switch 2 emulator, fork of Eden (upstream AppImage)"
 arch=('x86_64' 'aarch64')
@@ -20,18 +20,24 @@ optdepends=('vulkan-driver: Vulkan renderer'
 provides=('lichii')
 conflicts=('lichii')
 options=('!strip' '!debug')
-# the PGO build, which upstream recommends. Some releases have none: then
-# _flavor is empty and the standard build is used. Synced by pkg.sh.
-_flavor="-pgo"
-source_x86_64=("${pkgname}-${pkgver}-x86_64.AppImage::${url}/releases/download/build-${pkgver}/lichii-linux-x86_64${_flavor}.AppImage")
-source_aarch64=("${pkgname}-${pkgver}-aarch64.AppImage::${url}/releases/download/build-${pkgver}/lichii-linux-aarch64${_flavor}.AppImage")
-noextract=("${pkgname}-${pkgver}-x86_64.AppImage" "${pkgname}-${pkgver}-aarch64.AppImage")
-sha256sums_x86_64=('0061036e686bc05377b45ddfbc69af71fc2df4a8017c3fd2af0d664e15ce703a')
-sha256sums_aarch64=('b7efc40d45c2aebc4ce6e07663c8a18d3ef91b38abd0168ba6bbb1047d578df5')
+# the PGO build, which upstream recommends. Some releases lack it for one or
+# both arches: then that arch's flavor is empty and the standard build is
+# used. Synced by pkg.sh. The flavor is part of the local file name, so a
+# switch never reuses a cached download of the other build.
+_flavor_x86_64="-pgo"
+_flavor_aarch64=""
+_appimage_x86_64="${pkgname}-${pkgver}-x86_64${_flavor_x86_64}.AppImage"
+_appimage_aarch64="${pkgname}-${pkgver}-aarch64${_flavor_aarch64}.AppImage"
+source_x86_64=("${_appimage_x86_64}::${url}/releases/download/build-${pkgver}/lichii-linux-x86_64${_flavor_x86_64}.AppImage")
+source_aarch64=("${_appimage_aarch64}::${url}/releases/download/build-${pkgver}/lichii-linux-aarch64${_flavor_aarch64}.AppImage")
+noextract=("$_appimage_x86_64" "$_appimage_aarch64")
+sha256sums_x86_64=('71a7095fec0220c38b90a7f5b8c13e6e164670721b78cac9a8ead9fb309ec00c')
+sha256sums_aarch64=('700f94d514901abf88247e80c15b0dc204e23ceeffc8a6e83b3ec5d8fa0ce8bc')
 
 prepare() {
-  chmod +x "$srcdir/${pkgname}-${pkgver}-${CARCH}.AppImage"
-  "$srcdir/${pkgname}-${pkgver}-${CARCH}.AppImage" --appimage-extract > /dev/null
+  local _appimage="_appimage_$CARCH"
+  chmod +x "$srcdir/${!_appimage}"
+  "$srcdir/${!_appimage}" --appimage-extract > /dev/null
 }
 
 package() {

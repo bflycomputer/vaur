@@ -1,7 +1,7 @@
 # Maintainer: HurricanePootis <hurricanepootis@protonmail.com>
 pkgname=cfspeedtest-bin
-pkgver=2.2.2
-pkgrel=2
+pkgver=2.3.1
+pkgrel=1
 pkgdesc="Unofficial CLI for speed.cloudflare.com"
 arch=('x86_64' 'aarch64')
 url="https://github.com/code-inflation/cfspeedtest/"
@@ -12,9 +12,9 @@ conflicts=("${pkgname::-4}")
 source=("$url/archive/refs/tags/v${pkgver}.tar.gz")
 source_x86_64=("$url/releases/download/v${pkgver}/${pkgname::-4}-x86_64-unknown-linux-gnu.tar.gz")
 source_aarch64=("$url/releases/download/v${pkgver}/${pkgname::-4}-aarch64-unknown-linux-gnu.tar.gz")
-sha256sums=('20fe82a2bed7ab0e8e8b29c6ed846b057c1a4c688639054fcbfc8494c7991591')
-sha256sums_x86_64=('241df2323e5f7dca5b7e3bbed3061800c00081252738dd10d188439501f69b51')
-sha256sums_aarch64=('0d4778e1ca6856dc1f3303337039a15abee21f09a3ef804ea22bfd09d1b41133')
+sha256sums=('338bc19bab0c6a535c42ae077ff8f4b5efb4be4566dbc513e8d83bbd2ba05ffb')
+sha256sums_x86_64=('be5b2b893285d6412fb916eb127e664bccb4392322593d1a2a09c508ad7ed0a2')
+sha256sums_aarch64=('6a0d7213d045b843a66206a9decf4e764fb4fa21c35a057f1cd7bd5b3ca90d17')
 validpgpkeys=()
 
 package() {

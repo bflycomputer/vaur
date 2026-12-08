@@ -1,5 +1,5 @@
 pkgname=agent-deck-bin
-pkgver=1.16.39
+pkgver=1.16.44
 pkgrel=1
 pkgdesc="Terminal session manager for AI coding agents"
 arch=(x86_64 aarch64)
@@ -11,8 +11,8 @@ options=(!strip !debug)
 conflicts=("agent-deck")
 provides=(agent-deck)
 
-source=("https://github.com/asheshgoplani/agent-deck/releases/download/v1.16.39/agent-deck_1.16.39_linux_amd64.tar.gz")
-sha256sums=('89f350707d8c55d42d913d98972ba295768af1037a34dfb59f25e4caae79686e')
+source=("https://github.com/asheshgoplani/agent-deck/releases/download/v1.16.44/agent-deck_1.16.44_linux_amd64.tar.gz")
+sha256sums=('fc39b88d5ccccd9627614eb6a711bf6f3d24b4193b4a8d0d61e727349105d45c')
 
 prepare() {
     tar -xf "${srcdir}/$(basename "${source}")"

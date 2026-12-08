@@ -215,6 +215,38 @@ b2sums=('68497c62186c5f6708fa58c34d9f21676c9477e228c88ec7f130410f3c9b76abdfeeb2d
   '3134c64cb38acb323df88be7634d95981c0c46d01d86912c1bb9d9c4ff3da42573299f365368d6d3fb8ebafdf0624203315ae90eb8da79ca33c736abca51f8e1')
 
 # Sets up the environment shared by prepare(), build() and check()
+# The .NET SDK to build with: the one the installed selector names (dotnet-build-deps-10.0, or its
+# -bin variant), whose version is its SDK's (10.0.14.sdk114 for 10.0.114), rather than the newest one
+# installed, which dotnet would take, e.g. a .NET 11 next to .NET 10. Without a selector (makepkg -d,
+# or a package the selectors depend on), the newest SDK of .NET $_dotnetsdkver.
+_dotnet_sdk() {
+  local _ver
+  _ver=$({ pacman -Q "dotnet-build-deps-$_dotnetsdkver" "dotnet-build-deps-$_dotnetsdkver-bin" 2>/dev/null || true; } |
+    awk '{ print $2; exit }')
+  if [[ -n "$_ver" ]]; then
+    _ver=${_ver%-*}
+    echo "${_ver%.*.sdk*}.${_ver##*.sdk}"
+  else
+    dotnet --list-sdks | sed -n -E "s/^(${_dotnetsdkver//./\\.}\.[0-9]+) .*/\1/p" | sort -V | tail -n 1
+  fi
+}
+
+# The release of .NET $_dotnetsdkver the SDK of _dotnet_sdk builds for, the latest one it knows
+# (LatestRuntimeFrameworkVersion of its bundled versions), whose runtime and crossgen2 packs it restores:
+# the version of the packages of .NET the packages reference. For the source-built SDK, its own
+# runtime, whose artifacts have them; Microsoft's may know a newer one than the runtime installed.
+_dotnet_runtime() {
+  awk -v tfm="net$_dotnetsdkver" '
+    /<KnownFrameworkReference Include="Microsoft\.NETCore\.App"/ { framework = 1; target = 0 }
+    framework && index($0, "TargetFramework=\"" tfm "\"") { target = 1 }
+    framework && target && match($0, /LatestRuntimeFrameworkVersion="[^"]+"/) {
+      print substr($0, RSTART + 31, RLENGTH - 32)
+      exit
+    }
+    framework && /\/>/ { framework = 0 }
+  ' "/usr/share/dotnet/sdk/$(_dotnet_sdk)/Microsoft.NETCoreSdk.BundledVersions.props"
+}
+
 _dotnet_env() {
   _publish_path="$srcdir/PowerShell/bin/Release/net$_dotnetsdkver"
   export NUGET_PACKAGES="$srcdir/PowerShell/nuget"
@@ -411,6 +443,8 @@ EOF
 }
 
 prepare() {
+  # The SDK to build with (_dotnet_sdk), for dotnet anywhere in $srcdir
+  printf '{ "sdk": { "version": "%s", "rollForward": "latestPatch" } }\n' "$(_dotnet_sdk)" >"$srcdir/global.json"
   _dotnet_env
 
   # makepkg reuses $srcdir unless it's run with -C: it resets the files of the git checkouts, but keeps
@@ -452,9 +486,11 @@ prepare() {
   # On Unix, PackageManagement used /tmp/Microsoft.PackageManagement for all users,
   # making it unusable for everyone but the first user running it
   # Upstream discussion: https://github.com/PowerShell/PowerShell/issues/15330
+  # upstream: none, OneGet hasn't changed since 2024 and PowerShell/PowerShell#15330 was closed without a fix
   patch -Np1 -i "$srcdir/oneget-user-temp-folder.patch"
   # Builds for .NET 10 instead of .NET Standard 2.0, see Build-PackageManagementModule in
   # powershell-modules.psm1
+  # upstream: none, built for .NET from source rather than from nuget.org
   patch -Np1 -i "$srcdir/oneget-net10.patch"
 
   cd "$srcdir"/PowerShell || exit
@@ -465,6 +501,7 @@ prepare() {
   # Fixed upstream in 7.7 by https://github.com/PowerShell/PowerShell/pull/26565, which isn't
   # backported to 7.6, so drop this patch with 7.7
   # Fix for 7.6 requested: https://github.com/PowerShell/PowerShell/issues/28306
+  # upstream: backport PowerShell/PowerShell#26565
   patch -Np1 -i "$srcdir/psmodulepath-combined-paths.patch"
 
   # CIM (Microsoft.Management.Infrastructure, MMI) is only usable on Windows, and only free on Linux:
@@ -486,18 +523,21 @@ prepare() {
   # to read .psd1 files, so it moves out of CimDSCParser.cs into its own file. A stub of DscClassCache
   # stays for modules built against PowerShell with MMI, e.g. PSScriptAnalyzer from the PowerShell
   # Gallery.
+  # upstream: none, MMI isn't free on Windows and doesn't work on Linux
   patch -Np1 -i "$srcdir/mmi-optional.patch"
 
   # PowerShell sends telemetry with Application Insights unless POWERSHELL_TELEMETRY_OPTOUT is set. The
   # patch adds a build property, UseTelemetry=false (see _dotnet_env), which builds an empty version of
   # ApplicationInsightsTelemetry with the same members instead, without Microsoft.ApplicationInsights.
   # Built normally, nothing changes. The telemetry tests are skipped in builds without telemetry.
+  # upstream: none, a build without telemetry
   patch -Np1 -i "$srcdir/telemetry-optional.patch"
 
   # Get-Help keeps loading the help file it found first, even after Update-Help installed help that
   # takes precedence or the UI culture changed, as the full path stays in the HelpFile of the command
   # Upstream issue: https://github.com/PowerShell/PowerShell/issues/28274
   # Upstream fix: https://github.com/PowerShell/PowerShell/pull/28294
+  # upstream: pending PowerShell/PowerShell#28294
   patch -Np1 -i "$srcdir/help-cache-reset.patch"
 
   # Get-Clipboard and Set-Clipboard only use xclip, which on Wayland only reaches the clipboard through
@@ -506,6 +546,7 @@ prepare() {
   # Upstream issue: https://github.com/PowerShell/PowerShell/issues/17561
   # Upstream PR: https://github.com/PowerShell/PowerShell/pull/24049, which adds a variable to configure
   # the tools as well; this is only the detection and the use of wl-clipboard
+  # upstream: backport PowerShell/PowerShell#24049
   patch -Np1 -i "$srcdir/wayland-clipboard.patch"
 
   # System.Drawing.Common only supports Windows since .NET 6, see
@@ -513,13 +554,15 @@ prepare() {
   # (the switch to enable it elsewhere is gone since .NET 7). It's only used by Out-Printer, which is
   # only available on Windows, so don't ship it either. Microsoft.Windows.Compatibility would bring it
   # in as dependency, so it's pruned from the restores (PowerShell.Common.props, test/Test.Common.props).
+  # upstream: none, System.Drawing.Common only supports Windows
   patch -Np1 -i "$srcdir/system-drawing-windows-only.patch"
 
   # We first determine the exact SDK and runtime versions for later usage
   local _sdkver _runtimever _runtimepath
-  _sdkver=$(dotnet --list-sdks | grep -F "$_dotnetsdkver" | sed "s/ .*$//")
-  _runtimever=$(dotnet --list-runtimes | grep -F "NETCore.App $_dotnetsdkver" | sed -E "s/[[:alnum:]\.]+ ([[:digit:]\.]+) .*/\1/")
-  _runtimepath="/usr/share/dotnet/shared/Microsoft.NETCore.App/$_runtimever"
+  _sdkver=$(_dotnet_sdk)
+  _runtimever=$(_dotnet_runtime)
+  # The installed runtime, whose libraries are part of .NET rather than packages
+  _runtimepath=$(find /usr/share/dotnet/shared/Microsoft.NETCore.App -mindepth 1 -maxdepth 1 -name "$_dotnetsdkver.*" | sort -V | tail -n 1)
 
   # Update global.json to match with the current SDK
   # The old one has to go first, dotnet refuses to run with an SDK it doesn't know
@@ -593,6 +636,7 @@ prepare() {
   # dependencies, all prebuilt from nuget.org. It's built for .NET instead, against NuGet.Client 7 and
   # the other packages of the source-built .NET where they're available.
   cd "$srcdir"/PSResourceGet || exit
+  # upstream: none, built for .NET from source rather than from nuget.org
   patch -Np1 -i "$srcdir/psresourceget-net10.patch"
   _nuget_feeds "$_runtimever" \
     NuGet.Commands NuGet.Common NuGet.Configuration NuGet.Credentials NuGet.DependencyResolver.Core \
@@ -671,6 +715,7 @@ build() {
     -c Release \
     -f "net$_dotnetsdkver" \
     -r "$_host_rid" \
+    -- \
     ../System.Management.Automation/CoreCLR/CorePsTypeCatalog.cs \
     "$_inc_file"
 
@@ -694,9 +739,11 @@ build() {
   # libpsl-native, built from PowerShell-Native
   install -Dm755 "$srcdir"/PowerShell-Native/src/powershell-unix/libpsl-native.so -t "$_publish_path"
 
-  # Add-Type compiles against the reference assemblies of .NET in $PSHOME/ref
+  # Add-Type compiles against the reference assemblies of .NET in $PSHOME/ref: those of its targeting
+  # pack, installed with the SDK (packs/Microsoft.NETCore.App.Ref), or from nuget.org in the NuGet cache
+  # (microsoft.netcore.app.ref) where the SDK is of a later .NET
   mkdir -p "$_publish_path/ref"
-  grep 'Microsoft.NETCore.App' "$_inc_file" | sed 's/;$//' | xargs -d '\n' cp -t "$_publish_path/ref"
+  grep -iE '/microsoft\.netcore\.app\.ref/' "$_inc_file" | sed 's/;$//' | xargs -d '\n' cp -t "$_publish_path/ref"
 
   # The PowerShell for the build host of a cross build, without ReadyToRun, as it only runs here
   if [[ "$_rid" != "$_host_rid" ]]; then

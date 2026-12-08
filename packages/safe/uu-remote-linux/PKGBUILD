@@ -1,7 +1,7 @@
 # Maintainer: RiverOnVenus <aur@zhui.dev>
 
 pkgname=uu-remote-linux
-pkgver=0.2.59
+pkgver=0.2.74
 pkgrel=1
 pkgdesc='Unofficial Linux host for NetEase UU Remote (remote desktop)'
 arch=('x86_64')
@@ -38,11 +38,12 @@ optdepends=(
   'xdg-desktop-portal: screen capture and input on Wayland'
   'xdg-desktop-portal-gnome: GNOME Wayland capture and input backend'
   'xdg-desktop-portal-kde: KDE Wayland capture and input backend'
+  'xorg-xrandr: X11 display mode changes and the X11 privacy screen'
 )
 source=("${pkgname}-${pkgver}.tar.gz::${url}/archive/refs/tags/v${pkgver}.tar.gz"
         'uuremote-native.service'
         '60-uu-remote-linux-uinput.rules')
-sha256sums=('665284c56248312cd95d26837ab16cb828965cc61acc2a7384a80f296c66047b'
+sha256sums=('92f240cfddd7ac683730f9f8f812fe2f58aa6c73b2fc00ddfd972005a099dd81'
             '3cff7ebb654c1f9a2434bc80ce4442d5fd0b0e6ff79462f7e3a20271d05d3c98'
             '2752412c9c2ddbffa4d5882be06a2f10d7ee590c3d1f3b16bf37ea5c1b8d1f34')
 options=('!lto')
@@ -70,11 +71,11 @@ package() {
   install -Dm755 target/release/uuremote-server "${pkgdir}/usr/bin/uuremote-server"
   install -Dm755 target/release/uuremote-viewer "${pkgdir}/usr/bin/uuremote-viewer"
 
-  install -Dm644 contrib/desktop/uu-remote-linux.desktop \
+  install -Dm644 packaging/common/desktop/uu-remote-linux.desktop \
     "${pkgdir}/usr/share/applications/uu-remote-linux.desktop"
-  install -Dm644 contrib/desktop/uu-remote-linux-viewer.desktop \
+  install -Dm644 packaging/common/desktop/uu-remote-linux-viewer.desktop \
     "${pkgdir}/usr/share/applications/uu-remote-linux-viewer.desktop"
-  install -Dm644 contrib/desktop/uu-remote-linux.svg \
+  install -Dm644 packaging/common/desktop/uu-remote-linux.svg \
     "${pkgdir}/usr/share/icons/hicolor/scalable/apps/uu-remote-linux.svg"
 
   install -Dm644 "${srcdir}/uuremote-native.service" \

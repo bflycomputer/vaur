@@ -5,12 +5,12 @@ _zmver=1.002
 _gfcommit=92503f07b74eab956c1abf4956fbf46170716caa
 _nfver=3.5.1
 pkgver="${_zmver}"
-pkgrel=3
+pkgrel=4
 pkgdesc='Zen Maru Gothic (Google Fonts), a rounded Japanese gothic with Latin/Greek/Cyrillic, tuned with fonttune (optionally Nerd Fonts patched)'
 arch=('any')
 url='https://fonts.google.com/specimen/Zen+Maru+Gothic'
 license=('OFL-1.1')
-makedepends=('git' 'python' 'python-fonttools' 'fontforge' 'ttfautohint')
+makedepends=('git' 'python' 'python-fonttools' 'python-freetype-py' 'fontforge' 'ttfautohint')
 options=(!strip)
 provides=('ttf-zen-maru-gothic')
 conflicts=('ttf-zen-maru-gothic')
@@ -157,5 +157,17 @@ package() {
     python "$(_ft)/bin/fonttune" hintconf --name "$pkgname" \
       -o "$pkgdir/usr/share/fontconfig/conf.avail/80-$pkgname.conf" "$_fontdir/"*.ttf
     chmod 644 "$pkgdir/usr/share/fontconfig/conf.avail/80-$pkgname.conf"
+  fi
+
+  # Opt-in hintnone snippet (fonttune nohint): these families drawn unhinted, the
+  # outlines as designed and only anti-aliased (as macOS draws them). Every
+  # built font is named, variable ones too. Enable it by linking it into conf.d.
+  if grep -q '^nohint = true' "$srcdir/fonttune.toml"; then
+    install -d "$pkgdir/usr/share/fontconfig/conf.avail"
+    python "$(_ft)/bin/fonttune" hintconf --style none --name "$pkgname" \
+      -o "$pkgdir/usr/share/fontconfig/conf.avail/81-$pkgname-nohint.conf" "$_fontdir/"*.[ot]tf
+    chmod 644 "$pkgdir/usr/share/fontconfig/conf.avail/81-$pkgname-nohint.conf"
+    echo "==> nohint: ships conf.avail/81-$pkgname-nohint.conf (hintstyle=hintnone for these families; off until enabled):"
+    echo "    sudo ln -s /usr/share/fontconfig/conf.avail/81-$pkgname-nohint.conf /etc/fonts/conf.d/ && fc-cache -f"
   fi
 }

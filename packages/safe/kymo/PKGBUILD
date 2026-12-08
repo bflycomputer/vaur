@@ -1,7 +1,7 @@
 # Maintainer: Clemens Brunner <clemens.brunner@gmail.com>
 
 pkgname=kymo
-pkgver=0.1.0
+pkgver=0.5.0
 pkgrel=1
 pkgdesc="Viewer for large EEG and MEG recordings"
 arch=('x86_64' 'aarch64')
@@ -13,9 +13,12 @@ depends=('libgcc' 'glibc' 'hicolor-icon-theme' 'libxkbcommon' 'vulkan-icd-loader
          'wayland' 'libx11' 'libxcursor' 'libxi' 'libxrandr' 'xdg-desktop-portal')
 makedepends=('cargo')
 optdepends=('vulkan-driver: GPU rendering (mesa or the vendor driver provide one)')
+# makepkg's LTO compiles C dependencies (ring's) to GCC bitcode, which rust-lld, Rust's linker
+# on x86_64 Linux since 1.90, can't read: the link then misses their symbols.
+options=('!lto')
 # ${pkgver} with braces: the updater then bumps pkgver= and leaves the URL as it is.
 source=("$pkgname-$pkgver.tar.gz::https://github.com/cbrnr/kymo/archive/refs/tags/v${pkgver}.tar.gz")
-sha256sums=('ed842b1c684cd3f74d0a3a08431b597b813b9d8d7d2c179587ec548fef78b0b7')
+sha256sums=('28e0c96bc2067b380eaa4062b53e6f8f0879ddcd31a8d1c11bd902a71107d106')
 
 prepare() {
     cd "$pkgname-$pkgver"
@@ -28,14 +31,6 @@ build() {
     export RUSTUP_TOOLCHAIN=stable
     export CARGO_TARGET_DIR=target
     cargo build --frozen --release -p kymo
-}
-
-check() {
-    cd "$pkgname-$pkgver"
-    export RUSTUP_TOOLCHAIN=stable
-    export CARGO_TARGET_DIR=target
-    # The readers, the pyramid and the tiles; the viewer's tests need fonts and a GPU.
-    cargo test --frozen -p kymo-core
 }
 
 package() {

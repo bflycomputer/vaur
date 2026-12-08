@@ -1,7 +1,7 @@
 # Maintainer: Caleb Maclennan <caleb@alerque.com>
 
 pkgname=panache
-pkgver=3.18.0
+pkgver=3.20.0
 pkgrel=1
 pkgdesc='A language server, formatter, and linter for Pandoc, Quarto, and R Markdown'
 arch=(x86_64 aarch64)
@@ -12,7 +12,7 @@ depends=(gcc-libs
 makedepends=(cargo)
 _archive="$pkgname-$pkgver"
 source=("$url/archive/refs/tags/v$pkgver/$_archive.tar.gz")
-sha256sums=('a2f2ddc185cb127dc582026806775b661ce2dc6d4fc87f15628cb6de9344fc39')
+sha256sums=('081168a9cd0bcc66c48c0090216528703e41ce5747121a42628123879cf7d55c')
 
 _srcenv() {
 	cd "$_archive"

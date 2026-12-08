@@ -1,0 +1,18 @@
+pkgbase = epson-inkjet-printer-201215w
+	pkgdesc = Epson inkjet printer driver (M100, M101, M105, M200, M201, M205)
+	pkgver = 1.0.2
+	pkgrel = 1
+	url = https://download.ebz.epson.net/man/linux/escp.html
+	arch = x86_64
+	license = custom:Epson End User Software License Agreement
+	makedepends = curl
+	depends = epson-inkjet-printer-filter
+	depends = glibc
+	depends = libgcc
+	depends = libstdc++
+	provides = libEpson_201215w.so
+	provides = libEpson_201215w.MT.so
+	source = https://download-center.epson.com/f/module/e25de733-1d32-4643-94cc-c1c5445d3ba3/epson-inkjet-printer-201215w-1.0.2-1.src.rpm
+	sha256sums = f46b5852f67eba7dd2f70a13a70231ea54476741385c32503de1c0a3fc7936a6
+
+pkgname = epson-inkjet-printer-201215w

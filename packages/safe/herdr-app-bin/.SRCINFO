@@ -1,6 +1,6 @@
 pkgbase = herdr-app-bin
 	pkgdesc = Native desktop workspace for terminals and coding agents that keep running
-	pkgver = 0.1.16
+	pkgver = 0.1.20
 	pkgrel = 1
 	url = https://herdr.dev
 	arch = x86_64
@@ -15,14 +15,14 @@ pkgbase = herdr-app-bin
 	depends = libxkbcommon-x11
 	depends = vulkan-icd-loader
 	depends = wayland
-	depends = herdr-core>=0.1.11
-	provides = herdr-app=0.1.16
+	optdepends = herdr-core: local background server (install herdr-core-bin for prebuilt binary)
+	provides = herdr-app=0.1.20
 	conflicts = herdr-app
 	options = !strip
 	options = !debug
-	source_x86_64 = herdr-app-bin-0.1.16-x86_64.tar.gz::https://releases.herdr.dev/app/0.1.16/herdr-app-linux-x86_64.tar.gz
-	sha256sums_x86_64 = 282d2632196b238206cfe66bfb61c0faf299ca1c91843bd076521bbe36571216
-	source_aarch64 = herdr-app-bin-0.1.16-aarch64.tar.gz::https://releases.herdr.dev/app/0.1.16/herdr-app-linux-aarch64.tar.gz
-	sha256sums_aarch64 = efeef4f1759b0e8900f205c2c22b14287a112f874406539b4ea1b3be24b73631
+	source_x86_64 = herdr-app-bin-0.1.20-x86_64.tar.gz::https://releases.herdr.dev/app/0.1.20/herdr-app-linux-x86_64.tar.gz
+	sha256sums_x86_64 = d52ba97b72b319e0457bccf97489cbea5b636fdbfbf8e50732fb7d17c2bcd2d4
+	source_aarch64 = herdr-app-bin-0.1.20-aarch64.tar.gz::https://releases.herdr.dev/app/0.1.20/herdr-app-linux-aarch64.tar.gz
+	sha256sums_aarch64 = ded27ad7fc1e23932a4db951f42b6b8f7919bd57477fe3cbdc8a2f69922a6ff4
 
 pkgname = herdr-app-bin

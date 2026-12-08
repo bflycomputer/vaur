@@ -1,0 +1,21 @@
+pkgbase = rsigma-bin
+	pkgdesc = Sigma detection rule toolkit: parser, linter, formatter and evaluator
+	pkgver = 0.29.0
+	pkgrel = 1
+	url = https://github.com/timescale/rsigma
+	arch = x86_64
+	arch = aarch64
+	license = MIT
+	depends = glibc
+	depends = libgcc
+	provides = rsigma
+	conflicts = rsigma
+	options = !debug
+	source = rsigma-bin-0.29.0-LICENSE::https://raw.githubusercontent.com/timescale/rsigma/v0.29.0/LICENSE
+	sha256sums = 1126322e2cc8d165adc4c792eeb195717de2bcc7b39be1ce77959d78e87ef685
+	source_x86_64 = rsigma-bin-0.29.0-x86_64.tar.gz::https://github.com/timescale/rsigma/releases/download/v0.29.0/rsigma-x86_64-unknown-linux-gnu.tar.gz
+	sha256sums_x86_64 = 77aa5169f6f3f13ea46b6ee28e12ed8815ce6ed18958c3b1b054d472caa7cf4a
+	source_aarch64 = rsigma-bin-0.29.0-aarch64.tar.gz::https://github.com/timescale/rsigma/releases/download/v0.29.0/rsigma-aarch64-unknown-linux-gnu.tar.gz
+	sha256sums_aarch64 = f579574f354968cf9f12279dd1f66752956daf62fd2977f3bafc8ec76f09ae43
+
+pkgname = rsigma-bin

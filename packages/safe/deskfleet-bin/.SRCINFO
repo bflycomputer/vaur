@@ -1,6 +1,6 @@
 pkgbase = deskfleet-bin
 	pkgdesc = Manage a team's AI agents and working environments across machines
-	pkgver = 0.22.0
+	pkgver = 0.29.0
 	pkgrel = 1
 	url = https://github.com/yet-another-ai/deskfleet
 	arch = x86_64
@@ -36,13 +36,14 @@ pkgbase = deskfleet-bin
 	depends = systemd-libs
 	depends = xdg-utils
 	optdepends = libnotify: desktop notifications
+	optdepends = libpulse: remote desktop system audio capture
 	optdepends = libsecret: credential storage through a Secret Service provider
 	optdepends = gst-plugins-base-libs: remote desktop capture and video conversion
 	optdepends = gst-plugins-bad-libs: remote desktop video parsers and NVIDIA encoding
 	optdepends = gst-plugin-va: remote desktop VA-API encoding with a compatible driver
 	optdepends = gst-plugin-pipewire: Wayland remote desktop capture
 	optdepends = xdg-desktop-portal: Wayland permissions with a compatible desktop portal backend
-	provides = deskfleet=0.22.0
+	provides = deskfleet=0.29.0
 	conflicts = deskfleet
 	options = !strip
 	options = !debug
@@ -56,9 +57,9 @@ pkgbase = deskfleet-bin
 	sha256sums = 4e0cede1b4c3a9c8395c0a2d908c74883966e4706ca296834844c1e88ce95201
 	sha256sums = dc1810de68504c499ce46ac842fbe4e3e324e5b76c8564c1013ade5dc997dd5e
 	sha256sums = 2b3a66be0c474a6d1af484a17184ac3fd7091bef983744f48cbdabf05533aab8
-	source_x86_64 = https://github.com/yet-another-ai/deskfleet/releases/download/v0.22.0/deskfleet-0.22.0-linux-x64.tar.gz
-	sha256sums_x86_64 = e43b330ac0dcdc9a2370286d475eb76c54f235b4304f12b4805f9cab9b1f257c
-	source_aarch64 = https://github.com/yet-another-ai/deskfleet/releases/download/v0.22.0/deskfleet-0.22.0-linux-arm64.tar.gz
-	sha256sums_aarch64 = 4fc110b8f2a51ab1f157ece612dfd6c83fc24b699f820b6f7c3b8db4525a7e66
+	source_x86_64 = https://github.com/yet-another-ai/deskfleet/releases/download/v0.29.0/deskfleet-0.29.0-linux-x64.tar.gz
+	sha256sums_x86_64 = 666a7ddc69b985f2645656e8af3ce886ba2e1bdf76a5e3d0880eaff6035c5e52
+	source_aarch64 = https://github.com/yet-another-ai/deskfleet/releases/download/v0.29.0/deskfleet-0.29.0-linux-arm64.tar.gz
+	sha256sums_aarch64 = a526f62572249deae7ce2427efe345c21e8e24fdbf777d7acd7220a3f1013454
 
 pkgname = deskfleet-bin

@@ -2,7 +2,7 @@
 # Contributor: Markus Kaiser <markus dot kaiser at in dot tum dot de>
 _base=panel
 pkgname=python-${_base}
-pkgver=1.10.0
+pkgver=1.11.2
 pkgrel=1
 pkgdesc="The powerful data exploration & web app framework for Python"
 arch=(any)
@@ -12,7 +12,7 @@ depends=(python-bokeh python-pyviz_comms python-markdown python-markdown-it-py
   python-linkify-it-py python-mdit_py_plugins python-tqdm python-bleach python-packaging python-tqdm)
 makedepends=(python-build python-installer python-hatch-vcs python-wheel npm)
 source=(${_base}-${pkgver}.tar.gz::https://github.com/holoviz/${_base}/archive/v${pkgver}.tar.gz)
-sha512sums=('e382f12d0729ff9dcfe8644898e66bcec5ef13bb423c1a2422cf8f029e90a19eeca8aca15d96cd19a86aa3694bea24089ecd9ed4655cfa639309a534a8e6dd60')
+sha512sums=('17c9d3b202b33a98a6513694f1fe08280540501687475a8c817eb3fbe0986a7b4e56587a0b563a06ef2f1344fd9932943fb30210cca2ea47088cf1071fd9e52e')
 
 build() {
   cd ${_base}-${pkgver}

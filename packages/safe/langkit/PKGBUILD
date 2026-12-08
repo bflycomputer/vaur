@@ -10,12 +10,13 @@
 pkgname=langkit
 pkgdesc='Compiler for syntactic and semantic language analysis libraries'
 pkgver=27.0w
-pkgrel=1
+pkgrel=4
 epoch=1
 
 url='https://github.com/AdaCore/langkit'
 arch=(i686 x86_64)
-license=(Apache-2.0)
+license=('Apache-2.0 WITH LLVM-exception')
+options=(!lto)
 
 
 depends=(
@@ -26,25 +27,20 @@ depends=(
     ocaml-zarith
     prettier-ada
     python
+    python-docutils
+    python-funcy
+    python-mako
+    python-yaml
 )
 
 makedepends=(
     dune
     gprbuild
     python-pip
-    python-coverage
-    python-docutils
-    python-e3-core
-#    python-e3-testsuite
-    python-funcy
-    python-mako
-    python-pexpect
     python-pycodestyle
-    python-pygments
-    python-ptyprocess
     python-railroad-diagrams
+    python-setuptools
     python-sphinx
-    texlive-bin
 )
 
 
@@ -98,7 +94,9 @@ build()
     #
     python manage.py make \
         --no-mypy \
-        --library-types=static,static-pic,relocatable
+        --library-types=static,static-pic,relocatable \
+        --build-mode=prod \
+        --gargs="-R -cargs $ada_flags -largs $LDFLAGS -gargs"
 
 
     ## Build the OCaml bindings.
@@ -135,6 +133,7 @@ package()
            -c lkt/langkit.yaml \
            "$pkgdir/usr" \
            --library-types=static,static-pic,relocatable \
+           --build-mode=prod \
            --disable-all-mains
 
 
@@ -154,8 +153,29 @@ package()
         --no-build-isolation \
         --ignore-installed   \
         .
+
+    # pip records the build directory in 'direct_url.json'. It only matters for packages installed from a URL, so
+    # remove it, and its entry in RECORD.
+    #
+    rm "$pkgdir$python_site"/langkit-*.dist-info/direct_url.json
+    sed -i '/direct_url\.json/d' "$pkgdir$python_site"/langkit-*.dist-info/RECORD
+
+    # Recompile the bytecode, without '$pkgdir' in the source paths.
+    #
+    python -m compileall -q -f -s "$pkgdir" -p / "$pkgdir$python_site/langkit"
     
     
+    ## Remove the build directory from installed files.
+    #
+    # - The project file keeps the generated project's 'primary_source_dirs' variable, which is unused once
+    #   installed.
+    # - The GDB helper script adds the source tree to Python's path, to import 'langkit.gdb'. It is installed in
+    #   site-packages, so add that instead, as libadalang's script does.
+    #
+    sed -i '/^ *primary_source_dirs *:=/d' "$pkgdir/usr/share/gpr/liblktlang.gpr"
+    sed -i "s|$srcdir/$_langkit_src|$python_site|" "$pkgdir/usr/share/liblktlang/gdbinit.py"
+
+
     ## Install Java bindings source and JNI support files.
     #
     install -Dm644 \
@@ -177,8 +197,9 @@ package()
     #
     dune install \
         --root=lkt/build/ocaml \
-        --prefix="$pkgdir/usr" \
-        --libdir="$pkgdir/usr/lib/ocaml"
+        --prefix=/usr \
+        --libdir=/usr/lib/ocaml \
+        --destdir="$pkgdir"
 
     rm -rf "$pkgdir/usr/ocaml"
 

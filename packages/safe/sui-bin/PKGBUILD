@@ -2,7 +2,7 @@
 
 _pkgname="sui"
 pkgname="${_pkgname}-bin"
-pkgver=1.83.1
+pkgver=1.85.2
 pkgrel=2
 pkgdesc="A next-generation smart contract platform with high throughput, low latency, and an asset-oriented programming model"
 arch=('x86_64' 'aarch64')
@@ -18,8 +18,8 @@ _pkgsrc="${_pkgname}-${pkgver}"
 source_x86_64=("${_pkgsrc}-x86_64.tgz::${_url}/releases/download/mainnet-v${pkgver}/${_pkgname}-mainnet-v${pkgver}-ubuntu-x86_64.tgz")
 source_aarch64=("${_pkgsrc}-aarch64.tgz::${_url}/releases/download/mainnet-v${pkgver}/${_pkgname}-mainnet-v${pkgver}-ubuntu-aarch64.tgz")
 
-sha256sums_x86_64=('1a59344f7e17c3f694c2f17f4a23c29e55293d5d5eb294d0dcafff304b188347')
-sha256sums_aarch64=('c58f07c692f7b00a21b0177fff22589ccc89e90eb7a7d629295d16104fbc95b5')
+sha256sums_x86_64=('674cd6c45b025242be13d70dc97e13924f1ac161ea1e5be048d28f02994c046f')
+sha256sums_aarch64=('2ef2be9e8495d233c0e586748cd0b5afe975bb179e71d1829bff3f6ed4129821')
 
 prepare() {
   cd "${srcdir}"

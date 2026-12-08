@@ -1,14 +1,15 @@
 pkgbase = eidklient-native
 	pkgdesc = Slovak eID Client - uses system-provided libraries, supports Wayland, …
 	pkgver = 5.5
-	pkgrel = 1
+	pkgrel = 2
 	url = https://www.slovensko.sk/
 	arch = i686
 	arch = x86_64
 	license = LicenseRef-custom
+	checkdepends = pcsclite
 	options = !debug
 	options = !strip
-	source = eidklient
+	source = eID_Client
 	source = patch-qt
 	source = qt.hook
 	source = qt6.conf
@@ -43,4 +44,4 @@ pkgname = eidklient-native
 
 pkgname = eidklient-native-unused-libs
 	pkgdesc = eidklient-native libraries required only for integrity checks
-	depends = eidklient-native=5.5-1
+	depends = eidklient-native=5.5-2

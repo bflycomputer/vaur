@@ -1,9 +1,9 @@
 # Maintainer: Chapman <touch65536@gmail.com>
 
 pkgname=tencent-qq
-_base_pkgver=3.2.35-54395
-pkgver=3.2.35_54395
-pkgrel=1
+_base_pkgver=3.2.36-55173
+pkgver=3.2.36_55173
+pkgrel=3
 pkgdesc="Tencent QQ for Linux with native Wayland auto-detection and secure Bubblewrap sandbox"
 arch=('x86_64' 'aarch64' 'loong64')
 url="https://im.qq.com/linuxqq/"
@@ -21,16 +21,18 @@ depends=(
 )
 optdepends=(
     'libappindicator-gtk3: System tray icon support'
+    'xdg-desktop-portal: Desktop portal integration for opening links/files in host apps and file dialogs'
 )
 options=(!strip !debug)
 
 source=(
     "qq.sh"
+    "qq-dladdr-fix.c"
     "qq.desktop"
     "LICENSE"
 )
 
-_url_prefix="https://qqdl.gtimg.cn/qqfile/QQNT/9.9.37/beta/816b3c79"
+_url_prefix="https://qqdl.gtimg.cn/qqfile/QQNT/9.9.38/beta/94678ac2"
 source_x86_64=("${pkgname}-${pkgver}-amd64.deb::${_url_prefix}/linuxqq_${_base_pkgver}_amd64.deb")
 source_aarch64=("${pkgname}-${pkgver}-arm64.deb::${_url_prefix}/linuxqq_${_base_pkgver}_arm64.deb")
 source_loong64=("${pkgname}-${pkgver}-loongarch64.deb::${_url_prefix}/linuxqq_${_base_pkgver}_loongarch64.deb")
@@ -38,19 +40,20 @@ source_loong64=("${pkgname}-${pkgver}-loongarch64.deb::${_url_prefix}/linuxqq_${
 noextract=("${pkgname}-${pkgver}-"{amd64,arm64,loongarch64}.deb)
 
 sha256sums=(
-    'aeff82a282e0f5f68b070b07627b0c0597d80eb217da29828d3ce168a89038cd'
+    'bc7588520867fd808785ac538a17b370b8e779df8ac391b009ab88b5c2d2dbbd'
+    'e60371c9f3efcada19342489fc11d2298b6f160847e6c1ce9b20cd6b6fd4fbe2'
     'a06f6e4f1674de4bc4895d8e499d83814b2fefea88b3c1cbf49621c137495ba9'
     '74ebe2e5775c75d1e62a76ea0304bc77851ee5db92e539b94af264d25ac184dc'
 )
 
 sha256sums_x86_64=(
-    '7de03862327abbd16da27130413698c9517782b27194afc593bc3abf9b55f9ac'
+    'a294bfa86aa1c660734a061301ee3fe39b3349d707cd27f7bbaf0cb3d6621ec9'
 )
 sha256sums_aarch64=(
-    '5f93ea62347dd772c7be4115413c95d2a60d189f3dd81bc194834bd4d7343cf2'
+    'e2d1d25df57ff4c705f95f479f2bbb14be6478a5d3e092bd9de475ec68d2eb80'
 )
 sha256sums_loong64=(
-    'e41dcfcf6729610e5db9a5090964fb01f4487f85f27858301f0c9d3eee747d58'
+    'b01f891a6ddcce85a0822b2a79c56a795490d4495c181b8c1b3523785acf4ae5'
 )
 
 prepare() {
@@ -65,9 +68,18 @@ prepare() {
     bsdtar -xf "${pkgname}-${pkgver}-${_deb_arch}.deb" 'data.tar.*'
 }
 
+build() {
+    cc -shared -fPIC -O2 -Wall -Wextra ${CFLAGS} \
+        -o "${srcdir}/libqq-dladdr-fix.so" "${srcdir}/qq-dladdr-fix.c" \
+        ${LDFLAGS} -ldl -lpthread
+}
+
 package() {
     # Extract data from deb
     bsdtar -xf data.tar.* -C "${pkgdir}"
+
+    # Install dladdr shim (workaround for upstream 256-byte argv[0] overflow)
+    install -Dm755 "${srcdir}/libqq-dladdr-fix.so" "${pkgdir}/usr/lib/${pkgname}/libqq-dladdr-fix.so"
 
     # Install custom native Wayland + privacy sandbox launcher
     install -Dm755 "${srcdir}/qq.sh" "${pkgdir}/usr/bin/qq"

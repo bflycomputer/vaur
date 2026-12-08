@@ -2,7 +2,7 @@
 
 _name=exa-py
 pkgname=python-$_name
-pkgver=2.28.0
+pkgver=2.30.0
 pkgrel=1
 pkgdesc="Python SDK for Exa API."
 arch=('any')
@@ -23,7 +23,7 @@ checkdepends=('python-pytest'
               'python-pytest-asyncio'
               'python-pytest-mock')
 source=("$_name-$pkgver.tar.gz::$url/archive/refs/tags/v$pkgver.tar.gz")
-sha256sums=('1df2016ab4a697bf6257099e5de60b5501b06aebc83eda98c3b470240e656cf7')
+sha256sums=('9571de1f66ea2c3bdbeae62f43b08ed4697796dd1d93558c0e9d6c032dc09495')
 
 prepare() {
   cd "$_name-$pkgver"

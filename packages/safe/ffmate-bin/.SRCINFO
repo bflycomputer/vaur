@@ -1,0 +1,17 @@
+pkgbase = ffmate-bin
+	pkgdesc = Automation layer on top of FFmpeg for video and audio transcoding
+	pkgver = 2.2.0
+	pkgrel = 1
+	url = https://github.com/welovemedia/ffmate
+	arch = x86_64
+	arch = aarch64
+	license = AGPL-3.0-only
+	provides = ffmate
+	conflicts = ffmate
+	options = !debug
+	source_x86_64 = ffmate-bin-2.2.0-x86_64.tar.gz::https://github.com/welovemedia/ffmate/releases/download/v2.2.0/ffmate_Linux_x86_64.tar.gz
+	sha256sums_x86_64 = fea6f59a613f43fd072482ac243cd1e72da0acb96e9e4e66545587dc833bcdff
+	source_aarch64 = ffmate-bin-2.2.0-aarch64.tar.gz::https://github.com/welovemedia/ffmate/releases/download/v2.2.0/ffmate_Linux_arm64.tar.gz
+	sha256sums_aarch64 = e7996f99b8147f8ce92b558ec018f67ced071cbc154f28fe493e0c601226149f
+
+pkgname = ffmate-bin

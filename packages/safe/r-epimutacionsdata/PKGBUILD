@@ -1,7 +1,7 @@
 # Maintainer: Pekka Ristola <pekkarr [at] protonmail [dot] com>
 
 _pkgname=epimutacionsData
-_pkgver=1.16.0
+_pkgver=1.18.0
 pkgname=r-${_pkgname,,}
 pkgver=${_pkgver//-/.}
 pkgrel=1
@@ -20,8 +20,8 @@ optdepends=(
   r-rmarkdown
 )
 source=("https://bioconductor.org/packages/release/data/experiment/src/contrib/${_pkgname}_${_pkgver}.tar.gz")
-md5sums=('bcea69caef020436681baf6a3bf2adb2')
-b2sums=('885b3b9cfc42c6b07dd876edda117336351af872aa81a33f47293cef61736656a460583ceacead0d330eb1592deeba3b1092ddcdc858cf32993d9d75c76cda3e')
+md5sums=('9f39c45e2450551ca26041fd387b7c75')
+b2sums=('a493f11f7419f5c7d6f2dde3d4d4d3314f6f02596e8968dfeee322f7c2197297ca691fd1a7ac0ef50729619c0d51153366f103141e94649ae4e0bae27bfc6988')
 
 build() {
   mkdir build

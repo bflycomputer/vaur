@@ -1,0 +1,53 @@
+pkgbase = nythera-files-git
+	pkgdesc = Nythera Files native Wayland file manager
+	pkgver = 0.1.2.r129.g0e12e1acc226
+	pkgrel = 1
+	url = https://github.com/Nythera-Dev/Nythera-Files
+	arch = x86_64
+	license = MIT
+	makedepends = git
+	makedepends = meson
+	makedepends = ninja
+	makedepends = pkgconf
+	depends = libblake3
+	depends = xxhash
+	depends = nythera-lib-git>=0.1.1
+	depends = libnythera_lib.so
+	depends = desktop-file-utils
+	depends = gdk-pixbuf2
+	depends = glib2
+	depends = glibc
+	depends = jemalloc
+	depends = libarchive>=3.4.0
+	depends = libgcc
+	depends = libstdc++
+	depends = libxkbcommon
+	depends = polkit
+	depends = shared-mime-info
+	depends = tomlplusplus
+	depends = wayland
+	depends = xz
+	depends = zlib
+	depends = gvfs
+	depends = gvfs-afc
+	depends = gvfs-dnssd
+	depends = gvfs-gphoto2
+	depends = gvfs-smb
+	depends = gvfs-mtp
+	depends = gvfs-nfs
+	depends = udisks2
+	depends = ffmpeg
+	depends = poppler
+	optdepends = 7zip: create and extract password-protected 7z archives
+	optdepends = ffmpegthumbnailer: filmstrip borders for video thumbnails
+	optdepends = fzf: fuzzy matching and advanced filename search modes
+	optdepends = ripgrep: plain-text file content search
+	optdepends = ripgrep-all: extracted content search in supported files and archives
+	optdepends = pandoc: extended document content search
+	provides = nythera-files=0.1.2
+	conflicts = nythera-files
+	options = !debug
+	source = nythera-files::git+https://github.com/Nythera-Dev/Nythera-Files.git#branch=testing
+	sha256sums = SKIP
+
+pkgname = nythera-files-git

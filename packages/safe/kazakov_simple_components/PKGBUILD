@@ -3,20 +3,22 @@
 # Commented out lines are problematic and will be addressed in a future PKGBUILD release.
 
 pkgname=kazakov_simple_components
-pkgver=4.80
-pkgrel=1
+pkgver=4.83
+pkgrel=3
 pkgdesc="A set of low-level Ada components by Dmitri Kazakov."
 arch=(i686 x86_64)
 url=http://www.dmitry-kazakov.de/ada/components.htm
-license=(GPL2+)
+license=('GPL-2.0-or-later WITH GNAT-exception')
 
-depends=(unixodbc)
+depends=(gnutls openssl unixodbc)
+optdepends=('julia: for the Julia bindings'
+            'python: for the Python bindings')
 makedepends=(gprbuild)
 
-source=(http://www.dmitry-kazakov.de/ada/components_4_80.tgz
+source=(http://www.dmitry-kazakov.de/ada/components_${pkgver/./_}.tgz
         LICENSE)
-sha256sums=(4db980861d5b0f86affd7d31acd2430011d347e211d443e49ab60fc40578b823
-            3718d08bc7d42a49e6ce06d6d942f4e310e0db3c4336de1c9fd91dc6c3711615)
+sha256sums=('cb373e350e299037d728532a503ce825f0b974a4783b46529e3b383d0af9d8f4'
+            '3718d08bc7d42a49e6ce06d6d942f4e310e0db3c4336de1c9fd91dc6c3711615')
 
 export Target_OS=Linux
    
@@ -105,6 +107,10 @@ package()
    install_gpr components-connections_server-http_server.gpr
    install_gpr components-connections_server-http_server-sqlite_browser.gpr
    install_gpr components-connections_server-elv_max_cube.gpr
+
+   # Remove the build directory from the installed project's linker options. The libraries are found in /usr/lib.
+   #
+   sed -i "s|\"-L$srcdir/[^\"]*\", ||g" "$pkgdir/usr/share/gpr/components-odbc.gpr"
 
    #   gprbuild -P components-apq.gpr
 

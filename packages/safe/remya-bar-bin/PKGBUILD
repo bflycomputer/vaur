@@ -1,34 +1,36 @@
 # Maintainer: Remy Huang <me@remya.top>
 pkgname=remya-bar-bin
-_app_id=remya_bar
-_upstream_ver=0.2.1
-pkgver=0.2.1
-pkgrel=1
 pkgdesc="A Material Design 3 Expressive desktop bar for Hyprland on Linux"
+_app_id=remya_bar
+_upstream_ver=0.4.1
+pkgver=0.4.1
+pkgrel=1
 arch=('x86_64')
 url="https://github.com/remyhuang03/remya-bar"
 license=('LicenseRef-PolyForm-Noncommercial-1.0.0')
 depends=(
-  'remya-core>=0.2.0'
+  'remya-core>=0.4.0'
   'gtk3'
   'gtk-layer-shell>=0.6'
-  'inter-font'
   'libcanberra'
   'sqlite'
   'wayland'
   'libxkbcommon'
+  'fontconfig'
   'glibc'
   'gcc-libs'
 )
-provides=("remya-bar=${pkgver}")
-conflicts=('remya-bar' 'remya-bar-git')
-optdepends=('nvidia-utils: NVIDIA GPU metrics' 'noto-fonts-cjk: CJK font coverage')
+optdepends=(
+  'nvidia-utils: NVIDIA GPU metrics'
+  'inter-font: default display font'
+  'ttf-jetbrains-mono: default monospace font'
+  'noto-fonts-emoji: default emoji font'
+  'noto-fonts-cjk: default CJK fonts'
+)
 options=('!strip')
-source=("${_app_id}-${_upstream_ver}-linux-x86_64.tar.zst::${url}/releases/download/v${_upstream_ver}/${_app_id}-${_upstream_ver}-linux-x86_64.tar.zst")
-sha256sums=('116935d343384bc6ccf643c79775ceb507584cc76891d86651c32b63cc53c2ad')
 
 package() {
-  cd "${srcdir}/${_app_id}-${_upstream_ver}-linux-x86_64"
+  cd "${srcdir}/${_srcdir}"
 
   install -d "${pkgdir}/usr/lib/${_app_id}"
   cp -a build/linux/x64/release/bundle/remya_bar "${pkgdir}/usr/lib/${_app_id}/"
@@ -69,3 +71,9 @@ EOF
   install -Dm644 "build/linux/x64/release/bundle/share/licenses/virtual-keyboard-unstable-v1.xml" \
     "${pkgdir}/usr/share/licenses/${pkgname}/virtual-keyboard-unstable-v1.xml"
 }
+
+provides=("remya-bar=${pkgver}")
+conflicts=('remya-bar' 'remya-bar-git')
+source=("${_app_id}-${_upstream_ver}-linux-x86_64.tar.zst::${url}/releases/download/v${_upstream_ver}/${_app_id}-${_upstream_ver}-linux-x86_64.tar.zst")
+sha256sums=('223766981591448bf311cf75abc2a68e7f212fbc33ac1f02be57f0fe82927f6f')
+_srcdir="${_app_id}-${_upstream_ver}-linux-x86_64"

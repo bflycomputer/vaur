@@ -1,0 +1,24 @@
+pkgbase = soroi-skyline
+	pkgdesc = A status bar for Hyprland: workspaces, tray, network, sound, battery and the next calendar event
+	pkgver = 0.3.3
+	pkgrel = 1
+	url = https://github.com/soroistack/soroi-desktop
+	arch = x86_64
+	arch = aarch64
+	license = MIT
+	makedepends = cargo
+	depends = gcc-libs
+	depends = glibc
+	depends = wayland
+	depends = fontconfig
+	optdepends = hyprland: workspaces and window title
+	optdepends = wireplumber: volume
+	optdepends = networkmanager: network name
+	optdepends = notification-daemon: do not disturb, with Tidings or dunst
+	optdepends = brightnessctl: backlight scroll
+	optdepends = pacman-contrib: update count
+	optdepends = soroi-dayglass: next calendar event
+	source = soroi-skyline-0.3.3.tar.gz::https://github.com/soroistack/soroi-desktop/archive/refs/tags/skyline-v0.3.3.tar.gz
+	sha256sums = d8676bd10930043f2d16dce17346efac24f1c6a932df1de063aedeedbe9109bd
+
+pkgname = soroi-skyline

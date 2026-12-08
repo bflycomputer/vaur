@@ -3,8 +3,8 @@
 
 pkgname=saber
 _name=com.adilhanney.saber
-pkgver=1.37.1
-_flutter=3.47.6
+pkgver=1.38.0
+_flutter=3.50.0
 pkgrel=1
 pkgdesc="The cross-platform notes app built for handwriting"
 arch=('x86_64')
@@ -25,10 +25,11 @@ depends=('at-spi2-core'
          'libxmu'
          'pango'
          'webkit2gtk-4.1'
-         'zenity')
+         'zenity'
+         'wayland')
 makedepends=('chrpath' 'clang' 'cmake' 'fvm' 'ninja' 'rustup')
 source=("${pkgname}-${pkgver}.tar.gz::${url}/archive/v${pkgver}.tar.gz")
-sha256sums=('0fc16ad40785dedf843c409f87ae1e5fc8f6695d3e280f6125fdef0d7f4b62bd')
+sha256sums=('c27217676a76ab9dd44c6e13bdefa45056886cbe5174b8d68cff40b50a8ed93b')
 
 prepare() {
     cd "${pkgname}-${pkgver}"

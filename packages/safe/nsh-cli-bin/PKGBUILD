@@ -1,28 +1,67 @@
 # Maintainer: Sebastian Korotkiewicz <skorotkiewicz@gmail.com>
 pkgname=nsh-cli-bin
-pkgver=0.6.1
-pkgrel=2
+pkgver=0.8.1
+pkgrel=1
 pkgdesc='Build and run nsh apps (prebuilt binary)'
 arch=('x86_64' 'aarch64')
 url='https://github.com/longbridge/nsh'
 license=('Apache-2.0')
 depends=('gcc-libs' 'glibc>=2.35')
 options=(!strip !debug)
+install=nsh-cli-bin.install
 
 _tag="v$pkgver"
-source=("nsh-LICENSE-$pkgver::https://raw.githubusercontent.com/longbridge/nsh/v$pkgver/LICENSE-APACHE")
-source_x86_64=("nsh-$pkgver-x86_64.tar.gz::$url/releases/download/$_tag/nsh-linux-x86_64.tar.gz")
-source_aarch64=("nsh-$pkgver-aarch64.tar.gz::$url/releases/download/$_tag/nsh-linux-arm64.tar.gz")
-sha256sums=('ec75427ad955e3c740f22e7dc3f6db6fc5b2cc1d9135c2af91cece8dd47a2d38')
-sha256sums_x86_64=('9a7ac692f1c229df476be8ff83a3c5912d271453b644e313f02cb19d18696070')
-sha256sums_aarch64=('d7d54b8a62aa8bd4a9fb73fcc0abce8cc565185926f226aa90f48622f3e410a3')
+source=("nsh-LICENSE-$pkgver::https://raw.githubusercontent.com/longbridge/nsh/v$pkgver/LICENSE-APACHE"
+        "nsh-web-$pkgver.tar.gz::$url/releases/download/$_tag/nsh-web.tar.gz"
+        'nsh-cli-bin.install')
+source_x86_64=("nsh-$pkgver-x86_64.tar.gz::$url/releases/download/$_tag/nsh-linux-x86_64.tar.gz"
+        "nsh-gpui-$pkgver-x86_64.tar.gz::$url/releases/download/$_tag/nsh-gpui-linux-x86_64.tar.gz"
+        "nsh-tui-$pkgver-x86_64.tar.gz::$url/releases/download/$_tag/nsh-tui-linux-x86_64.tar.gz")
+source_aarch64=("nsh-$pkgver-aarch64.tar.gz::$url/releases/download/$_tag/nsh-linux-arm64.tar.gz"
+        "nsh-gpui-$pkgver-aarch64.tar.gz::$url/releases/download/$_tag/nsh-gpui-linux-arm64.tar.gz"
+        "nsh-tui-$pkgver-aarch64.tar.gz::$url/releases/download/$_tag/nsh-tui-linux-arm64.tar.gz")
+sha256sums=('ec75427ad955e3c740f22e7dc3f6db6fc5b2cc1d9135c2af91cece8dd47a2d38'
+            'c55c660bd0125bbfd803cba9522c5d93f3299e77c93fd749fce2b672dcdc94d5'
+            '6202f5f0c2894273a3e780d08a8c59c9b73cf358537e47dec1efcdc7bf48a4c3')
+sha256sums_x86_64=('3c75ac3c33a3e1b589a920e7c13899b412e403387e4882f9ebca5d73a144b076'
+                   '0847bce9138b77f8c67797895c57510e5a686c7dcf0b069c1aae16e33db1bf8b'
+                   '506bf59a956412b78a8ef899d8644bf0e78ec9c5038382c1aa1f1e3e8be18235')
+sha256sums_aarch64=('abce29ca4316c14785978327860d378a9e44701bb3c91d1468073841166ba63e'
+                    '7635b2c92c6ba5d96d778498dda1c84953f088eb2584eb8245bffa33b0a47ca8'
+                    'ea991e2e6e8603ffd87eee8ac4215d6f29f1c6d77c6618ae05d5c57c5b53542e')
 
 package() {
   cd "$srcdir/nsh"
   install -Dm755 bin/nsh "$pkgdir/usr/bin/nsh"
   install -dm755 "$pkgdir/usr/lib/nsh"
   cp -a runtime "$pkgdir/usr/lib/nsh/"
+
+  # Install linux host and app from main runtime
   install -Dm755 runtime/linux/nsh-linux-host "$pkgdir/usr/bin/nsh-linux-host"
   install -Dm755 runtime/linux/nsh-linux-app "$pkgdir/usr/bin/nsh-linux-app"
+
+  install -dm755 "$pkgdir/usr/lib/nsh/runtime"
+  local gpui="nsh-gpui-$pkgver-$CARCH.tar.gz"
+  local tui="nsh-tui-$pkgver-$CARCH.tar.gz"
+  bsdtar -xf "$srcdir/$gpui" --strip-components=2 -C "$pkgdir/usr/lib/nsh/runtime"
+  bsdtar -xf "$srcdir/$tui" --strip-components=2 -C "$pkgdir/usr/lib/nsh/runtime"
+
+  # web archive has nsh/runtime/web/ structure - extract all components to /usr/runtime/
+  install -dm755 "$pkgdir/usr/runtime"
+  bsdtar -xf "$srcdir/nsh-web-$pkgver.tar.gz" --strip-components=2 -C "$pkgdir/usr/runtime"
+  install -dm755 "$pkgdir/usr/runtime"
+  bsdtar -xf "$srcdir/$gpui" --strip-components=2 -C "$pkgdir/usr/runtime"
+  install -dm755 "$pkgdir/usr/runtime"
+  bsdtar -xf "$srcdir/$tui" --strip-components=2 -C "$pkgdir/usr/runtime"
+
+  # Install TUI host binary from extracted runtime
+  install -Dm755 "$pkgdir/usr/lib/nsh/runtime/tui/nsh-tui-host" "$pkgdir/usr/bin/nsh-tui-host"
+
+  # Install component record files so nsh CLI detects installed components
+  install -dm755 "$pkgdir/usr/components"
+  bsdtar -xf "$srcdir/$gpui" --strip-components=2 -C "$pkgdir/usr/components" nsh/components/gpui.json 2>/dev/null || :
+  bsdtar -xf "$srcdir/$tui" --strip-components=2 -C "$pkgdir/usr/components" nsh/components/tui.json 2>/dev/null || :
+  bsdtar -xf "$srcdir/nsh-web-$pkgver.tar.gz" --strip-components=2 -C "$pkgdir/usr/components" nsh/components/web.json 2>/dev/null || :
+
   install -Dm644 "$srcdir/nsh-LICENSE-$pkgver" "$pkgdir/usr/share/licenses/$pkgname/LICENSE-APACHE"
 }

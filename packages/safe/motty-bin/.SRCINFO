@@ -1,6 +1,6 @@
 pkgbase = motty-bin
 	pkgdesc = SSH, SFTP, port forwarding, VNC/RDP and AI assistant in one native window
-	pkgver = 0.4.25
+	pkgver = 0.4.67
 	pkgrel = 1
 	url = https://motty.page
 	arch = x86_64
@@ -23,11 +23,11 @@ pkgbase = motty-bin
 	conflicts = motty
 	options = !strip
 	options = !debug
-	source = LICENSE
+	source = LICENSE::https://raw.githubusercontent.com/t8y2/motty/v0.4.67/LICENSE
 	sha256sums = cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30
-	source_x86_64 = motty-0.4.25-linux-amd64.tar.gz::https://github.com/t8y2/motty/releases/download/v0.4.25/motty-0.4.25-linux-amd64.tar.gz
-	sha256sums_x86_64 = 4c835e5fae649f33edfdc1c967f52cb7f4be1c62dadb39a8cb7ae252c239a6b8
-	source_aarch64 = motty-0.4.25-linux-arm64.tar.gz::https://github.com/t8y2/motty/releases/download/v0.4.25/motty-0.4.25-linux-arm64.tar.gz
-	sha256sums_aarch64 = 1a525ad1b5003d305050b6721cd6ca45e83f0088808ad3ed6054bd1b19f1a28a
+	source_x86_64 = motty-0.4.67-linux-amd64.tar.gz::https://github.com/t8y2/motty/releases/download/v0.4.67/motty-0.4.67-linux-amd64.tar.gz
+	sha256sums_x86_64 = 1a5d9e44d51cbb464ca71825db2f3a93fed6bae1b5f069567187a0ade5166dd6
+	source_aarch64 = motty-0.4.67-linux-arm64.tar.gz::https://github.com/t8y2/motty/releases/download/v0.4.67/motty-0.4.67-linux-arm64.tar.gz
+	sha256sums_aarch64 = bfae651849473a61213d27a91e93d82023dfdc2d023e6ceb7a30063781c0521a
 
 pkgname = motty-bin

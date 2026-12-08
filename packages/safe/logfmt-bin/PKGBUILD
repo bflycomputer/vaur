@@ -2,7 +2,7 @@
 
 _pkgname=logfmt
 pkgname=${_pkgname}-bin
-pkgver=0.2.3
+pkgver=0.3.0
 pkgrel=1
 pkgdesc="Simple CLI tool for colorizing, analyzing, filtering, and formatting logfmt structured logs"
 url="https://github.com/TheEdgeOfRage/logfmt"
@@ -14,8 +14,8 @@ makedepends=("go")
 source_x86_64=("logfmt::https://github.com/TheEdgeOfRage/logfmt/releases/download/v${pkgver}/logfmt-linux-amd64-v${pkgver}")
 source_arm64=("logfmt::https://github.com/TheEdgeOfRage/logfmt/releases/download/v${pkgver}/logfmt-linux-arm64-v${pkgver}")
 noextract=("logfmt")
-sha256sums_x86_64=("c3dd7a5249205c877f87b3400bfd17bd99da4c26e8d44bcf6a008a09fc88c72a")
-sha256sums_arm64=("18de6a6451c2ca6a2a3e9167b4dd65f2a0831d69bc5eff32aae00eb295a4aaae")
+sha256sums_x86_64=("c2db04b66146160d08d44ef4263fcc1433d74dbf0525206df31fe8391d91e30d")
+sha256sums_arm64=("4c5eb00d928b1e2f4f3d151a9db13a28c39f4860c1da0162bedde137f3f45974")
 
 package() {
 	install -m 0755 -D "logfmt" "$pkgdir/usr/bin/logfmt"

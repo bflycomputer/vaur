@@ -1,0 +1,19 @@
+pkgbase = zejtron-bin
+	pkgdesc = Read-only evidence ledger for the Linux host.
+	pkgver = 80.6.3
+	pkgrel = 1
+	url = https://github.com/oxyzenQ/zejtron
+	arch = x86_64
+	license = GPL-3.0-only
+	depends = glibc
+	depends = libgcc
+	depends = bash
+	provides = zejtron
+	conflicts = zejtron
+	options = !strip
+	source = USAGE-80.6.3.md::https://raw.githubusercontent.com/oxyzenQ/zejtron/v80.6.3/docs/USAGE.md
+	sha256sums = 29a4645ee57d3191dc17651cbed822fcf4df1d97105c48fa16b6a0f5063d1e88
+	source_x86_64 = zejtron-x86_64-80.6.3.tgz::https://github.com/oxyzenQ/zejtron/releases/download/v80.6.3/zejtron-v80.6.3-linux-amd64-v3-musl.tar.gz
+	sha256sums_x86_64 = f67a66ff7298e8c711bd15838f5071130dd116c120adbf59dae83d423416aa28
+
+pkgname = zejtron-bin

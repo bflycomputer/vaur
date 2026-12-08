@@ -2,8 +2,8 @@
 # Maintainer: HurricanePootis <hurricanepootis@protonmail.com>
 
 pkgname=open-quickshare
-pkgver=0.17.0
-pkgrel=1
+pkgver=0.19.0
+pkgrel=2
 pkgdesc="Complete Quick Share implementation for Linux with Bluetooth LE and Wi-Fi Direct"
 arch=('x86_64' 'aarch64')
 url="https://github.com/ignotusbucius/${pkgname}"
@@ -11,7 +11,13 @@ license=('GPL-3.0-only')
 
 depends=(
   'gtk3'
-  'libayatana-appindicator'
+  'cairo'
+  'glib2'
+  'hicolor-icon-theme'
+  'libgcc'
+  'dbus'
+  'glibc'
+  'gdk-pixbuf2'
   'libsoup3'
   'webkit2gtk-4.1'
   'bluez'
@@ -35,25 +41,25 @@ provides=(
   'rquickshare'
 )
 
-conflicts=(
-  'r-quick-share'
-  'rquickshare'
-)
-
 options=('!lto')
 
 source=("${pkgname}-${pkgver}.tar.gz::$url/archive/refs/tags/v${pkgver}.tar.gz")
 
-sha256sums=('ad2096dcb933e60b5315caed5c017666ce65cb93f3af757a6484b2ebaeef5abb')
+sha256sums=('27d3c5eeb1a7eb6a1c5b3ff2639c61ee7f7a806c3a3c136e2b4292122118818d')
 
 prepare() {
   cd "${pkgname}-$pkgver/app/main"
+  export RUSTUP_TOOLCHAIN=stable
+  #Don't write files to home directory
+  pnpm c --location project set store-dir "${srcdir}/pnpm-store"
+  pnpm c --location project set cacheDir "${srcdir}/pnpm-cache"
   pnpm install --frozen-lockfile
 }
 
 build() {
   cd "${pkgname}-$pkgver/app/main"
-  pnpm tauri build -b deb
+  export RUSTUP_TOOLCHAIN=stable
+  pnpm tauri build -b deb --config '{"mainBinaryName":"open-quickshare"}'
 }
 
 package() {

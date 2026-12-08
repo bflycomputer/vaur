@@ -13,7 +13,7 @@ arch=("x86_64")
 provides=("rust-motd")
 conflicts=("rust-motd")
 source=("https://github.com/rust-motd/rust-motd/releases/download/v$pkgver/rust-motd-$pkgver-archlinux-x86_64.tar.gz")
-sha256sums=("2d1c3be5aa414b9c237b5c5dacbc7d78075e48ce2256fba9a6e3bb214c0facc4")
+sha256sums=("6fc8f587e0a83d5c82bf1a75a299e85fb7ebf69293c54ff7302f72095f07b281")
 
 package() {
     install -Dm755 rust-motd -t "$pkgdir/usr/bin"

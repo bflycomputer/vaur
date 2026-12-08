@@ -1,7 +1,7 @@
 # Maintainer: Carlos Aznarán <caznaranl@uni.pe>
 # Contributor: Luis Martinez <luis dot martinez at tuta dot io>
 pkgname=gomi
-pkgver=1.10.1
+pkgver=1.14.0
 pkgrel=1
 pkgdesc="Rm alternative written in Go"
 arch=('x86_64' 'i686' 'pentium4')
@@ -10,7 +10,7 @@ license=(MIT)
 depends=(glibc)
 makedepends=(go)
 source=(${pkgname}-${pkgver}.tar.gz::${url}/archive/v${pkgver}.tar.gz)
-sha512sums=('d64bfbc3c1b79336a8fff6c19576489c272e250d7e471825aaaa0ad9398be0157793f94365d2b05315bed7d136fc3df7e3fa1bafb7f370e4040348a129fc9dc8')
+sha512sums=('5bd5ea6af40f2fd341f5783d9fcc70c59e161ac333cb0dfcd7d8999336550ee9bdb0d2c319d597795e3b6bff6e0d7956f6fc03b73456fc030f393afab00e935f')
 
 prepare() {
   cd ${pkgname}-${pkgver}

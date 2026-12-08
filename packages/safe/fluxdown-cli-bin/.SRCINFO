@@ -1,6 +1,6 @@
 pkgbase = fluxdown-cli-bin
 	pkgdesc = FluxDown CLI - 命令行客户端，管理 FluxDown App / Server 的下载任务（musl 静态链接）
-	pkgver = 0.6.8
+	pkgver = 0.6.10
 	pkgrel = 1
 	url = https://fluxdown.com
 	arch = x86_64
@@ -9,9 +9,9 @@ pkgbase = fluxdown-cli-bin
 	provides = fluxdown-cli
 	conflicts = fluxdown-cli
 	options = !strip
-	source_x86_64 = FluxDown-CLI-0.6.8-linux-x64.tar.gz::https://github.com/zerx-lab/FluxDown/releases/download/v0.6.8/FluxDown-CLI-0.6.8-linux-x64.tar.gz
-	sha256sums_x86_64 = d56932d3ec81b62dd4d90368531ee66b9840ce477dc62600dae7c0f5ce397742
-	source_aarch64 = FluxDown-CLI-0.6.8-linux-arm64.tar.gz::https://github.com/zerx-lab/FluxDown/releases/download/v0.6.8/FluxDown-CLI-0.6.8-linux-arm64.tar.gz
-	sha256sums_aarch64 = 1fee7c3f3e51382a374c8636884521d28fbab8769d95e16e46b45eef375a576a
+	source_x86_64 = FluxDown-CLI-0.6.10-linux-x64.tar.gz::https://github.com/zerx-lab/FluxDown/releases/download/v0.6.10/FluxDown-CLI-0.6.10-linux-x64.tar.gz
+	sha256sums_x86_64 = 30e81586a11c7030378f625c82f3a34dbd5b0142727cb885f09a5c2c9beddcac
+	source_aarch64 = FluxDown-CLI-0.6.10-linux-arm64.tar.gz::https://github.com/zerx-lab/FluxDown/releases/download/v0.6.10/FluxDown-CLI-0.6.10-linux-arm64.tar.gz
+	sha256sums_aarch64 = cadc1ab6e707459b98cc598a4d1421ba6d64d13bb49319747110a459cbb5c3e5
 
 pkgname = fluxdown-cli-bin

@@ -1,6 +1,6 @@
 pkgbase = telegram-tdlib
 	pkgdesc = Cross-platform library for building Telegram clients
-	pkgver = 1.8.68
+	pkgver = 1.8.71
 	pkgrel = 1
 	url = https://core.telegram.org/tdlib
 	arch = i686
@@ -19,7 +19,7 @@ pkgbase = telegram-tdlib
 	conflicts = telegram-tdlib
 	options = !lto
 	options = !debug
-	source = telegram-tdlib-1.8.68::git+https://github.com/tdlib/td.git#commit=c15d3f5a5de6e3ba5839822c451152e5e18bb700
-	sha256sums = 9e4c1e6e60fae9c72c20929b9e4655f6668c5a9d2fb1d28c6107969f7b572b2a
+	source = telegram-tdlib-1.8.71::git+https://github.com/tdlib/td.git#commit=f10611ee1f03f91ddae8185483a1ccfd3d664668
+	sha256sums = 375316033e8b9e7cb1f81e6a57f8714edb84adb01cb9bb1db6977723c112c7af
 
 pkgname = telegram-tdlib

@@ -1,0 +1,20 @@
+pkgbase = elevenlabs-cli-bin
+	pkgdesc = Command line interface for ElevenLabs voice agents
+	pkgver = 1.16.1
+	pkgrel = 1
+	url = https://github.com/elevenlabs/cli
+	arch = x86_64
+	arch = aarch64
+	license = MIT
+	depends = glibc
+	depends = libgcc
+	depends = openssl-3
+	provides = elevenlabs-cli
+	conflicts = elevenlabs-cli
+	options = !debug
+	source_x86_64 = elevenlabs-cli-bin-1.16.1-x86_64.tar.gz::https://github.com/elevenlabs/cli/releases/download/v1.16.1/elevenlabs-cli-x86_64-unknown-linux-gnu.tar.gz
+	sha256sums_x86_64 = 8955826eaa1e398cdb7456f1b0661f4f019780359d44a56eb0004ee3737f3435
+	source_aarch64 = elevenlabs-cli-bin-1.16.1-aarch64.tar.gz::https://github.com/elevenlabs/cli/releases/download/v1.16.1/elevenlabs-cli-aarch64-unknown-linux-gnu.tar.gz
+	sha256sums_aarch64 = 1e9e407959a17bfc8ace4cc784a72f5fb61c0319c499c9cbbcdc759de77087b8
+
+pkgname = elevenlabs-cli-bin

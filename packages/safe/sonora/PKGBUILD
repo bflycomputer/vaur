@@ -2,7 +2,7 @@
 # Contributor: Massimiliano Torromeo <mtorromeo@archlinux.org>
 
 pkgname=sonora
-pkgver=0.50.0
+pkgver=0.52.0
 pkgrel=1
 pkgdesc='A native, familiar music streaming client'
 arch=('x86_64' 'aarch64')
@@ -19,7 +19,7 @@ optdepends=('vulkan-radeon: Vulkan driver for AMD GPUs'
 makedepends=('rust' 'cmake')
 options=('!lto')
 source=("https://github.com/sonorahq/sonora/archive/refs/tags/v${pkgver}/${pkgname}-${pkgver}.tar.gz")
-sha256sums=('149a059f27df649e81476ab6f69455c43e9d701d0da8995f6ddfbbf72fe48daa')
+sha256sums=('8f055ea76dca86898da274455b8b2030277d599824e909e3da7fa31fb53575fc')
 
 prepare() {
   cd "${pkgname}-${pkgver}"
@@ -29,12 +29,20 @@ prepare() {
 build() {
   cd "${pkgname}-${pkgver}"
   RUSTFLAGS='-C link-args=-Wl,-z,shstk' cargo build --frozen --release
+
+  local shell
+  for shell in bash zsh fish; do
+    target/release/sonora completions "${shell}" > "completion.${shell}"
+  done
 }
 
 package() {
   cd "${pkgname}-${pkgver}"
 
   install -Dm0755 target/release/sonora "${pkgdir}/usr/bin/sonora"
+  install -Dm644 completion.bash "${pkgdir}/usr/share/bash-completion/completions/sonora"
+  install -Dm644 completion.zsh "${pkgdir}/usr/share/zsh/site-functions/_sonora"
+  install -Dm644 completion.fish "${pkgdir}/usr/share/fish/vendor_completions.d/sonora.fish"
   install -Dm644 assets/linux/sonora.desktop \
     "${pkgdir}/usr/share/applications/sonora.desktop"
   install -Dm644 assets/linux/sonora.svg \
@@ -48,7 +56,7 @@ package() {
   done
 
   install -Dm644 COPYING "${pkgdir}/usr/share/licenses/${pkgname}/LICENSE"
-  install -Dm644 THIRD-PARTY.md "${pkgdir}/usr/share/licenses/${pkgname}/THIRD-PARTY.md"
+  install -Dm644 docs/THIRD-PARTY.md "${pkgdir}/usr/share/licenses/${pkgname}/THIRD-PARTY.md"
   install -Dm644 assets/fonts/LICENSE.txt \
     "${pkgdir}/usr/share/licenses/${pkgname}/LICENSE.Inter"
   install -Dm644 assets/icons/LICENSE \

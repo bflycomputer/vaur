@@ -1,0 +1,25 @@
+pkgbase = dusk-menu
+	pkgdesc = A sleek, customizable logout and power menu for Hyprland, Sway and Niri
+	pkgver = 0.1.5
+	pkgrel = 1
+	url = https://github.com/rodneyosodo/dusk
+	arch = x86_64
+	arch = aarch64
+	license = MIT
+	makedepends = pkgconf
+	makedepends = rust
+	depends = fontconfig
+	depends = glibc
+	depends = libgcc
+	depends = libxkbcommon
+	depends = systemd
+	depends = vulkan-driver
+	depends = vulkan-icd-loader
+	depends = wayland
+	optdepends = libnotify: notifications when an action fails
+	conflicts = dusk-menu-bin
+	conflicts = dusk-git
+	source = dusk-0.1.5.tar.gz::https://github.com/rodneyosodo/dusk/releases/download/v0.1.5/dusk-0.1.5-source.tar.gz
+	sha256sums = 818b5678f7cc4098b8161a8f5167ad81d59ff50b583ca5bc8e43a00098dc1531
+
+pkgname = dusk-menu

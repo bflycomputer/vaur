@@ -6,7 +6,7 @@ _appname=${_gitname}
 pkgname=${_appname}-rs-bin
 pkgdesc="Unified messaging hub written in Rust"
 
-pkgver=0.3.122
+pkgver=0.3.131
 pkgrel=1
 _gitversion=v${pkgver}
 
@@ -29,9 +29,9 @@ options=(!strip)
 source=("README-${pkgver}.md::${_ghurlraw}/README.md")
 source_x86_64=("${_appname}-${arch[0]}-${pkgver}::${_ghurl}/releases/download/${_gitversion}/${_appname}-${_barch[0]}")
 source_aarch64=("${_appname}-${arch[1]}-${pkgver}::${_ghurl}/releases/download/${_gitversion}/${_appname}-${_barch[1]}")
-sha256sums=('5cf1f4cc0088d6b2e81a7588b5203ac3368cec9eeb93ec7b618594ae9f8b0995')
-sha256sums_x86_64=('839c402b9a7cd69d82e2f6f1c3815d0778b683c9443312b6c20832bc39676c45')
-sha256sums_aarch64=('4c721210d3f663bf55bfdc7df21ba9df5f98d7b646d8fe34256c0b6ed86cf501')
+sha256sums=('b2868a5cdbb1d0d33cd90f60c453be0822e5f888d6184aa91188084e2833dba0')
+sha256sums_x86_64=('13007aa05d542b00111472ea9337da11edb4671334ce4821a4166114e05c3e0a')
+sha256sums_aarch64=('d116e2d3a54d3a5d7e9da7e57220bfd18f1710038cc486ebce8f619872802305')
 
 
 package() {

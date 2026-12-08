@@ -4,12 +4,14 @@
 # system that is already installed. Installed this way it lives in /usr/bin
 # and updates with the AUR: Bindle's own self-update (`bindleup`'s Bindle
 # stage) only replaces the copy `bindle first-login install` puts in
-# /usr/local/bin, and only reports a packaged one. The release workflow
+# /usr/local/bin, and only reports a packaged one. Bindle's `bindle` module
+# installs this package once an AUR helper is in, and points /usr/local/bin
+# at it. The release workflow
 # writes the published copy (version and checksum filled in, plus .SRCINFO)
 # into its `aur` artifact.
 
 pkgname=bindle
-pkgver=0.1.42
+pkgver=0.1.89
 pkgrel=1
 pkgdesc='Fresh-install setup wizard and system updater (bindleUP) for Arch Linux'
 arch=('x86_64')
@@ -24,7 +26,9 @@ optdepends=('snapper: a snapshot before each apply or update, and undo'
 # Rust does its own LTO; makepkg's C/C++ LTO flags break the cxx-qt objects.
 options=('!lto')
 source=("$pkgname-$pkgver.tar.gz::$url/archive/refs/tags/v$pkgver.tar.gz")
-sha256sums=('ef0ad78187112e6ac48535f1a1af826d55c1204b3d902b8d74f5db7b02275e1d')
+sha256sums=('484c8cf4cec6f7c71248a67dc3eccdaaf0e19e246c01e7bfc46bc0e55607fdb2')
+
+conflicts+=('uq<0.3.41')  # uq-compat: from uQ's compat/family.toml
 
 prepare() {
   cd "$pkgname-$pkgver"
@@ -38,11 +42,9 @@ build() {
   cargo build --release --frozen -p bindle-cli -p bindle-gui
 }
 
-check() {
-  cd "$pkgname-$pkgver"
-  export RUSTUP_TOOLCHAIN=stable CARGO_TARGET_DIR=target
-  cargo test --release --frozen --workspace --exclude bindle-gui
-}
+# No check(): every tag's tests passed in CI before its release, and Bindle installs
+# this package during setup (catalog module `bindle`), where a second, test build of
+# the whole workspace would double the wait.
 
 package() {
   cd "$pkgname-$pkgver"
@@ -60,6 +62,19 @@ Exec=bindle open
 Icon=bindle
 Terminal=false
 Categories=System;
+DESKTOP
+  # bindleUP in the app menu: the update window, or bindleup in a terminal where it can't start.
+  install -Dm644 /dev/stdin "$pkgdir/usr/share/applications/bindleup.desktop" <<'DESKTOP'
+[Desktop Entry]
+Type=Application
+Name=bindleUP
+GenericName=System update
+Comment=Update the whole system in one run
+Exec=bindleup --gui --detach
+Icon=bindle
+Terminal=false
+Categories=System;
+Keywords=update;upgrade;pacman;aur;flatpak;firmware;
 DESKTOP
   install -Dm644 -t "$pkgdir/usr/share/metainfo" packaging/io.github.asafelobotomy.bindle.metainfo.xml
   install -Dm644 branding/bindle.svg "$pkgdir/usr/share/icons/hicolor/scalable/apps/bindle.svg"

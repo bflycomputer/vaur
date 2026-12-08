@@ -1,10 +1,9 @@
 pkgbase = zen-c-git
 	pkgdesc = Write like a high-level language, run like C.
-	pkgver = 0.4.4.r133.g60993ab
-	pkgrel = 1
+	pkgver = 0.4.4.r676.gb3f550e
+	pkgrel = 2
 	url = https://github.com/zenc-lang/zenc
 	arch = x86_64
-	arch = pentium4
 	arch = aarch64
 	arch = armv7h
 	arch = riscv64
@@ -16,10 +15,14 @@ pkgbase = zen-c-git
 	optdepends = clang: clang backend support
 	optdepends = zig: zig backend support
 	provides = zc
+	provides = zc-lsp
+	provides = zc-format
+	provides = zc-repl
+	provides = zc-doc
 	conflicts = zen-c
 	conflicts = zen-c-bin
 	replaces = zenc-git
-	source = zen-c::git+https://github.com/zenc-lang/zenc.git#branch=main
+	source = zen-c-main::git+https://github.com/zenc-lang/zenc.git#branch=main
 	sha256sums = SKIP
 
 pkgname = zen-c-git

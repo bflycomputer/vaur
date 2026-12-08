@@ -3,7 +3,7 @@
 : "${_aur_llamacpp_build_universal:=${aur_llamacpp_build_universal:-false}}"
 pkgname=llama.cpp-cuda-git
 _pkgname="${pkgname%-cuda-git}"
-pkgver=b11433.r0.50569eb87d
+pkgver=b12879.r5.78c9ca4b06
 pkgrel=1
 pkgdesc="Port of Facebook's LLaMA model in C/C++ (with NVIDIA CUDA optimizations)"
 arch=(x86_64 aarch64)
@@ -11,18 +11,20 @@ url='https://github.com/ggml-org/llama.cpp'
 license=('MIT')
 backup=('etc/conf.d/llama.cpp')
 depends=(
-  cuda
-  gcc-libs
+  cuda libcublas.so libcudart.so
   glibc
+  libgcc libgcc_s.so
+  libgomp libgomp.so
+  libstdc++ libstdc++.so
   nccl
   nvidia-utils
-  openssl
+  openssl libcrypto.so libssl.so
 )
 makedepends=(
-  cmake
-  gcc
-  git
-  ninja
+  'cmake>=4.4'
+  'gcc'
+  'git'
+  'ninja'
 )
 optdepends=(
   'ccache: greatly reduce package re-build time'
@@ -54,10 +56,12 @@ provides=(
   libllama-completion-impl.so
   libllama-bench-impl.so
   libllama-batched-bench-impl.so
+  llama-cpp
 )
 conflicts=(
   "${_pkgname}"
   libggml
+  llama-cpp
   ggml
   ggml-cuda-git
 )
@@ -97,10 +101,10 @@ build() {
     -B build
     -S "${_pkgname}"
     -DCMAKE_BUILD_TYPE=Release
-    -DCMAKE_INSTALL_PREFIX='/usr'
-    -DCMAKE_CUDA_HOST_COMPILER="${_nvcc_host_cxx}"
+    -DCMAKE_INSTALL_PREFIX='/usr'    
     -DBUILD_SHARED_LIBS=ON
     -DLLAMA_ALL_WARNINGS=OFF
+    -DLLAMA_BUILD_EXAMPLES=OFF
     -DLLAMA_BUILD_TESTS=OFF
     -DLLAMA_BUILD_SERVER=ON
     -DLLAMA_BUILD_NUMBER="${_build_number}"
@@ -113,13 +117,13 @@ build() {
     -DGGML_RPC_RDMA=OFF
     -DGGML_CUDA=ON
     -DGGML_CUDA_NCCL=ON
-    -DGGML_CUDA_FA_ALL_QUANTS=ON
+    -DGGML_CUDA_FA_QUANTS=all
     -DGGML_CUDA_COMPRESSION_MODE=speed
     -DGGML_CUDA_GRAPHS=ON
     -DGGML_LLAMAFILE=ON
     -DGGML_BLAS=OFF
     -DGGML_VULKAN=OFF
-    -Wno-dev
+    -Wno-author
   )
 
   if [[ ${_aur_llamacpp_build_universal} == true ]]; then

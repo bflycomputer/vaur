@@ -1,0 +1,34 @@
+pkgbase = wayvr-actions-bin
+	pkgdesc = Your way to enjoy VR on Linux! Access your Wayland/X11 desktop from SteamVR/Monado (OpenVR+OpenXR, CI build)
+	pkgver = 43912283705
+	pkgrel = 1
+	url = https://github.com/wayvr-org/wayvr
+	arch = x86_64
+	license = GPL
+	depends = glibc
+	depends = gcc-libs
+	depends = libx11
+	depends = libxrandr
+	depends = libxinerama
+	depends = libxkbcommon
+	depends = wayland
+	depends = libdrm
+	depends = vulkan-icd-loader
+	depends = fontconfig
+	depends = freetype2
+	depends = dbus
+	depends = libpipewire
+	depends = alsa-lib
+	depends = openvr
+	depends = openxr
+	provides = wayvr
+	provides = wayvr=git
+	conflicts = wayvr
+	conflicts = wayvr-bin
+	conflicts = wayvr-git
+	replaces = wlx-overlay-s
+	options = !debug
+	source = wayvr-actions-bin-x86_64-43912283705.zip::https://nightly.link/wayvr-org/wayvr/actions/runs/43912283705/WayVR-main-x86_64.AppImage.zip
+	sha256sums = 1238a842982aed77c6c3c20bf9db56d8c0049cd6c8f3ee342bc5bfd2ceb28967 931229699048b6a8f107e7ccbc4804f81a314b87eee4abc8bc5503ca1513d8be c2476c4db0ce7c421e6ff24a80ac0dc39b7258cc25b1890d1002e14ea70b4e00 7628ad902864815c9b3624d1d9e1fb391c0cdf5703652ab3042c96a89b4cc541
+
+pkgname = wayvr-actions-bin

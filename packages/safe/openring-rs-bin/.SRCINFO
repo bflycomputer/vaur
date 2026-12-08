@@ -1,6 +1,6 @@
 pkgbase = openring-rs-bin
 	pkgdesc = A tool for generating a webring from Atom/RSS feeds, written in Rust (prebuilt binary)
-	pkgver = 0.6.6
+	pkgver = 0.6.8
 	pkgrel = 1
 	url = https://github.com/lukehsiao/openring-rs
 	arch = x86_64
@@ -10,14 +10,14 @@ pkgbase = openring-rs-bin
 	depends = glibc
 	depends = libgcc
 	provides = openring
-	provides = openring-rs=0.6.6
+	provides = openring-rs=0.6.8
 	conflicts = openring
 	conflicts = openring-rs
-	source_x86_64 = openring-0.6.6-x86_64-unknown-linux-gnu.tar.gz::https://github.com/lukehsiao/openring-rs/releases/download/v0.6.6/openring-x86_64-unknown-linux-gnu.tar.gz
-	sha256sums_x86_64 = 06d38a0c64d619f8d8d3645cae31180acf261978bb87283adb16a02ed83cb703
-	source_aarch64 = openring-0.6.6-aarch64-unknown-linux-gnu.tar.gz::https://github.com/lukehsiao/openring-rs/releases/download/v0.6.6/openring-aarch64-unknown-linux-gnu.tar.gz
-	sha256sums_aarch64 = f7ab00f3bb71f1b5aa2227f847cd44dcfc56468c93513d68cf977569c9887a97
-	source_armv7h = openring-0.6.6-armv7-unknown-linux-gnueabihf.tar.gz::https://github.com/lukehsiao/openring-rs/releases/download/v0.6.6/openring-armv7-unknown-linux-gnueabihf.tar.gz
-	sha256sums_armv7h = f84c33a8a53921b3cee78d040bcaee81bbac22a6c27c2400e99dad537173ec03
+	source_x86_64 = openring-0.6.8-x86_64-unknown-linux-gnu.tar.gz::https://github.com/lukehsiao/openring-rs/releases/download/v0.6.8/openring-x86_64-unknown-linux-gnu.tar.gz
+	sha256sums_x86_64 = 4c0ff2020f22c3d3cfe8a81a9cd04f04f970e4099ee9d24efd71a1208c886046
+	source_aarch64 = openring-0.6.8-aarch64-unknown-linux-gnu.tar.gz::https://github.com/lukehsiao/openring-rs/releases/download/v0.6.8/openring-aarch64-unknown-linux-gnu.tar.gz
+	sha256sums_aarch64 = b15995c6bd9d0dd2531fb83b59d5b701fe945943a16a7b1961fba987527bd2e9
+	source_armv7h = openring-0.6.8-armv7-unknown-linux-gnueabihf.tar.gz::https://github.com/lukehsiao/openring-rs/releases/download/v0.6.8/openring-armv7-unknown-linux-gnueabihf.tar.gz
+	sha256sums_armv7h = 0d6fee8ba93d5edf321b0e98ba4dd5059a689cb11ea1457f45113870bc405ba4
 
 pkgname = openring-rs-bin

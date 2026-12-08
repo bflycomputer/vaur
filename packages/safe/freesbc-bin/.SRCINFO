@@ -1,0 +1,17 @@
+pkgbase = freesbc-bin
+	pkgdesc = SIP and WebRTC edge proxy and session border controller in one binary
+	pkgver = 0.9.5
+	pkgrel = 1
+	url = https://github.com/rasonyang/freesbc
+	arch = x86_64
+	arch = aarch64
+	license = Apache-2.0
+	provides = freesbc
+	conflicts = freesbc
+	options = !debug
+	source_x86_64 = freesbc-bin-0.9.5-x86_64.tar.gz::https://github.com/rasonyang/freesbc/releases/download/v0.9.5/freesbc_v0.9.5_linux_amd64.tar.gz
+	sha256sums_x86_64 = d5164cdacbb09a29a7c550e0b78ca035777ad47ca9d011d7d6779a1b50e92b77
+	source_aarch64 = freesbc-bin-0.9.5-aarch64.tar.gz::https://github.com/rasonyang/freesbc/releases/download/v0.9.5/freesbc_v0.9.5_linux_arm64.tar.gz
+	sha256sums_aarch64 = a65593621cd06a76f6ffd4ac2a1051f8da1aeab2b62c6ad4d466d43300c04e1d
+
+pkgname = freesbc-bin

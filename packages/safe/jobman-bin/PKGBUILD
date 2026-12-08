@@ -6,7 +6,7 @@ _appname=${_gitname,,}
 pkgname=${_appname}-bin
 pkgdesc="A daemon-less command line job manager with flexible support for retries, timeouts, logging, notifications, and more..."
 
-pkgver=1.10.3
+pkgver=1.10.5
 pkgrel=1
 _gitversion=v${pkgver}
 
@@ -31,16 +31,10 @@ backup=("etc/${_appname}/${_appname}.yml")
 source_x86_64=("${_appname}-${arch[0]}-${pkgver}.tgz::${_ghurl}/releases/download/${_gitversion}/${_appname}_${pkgver}_${_barch[0]}.tar.gz")
 source_i686=("${_appname}-${arch[1]}-${pkgver}.tgz::${_ghurl}/releases/download/${_gitversion}/${_appname}_${pkgver}_${_barch[1]}.tar.gz")
 source_aarch64=("${_appname}-${arch[2]}-${pkgver}.tgz::${_ghurl}/releases/download/${_gitversion}/${_appname}_${pkgver}_${_barch[2]}.tar.gz")
-sha256sums_x86_64=('95e07ae4df2401af8dc0b741ea191d28b78bb144a99dcc22c47b6637e1869770')
-sha256sums_i686=('190fea7fa9d07cb2025ce78c08be89e93f84e582e7e09618ec783b5fff25ba3f')
-sha256sums_aarch64=('f83827ef36ce88395656e30988c7304423f88036e58ded6bd18dae1df007f64f')
+sha256sums_x86_64=('c44ec505b3560c6578556751cf5780da5fe740506e52780c46f177e3273b8b2c')
+sha256sums_i686=('070947ea06d6737f7925e6f941385200fc5f7bdcdb6bd1e3f77ff844aadf1267')
+sha256sums_aarch64=('adb268c0bd11e31e66db5c3df8ece75c9c270fbb9c7a4ef8b5bb29be5ac7a391')
 
-
-prepare() {
-	cd "${srcdir}/" || exit
-
-	mv THIRD_PARTY_NOTICES.md THIRD_PARTY_NOTICES
-}
 
 package() {
 	cd "${srcdir}/" || exit
@@ -63,5 +57,5 @@ package() {
 	install -Dm644 docs/design/*.md -t "${pkgdir}/usr/share/doc/${pkgname}/"
 
 	install -Dm644 LICENSE -t "${pkgdir}/usr/share/licenses/${pkgname}/"
-	install -Dm644 THIRD_PARTY_NOTICES -t "${pkgdir}/usr/share/licenses/${pkgname}/"
+	install -Dm644 THIRD_PARTY_NOTICES.md -t "${pkgdir}/usr/share/licenses/${pkgname}/"
 }

@@ -1,11 +1,12 @@
 pkgbase = mistral-vibe
 	pkgdesc = Minimal CLI coding agent by Mistral
-	pkgver = 3.1.2
+	pkgver = 3.2.1
 	pkgrel = 1
 	url = https://github.com/mistralai/mistral-vibe
 	arch = x86_64
 	license = Apache-2.0
 	checkdepends = uv
+	makedepends = git
 	makedepends = uv
 	makedepends = rust>=1.97
 	makedepends = python-installer
@@ -23,6 +24,7 @@ pkgbase = mistral-vibe
 	depends = python-giturlparse
 	depends = python-google-auth
 	depends = python-httpx2
+	depends = python-jeepney
 	depends = python-jsonpatch
 	depends = python-jsonpointer
 	depends = python-joserfc
@@ -38,10 +40,11 @@ pkgbase = mistral-vibe
 	depends = python-pydantic
 	depends = python-pydantic-settings
 	depends = python-rfc8785
+	depends = python-secretstorage
 	depends = python-sentry_sdk
 	depends = python-setproctitle
 	depends = python-socksio
-	depends = python-tomli-w
+	depends = python-tomlkit
 	depends = python-tree-sitter
 	depends = python-tree-sitter-bash
 	depends = python-truststore
@@ -50,9 +53,9 @@ pkgbase = mistral-vibe
 	depends = python-watchfiles
 	depends = python-websockets
 	depends = python-yaml
-	source = git+https://github.com/mistralai/mistral-vibe.git#tag=v3.1.2
-	source = stretch_e2e_timeouts_when_builder_is_loaded.patch
-	sha256sums = SKIP
-	sha256sums = 38eaabbd231af198b4184d9d5d4cdb898ddb5365d6d5080a125054e294e6633c
+	optdepends = alsa-lib: voice dictation and read-aloud (ALSA)
+	optdepends = libpulse: voice dictation and read-aloud (PulseAudio)
+	source = git+https://github.com/mistralai/mistral-vibe.git#tag=v3.2.1
+	sha256sums = 98e6a446ff3e938710d47640bbce7b1ca29b8490a7d54d4a1410329ed9e090a5
 
 pkgname = mistral-vibe

@@ -3,22 +3,22 @@
 # Maintainer: Stas Zhuk <stas.zhuk@ddev.com>
 
 pkgname='ddev-test-edge-bin'
-pkgver=1.108.1_draftflow2
+pkgver=1.109.9
 pkgrel=1
 pkgdesc='DDEV: a local web development environment (edge)'
 url='https://github.com/ddev/ddev'
 arch=('aarch64' 'x86_64')
-license=('Apache 2')
+license=('Apache-2.0')
 provides=('ddev')
 conflicts=('ddev')
 depends=('docker' 'docker-buildx' 'mkcert')
-optdepends=('bash-completion: subcommand completion support')
+optdepends=('bash-completion: subcommand completion support' 'cloudflared: ddev share --provider=cloudflared' 'ngrok: ddev share with the default provider' 'nss: Firefox trust for mkcert certificates' 'sudo: add hostnames to /etc/hosts' 'xdg-utils: ddev launch and opening URLs')
 
-source_aarch64=("${pkgname}_${pkgver}_aarch64.tar.gz::https://github.com/ddev-test/ddev/releases/download/v1.108.1-draftflow2/ddev_linux-arm64.v1.108.1-draftflow2.tar.gz")
-sha256sums_aarch64=('1f723d6f67ed35d24cf910e8d6522ce9fb00b5d05ed18165e25b63064ec67780')
+source_aarch64=("${pkgname}_${pkgver}_aarch64.tar.gz::https://github.com/ddev-test/ddev/releases/download/v${pkgver}/ddev_linux-arm64.v${pkgver}.tar.gz")
+sha256sums_aarch64=('b67f83ca93c7286d40fa20c934d7041a575d0852e80aa92929bcda61012582e2')
 
-source_x86_64=("${pkgname}_${pkgver}_x86_64.tar.gz::https://github.com/ddev-test/ddev/releases/download/v1.108.1-draftflow2/ddev_linux-amd64.v1.108.1-draftflow2.tar.gz")
-sha256sums_x86_64=('bc2ecdc98ce84d4853eade8bf11bf4ed2236cb4101c47631648683bf56d7dfd5')
+source_x86_64=("${pkgname}_${pkgver}_x86_64.tar.gz::https://github.com/ddev-test/ddev/releases/download/v${pkgver}/ddev_linux-amd64.v${pkgver}.tar.gz")
+sha256sums_x86_64=('fed4ce44bd8e05e96c10cc3b1d57dafea6089149517699c351c17c223f717b92')
 
 package() {
   # bin

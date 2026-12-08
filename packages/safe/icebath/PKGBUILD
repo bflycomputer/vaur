@@ -2,19 +2,18 @@
 # Maintainer: Nicholas W. Heyer <nick at heyer dot app>
 
 pkgname='icebath'
-pkgver=1.1.2
+pkgver=2.0.6
 pkgrel=1
-pkgdesc='Tiling agentic harness and netrunner toolkit'
+pkgdesc='A tiling agentic harness and netrunner toolkit'
 url='https://icebath.app'
 arch=('aarch64' 'x86_64')
 license=('MIT')
 provides=('icebath')
 conflicts=('icebath-bin')
-depends=('glibc')
+depends=('glibc' 'ca-certificates')
 makedepends=('go')
-install=icebath.install
 source=("${pkgname}_${pkgver}.tar.gz::https://github.com/nickheyer/icebath/releases/download/v${pkgver}/icebath-${pkgver}.tar.gz")
-sha256sums=('767f5a968623ba347b0102026dd53f0003f7057b45d967a67fbac7451928f6b3')
+sha256sums=('1147a949e5ce1ca35ced7bc88348ad4c7458d2eaec6fd1cd3b3bfec856f7e62a')
 prepare() {
   go mod download
 }
@@ -24,15 +23,12 @@ build() {
   export CGO_CXXFLAGS="${CXXFLAGS}"
   export CGO_LDFLAGS="${LDFLAGS}"
   export GOFLAGS="-buildmode=pie -trimpath -mod=readonly -modcacherw"
-  go build -tags goolm -o icebath -ldflags="-linkmode=external -X main.version=v${pkgver}" ./cmd/icebath
+  go build -tags goolm -o icebath -ldflags="-linkmode=external -X github.com/nickheyer/icebath/v2/internal/install.built=icebath-build,v${pkgver},8c083d9aebe3db9620f50f3740c0988c47a0a786,2026-12-05T23:25:30Z," ./cmd/icebath
 }
 package() {
   install -Dm755 ./icebath "${pkgdir}/usr/lib/icebath/icebath"
-  printf 'pacman\n' | install -Dm644 /dev/stdin "${pkgdir}/usr/lib/icebath/.install_method"
-  install -Dm644 ./cli-config.yaml.example "${pkgdir}/usr/lib/icebath/cli-config.yaml.example"
-  install -Dm644 ./.env.example "${pkgdir}/usr/lib/icebath/.env.example"
+  printf 'method=pacman\npackage=icebath\nrepository=https://github.com/nickheyer/icebath\n' | install -Dm644 /dev/stdin "${pkgdir}/usr/lib/icebath/.icebath-install"
   install -dm755 "${pkgdir}/usr/bin"
   ln -s /usr/lib/icebath/icebath "${pkgdir}/usr/bin/icebath"
   install -Dm644 ./LICENSE "${pkgdir}/usr/share/licenses/icebath/LICENSE"
-  install -Dm644 ./THIRD_PARTY_NOTICES "${pkgdir}/usr/share/licenses/icebath/THIRD_PARTY_NOTICES"
 }

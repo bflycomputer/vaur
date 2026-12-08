@@ -1,0 +1,19 @@
+pkgbase = fast-anything-bin
+	pkgdesc = Don't rewrite it in Rust
+	pkgver = 1.7.0
+	pkgrel = 1
+	url = https://github.com/EL4CTEO/fast-anything
+	arch = x86_64
+	arch = aarch64
+	license = MIT OR Apache-2.0
+	depends = glibc
+	depends = libgcc
+	provides = fast-anything
+	conflicts = fast-anything
+	options = !debug
+	source_x86_64 = fast-anything-bin-1.7.0-x86_64.tar.gz::https://github.com/EL4CTEO/fast-anything/releases/download/v1.7.0/fast-anything-x86_64-unknown-linux-gnu.tar.gz
+	sha256sums_x86_64 = 144f7534ad613d33bc21de52accb306f368f67a066104b91acffb0e6df6b1dc9
+	source_aarch64 = fast-anything-bin-1.7.0-aarch64.tar.gz::https://github.com/EL4CTEO/fast-anything/releases/download/v1.7.0/fast-anything-aarch64-unknown-linux-gnu.tar.gz
+	sha256sums_aarch64 = 296b22af94026d6aeea1d24cd8f0c661dd2ddac18e80f4d54d4eaa9a8f27adf8
+
+pkgname = fast-anything-bin

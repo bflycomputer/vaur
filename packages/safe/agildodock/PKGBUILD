@@ -12,29 +12,48 @@ pkgname=agildodock
 _githubuser=juglesbass
 _repo=AgildoDockCpp_Wayland # pasta ao extrair: ${_repo}-${pkgver}
 
-pkgver=1.6.4
+pkgver=2.2.5
 pkgrel=1
 
-pkgdesc="Dock de aplicativos para KDE Plasma com Layer Shell, Kirigami e efeito de onda"
+pkgdesc="Liquid Glass dock and integrated macOS-style top bar for Wayland (KDE Plasma / Hyprland)"
 arch=("x86_64")
 url="https://github.com/${_githubuser}/${_repo}"
-license=("GPL-3.0-or-later") # ajustar à licença real / adicionar ficheiro custom em package()
+license=("GPL-3.0-or-later")
 
 depends=(
   "gcc-libs"
+  "glib2"
   "glibc"
+  "kconfig"
   "kglobalaccel"
+  "kguiaddons"
   "kirigami"
+  "kpipewire"
   "kwindowsystem"
   "layer-shell-qt"
+  "libpulse"
   "qt6-base"
   "qt6-declarative"
   "qt6-shadertools"
   "qt6-wayland"
+  "wayland"
 )
-makedepends=("cmake" "ninja" "extra-cmake-modules")
-
-optdepends=("kdotool: focar, minimizar e fechar janelas em sessão Plasma Wayland")
+makedepends=(
+  "cmake"
+  "extra-cmake-modules"
+  "ninja"
+  "pkgconf"
+  "plasma-wayland-protocols"
+  "qt6-tools"
+)
+optdepends=(
+  "pipewire-pulse: PipeWire PulseAudio server for native audio controls"
+  "networkmanager: native D-Bus Wi-Fi and VPN controls in Control Center"
+  "bluez: Bluetooth quick controls in Control Center"
+  "power-profiles-daemon: power profile switcher in Control Center"
+  "kde-cli-tools: optional fallback for Terminal=true .desktop entries"
+  "agildomonitor: quick-launch full system monitor from the top bar hardware popup"
+)
 
 install="${pkgname}.install"
 
@@ -43,7 +62,7 @@ validpgpkeys=()
 _source_file="${_repo}-${pkgver}.tar.gz"
 # ATENÇÃO: não envies SKIP ao servidor AUR com tarball estático — corre «updpkgsums» aqui primeiro.
 source=("${_source_file}::https://github.com/${_githubuser}/${_repo}/archive/refs/tags/v${pkgver}.tar.gz")
-sha256sums=('623a8b1bafc4933d43091b6b307360c29f7db5240e59afa6fa3087816b0af50f')
+sha256sums=('bca449aec18dfbb2e63c9cbe9b65ba3342af3f009ae9307f252ae52d2ecc793d')
 
 build() {
   cd "${srcdir}/${_repo}-${pkgver}"
@@ -52,7 +71,22 @@ build() {
     -DCMAKE_BUILD_TYPE=None \
     -DCMAKE_INSTALL_PREFIX=/usr \
     -Wno-dev
-  cmake --build build --parallel
+
+  # Limita o paralelismo pela menor entre -jN (ou nproc) e ~1 job a cada 1,5 GiB de RAM,
+  # evitando saturacao de memoria/OOM em sistemas com muitos threads e 8 GB de RAM
+  # (inclusive quando /etc/makepkg.conf define MAKEFLAGS="-j$(nproc)" por padrao).
+  local _jobs _mem_mb _mem_jobs
+  if [[ "${MAKEFLAGS:-}" =~ -j[[:space:]]*([0-9]+) ]]; then
+    _jobs="${BASH_REMATCH[1]}"
+  else
+    _jobs="$(nproc)"
+  fi
+  _mem_mb="$(awk '/^MemTotal:/ {print int($2/1024)}' /proc/meminfo 2>/dev/null || echo 4096)"
+  _mem_jobs="$(( _mem_mb / 1536 ))"
+  (( _mem_jobs < 1 )) && _mem_jobs=1
+  (( _jobs > _mem_jobs )) && _jobs="${_mem_jobs}"
+
+  cmake --build build --parallel "${_jobs}"
 }
 
 check() {

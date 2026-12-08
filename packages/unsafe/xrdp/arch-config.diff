@@ -1,0 +1,32 @@
+diff -uNr a/sesman/startwm.sh b/sesman/startwm.sh
+--- a/sesman/startwm.sh
++++ b/sesman/startwm.sh
+@@ -58,11 +58,26 @@
+ #start the window manager
+ wm_start()
+ {
+-  if [ -r /etc/default/locale ]; then
+-    . /etc/default/locale
++  if [ -r /etc/locale.conf ]; then
++    . /etc/locale.conf
+     export LANG LANGUAGE
+   fi
+ 
++  # arch user
++  if [ -r ~/.xinitrc ]; then
++    pre_start
++    . ~/.xinitrc
++    post_start
++    exit 0
++  fi
++  # arch
++  if [ -r /etc/X11/xinit/xinitrc ]; then
++    pre_start
++    . /etc/X11/xinit/xinitrc
++    post_start
++    exit 0
++  fi
++
+   # debian
+   if [ -r /etc/X11/Xsession ]; then
+     pre_start

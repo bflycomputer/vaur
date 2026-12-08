@@ -2,12 +2,12 @@
 pkgname=ghost-downloader-bin
 _pkgname=Ghost-Downloader
 _debname=com.xychr.ghostdownloader
-pkgver=4.5.4
+pkgver=4.6.6
 pkgrel=1
 pkgdesc="A multi-threading async downloader with QThread based on PyQt/PySide.多线程下载器,协程下载器"
 arch=(
-    'aarch64'
-    'x86_64'
+	'aarch64'
+	'x86_64'
 )
 url="https://gd.xychr.com/"
 _ghurl="https://github.com/XiaoYouChR/Ghost-Downloader-3"
@@ -15,51 +15,62 @@ license=('GPL-3.0-only')
 provides=("${pkgname%-bin}")
 conflicts=("${pkgname%-bin}")
 depends=(
-    'xcb-util-cursor'
-    'xcb-util-renderutil'
-    'xcb-util-keysyms'
-    'xcb-util-wm'
-    'xcb-util-image'
-    'gtk3'
-    'qt6-base'
-    'libxkbcommon-x11'
-    'python'
-    'python-loguru'
-    'python-certifi'
-    'ffmpeg'
-    'libtorrent-rasterbar'
+	'gtk3'
+	'qt6-base'
+	'qt6-declarative'
+	'libxkbcommon-x11'
+	'python'
+	'python-loguru'
+	'python-certifi'
+	'ffmpeg'
+	'libtorrent-rasterbar'
 )
 optdepends=(
-    'n-m3u8dl-re'
+	'n-m3u8dl-re'
 )
+makedepends=(
+	'gendesk'
+	'imagemagick'
+)
+noextract=("${pkgname%-bin}-${pkgver}-${CARCH}.tar.xz")
 source=("${pkgname%-bin}.sh")
-source_aarch64=("${pkgname%-bin}-${pkgver}-aarch64.deb::${_ghurl}/releases/download/v${pkgver}/${_pkgname}-v${pkgver}-Linux-arm64.deb")
-source_x86_64=("${pkgname%-bin}-${pkgver}-x86_64.deb::${_ghurl}/releases/download/v${pkgver}/${_pkgname}-v${pkgver}-Linux-x86_64.deb")
+source_aarch64=("${pkgname%-bin}-${pkgver}-aarch64.tar.xz::${_ghurl}/releases/download/v${pkgver}/${_pkgname}-v${pkgver}-Linux-arm64.tar.xz")
+source_x86_64=("${pkgname%-bin}-${pkgver}-x86_64.tar.xz::${_ghurl}/releases/download/v${pkgver}/${_pkgname}-v${pkgver}-Linux-x86_64.tar.xz")
 sha256sums=('1ea8181f36e7a4b37f6fbe8c2c9bda7bd92fcc4e7934cedca97eed1826751b67')
-sha256sums_aarch64=('2bbd9208cd573cfd5078f0edc6be535dd390298eceff88e8f9f4ca1f43f19752')
-sha256sums_x86_64=('99f5b37f96eb64c7d20d8d526aa415877463d6663e9ebe97788a6e42598501e0')
-_install_icons() {
-	local _src="${1:-${srcdir}}" _name="${pkgname%-bin}" _icon _ext _size _dest
-	while IFS= read -r -d '' _icon; do
-		_ext="${_icon##*.}"
-		_size=$(echo "${_icon%/*}" | grep -oE '[0-9]+x[0-9]+|scalable' | head -1)
-		[[ -z "${_size}" ]] && _size=$([[ "${_ext}" == svg ]] && echo scalable || od -An -tu1 -j16 -N8 "${_icon}" 2>/dev/null | awk '{printf "%dx%d",$1*16777216+$2*65536+$3*256+$4,$5*16777216+$6*65536+$7*256+$8}')
-		[[ "${_size}" =~ ^[0-9]+x[0-9]+$ ]] || _size=scalable
-		_dest=$([[ "${_icon}" == */share/pixmaps/* ]] && echo pixmaps || echo "icons/hicolor/${_size}/apps")
-		install -Dm644 "${_icon}" "${pkgdir}/usr/share/${_dest}/${_name}.${_ext}"
-	done < <(find "${_src}" \( -path '*/share/icons/*' -o -path '*/share/pixmaps/*' -o -path '*entries/icons/*' \) -type f \( -name '*.png' -o -name '*.svg' \) -print0 2>/dev/null)
+sha256sums_aarch64=('7648e59bb3e9bb2d0837f76a7944c99c656aaf6219533390ff08c6114b2c6b1c')
+sha256sums_x86_64=('9f865e169c88f96cc5b7a0902351d178b12c522d733199fd90b614877e9fa88f')
+_generate_icons() {
+	local _src="${srcdir}/usr/lib/${pkgname%-bin}/logo.png"
+	local _dir="${pkgdir}/usr/share/icons/hicolor"
+	local _max _size
+	_max=$(magick identify -format '%[fx:min(w,h)]' "$_src") || return 1
+	for _size in 16 24 32 48 64 96 128 256 512 1024; do
+		(( _size <= _max )) || continue
+		install -d "${_dir}/${_size}x${_size}/apps"
+		magick "$_src" -background none -filter Lanczos \
+			-resize "${_size}x${_size}^" -gravity center \
+			-extent "${_size}x${_size}" -strip \
+			-define png:compression-level=9 \
+			"${_dir}/${_size}x${_size}/apps/${pkgname%-bin}.png"
+	done
 }
 prepare() {
-    sed -i -e "
-        s/@appname@/${pkgname%-bin}/g
-        s/@runname@/${_pkgname}-3.bin/g
-    " "${srcdir}/${pkgname%-bin}.sh"
-    bsdtar -xf "${srcdir}/data."*
+	sed -i -e "
+		s/@appname@/${pkgname%-bin}/g
+		s/@runname@/${_pkgname}-3.bin/g
+	" "${srcdir}/${pkgname%-bin}.sh"
+	gendesk -q -f -n \
+		--pkgname="${pkgname%-bin}" \
+		--pkgdesc="${pkgdesc}" \
+		--categories="Network" \
+		--name="${_pkgname}" \
+		--exec="${pkgname%-bin} %U"
+	install -Dm755 -d "${srcdir}/usr/lib/${pkgname%-bin}"
+	bsdtar -xf "${pkgname%-bin}-${pkgver}-${CARCH}.tar.xz" -C "${srcdir}/usr/lib/${pkgname%-bin}"
 }
 package() {
-    install -Dm755 "${srcdir}/${pkgname%-bin}.sh" "${pkgdir}/usr/bin/${pkgname%-bin}"
-    install -Dm755 -d "${pkgdir}/usr/lib/${pkgname%-bin}"
-    cp -a "${srcdir}/opt/${_pkgname}-3/." "${pkgdir}/usr/lib/${pkgname%-bin}"
-    _install_icons
-    install -Dm644 "${srcdir}/usr/share/applications/${_debname}.desktop" "${pkgdir}/usr/share/applications/${pkgname%-bin}.desktop"
+	install -Dm755 "${srcdir}/${pkgname%-bin}.sh" "${pkgdir}/usr/bin/${pkgname%-bin}"
+	cp -a "${srcdir}/usr/lib" "${pkgdir}/usr"
+	_generate_icons
+	install -Dm644 "${srcdir}/${pkgname%-bin}.desktop" -t "${pkgdir}/usr/share/applications"
 }

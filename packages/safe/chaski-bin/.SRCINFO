@@ -1,16 +1,17 @@
 pkgbase = chaski-bin
 	pkgdesc = A content aggregator that helps you focus on what matters.
-	pkgver = 0.9.1
+	pkgver = 0.9.4
 	pkgrel = 1
 	url = https://chaski.a-chacon.com
 	arch = x86_64
 	license = GPL-3.0-only
+	makedepends = imagemagick
 	depends = gtk3
 	depends = gdk-pixbuf2
 	depends = webkit2gtk-4.1
-	provides = chaski=0.9.1
+	provides = chaski=0.9.4
 	conflicts = chaski
-	source = chaski-0.9.1.deb::https://github.com/a-chacon/chaski-app/releases/download/app-v0.9.1/Chaski_0.9.1_amd64.deb
-	sha256sums = 6d1aab0ff762ddad8a5c84e66eb39f75add2444f37322da3721eb6f1148190da
+	source = chaski-0.9.4.deb::https://github.com/a-chacon/chaski-app/releases/download/app-v0.9.4/Chaski_0.9.4_amd64.deb
+	sha256sums = b7ece5c8027c00bc5529deae6dc42ad7b39fceea1fa683c1b010951c9e3c35f6
 
 pkgname = chaski-bin

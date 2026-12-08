@@ -6,7 +6,7 @@ _appname=${_gitname}
 pkgname=${_appname}-bin
 pkgdesc="A live TUI dashboard for a fleet of git repos"
 
-pkgver=1.4.0
+pkgver=1.4.2
 pkgrel=1
 _gitversion=v${pkgver}
 
@@ -19,9 +19,9 @@ url=${_ghurl}
 
 license=('MIT')
 
+depends=('glibc')
 provides=("${_appname}")
 conflicts=("${_appname}")
-depends=('glibc' 'libgcc' 'git')
 
 options=('!strip')
 
@@ -29,10 +29,10 @@ source=("README-${pkgver}.md::${_ghurlraw}/README.md"
 		"LICENSE-${pkgver}::${_ghurlraw}/LICENSE")
 source_x86_64=("${_appname}-${arch[0]}-${pkgver}.tgz::${_ghurl}/releases/download/${_gitversion}/${_appname}-${_barch[0]}.tar.gz")
 source_aarch64=("${_appname}-${arch[1]}-${pkgver}.tgz::${_ghurl}/releases/download/${_gitversion}/${_appname}-${_barch[1]}.tar.gz")
-sha256sums=('e21da394f0b3babffa87e9af976a2876c6b6239bc4705eb4397e26b8889e9c96'
+sha256sums=('d6be01d9065aff8bb567753c0c276209b5cd1bb0a2338f2ed4c49f94051a9931'
             'c13c90e64ceabc5dfe6450da43bb2479cd026feed99338bff3391677c65e1c6a')
-sha256sums_x86_64=('e3799fce539950e6b773f8b5d85bbed5663b02e12784e3a82cc20d865ce1cdaa')
-sha256sums_aarch64=('e4136b05a92bbbd44d6e93adf1aff1f597b36227773cfe3a4697064850c3a487')
+sha256sums_x86_64=('9479f91d50bb4c7ecd9276bdeb066a1bb641cbe8b99dd39c47fec8681c6165de')
+sha256sums_aarch64=('bc2ef5278dd770c97d7cb7d1a4c3a8e14b0be0f0c97b208cdeb3945987ca3b71')
 
 
 package() {

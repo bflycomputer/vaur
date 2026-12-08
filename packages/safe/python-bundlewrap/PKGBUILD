@@ -1,33 +1,49 @@
-# Copyright (C) 2019 Denis 'GNUtoo' Carikli <GNUtoo@cyberdimension.org>
-# This program is free software: you can redistribute it and/or modify
-# it under the terms of the CC0 1.0 License.
+# Maintainer: Zoe Wetzel <aur@commanderred.xyz>
+# Contributor: Zoe Wetzel <aur@commanderred.xyz>
+# Contributor: Denis 'GNUtoo' Carikli <GNUtoo@cyberdimension.org>
 
-pkgname=python-bundlewrap
 _pkgname=bundlewrap
-pkgver=4.7.0
-pkgrel=1
-pkgdesc="Agent-less configuration management"
+pkgname=python-${_pkgname}
+pkgver=5.2.0
+pkgrel=3
+pkgdesc="Config management with Python"
 arch=('any')
-url='https://bundlewrap.org/'
-license=('GPL3')
-depends=('python-cryptography'
-	 'python-jinja'
-	 'python-mako'
-	 'python-passlib'
-	 'python-pyaml'
-	 'python-requests'
-	 'python-six'
-	 'python-tomlkit')
+url='https://bundlewrap.org'
+license=('GPL-3.0-only')
+depends=(
+  'python'
+  'python-bcrypt'
+  'python-cryptography'
+  'python-jinja'
+  'python-librouteros>=3.0.0'
+  'python-mako'
+  'python-packaging>=25'
+  'python-yaml'
+  'python-requests>=1.0.0'
+  'python-tomlkit'
+)
+makedepends=(
+  'python-build'
+  'python-installer'
+  'python-setuptools'
+  'python-wheel'
+)
+checkdepends=('python-pytest')
 options=(!emptydirs)
-source=("https://files.pythonhosted.org/packages/source/${_pkgname::1}/$_pkgname/$_pkgname-$pkgver.tar.gz")
-sha512sums=('0b12c583bd37ad34e956b4c1c2eed7422acbdef6ed434bf3ce6c61e76ebad5adff78353195a01dadfc91a21bc6e23428200ed28a09a22ecd5729bf2243bfd828')
+source=("https://github.com/bundlewrap/${_pkgname}/archive/refs/tags/${pkgver}.tar.gz")
+sha512sums=('33a0ab2ae946b0ea8f046c83afc98d2b30804c1f5ced4f6fe6f56841c0b4e7f1ccb255b5b1abe69b3349075561618f78880d6da25c3f7bc8474028fa2b2ae93e')
 
-build(){
-  cd "$srcdir/bundlewrap-$pkgver"
-  python3 setup.py build
+build() {
+  cd "${_pkgname}-${pkgver}"
+  python -m build --wheel --no-isolation
 }
 
-package(){
-  cd "$srcdir/bundlewrap-$pkgver"
-  python3 setup.py install --root="$pkgdir/" --optimize=1 --skip-build
+check() {
+  cd "${_pkgname}-${pkgver}"
+  python -m pytest tests/unit
+}
+
+package() {
+  cd "${_pkgname}-${pkgver}"
+  python -m installer --destdir="$pkgdir" dist/*.whl
 }

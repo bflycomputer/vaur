@@ -1,7 +1,7 @@
 # Maintainer: Guoyi Zhang <guoyizhang at malacology dot net>
 
 _pkgname=h5vcData
-_pkgver=2.32.0
+_pkgver=2.34.0
 pkgname=r-${_pkgname,,}
 pkgver=${_pkgver//-/.}
 pkgrel=1
@@ -16,8 +16,8 @@ optdepends=(
   r-h5vc
 )
 source=("https://bioconductor.org/packages/release/data/experiment/src/contrib/${_pkgname}_${_pkgver}.tar.gz")
-md5sums=('4e4fc94c71dbeeeb41efce64947fdceb')
-b2sums=('1a5e7c834a319da9c09547fee118d63079118e850c1146dced0ed96e405a304093faf22e7875b28436281a0e7a1f3ee876684693af4adb43c661d6f18a6bdd46')
+md5sums=('b705684f72974ae57dad1dfb7efccd59')
+b2sums=('584699c683f1de5ff6325d9793a2cfd8da4b11a71042b6d5dc97afb08311897ed1849b5adbefa84e9d0866dd13dc7c904ead5c57733cbd62257ad587d38fd848')
 
 build() {
   mkdir build

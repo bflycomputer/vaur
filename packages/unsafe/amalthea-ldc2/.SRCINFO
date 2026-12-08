@@ -1,0 +1,20 @@
+pkgbase = amalthea-ldc2
+	pkgdesc = Small general-purpose library for the D programming language
+	pkgver = 1.23.0
+	pkgrel = 1
+	url = https://gitlab.com/os-18/amalthea
+	arch = x86_64
+	license = BSL-1.0 or LGPL-3+
+	makedepends = bash
+	makedepends = chrpath
+	makedepends = findutils
+	makedepends = glib2
+	makedepends = ldc
+	depends = dialog
+	depends = pkg-config
+	depends = glib2
+	depends = ldc
+	source = amalthea-ldc2-1.23.0.tar.gz::https://gitlab.com/os-18/amalthea/-/archive/v1.23.0/amalthea-v1.23.0.tar.gz
+	sha256sums = b3045d9dd10026b34ec7a48cc8577d446de90113e64d42c54d3ae7a88c77dffa
+
+pkgname = amalthea-ldc2

@@ -6,12 +6,12 @@
 #PKGEXT=.pkg.tar
 
 pkgbase=clion-eap
-pkgname=(clion-eap clion-eap-jre clion-eap-cmake clion-eap-gdb clion-eap-lldb)
+pkgname=(clion-eap clion-eap-jre clion-eap-gdb clion-eap-lldb)
 _pkgname=clion
 _dlname=CLion
-pkgver=263.7307.257
-_dlver=2026.3.0.1
-pkgrel=1
+pkgver=263.8311.200
+_dlver=2026.3.1
+pkgrel=2
 pkgdesc="Cross-platform IDE for C and C++ from JetBrains. Early Access Program."
 arch=('x86_64' 'aarch64')
 options=(!strip)
@@ -22,8 +22,8 @@ source=("jetbrains-${pkgbase}.desktop")
 source_x86_64=("https://download.jetbrains.com/cpp/${_dlname}-${_dlver}.tar.gz")
 source_aarch64=("https://download.jetbrains.com/cpp/${_dlname}-${_dlver}-aarch64.tar.gz")
 sha256sums=('11ae3ce76677643e1b925eb5983adafbd05ffa38d6e0398b209ca6ff836db3ee')
-sha256sums_x86_64=('72610a58b9526dd83ab66b885b216eb20b87a1bac3a0bc0571f0abd072a20d8e')
-sha256sums_aarch64=('672ae4f6ea1bae9e999e090cdeea37bccf2492bcd0ad70e1c8f8c1149a9d4111')
+sha256sums_x86_64=('bb85bf190632372e4f7ad9f4addd71d9c952b35d0c2e84231d3782f3bdbcd114')
+sha256sums_aarch64=('ff3d2b0e555c0004534d1cb98869f39fe8f99dd4a9e01029bde6cb3fdabd6fe7')
 noextract=("${_dlname}-${_dlver}.tar.gz"
            "${_dlname}-${_dlver}-aarch64.tar.gz")
 
@@ -46,11 +46,9 @@ package_clion-eap() {
     depends=('libdbusmenu-glib')
     optdepends=(
         'clion-eap-jre: JetBrains custom Java Runtime (Recommended)'
-        'clion-eap-cmake: JetBrains packaged CMake tools'
         'clion-eap-gdb: JetBrains packaged GNU debugger'
         'clion-eap-lldb: JetBrains packaged LLVM debugger'
         'java-runtime: JRE - Required if clion-eap-jre is not installed.  See https://www.jetbrains.com/help/clion/switching-boot-jdk.html when using an external JRE.'
-        'cmake: Build system - Required if clion-eap-cmake is not installed'
         'gdb: native GNU debugger'
         'lldb: native LLVM debugger'
         'gcc: GNU compiler'
@@ -62,9 +60,12 @@ package_clion-eap() {
     backup=("opt/${pkgbase}/bin/clion64.vmoptions"
             "opt/${pkgbase}/bin/idea.properties")
 
+    # The CMake binaries are moved into the cmake plugin as of 2026.3.1
+    conflicts=('clion-eap-cmake<263.8311.200')
+    replaces=('clion-eap-cmake<263.8311.200')
+
     rsync -rtl "${srcdir}/opt" "${pkgdir}" \
           --exclude=/opt/${pkgbase}/jbr \
-          --exclude=/opt/${pkgbase}/bin/cmake \
           --exclude=/opt/${pkgbase}/bin/gdb \
           --exclude=/opt/${pkgbase}/bin/lldb
 
@@ -89,12 +90,6 @@ package_clion-eap-jre() {
     url="https://github.com/JetBrains/JetBrainsRuntime"
     install -d -m755 "${pkgdir}/opt/${pkgbase}"
     rsync -rtl "${srcdir}/opt/${pkgbase}/jbr" "${pkgdir}/opt/${pkgbase}"
-}
-
-package_clion-eap-cmake() {
-    pkgdesc="JetBrains packaged CMake tools for CLion EAP"
-    install -d -m755 "${pkgdir}/opt/${pkgbase}/bin"
-    rsync -rtl "${srcdir}/opt/${pkgbase}/bin/cmake" "${pkgdir}/opt/${pkgbase}/bin"
 }
 
 package_clion-eap-gdb() {

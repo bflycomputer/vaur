@@ -7,18 +7,18 @@ pkgname=intellij-idea-open-eap
 # yyyy.r or yyyy.r.n . In pre-release tags, these are suffixed with text such as "-eap-8", "-beta", "-rc-2", or
 # "-preview". Therefore, in order to ensure Arch vercmp sorting, while still including all version information, expand
 # upstream version to full yyyy.r.n.m format and include build number after version and before tag suffix.
-_version_yyyy_r_n_m=2026.3.0.0
+_version_yyyy_r_n_m=2026.3.1.0
 # Sources of build number, in preference order (as they're not consistently available):
 #   1. matching-hash build number tag at https://github.com/JetBrains/intellij-community/tags
 #   2. https://youtrack.jetbrains.com/articles/IDEA-A-21/IDEA-Latest-Builds-And-Release-Notes
 #   3. installing closed-source build via "snap install intellij-idea --classic --edge" and checking Help --> About
-_build_number=263.7307.200
+_build_number=263.8311.190
 # like "eap_5", "rc", etc.
 _pre_release_identifier_snake_case=
 pkgver="$_version_yyyy_r_n_m.$_build_number${_pre_release_identifier_snake_case:+.$_pre_release_identifier_snake_case}"
 pkgrel=1
 
-_tag=idea/2026.3
+_tag=idea/2026.3.1
 # Override Git hash if needed, for when they change a tag's hash and build number after pushing, as with
 # the "idea/2026.2.1" tag.
 _git_hash_override_idea=
@@ -36,22 +36,25 @@ pkgdesc='IDE for Java, Groovy and other programming languages with advanced refa
 url='https://www.jetbrains.com/idea/'
 arch=('x86_64')
 license=('Apache-2.0')
-provides=('intellij-idea-community-edition')
-conflicts=('intellij-idea-community-edition')
 backup=('usr/share/idea/bin/idea64.vmoptions')
-# There is no JDK/JVM dependency because this package's output includes the JetBrains Runtime (JBR),
-# and the build process bootstraps its own Java environment.
-makedepends=('git')
-depends=('giflib' 'python' 'sh' 'ttf-font' 'libdbusmenu-glib' 'fontconfig' 'hicolor-icon-theme')
+provides=('intellij-idea-oss' 'intellij-idea-community-edition')
+conflicts=('intellij-idea-oss' 'intellij-idea-community-edition')
+
+# This package needs no JDK or JVM to run or build: it includes the JetBrains Runtime (JBR),
+# and the build process sets up its own Java environment.
+
+depends=('giflib' 'python' 'sh' 'ttf-font' 'fontconfig' 'hicolor-icon-theme')
+makedepends=('git' 'procps-ng')
+
 optdepends=(
   'lldb: lldb frontend integration'
 )
 source=("git+https://github.com/JetBrains/intellij-community.git#$_github_source_fragment_idea"
   idea-android::"git+https://github.com/JetBrains/android.git#$_github_source_fragment_android"
   idea.desktop)
-sha256sums=('cef316136b5c1cb9792050ead05641e1673afe81c50ca41ba90ef77184304d29'
-  '80642c61db580608aeec23e4809f2d1f5b0dffdde37c482096307c57efdbc904'
-  '7e653ec3049058e2dcd7ca262081164ba417ea664885af7b5e4f94bcc987038f')
+sha256sums=('a14dc9cf6f5867f63cbc51f1b1e5ec4b727cba7f5a0c93e26c141735331662ce'
+  'b1ce4cf494b9c9198d81a300a39305e5ef1dfdf6603f04161ef4be551488ed49'
+  '077937dc8653ceb1a2bb20d0e2f1bca4046eba52d792b8d5fb2bf84e01ed5dc9')
 
 prepare() {
   cd intellij-community
@@ -80,6 +83,7 @@ build() {
   ./installers.cmd \
     -Dintellij.build.use.compiled.classes=false \
     -Dintellij.build.target.os=linux \
+    -Dintellij.build.target.arch=x64 \
     -Dbuild.number="${_build_number}"
   tar -xf out/idea-ce/artifacts/ideaIC-${_build_number}.tar.gz -C "${srcdir}"
 }
@@ -87,13 +91,13 @@ build() {
 package() {
   cd idea-oss
 
-  install -dm 755 "${pkgdir}"/usr/share/{licenses,pixmaps,idea,icons/hicolor/scalable/apps}
+  install -dm 755 "${pkgdir}"/usr/share/{licenses,idea,icons/hicolor/{128x128,scalable}/apps}
   cp -dr --no-preserve='ownership' bin lib plugins jbr "${pkgdir}"/usr/share/idea/
   cp -dr --no-preserve='ownership' license "${pkgdir}"/usr/share/licenses/idea
-  ln -s /usr/share/idea/bin/idea.png "${pkgdir}"/usr/share/pixmaps/
+  ln -s /usr/share/idea/bin/idea.png "${pkgdir}"/usr/share/icons/hicolor/128x128/apps/
   ln -s /usr/share/idea/bin/idea.svg "${pkgdir}"/usr/share/icons/hicolor/scalable/apps/
   install -Dm 644 ../idea.desktop -t "${pkgdir}"/usr/share/applications/
-  mkdir "${pkgdir}"/usr/bin
+  install -dm 755 "${pkgdir}"/usr/bin
   ln -s /usr/share/idea/bin/idea "${pkgdir}"/usr/bin/idea
   install -Dm 644 build.txt -t "${pkgdir}"/usr/share/idea
   install -Dm 644 product-info.json -t "${pkgdir}"/usr/share/idea

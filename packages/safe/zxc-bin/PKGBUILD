@@ -1,8 +1,8 @@
 # Maintainer: guglovich <guglovich164@gmail.com>
-# Created with assistance from {actual_model_used_for_push}.
+# Created with assistance from Hy4 flash Free.
 
 pkgname=zxc-bin
-pkgver=1.0.1
+pkgver=1.0.3
 pkgrel=1
 pkgdesc="Asymmetric lossless compression CLI — ultra-fast decode, 40%+ faster than LZ4 on ARM64 (prebuilt)"
 arch=('x86_64' 'aarch64')
@@ -10,11 +10,12 @@ url="https://github.com/hellobertrand/zxc"
 license=('BSD-3-Clause')
 provides=('zxc')
 conflicts=('zxc')
+depends=('glibc' 'bash')
 options=('!debug' '!strip')
 source_x86_64=("${pkgname}-${pkgver}-x86_64.tar.gz::https://github.com/hellobertrand/zxc/releases/download/v${pkgver}/zxc-${pkgver}-linux-x86_64.tar.gz")
 source_aarch64=("${pkgname}-${pkgver}-aarch64.tar.gz::https://github.com/hellobertrand/zxc/releases/download/v${pkgver}/zxc-${pkgver}-linux-arm64.tar.gz")
-sha256sums_x86_64=('276cd704f2d92ecb87fb693274f031545b1fd7dfb452e6ebd25f0607badf3539')
-sha256sums_aarch64=('ad60e5594c43ac122a57bab535801861f109c639488afd89e6121b0fb7037264')
+sha256sums_x86_64=('728d16fe7b028ef46afc845f1ab564889dff79495cf71ec20a225c712e1b98f8')
+sha256sums_aarch64=('53a4e5441155083186f8a4bd92f4232fcf13993cb13a4519b89dc69916d63f02')
 
 package() {
   local _arch="${CARCH}"

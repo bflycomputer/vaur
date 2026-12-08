@@ -1,0 +1,17 @@
+pkgbase = statlite-bin
+	pkgdesc = Lightweight self-hosted application monitoring for small servers
+	pkgver = 0.9.1
+	pkgrel = 1
+	url = https://github.com/PVRLabs/statlite
+	arch = x86_64
+	arch = aarch64
+	license = MIT
+	provides = statlite
+	conflicts = statlite
+	options = !debug
+	source_x86_64 = statlite-bin-0.9.1-x86_64.tar.gz::https://github.com/PVRLabs/statlite/releases/download/v0.9.1/statlite_0.9.1_linux_amd64.tar.gz
+	sha256sums_x86_64 = 42433d24405f2ceae2cacbff5adc3d42ddfa9d81ff9eebb5c1c10ea0944d9f1e
+	source_aarch64 = statlite-bin-0.9.1-aarch64.tar.gz::https://github.com/PVRLabs/statlite/releases/download/v0.9.1/statlite_0.9.1_linux_arm64.tar.gz
+	sha256sums_aarch64 = 5d6056abf0440eacf45b9dd58d82499de08f5a2fb54ee03c261442c2f8f751e7
+
+pkgname = statlite-bin

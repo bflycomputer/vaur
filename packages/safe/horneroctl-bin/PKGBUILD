@@ -6,14 +6,17 @@
 # _reltag carries the real GitHub tag because pkgver must be
 # makepkg-safe (no hyphens), while tags use hyphens (v0.2.0-preview2).
 pkgname=horneroctl-bin
-_reltag=horneroctl-v0.2.0-preview51
-pkgver=0.2.0_preview51
+_reltag=horneroctl-v0.3.1
+pkgver=0.3.1
 pkgrel=1
+epoch=1
 pkgdesc='HorneroOS system CLI (native binary)'
 arch=('x86_64' 'aarch64')
 url='https://github.com/HorneroOS/hornero'
 license=('MIT')
-options=('!strip')
+depends=('glibc' 'sqlite' 'gcc-libs')
+provides=('horneroctl')
+conflicts=('horneroctl')
 optdepends=(
   'pacman-contrib: repository update checks via checkupdates (package check/updates/status)'
   'fakeroot: required by checkupdates when run as a regular user'
@@ -21,6 +24,10 @@ optdepends=(
   'git: install community Shell plugin packages from HTTPS repositories'
   'minisign: verify signed HorneroOS community plugin registry indexes'
   'hornero-shell: validate community plugin packages with the Shell-owned contract checker'
+  'flatpak: install and run sandboxed desktop applications via horneroctl store'
+  'appstream: AppStream metadata support for Flatpak applications'
+  'fuse2: run user-space AppImage packages via horneroctl store appimage'
+  'xdg-desktop-portal-gtk: GTK desktop portal integration for Flatpak apps'
 )
 # The release public key ships AS A PACKAGE SOURCE on purpose: AUR
 # snapshot tarballs only include the PKGBUILD, .SRCINFO and declared
@@ -50,9 +57,20 @@ source_aarch64=(
 # weaken signature verification to work around a missing key; see
 # docs/RELEASE_SIGNING.md.
 validpgpkeys=('FCFBEE43925AB5429362278AE59EAB44AA2498DC')
-sha256sums_x86_64=('71b603f7ad69de2298aff98cab6566a6dc7ca4550913d5b077c5a02c29a95b30' '2156acf6a95d378e90746f5906d785c66e16d54682257eae9ada653a466f4a86')
-sha256sums_aarch64=('0f3ea8cb310d43a817103422157ebda7f64a59329c99d87bdf98fa9b65c3f940' '063c54f43c4b7e6862480a5a8f70ce7a7ce057f6d242fe5ebc610f5637f374b0')
+sha256sums_x86_64=('66647f72deab96cee985cbceddfc0109031adb907f9f552f61ff70727bb9a51a' 'bbe9baab3033600579ea0720842a7e44cbe900a0ee8da43e4ab3b8c3c2d30b67')
+sha256sums_aarch64=('06966d521f78f898e930b4d2f12685eaca63c3c27f364abffe67d499d001803f' 'aba8a76f55ffdbfb001c420dfcbef34b68d8abdff34ec200e689256507c948d1')
 
 package() {
   install -Dm755 "${srcdir}/horneroctl-${pkgver}" "${pkgdir}/usr/bin/horneroctl"
+  if [[ -f "${srcdir}/LICENSE" ]]; then
+    install -Dm644 "${srcdir}/LICENSE" "${pkgdir}/usr/share/licenses/${pkgname}/LICENSE"
+  fi
+  if "${pkgdir}/usr/bin/horneroctl" completions bash >/dev/null 2>&1; then
+    install -Dm644 <("${pkgdir}/usr/bin/horneroctl" completions bash) \
+      "${pkgdir}/usr/share/bash-completion/completions/horneroctl"
+    install -Dm644 <("${pkgdir}/usr/bin/horneroctl" completions zsh) \
+      "${pkgdir}/usr/share/zsh/site-functions/_horneroctl"
+    install -Dm644 <("${pkgdir}/usr/bin/horneroctl" completions fish) \
+      "${pkgdir}/usr/share/fish/vendor_completions.d/horneroctl.fish"
+  fi
 }

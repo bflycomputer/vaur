@@ -1,6 +1,6 @@
 pkgbase = gaze-bin
 	pkgdesc = Daemon, CLI, and PAM integration for Gaze
-	pkgver = 0.5.1
+	pkgver = 0.6.1
 	pkgrel = 1
 	url = https://gaze.gundulabs.com
 	install = gaze-bin.install
@@ -9,15 +9,14 @@ pkgbase = gaze-bin
 	depends = gst-plugin-pipewire
 	depends = gst-plugins-base
 	depends = gst-plugins-good
-	depends = opencv<5.1
-	depends = opencv>=5.0
 	depends = pam
 	depends = tpm2-tss
-	provides = gaze=0.5.1-1
+	depends = zlib
+	provides = gaze=0.6.1-1
 	conflicts = gaze
 	backup = etc/dbus-1/system.d/com.gundulabs.Gaze.conf
 	backup = etc/gaze/config.toml
-	source = gaze-0.5.1-1-x86_64.pkg.tar.zst::https://packages.gundulabs.com/arch/packages/gaze-0.5.1-1-x86_64.pkg.tar.zst
-	sha256sums = c65605bfac04bad16e688136369f0f0a9daafce364fd2a8eaa835f8926d8f6dd
+	source = gaze-0.6.1-1-x86_64.pkg.tar.zst::https://packages.gundulabs.com/arch/packages/gaze-0.6.1-1-x86_64.pkg.tar.zst
+	sha256sums = 0eae0003997f5638d8ae5432d68af8e3446ef80041ce15061b0a4242bbc7cae1
 
 pkgname = gaze-bin

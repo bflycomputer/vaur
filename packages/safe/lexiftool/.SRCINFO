@@ -1,0 +1,21 @@
+pkgbase = lexiftool
+	pkgdesc = Lua port of ExifTool: read and write image metadata, command-line tool and C API
+	pkgver = 13.65.1
+	pkgrel = 1
+	url = https://github.com/blitzview-org/lexiftool
+	arch = x86_64
+	arch = aarch64
+	license = Artistic-1.0-Perl OR GPL-1.0-or-later
+	makedepends = git
+	makedepends = pkgconf
+	depends = lua
+	depends = lua-filesystem
+	depends = lua-lpcre
+	depends = lua-carray
+	depends = lua-digest
+	depends = lua-compress
+	depends = lua-cipher
+	source = lexiftool::git+https://github.com/blitzview-org/lexiftool.git#tag=v13.65.1
+	sha256sums = 6cb313e60c7639ab7387d02069c9f6c7799b3e836f6b45791709e8bba8e909b0
+
+pkgname = lexiftool

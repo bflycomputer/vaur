@@ -1,0 +1,40 @@
+pkgbase = affine-beta
+	pkgdesc = A next-gen knowledge base that brings planning, sorting and creating all together. Privacy first, open-source, customizable and ready to use. Beta version.
+	pkgver = 0.27.5.beta.3
+	pkgrel = 2
+	url = https://affine.pro
+	arch = x86_64
+	license = custom:AFFiNE-LICENSE
+	license = MIT
+	makedepends = electron
+	makedepends = nvm
+	makedepends = yarn
+	makedepends = cargo
+	makedepends = cmake
+	makedepends = libgcc
+	makedepends = glibc
+	makedepends = git
+	makedepends = git
+	makedepends = jq
+	makedepends = zip
+	makedepends = unzip
+	depends = bash
+	depends = hicolor-icon-theme
+	depends = electron43
+	provides = affine-beta=0.27.5.beta.3
+	conflicts = affine-bin
+	conflicts = affine
+	options = strip
+	options = !staticlibs
+	options = !zipman
+	options = !debug
+	options = buildflags
+	options = lto
+	source = AFFiNE-0.27.5.beta.3::git+https://github.com/toeverything/AFFiNE#tag=v0.27.5-beta.3
+	source = affine-beta.sh
+	source = affine-beta.desktop
+	sha256sums = 4d6189fffad620667a38e7d8f73ab3f6a0024cb336d85e94d07329eb4a8b178f
+	sha256sums = 25363b65c38961d22b1213bed8b8e90b996b7713ab69e4d776a84c1bfe94bf34
+	sha256sums = a8dab9ac4e28a3e2297d0801f4252cee6bd7f2a98451386a26bbdb211bf6a0f3
+
+pkgname = affine-beta

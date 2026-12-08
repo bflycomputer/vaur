@@ -1,0 +1,116 @@
+diff --git a/CMakeLists.txt b/CMakeLists.txt
+index 1d075d49..4e86c57b 100644
+--- a/CMakeLists.txt
++++ b/CMakeLists.txt
+@@ -766,6 +766,10 @@ if(DOCONFIG)
+ 	# Name debug builds "DoConfig_debug", to distinguish them
+ 	set_target_properties(DoConfig PROPERTIES DEBUG_OUTPUT_NAME "DoConfig_debug")
+ 
++	if(JAPANESE)
++		target_compile_definitions(DoConfig PRIVATE JAPANESE)
++	endif()
++
+ 	# Send executable to the build_en/build_jp directory
+ 	set_target_properties(DoConfig PROPERTIES
+ 		RUNTIME_OUTPUT_DIRECTORY ${BUILD_DIRECTORY}
+diff --git a/DoConfig/CMakeLists.txt b/DoConfig/CMakeLists.txt
+index fe4cf2d0..2b08fd10 100644
+--- a/DoConfig/CMakeLists.txt
++++ b/DoConfig/CMakeLists.txt
+@@ -35,7 +35,8 @@ set_target_properties(DoConfig PROPERTIES
+ 	CXX_EXTENSIONS OFF
+ )
+ 
+-target_link_libraries(DoConfig PRIVATE ${CMAKE_DL_LIBS})
++target_link_libraries(DoConfig PRIVATE ${CMAKE_DL_LIBS} ${sdl2_LDFLAGS})
++target_compile_options(DoConfig PRIVATE ${sdl2_CFLAGS})
+ 
+ target_include_directories(DoConfig PRIVATE "../external/glad/include")
+ target_compile_definitions(DoConfig PRIVATE IMGUI_IMPL_OPENGL_LOADER_GLAD)
+diff --git a/DoConfig/DoConfig.cpp b/DoConfig/DoConfig.cpp
+index c7bc5704..8e489344 100644
+--- a/DoConfig/DoConfig.cpp
++++ b/DoConfig/DoConfig.cpp
+@@ -1,6 +1,8 @@
+ // Released under the MIT licence.
+ // See LICENCE.txt for details.
+ 
++#include <limits.h>
++#include <SDL_filesystem.h>
+ #include <stddef.h>
+ #include <stdio.h>
+ #include <stdlib.h>
+@@ -40,23 +42,23 @@ int main(int argc, char *argv[])
+ 
+ 	char *config_path;
+ 
+-	for (size_t i = strlen(argv[0]);; --i)
+-	{
+-		if (i == 0 || argv[0][i - 1] == '\\' || argv[0][i - 1] == '/')
+-		{
+-			const char config_string[] = "Config.dat";
++	const char config_string[] = "Config.dat";
+ 
+-			config_path = (char*)malloc(i + sizeof(config_string));
++	config_path = (char*)malloc(PATH_MAX);
+ 
+-			if (config_path == NULL)
+-				return 1;
++#ifdef JAPANESE
++	const char config_lang[] = "japanese";
++#else
++	const char config_lang[] = "english";
++#endif
+ 
+-			memcpy(config_path, argv[0], i);
+-			memcpy(config_path + i, config_string, sizeof(config_string));	// Will copy null-character
++	char *pref_path = SDL_GetPrefPath("cse2", config_lang);
+ 
+-			break;
+-		}
+-	}
++	if (pref_path == NULL)
++		return 1;
++
++	snprintf(config_path, PATH_MAX, "%s%s", pref_path, config_string);
++	SDL_free(pref_path);
+ 
+ 	/////////////////////
+ 	// Initialise GLFW //
+diff --git a/src/Backends/Platform/SDL2.cpp b/src/Backends/Platform/SDL2.cpp
+index b52aa5e3..005bb363 100644
+--- a/src/Backends/Platform/SDL2.cpp
++++ b/src/Backends/Platform/SDL2.cpp
+@@ -104,17 +104,25 @@ bool Backend_GetPaths(std::string *module_path, std::string *data_path)
+ 
+ 	return false;
+ #else
+-	char *base_path = SDL_GetBasePath();
+-	if (base_path == NULL)
++
++	#ifdef JAPANESE
++		const char config_lang[] = "japanese";
++	#else
++		const char config_lang[] = "english";
++	#endif
++
++	char *pref_path = SDL_GetPrefPath("cse2", config_lang);
++	if (pref_path == NULL)
+ 		return false;
+ 
+ 	// Trim the trailing '/'
+-	size_t base_path_length = strlen(base_path);
+-	base_path[base_path_length - 1] = '\0';
+-	*module_path = base_path;
+-	SDL_free(base_path);
++	size_t pref_path_length = strlen(pref_path);
++	if (pref_path_length > 0 && pref_path[pref_path_length - 1] == '/')
++		pref_path[pref_path_length - 1] = '\0';
++	*module_path = pref_path;
++	SDL_free(pref_path);
+ 
+-	*data_path = *module_path + "/data";
++	*data_path = std::string("/usr/share/cse2/") + config_lang + "/data";
+ 
+ 	return true;
+ #endif

@@ -1,8 +1,8 @@
 # Maintainer: Local package maintainer
 
 pkgname=github-copilot-bin
-pkgver=1.2.0
-pkgrel=1
+pkgver=1.6.2
+pkgrel=2
 pkgdesc="GitHub Copilot desktop application"
 arch=('x86_64' 'aarch64')
 url="https://github.com/github/app"
@@ -14,7 +14,8 @@ depends=(
     'libayatana-appindicator'
     'libcurl-gnutls'
     'libpulse'
-    'openssl'
+    'libcrypto.so=3-64'
+    'libssl.so=3-64'
     'webkit2gtk-4.1'
 )
 makedepends=(
@@ -42,8 +43,8 @@ noextract=(
     "github-copilot-${pkgver}-aarch64.deb"
 )
 sha256sums=('3d31debed26a6d19a50965aad60931cb83ef000bcc5340aa693d772e539a73f2')
-sha256sums_x86_64=('7a1cb472b67e19ddcd7dbe5d4e025db42938d098f81fb90b05441e19440b84e3')
-sha256sums_aarch64=('9e589f117a056f972da1f0e6b1dd5c7b019bd0ec3f7fba602efe5113b4707488')
+sha256sums_x86_64=('954808a851989d562ddb23a34612a6ecd51894f460140d6012dd592948f6311b')
+sha256sums_aarch64=('bf30ab0687cc2ae3c68905d6a8b203c64ffcdb662021e8dfc688bea094b5e989')
 
 package() {
     local deb="${srcdir}/github-copilot-${pkgver}-${CARCH}.deb"

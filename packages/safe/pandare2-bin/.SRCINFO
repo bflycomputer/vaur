@@ -1,0 +1,27 @@
+pkgbase = pandare2-bin
+	pkgdesc = Python interface for panda-ng, bundled with the QEMU 11.1 engine (binary release)
+	pkgver = 1.0.58
+	pkgrel = 1
+	url = https://github.com/panda-re/panda-ng
+	arch = x86_64
+	arch = aarch64
+	license = MIT AND GPL-2.0-only AND GPL-2.0-or-later AND LGPL-2.1-or-later AND Zlib AND BSD-3-Clause AND BSD-2-Clause AND LicenseRef-Public-Domain AND GPL-3.0-or-later WITH GCC-exception-3.1 AND 0BSD AND curl AND LGPL-3.0-or-later AND Apache-2.0
+	makedepends = python-installer
+	depends = python
+	depends = python-cffi
+	depends = python-yaml
+	depends = glibc>=2.38
+	optdepends = pandare2: Python API provided by this package
+	optdepends = python-flask: PyPlugin web interface
+	optdepends = python-pandare: ioctl faker extras
+	provides = pandare2=1.0.58
+	conflicts = pandare2
+	noextract = *.whl
+	options = !strip
+	options = !debug
+	source_x86_64 = pandare2-1.0.58-py3-none-manylinux_2_38_x86_64.whl::https://github.com/panda-re/panda-ng/releases/download/v1.0.58/pandare2-1.0.58-py3-none-manylinux_2_38_x86_64.whl
+	sha256sums_x86_64 = 7111898e983784a392b33842173e2594c62c3c4efba21861dae39fad855d5e7c
+	source_aarch64 = pandare2-1.0.58-py3-none-manylinux_2_38_aarch64.whl::https://github.com/panda-re/panda-ng/releases/download/v1.0.58/pandare2-1.0.58-py3-none-manylinux_2_38_aarch64.whl
+	sha256sums_aarch64 = 63a1b73d06969bf72dddcaf7db76b72f2908d244be20c7219d867f05468d4761
+
+pkgname = pandare2-bin

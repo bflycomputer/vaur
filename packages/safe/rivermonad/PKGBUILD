@@ -2,7 +2,7 @@
 
 pkgbase=rivermonad
 pkgname=('rivermonad' 'rivermonad-dotfiles')
-pkgver=0.4.5
+pkgver=0.9.0
 pkgrel=1
 pkgdesc='xmonad-style tiling window manager for the river Wayland compositor'
 url='https://github.com/prietus/rivermonad'
@@ -10,13 +10,14 @@ arch=('x86_64' 'aarch64')
 license=('BSD-3-Clause')
 # ghc: ~/.config/rivermonad/rivermonad.hs is compiled at run time, against
 # the library this package also installs (like xmonad).
-depends=('river>=0.4' 'ghc' 'ghc-libs' 'haskell-network' 'libxkbcommon')
+depends=('river>=0.4' 'ghc' 'ghc-libs' 'haskell-network' 'libxkbcommon' 'pango' 'cairo')
 optdepends=('foot: the default terminal'
             'fuzzel: the default launcher (mod-p)'
             'kanshi: monitor resolution and scale, started by the session'
+            'river-fx: river with rounded corners, translucency, blur, shadows and fades (replaces river)'
             'libnotify: notifications when the configuration fails to compile')
 source=("$pkgbase-$pkgver.tar.gz::$url/archive/v$pkgver.tar.gz")
-sha256sums=('afebbdc75d17b3ee32adbf70f619a6974ea6c9901a97264743a6e55e1e5a6eac')
+sha256sums=('d457de8a20e97d0dbefca0c18bf49afdcf82c6f2f5d3ff2426432335e11f65a4')
 
 build() {
   cd $pkgbase-$pkgver
@@ -73,20 +74,27 @@ package_rivermonad() {
 package_rivermonad-dotfiles() {
   pkgdesc='A complete river + rivermonad desktop: bar, living wallpaper, widgets, launcher, screenshots'
   arch=('any')
-  depends=("rivermonad=$pkgver" 'waymobar>=0.5.0' 'bgmonad' 'hasklets' 'shotlet>=0.1.1'
-           'locklet'                                               # lock screen, idle, Super+Shift+L
+  depends=("rivermonad=$pkgver" 'waymobar>=0.7.0' 'bgmonad' 'hasklets>=0.1.10.0' 'shotlet>=0.1.3'
+           'locklet>=0.2.1'                                        # lock screen, idle, Super+Shift+L
            'spacelet'                                              # overview of the workspaces, Super+A
+           'docklet'                                               # the dock, at the left edge
+           'rivernify'                                             # notifications and their centre
+           'themelet'                                              # accent colour and look, Super+Ctrl+T
            'polkit-gnome'                                          # password prompts for admin actions
            'cliphist'                                              # clipboard history (Super+C)
            'gammastep' 'geoclue'                                   # night light, located by GeoClue
-           'foot' 'fuzzel' 'mako' 'kanshi' 'libnotify'
+           'foot' 'fuzzel' 'kanshi' 'libnotify'
            'grim' 'slurp' 'swappy' 'wl-clipboard' 'wf-recorder'    # shot, screenrec
            'wtype' 'unicode-emoji'                                 # emoji
            'wireplumber'                                           # volume keys (wpctl)
            'xdg-desktop-portal-wlr' 'xdg-desktop-portal-gtk'
            'inter-font' 'noto-fonts-emoji' 'ttf-material-symbols-variable')
-  optdepends=('powerline-fonts: Ubuntu Mono derivative Powerline, the font of foot.ini'
+  optdepends=('mako: notifications without rivernify (configured in ~/.config/mako)'
+              'powerline-fonts: Ubuntu Mono derivative Powerline, the font of foot.ini'
               'glib2: dark GTK themes set by rivermonad-setup (gsettings)'
+              'mochawaita-gtk-theme-git: GTK theme and icons that follow `theme <accent>`'
+              'gcc: `theme` draws again a wallpaper that was deleted'
+              'imagemagick: `theme` draws again a wallpaper that was deleted'
               'firefox: the browser on Super+B'
               'waybar: the alternative bar (needs the rivermonad modules, see contrib/waybar)')
 

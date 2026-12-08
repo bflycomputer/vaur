@@ -1,0 +1,17 @@
+pkgbase = bluegit
+	pkgdesc = Self-hosted git-platform
+	pkgver = 20261204135946
+	pkgrel = 1
+	url = https://git.timfalken.com/timfa/bluegit
+	install = bluegit.install
+	arch = x86_64
+	license = GPL-3.0-or-later
+	makedepends = go
+	depends = git
+	depends = docker
+	options = !debug
+	backup = etc/bluegit/config.yml
+	source = bluegit-919b501b3d40919528956510e947ebf8358480a5.tar.gz::https://git.timfalken.com/timfa/bluegit/-/archive/919b501b3d40919528956510e947ebf8358480a5/bluegit-919b501b3d40919528956510e947ebf8358480a5.tar.gz
+	sha256sums = 74322be04f9e411263e27cac4324529c4d6f317116e459f07409b5d2b16b64b9
+
+pkgname = bluegit

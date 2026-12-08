@@ -2,7 +2,7 @@
 # Maintainer: bethropolis <bethropolis at gmail dot com>
 
 pkgname='localgo-bin'
-pkgver=0.6.8
+pkgver=0.6.10
 pkgrel=1
 pkgdesc='LocalSend v2 protocol implementation. LAN file transfer CLI'
 url='https://github.com/bethropolis/localgo'
@@ -13,10 +13,10 @@ conflicts=('localgo' 'localgo-git')
 optdepends=('xclip: clipboard support on X11' 'xsel: clipboard support on X11 (alternative)' 'wl-clipboard: clipboard support on Wayland')
 
 source_aarch64=("${pkgname}_${pkgver}_aarch64.tar.gz::https://github.com/bethropolis/localgo/releases/download/v${pkgver}/localgo_${pkgver}_linux_arm64.tar.gz")
-sha256sums_aarch64=('29ac2ea912cf9ecfcbf98ae89e573c58ffdb07127a892666de8ed3def4469a95')
+sha256sums_aarch64=('0b5ec9681178ff7da5b5f67e45c53f244b3cec2ec4336b92fd68b8c7e091808f')
 
 source_x86_64=("${pkgname}_${pkgver}_x86_64.tar.gz::https://github.com/bethropolis/localgo/releases/download/v${pkgver}/localgo_${pkgver}_linux_amd64.tar.gz")
-sha256sums_x86_64=('4630612d619c0c4a06bd53e91904f80d647ec31fe64fcd77b9438f3a19c930b1')
+sha256sums_x86_64=('dc1db2e09dc78f0da6dbd905a9d0d416ddbf1f2b65e8dfd9afbb552082f2dbf0')
 
 package() {
   install -Dm755 "./localgo" "${pkgdir}/usr/bin/localgo"

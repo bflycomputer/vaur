@@ -6,7 +6,7 @@ _appname=${_gitname}
 pkgname=${_appname}-bin
 pkgdesc="Fast, local-first web content extraction for LLMs"
 
-pkgver=0.7.4
+pkgver=0.7.6
 pkgrel=1
 _gitversion=v${pkgver}
 
@@ -27,8 +27,8 @@ options=(!strip)
 
 source_x86_64=("${_appname}-${arch[0]}-${pkgver}.tgz::${_ghurl}/releases/download/${_gitversion}/${_gitname}-${_gitversion}-${_barch[0]}.tar.gz")
 source_aarch64=("${_appname}-${arch[1]}-${pkgver}.tgz::${_ghurl}/releases/download/${_gitversion}/${_gitname}-${_gitversion}-${_barch[1]}.tar.gz")
-sha256sums_x86_64=('91817a377f343b368828ed79c9ae765bfa7ce3203c0fc9a49204154b44ead167')
-sha256sums_aarch64=('dbdcd336ac48c6161d52f3ede6291de65ecb5ce89603c6ec48ac6e7755f0325c')
+sha256sums_x86_64=('2089bffd94374d5ca092f08119af3211f67473016cdc1136b245469cae45fe11')
+sha256sums_aarch64=('8ddfdf33846fa8cdc01e49dfd393cd8a86cea61ffb17c771c17347816ea5098a')
 
 
 case ${CARCH} in

@@ -4,7 +4,7 @@
 # shellcheck shell=bash disable=SC2034,SC2154,SC2164
 
 pkgname=hornero-config
-pkgver=0.4.8
+pkgver=0.14.0
 pkgrel=1
 pkgdesc="HorneroOS curated desktop defaults: Hornero Signal themes, compositor, terminal, GTK/Qt, fonts, XDG handlers"
 arch=('any')
@@ -17,19 +17,36 @@ license=('MIT' 'CC-BY-2.0' 'LicenseRef-owner-curated-unverified')
 # theme format from the schema-v2 roles at apply time (stdlib only).
 # ttf-ibm-plex: RFC 0001 §3.3 families (IBM Plex Sans / Mono / Sans Condensed)
 # named by GTK, Qt, Kitty, fontconfig and hyprlock defaults.
-# polkit-gnome: both compositor configs autostart its authentication agent
-# (Hyprland autostart.lua, Niri spawn-at-startup); without it no agent is
-# registered and every pkexec flow fails with "No session for cookie"
-# (hornero#366). Hard dependency so existing installs gain the agent on the
-# next hornero-config update, not only fresh installs via the catalogue.
-depends=('bash' 'git' 'polkit-gnome' 'python' 'ttf-ibm-plex')
+# polkit-gnome: optional fallback Polkit authentication agent launched by
+# hornero-polkit-fallback only when Hornero Shell (Quickshell.Services.Polkit)
+# is not running after startup grace period (hornero#366).
+depends=('bash' 'git' 'python' 'ttf-ibm-plex')
 makedepends=('librsvg')
 optdepends=(
+  'polkit-gnome: fallback Polkit authentication agent when Hornero Shell is not running'
   'hyprland: compositor defaults under /etc/xdg/hypr'
+  'hyprlock: lockscreen defaults under /etc/xdg/hypr/hyprlock.conf'
+  'hypridle: idle daemon defaults under /etc/xdg/hypr/hypridle.conf'
+  'xdg-desktop-portal-hyprland: portal backend for Hyprland sessions'
+  'grim: Wayland screenshot capture used by Hornero capture shortcuts'
+  'slurp: Wayland region selector used by Hornero capture shortcuts'
+  'wl-clipboard: Wayland clipboard utilities used by clipboard fallback'
+  'cliphist: clipboard history store used when QuickShell clipboard is absent'
+  'swappy: screenshot annotation editor used by Hornero capture workflow'
+  'brightnessctl: backlight control used by compositor media keybindings'
+  'pamixer: PulseAudio/PipeWire volume control used by compositor media keybindings'
+  'playerctl: MPRIS media control used by compositor media keybindings'
   'niri: compositor defaults in /etc/niri (fallback) and ~/.config/niri'
   'xdg-desktop-portal-gtk: default fallback portal and file chooser for Niri sessions'
   'xdg-desktop-portal-gnome: screencasting portal for Niri sessions'
+  'flatpak: sandboxed desktop applications and Flathub remote integration'
   'xwayland-satellite: XWayland bridge for Niri sessions'
+  'mangowc: experimental MangoWC session defaults under /etc/xdg/mango'
+  'sway: experimental Sway session defaults under /etc/xdg/sway'
+  'scroll: experimental Scroll session defaults under /etc/xdg/scroll'
+  'miracle-wm: experimental Miracle-WM session defaults under /etc/xdg/miracle-wm'
+  'labwc: experimental Labwc session defaults under /etc/xdg/labwc'
+  'xdg-desktop-portal-wlr: ScreenCast/Screenshot portal for the experimental wlroots sessions'
   'kitty: terminal defaults under /etc/xdg/kitty'
   'alacritty: optional terminal with factory defaults under /etc/alacritty'
   'ghostty: optional terminal; Hornero defaults are seeded for new users and themes are installed system-wide'
@@ -40,7 +57,6 @@ optdepends=(
   'btop: monitor defaults under /etc/xdg/btop'
   'cava: visualizer defaults under /etc/xdg/cava'
   'thunar: file manager defaults under /etc/xdg/Thunar'
-  'copyq: clipboard defaults under /etc/xdg/copyq'
   'handlr: default-application handler under /etc/xdg/handlr'
   'qt6ct: Qt6 platform-theme defaults under /etc/xdg/qt6ct'
   'qt5ct: Qt5 platform-theme defaults under /etc/xdg/qt5ct'
@@ -59,13 +75,15 @@ optdepends=(
   'ffmpegthumbnailer: video thumbnails for Thunar via tumbler'
   'thunar-volman: removable-media handling for Thunar'
   'nm-connection-editor: NetworkManager connection editor'
+  'scx-scheds: optional sched_ext BPF CPU schedulers for Hornero performance profiles'
+  'scx-tools: optional scx_loader D-Bus scheduler manager for Hornero performance profiles'
 )
 # Named "config" (not "$pkgname") so the checkout lands at
 # "${srcdir}/config", matching _hornero_repo_root() below and keeping
 # AUR chroot builds identical to local packaging/ builds.
 install=hornero-config.install
 backup=('etc/wireplumber/wireplumber.conf.d/51-hornero-bluetooth.conf')
-source=("config::git+https://github.com/HorneroOS/config.git#commit=466c2abaa5fbe276175beb744e936613051b63c0")
+source=("config::git+https://github.com/HorneroOS/config.git#commit=8942bc3b10916bbb53c6e99e3c99a34acfce6837")
 sha256sums=('SKIP')
 
 # Locate the checkout root both when building from a local clone
@@ -149,8 +167,10 @@ package() {
       # User-unit masks are system-wide defaults, so install only those files
       # at systemd's real user-unit configuration path.
       if [[ -d "$entry/user" ]]; then
-        mkdir -p "$pkgdir/etc/systemd/user"
+        mkdir -p "$pkgdir/etc/systemd/user/default.target.wants"
         cp -a "$entry/user/." "$pkgdir/etc/systemd/user/"
+        ln -sfn ../hornero-flathub-setup.service \
+          "$pkgdir/etc/systemd/user/default.target.wants/hornero-flathub-setup.service"
       fi
       continue
     fi
@@ -187,9 +207,11 @@ package() {
   install -Dm644 "$stage/.config/environment.d/20-hornero-session.conf" \
     "$pkgdir/etc/skel/.config/environment.d/20-hornero-session.conf"
 
-  # Hyprland's factory config imports modules from the user's XDG config
-  # directory. Seed new accounts with that complete profile so the first
-  # compositor session does not start with missing-source errors.
+  # Hyprland's factory entrypoint prefers /etc/xdg/hypr/hyprland.lua.d/ for
+  # immutable factory modules (so pacman upgrades reach existing users) while
+  # loading *-user.lua overlays and fallback modules from ~/.config/hypr/.
+  # Seed new accounts with the full tree so non-packaged / fallback runs stay
+  # complete and user override hooks exist from the first session.
   mkdir -p "$pkgdir/etc/skel/.config"
   cp -a "$stage/.config/hypr" "$pkgdir/etc/skel/.config/"
 
@@ -203,9 +225,18 @@ package() {
   install -Dm644 "$stage/.config/niri/config.kdl" \
     "$pkgdir/etc/niri/config.kdl"
 
-  # Bluetooth audio policy: WirePlumber's system drop-in directory.
+  # Greeter session entries for all 7 compositors (PR-COMP-4). The
+  # hornero- prefix avoids file-ownership collisions with the upstream
+  # compositor packages; TryExec hides entries whose compositor is absent.
+  install -dm755 "$pkgdir/usr/share/wayland-sessions"
+  install -m644 "$stage"/.local/share/wayland-sessions/*.desktop \
+    "$pkgdir/usr/share/wayland-sessions/"
+
+  # Audio policy: WirePlumber system drop-ins (Bluetooth + Studio ALSA/USB anti-suspend).
   install -Dm644 "$stage/.config/wireplumber/wireplumber.conf.d/51-hornero-bluetooth.conf" \
     "$pkgdir/etc/wireplumber/wireplumber.conf.d/51-hornero-bluetooth.conf"
+  install -Dm644 "$stage/.config/wireplumber/wireplumber.conf.d/52-hornero-studio-nosuspend.conf" \
+    "$pkgdir/etc/wireplumber/wireplumber.conf.d/52-hornero-studio-nosuspend.conf"
 
   # BlueZ factory template. Arch's bluez package owns
   # /etc/bluetooth/main.conf, so this package must not ship that path;
@@ -219,6 +250,28 @@ package() {
   # (packaging/hornero-config.install runs `systemctl preset`).
   install -Dm644 "$repo_root/desktop/systemd/90-hornero-bluetooth.preset" \
     "$pkgdir/usr/lib/systemd/system-preset/90-hornero-bluetooth.preset"
+
+  # Workstation kernel sysctl defaults (Zram, inotify, Proton/IDE map count, BBR).
+  install -Dm644 "$repo_root/system/sysctl.d/99-hornero-workstation.conf" \
+    "$pkgdir/usr/lib/sysctl.d/99-hornero-workstation.conf"
+
+  # Workstation systemd presets (systemd-oomd for app slices, paccache, fstrim).
+  install -Dm644 "$repo_root/system/systemd-preset/90-hornero-workstation.preset" \
+    "$pkgdir/usr/lib/systemd/system-preset/90-hornero-workstation.preset"
+
+  # Workstation systemd user-slice cgroup accounting drop-in.
+  install -Dm644 "$repo_root/system/systemd-slice/user-.slice.d/10-hornero-workstation.conf" \
+    "$pkgdir/usr/lib/systemd/system/user-.slice.d/10-hornero-workstation.conf"
+
+  # Declarative sched-ext (SCX) profile catalogue & scx_loader reference template.
+  install -dm755 "$pkgdir/usr/share/hornero/scx"
+  install -m644 "$repo_root/system/scx"/*.toml "$pkgdir/usr/share/hornero/scx/"
+
+  # Declarative 3-level CachyOS pacman repository policy & drop-in templates.
+  install -dm755 "$pkgdir/usr/share/hornero/pacman"
+  install -m644 "$repo_root/system/pacman/cachyos-policy.toml" \
+    "$repo_root/system/pacman"/cachyos-level*.conf \
+    "$pkgdir/usr/share/hornero/pacman/"
 
   # Alacritty's documented system fallback uses /etc/alacritty. The user
   # config from materialize.sh stays XDG-aware for chezmoi installs.
@@ -236,9 +289,15 @@ package() {
     "$pkgdir/usr/share/ghostty/themes/Hornero Dynamic"
 
   # Thunar ships /etc/xdg/Thunar/uca.xml itself. Packaging the staged user
-  # custom actions there causes a pacman ownership conflict on Arch. The
-  # same curated file remains in materialize.sh for per-user dotfile installs.
+  # custom actions there causes a pacman ownership conflict on Arch. Keep the
+  # curated file available under /etc/skel and /usr/share/hornero/thunar so
+  # seed-user.sh can seed ~/.config/Thunar/uca.xml missing-only, while
+  # materialize.sh stages it for per-user dotfile installs.
   rm -f "$pkgdir/etc/xdg/Thunar/uca.xml"
+  install -Dm644 "$stage/.config/Thunar/uca.xml" \
+    "$pkgdir/etc/skel/.config/Thunar/uca.xml"
+  install -Dm644 "$stage/.config/Thunar/uca.xml" \
+    "$pkgdir/usr/share/hornero/thunar/uca.xml"
 
   # GTK 2 skeleton (per-user ~/.gtkrc-2.0 upstream, system default here).
   install -Dm644 "$stage/.gtkrc-2.0" "$pkgdir/etc/xdg/gtkrc-2.0"
@@ -264,7 +323,19 @@ package() {
   # Stage the canonical Hornero data and configuration paths.
   mkdir -p "$pkgdir/usr/share/hornero/lib"
   cp -a "$stage/.local/lib/hornero" "$pkgdir/usr/share/hornero/lib/hornero"
-  cp -a "$stage/.local/bin"/hornero-* "$pkgdir/usr/share/hornero/bin/"
+  cp -aL "$stage/.local/bin"/hornero-* "$pkgdir/usr/share/hornero/bin/"
+  # Session-invoked wrappers live in /usr/bin so compositor startup hooks and
+  # keybindings resolve them without requiring ~/.local/bin on PATH.
+  install -Dm755 "$repo_root/bin/hornero-clipboard" \
+    "$pkgdir/usr/bin/hornero-clipboard"
+  install -Dm755 "$repo_root/bin/hornero-polkit-fallback" \
+    "$pkgdir/usr/bin/hornero-polkit-fallback"
+  # Hornero Apps trust policy read-only baseline + desktop launcher entries.
+  install -Dm644 "$repo_root/desktop/hornero-apps/policy.json" \
+    "$pkgdir/usr/share/hornero/apps/policy.json"
+  install -dm755 "$pkgdir/usr/share/applications"
+  install -m644 "$stage/.local/share/applications"/*.desktop \
+    "$pkgdir/usr/share/applications/"
   mkdir -p "$pkgdir/usr/share/hornero/themes"
   cp -a "$stage/.local/share/hornero/themes/." "$pkgdir/usr/share/hornero/themes/"
   # Hornero Chromatic: first-party app templates rendered by horneroctl
@@ -282,6 +353,16 @@ package() {
   fi
   install -dm755 "$pkgdir/usr/share/hornero/shell-presets"
   install -m644 "$presets_dir"/*.json "$pkgdir/usr/share/hornero/shell-presets/"
+
+  # Hornero Nests (data-only composition presets, schema v1) ship alongside
+  # themes and layout presets under /usr/share/hornero/nests.
+  local nests_dir="$stage/.local/share/hornero/nests"
+  if [[ ! -d "$nests_dir" || ! -f "$nests_dir/nest.schema.json" ]]; then
+    echo "error: staged Hornero nests catalogue is missing" >&2
+    return 1
+  fi
+  install -dm755 "$pkgdir/usr/share/hornero/nests"
+  install -m644 "$nests_dir"/*.json "$pkgdir/usr/share/hornero/nests/"
 
   # Brand identity (vector sources only, never binaries). This block owns
   # /usr/share/hornero/brand exclusively. Coordination: config-gtk work owns
@@ -316,6 +397,13 @@ package() {
   cp -a "$stage/.local/share/hornero/wallpapers/." \
     "$pkgdir/usr/share/hornero/wallpapers/"
 
+  # Seed the default Signal Night wallpaper pointer for fresh accounts
+  # (/etc/skel) pointing at the packaged raster (HorneroOS/config#200).
+  install -dm755 "$pkgdir/etc/skel/.local/state/hornero/wallpaper"
+  printf '%s\n' "/usr/share/hornero/wallpapers/hornero-signal-night/hornero-signal-night-01.png" \
+    > "$pkgdir/etc/skel/.local/state/hornero/wallpaper/path"
+  chmod 644 "$pkgdir/etc/skel/.local/state/hornero/wallpaper/path"
+
 
   # Boot themes (GRUB menu + Plymouth splash). Shipped inert at their
   # canonical theme paths; nothing edits boot configuration at install time.
@@ -340,16 +428,26 @@ package() {
   find "$pkgdir/etc/xdg" "$pkgdir/etc/alacritty" "$pkgdir/etc/skel" \
     "$pkgdir/etc/systemd/user" "$pkgdir/etc/wireplumber" \
     "$pkgdir/usr/lib/systemd/system-preset" \
+    "$pkgdir/usr/lib/systemd/system" \
+    "$pkgdir/usr/lib/sysctl.d" \
     "$pkgdir/usr/share/hornero" "$pkgdir/usr/share/themes" \
-    "$pkgdir/usr/share/ghostty/themes" \
+    "$pkgdir/usr/share/ghostty/themes" "$pkgdir/usr/share/applications" \
     -type d -exec chmod 755 {} +
   find "$pkgdir/etc/xdg" "$pkgdir/etc/alacritty" "$pkgdir/etc/skel" \
     "$pkgdir/etc/systemd/user" "$pkgdir/etc/wireplumber" \
     "$pkgdir/usr/lib/systemd/system-preset" \
+    "$pkgdir/usr/lib/systemd/system" \
+    "$pkgdir/usr/lib/sysctl.d" \
     "$pkgdir/usr/share/hornero" "$pkgdir/usr/share/themes" \
-    "$pkgdir/usr/share/ghostty/themes" \
+    "$pkgdir/usr/share/ghostty/themes" "$pkgdir/usr/share/applications" \
     -type f -exec chmod 644 {} +
   chmod 755 "$pkgdir"/usr/share/hornero/bin/hornero-*
+
+  # Packaged user seeding for install-on-Arch adoption: seeds only
+  # files missing from an existing account (never overwrites), which
+  # is what horneroctl config materialize resolves on packaged installs.
+  install -Dm755 "$repo_root/scripts/seed-user.sh" \
+    "$pkgdir/usr/share/hornero/seed-user.sh"
 
   # Ship the license alongside the payload for offline inspection.
   install -Dm644 "$repo_root/LICENSE" \

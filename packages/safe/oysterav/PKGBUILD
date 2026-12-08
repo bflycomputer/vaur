@@ -1,7 +1,7 @@
 # Maintainer: oysterAV contributors
 # shellcheck disable=SC2034
 pkgname=oysterav
-pkgver=0.4.8
+pkgver=0.15.2
 pkgrel=1
 pkgdesc="Linux security orchestrator: oyst-cli backend + oysterAV GTK4 GUI"
 arch=('any')
@@ -10,6 +10,7 @@ license=('GPL-3.0-or-later')
 depends=(
   'python'
   'python-click'
+  'python-cryptography'
   'python-pydantic'
   'python-defusedxml'
   'python-gobject'
@@ -22,11 +23,18 @@ makedepends=('python-build' 'python-installer' 'python-wheel' 'python-hatchling'
 optdepends=(
   'rkhunter: rootkit checks'
   'chkrootkit: rootkit checks'
+  'unhide: hidden process and port checks'
   'lynis: hardening audits'
+  'inotify-tools: maldet real-time monitoring'
+  'fail2ban: SSH brute-force protection'
+  'ufw: firewall tab (or firewalld)'
+  'pacman-contrib: checks waiting updates against the package servers'
   'uq: security tile and Settings page in the uQ desktop'
 )
 source=("$pkgname-$pkgver.tar.gz::$url/archive/refs/tags/v$pkgver.tar.gz")
-sha256sums=('849f84f3a79374b5880e56213fbcef01313bece412cbc49ebbf2f4d033408dc1')
+sha256sums=('cc89c0f6d5fddeb2d2aa58030733949bc3c572ba2ffc31c7cf93c887daf5eaf0')
+
+conflicts+=('uq<0.3.41')  # uq-compat: from uQ's compat/family.toml
 
 build() {
   cd "oysterAV-$pkgver"
@@ -47,10 +55,18 @@ EOF
 
   install -Dm644 packaging/oysterav/io.github.asafelobotomy.OysterAV.desktop \
     "$pkgdir/usr/share/applications/io.github.asafelobotomy.OysterAV.desktop"
-  install -Dm644 packaging/oysterav/flatpak/io.github.asafelobotomy.OysterAV.metainfo.xml \
+  # Dolphin's "Scan with oysterAV" on files and folders.
+  install -Dm644 packaging/oysterav/oysterav-scan.desktop \
+    "$pkgdir/usr/share/kio/servicemenus/oysterav-scan.desktop"
+  install -Dm644 packaging/oysterav/io.github.asafelobotomy.OysterAV.metainfo.xml \
     "$pkgdir/usr/share/metainfo/io.github.asafelobotomy.OysterAV.metainfo.xml"
   install -Dm644 packaging/polkit/io.github.asafelobotomy.policy \
     "$pkgdir/usr/share/polkit-1/actions/io.github.asafelobotomy.policy"
+
+  # Tamper protection: the guard's units and the root-owned state folders.
+  install -Dm644 -t "$pkgdir/usr/lib/systemd/system" \
+    packaging/systemd/oysterav-guard.service packaging/systemd/oysterav-guard.timer
+  install -Dm644 packaging/systemd/oysterav.tmpfiles "$pkgdir/usr/lib/tmpfiles.d/oysterav.conf"
 
   # uQ integration (inert without uQ): uq/README.md lists what each file adds.
   install -Dm644 -t "$pkgdir/usr/share/uq/shell/widgets/oysterav" uq/widgets/oysterav/*

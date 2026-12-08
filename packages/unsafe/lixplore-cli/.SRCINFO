@@ -1,0 +1,21 @@
+pkgbase = lixplore-cli
+	pkgdesc = Academic Literature Search & Export CLI Tool - Search PubMed, arXiv, Crossref, DOAJ, EuropePMC
+	pkgver = 1.2.4
+	pkgrel = 1
+	url = https://github.com/pryndor/Lixplore_cli
+	arch = any
+	license = MIT
+	makedepends = python-build
+	makedepends = python-installer
+	makedepends = python-wheel
+	makedepends = python-setuptools
+	depends = python
+	depends = python-biopython
+	depends = python-requests
+	depends = python-openpyxl
+	depends = python-textual
+	depends = python-rich
+	source = lixplore-cli-1.2.4.tar.gz::https://github.com/pryndor/Lixplore_cli/archive/refs/tags/v1.2.4.tar.gz
+	sha256sums = 70d3256a3199b1b8de9923713ca503c0aed3d47e859a005a686fee7b2685635b
+
+pkgname = lixplore-cli

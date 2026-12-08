@@ -1,10 +1,10 @@
 pkgbase = xaskpass
-	pkgdesc = A lightweight passphrase dialog
-	pkgver = 2.5.11
+	pkgdesc = A lightweight passphrase dialog for Wayland and X11
+	pkgver = 3.0.1
 	pkgrel = 1
-	url = https://github.com/user827/xaskpass.git
+	url = https://github.com/routakone/xaskpass.git
 	arch = x86_64
-	license = Apache
+	license = Apache-2.0
 	makedepends = git
 	makedepends = cargo
 	makedepends = clang
@@ -13,9 +13,10 @@ pkgbase = xaskpass
 	depends = cairo
 	depends = libxkbcommon
 	depends = libxkbcommon-x11
-	provides = x11-ssh-askpass
+	depends = fontconfig
+	depends = glib2
 	options = strip
-	source = xaskpass::git+https://github.com/user827/xaskpass.git#tag=v2.5.11
-	sha256sums = SKIP
+	source = xaskpass-3.0.1::git+https://github.com/routakone/xaskpass.git#tag=v3.0.1
+	sha256sums = 3d94c5e13dd5b9df3317d6d6f0ec248626d96e4449799b7b6e191de580c23b4c
 
 pkgname = xaskpass

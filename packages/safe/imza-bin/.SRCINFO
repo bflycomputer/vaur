@@ -1,0 +1,27 @@
+pkgbase = imza-bin
+	pkgdesc = Model-agnostic terminal coding agent
+	pkgver = 0.8.2
+	pkgrel = 1
+	url = https://github.com/umutsevdi/imza
+	arch = x86_64
+	arch = aarch64
+	license = GPL-3.0-only
+	depends = curl
+	depends = glib2
+	depends = glibc
+	depends = hicolor-icon-theme
+	depends = libgcc
+	depends = libsecret
+	provides = imza
+	conflicts = imza
+	noextract = imza-bin-0.8.2-x86_64.deb
+	noextract = imza-bin-0.8.2-aarch64.deb
+	options = !debug
+	source = imza-bin-0.8.2-LICENSE::https://raw.githubusercontent.com/umutsevdi/imza/v0.8.2/LICENSE
+	sha256sums = 35805e210349253055aa9d46b5d4534c5b00b0388a7061c75fc649c79156bcbc
+	source_x86_64 = imza-bin-0.8.2-x86_64.deb::https://github.com/umutsevdi/imza/releases/download/v0.8.2/imza-0.8.2-linux-x64.deb
+	sha256sums_x86_64 = eae2a356cdb5ca682bb23e1a4860b52a553bc2b6efc5a4f69744acf554e36416
+	source_aarch64 = imza-bin-0.8.2-aarch64.deb::https://github.com/umutsevdi/imza/releases/download/v0.8.2/imza-0.8.2-linux-arm64.deb
+	sha256sums_aarch64 = 97c9734e4667a1e8cd486a626af56c246293e583bbde0e3dcfd88865c70579c1
+
+pkgname = imza-bin

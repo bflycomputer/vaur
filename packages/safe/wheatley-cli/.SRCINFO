@@ -1,0 +1,15 @@
+pkgbase = wheatley-cli
+	pkgdesc = Self-hosted, always-on personal AI assistant: daemon, CLI, and dashboard
+	pkgver = 0.6.0
+	pkgrel = 1
+	url = https://github.com/SphericalKat/wheatley
+	arch = any
+	license = ISC
+	makedepends = npm
+	depends = nodejs>=26.13.1
+	provides = wheatley
+	noextract = wheatley-ai-cli-0.6.0.tgz
+	source = https://github.com/SphericalKat/wheatley/releases/download/v0.6.0/wheatley-ai-cli-0.6.0.tgz
+	sha256sums = 0b1934a47fc208dc0e026d0dcedf769606c04ba806e7a392475f4f8833ec659b
+
+pkgname = wheatley-cli

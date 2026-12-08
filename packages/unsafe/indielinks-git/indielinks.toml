@@ -1,0 +1,126 @@
+# indielinks configuration file for my prototype local installation
+version = "1"
+log-file = "/var/log/indielinks/indielinks.log"
+public-address = "0.0.0.0:20676"
+private-address = "127.0.0.1:20677"
+raft-grpc-address = "127.0.0.1:20678"
+user-agent = "indielinks/0.0.12; +sp1ff@pobox.com"
+assets = "/usr/share/indielinks/assets"
+collection-page-size = 64
+contact-email = "admin@indiemark.local"
+default-page-size = 16
+templates = "/usr/share/indielinks/templates"
+
+[otlp-export]
+endpoint = "http://localhost:9090/api/v1/otlp/v1/metrics"
+
+[public-origin]
+scheme = "http"
+port = 20676
+
+[public-origin.host]
+RegName = "indielinks.local"
+
+[storage-config.Scylla]
+hosts = ["127.0.0.1:9042"]
+
+PEPPER
+
+[signing-keys]
+"token-lifetime" = [300, 0] # seconds, nanoseconds => 5 min
+"refresh-token-lifetime" = [432000, 0] # seconds, nanoseconds => 5 days
+
+SIGNINGKEYS
+
+[users-config]
+same-site = "Lax"
+secure-cookies = true
+[[users-config.allowed-origins]]     # http://localhost:18080
+scheme = "http"
+port = 18080
+[users-config.allowed-origins.host]
+RegName = "localhost"
+[[users-config.allowed-origins]]     # http://127.0.0.1:18080
+scheme = "http"
+port = 18080
+[users-config.allowed-origins.host]
+Ipv4Address = "127.0.0.1"
+[[users-config.allowed-origins]]     # http://localhost:20676
+scheme = "http"
+port = 20676
+[users-config.allowed-origins.host]
+RegName = "localhost"
+[[users-config.allowed-origins]]     # http://127.0.0.1:20676
+scheme = "http"
+port = 20676
+[users-config.allowed-origins.host]
+Ipv4Address = "127.0.0.1"
+[[users-config.allowed-origins]]     # http://localhost:18443
+scheme = "http"
+port = 18443
+[users-config.allowed-origins.host]
+RegName = "localhost"
+[[users-config.allowed-origins]]     # http://127.0.0.1:18443
+scheme = "http"
+port = 18443
+[users-config.allowed-origins.host]
+Ipv4Address = "127.0.0.1"
+
+[background-tasks]
+task-timeout = { secs = 300, nanos = 0 } # five minutes
+max-concurrent-tasks = 16
+sleep-duration = { secs = 600, nanos = 0 } # ten minutes
+shutdown-timeout = { secs = 0, nanos = 500000000 } # "500ms"
+pickup-timeout = { secs = 1, nanos = 0 }
+
+[raft-config]
+cluster-name = "indielinks"
+this-node = 0
+heartbeat-interval   = { secs = 0, nanos = 400000000 } # 400ms
+election-timeout-min = { secs = 1, nanos = 200000000 } # 1200ms
+election-timeout-max = { secs = 2, nanos = 400000000 } # 2.4s
+
+[raft-config.snapshot-policy]
+LogsSinceLast = 5000
+
+[client-configuration]
+timeout = [
+    12,
+    0,
+]
+
+[client-configuration.rate-limits]
+custom = []
+per-hour = 5760
+
+[client-exponential-backoff]
+jitter = 10
+num-attempts = 3
+
+[client-exponential-backoff.durations.max]
+nanos = 0
+secs = 30
+
+[client-exponential-backoff.durations.min]
+nanos = 0
+secs = 1
+
+[general-purpose-client-configuration]
+timeout = [
+    5,
+    0,
+]
+
+[general-purpose-client-configuration.rate-limits]
+custom = []
+per-hour = 2880
+
+[local-client-configuration]
+timeout = [
+    2,
+    0,
+]
+
+[local-client-configuration.rate-limits]
+custom = []
+per-hour = 8320
