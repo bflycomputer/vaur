@@ -1,3 +1,5 @@
+import { Lookup } from './lookup.ts'
+
 interface Env {
   DB: D1Database
   BUCKET: R2Bucket
@@ -6,6 +8,7 @@ interface Env {
 interface Store {
   DB: D1DatabaseSession
   BUCKET: R2Bucket
+  data: Lookup | null
 }
 
 const BYS = new Set([
@@ -18,6 +21,10 @@ const MAX_RESULTS = 5000
 const GIT = /^\/([^/]+?)(?:\.git)?\/(HEAD|info\/refs|objects\/[0-9a-f]{2}\/[0-9a-f]{38})$/
 const RPC_PATH = /^\/rpc\/v(\d+)\/(info|search|suggest)(?:\/(.+))?$/
 const IMMUTABLE = 'public, max-age=31536000, immutable'
+const CHECK = 30_000
+
+let lookup: Lookup | null = null
+let due = 0
 
 class RpcError extends Error {}
 
@@ -63,6 +70,11 @@ async function search(env: Store, by: string, arg: string | undefined): Promise<
   if (by !== 'maintainer' && arg === undefined) throw new RpcError('No request type/data specified.')
   arg = arg ?? ''
   if (by !== 'maintainer' && arg.length < 2) throw new RpcError('Query arg too small.')
+  if (env.data) {
+    const packages = env.data.search(by, arg)
+    if (packages.length > MAX_RESULTS) throw new RpcError('Too many package results.')
+    return env.data.read(packages, 0)
+  }
   const related = 'name IN (SELECT name FROM rel WHERE kind = ?2 AND value = ?1)'
   const clauses: Record<string, string> = {
     name: "name LIKE '%' || ?1 || '%'",
@@ -82,6 +94,11 @@ async function search(env: Store, by: string, arg: string | undefined): Promise<
 
 async function info(env: Store, args: unknown[]): Promise<string[]> {
   if (!args.length) throw new RpcError('No request type/data specified.')
+  if (env.data) {
+    const packages = env.data.named(args.filter((arg) => typeof arg === 'string' || typeof arg === 'number').map(String))
+    if (packages.length > MAX_RESULTS) throw new RpcError('Too many package results.')
+    return env.data.read(packages, 1)
+  }
   const found = await rows<{ info: string }>(
     env, `SELECT info FROM pkg WHERE name IN (SELECT value FROM json_each(?1)) ORDER BY id LIMIT ${MAX_RESULTS + 1}`,
     JSON.stringify([...new Set(args)]))
@@ -91,6 +108,7 @@ async function info(env: Store, args: unknown[]): Promise<string[]> {
 
 async function suggest(env: Store, table: 'pkg' | 'base', args: unknown[]): Promise<string> {
   if (!args.length) return '[]'
+  if (env.data) return JSON.stringify(env.data.suggest(table === 'base', String(args[0])))
   const found = await rows<{ name: string }>(
     env, `SELECT name FROM ${table} WHERE name LIKE ?1 || '%' ORDER BY name LIMIT 20`, args[0])
   return JSON.stringify(found.map((r) => r.name))
@@ -159,7 +177,7 @@ async function rpc(request: Request, env: Store, url: URL): Promise<Response> {
   }
   let body = await rpcBody(env, version, type, by, args)
   const etag = hex(new Uint8Array(await crypto.subtle.digest('SHA-1', new TextEncoder().encode(body))))
-  const headers: Record<string, string> = { 'Content-Type': 'application/json', ETag: `"${etag}"` }
+  const headers: Record<string, string> = { 'Content-Type': 'application/json', ETag: `"${etag}"`, 'Server-Timing': env.data ? 'memory' : 'database' }
   if (callback) {
     if (!/^[a-zA-Z0-9()_.]{1,128}$/.test(callback)) {
       return Response.json({ error: 'Invalid callback name.', resultcount: 0, results: [], type: 'error', version: version ?? null })
@@ -173,6 +191,7 @@ async function rpc(request: Request, env: Store, url: URL): Promise<Response> {
 }
 
 async function head(env: Store, base: string): Promise<string | null> {
+  if (env.data) return env.data.head(base)
   const found = await rows<{ head: string }>(env, 'SELECT head FROM base WHERE name = ?1', base)
   return found[0]?.head ?? null
 }
@@ -211,6 +230,36 @@ async function plain(env: Store, base: string, path: string): Promise<Uint8Array
   return blob && blob.kind === 'blob' ? blob.body : null
 }
 
+async function generation(env: Store): Promise<number> {
+  const found = await rows<{ value: number }>(env, "SELECT value FROM meta WHERE key = 'generation' AND ?1 = ?1", 0)
+  return found[0]?.value ?? 0
+}
+
+async function refresh(env: Store, ctx: ExecutionContext, origin: string): Promise<void> {
+  const live = await generation(env)
+  if (live <= (lookup?.generation ?? 0)) return
+  lookup = null
+  const name = `lookup/${live}`
+  const key = new Request(`${origin}/${name}`)
+  const cached = await caches.default.match(key)
+  const size = Number(cached?.headers.get('Content-Length'))
+  const stored = cached?.body && size ? { body: cached.body, size } : await env.BUCKET.get(name)
+  if (!stored) return
+  const buffer = new Uint8Array(stored.size)
+  let filled = 0
+  for await (const chunk of stored.body) {
+    buffer.set(chunk, filled)
+    filled += chunk.length
+  }
+  const loaded = new Lookup(buffer.buffer)
+  if (filled !== stored.size || loaded.generation !== live) return
+  lookup = loaded
+  if (!(cached && size)) {
+    ctx.waitUntil(env.BUCKET.get(name).then((copy) =>
+      copy && caches.default.put(key, new Response(copy.body, { headers: { 'Cache-Control': IMMUTABLE } }))))
+  }
+}
+
 export default {
   async fetch(request: Request, bindings: Env, ctx: ExecutionContext): Promise<Response> {
     const url = new URL(request.url)
@@ -218,14 +267,18 @@ export default {
     const env: Store = {
       DB: bindings.DB.withSession(path === '/state.json' ? 'first-primary' : 'first-unconstrained'),
       BUCKET: bindings.BUCKET,
+      data: lookup,
+    }
+    if (Date.now() >= due) {
+      due = Date.now() + CHECK
+      ctx.waitUntil(refresh(env, ctx, url.origin))
     }
     if (!['GET', 'HEAD', 'POST'].includes(request.method)) return text('method not allowed\n', 405)
     if (/^\/rpc(\.php)?\/?$/.test(path) || RPC_PATH.test(path)) return rpc(request, env, url)
     if (request.method === 'POST') return text('method not allowed\n', 405)
 
     if (path === '/state.json') {
-      const found = await rows<{ value: number }>(env, "SELECT value FROM meta WHERE key = 'generation' AND ?1 = ?1", 0)
-      return Response.json({ generation: found[0]?.value ?? 0 }, { headers: { 'Cache-Control': 'no-store' } })
+      return Response.json({ generation: await generation(env) }, { headers: { 'Cache-Control': 'no-store' } })
     }
 
     if (ARCHIVES.has(path.slice(1))) {
