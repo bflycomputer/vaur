@@ -1,0 +1,351 @@
+import argparse
+import gzip
+import hashlib
+import json
+import os
+import re
+import shutil
+import sqlite3
+import subprocess
+import urllib.error
+import urllib.request
+import zlib
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parents[1]
+WORK = ROOT / 'local' / 'publish'
+MIRROR = WORK / 'aur-commits.git'
+DUMP = WORK / 'packages-meta-ext-v1.json.gz'
+OUT = WORK / 'out'
+PUBLISHED = WORK / 'published.sqlite'
+MIRROR_URL = 'https://github.com/archlinux/aur.git'
+DUMP_URL = 'https://aur.archlinux.org/packages-meta-ext-v1.json.gz'
+SITE = os.environ.get('VAUR_SITE', 'https://vaur.butterfly.so')
+
+SERVED = '''
+CREATE TABLE IF NOT EXISTS base (name TEXT PRIMARY KEY, head TEXT NOT NULL, tree TEXT NOT NULL, upstream TEXT NOT NULL) WITHOUT ROWID;
+CREATE TABLE IF NOT EXISTS pkg (name TEXT PRIMARY KEY COLLATE NOCASE, id INTEGER NOT NULL, base TEXT NOT NULL, descr TEXT, maintainer TEXT COLLATE NOCASE, submitter TEXT COLLATE NOCASE, info TEXT NOT NULL, brief TEXT NOT NULL);
+CREATE TABLE IF NOT EXISTS rel (kind TEXT NOT NULL, value TEXT NOT NULL COLLATE NOCASE, name TEXT NOT NULL, PRIMARY KEY (kind, value, name)) WITHOUT ROWID;
+CREATE INDEX IF NOT EXISTS pkg_maintainer ON pkg (maintainer);
+CREATE INDEX IF NOT EXISTS pkg_submitter ON pkg (submitter);
+CREATE TABLE IF NOT EXISTS meta (key TEXT PRIMARY KEY, value INTEGER NOT NULL) WITHOUT ROWID;
+'''
+LOCAL = '''
+CREATE TABLE IF NOT EXISTS last (name TEXT PRIMARY KEY, head TEXT NOT NULL, tree TEXT NOT NULL) WITHOUT ROWID;
+CREATE TABLE IF NOT EXISTS obj (sha TEXT PRIMARY KEY) WITHOUT ROWID;
+'''
+KEY_COLUMNS = {'base': 1, 'pkg': 1, 'rel': 3, 'meta': 1}
+LISTS = {
+    'Depends': 'depends', 'MakeDepends': 'makedepends', 'CheckDepends': 'checkdepends',
+    'OptDepends': 'optdepends', 'Provides': 'provides', 'Conflicts': 'conflicts',
+    'Replaces': 'replaces', 'Groups': 'groups', 'License': 'license',
+}
+SEARCHED = {**LISTS, 'Keywords': 'keywords', 'CoMaintainers': 'comaintainers'}
+EXTENDED = (*SEARCHED, 'Submitter')
+CONDITION = re.compile('[<>=]')
+
+
+class Objects:
+    def __init__(self, git_dir):
+        self.proc = subprocess.Popen(
+            ['git', '--git-dir', str(git_dir), 'cat-file', '--batch'],
+            stdin=subprocess.PIPE, stdout=subprocess.PIPE)
+
+    def get(self, name):
+        self.proc.stdin.write(name.encode() + b'\n')
+        self.proc.stdin.flush()
+        header = self.proc.stdout.readline().split()
+        if len(header) != 3:
+            return None
+        body = self.proc.stdout.read(int(header[2]))
+        self.proc.stdout.read(1)
+        return header[0].decode(), header[1].decode(), body
+
+
+def loose(kind, body):
+    data = b'%s %d\0' % (kind.encode(), len(body)) + body
+    return hashlib.sha1(data).hexdigest(), data
+
+
+def tree_entries(body):
+    pos = 0
+    while pos < len(body):
+        end = body.index(b'\0', pos)
+        yield body[pos:end].split(b' ', 1)[0], body[end + 1:end + 21].hex()
+        pos = end + 21
+
+
+class Store:
+    def __init__(self, repo, shas):
+        self.repo, self.shas = repo, shas
+
+    def put(self, kind, body):
+        sha, data = loose(kind, body)
+        if sha not in self.shas:
+            path = OUT / 'objects' / sha[:2] / sha[2:]
+            path.parent.mkdir(exist_ok=True)
+            path.write_bytes(zlib.compress(data))
+            self.shas.add(sha)
+        return sha
+
+    def export(self, sha):
+        if sha in self.shas:
+            return
+        _, kind, body = self.repo.get(sha)
+        if kind == 'tree':
+            for mode, child in tree_entries(body):
+                if mode != b'160000':
+                    self.export(child)
+        self.put(kind, body)
+
+
+def safe_trees():
+    listing = subprocess.check_output(['git', '-C', str(ROOT), 'ls-tree', '-d', '-z', 'HEAD', 'packages/safe/'])
+    trees = {}
+    for entry in listing.split(b'\0'):
+        if entry:
+            meta, path = entry.split(b'\t', 1)
+            trees[os.fsdecode(path).rsplit('/', 1)[1]] = meta.split()[2].decode()
+    return trees
+
+
+def upstream(mirror, base, tree):
+    want = b'tree ' + tree.encode()
+    queue, seen, tip = ['refs/heads/' + base], set(), None
+    while queue:
+        found = mirror.get(queue.pop(0))
+        if not found or found[1] != 'commit' or found[0] in seen:
+            continue
+        sha, _, raw = found
+        tip = tip or sha
+        seen.add(sha)
+        headers = raw.split(b'\n\n', 1)[0].split(b'\n')
+        if headers[0] == want:
+            return sha, raw, sha == tip
+        queue += [h[7:].decode() for h in headers if h.startswith(b'parent ')]
+    return None
+
+
+def synthesize(raw, tree, parent):
+    head, _, message = raw.partition(b'\n\n')
+    kept = [line for line in head.split(b'\n') if line.split(b' ', 1)[0] in (b'author', b'committer', b'encoding')]
+    lines = [b'tree ' + tree.encode()] + ([b'parent ' + parent.encode()] if parent else []) + kept
+    return b'\n'.join(lines) + b'\n\n' + message
+
+
+def parse_srcinfo(text):
+    base, packages, current = {}, {}, None
+    for line in text.splitlines():
+        key, separator, value = line.partition('=')
+        key, value = key.strip(), value.strip()
+        if not separator or key.startswith('#'):
+            continue
+        if key == 'pkgbase':
+            current = base
+        elif key == 'pkgname':
+            current = packages.setdefault(value, {})
+        elif current is not None:
+            current.setdefault(key, [])
+            if value:
+                current[key].append(value)
+    return base, list(packages.items())
+
+
+def recipe_fields(base, package):
+    def field(key):
+        return package[key] if key in package else base.get(key, [])
+
+    def listed(key):
+        values = list(field(key))
+        for arch in base.get('arch', []):
+            values += field(key + '_' + arch)
+        if key == 'optdepends':
+            values = [v.split(': ', 1)[0].rstrip(':').strip() for v in values]
+        return list(dict.fromkeys(values))
+
+    epoch = field('epoch')
+    version = f"{field('pkgver')[0]}-{field('pkgrel')[0]}"
+    fields = {
+        'Version': f'{epoch[0]}:{version}' if epoch else version,
+        'Description': (field('pkgdesc') or [None])[0],
+        'URL': (field('url') or [None])[0],
+    }
+    for key, name in LISTS.items():
+        fields[key] = listed(name)
+    return fields
+
+
+def merged(entry, fields):
+    result = dict(entry)
+    for key, value in fields.items():
+        if key in LISTS and {v.lower() for v in value} == {v.lower() for v in entry.get(key, [])}:
+            continue
+        if value or key not in LISTS:
+            result[key] = value
+        else:
+            del result[key]
+    return result
+
+
+def recipe_entries(repo, dump, base, tree, at_tip):
+    srcinfo = repo.get(f'{tree}:.SRCINFO')
+    fields, packages = parse_srcinfo(srcinfo[2].decode(errors='replace')) if srcinfo else ({}, [])
+    entries, missing = [], []
+    for name, package in packages:
+        entry = dump.get(name)
+        if not entry or entry['PackageBase'] != base:
+            missing.append(name)
+            continue
+        try:
+            entries.append(entry if at_tip else merged(entry, recipe_fields(fields, package)))
+        except IndexError:
+            missing.append(name)
+    return entries, missing
+
+
+def compact(value):
+    return json.dumps(value, sort_keys=True, separators=(',', ':'), ensure_ascii=False)
+
+
+def insert_package(db, base, entry):
+    info = {'License': [], 'Keywords': [], **entry}
+    brief = {k: v for k, v in info.items() if k not in EXTENDED}
+    db.execute('INSERT INTO pkg VALUES (?, ?, ?, ?, ?, ?, ?, ?)', (
+        entry['Name'], entry['ID'], base, entry['Description'], entry['Maintainer'],
+        entry['Submitter'], compact(info), compact(brief)))
+    for key, kind in SEARCHED.items():
+        if kind != 'license':
+            db.executemany('INSERT OR IGNORE INTO rel VALUES (?, ?, ?)', (
+                (kind, CONDITION.split(value, maxsplit=1)[0], entry['Name']) for value in entry.get(key, [])))
+
+
+def database(path, schema):
+    db = sqlite3.connect(path)
+    db.executescript(schema)
+    return db
+
+
+def statements(db):
+    yield from (s.strip() + ';' for s in SERVED.strip().split(';') if s.strip())
+    tables = {t: [row[1] for row in db.execute(f'PRAGMA main.table_info({t})')] for t in KEY_COLUMNS}
+    quoted = lambda columns: "||','||".join(f'quote({c})' for c in columns)
+    for table, columns in tables.items():
+        keys = ','.join(columns[:KEY_COLUMNS[table]])
+        gone = f'SELECT {keys} FROM old.{table} EXCEPT SELECT {keys} FROM main.{table}'
+        for row, in db.execute(f'SELECT {quoted(columns[:KEY_COLUMNS[table]])} FROM ({gone})'):
+            yield f'DELETE FROM {table} WHERE ({keys}) = ({row});'
+    for table, columns in tables.items():
+        batch, size = [], 0
+        changed = f'SELECT * FROM main.{table} EXCEPT SELECT * FROM old.{table}'
+        for row, in db.execute(f'SELECT {quoted(columns)} FROM ({changed})'):
+            batch.append(f'({row})')
+            size += len(row.encode())
+            if size > 60000:
+                yield f'INSERT OR REPLACE INTO {table} VALUES {",".join(batch)};'
+                batch, size = [], 0
+        if batch:
+            yield f'INSERT OR REPLACE INTO {table} VALUES {",".join(batch)};'
+
+
+def write_archives(entries):
+    def write(name, data):
+        with open(OUT / 'archives' / name, 'wb') as handle:
+            with gzip.GzipFile(fileobj=handle, mode='wb', mtime=0) as zipped:
+                zipped.write(data)
+
+    def dumped(items):
+        return ('[\n' + ',\n'.join(json.dumps(i, separators=(',', ':'), ensure_ascii=False) for i in items) + '\n]').encode()
+
+    entries = sorted(entries, key=lambda e: e['Name'])
+    write('packages.gz', ''.join(e['Name'] + '\n' for e in entries).encode())
+    write('pkgbase.gz', ''.join(b + '\n' for b in sorted({e['PackageBase'] for e in entries})).encode())
+    write('packages-meta-ext-v1.json.gz', dumped(entries))
+    write('packages-meta-v1.json.gz', dumped({k: v for k, v in e.items() if k not in SEARCHED} for e in entries))
+
+
+def build():
+    shutil.rmtree(OUT, ignore_errors=True)
+    (OUT / 'archives').mkdir(parents=True)
+    (OUT / 'objects').mkdir()
+    database(PUBLISHED, SERVED + LOCAL).close()
+    db = database(OUT / 'db.sqlite', SERVED + LOCAL)
+    db.execute('ATTACH ? AS old', (str(PUBLISHED),))
+    last = {name: (head, tree) for name, head, tree in db.execute('SELECT name, head, tree FROM old.last')}
+    previous = db.execute("SELECT coalesce(max(value), 0) FROM old.meta WHERE key = 'generation'").fetchone()[0]
+    db.execute("INSERT INTO meta VALUES ('generation', ?)", (previous + 1,))
+    with gzip.open(DUMP) as handle:
+        dump = {p['Name']: p for p in json.load(handle)}
+    repo, mirror = Objects(ROOT / '.git'), Objects(MIRROR)
+    store = Store(repo, {sha for sha, in db.execute('SELECT sha FROM old.obj')})
+    known = len(store.shas)
+
+    entries, unmatched, nometa, counts = [], [], [], {'new': 0, 'updated': 0, 'unchanged': 0}
+    for base, tree in sorted(safe_trees().items()):
+        found = upstream(mirror, base, tree)
+        if not found:
+            unmatched.append(base)
+            continue
+        commit, raw, at_tip = found
+        named, missing = recipe_entries(repo, dump, base, tree, at_tip)
+        nometa += missing
+        if not named:
+            nometa.append(base + ' (whole package base)')
+            continue
+        head, old_tree = last.get(base, (None, None))
+        if old_tree != tree:
+            store.export(tree)
+            counts['updated' if head else 'new'] += 1
+            head = store.put('commit', synthesize(raw, tree, head))
+        else:
+            counts['unchanged'] += 1
+        last[base] = (head, tree)
+        db.execute('INSERT INTO base VALUES (?, ?, ?, ?)', (base, head, tree, commit))
+        for entry in named:
+            insert_package(db, base, entry)
+        entries += named
+
+    db.executemany('INSERT INTO last VALUES (?, ?, ?)', ((n, h, t) for n, (h, t) in last.items()))
+    db.executemany('INSERT INTO obj VALUES (?)', ((sha,) for sha in store.shas))
+    db.commit()
+    with open(OUT / 'delta.sql', 'w') as handle:
+        for statement in statements(db):
+            handle.write(statement + '\n')
+    removed = [n for n, in db.execute('SELECT name FROM old.base EXCEPT SELECT name FROM main.base')]
+    db.close()
+    with open(OUT / 'db.sqlite', 'rb') as source, gzip.open(OUT / 'state.sqlite.gz', 'wb', compresslevel=6) as target:
+        shutil.copyfileobj(source, target)
+    write_archives(entries)
+
+    report = {'previous_generation': previous, 'generation': previous + 1, **counts, 'removed': removed,
+              'packages': len(entries), 'objects': len(store.shas) - known, 'unmatched': unmatched, 'nometa': nometa}
+    (OUT / 'report.json').write_text(json.dumps(report, indent=1))
+    for key, value in report.items():
+        print(f'{key}: {len(value) if isinstance(value, list) else value}')
+    print(f'details: {OUT / "report.json"}')
+
+
+def fetch():
+    WORK.mkdir(parents=True, exist_ok=True)
+    if MIRROR.exists():
+        subprocess.run(['git', '--git-dir', str(MIRROR), 'fetch', '--prune', '--no-tags', '--filter=tree:0',
+                        MIRROR_URL, '+refs/heads/*:refs/heads/*'], check=True)
+    else:
+        subprocess.run(['git', 'clone', '--bare', '--no-tags', '--filter=tree:0', MIRROR_URL, str(MIRROR)], check=True)
+    urllib.request.urlretrieve(DUMP_URL, DUMP)
+    PUBLISHED.unlink(missing_ok=True)
+    partial = PUBLISHED.with_suffix('.part')
+    try:
+        with urllib.request.urlopen(SITE + '/state.sqlite.gz', timeout=120) as response:
+            with gzip.GzipFile(fileobj=response) as source, open(partial, 'wb') as target:
+                shutil.copyfileobj(source, target)
+        os.replace(partial, PUBLISHED)
+    except urllib.error.HTTPError as error:
+        if error.code != 404:
+            raise
+        print('no published state on', SITE)
+
+
+if __name__ == '__main__':
+    parser = argparse.ArgumentParser()
+    parser.add_argument('step', choices=['fetch', 'build'])
+    {'fetch': fetch, 'build': build}[parser.parse_args().step]()
