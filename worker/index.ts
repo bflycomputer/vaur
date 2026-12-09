@@ -42,6 +42,18 @@ function legacyArgs(query: string): string[] {
   return args
 }
 
+async function indexedSearch(env: Env, by: string, arg: string): Promise<{ brief: string }[] | null> {
+  if ((by !== 'name' && by !== 'name-desc') || !/^[\x20-\x7e]{3,}$/.test(arg) || /[%_]/.test(arg)) return null
+  const phrase = `"${arg.replace(/"/g, '""')}"`
+  const sql = `SELECT brief FROM pkg WHERE id IN (SELECT rowid FROM search WHERE search MATCH ?1) ORDER BY id LIMIT ${MAX_RESULTS + 1}`
+  return env.DB.prepare(sql).bind(by === 'name' ? `name : ${phrase}` : phrase).all<{ brief: string }>().then(
+    (found) => found.results,
+    (error: Error) => {
+      if (String(error.message).includes('no such table')) return null
+      throw error
+    })
+}
+
 async function search(env: Env, by: string, arg: string | undefined): Promise<string[]> {
   if (by !== 'maintainer' && arg === undefined) throw new RpcError('No request type/data specified.')
   arg = arg ?? ''
@@ -56,7 +68,7 @@ async function search(env: Env, by: string, arg: string | undefined): Promise<st
   }
   const where: string | undefined = clauses[by]
   const sql = `SELECT brief FROM pkg WHERE ${where ?? related} ORDER BY id LIMIT ${MAX_RESULTS + 1}`
-  const found = await (where && by !== 'provides'
+  const found = await indexedSearch(env, by, arg) ?? await (where && by !== 'provides'
     ? rows<{ brief: string }>(env, sql, arg)
     : rows<{ brief: string }>(env, sql, arg, by))
   if (found.length > MAX_RESULTS) throw new RpcError('Too many package results.')
@@ -195,7 +207,7 @@ async function plain(env: Env, base: string, path: string): Promise<Uint8Array |
 }
 
 export default {
-  async fetch(request: Request, env: Env): Promise<Response> {
+  async fetch(request: Request, env: Env, ctx: ExecutionContext): Promise<Response> {
     const url = new URL(request.url)
     const path = url.pathname
     if (!['GET', 'HEAD', 'POST'].includes(request.method)) return text('method not allowed\n', 405)
@@ -229,10 +241,14 @@ export default {
         const commit = await head(env, decodeURIComponent(base))
         return commit ? text(`${commit}\trefs/heads/master\n`, 200, { 'Cache-Control': 'no-cache' }) : text('not found\n', 404)
       }
+      const key = new Request(`${url.origin}/${file}`)
+      const cached = await caches.default.match(key)
+      if (cached) return cached
       const stored = await env.BUCKET.get(file)
-      return stored
-        ? new Response(stored.body, { headers: { 'Content-Type': 'application/octet-stream', 'Cache-Control': IMMUTABLE } })
-        : text('not found\n', 404)
+      if (!stored) return text('not found\n', 404)
+      const response = new Response(stored.body, { headers: { 'Content-Type': 'application/octet-stream', 'Cache-Control': IMMUTABLE } })
+      ctx.waitUntil(caches.default.put(key, response.clone()))
+      return response
     }
 
     return text('not found\n', 404)

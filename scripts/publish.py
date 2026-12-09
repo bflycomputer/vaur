@@ -28,13 +28,15 @@ CREATE TABLE IF NOT EXISTS pkg (name TEXT PRIMARY KEY COLLATE NOCASE, id INTEGER
 CREATE TABLE IF NOT EXISTS rel (kind TEXT NOT NULL, value TEXT NOT NULL COLLATE NOCASE, name TEXT NOT NULL, PRIMARY KEY (kind, value, name)) WITHOUT ROWID;
 CREATE INDEX IF NOT EXISTS pkg_maintainer ON pkg (maintainer);
 CREATE INDEX IF NOT EXISTS pkg_submitter ON pkg (submitter);
+CREATE INDEX IF NOT EXISTS pkg_id ON pkg (id);
+CREATE VIRTUAL TABLE IF NOT EXISTS search USING fts5(name, descr, tokenize='trigram');
 CREATE TABLE IF NOT EXISTS meta (key TEXT PRIMARY KEY, value INTEGER NOT NULL) WITHOUT ROWID;
 '''
 LOCAL = '''
 CREATE TABLE IF NOT EXISTS last (name TEXT PRIMARY KEY, head TEXT NOT NULL, tree TEXT NOT NULL) WITHOUT ROWID;
 CREATE TABLE IF NOT EXISTS obj (sha TEXT PRIMARY KEY) WITHOUT ROWID;
 '''
-KEY_COLUMNS = {'base': 1, 'pkg': 1, 'rel': 3, 'meta': 1}
+KEY_COLUMNS = {'base': 1, 'pkg': 1, 'rel': 3, 'search': 1, 'meta': 1}
 LISTS = {
     'Depends': 'depends', 'MakeDepends': 'makedepends', 'CheckDepends': 'checkdepends',
     'OptDepends': 'optdepends', 'Provides': 'provides', 'Conflicts': 'conflicts',
@@ -213,6 +215,7 @@ def insert_package(db, base, entry):
     db.execute('INSERT INTO pkg VALUES (?, ?, ?, ?, ?, ?, ?, ?)', (
         entry['Name'], entry['ID'], base, entry['Description'], entry['Maintainer'],
         entry['Submitter'], compact(info), compact(brief)))
+    db.execute('INSERT INTO search (rowid, name, descr) VALUES (?, ?, ?)', (entry['ID'], entry['Name'], entry['Description']))
     for key, kind in SEARCHED.items():
         if kind != 'license':
             db.executemany('INSERT OR IGNORE INTO rel VALUES (?, ?, ?)', (
@@ -228,6 +231,7 @@ def database(path, schema):
 def statements(db):
     yield from (s.strip() + ';' for s in SERVED.strip().split(';') if s.strip())
     tables = {t: [row[1] for row in db.execute(f'PRAGMA main.table_info({t})')] for t in KEY_COLUMNS}
+    tables['search'].insert(0, 'rowid')
     quoted = lambda columns: "||','||".join(f'quote({c})' for c in columns)
     for table, columns in tables.items():
         keys = ','.join(columns[:KEY_COLUMNS[table]])
@@ -236,15 +240,17 @@ def statements(db):
             yield f'DELETE FROM {table} WHERE ({keys}) = ({row});'
     for table, columns in tables.items():
         batch, size = [], 0
-        changed = f'SELECT * FROM main.{table} EXCEPT SELECT * FROM old.{table}'
+        names = ','.join(columns)
+        insert = f'INSERT OR REPLACE INTO {table} ({names}) VALUES '
+        changed = f'SELECT {names} FROM main.{table} EXCEPT SELECT {names} FROM old.{table}'
         for row, in db.execute(f'SELECT {quoted(columns)} FROM ({changed})'):
             batch.append(f'({row})')
             size += len(row.encode())
             if size > 60000:
-                yield f'INSERT OR REPLACE INTO {table} VALUES {",".join(batch)};'
+                yield insert + ','.join(batch) + ';'
                 batch, size = [], 0
         if batch:
-            yield f'INSERT OR REPLACE INTO {table} VALUES {",".join(batch)};'
+            yield insert + ','.join(batch) + ';'
 
 
 def write_archives(entries):
