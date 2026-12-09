@@ -3,6 +3,11 @@ interface Env {
   BUCKET: R2Bucket
 }
 
+interface Store {
+  DB: D1DatabaseSession
+  BUCKET: R2Bucket
+}
+
 const BYS = new Set([
   'name-desc', 'name', 'maintainer', 'depends', 'makedepends', 'optdepends', 'checkdepends',
   'provides', 'conflicts', 'replaces', 'groups', 'submitter', 'keywords', 'comaintainers',
@@ -21,7 +26,7 @@ const text = (body: BodyInit | null, status = 200, headers: Record<string, strin
 
 const hex = (bytes: Uint8Array): string => [...bytes].map((b) => b.toString(16).padStart(2, '0')).join('')
 
-const rows = <T>(env: Env, sql: string, ...args: unknown[]): Promise<T[]> =>
+const rows = <T>(env: Store, sql: string, ...args: unknown[]): Promise<T[]> =>
   env.DB.prepare(sql).bind(...args).all<T>().then((found) => found.results, (error: Error) => {
     if (String(error.message).includes('no such table')) return []
     throw error
@@ -42,7 +47,7 @@ function legacyArgs(query: string): string[] {
   return args
 }
 
-async function indexedSearch(env: Env, by: string, arg: string): Promise<{ brief: string }[] | null> {
+async function indexedSearch(env: Store, by: string, arg: string): Promise<{ brief: string }[] | null> {
   if ((by !== 'name' && by !== 'name-desc') || !/^[\x20-\x7e]{3,}$/.test(arg) || /[%_]/.test(arg)) return null
   const phrase = `"${arg.replace(/"/g, '""')}"`
   const sql = `SELECT brief FROM pkg WHERE id IN (SELECT rowid FROM search WHERE search MATCH ?1) ORDER BY id LIMIT ${MAX_RESULTS + 1}`
@@ -54,7 +59,7 @@ async function indexedSearch(env: Env, by: string, arg: string): Promise<{ brief
     })
 }
 
-async function search(env: Env, by: string, arg: string | undefined): Promise<string[]> {
+async function search(env: Store, by: string, arg: string | undefined): Promise<string[]> {
   if (by !== 'maintainer' && arg === undefined) throw new RpcError('No request type/data specified.')
   arg = arg ?? ''
   if (by !== 'maintainer' && arg.length < 2) throw new RpcError('Query arg too small.')
@@ -75,7 +80,7 @@ async function search(env: Env, by: string, arg: string | undefined): Promise<st
   return found.map((r) => r.brief)
 }
 
-async function info(env: Env, args: unknown[]): Promise<string[]> {
+async function info(env: Store, args: unknown[]): Promise<string[]> {
   if (!args.length) throw new RpcError('No request type/data specified.')
   const found = await rows<{ info: string }>(
     env, `SELECT info FROM pkg WHERE name IN (SELECT value FROM json_each(?1)) ORDER BY id LIMIT ${MAX_RESULTS + 1}`,
@@ -84,14 +89,14 @@ async function info(env: Env, args: unknown[]): Promise<string[]> {
   return found.map((r) => r.info)
 }
 
-async function suggest(env: Env, table: 'pkg' | 'base', args: unknown[]): Promise<string> {
+async function suggest(env: Store, table: 'pkg' | 'base', args: unknown[]): Promise<string> {
   if (!args.length) return '[]'
   const found = await rows<{ name: string }>(
     env, `SELECT name FROM ${table} WHERE name LIKE ?1 || '%' ORDER BY name LIMIT 20`, args[0])
   return JSON.stringify(found.map((r) => r.name))
 }
 
-async function rpcBody(env: Env, version: number | undefined, type: string | undefined, by: string, args: unknown[]): Promise<string> {
+async function rpcBody(env: Store, version: number | undefined, type: string | undefined, by: string, args: unknown[]): Promise<string> {
   type = type === 'info' ? 'multiinfo' : type
   const fail = (message: string): string =>
     `{"error":${JSON.stringify(message)},"resultcount":0,"results":[],"type":"error","version":${JSON.stringify(version ?? null)}}`
@@ -115,7 +120,7 @@ async function rpcBody(env: Env, version: number | undefined, type: string | und
 const integer = (value: string | null): number | undefined =>
   value === null || !/^-?\d+$/.test(value) ? undefined : Number(value)
 
-async function rpc(request: Request, env: Env, url: URL): Promise<Response> {
+async function rpc(request: Request, env: Store, url: URL): Promise<Response> {
   let version: number | undefined
   let type: string | undefined
   let by: string
@@ -167,12 +172,12 @@ async function rpc(request: Request, env: Env, url: URL): Promise<Response> {
   return new Response(body, { headers })
 }
 
-async function head(env: Env, base: string): Promise<string | null> {
+async function head(env: Store, base: string): Promise<string | null> {
   const found = await rows<{ head: string }>(env, 'SELECT head FROM base WHERE name = ?1', base)
   return found[0]?.head ?? null
 }
 
-async function gitObject(env: Env, sha: string): Promise<{ kind: string, body: Uint8Array } | null> {
+async function gitObject(env: Store, sha: string): Promise<{ kind: string, body: Uint8Array } | null> {
   const stored = await env.BUCKET.get(`objects/${sha.slice(0, 2)}/${sha.slice(2)}`)
   if (!stored) return null
   const inflated = new Uint8Array(await new Response(stored.body.pipeThrough(new DecompressionStream('deflate'))).arrayBuffer())
@@ -180,7 +185,7 @@ async function gitObject(env: Env, sha: string): Promise<{ kind: string, body: U
   return { kind, body: inflated.subarray(inflated.indexOf(0) + 1) }
 }
 
-async function plain(env: Env, base: string, path: string): Promise<Uint8Array | null> {
+async function plain(env: Store, base: string, path: string): Promise<Uint8Array | null> {
   const tip = await head(env, base)
   const commit = tip && await gitObject(env, tip)
   if (!commit) return null
@@ -207,9 +212,13 @@ async function plain(env: Env, base: string, path: string): Promise<Uint8Array |
 }
 
 export default {
-  async fetch(request: Request, env: Env, ctx: ExecutionContext): Promise<Response> {
+  async fetch(request: Request, bindings: Env, ctx: ExecutionContext): Promise<Response> {
     const url = new URL(request.url)
     const path = url.pathname
+    const env: Store = {
+      DB: bindings.DB.withSession(path === '/state.json' ? 'first-primary' : 'first-unconstrained'),
+      BUCKET: bindings.BUCKET,
+    }
     if (!['GET', 'HEAD', 'POST'].includes(request.method)) return text('method not allowed\n', 405)
     if (/^\/rpc(\.php)?\/?$/.test(path) || RPC_PATH.test(path)) return rpc(request, env, url)
     if (request.method === 'POST') return text('method not allowed\n', 405)
