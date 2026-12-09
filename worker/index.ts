@@ -67,7 +67,7 @@ async function search(env: Env, by: string, arg: string | undefined): Promise<st
     provides: `(${related} OR name = ?1)`,
   }
   const where: string | undefined = clauses[by]
-  const sql = `SELECT brief FROM pkg WHERE ${where ?? related} ORDER BY id LIMIT ${MAX_RESULTS + 1}`
+  const sql = `SELECT brief FROM pkg WHERE ${where ?? related} ORDER BY +id LIMIT ${MAX_RESULTS + 1}`
   const found = await indexedSearch(env, by, arg) ?? await (where && by !== 'provides'
     ? rows<{ brief: string }>(env, sql, arg)
     : rows<{ brief: string }>(env, sql, arg, by))
