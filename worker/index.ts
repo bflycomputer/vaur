@@ -24,6 +24,8 @@ const IMMUTABLE = 'public, max-age=31536000, immutable'
 const CHECK = 30_000
 
 let lookup: Lookup | null = null
+let loading: Promise<void> = Promise.resolve()
+let load = ''
 let due = 0
 
 class RpcError extends Error {}
@@ -54,8 +56,12 @@ function legacyArgs(query: string): string[] {
   return args
 }
 
+const named = (by: string): boolean => by === 'name' || by === 'name-desc'
+
+const indexed = (arg: string): boolean => /^[\x20-\x7e]{3,}$/.test(arg) && !/[%_]/.test(arg)
+
 async function indexedSearch(env: Store, by: string, arg: string): Promise<{ brief: string }[] | null> {
-  if ((by !== 'name' && by !== 'name-desc') || !/^[\x20-\x7e]{3,}$/.test(arg) || /[%_]/.test(arg)) return null
+  if (!named(by) || !indexed(arg)) return null
   const phrase = `"${arg.replace(/"/g, '""')}"`
   const sql = `SELECT brief FROM pkg WHERE id IN (SELECT rowid FROM search WHERE search MATCH ?1) ORDER BY id LIMIT ${MAX_RESULTS + 1}`
   return env.DB.prepare(sql).bind(by === 'name' ? `name : ${phrase}` : phrase).all<{ brief: string }>().then(
@@ -70,6 +76,10 @@ async function search(env: Store, by: string, arg: string | undefined): Promise<
   if (by !== 'maintainer' && arg === undefined) throw new RpcError('No request type/data specified.')
   arg = arg ?? ''
   if (by !== 'maintainer' && arg.length < 2) throw new RpcError('Query arg too small.')
+  if (!env.data && named(by) && !indexed(arg)) {
+    await loading.catch(() => {})
+    env.data = lookup
+  }
   if (env.data) {
     const packages = env.data.search(by, arg)
     if (packages.length > MAX_RESULTS) throw new RpcError('Too many package results.')
@@ -177,7 +187,7 @@ async function rpc(request: Request, env: Store, url: URL): Promise<Response> {
   }
   let body = await rpcBody(env, version, type, by, args)
   const etag = hex(new Uint8Array(await crypto.subtle.digest('SHA-1', new TextEncoder().encode(body))))
-  const headers: Record<string, string> = { 'Content-Type': 'application/json', ETag: `"${etag}"`, 'Server-Timing': env.data ? 'memory' : 'database' }
+  const headers: Record<string, string> = { 'Content-Type': 'application/json', ETag: `"${etag}"`, 'Server-Timing': (env.data ? 'memory' : 'database') + load }
   if (callback) {
     if (!/^[a-zA-Z0-9()_.]{1,128}$/.test(callback)) {
       return Response.json({ error: 'Invalid callback name.', resultcount: 0, results: [], type: 'error', version: version ?? null })
@@ -239,6 +249,8 @@ async function refresh(env: Store, ctx: ExecutionContext, origin: string): Promi
   const live = await generation(env)
   if (live <= (lookup?.generation ?? 0)) return
   lookup = null
+  load = ''
+  const started = Date.now()
   const name = `lookup/${live}`
   const key = new Request(`${origin}/${name}`)
   const cached = await caches.default.match(key)
@@ -254,6 +266,7 @@ async function refresh(env: Store, ctx: ExecutionContext, origin: string): Promi
   const loaded = new Lookup(buffer.buffer)
   if (filled !== stored.size || loaded.generation !== live) return
   lookup = loaded
+  load = `, load;dur=${Date.now() - started};desc=${cached && size ? 'cache' : 'bucket'}`
   if (!(cached && size)) {
     ctx.waitUntil(env.BUCKET.get(name).then((copy) =>
       copy && caches.default.put(key, new Response(copy.body, { headers: { 'Cache-Control': IMMUTABLE } }))))
@@ -271,7 +284,8 @@ export default {
     }
     if (Date.now() >= due) {
       due = Date.now() + CHECK
-      ctx.waitUntil(refresh(env, ctx, url.origin))
+      loading = refresh(env, ctx, url.origin)
+      ctx.waitUntil(loading)
     }
     if (!['GET', 'HEAD', 'POST'].includes(request.method)) return text('method not allowed\n', 405)
     if (/^\/rpc(\.php)?\/?$/.test(path) || RPC_PATH.test(path)) return rpc(request, env, url)
