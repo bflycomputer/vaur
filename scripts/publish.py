@@ -1,11 +1,13 @@
 import argparse
 import gzip
 import hashlib
+import itertools
 import json
 import os
 import re
 import shutil
 import sqlite3
+import struct
 import subprocess
 import urllib.error
 import urllib.request
@@ -45,6 +47,7 @@ LISTS = {
 SEARCHED = {**LISTS, 'Keywords': 'keywords', 'CoMaintainers': 'comaintainers'}
 EXTENDED = (*SEARCHED, 'Submitter')
 CONDITION = re.compile('[<>=]')
+GROUP = 16
 
 
 class Objects:
@@ -253,6 +256,57 @@ def statements(db):
             yield insert + ','.join(batch) + ';'
 
 
+def words(values):
+    return struct.pack(f'<{len(values)}I', *values)
+
+
+def table(entries):
+    return b''.join(entries), words(list(itertools.accumulate(map(len, entries), initial=0)))
+
+
+def fold(text):
+    return (text or '').encode().lower()
+
+
+def pack(db, path, generation):
+    rows = db.execute('SELECT name, brief, info, descr, maintainer, submitter FROM main.pkg ORDER BY id').fetchall()
+    position = {name: index for index, (name, *_) in enumerate(rows)}
+    lines = [f'{brief}\t{info}'.encode() for _, brief, info, *_ in rows]
+    owners = sorted(range(len(rows)), key=lambda index: fold(rows[index][0]))
+    links = {}
+    for kind, value, name in db.execute('SELECT kind, value, name FROM main.rel'):
+        links.setdefault(kind.encode() + b' ' + fold(value), set()).add(position[name])
+    for index, (*_, maintainer, submitter) in enumerate(rows):
+        links.setdefault(b'maintainer ' + fold(maintainer), set()).add(index)
+        if submitter is not None:
+            links.setdefault(b'submitter ' + fold(submitter), set()).add(index)
+    keys = sorted(links)
+    bases = sorted((name.encode(), head) for name, head in db.execute('SELECT name, head FROM main.base'))
+
+    sections = {}
+    sections['rows'], sections['rows.at'] = table(
+        [zlib.compress(b'\n'.join(lines[start:start + GROUP]), 9, wbits=-15) for start in range(0, len(lines), GROUP)])
+    sections['names'], sections['names.at'] = table([fold(rows[index][0]) for index in owners])
+    sections['owners'] = words(owners)
+    sections['descriptions'], sections['descriptions.at'] = table([fold(descr) for _, _, _, descr, *_ in rows])
+    sections['keys'], sections['keys.at'] = table(keys)
+    sections['spans'] = words(list(itertools.accumulate((len(links[key]) for key in keys), initial=0)))
+    sections['links'] = words([index for key in keys for index in sorted(links[key])])
+    sections['bases'], sections['bases.at'] = table([name for name, _ in bases])
+    sections['heads'] = b''.join(bytes.fromhex(head) for _, head in bases)
+
+    layout, offset = {}, 0
+    for name, data in sections.items():
+        layout[name] = (offset, len(data))
+        offset += len(data) + -len(data) % 4
+    header = json.dumps({'generation': generation, 'group': GROUP, 'sections': layout}).encode()
+    header += b' ' * (-(len(header) + 4) % 4)
+    with open(path, 'wb') as handle:
+        handle.write(struct.pack('<I', len(header)) + header)
+        for data in sections.values():
+            handle.write(data + bytes(-len(data) % 4))
+
+
 def write_archives(entries):
     def write(name, data):
         with open(OUT / 'archives' / name, 'wb') as handle:
@@ -273,6 +327,7 @@ def build():
     shutil.rmtree(OUT, ignore_errors=True)
     (OUT / 'archives').mkdir(parents=True)
     (OUT / 'objects').mkdir()
+    (OUT / 'lookup').mkdir()
     database(PUBLISHED, SERVED + LOCAL).close()
     db = database(OUT / 'db.sqlite', SERVED + LOCAL)
     db.execute('ATTACH ? AS old', (str(PUBLISHED),))
@@ -317,6 +372,7 @@ def build():
         for statement in statements(db):
             handle.write(statement + '\n')
     removed = [n for n, in db.execute('SELECT name FROM old.base EXCEPT SELECT name FROM main.base')]
+    pack(db, OUT / 'lookup' / str(previous + 1), previous + 1)
     db.close()
     with open(OUT / 'db.sqlite', 'rb') as source, gzip.open(OUT / 'state.sqlite.gz', 'wb', compresslevel=6) as target:
         shutil.copyfileobj(source, target)
