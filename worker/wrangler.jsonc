@@ -7,5 +7,6 @@
   "preview_urls": false,
   "routes": [{ "pattern": "vaur.butterfly.so", "custom_domain": true }],
   "d1_databases": [{ "binding": "DB", "database_name": "vaur", "database_id": "4ebe8491-2c9d-4a76-bff6-0625b99173dd" }],
-  "r2_buckets": [{ "binding": "BUCKET", "bucket_name": "vaur" }]
+  "r2_buckets": [{ "binding": "BUCKET", "bucket_name": "vaur" }],
+  "observability": { "logs": { "enabled": true, "invocation_logs": true } }
 }
