@@ -269,7 +269,7 @@ def fold(text):
 
 
 def pack(db, path, generation):
-    rows = db.execute('SELECT name, brief, info, descr, maintainer, submitter FROM main.pkg ORDER BY id').fetchall()
+    rows = db.execute('SELECT name, brief, info, descr, maintainer, submitter FROM main.pkg ORDER BY name COLLATE BINARY').fetchall()
     position = {name: index for index, (name, *_) in enumerate(rows)}
     lines = [f'{brief}\t{info}'.encode() for _, brief, info, *_ in rows]
     owners = sorted(range(len(rows)), key=lambda index: fold(rows[index][0]))

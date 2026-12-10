@@ -12,7 +12,7 @@ interface Header {
   sections: Record<string, [number, number]>
 }
 
-const lower = (text: string): string => text.replace(/[A-Z]+/g, (found) => found.toLowerCase())
+export const lower = (text: string): string => text.replace(/[A-Z]+/g, (found) => found.toLowerCase())
 
 const like = (pattern: string): RegExp =>
   new RegExp(`^${lower(pattern).replace(/[\\^$.*+?()[\]{}|/]/g, '\\$&').replace(/%/g, '.*').replace(/_/g, '.')}$`, 'su')
@@ -111,8 +111,7 @@ export class Lookup {
   }
 
   named(names: string[]): number[] {
-    const found = this.owned(names.map((name) => find(this.names, lower(name))).filter((hit) => hit >= 0))
-    return [...new Set(found)].sort((a, b) => a - b)
+    return this.owned(names.map((name) => find(this.names, lower(name))).filter((hit) => hit >= 0))
   }
 
   search(by: string, arg: string): number[] {

@@ -1,4 +1,4 @@
-import { Lookup } from './lookup.ts'
+import { Lookup, lower } from './lookup.ts'
 
 interface Env {
   DB: D1Database
@@ -54,7 +54,7 @@ function legacyArgs(query: string): string[] {
     if (key !== 'arg[]') break
     args.push(value)
   }
-  return args
+  return args.reverse()
 }
 
 const named = (by: string): boolean => by === 'name' || by === 'name-desc'
@@ -64,7 +64,7 @@ const indexed = (arg: string): boolean => /^[\x20-\x7e]{3,}$/.test(arg) && !/[%_
 async function indexedSearch(env: Store, by: string, arg: string): Promise<{ brief: string }[] | null> {
   if (!named(by) || !indexed(arg)) return null
   const phrase = `"${arg.replace(/"/g, '""')}"`
-  const sql = `SELECT brief FROM pkg WHERE id IN (SELECT rowid FROM search WHERE search MATCH ?1) ORDER BY id LIMIT ${MAX_RESULTS + 1}`
+  const sql = `SELECT brief FROM pkg WHERE id IN (SELECT rowid FROM search WHERE search MATCH ?1) ORDER BY name COLLATE BINARY LIMIT ${MAX_RESULTS + 1}`
   return env.DB.prepare(sql).bind(by === 'name' ? `name : ${phrase}` : phrase).all<{ brief: string }>().then(
     (found) => found.results,
     (error: Error) => {
@@ -95,7 +95,7 @@ async function search(env: Store, by: string, arg: string | undefined): Promise<
     provides: `(${related} OR name = ?1)`,
   }
   const where: string | undefined = clauses[by]
-  const sql = `SELECT brief FROM pkg WHERE ${where ?? related} ORDER BY +id LIMIT ${MAX_RESULTS + 1}`
+  const sql = `SELECT brief FROM pkg WHERE ${where ?? related} ORDER BY name COLLATE BINARY LIMIT ${MAX_RESULTS + 1}`
   const found = await indexedSearch(env, by, arg) ?? await (where && by !== 'provides'
     ? rows<{ brief: string }>(env, sql, arg)
     : rows<{ brief: string }>(env, sql, arg, by))
@@ -105,16 +105,18 @@ async function search(env: Store, by: string, arg: string | undefined): Promise<
 
 async function info(env: Store, args: unknown[]): Promise<string[]> {
   if (!args.length) throw new RpcError('No request type/data specified.')
-  if (env.data) {
-    const packages = env.data.named(args.filter((arg) => typeof arg === 'string' || typeof arg === 'number').map(String))
-    if (packages.length > MAX_RESULTS) throw new RpcError('Too many package results.')
-    return env.data.read(packages, 1)
-  }
-  const found = await rows<{ info: string }>(
-    env, `SELECT info FROM pkg WHERE name IN (SELECT value FROM json_each(?1)) ORDER BY id LIMIT ${MAX_RESULTS + 1}`,
-    JSON.stringify([...new Set(args)]))
-  if (found.length > MAX_RESULTS) throw new RpcError('Too many package results.')
-  return found.map((r) => r.info)
+  const names = args.filter((arg) => typeof arg === 'string' || typeof arg === 'number').map(String)
+  const results = env.data ? env.data.read(env.data.named(names), 1) : await infos(env, names)
+  if (results.length > MAX_RESULTS) throw new RpcError('Too many package results.')
+  return results
+}
+
+async function infos(env: Store, names: string[]): Promise<string[]> {
+  const found = await rows<{ name: string, info: string }>(
+    env, `SELECT name, info FROM pkg WHERE name IN (SELECT value FROM json_each(?1)) LIMIT ${MAX_RESULTS + 1}`,
+    JSON.stringify([...new Set(names)]))
+  const known = new Map(found.map((row) => [lower(row.name), row.info]))
+  return names.flatMap((name) => known.get(lower(name)) ?? [])
 }
 
 async function suggest(env: Store, table: 'pkg' | 'base', args: unknown[]): Promise<string> {
