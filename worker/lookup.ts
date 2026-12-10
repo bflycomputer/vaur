@@ -78,7 +78,7 @@ export class Lookup {
   private readonly bases: Table
   private readonly heads: Buffer
 
-  constructor(buffer: ArrayBuffer) {
+  constructor(buffer: ArrayBufferLike) {
     const length = new DataView(buffer).getUint32(0, true)
     const header = JSON.parse(Buffer.from(buffer, 4, length).toString()) as Header
     const span = (name: string): [number, number] => {

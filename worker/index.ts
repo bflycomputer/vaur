@@ -259,14 +259,16 @@ async function refresh(env: Store, ctx: ExecutionContext, origin: string): Promi
   const size = Number(cached?.headers.get('Content-Length'))
   const stored = cached?.body && size ? { body: cached.body, size } : await env.BUCKET.get(name)
   if (!stored) return
-  const buffer = new Uint8Array(stored.size)
-  let filled = 0
-  for await (const chunk of stored.body) {
-    buffer.set(chunk, filled)
-    filled += chunk.length
+  const reader = stored.body.getReader({ mode: 'byob' })
+  let buffer: ArrayBufferLike = new ArrayBuffer(stored.size)
+  for (let filled = 0; filled < stored.size;) {
+    const part: Uint8Array | undefined = (await reader.read(new Uint8Array(buffer, filled))).value
+    if (!part?.byteLength) return
+    buffer = part.buffer
+    filled += part.byteLength
   }
-  const loaded = new Lookup(buffer.buffer)
-  if (filled !== stored.size || loaded.generation !== live) return
+  const loaded = new Lookup(buffer)
+  if (loaded.generation !== live) return
   lookup = loaded
   load = `, load;dur=${Date.now() - started};desc=${cached && size ? 'cache' : 'bucket'}`
   if (!(cached && size)) {
