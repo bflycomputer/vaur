@@ -24,7 +24,6 @@ const IMMUTABLE = 'public, max-age=31536000, immutable'
 const CHECK = 30_000
 
 let lookup: Lookup | null = null
-let booting: Promise<void> | null = null
 let loading: Promise<void> = Promise.resolve()
 let load = ''
 let due = 0
@@ -248,15 +247,17 @@ async function generation(env: Store): Promise<number> {
   return found[0]?.value ?? 0
 }
 
-const pointer = (origin: string): Request => new Request(`${origin}/lookup/current`)
-
-async function open(env: Store, ctx: ExecutionContext, origin: string, wanted: number, bucket: boolean): Promise<void> {
+async function refresh(env: Store, ctx: ExecutionContext, origin: string): Promise<void> {
+  const live = await generation(env)
+  if (live <= (lookup?.generation ?? 0)) return
+  lookup = null
+  load = ''
   const started = Date.now()
-  const name = `lookup/${wanted}`
+  const name = `lookup/${live}`
   const key = new Request(`${origin}/${name}`)
   const cached = await caches.default.match(key)
   const size = Number(cached?.headers.get('Content-Length'))
-  const stored = cached?.body && size ? { body: cached.body, size } : bucket ? await env.BUCKET.get(name) : null
+  const stored = cached?.body && size ? { body: cached.body, size } : await env.BUCKET.get(name)
   if (!stored) return
   const buffer = new Uint8Array(stored.size)
   let filled = 0
@@ -265,27 +266,13 @@ async function open(env: Store, ctx: ExecutionContext, origin: string, wanted: n
     filled += chunk.length
   }
   const loaded = new Lookup(buffer.buffer)
-  if (filled !== stored.size || loaded.generation !== wanted) return
+  if (filled !== stored.size || loaded.generation !== live) return
   lookup = loaded
   load = `, load;dur=${Date.now() - started};desc=${cached && size ? 'cache' : 'bucket'}`
   if (!(cached && size)) {
     ctx.waitUntil(env.BUCKET.get(name).then((copy) =>
       copy && caches.default.put(key, new Response(copy.body, { headers: { 'Cache-Control': IMMUTABLE } }))))
   }
-}
-
-async function boot(env: Store, ctx: ExecutionContext, origin: string): Promise<void> {
-  const known = Number(await (await caches.default.match(pointer(origin)))?.text())
-  if (known) await open(env, ctx, origin, known, false)
-}
-
-async function refresh(env: Store, ctx: ExecutionContext, origin: string): Promise<void> {
-  const [live] = await Promise.all([generation(env), booting])
-  if (live <= (lookup?.generation ?? 0)) return
-  lookup = null
-  load = ''
-  await open(env, ctx, origin, live, true)
-  ctx.waitUntil(caches.default.put(pointer(origin), new Response(String(live), { headers: { 'Cache-Control': IMMUTABLE } })))
 }
 
 export default {
@@ -297,20 +284,13 @@ export default {
       BUCKET: bindings.BUCKET,
       data: lookup,
     }
-    booting ??= boot(env, ctx, url.origin).catch(() => {})
     if (Date.now() >= due) {
       due = Date.now() + CHECK
       loading = refresh(env, ctx, url.origin)
       ctx.waitUntil(loading)
     }
     if (!['GET', 'HEAD', 'POST'].includes(request.method)) return text('method not allowed\n', 405)
-    const called = /^\/rpc(\.php)?\/?$/.test(path) || RPC_PATH.test(path)
-    const git = path.match(GIT)
-    if (called || path.startsWith('/cgit/aur.git/plain/') || git?.[2] === 'info/refs') {
-      await booting
-      env.data = lookup
-    }
-    if (called) return rpc(request, env, url)
+    if (/^\/rpc(\.php)?\/?$/.test(path) || RPC_PATH.test(path)) return rpc(request, env, url)
     if (request.method === 'POST') return text('method not allowed\n', 405)
 
     if (path === '/state.json') {
@@ -330,6 +310,7 @@ export default {
       return text(blob, 200, { 'Content-Disposition': `inline; filename="${name}"` })
     }
 
+    const git = path.match(GIT)
     if (git) {
       const base = git[1] ?? ''
       const file = git[2] ?? ''
