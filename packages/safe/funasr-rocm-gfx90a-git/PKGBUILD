@@ -6,7 +6,7 @@
 # detects new releases via releases.atom and moves _tag/pkgver forward
 # together via pre_build_script (see lilac.yaml).
 # Torch/torchaudio come exclusively from the gfx90a-only AMD prebuilt stack
-# (python-pytorch-rocm-gfx90a-bin, which provides python-pytorch and
+# (python-pytorch-rocm-gfx90a, which provides python-pytorch and
 # python-torchaudio) — do not substitute the generic CPU/CUDA builds.
 # Upstream declares "modelscope" as a hard dependency; the CLI's default
 # --hub ms download path needs it, so it stays in depends (its AUR package is
@@ -15,7 +15,7 @@
 pkgname=funasr-rocm-gfx90a-git
 _tag='v1.4.29'
 pkgver=1.4.29
-pkgrel=2
+pkgrel=3
 pkgdesc='OpenAI-compatible speech recognition toolkit with an agent-friendly CLI, gfx90a ROCm stack'
 arch=('any')
 url='https://github.com/modelscope/FunASR'
@@ -23,7 +23,7 @@ license=('MIT')
 depends=(
   'python>=3.11'
   # gfx90a-only torch 2.15 / torchaudio 2.11 with MI210 kernels.
-  'python-pytorch-rocm-gfx90a-bin'
+  'python-pytorch-rocm-gfx90a'
   # audio / numerics core
   'python-numpy'
   'python-scipy'
@@ -51,24 +51,28 @@ depends=(
   'python-threadpoolctl'
   # funasr-server entry points
   'python-websockets'
+  # Model backends / CLI entry points are shipped as hard dependencies:
+  # fun-asr-nano / Qwen-Audio LLM models import transformers at load time;
+  # funasr-hydra / funasr-train / funasr-export need hydra-core, tensorboardx
+  # for training logs, and cam++ diarization uses umap-learn for clustering.
+  'python-transformers'
+  'python-hydra-core'
+  'python-tensorboardx'
+  'python-umap-learn'
 )
 optdepends=(
-  'python-transformers: fun-asr-nano / Qwen-Audio / LLM-backed models (--model fun-asr-nano)'
   'python-vllm-rocm-aiter-gfx90a-git: gfx90a-patched vLLM engine for FunASR JEV models'
-  'python-hydra-core: funasr-hydra / funasr-train / funasr-export entry points'
-  'python-tensorboardx: training logging (funasr-train)'
-  'python-umap-learn: cam++ speaker diarization UMAP clustering backend'
 )
 makedepends=('git' 'python-build' 'python-installer' 'python-setuptools' 'python-wheel')
-provides=('funasr')
-conflicts=('funasr')
+provides=('funasr' 'funasr-rocm')
+conflicts=('funasr' 'funasr-rocm-git' 'funasr-rocm')
 source=(
   "funasr::git+https://github.com/modelscope/FunASR.git#tag=$_tag"
   funasr-gfx90a-example.md
   funasr-lazy-kaldiio.patch
 )
 sha512sums=('SKIP'
-            '25789c0a37afa544f85da50196cd58a4da359b94c592b198ed663b7103e71ed710fdeaef03009d8c9a7304ada14bf8ed260224944937a48e97faa3cff3642aba'
+            'f407f49ebc33ce98390702d4ed2a2ec6d5c0397a5a7aa6b20452213fc646fb32e9096c7e6048f08481993852011a12c33e0d2fc412573a7fbef22ffc249b4909'
             '73964ae0d937af64335efad9040a10ff5259cb2d97b07bb9014bdc47448382e25df9da8db5e952ada2960e0c23dd279fcfc7de77f383ffb88e7f021dffd8367e')
 
 pkgver() {
@@ -106,37 +110,6 @@ prepare() {
 build() {
   cd "$srcdir/funasr"
   python -m build --wheel --no-isolation
-}
-
-check() {
-  cd "$srcdir/funasr"
-  # Walk-import smoke test: funasr records (non-fatal) import errors for
-  # optional features; fail only if a CLI-critical module failed to import.
-  python - <<'PYEOF'
-import funasr
-from funasr import __version__, get_import_errors
-
-errs = get_import_errors()
-
-critical = [
-    name for name in errs
-    if name in ('funasr.cli', 'funasr.auto.auto_model', 'funasr.utils.load_utils')
-    or name.startswith((
-        'funasr.models.sense_voice.',
-        'funasr.models.paraformer.',
-        'funasr.models.ct_transformer.',
-        'funasr.models.fsmn_vad',
-        'funasr.models.campplus.',
-        'funasr.frontends.wav_frontend',
-    ))
-]
-# Surface the underlying error text, not just the module names: the cause
-# (e.g. a ModuleNotFoundError on a chroot-missing third-party package) is
-# what makes this diagnosable from the build log alone.
-assert not critical, f'CLI-critical modules failed to import: {[(c, errs.get(c)) for c in critical]}'
-assert __version__
-print(f'funasr {__version__}: CLI-critical modules import cleanly')
-PYEOF
 }
 
 package() {

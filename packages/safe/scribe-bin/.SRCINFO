@@ -1,6 +1,6 @@
 pkgbase = scribe-bin
 	pkgdesc = A native GNOME Markdown editor that renders your document as you type (upstream binary)
-	pkgver = 0.3.50
+	pkgver = 0.3.54
 	pkgrel = 1
 	url = https://github.com/gnacho/scribe
 	arch = x86_64
@@ -17,13 +17,13 @@ pkgbase = scribe-bin
 	depends = libadwaita>=1.5
 	depends = libgcc
 	depends = pango
-	provides = scribe=0.3.50
+	provides = scribe=0.3.54
 	conflicts = scribe
 	conflicts = scribe-git
-	noextract = scribe_0.3.50-1_amd64.deb
+	noextract = scribe_0.3.54-1_amd64.deb
 	options = !strip
 	options = !debug
-	source = https://github.com/gnacho/scribe/releases/download/v0.3.50/scribe_0.3.50-1_amd64.deb
-	sha256sums = c0b35de0311e4d7d04555d3bf9ca1bd14184b4241143f56982ee6264135f24d0
+	source = https://github.com/gnacho/scribe/releases/download/v0.3.54/scribe_0.3.54-1_amd64.deb
+	sha256sums = f507715d5eede20eeae806f7bad1b9cdbaeef9bf47f24df549af81bba572c33e
 
 pkgname = scribe-bin

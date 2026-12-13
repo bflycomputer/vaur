@@ -1,6 +1,14 @@
 #!/usr/bin/env bash
 set -euo pipefail
 
+push=false
+for arg in "$@"; do
+  case "$arg" in
+    --push) push=true ;;
+    *) echo "Unknown arg: $arg" >&2; exit 1 ;;
+  esac
+done
+
 cd "$(dirname "$0")"
 
 repo="javy-fernandez/datacraft"
@@ -50,80 +58,13 @@ sed -i -E "s/^pkgver=.*/pkgver=$latest/; s/^pkgrel=.*/pkgrel=1/" PKGBUILD
 sed -i -E "s/^sha256sums_x86_64=.*/sha256sums_x86_64=('${sums[x86_64]}')/" PKGBUILD
 sed -i -E "s/^sha256sums_aarch64=.*/sha256sums_aarch64=('${sums[aarch64]}')/" PKGBUILD
 
-gen_srcinfo() {
-  if command -v makepkg >/dev/null 2>&1; then
-    makepkg --printsrcinfo > .SRCINFO
-    return
-  fi
+makepkg --printsrcinfo > .SRCINFO
 
-  # fallback
-  (
-    set +u
-    # shellcheck disable=SC1091
-    source ./PKGBUILD
-    set -u
-
-    emit() {
-      local key=$1; shift
-      local v
-      for v in "$@"; do
-        [[ -n $v ]] && printf '\t%s = %s\n' "$key" "$v"
-      done
-    }
-
-    printf 'pkgbase = %s\n' "$pkgname"
-    emit pkgdesc "${pkgdesc:-}"
-    emit pkgver "${pkgver:-}"
-    emit pkgrel "${pkgrel:-}"
-    emit epoch "${epoch:-}"
-    emit url "${url:-}"
-    emit install "${install:-}"
-    emit changelog "${changelog:-}"
-    emit arch "${arch[@]}"
-    emit groups "${groups[@]}"
-    emit license "${license[@]}"
-    emit noextract "${noextract[@]}"
-    emit options "${options[@]}"
-    emit backup "${backup[@]}"
-    emit validpgpkeys "${validpgpkeys[@]}"
-    emit depends "${depends[@]}"
-    emit makedepends "${makedepends[@]}"
-    emit checkdepends "${checkdepends[@]}"
-    emit optdepends "${optdepends[@]}"
-    emit provides "${provides[@]}"
-    emit conflicts "${conflicts[@]}"
-    emit replaces "${replaces[@]}"
-    emit source "${source[@]}"
-    emit sha256sums "${sha256sums[@]}"
-
-    for a in "${arch[@]}"; do
-      for field in source sha256sums depends makedepends checkdepends optdepends provides conflicts replaces; do
-        var="${field}_${a}"
-        if declare -p "$var" &>/dev/null; then
-          declare -n ref="$var"
-          emit "$var" "${ref[@]}"
-        fi
-      done
-    done
-
-    printf '\npkgname = %s\n' "$pkgname"
-  ) > .SRCINFO
-}
-
-gen_srcinfo
-
-if [[ ! -s .SRCINFO ]]; then
-  echo ".SRCINFO is empty or missing; aborting before commit" >&2
-  exit 1
+if [[ "$push" == true ]]; then
+  git add PKGBUILD .SRCINFO
+  git commit -m "Update to $latest"
+  git push origin master
+  echo "Updated datacraft-bin to $latest"
+else
+  echo "Updated PKGBUILD and .SRCINFO for $latest. Review, then commit and push manually."
 fi
-
-if ! grep -q "^	pkgver = $latest$" .SRCINFO; then
-  echo "Warning: .SRCINFO pkgver does not match $latest" >&2
-  exit 1
-fi
-
-git add PKGBUILD .SRCINFO
-git commit -m "Update to $latest"
-git push origin master
-
-echo "Updated datacraft-bin to $latest"

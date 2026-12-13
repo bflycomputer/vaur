@@ -3,7 +3,7 @@
 # Anthropic's signed apt repo, for Arch / Artix / Aegix Linux.
 pkgname=claude-desktop-aegix-bin
 _pkgname=claude-desktop
-pkgver=18.35363.2
+pkgver=19.9903.1
 pkgrel=1
 pkgdesc="Desktop application for Claude.ai (official Linux build, repackaged for Arch/Artix/Aegix)"
 arch=('x86_64' 'aarch64')
@@ -29,8 +29,8 @@ source_x86_64=("${_pkgname}_${pkgver}_amd64.deb::${_repo}/${_pkgname}_${pkgver}_
 source_aarch64=("${_pkgname}_${pkgver}_arm64.deb::${_repo}/${_pkgname}_${pkgver}_arm64.deb")
 noextract=("${_pkgname}_${pkgver}_amd64.deb" "${_pkgname}_${pkgver}_arm64.deb")
 sha256sums=('SKIP')
-sha256sums_x86_64=('524f1235f3d5b49bcd7351569def75c5744155d81db4f1c2d05c42e94f40ea40')
-sha256sums_aarch64=('78c94bee0a4a305dccc7eaef58f746c52f2d3db9631105e335d509a6973915c9')
+sha256sums_x86_64=('8b615bee7356063648abccaf8e8213bfd0bea095f57fb25415d0ab207a333ae3')
+sha256sums_aarch64=('7bf6ae490c122f41d1ee5a7af7d4c035e87c44eebe346baab8e19bc2153194c0')
 
 prepare() {
   local _debarch=amd64

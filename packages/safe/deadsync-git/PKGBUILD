@@ -12,6 +12,19 @@ depends=(
     'libudev.so'
     'libasound.so'
     'hicolor-icon-theme'
+    'libxcb'
+    'libdbus-1.so'
+    # dlopen'd by winit; X11 is the fallback even in Wayland sessions
+    'libx11'
+    'libxcursor'
+    'libxi'
+    'libxkbcommon-x11'
+)
+optdepends=(
+    'wayland: native Wayland session support'
+    'libpulse: PulseAudio audio backend'
+    'jack: JACK audio backend'
+    'zenity: folder picker when the XDG portal is unavailable'
 )
 makedepends=(
     'cargo'
@@ -20,13 +33,12 @@ makedepends=(
     'vulkan-headers'
     'pkg-config'
     'git'
-    'rsync'
 )
 options=('!lto' '!debug' '!strip')
 install="${pkgname}.install"
 
-pkgver=0.6.0.r2.g85a4b85    # placeholder — always overwritten by pkgver()
-pkgrel=1
+pkgver=0.6.1641.r0.g170e3e1    # placeholder — always overwritten by pkgver()
+pkgrel=3
 
 source=("${pkgname}::git+https://github.com/pnn64/deadsync.git")
 sha256sums=('SKIP')
@@ -56,6 +68,9 @@ build() {
     export RUSTUP_TOOLCHAIN=stable
     export CARGO_TARGET_DIR=target
     unset CFLAGS CXXFLAGS
+    # aws-lc-sys auto-adopts a system AWS-LC; -L/usr/lib from libdbus-sys then
+    # resolves -lcrypto to OpenSSL and the link fails. Build the vendored copy.
+    export AWS_LC_SYS_USE_SYSTEM=0
 
     export RUSTFLAGS="${RUSTFLAGS} \
         --remap-path-prefix=${srcdir}=/build/source \
@@ -73,29 +88,19 @@ package() {
     install -Dm755 "target/release/deadsync" \
         "${pkgdir}/opt/deadsync/deadsync"
 
-    # Copy all game data using rsync with a denylist so future additions
-    # (songs, courses, new asset dirs) are included automatically.
-    rsync -a --no-links \
-        --exclude=src \
-        --exclude=target \
-        --exclude=.git \
-        --exclude=.github \
-        --exclude=tests \
-        --exclude=docs \
-        --exclude=scripts \
-        --exclude=portable.txt \
-        --exclude=Cargo.toml \
-        --exclude=Cargo.lock \
-        --exclude=build.rs \
-        --exclude=flake.nix \
-        --exclude=flake.lock \
-        --exclude=.editorconfig \
-        --exclude=.gitignore \
-        --exclude=TRANSLATION_STATUS.md \
-        . "${pkgdir}/opt/deadsync/"
+    # Same file set as upstream's scripts/package-linux-release.sh, minus
+    # portable.txt, so source and -bin installs are interchangeable.
+    cp -r assets songs courses README.md LICENSE "${pkgdir}/opt/deadsync/"
 
     install -Dm755 /dev/stdin "${pkgdir}/usr/bin/deadsync" <<'EOF'
 #!/bin/sh
+# Packaged installs update through pacman; keep the in-game installer off.
+ini="${XDG_DATA_HOME:-$HOME/.local/share}/deadsync/deadsync.ini"
+if [ ! -e "$ini" ]; then
+    mkdir -p "${ini%/*}" && printf '[Options]\nUpdaterInstallEnabled=0\n' > "$ini"
+elif ! grep -qx 'UpdaterInstallEnabled=0' "$ini"; then
+    sed -i --follow-symlinks '/^UpdaterInstallEnabled[[:space:]]*=/d; /^\[Options\]/a UpdaterInstallEnabled=0' "$ini"
+fi
 exec /opt/deadsync/deadsync "$@"
 EOF
 

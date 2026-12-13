@@ -2,9 +2,9 @@
 # Maintainer: Daniel Lee Harple <git@dlh.dev>
 
 pkgname='vedi-bin'
-pkgver=2.13.1
+pkgver=2.16.0
 pkgrel=1
-pkgdesc='Pager for colored text; select with the keyboard and copy'
+pkgdesc='Fast pager for reading, selecting and copying text with the keyboard or mouse'
 url='https://github.com/dlh/vedi'
 arch=('aarch64' 'x86_64')
 license=('GPL-3.0-only')
@@ -13,10 +13,10 @@ conflicts=('vedi')
 depends=('gcc-libs' 'glibc')
 
 source_aarch64=("${pkgname}_${pkgver}_aarch64.tar.gz::https://github.com/dlh/vedi/releases/download/v${pkgver}/vedi_${pkgver}_linux_arm64.tar.gz")
-sha256sums_aarch64=('f39feb5dbb85f61dd241d81281087c64ae9543ec1a8ffb213a0dacbe132002d6')
+sha256sums_aarch64=('21702b5b9a0a3be64a33831500e8a1d4baf4e05696d2732f62a1214766e980a0')
 
 source_x86_64=("${pkgname}_${pkgver}_x86_64.tar.gz::https://github.com/dlh/vedi/releases/download/v${pkgver}/vedi_${pkgver}_linux_amd64.tar.gz")
-sha256sums_x86_64=('eed3a5598c6d4d75b018fc062f039193ea70e572467e1adbe130dfe5276b294c')
+sha256sums_x86_64=('898cb448ac3ff998bc6059615175b80fb2b0f47c5c022cc9d16f22656b63a108')
 
 package() {
   install -Dm755 vedi "${pkgdir}/usr/bin/vedi"

@@ -1,6 +1,6 @@
 pkgbase = python-unsloth-zoo
 	pkgdesc = Utility functions for Unsloth fine-tuning framework
-	pkgver = 2026.11.13
+	pkgver = 2026.12.6
 	pkgrel = 1
 	url = https://github.com/unslothai/unsloth-zoo
 	arch = any
@@ -42,7 +42,7 @@ pkgbase = python-unsloth-zoo
 	depends = python-peft>=0.18.0
 	depends = python-peft<1
 	depends = python-trl>=0.18.2
-	depends = python-trl<=1.19.0
+	depends = python-trl<=1.20.0
 	depends = python-huggingface-hub>=0.34
 	depends = python-huggingface-hub<1:3
 	depends = python-hf-transfer
@@ -59,12 +59,12 @@ pkgbase = python-unsloth-zoo
 	optdepends = python-bitsandbytes: 4-bit/8-bit quantization and LoRA merging
 	optdepends = python-fastapi: diffusion-studio HTTP service
 	optdepends = uvicorn: diffusion-studio HTTP service
-	source = unsloth-zoo-fc41a2466be324eb86b866dd4d04b2f8960a5024.tar.gz::https://github.com/unslothai/unsloth-zoo/archive/fc41a2466be324eb86b866dd4d04b2f8960a5024.tar.gz
-	source = unsloth-78eece71b32af0ef9cb351ebae0999e34b33c5ff.tar.gz::https://github.com/unslothai/unsloth/archive/78eece71b32af0ef9cb351ebae0999e34b33c5ff.tar.gz
+	source = unsloth-zoo-18ac4ff93e91fd422675d1814e73b0c64e530514.tar.gz::https://github.com/unslothai/unsloth-zoo/archive/18ac4ff93e91fd422675d1814e73b0c64e530514.tar.gz
+	source = unsloth-339a5c8d1218c3ce7ba711466228466c8357ea16.tar.gz::https://github.com/unslothai/unsloth/archive/339a5c8d1218c3ce7ba711466228466c8357ea16.tar.gz
 	source = preserve-installed-triton.patch
 	source = arch-torchvision-pair.patch
-	sha256sums = 391cc83d48482dee6f81728502905dddcfc0ad4c9b495ffb50a9aafafc8fbebf
-	sha256sums = 6628ebb16b46932dc408152c82d002650e188cdde36d40f87dbc384b5b7e83fd
+	sha256sums = 4d30cda804ede8d87e3c0be32d621e246f40d859078d88af388cae614e51b3bd
+	sha256sums = 4b4aeffb7e4b26e73d37b9d6455dda6005c41da5791286a08ee450495485525c
 	sha256sums = 35fe50103cf0bda8c86bb705d14d7035abc8775a745fa9e252897138970e6de0
 	sha256sums = 6f76ab18ae09ee637f89058bedafcf3c031f31e289922e78e23d83af9c3b4fba
 

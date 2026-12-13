@@ -1,6 +1,6 @@
 pkgbase = yolorouter-bin
 	pkgdesc = Self-hosted OpenAI-compatible LLM gateway with multi-provider failover
-	pkgver = 0.3.0
+	pkgver = 0.3.2
 	pkgrel = 1
 	url = https://github.com/yolorouter/yolorouter
 	arch = x86_64
@@ -10,9 +10,9 @@ pkgbase = yolorouter-bin
 	provides = yolorouter
 	conflicts = yolorouter
 	options = !debug
-	source_x86_64 = yolorouter-bin-0.3.0-x86_64.tar.gz::https://github.com/yolorouter/yolorouter/releases/download/v0.3.0/yolorouter_v0.3.0_linux_amd64.tar.gz
-	sha256sums_x86_64 = 6536bc7d43c9f179cd4ae5d53d1347555eb268e0a9f96fa95a85bc7c175b1350
-	source_aarch64 = yolorouter-bin-0.3.0-aarch64.tar.gz::https://github.com/yolorouter/yolorouter/releases/download/v0.3.0/yolorouter_v0.3.0_linux_arm64.tar.gz
-	sha256sums_aarch64 = 8852b63eb8dbd04351befe03f7dfdcb3f81973fb38a313a4d6c6091f6a2b31e0
+	source_x86_64 = yolorouter-bin-0.3.2-x86_64.tar.gz::https://github.com/yolorouter/yolorouter/releases/download/v0.3.2/yolorouter_v0.3.2_linux_amd64.tar.gz
+	sha256sums_x86_64 = 2eb5570c4c46823f6a4a0fb47effed0502a7ef10b7d02d8b6e00df30dc644533
+	source_aarch64 = yolorouter-bin-0.3.2-aarch64.tar.gz::https://github.com/yolorouter/yolorouter/releases/download/v0.3.2/yolorouter_v0.3.2_linux_arm64.tar.gz
+	sha256sums_aarch64 = 3f0af11ab34d93864ebc8c9a00049ce2d100d2c43fd7854db08dd9c687380a6f
 
 pkgname = yolorouter-bin

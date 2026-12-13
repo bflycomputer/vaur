@@ -1,6 +1,6 @@
 pkgbase = pgschema-bin
 	pkgdesc = Declarative schema migration CLI for Postgres (Terraform-style)
-	pkgver = 1.15.0
+	pkgver = 2.0.1
 	pkgrel = 1
 	url = https://github.com/pgplex/pgschema
 	arch = x86_64
@@ -8,9 +8,9 @@ pkgbase = pgschema-bin
 	license = Apache-2.0
 	provides = pgschema
 	conflicts = pgschema
-	source_x86_64 = pgschema-bin-1.15.0-x86_64::https://github.com/pgplex/pgschema/releases/download/v1.15.0/pgschema-1.15.0-linux-amd64
-	sha256sums_x86_64 = 51a5315cf8f27ab8bc3379aa29f0a8eed1aa73b8fa7e1f4fb1f1e303bc6481bb
-	source_aarch64 = pgschema-bin-1.15.0-aarch64::https://github.com/pgplex/pgschema/releases/download/v1.15.0/pgschema-1.15.0-linux-arm64
-	sha256sums_aarch64 = b9372db102c048e65f56ffe3294b2a6d8fab197db58a963da2d6fa659085e599
+	source_x86_64 = pgschema-bin-2.0.1-x86_64::https://github.com/pgplex/pgschema/releases/download/v2.0.1/pgschema-2.0.1-linux-amd64
+	sha256sums_x86_64 = de5999f118e9b504b38d4edf0185b889865d406ac6594128ade0c08b94fec2ea
+	source_aarch64 = pgschema-bin-2.0.1-aarch64::https://github.com/pgplex/pgschema/releases/download/v2.0.1/pgschema-2.0.1-linux-arm64
+	sha256sums_aarch64 = 5fcf4c6a3fc9b6ec8ab3d9eb60f4c30943e034136f9a6acbaa32b5dffd5b9d4c
 
 pkgname = pgschema-bin

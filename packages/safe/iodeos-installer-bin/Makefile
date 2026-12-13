@@ -2,7 +2,7 @@
 all: upgrade build verify
 
 init:
-	yay -S --needed devtools nvchecker namcap
+	yay -S --needed devtools nvchecker namcap shellcheck
 
 clean:
 	while read f; do rm -r $$f &>/dev/null || :; done < .gitignore
@@ -27,4 +27,4 @@ verify:
 	namcap PKGBUILD *.pkg.tar.zst
 
 release:
-	pkgctl release
+	git add . && git commit -m "Bump to version " -e && git push

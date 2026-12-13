@@ -4,15 +4,15 @@
 # shellcheck shell=bash disable=SC2034,SC2154,SC2164
 
 pkgname=hornero-config
-pkgver=0.14.0
+pkgver=0.15.0
 pkgrel=1
 pkgdesc="HorneroOS curated desktop defaults: Hornero Signal themes, compositor, terminal, GTK/Qt, fonts, XDG handlers"
 arch=('any')
 url="https://github.com/HorneroOS/config"
-license=('MIT' 'CC-BY-2.0' 'LicenseRef-owner-curated-unverified')
-# LicenseRef-owner-curated-unverified: 54 owner-curated wallpapers ship with
-# license unknown / unverified (see wallpaper-collection.json); only the
-# three CC-BY-2.0 photographs in wallpaper-provenance.json are verified.
+license=('MIT' 'CC-BY-2.0')
+# Wallpaper licenses: the 2 procedural Hornero Signal SVG wallpapers in
+# assets/brand/wallpaper/ are MIT, and the 3 Argentine photographs in
+# assets/wallpapers/ (see wallpaper-provenance.json) are CC-BY-2.0.
 # python: lib/hornero/signal_theme.py + signal_render.py render every native
 # theme format from the schema-v2 roles at apply time (stdlib only).
 # ttf-ibm-plex: RFC 0001 §3.3 families (IBM Plex Sans / Mono / Sans Condensed)
@@ -83,7 +83,7 @@ optdepends=(
 # AUR chroot builds identical to local packaging/ builds.
 install=hornero-config.install
 backup=('etc/wireplumber/wireplumber.conf.d/51-hornero-bluetooth.conf')
-source=("config::git+https://github.com/HorneroOS/config.git#commit=8942bc3b10916bbb53c6e99e3c99a34acfce6837")
+source=("config::git+https://github.com/HorneroOS/config.git#commit=aa177af694a54db4f3c06a29ceb4103b97db739c")
 sha256sums=('SKIP')
 
 # Locate the checkout root both when building from a local clone
@@ -364,6 +364,16 @@ package() {
   install -dm755 "$pkgdir/usr/share/hornero/nests"
   install -m644 "$nests_dir"/*.json "$pkgdir/usr/share/hornero/nests/"
 
+  # Hornero Visual Personalities (schema v1) ship alongside nests under
+  # /usr/share/hornero/personalities.
+  local personalities_dir="$stage/.local/share/hornero/personalities"
+  if [[ ! -d "$personalities_dir" || ! -f "$personalities_dir/personalities.json" || ! -f "$personalities_dir/personalities.schema.json" ]]; then
+    echo "error: staged Hornero personalities catalogue is missing" >&2
+    return 1
+  fi
+  install -dm755 "$pkgdir/usr/share/hornero/personalities"
+  install -m644 "$personalities_dir"/*.json "$pkgdir/usr/share/hornero/personalities/"
+
   # Brand identity (vector sources only, never binaries). This block owns
   # /usr/share/hornero/brand exclusively. Coordination: config-gtk work owns
   # desktop/gtk-theme* + /usr/share/themes — this block touches neither.
@@ -448,6 +458,12 @@ package() {
   # is what horneroctl config materialize resolves on packaged installs.
   install -Dm755 "$repo_root/scripts/seed-user.sh" \
     "$pkgdir/usr/share/hornero/seed-user.sh"
+
+  # Ship official Minisign public trust keys for horneroctl plugin verification.
+  install -Dm644 "$repo_root/keys/plugins-catalog.pub" \
+    "$pkgdir/etc/hornero/plugins-catalog.pub"
+  install -Dm644 "$repo_root/keys/registry.pub" \
+    "$pkgdir/etc/hornero/registry.pub"
 
   # Ship the license alongside the payload for offline inspection.
   install -Dm644 "$repo_root/LICENSE" \

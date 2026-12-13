@@ -1,0 +1,24 @@
+pkgbase = nordlayer-bin
+	pkgdesc = Proprietary secure network access client for Linux
+	pkgver = 3.6.1
+	pkgrel = 1
+	url = https://nordlayer.com
+	install = nordlayer-bin.install
+	arch = x86_64
+	license = custom:commercial
+	depends = bash
+	depends = hicolor-icon-theme
+	depends = libcap
+	depends = libcap-ng
+	provides = nordlayer
+	conflicts = nordvpnteams-bin
+	conflicts = nordlayer
+	replaces = nordvpnteams-bin
+	options = !strip
+	options = !emptydirs
+	backup = etc/default/nordlayer
+	backup = etc/nordlayer/config.hcl
+	source_x86_64 = https://downloads.nordlayer.com/linux/latest/debian/pool/main/nordlayer_3.6.1_amd64.deb
+	sha256sums_x86_64 = 67d0b07e2fbffa3a3813adbf5659063285b4f5d642744c4499adca196352a062
+
+pkgname = nordlayer-bin

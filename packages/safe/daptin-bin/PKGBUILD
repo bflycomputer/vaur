@@ -1,7 +1,7 @@
 # Maintainer: Amir Husayn Panahifar <ahp@panahifar.ir>
 
 pkgname=daptin-bin
-pkgver=0.13.75
+pkgver=0.13.82
 pkgrel=1
 pkgdesc="Self-hosted application server for schema-driven APIs, identity, files, automation, integrations, realtime, metering, and protocols"
 arch=('x86_64' 'aarch64')
@@ -14,8 +14,8 @@ options=('!debug')
 _dl="${url}/releases/download/v${pkgver}"
 source_x86_64=("${pkgname}-${pkgver}-x86_64.tar.gz::${_dl}/daptin-v${pkgver}-linux-amd64.tar.gz")
 source_aarch64=("${pkgname}-${pkgver}-aarch64.tar.gz::${_dl}/daptin-v${pkgver}-linux-arm64.tar.gz")
-sha256sums_x86_64=('397a612fffa310f85a084db9b27551779808eb795e38f0ef983c040046ba4076')
-sha256sums_aarch64=('e80c1bbf7a8a62885e770df9b3aadf9c54e51156eaa7087da4daaaa5372e9bde')
+sha256sums_x86_64=('888865b72d6892137364f6476c98bf2cb887ebc366e52c04453824de7b948d1d')
+sha256sums_aarch64=('d864561f2e2ad192b4a5c073c6fd35b1265927c3a8d134ad2da5c890b11c2093')
 
 package() {
   install -Dm755 "./daptin" "${pkgdir}/usr/bin/daptin"

@@ -1,7 +1,7 @@
 # Maintainer: Amir Husayn Panahifar <ahp@panahifar.ir>
 
 pkgname=procoder-bin
-pkgver=3.14.0
+pkgver=3.15.0
 pkgrel=1
 pkgdesc="Senior-developer discipline for AI coding agents"
 arch=('x86_64' 'aarch64')
@@ -15,8 +15,8 @@ source=("${pkgname}-${pkgver}-LICENSE::https://raw.githubusercontent.com/azrtydx
 source_x86_64=("${pkgname}-${pkgver}-x86_64::${_dl}/procoder-linux-amd64")
 source_aarch64=("${pkgname}-${pkgver}-aarch64::${_dl}/procoder-linux-arm64")
 sha256sums=('c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4')
-sha256sums_x86_64=('8b9c21a906a2926431e632a871218057af682ee157e45bfd4e08abba5c420263')
-sha256sums_aarch64=('d3360384475f4db867d2dabf5bf7d892cd64ebd1f15b4b2542feb59e1ae11b5f')
+sha256sums_x86_64=('1d1b6b11bf55ebe17bdc1dee704bbcd9580a757cd33dbe4b71b633a8c3c305d0')
+sha256sums_aarch64=('768a858002d4409aef281ea51c4c23287670af6b9def61a535c56b313fc8ffea')
 
 package() {
   install -Dm755 "${pkgname}-${pkgver}-${CARCH}" "${pkgdir}/usr/bin/procoder"

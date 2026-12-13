@@ -1,8 +1,8 @@
 # Maintainer: Smoolak <smoolak@gmail.com>
 
 pkgname=python-crewai-cli
-pkgver=1.15.50
-pkgrel=1
+pkgver=1.15.52
+pkgrel=2
 pkgdesc="CLI for CrewAI: scaffold, run, deploy and manage AI agent crews"
 arch=('any')
 url="https://github.com/crewAIInc/crewAI"
@@ -40,8 +40,8 @@ checkdepends=('python-pytest')
 _archive="crewAI-$pkgver"
 source=("$pkgname-$pkgver.tar.gz::$url/archive/refs/tags/$pkgver.tar.gz"
         textual-runtime.patch check-textual-runtime.py)
-sha256sums=('ffd39485f7078616eaad9577c7389ea7eb9f96ca10b2592f9c86a3441edaf0a1'
-            'e92512e9fb5f7934a041651ce76e36b799cb55cdac86459fd187893434db017f'
+sha256sums=('0eea050e757e0142ccba1d0b59b4a468c5e225b47f74ae6b39e1ce64a6484441'
+            '2126409a8d9d77a4319ab3973dfc2e95c0d95c919184f94527e4a2ba6a033979'
             'fa7e5b5bbd68aebaa49fc2dd15d731c467a2adc46a4ca2bd17fda47400ea8585')
 
 prepare() {
@@ -97,6 +97,7 @@ main_integration = [
     "test_valid_json_crew_project_passes",
     "test_json_task_agent_mismatch_is_error",
     "test_json_runtime_fields_are_deploy_errors",
+    "test_json_crew_reports_project_metadata_before_invalid_json",
 ]
 # These agent cases load or import the generated agent through main crewai.
 agent_integration = [

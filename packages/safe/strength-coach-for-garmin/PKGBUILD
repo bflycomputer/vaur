@@ -1,5 +1,5 @@
 pkgname=strength-coach-for-garmin
-pkgver=5.8.4
+pkgver=5.11.0
 pkgrel=1
 pkgdesc='Sync your devices and track your strength training'
 arch=('x86_64')
@@ -14,9 +14,9 @@ sha256sums=(
 )
 
 depends=('libnotify' 'sudo' 'webkit2gtk-4.1' 'xdg-utils' 'zlib-ng-compat')
-makedepends=('mold' 'npm' 'pnpm' 'python-toml' 'python-yaml' 'rust>=1:1.100' 'sccache')
+makedepends=('clang' 'just' 'llvm' 'mold' 'npm' 'pnpm' 'python-toml' 'python-yaml' 'rust>=1:1.100' 'sccache')
 
-conflicts=('garmin-tracker-rs' 'strength-tracker-rs')
+conflicts=("${pkgname}-git" 'garmin-tracker-rs' 'strength-tracker-rs')
 replaces=('garmin-tracker-rs' 'strength-tracker-rs')
 
 install=${pkgname}.install
@@ -33,16 +33,13 @@ build() {
     export RUSTFLAGS="-C link-arg=-fuse-ld=mold"
   fi
 
-  # Profile of the tests, committed by `make publish` when it has cargo-pgo, if this rustc reads it
+  # PGO profile committed by `just publish`, if this rustc reads it
   export RUSTFLAGS="$RUSTFLAGS $(resources/packaging/pgo_flags.sh)"
 
-  make build
+  just build
 }
 
 package() {
   cd "$srcdir/${pkgname}/src-tauri/target/release/bundle/deb"
   cp -a Strength\ Coach\ for\ Garmin_${pkgver}_*/data/* "${pkgdir}"
-
-  cd "$srcdir/${pkgname}/resources/linux"
-  install -Dm555 strength-coach-for-garmin-launcher.sh "$pkgdir/usr/share/strength-coach-for-garmin/strength-coach-for-garmin-launcher.sh"
 }

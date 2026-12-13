@@ -1,6 +1,6 @@
 pkgbase = mqvpn-bin
 	pkgdesc = Multipath VPN using MASQUE CONNECT-IP (RFC 9484) and Multipath QUIC (prebuilt binary)
-	pkgver = 0.21.0
+	pkgver = 0.23.0
 	pkgrel = 1
 	url = https://github.com/mp0rta/mqvpn
 	arch = x86_64
@@ -13,9 +13,9 @@ pkgbase = mqvpn-bin
 	conflicts = mqvpn
 	options = !strip
 	options = !debug
-	source_x86_64 = https://github.com/mp0rta/mqvpn/releases/download/v0.21.0/mqvpn_0.21.0_amd64.tar.gz
-	sha256sums_x86_64 = 07ac665c5dd215246bc4c5a8405ccfdb3c72812ae69d507e44b0cb77c5933b98
-	source_aarch64 = https://github.com/mp0rta/mqvpn/releases/download/v0.21.0/mqvpn_0.21.0_arm64.tar.gz
-	sha256sums_aarch64 = b3e4fd204c106474c64769793f1533e19538028fe585c2614ba616df483fbd9e
+	source_x86_64 = https://github.com/mp0rta/mqvpn/releases/download/v0.23.0/mqvpn_0.23.0_amd64.tar.gz
+	sha256sums_x86_64 = 1014c1aa482c11c90de164993ee3090bab168beec0301234cb1e2f96d068a172
+	source_aarch64 = https://github.com/mp0rta/mqvpn/releases/download/v0.23.0/mqvpn_0.23.0_arm64.tar.gz
+	sha256sums_aarch64 = 8d5292242984f67fd4b9259e91de85440b229c45f34187875b6bee1afaa1a354
 
 pkgname = mqvpn-bin

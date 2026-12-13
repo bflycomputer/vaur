@@ -1,0 +1,20 @@
+pkgbase = gh-projections-bin
+	pkgdesc = Map the systems inside a codebase and review how a change reshapes them
+	pkgver = 0.5.0
+	pkgrel = 1
+	url = https://github.com/githubnext/projections
+	arch = x86_64
+	arch = aarch64
+	license = MIT
+	depends = git
+	provides = gh-projections
+	provides = projections
+	conflicts = gh-projections
+	conflicts = projections
+	options = !strip
+	source_x86_64 = projections-cli-x86_64-v0.5.0.tar.xz::https://github.com/githubnext/projections/releases/download/v0.5.0/projections-cli-x86_64-unknown-linux-musl.tar.xz
+	sha256sums_x86_64 = 8956174cbc748556e7567ace484b48b1d524e62e7f826e7e5cd5090e27f20856
+	source_aarch64 = projections-cli-aarch64-v0.5.0.tar.xz::https://github.com/githubnext/projections/releases/download/v0.5.0/projections-cli-aarch64-unknown-linux-musl.tar.xz
+	sha256sums_aarch64 = 68ab1577d21d66de3b8595a3c05ff04344908966e93004615bf16a9f2d777a2a
+
+pkgname = gh-projections-bin

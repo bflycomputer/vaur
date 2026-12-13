@@ -1,4 +1,3 @@
-#!/usr/bin/env python3
 """Launch and manage a versioned ComfyUI instance."""
 
 import json
@@ -20,7 +19,7 @@ from typing import Any, NoReturn
 import yaml
 
 PROJECT_NAME = "comfykick"
-PROJECT_VERSION = "v1.9.2"
+PROJECT_VERSION = "v1.9.3"
 PROJECT_DIR = Path(__file__).resolve().parent
 
 COMFYUI_REPO = "Comfy-Org/ComfyUI"
@@ -208,10 +207,7 @@ def _parse_extra_paths(
 ) -> list[tuple[str, Path, bool]]:
     """Parse ``config['extra_model_paths_yaml']``.
 
-    Mirrors ComfyUI's ``utils.extra_config.load_extra_path_config``: every
-    section is honored, ``base_path`` is expanded and resolved against the
-    yaml directory when relative, and the entries of a section without
-    ``base_path`` are resolved against the yaml directory too.
+    Mirrors ComfyUI's ``utils.extra_config.load_extra_path_config``.
 
     Returns ``(folder_name, path, is_default)`` records in yaml order.
 
@@ -222,6 +218,7 @@ def _parse_extra_paths(
     Exits with an error when:
     - the yaml cannot be parsed
     - the top-level is not a mapping
+    - an entry value is not a string
     """
     raw = config["extra_model_paths_yaml"]
     if not raw:
@@ -269,17 +266,15 @@ def _parse_extra_paths(
             if key in ("base_path", "is_default"):
                 continue
 
-            if isinstance(value, str):
-                items = value.splitlines()
-            elif isinstance(value, list):
-                items = value
-            else:
-                continue
+            if not isinstance(value, str):
+                die(
+                    "%s: section entry %r must be a string, got %r.",
+                    raw,
+                    key,
+                    value,
+                )
 
-            for item in items:
-                if not isinstance(item, str):
-                    continue
-
+            for item in value.splitlines():
                 item = item.strip()
                 if not item:
                     continue
@@ -1064,7 +1059,7 @@ def main() -> None:
     #         extracted_dir,
     #         custom_node_dirs
     #     )
-    
+
     run_prekick_commands(config, extracted_dir)
 
     log.info(

@@ -6,7 +6,7 @@ _appname=${_gitname}
 pkgname=${_appname}-bin
 pkgdesc="Real-time, glanceable interactive git status for the terminal"
 
-pkgver=0.2.1
+pkgver=0.2.4
 pkgrel=1
 _gitversion=${pkgver}
 
@@ -28,8 +28,8 @@ options=('!strip')
 
 source_x86_64=("${_appname}-${arch[0]}-${pkgver}.tgz::${_ghurl}/releases/download/${_gitversion}/${_appname}-${pkgver}-${_barch[0]}.tar.gz")
 source_aarch64=("${_appname}-${arch[1]}-${pkgver}.tgz::${_ghurl}/releases/download/${_gitversion}/${_appname}-${pkgver}-${_barch[1]}.tar.gz")
-sha256sums_x86_64=('fa37b0092e7af88ace70c44395cab4c1d9328964c51437f2a25c21e22dcd5dd9')
-sha256sums_aarch64=('7dd71a201df0d8c849d8b4ff55ba222dd72ced289a4c0e010973e6e0f407ef94')
+sha256sums_x86_64=('4b60f9c1622edb55b8eca0a0b5f2e368bb1e643a4213bfe53e03bb83dfd9f9f9')
+sha256sums_aarch64=('2b911ead8ed8943750c529a9e7b13b0c135c5d4f2f3e37710143db079424a5ab')
 
 
 case ${CARCH} in

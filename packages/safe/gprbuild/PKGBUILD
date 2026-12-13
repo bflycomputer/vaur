@@ -7,10 +7,10 @@ pkgbase=gprbuild
 pkgdesc='Builder for multi-language systems.'
 pkgname=(libgpr gprbuild gprtools gprname)
 pkgver=27.0w
-pkgrel=3
+pkgrel=4
 epoch=1
 
-arch=(x86_64 aarch64)
+arch=(x86_64)
 url='https://github.com/AdaCore/gprbuild'
 license=(GPL-3.0-or-later 'GPL-3.0-or-later WITH GCC-exception-3.1')
 options=(!lto)
@@ -69,9 +69,12 @@ build()
    make GPRBUILD_OPTIONS="$GPRBUILD_OPTIONS" build
 
    cd doc
+   # The docs' output goes to log files, so show their ends if the build fails.
+   #
    make html                     \
         1> doc-make-warnings.log \
-        2> doc-make-errors.log
+        2> doc-make-errors.log   \
+     || { tail -n 40 doc-make-warnings.log doc-make-errors.log; false; }
 }
 
 
@@ -122,11 +125,6 @@ package_gprbuild()
    # We don't need to distribute the installation script.
    #
    rm -f -- $pkgdir/usr/doinstall
-
-   # Install the knowledge base.
-   #
-   cp -fr $srcdir/$_gprconfig_kb_src/db \
-          $pkgdir/usr/share/gprconfig
 }
 
 

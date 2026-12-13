@@ -4,17 +4,19 @@
 # published copy (version and checksum filled in, plus .SRCINFO) into its `aur` artifact.
 
 pkgname=uqportal
-pkgver=0.11.2
+pkgver=0.20.2
 pkgrel=1
 pkgdesc="uQ's file manager, file picker and Open with dialog (an xdg-desktop-portal backend) in the uQ theme"
 arch=('x86_64' 'aarch64')
 url='https://github.com/asafelobotomy/uqportal'
 license=('GPL-3.0-or-later')
-depends=('xdg-desktop-portal' 'qt6-base>=6.9' 'qt6-declarative>=6.9' 'qt6-svg' 'glibc' 'gcc-libs' 'hicolor-icon-theme' 'xdg-utils' 'libarchive' 'glib2' 'gvfs' 'gvfs-mtp' 'polkit')
+depends=('xdg-desktop-portal' 'qt6-base>=6.9' 'qt6-declarative>=6.9' 'qt6-svg' 'glibc' 'gcc-libs' 'hicolor-icon-theme' 'xdg-utils' 'libarchive' 'glib2' 'libcups' 'gvfs' 'gvfs-mtp' 'polkit')
 makedepends=('cmake' 'ninja' 'qt6-tools')
 optdepends=('qt6-wayland: run natively on Wayland'
             'papirus-icon-theme: the icons uQ uses'
             'ffmpegthumbnailer: thumbnails of videos'
+            'bubblewrap: run thumbnailers in a sandbox'
+            'papers: thumbnails of PDFs (evince works too)'
             'udisks2: mount, unlock, eject, format and rename drives from the side list'
             'ntfsprogs: format, rename and check Windows (NTFS) drives'
             'exfatprogs: format, rename and check exFAT drives'
@@ -22,10 +24,12 @@ optdepends=('qt6-wayland: run natively on Wayland'
             'btrfs-progs: format drives as Btrfs'
             'gvfs-smb: Windows and NAS shares'
             'oysterav: flagged files and the last scan shown in each folder'
-            'uq: File picker page in uQ Settings')
+            'uqexec: Windows programs and Wine prefixes on the right-click menu (0.1.7 or later)'
+            'gutcheck: a Git submenu on folders (gutcheck-bin 0.32.0 or later)'
+            'uq: Files page in uQ Settings')
 install=uqportal.install
 source=("$pkgname-$pkgver.tar.gz::$url/archive/refs/tags/v$pkgver.tar.gz")
-sha256sums=('5e3c90cb028ee00773413d8d5bad551b13a4a054236e39bed5e618d7b742f5ac')
+sha256sums=('f46a4b63dfaf3711275f8e590b5b5a730c0ab1294d0187774c780df97822886a')
 
 conflicts+=('uq<0.3.41')  # uq-compat: from uQ's compat/family.toml
 

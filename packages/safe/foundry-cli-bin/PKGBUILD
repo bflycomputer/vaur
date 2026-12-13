@@ -1,21 +1,21 @@
 # Maintainer: Anand Pant
 
 pkgname=foundry-cli-bin
-pkgver=0.2.15
+pkgver=0.2.34
 pkgrel=1
 pkgdesc="Foundry DevOps automation CLI"
 arch=('x86_64')
 url="https://github.com/shpitdev/foundry-cli"
 license=('LicenseRef-proprietary')
 install="${pkgname}.install"
+depends=('nodejs>=24.15.0')
 makedepends=('github-cli')
-optdepends=('nodejs>=24.15.0: Node.js 24.15 or later for foundry-cli-ts and foundry-cli superrepo')
 options=('!strip' '!debug')
 provides=('foundry-cli')
 conflicts=('foundry-cli')
 
 _asset="foundry-cli_${pkgver}_linux_amd64.tar.gz"
-_sha256='b3afec28e717ee47512297d2d8f08b5a5a573fc1d98c1596b9b570e3fafab61b'
+_sha256='e75d692e679655a3b2f462c113c9a669737689285077fc93b26f901ac59fd7f1'
 
 prepare() {
   gh release download "v${pkgver}" \
@@ -51,8 +51,8 @@ EOT
 
   install -dm755 "${pkgdir}/usr/bin"
   local name
-  for name in foundry-cli-go foundry-cli fcli; do
-    ln -s ../lib/foundry-cli/bin/foundry-cli-go "${pkgdir}/usr/bin/${name}"
+  ln -s ../lib/foundry-cli/bin/foundry-cli-go "${pkgdir}/usr/bin/foundry-cli-go"
+  for name in foundry-cli-ts foundry-cli fcli; do
+    ln -s ../lib/foundry-cli/bin/foundry-cli-ts "${pkgdir}/usr/bin/${name}"
   done
-  ln -s ../lib/foundry-cli/bin/foundry-cli-ts "${pkgdir}/usr/bin/foundry-cli-ts"
 }

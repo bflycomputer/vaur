@@ -4,12 +4,13 @@ pkgbase=gpr
 pkgdesc='Parser for Ada GPR project files.'
 pkgname=(gpr gpr2tools)
 pkgver=27.0w
-pkgrel=2
+pkgrel=5
 
 _srcname=gpr2-27.0w-20260324-164D3-src
 
 url='https://github.com/AdaCore/gpr'
-arch=(i686 x86_64)
+arch=(x86_64)
+options=(!lto)     # makepkg would strip the LTO objects out of the installed static libraries.
 license=(GPL-3.0-or-later 'Apache-2.0 WITH LLVM-exception')
 
 
@@ -35,6 +36,10 @@ prepare()
     cd "$srcdir/$_srcname"
 
     sed -i 's/libexec/lib/g' tools/projects/gpr2tools.gpr
+
+    # Fix a typo for the ':samp:' role, which shows as raw text in the GPRbuild user's guide. Fixed upstream since.
+    #
+    sed -i 's/:smap:/:samp:/g' doc/gprbuild_ug/companion_tools.rst
 }
 
 
@@ -43,21 +48,33 @@ build()
     cd "$srcdir/$_srcname"
 
 
-    make setup prefix="$pkgdir/usr" GPR2KBDIR=/usr/share/gprconfig ENABLE_SHARED=yes
+    # Strip GCC warning flags that GNAT does not understand, and -O2: the flags come after the project's switches,
+    # which use -Ofast for much of the library.
+    #
+    local _ada_flags="${CFLAGS//-Wformat}"
+    _ada_flags="${_ada_flags//-Werror=format-security}"
+    _ada_flags="${_ada_flags//-O2}"
+
+    # The install prefix is given to each install target, so that each package installs into its own '$pkgdir'.
+    #
+    make setup prefix=/usr GPR2KBDIR=/usr/share/gprconfig ENABLE_SHARED=yes \
+               GPRBUILD_OPTIONS="-cargs $_ada_flags -largs $LDFLAGS -gargs"
     make -j1     # Building w/o -j1 can cause gcc to crash.
 
 
-    ## Generate documentation.
+    ## Generate documentation. Its output goes to log files, so show their ends if it fails.
     #
     make -C doc \
          html pdf \
          1>build-docs-warnings.log \
-         2>build-docs-errors.log
+         2>build-docs-errors.log \
+      || { tail -n 40 build-docs-warnings.log build-docs-errors.log; false; }
 
     make -C doc/gpr2_user_manual \
          all \
          1>build-user_manual-warnings.log \
-         2>build-user_manual-errors.log
+         2>build-user_manual-errors.log \
+      || { tail -n 40 build-user_manual-warnings.log build-user_manual-errors.log; false; }
 }
 
 
@@ -65,12 +82,12 @@ package_gpr()
 {
     pkgdesc='Ada GPR project file parser library.'
     license=('Apache-2.0 WITH LLVM-exception')
-    depends=(gnatcoll-core gnatcoll-gmp gnatcoll-iconv xmlada)
+    depends=(gcc-ada gnatcoll-core gnatcoll-gmp gnatcoll-iconv xmlada)
 
     cd "$srcdir/$_srcname"
 
 
-    make -j1 install-libs
+    make -j1 prefix="$pkgdir/usr" install-libs
 
     cp "$pkgdir/usr/include/gpr2.static/"* \
        "$pkgdir/usr/include/gpr2.relocatable/"

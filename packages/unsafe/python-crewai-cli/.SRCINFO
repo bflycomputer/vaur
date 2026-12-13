@@ -1,7 +1,7 @@
 pkgbase = python-crewai-cli
 	pkgdesc = CLI for CrewAI: scaffold, run, deploy and manage AI agent crews
-	pkgver = 1.15.50
-	pkgrel = 1
+	pkgver = 1.15.52
+	pkgrel = 2
 	url = https://github.com/crewAIInc/crewAI
 	arch = any
 	license = MIT
@@ -11,7 +11,7 @@ pkgbase = python-crewai-cli
 	makedepends = python-hatchling
 	makedepends = python-wheel
 	depends = python
-	depends = python-crewai-core=1.15.50
+	depends = python-crewai-core=1.15.52
 	depends = python-click>=8.1.7
 	depends = python-click<9
 	depends = python-pydantic>=2.11.9
@@ -34,11 +34,11 @@ pkgbase = python-crewai-cli
 	depends = python-pygments
 	depends = python-typing_extensions
 	depends = python-certifi>=2026.10.18
-	source = python-crewai-cli-1.15.50.tar.gz::https://github.com/crewAIInc/crewAI/archive/refs/tags/1.15.50.tar.gz
+	source = python-crewai-cli-1.15.52.tar.gz::https://github.com/crewAIInc/crewAI/archive/refs/tags/1.15.52.tar.gz
 	source = textual-runtime.patch
 	source = check-textual-runtime.py
-	sha256sums = ffd39485f7078616eaad9577c7389ea7eb9f96ca10b2592f9c86a3441edaf0a1
-	sha256sums = e92512e9fb5f7934a041651ce76e36b799cb55cdac86459fd187893434db017f
+	sha256sums = 0eea050e757e0142ccba1d0b59b4a468c5e225b47f74ae6b39e1ce64a6484441
+	sha256sums = 2126409a8d9d77a4319ab3973dfc2e95c0d95c919184f94527e4a2ba6a033979
 	sha256sums = fa7e5b5bbd68aebaa49fc2dd15d731c467a2adc46a4ca2bd17fda47400ea8585
 
 pkgname = python-crewai-cli

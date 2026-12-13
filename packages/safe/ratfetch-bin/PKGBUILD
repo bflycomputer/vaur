@@ -6,7 +6,7 @@ _appname=${_gitname}
 pkgname=${_appname}-bin
 pkgdesc="A system fetch that does not stop at one frame"
 
-pkgver=0.2.0
+pkgver=0.3.1
 pkgrel=1
 _gitversion=v${pkgver}
 
@@ -28,8 +28,8 @@ options=('!strip')
 
 source_x86_64=("${_appname}-${arch[0]}-${pkgver}.tgz::${_ghurl}/releases/download/${_gitversion}/${_gitname}-${_gitversion}-${_barch[0]}.tar.gz")
 source_aarch64=("${_appname}-${arch[1]}-${pkgver}.tgz::${_ghurl}/releases/download/${_gitversion}/${_gitname}-${_gitversion}-${_barch[1]}.tar.gz")
-sha256sums_x86_64=('f127b5b1b5a4936f453b78f0018e909a4d8ed859a6e0a3a61cef40f7a871a81e')
-sha256sums_aarch64=('7dc2acfd5fc90ae0aea574487323391ed376c1e44470604da8165492816a43ab')
+sha256sums_x86_64=('2be3bcb068ef98b63e1fa812c7711ac2b117783ed382854e6e2f7668a79f2796')
+sha256sums_aarch64=('4a81729f9b31c447d60c60b51b4d3bbd4317c36ccd3566a5390cd06e625a4ebb')
 
 
 case ${CARCH} in

@@ -1,21 +1,23 @@
 # Maintainer: LIghtJUNction (https://github.com/LIghtJUNction)
 pkgname=ssmcp-bin
-pkgver=0.12.19
+pkgver=0.24.0
 pkgrel=1
 pkgdesc='Mount and forward local MCP services over HTTPS (official binaries)'
 arch=('x86_64' 'aarch64')
 url='https://github.com/LIghtJUNction/ssmcp'
-license=('MIT')
+license=('MIT' 'Apache-2.0')
 depends=('glibc' 'libgcc_s.so')
 optdepends=('systemd: system and user service management'
-            'polkit: system service and configuration authorization in Omarchy')
+            'polkit: system service and configuration authorization in Omarchy'
+            'fuse3: native MCP filesystem mounting'
+            'bash: MCP filesystem tool wrappers')
 provides=("ssmcp=$pkgver")
 conflicts=('ssmcp' 'ssmcp-git')
 options=('!strip' '!debug')
 source_x86_64=("ssmcp-$pkgver-x86_64.tar.gz::$url/releases/download/v$pkgver/ssmcp-x86_64-unknown-linux-gnu.tar.gz")
 source_aarch64=("ssmcp-$pkgver-aarch64.tar.gz::$url/releases/download/v$pkgver/ssmcp-aarch64-unknown-linux-gnu.tar.gz")
-sha256sums_x86_64=('fd0586cd858e1afdb13dafd8438691eb1be9f5fd0e90559b6d9ad2ca5f22910e')
-sha256sums_aarch64=('e8aa3011ea86cee9464c0ad5b718e74d96ce4c88c434c2defa55bc48b32c9d4a')
+sha256sums_x86_64=('0cecabe02fb741187a9bb2ca09d1fc83284b34d28ce2b118a33f9efacfd979c3')
+sha256sums_aarch64=('36588fa26159a6eef980f1233171e4d15978125cd31ce8795a3598730adc44c1')
 
 package() {
   local scope template
@@ -33,5 +35,6 @@ package() {
   install -Dm644 -t "$pkgdir/usr/share/ssmcp/omarchy" "$srcdir"/packaging/omarchy/*.{qml,js,json}
   install -Dm644 -t "$pkgdir/usr/share/ssmcp/omarchy/i18n" "$srcdir"/packaging/omarchy/i18n/*.json
   install -Dm644 "$srcdir/LICENSE" "$pkgdir/usr/share/licenses/$pkgname/LICENSE"
+  install -Dm644 -t "$pkgdir/usr/share/licenses/$pkgname/mcpfs" "$srcdir/vendor/mcpfs/LICENSE" "$srcdir/vendor/mcpfs/NOTICE" "$srcdir/vendor/mcpfs/README.ssmcp.md"
   install -Dm644 -t "$pkgdir/usr/share/doc/ssmcp" "$srcdir/README.md" "$srcdir/README.zh-CN.md"
 }

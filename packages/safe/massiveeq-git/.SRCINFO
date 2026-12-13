@@ -1,15 +1,15 @@
 pkgbase = massiveeq-git
-	pkgdesc = Device-aware system equalizer for PipeWire and Wayland desktops
-	pkgver = 1.0.0.r107.gcf0f114
+	pkgdesc = Per-device parametric EQ for PipeWire, with a GTK4 editor
+	pkgver = 1.2.1.r347.ge0a8e23
 	pkgrel = 1
 	url = https://github.com/massiveadam/massiveeq
 	install = massiveeq.install
 	arch = x86_64
 	license = MIT
+	checkdepends = python
 	makedepends = cargo
 	makedepends = clang
 	makedepends = git
-	makedepends = python
 	depends = pipewire>=1:1.4
 	depends = libpipewire
 	depends = wireplumber>=0.5
@@ -17,6 +17,8 @@ pkgbase = massiveeq-git
 	depends = libadwaita>=1.8
 	depends = glib2
 	depends = cairo
+	depends = gdk-pixbuf2
+	depends = graphene
 	depends = libsndfile
 	depends = libsamplerate
 	depends = curl
@@ -32,6 +34,7 @@ pkgbase = massiveeq-git
 	provides = massiveeq
 	conflicts = massiveeq
 	options = !debug
+	options = !lto
 	source = massiveeq-git::git+https://github.com/massiveadam/massiveeq.git
 	sha256sums = SKIP
 

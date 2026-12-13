@@ -1,0 +1,157 @@
+ROCm port for LongCap inference code.
+
+Drop CUDA-only dependency pins and the CUDA_HOME/nvcc probe; relax the Python ceiling for Arch. Adapt three vLLM 0.28 API changes for the ROCm vLLM stack: the AutoWeightsLoader keyword rename, the new get_hf_processor() call (return a WhisperFeatureExtractor-based mel processor instead of an HF AutoProcessor that this checkpoint cannot provide), and dummy prompt text that tokenizes to the audio placeholder id so prompt replacement works.
+
+--- a/pyproject.toml	2026-11-20 04:40:11.000000000 +0800
++++ b/pyproject.toml	2026-12-12 09:57:18.287701246 +0800
+@@ -9,7 +9,7 @@
+ readme = "README.md"
+ license = "Apache-2.0"
+ license-files = ["LICENSE", "NOTICE", "docs/THIRD_PARTY_NOTICES.md"]
+-requires-python = ">=3.12,<3.13"
++requires-python = ">=3.12"
+ authors = [{ name = "The LongCap authors" }]
+ keywords = ["audio captioning", "timestamped audio captioning", "speaker diarization", "speech recognition", "long-form audio", "vllm"]
+ classifiers = [
+@@ -27,12 +27,11 @@
+ 
+ [project.optional-dependencies]
+ server = [
+-  "vllm==0.26.0", "torch==2.11.0+cu130", "torchaudio==2.11.0+cu130",
+-  "torchvision==0.26.0", "safetensors==0.8.0", "fastapi==0.136.3",
+-  "uvicorn==0.52.1", "flashinfer-python==0.6.14", "triton==3.6.0",
+-  "python-multipart==0.0.32",
++  "vllm", "torch", "torchaudio", "torchvision",
++  "safetensors", "fastapi", "uvicorn",
++  "python-multipart",
+ ]
+-test = ["pytest==8.1.1", "fastapi==0.136.3", "python-multipart==0.0.32"]
++test = ["pytest", "fastapi", "python-multipart"]
+ 
+ [project.urls]
+ Homepage = "https://jctian98.github.io/longcap/"
+--- a/src/longcap/cli.py	2026-11-20 04:40:11.000000000 +0800
++++ b/src/longcap/cli.py	2026-12-12 09:57:18.287790728 +0800
+@@ -35,20 +35,11 @@
+ 
+     LongCap decodes greedily, so vLLM's FlashInfer top-k/top-p sampler never
+     affects its output; turning it off avoids compiling it with nvcc at startup.
+-    Optional vLLM kernels such as DeepGEMM look for a CUDA toolkit when they are
+-    imported; without CUDA_HOME or CUDA_PATH, point them at the CUDA 13.0
+-    toolkit installed from server.lock. The Docker image sets its own CUDA_HOME.
++    ROCm builds use HIP instead of CUDA: torch and vLLM discover the ROCm
++    toolchain through their own initialization, so no CUDA_HOME probe is needed.
+     """
+     os.environ.setdefault("VLLM_USE_FLASHINFER_SAMPLER", "0")
+-    if os.environ.get("CUDA_HOME") or os.environ.get("CUDA_PATH"):
+-        return
+-    from importlib.util import find_spec
+-    spec = find_spec("nvidia")
+-    for base in (spec.submodule_search_locations or []) if spec else []:
+-        candidate = Path(base) / "cu13"
+-        if (candidate / "bin" / "nvcc").is_file():
+-            os.environ["CUDA_HOME"] = str(candidate)
+-            return
++    return
+ 
+ 
+ class _HelpFormatter(argparse.ArgumentDefaultsHelpFormatter):
+--- a/docker/check_environment.py	2026-11-20 04:40:11.000000000 +0800
++++ b/docker/check_environment.py	2026-12-12 09:57:18.287858748 +0800
+@@ -3,17 +3,12 @@
+ import json
+ import sys
+ 
+-EXPECTED = {
+-    'vllm': '0.26.0', 'torch': '2.11.0+cu130',
+-    'torchaudio': '2.11.0+cu130', 'transformers': '5.14.1',
+-    'tokenizers': '0.22.2', 'flashinfer-python': '0.6.14',
+-}
+-observed = {name: metadata.version(name) for name in EXPECTED}
+-assert observed == EXPECTED, {'expected': EXPECTED, 'observed': observed}
++REQUIRED = ('vllm', 'torch', 'torchaudio', 'transformers', 'tokenizers')
++observed = {name: metadata.version(name) for name in REQUIRED}
+ assert sys.version_info[:2] == (3, 12), sys.version
+ plugins = [p.name for p in metadata.entry_points(group='vllm.general_plugins')]
+ assert 'longcap_speechlm_captioner' in plugins, plugins
+ import torch
+-assert torch.version.cuda == '13.0', torch.version.cuda
++assert torch.version.hip, torch.version.cuda
+ print(json.dumps({'python': sys.version.split()[0], 'packages': observed,
+-                  'torch_cuda': torch.version.cuda, 'plugin_registered': True}))
++                  'torch_hip': torch.version.hip, 'plugin_registered': True}))
+--- a/src/espnet2/speechlm/vllm/vllm_server/model.py	2026-11-20 04:40:11.000000000 +0800
++++ b/src/espnet2/speechlm/vllm/vllm_server/model.py	2026-12-12 09:57:18.287927419 +0800
+@@ -191,7 +191,16 @@
+         # subtree loader handles its own fusion (audio q/k/v->qkv in the tower
+         # subclass; GDN + qkv in the backbone). mtp.* is never exported but is
+         # skipped defensively.
+-        loader = AutoWeightsLoader(self, skip_prefixes=["mtp."])
++        # ROCm port: vLLM 0.28 renamed ``skip_prefixes`` to
++        # ``ignore_unexpected_prefixes``. Detect the supported keyword so the
++        # same source works with both the pinned 0.26 API and 0.28+ (as shipped
++        # by the gfx90a ROCm stack).
++        import inspect as _inspect
++        _kw = ('ignore_unexpected_prefixes'
++               if 'ignore_unexpected_prefixes' in
++               _inspect.signature(AutoWeightsLoader.__init__).parameters
++               else 'skip_prefixes')
++        loader = AutoWeightsLoader(self, **{_kw: ["mtp."]})
+         return loader.load_weights(weights)
+ 
+     # ---- IsHybrid (delegate to the Qwen3.5 backbone semantics) ------------
+--- a/src/espnet2/speechlm/vllm/vllm_server/multimodal.py	2026-11-20 04:40:11.000000000 +0800
++++ b/src/espnet2/speechlm/vllm/vllm_server/multimodal.py	2026-12-12 10:36:02.823062410 +0800
+@@ -74,6 +74,39 @@
+         # engine's ``limit_mm_per_prompt`` caps it per request.
+         return {"audio": None}
+ 
++    def get_hf_processor(self, **kwargs: object):
++        # ROCm port: vLLM 0.28 calls get_hf_processor() during multimodal
++        # initialization, which 0.26 never did. The default path builds an
++        # AutoProcessor from the model root and fails because this checkpoint
++        # ships only ``audio_processor/preprocessor_config.json`` (no top-level
++        # image processor). Return a callable that computes the exact same mel
++        # features from the packaged WhisperFeatureExtractor, so no HF
++        # AutoProcessor is ever constructed.
++        fe = self.get_feature_extractor()
++
++        def _processor(audios=None, **_unused):
++            input_features = []
++            audio_feature_lengths = []
++            for wav in (audios or []):
++                wav = np.asarray(wav, dtype=np.float32).reshape(-1)
++                before_length = wav.shape[0] // fe.hop_length
++                out = fe([wav], sampling_rate=fe.sampling_rate,
++                         truncation=False, do_normalize=True,
++                         max_length=wav.shape[0], return_attention_mask=True,
++                         return_tensors="np")
++                feat = out["input_features"][0][:, :before_length]
++                input_features.append(torch.from_numpy(
++                    np.ascontiguousarray(feat)))
++                audio_feature_lengths.append(int(before_length))
++            data = {}
++            if input_features:
++                data["input_features"] = torch.cat(input_features, dim=1)
++                data["audio_feature_lengths"] = torch.tensor(
++                    audio_feature_lengths, dtype=torch.long)
++            return BatchFeature(data=data)
++
++        return _processor
++
+     def get_feature_extractor(self, **kwargs: object) -> WhisperFeatureExtractor:
+         # The feature extractor is packaged next to the checkpoint (export
+         # writes ``audio_processor/preprocessor_config.json``). Loading it
+@@ -118,7 +151,11 @@
+     """Profiling inputs: one sentinel + one dummy waveform per audio item."""
+ 
+     def get_dummy_text(self, mm_counts: Mapping[str, int]) -> str:
+-        return SENTINEL * mm_counts.get("audio", 0)
++        # ROCm port: vLLM 0.28 encodes this text with the tokenizer and then
++        # searches for the audio placeholder token id (PAD = 0) to apply the
++        # prompt replacement. ``SENTINEL`` (a plain string) does not encode to
++        # id 0; each "!" does, so emit one "!" per audio seed.
++        return "!" * mm_counts.get("audio", 0)
+ 
+     def get_dummy_mm_data(
+         self,

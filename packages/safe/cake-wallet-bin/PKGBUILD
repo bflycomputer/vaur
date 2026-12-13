@@ -8,7 +8,7 @@
 readonly _pkgname="cake_wallet"
 
 pkgname="cake-wallet-bin"
-pkgver="6.4.4"
+pkgver="6.6.1"
 pkgrel="1"
 pkgdesc="A noncustodial multi-currency wallet."
 arch=("x86_64")
@@ -19,8 +19,8 @@ provides=("cake-wallet")
 source=("${pkgname}-v${pkgver}-release.tar.xz::${url}/releases/download/v${pkgver}/Cake_Wallet_v${pkgver}_Linux.tar.xz"
     "${pkgname}-v${pkgver}.tar.gz::${url}/archive/refs/tags/v${pkgver}.tar.gz"
     "${pkgname}.desktop")
-sha512sums=("909f91bcf81c00430ead7655d9fb5e7c13d9c3549ddd69fc1f63abd040865ec8b5090a6549157be83f83681bb53f57deb9d59ca07aff760dd89a310865e472cc"
-    "6656e1521604eaec3c95aed7505c74a9f8bef92c9ce54fcd584d9b04356d6500b257ab9a1d570c4cd05f5a6994568271c0167e30dd4bd41aca67acf9f51689dd"
+sha512sums=("eb91823f7f8b198d170b5381747576e1da5aa79e94763f919f04d5fc965461c6711376b5ada6b7515d45b32bbb6dac8c0ae431689b27c2d8a938174e0da1094e"
+    "0c3e808478ef1151801e93b0b7c0ff554917ffc145aedb408af0db2ff4a81a1b09b78a53de9251dc2446dab1e8b5d2a61002cdb059bfa9a7bd01091578894e2f"
     "5c023a15f0e6b6df6ca50192642c07b16697921bfe55fc657b0388123fb8cfc6dd90c6302fc417a2907d9c063084557b94df31617dc416bdc10041ad42359437")
 
 package()

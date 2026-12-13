@@ -24,8 +24,8 @@ checkdepends=(
   "aspnet-runtime-$_dotnetsdkver"
   procps-ng # pkill, which stops the test proxy after the tests
 )
-# The commit the package was published from (tag Azure.Identity_1.21.0), and the official build of
-# it, see the file version 1.2100.26.21009 of its assemblies (encoding the date and build number)
+# The commit the package was published from, and the official build of it, whose date and build
+# number the file version of its assemblies encodes
 _commit="f7400e4471111bf7f2154834022786119acbdd77"
 _officialbuildid="20260410.9"
 # The recordings the tests play back, which upstream keeps in a separate repository, see
@@ -80,6 +80,9 @@ _dotnet_env() {
   # (from nuget.org) don't change the build. Source Link needs git, so the repository information is
   # passed in. The packages from the source-built artifacts and the system feed are newer than the
   # versions referenced (NU1603).
+  # NuGet's audit warnings about vulnerable packages stay warnings as well (NU1901 to NU1904): it
+  # flags .NET's own packages until Arch Linux's .NET has the fix, which comes with the installed
+  # runtime, not with what a library is built against. %3B is a ; that -p: doesn't split at.
   _build_arguments=(
     --configuration Release
     -p:GenerateAPIListing=false
@@ -95,7 +98,7 @@ _dotnet_env() {
     -p:RepositoryCommit="$_commit"
     -p:RepositoryUrl="$url"
     -p:SkipDevBuildNumber=true
-    -p:WarningsNotAsErrors=NU1603
+    -p:WarningsNotAsErrors=NU1603%3BNU1901%3BNU1902%3BNU1903%3BNU1904
   )
 }
 
@@ -207,7 +210,7 @@ prepare() {
 
   # The test proxy would get the recordings with git, from the git repository it finds above the
   # sources, so it gets them from the sources instead, in their own repository
-  cp -r "$srcdir/azure-sdk-assets-$_assetscommit/net/sdk/identity/$_nugetid/tests/SessionRecords" "sdk/identity/$_nugetid/tests/"
+  cp -R "$srcdir/azure-sdk-assets-$_assetscommit/net/sdk/identity/$_nugetid/tests/SessionRecords" "sdk/identity/$_nugetid/tests/"
   rm "sdk/identity/$_nugetid/assets.json"
   git init --quiet .
 }

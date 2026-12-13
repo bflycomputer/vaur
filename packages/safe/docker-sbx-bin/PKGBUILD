@@ -1,6 +1,6 @@
 # Maintainer: czyt <czytcn@gmail.com>
 pkgname=docker-sbx-bin
-pkgver=0.55.0
+pkgver=0.56.0
 pkgrel=1
 pkgdesc="Run AI coding agents in isolated Docker microVM sandboxes"
 arch=('x86_64' 'aarch64')
@@ -34,8 +34,8 @@ conflicts=('docker-sbx' 'sbx')
 _releases_url="https://github.com/docker/sbx-releases"
 source_x86_64=("${pkgname}-${pkgver}-amd64.tar.gz::${_releases_url}/releases/download/v${pkgver}/DockerSandboxes-linux-amd64.tar.gz")
 source_aarch64=("${pkgname}-${pkgver}-arm64.tar.gz::${_releases_url}/releases/download/v${pkgver}/DockerSandboxes-linux-arm64.tar.gz")
-sha256sums_x86_64=('82ba500e0da1c139bcef077f16a31840e04b19a0e29e32de50b0fc8e55fcec04')
-sha256sums_aarch64=('ac105f946256bc9cf3ae321962c403e120ae3d1840468d504f26d522961cd1ae')
+sha256sums_x86_64=('4fae2e0517af832b9a202ca1d26fa59292ee58be312559cc9b2225e29b455ed8')
+sha256sums_aarch64=('a4d4bd73f543b4e1a31804f3c48569c51311aebeec94eb72096d98fc68ff6985')
 
 package() {
     local _src="${srcdir}/docker-sbx"
@@ -50,26 +50,21 @@ package() {
     cp -a "${_src}/." "${_libexec}/"
     rm -f "${_libexec}/install.sh"
 
-    local _file _pattern
-    for _file in docker-docklet containerd-shim-nerdbox-v1 \
-                 mkfs.erofs mkfs.ext4 libsailor.so; do
+    local _file
+    for _file in docker-docklet containerd-shim-nerdbox-gpu-v1 \
+                 mkfs.erofs mkfs.ext4; do
         [[ -f "${_libexec}/${_file}" ]] || {
             echo "upstream no longer ships ${_file}; update the PKGBUILD" >&2
             return 1
         }
     done
-    for _pattern in 'nerdbox-kernel-*' 'nerdbox-rootfs-*.erofs' 'sailor-rootfs-*.erofs'; do
-        compgen -G "${_libexec}/${_pattern}" >/dev/null || {
-            echo "upstream no longer ships ${_pattern}; update the PKGBUILD" >&2
-            return 1
-        }
-    done
+    compgen -G "${_libexec}/sailor-rootfs-*.erofs" >/dev/null || {
+        echo "upstream no longer ships sailor-rootfs-*.erofs; update the PKGBUILD" >&2
+        return 1
+    }
 
     install -Dm755 "${_libexec}/sbx" "${pkgdir}/usr/bin/sbx"
     rm -f "${_libexec}/sbx"
-
-    install -Dm755 "${_libexec}/libsailor.so" "${_libexec}/lib/libsailor.so"
-    rm -f "${_libexec}/libsailor.so"
 
     install -Dm644 "${_libexec}/LICENSE" \
         "${pkgdir}/usr/share/licenses/${pkgname}/LICENSE"

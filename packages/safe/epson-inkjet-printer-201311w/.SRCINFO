@@ -1,0 +1,18 @@
+pkgbase = epson-inkjet-printer-201311w
+	pkgdesc = Epson inkjet printer driver (ET-14000; L1300)
+	pkgver = 1.0.3
+	pkgrel = 1
+	url = https://download.ebz.epson.net/man/linux/escp.html
+	arch = x86_64
+	license = custom:Epson End User Software License Agreement
+	makedepends = curl
+	depends = epson-inkjet-printer-filter
+	depends = glibc
+	depends = libgcc
+	depends = libstdc++
+	provides = libEpson_201311w.so
+	provides = libEpson_201311w.MT.so
+	source = https://download-center.epson.com/f/module/46338b79-3695-403f-b09c-0d2f01608f4e/epson-inkjet-printer-201311w-1.0.3-1.src.rpm
+	sha256sums = 1bcfdf25beade4a4cd7a64030db9c0384bf314b3950e36ba8bdc90e97a6819b9
+
+pkgname = epson-inkjet-printer-201311w

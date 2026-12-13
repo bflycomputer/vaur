@@ -1,6 +1,6 @@
 pkgbase = wl-gammactl-rust
 	pkgdesc = Change contrast, brightness, gamma, saturation & color temperature on Wayland
-	pkgver = 0.2.2
+	pkgver = 0.2.5
 	pkgrel = 1
 	url = https://github.com/Lecer69/wl-gammactl-rust
 	install = wl-gammactl-rust.install
@@ -8,8 +8,9 @@ pkgbase = wl-gammactl-rust
 	license = Unlicense
 	makedepends = cargo
 	depends = wayland
+	optdepends = libkscreen: KDE Plasma support (kscreen-doctor)
 	options = !debug
-	source = wl-gammactl-rust-0.2.2.tar.gz::https://github.com/Lecer69/wl-gammactl-rust/archive/v0.2.2.tar.gz
-	sha256sums = b35fb4b06e08317a0c72c4a3229364b6e37d96152ef3f7d256ff08b54d406852
+	source = wl-gammactl-rust-0.2.5.tar.gz::https://github.com/Lecer69/wl-gammactl-rust/archive/v0.2.5.tar.gz
+	sha256sums = 9fb965734e3f6104cd68837f73bf68874c8cc29aa7c848a2da654d8787fad704
 
 pkgname = wl-gammactl-rust

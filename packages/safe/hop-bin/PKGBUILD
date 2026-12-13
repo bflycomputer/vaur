@@ -6,7 +6,7 @@ _appname=${_gitname}
 pkgname=${_appname}-bin
 pkgdesc="Hop from server to server without ever leaving your terminal."
 
-pkgver=0.14.0
+pkgver=0.14.2
 pkgrel=1
 _gitversion=v${pkgver}
 
@@ -28,8 +28,8 @@ source=("README-${pkgver}.md::${_ghurlraw}/README.md")
 source_x86_64=("${_appname}-${arch[0]}-${pkgver}.tgz::${_ghurl}/releases/download/${_gitversion}/${_gitname}_${pkgver}_${_barch[0]}.tar.gz")
 source_aarch64=("${_appname}-${arch[1]}-${pkgver}.tgz::${_ghurl}/releases/download/${_gitversion}/${_gitname}_${pkgver}_${_barch[1]}.tar.gz")
 sha256sums=('a9b371a7cabf468c5afc525f7b77bbc20a5c4c4184e490c830d379737209c76d')
-sha256sums_x86_64=('8b5509136c17cbe0b32d0cdb47104bf013b85e23d81b14113b32ad186c90859c')
-sha256sums_aarch64=('07c057673b2bf6272d5d4f0d7a2e766cd9e20ec2dc31c8258723bf5fada1d86c')
+sha256sums_x86_64=('5161e803606474e579ef249542cac84accc1d6ae4e10bc1deea0c954d181d327')
+sha256sums_aarch64=('af0d9906076eded8d2b14c4f861a125125b8840617b9d05408a71d6f7c78577a')
 
 
 package() {

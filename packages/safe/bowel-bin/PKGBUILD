@@ -1,7 +1,7 @@
 # Maintainer: czyt <czytcn@gmail.com>
 
 pkgname=bowel-bin
-pkgver=0.4.13
+pkgver=0.5.3
 pkgrel=1
 pkgdesc="Desktop client for the mihomo proxy core, for non-commercial use"
 arch=('x86_64' 'aarch64')
@@ -20,7 +20,7 @@ options=('!strip' '!debug')
 
 # The version of the mihomo core that the release carries. The core is under
 # the GPL, which asks for its source to be offered with it.
-_mihomo_ver=1.19.33
+_mihomo_ver=1.19.34
 
 # The release carries the client as a Debian package for each architecture.
 _deb_x86_64="bowel_${pkgver}_amd64.deb"
@@ -36,9 +36,9 @@ source_aarch64=("${_deb_aarch64}::https://github.com/21stware/bowel/releases/dow
 noextract=("${_deb_x86_64}" "${_deb_aarch64}")
 sha256sums=('29674d8efb4bb229267c3036e3c11aa17857f167a34b8723450bb767c7284c3e'
             'fdd6b28f92ddd5735bd495bfa45629aa8e34692ca0ec7e8d0764998ae49d3494'
-            'e7c596b37ff27ec487d19b1920f73e0c97a78067ea35766530ee9659ade72711')
-sha256sums_x86_64=('781b6aa7cafc339eed1bc5f9d99f137f0582369ee407bb6e547f80bfabe37e33')
-sha256sums_aarch64=('bb4c5f641b1f5026139dcbe37574b02ed08ef2c53c553f2bb54e0363043625d8')
+            'e3284a44f1052f1c454c90d418faa244516c2470bf232b455ea18fc4f5fa6028')
+sha256sums_x86_64=('4768ca30944436f73abece6abd34749103861324bc2f5e17cfce3df7e21f9b49')
+sha256sums_aarch64=('c5f6e14c34965a9ce0bbc97f3f144d2abce4ec444d1c94c5f2a10425a267a284')
 
 package() {
   local deb_var="_deb_${CARCH}"
@@ -70,8 +70,14 @@ package() {
   ln -s ../lib/bowel/bowel "${pkgdir}/usr/bin/bowel"
 
   # The desktop entry of the app runs it by the path of the Debian package.
-  sed -i 's|^Exec=/opt/bowel/bowel$|Exec=/usr/bin/bowel|' \
+  # Keep any launch arguments the entry supplies, such as %U.
+  sed -i 's|^Exec=/opt/bowel/bowel\([[:space:]].*\)\?$|Exec=/usr/bin/bowel\1|' \
     "${pkgdir}/usr/share/applications/bowel.desktop"
+  grep -q '^Exec=/usr/bin/bowel' \
+    "${pkgdir}/usr/share/applications/bowel.desktop" || {
+    echo 'Could not rewrite the Exec line of the desktop entry' >&2
+    return 1
+  }
 
   # The licence of the app, and the exception of the licensor that allows
   # packaging it: the terms ask every package to carry both.

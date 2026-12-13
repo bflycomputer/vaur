@@ -1,11 +1,11 @@
 # Maintainer: lucas007 <lucaszhou007@163.com>
 
-# MinerU pins docvortex>=0.6.24,<0.7; 0.6.26 is the last 0.6.x release.
-# 0.7.0 would break the MinerU constraint, so lilac tracks the 0.6.x API feed.
+# MinerU 4.4.0 pins docvortex>=0.8.1,<0.9; 0.8.3 is the current 0.8.x release.
+# lilac tracks the 0.8.x API feed.
 pkgname=python-docvortex
 _name=docvortex
-pkgver=0.6.26
-pkgrel=2
+pkgver=0.8.8
+pkgrel=1
 pkgdesc='Fast multi-format document parsing and conversion engine (MinerU dependency)'
 arch=('x86_64')
 url='https://github.com/opendatalab/DocVortex'
@@ -18,6 +18,8 @@ depends=(
   'python-numpy'
   'python-pillow'
   'python-pypdfium2'
+  'python-pypdf'
+  'python-reportlab'
   'python-pydantic'
   'python-ftfy'
   'python-fonttools'
@@ -30,6 +32,11 @@ depends=(
   'python-pylatexenc'
   'python-latex2mathml'
   'python-ziamath'
+  # ROCm inference is mandatory for MinerU's layout/table CV models: pin
+  # the -rocm variant, not the generic python-onnxruntime virtual name
+  # (which resolves to the CPU build and silently drops GPU inference).
+  # The official extra/amdsmi it pulls transitively is harmless: python-amdsmi
+  # installs to /opt/amdsmi-py behind a .pth and shares no file with it.
   'python-onnxruntime-rocm'
 )
 # DOCX/OFD/EPUB rendering paths. All now have AUR packages in this repo.
@@ -44,8 +51,8 @@ optdepends=(
 makedepends=('python-build' 'python-installer' 'python-wheel')
 # PyPI publishes only wheels for docvortex; use the manylinux cp311-abi3 build.
 # Keep the original wheel filename: python -m installer parses the tags in it.
-source=("https://files.pythonhosted.org/packages/58/80/00a748f426357529db8150052b0c7a4efd54afbde11d0483781b74a30092/docvortex-0.6.26-cp311-abi3-manylinux_2_28_x86_64.whl")
-sha512sums=('dbc94f88469ff4fc5539b8f3d2600ce6a59f131b653509747170cc03d1d09b2fafabaca09b5d8b2eabf206da5b741a03fb9c194d0f2545558aae6bf8b5c3c0a1')
+source=("https://files.pythonhosted.org/packages/fc/53/cb76829033cf09ab103976bf66f5c1acb8914dbde92188f066dafa235839/docvortex-0.8.8-cp311-abi3-manylinux_2_28_x86_64.whl")
+sha512sums=('f58fb049ef29242e42b2bc326cb13aa6cac6ceec37a0f47b2e9ed8d777c974647ea2a484d281316ebfcf8e9f2217a7eb14d11e58dee7fdd9b2097e85134ec47a')
 
 package() {
   python -m installer --destdir="$pkgdir" "$srcdir"/"${_name}-${pkgver}"-cp311-abi3-manylinux_2_28_x86_64.whl

@@ -6,7 +6,7 @@ _pkgname=gohan
 pkgname=${_pkgname}
 pkgdesc="A simple, fast static site generator written in Go with differential builds"
 
-pkgver=1.10.0
+pkgver=1.10.2
 pkgrel=1
 _ghversion=v${pkgver}
 
@@ -23,7 +23,7 @@ provides=("${_pkgname}")
 conflicts=("${_pkgname}"{-bin,-git})
 
 source=("${_pkgname}-${pkgver}.tgz::${url}/archive/${_ghversion}.tar.gz")
-sha256sums=('e587633df2a8b850fbc476c5392b0f5e3cfb4fe62cbc0c59efd4a4bdafb53ac8')
+sha256sums=('08c10e7d41abe2aa0e88567a7e1b7c6df8413536ab6cd0a35bbb29a4a788626f')
 
 
 prepare() {

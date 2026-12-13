@@ -1,7 +1,7 @@
 # Maintainer: Yo'av Moshe <aur@yoavmoshe.com>
 
 pkgname=hylki
-pkgver=2.0.0
+pkgver=2.1.1
 pkgrel=1
 pkgdesc="A clean, fast GNOME-native email client"
 arch=('x86_64' 'aarch64')
@@ -33,11 +33,11 @@ optdepends=(
   'gnome-keyring: Secret Service provider to store passwords and OAuth tokens'
   'nautilus-python: GNOME Files right-click attachment integration'
 )
-options=('!lto')
+options=('!lto' '!debug')
 source=(
   "$pkgname-$pkgver.tar.gz::https://github.com/hyprlab/hylki/archive/refs/tags/v$pkgver.tar.gz"
 )
-sha256sums=('7bc346ef496fdf691870bcf481d94d9abd33a598f828a5a2f88128d00f368657')
+sha256sums=('540d01fb57c0008bb849ece695de229a8a5d081045af55c0e2abe06f688a2495')
 
 prepare() {
   cd "$pkgname-$pkgver"

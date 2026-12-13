@@ -1,6 +1,6 @@
 pkgbase = giligili
 	pkgdesc = A native Bilibili desktop client
-	pkgver = 0.1.8
+	pkgver = 0.1.13
 	pkgrel = 1
 	url = https://github.com/mengdehong/GiliGili
 	arch = x86_64
@@ -9,6 +9,7 @@ pkgbase = giligili
 	makedepends = git
 	makedepends = rust
 	depends = gcc-libs
+	depends = glib-networking
 	depends = glib2
 	depends = glibc
 	depends = libglvnd
@@ -22,7 +23,7 @@ pkgbase = giligili
 	options = !debug
 	options = !lto
 	options = !strip
-	source = giligili::git+https://github.com/mengdehong/GiliGili.git#commit=008cc8faaf10837ff5c9a8de01eab375f852b3d1
+	source = giligili::git+https://github.com/mengdehong/GiliGili.git#commit=6f9539c3847488a466fb8b48b495cb6f4a02498a
 	sha256sums = SKIP
 
 pkgname = giligili

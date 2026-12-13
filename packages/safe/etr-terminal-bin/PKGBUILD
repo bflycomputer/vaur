@@ -7,7 +7,7 @@
 # traceroute) that also installs /usr/bin/etr, hence the name and conflicts.
 
 pkgname=etr-terminal-bin
-pkgver=0.13.1
+pkgver=0.13.8
 pkgrel=1
 pkgdesc="Reconnecting remote shell over QUIC — a Rust implementation of Eternal Terminal (et)"
 arch=('x86_64' 'aarch64')
@@ -19,10 +19,10 @@ source_x86_64=("etr-${pkgver}-linux-x86_64::${url}/releases/download/v${pkgver}/
                "etrs-${pkgver}-linux-x86_64::${url}/releases/download/v${pkgver}/etrs-linux-x86_64")
 source_aarch64=("etr-${pkgver}-linux-aarch64::${url}/releases/download/v${pkgver}/etr-linux-aarch64"
                 "etrs-${pkgver}-linux-aarch64::${url}/releases/download/v${pkgver}/etrs-linux-aarch64")
-sha256sums_x86_64=('716727eced76903352e3ff21237128b4f20c7bf6b1114e276bf8acc3380d807a'
-                   '9fe3c2350659afaf03c9a9ad1027bb894b47a303f52a5b5a57969c3cc7143a34')
-sha256sums_aarch64=('583bb6a865e858aa23b9e6fe3f3966d4cb93d12827f57cf0a3ac97750666ee0f'
-                    '27cc15669cc4a770934d0e9141dd0f352588e3db6a425418ce81de217b62f5fa')
+sha256sums_x86_64=('8ac1040fb7aa33af1a124a7a753bad2bfe73c61bf7083b8cbcb748a418956938'
+                   '07ba944baaa6fa4401cadfb8e1aaee2fb106a4c1625f94e3320cbda2c777a86f')
+sha256sums_aarch64=('d5b8b1f5ef4814690239bb9ecfd9e1ad1cde7f18e7bc45c0cef59377fda259d7'
+                    'a144c661d9be286381968595b86910c54e73c7b905b97e9a8f3b7cd517f041ff')
 
 # Arch-INDEPENDENT source, alongside the per-arch binaries above: one tarball carrying both
 # man pages and bash/zsh/fish completions for both binaries, built by the `extras` job in
@@ -38,7 +38,7 @@ sha256sums_aarch64=('583bb6a865e858aa23b9e6fe3f3966d4cb93d12827f57cf0a3ac9775066
 # release workflow proves it rather than asserting it: both Linux runners generate a set
 # natively and the job hard-fails if they differ by a byte.
 source=("etr-extras-${pkgver}.tar.gz::${url}/releases/download/v${pkgver}/etr-extras.tar.gz")
-sha256sums=('44d3d6873a4185850488de9b3b20e0c70771f372dd3289b9f42d3dcc56438f8a')
+sha256sums=('003fa43a4f9f2a77c6abb601ba938450166b3519c3484508abaa5458149fb0fb')
 
 package() {
     install -Dm755 "${srcdir}/etr-${pkgver}-linux-${CARCH}" "${pkgdir}/usr/bin/etr"
@@ -55,6 +55,8 @@ package() {
     install -Dm644 "${srcdir}/completions/bash/etrs"      "${pkgdir}/usr/share/bash-completion/completions/etrs"
     install -Dm644 "${srcdir}/completions/zsh/_etr"       "${pkgdir}/usr/share/zsh/site-functions/_etr"
     install -Dm644 "${srcdir}/completions/zsh/_etrs"      "${pkgdir}/usr/share/zsh/site-functions/_etrs"
-    install -Dm644 "${srcdir}/completions/fish/etr.fish"  "${pkgdir}/usr/share/fish/vendor_completions.d/etr.fish"
-    install -Dm644 "${srcdir}/completions/fish/etrs.fish" "${pkgdir}/usr/share/fish/vendor_completions.d/etrs.fish"
+    install -Dm644 "${srcdir}/completions/fish/etr.fish"              "${pkgdir}/usr/share/fish/vendor_completions.d/etr.fish"
+    install -Dm644 "${srcdir}/completions/fish/etrs.fish"             "${pkgdir}/usr/share/fish/vendor_completions.d/etrs.fish"
+    install -Dm644 "${srcdir}/completions/nushell/50etr-completions.nu"  "${pkgdir}/usr/share/nushell/vendor/autoload/50etr-completions.nu"
+    install -Dm644 "${srcdir}/completions/nushell/50etrs-completions.nu" "${pkgdir}/usr/share/nushell/vendor/autoload/50etrs-completions.nu"
 }

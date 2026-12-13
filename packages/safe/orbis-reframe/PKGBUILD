@@ -1,7 +1,7 @@
 # Maintainer: Marco Scardovi <scardracs at disroot dot org>
 
 pkgname=orbis-reframe
-pkgver=0.10.1
+pkgver=0.13.1
 pkgrel=1
 pkgdesc='Native Linux editor for 360° footage'
 arch=('x86_64')
@@ -40,7 +40,7 @@ source=(
   "$url/releases/download/v$pkgver/$pkgname-$pkgver-source.tar.xz"
 )
 sha256sums=(
-  '8212e1c90604c658fae6b0796250ec936ad95e09aecbd96ad0cd73446182f3cc'
+  '11db0b062b3962401e95e9b4a98c115eefcdad7e569e642fcfd5473381be1478'
 )
 # Wayland + Vulkan GPU required at runtime (NVIDIA tested upstream; AMD/Intel best-effort).
 

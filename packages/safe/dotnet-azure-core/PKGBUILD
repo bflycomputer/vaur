@@ -5,7 +5,7 @@
 pkgname=dotnet-azure-core
 _nugetid=Azure.Core
 pkgver=1.65.0
-pkgrel=1
+pkgrel=2
 pkgdesc="Shared primitives, abstractions and helpers for .NET Azure SDK client libraries, Azure.Core (NuGet package)"
 arch=(any)
 url='https://github.com/Azure/azure-sdk-for-net'
@@ -23,10 +23,10 @@ checkdepends=(
   "aspnet-runtime-$_dotnetsdkver"
   procps-ng # pkill, which stops the test proxy after the tests
 )
-# The commit the package was published from (tag Azure.Core_1.64.0), and the official build of it,
-# see the file version 1.6400.26.52605 of its assemblies (encoding the date and build number)
+# The commit the package was published from, and the official build of it, whose date and build
+# number the file version of its assemblies encodes
 _commit="8523f10892616eea21961bae699420ddd2366b6a"
-_officialbuildid="20261026.5"
+_officialbuildid="20261109.4"
 # The recordings the tests play back, which upstream keeps in a separate repository, see
 # sdk/core/Azure.Core/assets.json
 _assetscommit="3adf93d405a7f3fcb2f99fe9dd519fa4d86eb480"
@@ -82,6 +82,9 @@ _dotnet_env() {
   # (from nuget.org) don't change the build. Source Link needs git, so the repository information is
   # passed in. The packages from the source-built artifacts and the system feed are newer than the
   # versions referenced (NU1603).
+  # NuGet's audit warnings about vulnerable packages stay warnings as well (NU1901 to NU1904): it
+  # flags .NET's own packages until Arch Linux's .NET has the fix, which comes with the installed
+  # runtime, not with what a library is built against. %3B is a ; that -p: doesn't split at.
   _build_arguments=(
     --configuration Release
     -p:GenerateAPIListing=false
@@ -97,7 +100,7 @@ _dotnet_env() {
     -p:RepositoryCommit="$_commit"
     -p:RepositoryUrl="$url"
     -p:SkipDevBuildNumber=true
-    -p:WarningsNotAsErrors=NU1603
+    -p:WarningsNotAsErrors=NU1603%3BNU1901%3BNU1902%3BNU1903%3BNU1904
   )
 }
 
@@ -213,7 +216,7 @@ prepare() {
   patch -Np1 -i "$srcdir/azure-core-tests-no-broker.patch"
   # The test proxy would get the recordings with git, from the git repository it finds above the
   # sources, so it gets them from the sources instead, in their own repository
-  cp -r "$srcdir/azure-sdk-assets-$_assetscommit/net/sdk/core/$_nugetid/tests/SessionRecords" "sdk/core/$_nugetid/tests/"
+  cp -R "$srcdir/azure-sdk-assets-$_assetscommit/net/sdk/core/$_nugetid/tests/SessionRecords" "sdk/core/$_nugetid/tests/"
   rm "sdk/core/$_nugetid/assets.json"
   git init --quiet .
 }
