@@ -104,13 +104,14 @@ class Store:
         self.put(kind, body)
 
 
-def safe_trees():
-    listing = subprocess.check_output(['git', '-C', str(ROOT), 'ls-tree', '-d', '-z', 'HEAD', 'packages/safe/'])
+def recipe_trees(listing):
     trees = {}
     for entry in listing.split(b'\0'):
         if entry:
             meta, path = entry.split(b'\t', 1)
-            trees[os.fsdecode(path).rsplit('/', 1)[1]] = meta.split()[2].decode()
+            parts = os.fsdecode(path).split('/')
+            if len(parts) == 4 and parts[3] == 'recipe':
+                trees[parts[2]] = meta.split()[2].decode()
     return trees
 
 
@@ -341,7 +342,8 @@ def build():
     known = len(store.shas)
 
     entries, unmatched, nometa, counts = [], [], [], {'new': 0, 'updated': 0, 'unchanged': 0}
-    for base, tree in sorted(safe_trees().items()):
+    listing = subprocess.check_output(['git', '-C', str(ROOT), 'ls-tree', '-d', '-r', '-z', 'HEAD', 'packages/safe/'])
+    for base, tree in sorted(recipe_trees(listing).items()):
         found = upstream(mirror, base, tree)
         if not found:
             unmatched.append(base)

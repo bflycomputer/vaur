@@ -88,7 +88,7 @@ def review(run, prompt, name):
     package = home / 'package'
     scratch = home / 'scratch'
     shutil.rmtree(home, ignore_errors=True)
-    source = next(p for p in [run / 'pkgbuilds' / name, *(ROOT / 'packages' / group / name
+    source = next(p for p in [run / 'pkgbuilds' / name, *(ROOT / 'packages' / group / name / 'recipe'
                                                            for group in ('unsafe', 'safe'))] if p.is_dir())
     info = dict(line.strip().split(' = ', 1) for line in (source / '.SRCINFO').read_text().splitlines()
                 if ' = ' in line)

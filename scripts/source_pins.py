@@ -56,17 +56,25 @@ def status(name, srcinfo, pkgbuild):
     return ('pinned' if sources else 'local'), []
 
 
+def located(path):
+    if (path / 'review.toml').is_file() and (path / 'recipe').is_dir():
+        return path.name, path / 'recipe'
+    if path.name == 'recipe' and (path.parent / 'review.toml').is_file():
+        return path.parent.name, path
+    return path.name, path
+
+
 def main(paths):
-    directories = [Path(p) for p in paths] or sorted(d for d in PACKAGES.glob('*/*') if d.is_dir())
+    recipes = [located(Path(p).resolve()) for p in paths] or sorted(located(d) for d in PACKAGES.glob('*/*') if d.is_dir())
     out = csv.writer(sys.stdout, lineterminator='\n')
     out.writerow(['package', 'status', 'unpinned'])
-    for directory in directories:
+    for name, directory in recipes:
         srcinfo = directory / '.SRCINFO'
         pkgbuild = directory / 'PKGBUILD'
         if srcinfo.is_file():
             recipe = pkgbuild.read_text(errors='replace') if pkgbuild.is_file() else ''
-            result, unpinned = status(directory.name, srcinfo.read_text(errors='replace'), recipe)
-            out.writerow([directory.name, result, ' '.join(unpinned)])
+            result, unpinned = status(name, srcinfo.read_text(errors='replace'), recipe)
+            out.writerow([name, result, ' '.join(unpinned)])
 
 
 if __name__ == '__main__':
