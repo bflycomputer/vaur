@@ -1,0 +1,18 @@
+pkgbase = libcpufeatures-git
+	pkgdesc = A cross-platform C library to retrieve CPU features (such as available instructions) at runtime. By google.
+	pkgver = 0.11.0+14.r470.d20261020.4814778
+	pkgrel = 2
+	url = https://github.com/google/cpu_features
+	arch = i686
+	arch = x86_64
+	license = Apache-2.0
+	makedepends = cmake
+	makedepends = git
+	makedepends = gtest
+	depends = glibc
+	provides = libcpufeatures
+	conflicts = libcpufeatures
+	source = libcpufeatures::git+https://github.com/google/cpu_features.git#branch=main
+	sha256sums = SKIP
+
+pkgname = libcpufeatures-git

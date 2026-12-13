@@ -1,0 +1,23 @@
+pkgbase = git-bonsai-bin
+	pkgdesc = Git worktrees without the bookkeeping
+	pkgver = 1.0.0
+	pkgrel = 1
+	url = https://github.com/aymericbeaumet/bonsai
+	arch = x86_64
+	arch = aarch64
+	license = MIT
+	depends = glibc
+	depends = libgcc
+	provides = bonsai
+	conflicts = git-bonsai
+	options = !strip
+	source = README-1.0.0.md::https://raw.githubusercontent.com/aymericbeaumet/bonsai/v1.0.0/readme.md
+	source = LICENSE-1.0.0::https://raw.githubusercontent.com/aymericbeaumet/bonsai/v1.0.0/LICENSE
+	sha256sums = e44e42f082a94ef44345de40d0ed33c14922d77a7667a0634b41a4c00e3977b1
+	sha256sums = 8dc6fe3a782b15f7686f446771ef05502a005d10731a0ff36a092674d7c1b7df
+	source_x86_64 = bonsai-x86_64-1.0.0.tgz::https://github.com/aymericbeaumet/bonsai/releases/download/v1.0.0/bonsai-linux-amd64.tar.gz
+	sha256sums_x86_64 = a18b4d566ed8005414668b309bec16221e01ab6357c63c50dcc24369a04653d9
+	source_aarch64 = bonsai-aarch64-1.0.0.tgz::https://github.com/aymericbeaumet/bonsai/releases/download/v1.0.0/bonsai-linux-arm64.tar.gz
+	sha256sums_aarch64 = 3b2a7389afafd9d271f96dc3629834c72fe2cc9def47ad8e36c6217668a6856e
+
+pkgname = git-bonsai-bin

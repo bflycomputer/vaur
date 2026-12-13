@@ -1,9 +1,0 @@
-#!/bin/bash
-
-# Load system-wide settings and per-user overrides
-. /etc/ib-tws.conf
-[[ -f $HOME/.config/ib-tws.conf ]] && . $HOME/.config/ib-tws.conf
-
-# jvm.args holds the module and system flags taken from IB's own launcher at build time
-cd /usr/share/ib-tws/jars
-exec /usr/share/ib-tws/jre/bin/java -cp \* @/usr/share/ib-tws/jvm.args $JAVA_FLAGS jclient.LoginFrame "$IB_CONFIG_DIR"

@@ -1,0 +1,17 @@
+pkgbase = python-kdtree
+	pkgdesc = Construct, modify and search k-d trees
+	pkgver = 1.1.1
+	pkgrel = 1
+	url = https://github.com/stefankoegl/kdtree
+	arch = any
+	license = ISC
+	checkdepends = python-hypothesis
+	makedepends = python-build
+	makedepends = python-installer
+	makedepends = python-setuptools
+	makedepends = python-wheel
+	depends = python
+	source = kdtree-1.1.1.tar.gz::https://github.com/stefankoegl/kdtree/archive/v1.1.1.tar.gz
+	sha256sums = 157262778a361beafd15baeed819f12e5badcac72bf351844b2e143fd56f5faa
+
+pkgname = python-kdtree

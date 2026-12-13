@@ -1,0 +1,17 @@
+pkgbase = aurveto-bin
+	pkgdesc = Security gate for AUR updates: delay, whitelist, static scan and AI review of the PKGBUILD diff (precompiled binaries)
+	pkgver = 0.8.0
+	pkgrel = 1
+	url = https://github.com/Xhelliom/aurveto
+	arch = x86_64
+	license = MIT
+	depends = gtk4
+	depends = libadwaita
+	depends = gcc-libs
+	depends = glibc
+	provides = aurveto
+	conflicts = aurveto
+	source = aurveto-bin-0.8.0.tar.gz::https://github.com/Xhelliom/aurveto/releases/download/v0.8.0/aurveto-x86_64-linux.tar.gz
+	sha256sums = 920c1bb5591c642b2472a052cb9584d961e18dc1bfaff2a2c39e094fdb239270
+
+pkgname = aurveto-bin

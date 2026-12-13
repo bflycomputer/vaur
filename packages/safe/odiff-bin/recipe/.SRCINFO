@@ -1,0 +1,22 @@
+pkgbase = odiff-bin
+	pkgdesc = Blazing fast SIMD-optimized image comparison CLI
+	pkgver = 4.5.1
+	pkgrel = 1
+	url = https://github.com/dmtrKovalenko/odiff
+	arch = x86_64
+	arch = aarch64
+	license = MIT
+	depends = glibc
+	provides = odiff
+	conflicts = odiff
+	noextract = odiff-linux-x64
+	noextract = odiff-linux-arm64
+	options = !debug
+	source = LICENSE-4.5.1.txt::https://raw.githubusercontent.com/dmtrKovalenko/odiff/v4.5.1/LICENSE.txt
+	sha256sums = 9608ab37156c8d14fbb2fab1381d023c1fce07e7850306bba3a227a85ec4fab4
+	source_x86_64 = odiff-linux-x64::https://github.com/dmtrKovalenko/odiff/releases/download/v4.5.1/odiff-linux-x64
+	sha256sums_x86_64 = b0d75734ed86aacdc69f36940abe89a93a23fb750ac4fabbf9cc96a7a4febf78
+	source_aarch64 = odiff-linux-arm64::https://github.com/dmtrKovalenko/odiff/releases/download/v4.5.1/odiff-linux-arm64
+	sha256sums_aarch64 = f1f8afb3a4efa8fa7f10d3425fdc6635a4146d8b81858eae5000b20d3dde5a44
+
+pkgname = odiff-bin

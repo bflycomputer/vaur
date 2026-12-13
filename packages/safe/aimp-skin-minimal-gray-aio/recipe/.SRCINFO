@@ -1,0 +1,17 @@
+pkgbase = aimp-skin-minimal-gray-aio
+	pkgdesc = AIMP skin: Minimal Gray AIO v1.1 (by Tarik)
+	pkgver = 20261014
+	pkgrel = 1
+	url = https://github.com/badcast/aimpskins
+	arch = any
+	license = custom
+	groups = AIMP_Skins
+	makedepends = libarchive
+	depends = aimp
+	noextract = aimp-skin-minimal-gray-aio-252.archive
+	options = !strip
+	options = !debug
+	source = aimp-skin-minimal-gray-aio-252.archive::https://aimp.ru/?do=catalog.download&id=252
+	sha256sums = SKIP
+
+pkgname = aimp-skin-minimal-gray-aio

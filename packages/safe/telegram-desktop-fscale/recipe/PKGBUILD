@@ -1,0 +1,116 @@
+# Maintainer: Volodymyr Zolotopupov <zvova7890@gmail.com>
+
+pkgname=telegram-desktop-fscale
+pkgver=7.0.6
+_td_commit=51743dfd01dff6179e2d8f7095729caa4e2222e9
+pkgrel=1
+pkgdesc='Official Telegram Desktop client with fractional scale support'
+arch=('x86_64')
+url="https://desktop.telegram.org/"
+license=('GPL-3.0-or-later WITH OpenSSL-exception')
+depends=(
+  'abseil-cpp'
+  'ada'
+  'cmark-gfm'
+  'ffmpeg'
+  'glib2'
+  'glibc'
+  'hicolor-icon-theme'
+  'hunspell'
+  'kcoreaddons'
+  'libavif'
+  'libgcc'
+  'libheif'
+  'libjpeg-turbo'
+  'libjxl'
+  'libpipewire'
+  'libstdc++'
+  'libxcb'
+  'libxcomposite'
+  'libxdamage'
+  'libxext'
+  'libxfixes'
+  'libxkbcommon'
+  'libxrandr'
+  'libxtst'
+  'lz4'
+  'minizip'
+  'openal'
+  'openh264'
+  'openssl'
+  'pipewire'
+  'protobuf'
+  'qt6-base'
+  'qt6-imageformats'
+  'qt6-svg'
+  'qt6-wayland'
+  'rnnoise'
+  'xxhash'
+  'zlib'
+  'minizip'
+  'qrcodegencpp-cmake'
+)
+makedepends=(
+  'boost'
+  'boost-libs'
+  'cmake'
+  'git'
+  'glib2-devel'
+  'gobject-introspection'
+  'qt6-shadertools'
+  'gperf'
+  'libtg_owt'
+  'microsoft-gsl'
+  'ninja'
+  'python'
+  'range-v3'
+  'tl-expected'
+)
+optdepends=(
+  'geoclue: geoinformation support'
+  'crow-translate: translation provider'
+  'webkit2gtk-4.1: embedded browser features provided by webkit2gtk-4.1 (gtk3)'
+  'webkitgtk-6.0: embedded browser features provided by webkitgtk-6.0 (gtk4)'
+  'xdg-desktop-portal: desktop integration'
+)
+conflicts=(telegram-desktop)
+source=(
+  "https://github.com/telegramdesktop/tdesktop/releases/download/v${pkgver}/tdesktop-${pkgver}-full.tar.gz"
+  "git+https://github.com/tdlib/td.git#commit=${_td_commit}"
+  telegram-fractional-scale.diff
+)
+sha512sums=('dff323953fe6c07dbd3f5fcbf942e8311625ddc3c57593b41412bc8ab7d7c8ac0706b34402cf07ace899103ff1ba3fe6048c913f985632f6011befee3c50aa07'
+            'd622b8f3580ee49415546d025c4ba45f5b2de50b315fc379dc57c0427c5f815c7cc3820cca937c12182ee461641bb61f87ebc99b6c74a1a666cea9a08f0f41a0'
+            '71d7165eeeb8dc83867d22f6e7586f3d0b38f8697f7d0c7f743f50ea55865ac8f26ba93d45051048eb6b33c8cedf33625d0c9286dd2b464e7bcdfe9b19333241')
+options=(!strip !lto)
+
+prepare() {
+  patch -Np1 -d tdesktop-$pkgver-full/ -i "$srcdir"/telegram-fractional-scale.diff
+}
+
+build() {
+  cmake -S td -B td/build \
+    -DCMAKE_BUILD_TYPE=None \
+    -DCMAKE_INSTALL_PREFIX="$PWD/td/install" \
+    -Wno-dev \
+    -DTD_E2E_ONLY=ON
+  cmake --build td/build
+  cmake --install td/build
+
+  # Turns out we're allowed to use the official API key that telegram uses for
+  # their snap builds:
+  # https://github.com/telegramdesktop/tdesktop/blob/8fab9167beb2407c1153930ed03a4badd0c2b59f/snap/snapcraft.yaml#L87-L88
+  # Thanks @primeos!
+  cmake -B build -S tdesktop-$pkgver-full -G Ninja \
+    -DCMAKE_VERBOSE_MAKEFILE=ON \
+    -DCMAKE_INSTALL_PREFIX="/usr" \
+    -Dtde2e_DIR="$PWD/td/install/lib/cmake/tde2e" \
+    -DCMAKE_BUILD_TYPE=Release \
+    -DTDESKTOP_API_ID=611335 \
+    -DTDESKTOP_API_HASH=d524b414d21f4d37f08684c1df41ac9c
+  cmake --build build
+}
+
+package() {
+  DESTDIR="$pkgdir" cmake --install build
+}

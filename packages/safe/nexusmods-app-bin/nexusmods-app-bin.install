@@ -1,7 +1,0 @@
-post_upgrade() {
-  cat <<HERE
-  When upgrading, please clear the data directory:
-  rm -Rf ~/.local/share/NexusMods.App
-  See: https://github.com/Nexus-Mods/NexusMods.App/releases/tag/v0.6.0
-HERE
-}

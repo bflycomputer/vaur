@@ -1,0 +1,22 @@
+pkgbase = r-panelcn.mops
+	pkgdesc = CNV detection tool for targeted NGS panel data
+	pkgver = 1.36.0
+	pkgrel = 1
+	url = https://bioconductor.org/packages/panelcn.mops
+	arch = any
+	license = LGPL
+	depends = r
+	depends = r-cn.mops
+	depends = r-genomeinfodb
+	depends = r-genomicranges
+	depends = r-iranges
+	depends = r-rsamtools
+	depends = r-s4vectors
+	optdepends = r-biocgenerics
+	optdepends = r-knitr
+	optdepends = r-rmarkdown
+	optdepends = r-runit
+	source = https://bioconductor.org/packages/release/bioc/src/contrib/panelcn.mops_1.36.0.tar.gz
+	sha256sums = b80f8300e251ed2f79af0a0cb11e8db5cfc4dc2a1f50d0e88edcb6f4fa1ddc37
+
+pkgname = r-panelcn.mops

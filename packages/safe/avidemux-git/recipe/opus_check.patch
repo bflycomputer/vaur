@@ -1,0 +1,17 @@
+diff --git a/avidemux_plugins/cmake/admCheckOpus.cmake b/avidemux_plugins/cmake/admCheckOpus.cmake
+index d2092bfa2..e50f13381 100644
+--- a/avidemux_plugins/cmake/admCheckOpus.cmake
++++ b/avidemux_plugins/cmake/admCheckOpus.cmake
+@@ -17,7 +17,12 @@ MACRO(checkOpusDec)
+ 			PRINT_LIBRARY_INFO("LIBOPUS" LIBOPUS_FOUND "${LIBOPUS_INCLUDE_DIR}" "${LIBOPUS_LIBRARY_DIR}")
+                 ELSE()
+                   MESSAGE("${MSG_DISABLE_OPTION}")
++
+                 ENDIF()
++
++		SET(OPUS_CHECKED 1)
++
++		MESSAGE("")
+ 	ENDIF()
+ 	APPEND_SUMMARY_LIST("Audio Decoder" "Opus" "${LIBOPUS_FOUND}")
+ ENDMACRO()

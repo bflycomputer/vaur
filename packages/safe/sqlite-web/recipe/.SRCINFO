@@ -1,0 +1,21 @@
+pkgbase = sqlite-web
+	pkgdesc = Web-based SQLite database browser
+	pkgver = 0.8.2
+	pkgrel = 2
+	url = https://github.com/coleifer/sqlite-web
+	arch = any
+	license = MIT
+	makedepends = python-build
+	makedepends = python-installer
+	makedepends = python-wheel
+	makedepends = python-setuptools
+	depends = python
+	depends = python-flask
+	depends = python-peewee
+	depends = python-pygments
+	provides = sqlite_web
+	conflicts = python-sqlite-web
+	source = https://github.com/coleifer/sqlite-web/archive/refs/tags/0.8.2.tar.gz
+	sha256sums = c8ef170fa8a28da7da3042287120ef115b7fd1d217ae55b1518166192bb4037a
+
+pkgname = sqlite-web

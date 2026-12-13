@@ -1,0 +1,25 @@
+--- a/go-carbon.service	2026-08-24 11:19:34.986582047 +0200
++++ b/go-carbon.service	2026-08-24 11:20:52.428183557 +0200
+@@ -17,5 +17,22 @@
+ LimitNOFILE=1048576
+ LimitMEMLOCK=infinity
+ 
++DynamicUser=true
++RuntimeDirectory=go-carbon
++StateDirectory=graphite
++LogsDirectory=go-carbon
++ConfigurationDirectory=go-carbon
++
++CapabilityBoundingSet=
++AmbientCapabilities=
++NoNewPrivileges=true
++ProtectSystem=strict
++ProtectHome=true
++PrivateDevices=true
++ProtectKernelTunables=true
++ProtectKernelModules=true
++ProtectControlGroups=true
++LockPersonality=true
++
+ [Install]
+ WantedBy=multi-user.target

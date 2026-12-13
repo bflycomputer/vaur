@@ -1,0 +1,20 @@
+pkgbase = python-sympde
+	pkgdesc = Symbolic calculus for partial differential equations
+	pkgver = 0.20.0
+	pkgrel = 1
+	url = https://github.com/pyccel/sympde
+	arch = any
+	license = MIT
+	makedepends = python-build
+	makedepends = python-installer
+	makedepends = python-setuptools
+	makedepends = python-wheel
+	depends = python-sympy
+	depends = python-h5py
+	depends = python-pytest-xdist
+	depends = python-yaml
+	depends = python-matplotlib
+	source = sympde-0.20.0.tar.gz::https://github.com/pyccel/sympde/archive/v0.20.0.tar.gz
+	sha512sums = 64a5f458744d91efe68ec1fe6997fcbb675e1dc7b1da00745dcdf69fb27a403e7bf6c5e00bcae13f8450db066067d6a7d683a486b52144fd5354d731b7cb76b6
+
+pkgname = python-sympde

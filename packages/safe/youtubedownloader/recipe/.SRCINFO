@@ -1,0 +1,22 @@
+pkgbase = youtubedownloader
+	pkgdesc = Downloads videos and playlists from YouTube
+	pkgver = 1.17.2
+	pkgrel = 1
+	url = https://github.com/Tyrrrz/YoutubeDownloader
+	arch = aarch64
+	arch = armv7h
+	arch = x86_64
+	license = MIT
+	makedepends = dotnet-sdk-11.0
+	makedepends = gendesk
+	depends = dotnet-runtime-11.0
+	depends = ffmpeg
+	depends = sh
+	options = !strip
+	options = !debug
+	source = https://github.com/Tyrrrz/YoutubeDownloader/archive/refs/tags/1.17.2/YoutubeDownloader-1.17.2.tar.gz
+	source = youtubedownloader.sh
+	b2sums = 45dec7c0e1382430056973faebd2b819c5c60c3a00dd86dd35f01f5af11feb684e77b063ec79f537c3c57a79b78cc24bed334ea5518a1ce20c0cb4f326a97373
+	b2sums = 1790bd5de94e0c11027d516385f2a824a43aa6285f04a8256b320dc0d33437efd6f87ec3217e921f4c02257924978c7097e525a5fa936c2a2040f3a6eff5784a
+
+pkgname = youtubedownloader

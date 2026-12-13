@@ -1,0 +1,12 @@
+[Unit]
+Description=Asus Numpad Driver
+
+[Service]
+User=asus_numpad
+ExecStart=/usr/bin/asus-numpad
+TimeoutSec=5
+Restart=on-failure
+RestartSec=1
+
+[Install]
+WantedBy=multi-user.target

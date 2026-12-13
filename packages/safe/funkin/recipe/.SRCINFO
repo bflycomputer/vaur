@@ -1,0 +1,24 @@
+pkgbase = funkin
+	pkgdesc = A rhythm game made with HaxeFlixel
+	pkgver = 0.8.6
+	pkgrel = 3
+	url = https://github.com/FunkinCrew/Funkin
+	arch = x86_64
+	license = Apache
+	makedepends = git
+	makedepends = haxe
+	depends = vlc
+	depends = fuse3
+	depends = fuse-overlayfs
+	source = git+https://github.com/FunkinCrew/Funkin.git#tag=v0.8.6
+	source = git+https://github.com/FunkinCrew/funkin.assets
+	source = git+https://github.com/FunkinCrew/funkin.art
+	source = funkin.sh
+	source = funkin.desktop
+	sha256sums = SKIP
+	sha256sums = SKIP
+	sha256sums = SKIP
+	sha256sums = cdfd6797fd2b2906cada32ad648a360e25f240bf58c3b1b37c15bf47674fe691
+	sha256sums = fe2d70bffe9c8702c35da89e7fca84200bd05bee104d1014a1c444462527b6ba
+
+pkgname = funkin

@@ -1,0 +1,23 @@
+pkgbase = kf6-kio-ftps
+	pkgdesc = A port of FTPS kioworker to KDE Frameworks 6.
+	pkgver = 0.4.1
+	pkgrel = 2
+	url = https://github.com/efeciftci/kf6-kio-ftps
+	arch = x86_64
+	license = GPL-2.0
+	makedepends = cmake
+	makedepends = extra-cmake-modules
+	makedepends = qt6-base
+	makedepends = kcoreaddons
+	makedepends = ki18n
+	makedepends = kwidgetsaddons
+	makedepends = kconfig
+	depends = kio
+	provides = kf6-kio-ftps
+	provides = kio-ftps
+	conflicts = kio-ftps
+	options = !debug
+	source = https://github.com/efeciftci/kf6-kio-ftps/archive/refs/tags/0.4-1.zip
+	sha256sums = b600f2c2f5810dbb67c4d739002ca26b01dcebeca9e55469fb942a493ae09f34
+
+pkgname = kf6-kio-ftps

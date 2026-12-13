@@ -1,0 +1,17 @@
+pkgbase = mediaharbor-bin
+	pkgdesc = MediaHarbor is all-in-one music streaming and downloading application built with Tauri and React.
+	pkgver = 3.0.0
+	pkgrel = 1
+	url = https://github.com/MediaHarbor/mediaharbor
+	arch = x86_64
+	license = GPL3
+	depends = webkit2gtk-4.1
+	depends = gtk3
+	depends = libappindicator-gtk3
+	depends = glib2
+	provides = mediaharbor
+	conflicts = mediaharbor
+	source = MediaHarbor-3.0.0.deb::https://github.com/MediaHarbor/mediaharbor/releases/download/v3.0.0/MediaHarbor_3.0.0_amd64.deb
+	sha256sums = e1f9bef933bec1147a181ec68157a90bf45efea31c3c900d3aff502286d94083
+
+pkgname = mediaharbor-bin

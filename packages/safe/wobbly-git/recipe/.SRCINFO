@@ -1,0 +1,25 @@
+pkgbase = wobbly-git
+	pkgdesc = IVTC assistant for VapourSynth, similar to Yatta. (GIT version)
+	pkgver = 9.2.g46fe469
+	pkgrel = 1
+	url = https://github.com/Jaded-Encoding-Thaumaturgy/Wobbly
+	arch = x86_64
+	license = GPL
+	makedepends = git
+	depends = qt5-base
+	depends = vapoursynth-plugin-scxvid-git
+	depends = vapoursynth-plugin-fieldhint-git
+	depends = vapoursynth-plugin-d2vsource-git
+	depends = vapoursynth-plugin-bestsource-git
+	depends = xdg-utils
+	provides = wobbly
+	conflicts = wobbly
+	options = debug
+	source = wobbly::git+https://github.com/Jaded-Encoding-Thaumaturgy/Wobbly.git
+	source = wobbly.desktop
+	source = wibbly.desktop
+	sha256sums = SKIP
+	sha256sums = 8dcaf8a1bf264573ecba9499af04183648b6a585b6ff495a158ebb58bfcb4e32
+	sha256sums = 0b69cf647f00c1e8378c2aa45297cc08dd08af77702a4ea429290086c17729ec
+
+pkgname = wobbly-git

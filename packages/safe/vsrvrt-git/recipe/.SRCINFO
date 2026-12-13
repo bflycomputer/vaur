@@ -1,0 +1,25 @@
+pkgbase = vsrvrt-git
+	pkgdesc = Vapoursynth plugin for RVRT (Recurrent Video Restoration Transformer) video restoration
+	pkgver = 1.1.3
+	pkgrel = 2
+	url = https://github.com/Lyra-Vhess/vs-rvrt
+	arch = x86_64
+	license = CC-BY-NC-4.0
+	makedepends = git
+	makedepends = python-installer
+	makedepends = python-wheel
+	depends = python-pytorch-cuda
+	depends = python-torchvision
+	depends = python-numpy
+	depends = python-requests
+	depends = python-tqdm
+	depends = python-einops
+	depends = python-packaging
+	depends = vapoursynth
+	optdepends = ffmpeg: for video encoding/decoding
+	provides = vsrvrt
+	conflicts = vsrvrt
+	source = git+https://github.com/Lyra-Vhess/vs-rvrt.git
+	sha256sums = SKIP
+
+pkgname = vsrvrt-git

@@ -1,0 +1,19 @@
+pkgbase = pawlette
+	pkgdesc = Modern theme manager for linux with template engine and dynamic theming
+	pkgver = 2.0.2
+	pkgrel = 1
+	url = https://github.com/meowrch/pawlette
+	arch = any
+	license = GPL-3.0
+	makedepends = python-uv
+	makedepends = python-hatchling
+	makedepends = python-virtualenv
+	makedepends = git
+	depends = python
+	conflicts = pawlette-git
+	conflicts = pawlette-git
+	options = !debug
+	source = https://github.com/meowrch/pawlette/archive/refs/tags/v2.0.2.tar.gz
+	sha256sums = ab1e950e0d50c96d69893ccf68c33664304dfbc600a81b60212b7ee585244cd1
+
+pkgname = pawlette

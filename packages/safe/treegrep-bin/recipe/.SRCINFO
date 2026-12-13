@@ -1,0 +1,24 @@
+pkgbase = treegrep-bin
+	pkgdesc = Frontend for ripgrep that presents results in a tree format (pre-compiled)
+	pkgver = 2.2.0
+	pkgrel = 2
+	url = https://github.com/4imothy/treegrep
+	changelog = treegrep.changelog
+	arch = aarch64
+	arch = x86_64
+	license = MIT
+	depends = ripgrep
+	provides = tgrep
+	provides = treegrep
+	conflicts = tgrep
+	conflicts = treegrep
+	source_aarch64 = treegrep-aarch64-2.2.0.tar.gz::https://github.com/4imothy/treegrep/releases/download/2.2.0/treegrep-aarch64-unknown-linux-musl.tar.gz
+	source_aarch64 = README-2.2.0.md::https://raw.githubusercontent.com/4imothy/treegrep/main/README.md
+	sha256sums_aarch64 = b3e14917d27830e2b47c72cb51553a83076c4f720e2b30b09a5dacd2a83bafac
+	sha256sums_aarch64 = SKIP
+	source_x86_64 = treegrep-x86_64-2.2.0.tar.gz::https://github.com/4imothy/treegrep/releases/download/2.2.0/treegrep-x86_64-unknown-linux-musl.tar.gz
+	source_x86_64 = README-2.2.0.md::https://raw.githubusercontent.com/4imothy/treegrep/main/README.md
+	sha256sums_x86_64 = 43a7fe7d9bdbed62840fa411c0ab2ed2d485e904e6d8d410edbbece00f6804f4
+	sha256sums_x86_64 = SKIP
+
+pkgname = treegrep-bin

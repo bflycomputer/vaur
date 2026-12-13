@@ -1,0 +1,17 @@
+pkgbase = dtctl-bin
+	pkgdesc = Manage Dynatrace platform resources from the command line
+	pkgver = 0.49.0
+	pkgrel = 1
+	url = https://github.com/Dynatrace/dtctl
+	arch = x86_64
+	arch = aarch64
+	license = Apache-2.0
+	provides = dtctl
+	conflicts = dtctl
+	options = !debug
+	source_x86_64 = dtctl-bin-0.49.0-x86_64.tar.gz::https://github.com/Dynatrace/dtctl/releases/download/v0.49.0/dtctl_0.49.0_linux_amd64.tar.gz
+	sha256sums_x86_64 = 8f53285c8efa1d68466ea5651d157ffb23f0d6d8c621d0b2399b3a546929be69
+	source_aarch64 = dtctl-bin-0.49.0-aarch64.tar.gz::https://github.com/Dynatrace/dtctl/releases/download/v0.49.0/dtctl_0.49.0_linux_arm64.tar.gz
+	sha256sums_aarch64 = 94cced04a87e96a3eef8ccebfd79708a6494a7fddcf0b4fab722d860f35315fe
+
+pkgname = dtctl-bin

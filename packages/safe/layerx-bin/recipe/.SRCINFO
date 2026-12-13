@@ -1,0 +1,17 @@
+pkgbase = layerx-bin
+	pkgdesc = Terminal-based Docker image layer inspector
+	pkgver = 1.6.4
+	pkgrel = 1
+	url = https://github.com/deveshctl/layerx
+	arch = x86_64
+	arch = aarch64
+	license = MIT
+	provides = layerx
+	conflicts = layerx
+	options = !strip
+	source_x86_64 = layerx-x86_64-1.6.4.tgz::https://github.com/deveshctl/layerx/releases/download/v1.6.4/layerx_linux_amd64.tar.gz
+	sha256sums_x86_64 = 7fd46e8bc52cb7e44afd08a3e29a035fd100745ff11c06f36902e95e116d01dc
+	source_aarch64 = layerx-aarch64-1.6.4.tgz::https://github.com/deveshctl/layerx/releases/download/v1.6.4/layerx_linux_arm64.tar.gz
+	sha256sums_aarch64 = f562e2b1a9b0cde5cf406fa1f5fdcab3849bf73a50bb33537fb521f96331115c
+
+pkgname = layerx-bin

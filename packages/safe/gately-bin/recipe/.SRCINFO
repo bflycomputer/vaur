@@ -1,0 +1,17 @@
+pkgbase = gately-bin
+	pkgdesc = Self-hosted gateway with reverse proxy, automatic HTTPS, DDNS, NAT traversal and WAF
+	pkgver = 0.7.6
+	pkgrel = 1
+	url = https://github.com/wangwanjie/gately
+	arch = x86_64
+	arch = aarch64
+	license = Apache-2.0
+	provides = gately
+	conflicts = gately
+	options = !debug
+	source_x86_64 = gately-bin-0.7.6-x86_64.tar.gz::https://github.com/wangwanjie/gately/releases/download/v0.7.6/gately_v0.7.6_linux_amd64.tar.gz
+	sha256sums_x86_64 = f6e43b5cf0a6ec0763edfe2397abec2cb931d20860cc2b78f85d08759b029457
+	source_aarch64 = gately-bin-0.7.6-aarch64.tar.gz::https://github.com/wangwanjie/gately/releases/download/v0.7.6/gately_v0.7.6_linux_arm64.tar.gz
+	sha256sums_aarch64 = 2230d7832fe7e7c12ea5a763cccd0782276c256d653ff8bbd910c550956d418d
+
+pkgname = gately-bin

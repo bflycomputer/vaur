@@ -1,0 +1,17 @@
+pkgbase = aimp-skin-bliss-aio
+	pkgdesc = AIMP skin: Bliss AIO v2.5 (by Andreas Maker)
+	pkgver = 20261014
+	pkgrel = 1
+	url = https://github.com/badcast/aimpskins
+	arch = any
+	license = custom
+	groups = AIMP_Skins
+	makedepends = libarchive
+	depends = aimp
+	noextract = aimp-skin-bliss-aio-1108.archive
+	options = !strip
+	options = !debug
+	source = aimp-skin-bliss-aio-1108.archive::https://aimp.ru/?do=catalog.download&id=1108
+	sha256sums = SKIP
+
+pkgname = aimp-skin-bliss-aio

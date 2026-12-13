@@ -1,0 +1,25 @@
+pkgbase = llamafile
+	pkgdesc = Distribute and run LLMs with a single file
+	pkgver = 0.10.7
+	pkgrel = 1
+	url = https://github.com/mozilla-ai/llamafile
+	arch = x86_64
+	license = Apache-2.0
+	optdepends = hip-runtime-amd: AMD GPU-Offloading Support
+	optdepends = hipblas: Used for static compiling with rocm
+	optdepends = rocminfo: Used for verifying existence of rocm
+	optdepends = cuda: Nvidia GPU-Offloading Support
+	provides = llamafile
+	provides = whisperfile
+	provides = diffusionfile
+	provides = transcribefile
+	provides = agentfile
+	provides = zipalign
+	conflicts = llamafile-git
+	conflicts = android-sdk-build-tools
+	conflicts = zipalign
+	options = !strip
+	source = llamafile::https://github.com/mozilla-ai/llamafile/releases/download/0.10.7/llamafile-0.10.7.zip
+	sha256sums = 72fee218c3d3a439b255fb9d1cf0ae9eed2326798699fcfe73f274ff8f1e1d4d
+
+pkgname = llamafile

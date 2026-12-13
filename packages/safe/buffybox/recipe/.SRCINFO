@@ -1,0 +1,32 @@
+pkgbase = buffybox
+	pkgdesc = A suite of graphical applications for the terminal
+	pkgver = 3.6.0
+	pkgrel = 1
+	url = https://gitlab.postmarketos.org/postmarketOS/buffybox/
+	arch = x86_64
+	arch = aarch64
+	license = GPL-3.0-or-later
+	makedepends = meson
+	makedepends = scdoc
+	depends = libinih
+	depends = libinput
+	depends = systemd-libs
+	depends = libxkbcommon
+	depends = libdrm
+	source = https://gitlab.postmarketos.org/postmarketOS/buffybox/-/archive/3.6.0/buffybox-3.6.0.tar.bz2
+	source = https://github.com/lvgl/lvgl/archive/85aa60d18b3d5e5588d7b247abf90198f07c8a63.tar.gz
+	source = sd-unl0kr
+	source = unl0kr-install
+	source = unl0kr-hooks
+	b2sums = 6ac253b5dc9abd468cebc75ed87d642868f20655d24a76b3414a72845ea279749ce8944ce9a0e9535597c41b312b6af0eeba245d956e744216c6dee10a95d166
+	b2sums = 8aa93853b58f4ab589dde891136b2de4353353f663808b111ab8672fb5a4e55686ea90ff90ea041dae6f6198dc97ba6a1d72204080bb608787a818459bb1b46c
+	b2sums = SKIP
+	b2sums = SKIP
+	b2sums = SKIP
+
+pkgname = buffyboard
+	depends = libinih
+	depends = libinput
+	depends = systemd-libs
+
+pkgname = unl0kr

@@ -1,0 +1,26 @@
+pkgbase = md-viewer-git
+	pkgdesc = Fast, lightweight markdown viewer with LaTeX math, mermaid diagrams, tabs, file explorer and live reload
+	pkgver = 0.3.22
+	pkgrel = 2
+	url = https://github.com/aydiler/md-viewer
+	arch = x86_64
+	license = MIT
+	makedepends = rust
+	makedepends = cargo
+	makedepends = clang
+	makedepends = pkg-config
+	depends = gcc-libs
+	depends = libxcb
+	depends = libxkbcommon
+	depends = fontconfig
+	depends = dbus
+	optdepends = zenity: native file dialogs
+	optdepends = xdg-desktop-portal: file dialogs on Wayland
+	optdepends = xdg-desktop-portal-gtk: GTK portal backend
+	provides = md-viewer
+	conflicts = md-viewer
+	options = !lto
+	source = md-viewer-git::git+https://github.com/aydiler/md-viewer.git
+	sha256sums = SKIP
+
+pkgname = md-viewer-git

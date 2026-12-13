@@ -1,0 +1,24 @@
+[Unit]
+Description=Daemon that renders map tiles using mapnik (using PostgreSQL)
+Documentation=man:renderd(1)
+Documentation=man:renderd.conf(5)
+After=postgresql.service
+Requires=postgresql.service
+PartOf=postgresql.service
+Conflicts=renderd.service
+
+[Service]
+#Environment=G_MESSAGES_DEBUG=all
+CacheDirectory=renderd
+ExecStart=/usr/bin/renderd --foreground
+Group=renderd
+NoNewPrivileges=yes
+PrivateTmp=yes
+ProtectHome=yes
+ProtectSystem=strict
+ReadWritePaths=/run/renderd /var/cache/renderd
+RuntimeDirectory=renderd
+User=renderd
+
+[Install]
+WantedBy=multi-user.target

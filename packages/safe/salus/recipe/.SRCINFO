@@ -1,0 +1,17 @@
+pkgbase = salus
+	pkgdesc = Local secret store: a key/value store guarded by Shamir secret shares and AES-256-GCM encryption (daemon + client + login agent)
+	pkgver = 0.3.0
+	pkgrel = 1
+	url = https://github.com/rustyhorde/salus
+	install = salusd.install
+	arch = x86_64
+	license = MIT
+	license = Apache-2.0
+	makedepends = cargo
+	makedepends = cmake
+	makedepends = clang
+	depends = gcc-libs
+	source = salus-0.3.0.tar.gz::https://github.com/rustyhorde/salus/archive/v0.3.0.tar.gz
+	sha256sums = 55d267a272e0a1af7ca0fab5b4340a8e4e03380f276e5c9f5e3e918e189919b0
+
+pkgname = salus

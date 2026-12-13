@@ -1,0 +1,23 @@
+pkgbase = rdesk-util-bin
+	pkgdesc = GUI and CLI for remote desktop administration over the LAN.
+	pkgver = 1.2.1
+	pkgrel = 1
+	url = https://github.com/mijocecr/rdesk-util
+	arch = x86_64
+	license = MIT
+	depends = glibc
+	depends = gcc-libs
+	depends = wayland
+	depends = xdg-desktop-portal
+	depends = pipewire
+	depends = libei
+	optdepends = xdg-desktop-portal-kde: portal de escritorio en KDE
+	optdepends = xdg-desktop-portal-gtk: portal de escritorio en GTK
+	provides = rdesk-util
+	conflicts = rdesk-util
+	options = !debug
+	options = !strip
+	source = https://github.com/mijocecr/rdesk-util/releases/download/rdesk-util_v1.2.1/RDESK-Util.tar.gz
+	sha256sums = 36aacb14bfb5099f2344096e9892a574a6b7c3db6c2f7e0f347613d1acc67213
+
+pkgname = rdesk-util-bin

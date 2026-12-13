@@ -1,0 +1,14 @@
+pkgbase = cjvs-bin
+	pkgdesc = 仓颉Cangjie版本切换工具
+	pkgver = 0.4.0
+	pkgrel = 1
+	url = https://github.com/ystyle/cjvs
+	arch = x86_64
+	license = MulanPSL2
+	depends = openssl
+	provides = cjvs
+	conflicts = cjvs
+	source = https://github.com/ystyle/cjvs/releases/download/v0.4.0/cjvs_v0.4.0_linux_amd64.zip
+	sha256sums = 8fca6b58e78a39f45480b6a7842adda4a0365dc364cf939e590603d7fb32dd76
+
+pkgname = cjvs-bin

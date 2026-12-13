@@ -1,0 +1,22 @@
+pkgbase = cloudreve-client
+	pkgdesc = Desktop sync client for Cloudreve (Linux/macOS fork of the official Windows client)
+	pkgver = 0.4.0
+	pkgrel = 1
+	url = https://github.com/cedev-1/cloudreve-client
+	arch = x86_64
+	license = MIT
+	makedepends = cargo
+	makedepends = nodejs
+	makedepends = npm
+	makedepends = pkgconf
+	depends = webkit2gtk-4.1
+	depends = gtk3
+	depends = libayatana-appindicator
+	depends = hicolor-icon-theme
+	depends = sqlite
+	depends = fuse3
+	options = !lto
+	source = cloudreve-client-0.4.0.tar.gz::https://github.com/cedev-1/cloudreve-client/archive/refs/tags/v0.4.0.tar.gz
+	sha256sums = 97bab3ea9bbf4c76ed4ee92932107b7a4de639eb10b26220b98c9685e06cce6b
+
+pkgname = cloudreve-client

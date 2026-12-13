@@ -1,0 +1,36 @@
+pkgbase = localflow-bin
+	pkgdesc = Private, native dictation with local speech recognition and text cleanup (prebuilt)
+	pkgver = 0.6.2
+	pkgrel = 1
+	url = https://github.com/radiumcoders/localflow
+	arch = x86_64
+	license = LicenseRef-Localflow
+	depends = glibc
+	depends = libgcc
+	depends = libstdc++
+	depends = libxcb
+	depends = libxkbcommon
+	depends = libxkbcommon-x11
+	depends = alsa-lib
+	depends = vulkan-icd-loader
+	depends = wayland
+	depends = libglvnd
+	depends = fontconfig
+	depends = hicolor-icon-theme
+	optdepends = pipewire-alsa: recording through PipeWire
+	optdepends = wl-clipboard: clipboard access on Wayland
+	optdepends = wtype: paste keystrokes on Wayland
+	optdepends = xclip: clipboard access on X11
+	optdepends = xdotool: paste keystrokes on X11
+	optdepends = vulkan-driver: GPU acceleration for transcription and cleanup
+	provides = localflow=0.6.2
+	conflicts = localflow
+	noextract = localflow-0.6.2-x86_64.AppImage
+	options = !strip
+	options = !debug
+	source = localflow-0.6.2-x86_64.AppImage::https://github.com/radiumcoders/localflow/releases/download/v0.6.2/localflow-0.6.2-x86_64.AppImage
+	source = localflow-0.6.2-README.md::https://raw.githubusercontent.com/radiumcoders/localflow/v0.6.2/README.md
+	sha256sums = 123e1c115a23ed7828cc6cf661d873dec178dd374ee82d4f0170acee71102cac
+	sha256sums = d6bbf89f4b617614c4ce2e1d1b83d88c42f6d101935f48887b3353b75b6ad558
+
+pkgname = localflow-bin

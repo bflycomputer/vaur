@@ -1,0 +1,16 @@
+pkgbase = livekit-cli-bin
+	pkgdesc = LiveKit CLI: command line utilities that interacts with LiveKit
+	pkgver = 3.0.1
+	pkgrel = 1
+	url = https://livekit.io/
+	arch = x86_64
+	arch = aarch64
+	license = Apache
+	makedepends = go
+	options = !debug
+	source_x86_64 = https://github.com/livekit/livekit-cli/releases/download/v3.0.1/lk_3.0.1_linux_amd64.tar.gz
+	sha256sums_x86_64 = 211f731f07c8e37c2b592a2f674e92896e370f714977f33939360948d9ae028f
+	source_aarch64 = https://github.com/livekit/livekit-cli/releases/download/v3.0.1/lk_3.0.1_linux_arm64.tar.gz
+	sha256sums_aarch64 = cafaf4b3527955870c5c48cf1e946858148803d5c3be0b5dfeede37561e7c0fe
+
+pkgname = livekit-cli-bin

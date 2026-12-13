@@ -1,0 +1,9 @@
+post_install() {
+   echo "--- Group games membership is no more a requirement for configuration saving. ---"
+   echo "--- Configuration is now saved into ~/.racer ---"
+   echo "--- For controls, see file README in /usr/share/racer ---"
+}
+
+post_upgrade() {
+   post_install
+}

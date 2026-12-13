@@ -1,0 +1,21 @@
+pkgbase = python-galois
+	pkgdesc = A performant NumPy extension for Galois fields and their applications
+	pkgver = 0.4.13
+	pkgrel = 1
+	url = https://github.com/mhostetter/galois
+	arch = any
+	license = MIT
+	checkdepends = python-pytest
+	checkdepends = python-pytest-benchmark
+	makedepends = git
+	makedepends = python-build
+	makedepends = python-installer
+	makedepends = python-setuptools-scm
+	makedepends = python-wheel
+	depends = python-numpy
+	depends = python-numba
+	depends = python-typing_extensions
+	source = galois::git+https://github.com/mhostetter/galois#tag=v0.4.13
+	b2sums = 0a40329b5cda273b0eca6c5e6c17202eb3b3fd58e8eeb4e8c8da0ffab9d69d1f6a0bb26be63d6eeb51bd8bf73ab06eab9342bc64ee49c43606d16f73c180a669
+
+pkgname = python-galois

@@ -1,0 +1,21 @@
+pkgbase = python-array-api-compat
+	pkgdesc = A wrapper around NumPy and other array libraries to make them compatible with the Array API standard.
+	pkgver = 1.16.0
+	pkgrel = 1
+	url = https://data-apis.org/array-api-compat/
+	arch = any
+	license = MIT
+	makedepends = meson-python
+	makedepends = python-build
+	makedepends = python-installer
+	depends = python
+	optdepends = python-numpy
+	optdepends = python-cupy
+	optdepends = python-jax
+	optdepends = python-pytorch
+	optdepends = python-dask
+	optdepends = python-sparse
+	source = https://files.pythonhosted.org/packages/source/a/array-api-compat/array_api_compat-1.16.0.tar.gz
+	sha256sums = c8117cb4d6c7aacaec38c2705f72509e342c20b1a716a04cb5397a611f122d51
+
+pkgname = python-array-api-compat

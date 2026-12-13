@@ -1,0 +1,17 @@
+pkgbase = quikgit-bin
+	pkgdesc = A GitHub repository manager with terminal user interface (TUI) (binary release)
+	pkgver = 1.0.6
+	pkgrel = 1
+	url = https://github.com/lvcasx1/quikgit
+	license = MIT
+	depends = git
+	conflicts = quikgit
+	provides = quikgit
+	arch = aarch64
+	source_aarch64 = https://github.com/lvcasx1/quikgit/releases/download/v${pkgver}/quikgit_${pkgver}_Linux_arm64.tar.gz
+	sha256sums_aarch64 = 839c0cf6d90ff3644120c813654365dce52ee3362233e0d8ada7cdce7b148876
+	arch = x86_64
+	source_x86_64 = https://github.com/lvcasx1/quikgit/releases/download/v${pkgver}/quikgit_${pkgver}_Linux_x86_64.tar.gz
+	sha256sums_x86_64 = df9d129feacde74be623d633e395ee0a44fdd2b39d5f3212e5abc96cf50470ec
+	
+pkgname = quikgit-bin

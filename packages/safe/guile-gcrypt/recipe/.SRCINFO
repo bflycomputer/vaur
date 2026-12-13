@@ -1,0 +1,16 @@
+pkgbase = guile-gcrypt
+	pkgdesc = Guile bindings for libgcrypt
+	pkgver = 0.5.0
+	pkgrel = 2
+	url = https://codeberg.org/guile-gcrypt/guile-gcrypt
+	arch = x86_64
+	arch = i686
+	arch = armv7h
+	arch = aarch64
+	license = LGPL-3.0-or-later
+	depends = guile
+	depends = libgcrypt
+	source = guile-gcrypt-0.5.0.tar.gz::https://codeberg.org/guile-gcrypt/guile-gcrypt/archive/v0.5.0.tar.gz
+	sha256sums = 92dd5d2253ecb96a30483850528a76f6e1d7e53e5163670a7d9126f78fe4cfbe
+
+pkgname = guile-gcrypt

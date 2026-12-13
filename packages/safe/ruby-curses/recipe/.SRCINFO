@@ -1,0 +1,17 @@
+pkgbase = ruby-curses
+	pkgdesc = Ruby binding for curses, ncurses, and PDCurses
+	pkgver = 1.7.0
+	pkgrel = 1
+	url = https://github.com/ruby/curses
+	arch = x86_64
+	license = BSD-2-Clause OR Ruby
+	makedepends = ruby-rdoc
+	depends = glibc
+	depends = ncurses
+	depends = ruby
+	depends = bash
+	options = !emptydirs
+	source = https://rubygems.org/downloads/curses-1.7.0.gem
+	sha256sums = c524ff30704bbd136d68d2731263b31edaf4f236b0cbb9b8dd6c802de3317057
+
+pkgname = ruby-curses

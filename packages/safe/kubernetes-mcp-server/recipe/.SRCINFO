@@ -1,0 +1,17 @@
+pkgbase = kubernetes-mcp-server
+	pkgdesc = Model Context Protocol (MCP) server for Kubernetes and OpenShift
+	pkgver = 0.2.0
+	pkgrel = 1
+	url = https://github.com/containers/kubernetes-mcp-server
+	arch = x86_64
+	arch = aarch64
+	arch = powerpc64le
+	license = Apache-2.0
+	makedepends = go
+	depends = glibc
+	source = kubernetes-mcp-server-0.2.0.tar.gz::https://github.com/containers/kubernetes-mcp-server/archive/refs/tags/v0.2.0.tar.gz
+	source = demo.kubeconfig
+	sha256sums = 13b71a7fc5fb0c7f5037b72187a19cbc83a53eb511e12ab1b4d962b48c57da36
+	sha256sums = 0ecdac7bcbde044afbf603e049b0493bb2eda037eed1fd3e63fc72f638bcd1b8
+
+pkgname = kubernetes-mcp-server

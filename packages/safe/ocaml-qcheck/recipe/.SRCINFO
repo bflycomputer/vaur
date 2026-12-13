@@ -1,0 +1,19 @@
+pkgbase = ocaml-qcheck
+	pkgdesc = QuickCheck inspired property-based testing for OCaml
+	pkgver = 0.91
+	pkgrel = 1
+	url = https://github.com/c-cube/qcheck
+	arch = x86_64
+	arch = aarch64
+	license = BSD-2-Clause
+	makedepends = dune>=2.8.0
+	depends = ocaml>=4.08.0
+	depends = ocaml-alcotest>=1.2.0
+	depends = ocaml-ounit>=2.0.0
+	depends = ocaml-ppx_deriving>=6.1.0
+	depends = ocaml-ppxlib>=0.36.0
+	options = !strip
+	source = ocaml-qcheck-0.91.tar.gz::https://github.com/c-cube/qcheck/archive/v0.91.tar.gz
+	b2sums = 9ad5a67eb4f40f7b69549af0e18115c27efe85e811b8b530155697dd366c9b93a6db2b9f36553e858baf16e51f6b8951ce3f74675658e5f7b602f7a44ea275e8
+
+pkgname = ocaml-qcheck

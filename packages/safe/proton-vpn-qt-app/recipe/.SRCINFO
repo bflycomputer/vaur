@@ -1,0 +1,21 @@
+pkgbase = proton-vpn-qt-app
+	pkgdesc = A Qt GUI frontend for the ProtonVPN CLI
+	pkgver = 1.14.2
+	pkgrel = 1
+	url = https://github.com/wheat32/proton-vpn-qt-app
+	arch = x86_64
+	arch = aarch64
+	license = GPL-3.0-only
+	makedepends = cmake
+	makedepends = ninja
+	makedepends = git
+	makedepends = qt6-tools
+	depends = qt6-base
+	depends = qt6-svg
+	depends = proton-vpn-cli
+	optdepends = libnatpmp: enables port forwarding
+	optdepends = xdg-utils: open the releases page from the update prompt
+	source = git+https://github.com/wheat32/proton-vpn-qt-app.git#tag=v1.14.2
+	sha256sums = 193b9ba80933d2606378258891624715b24da138c9aa9d08f023df11fe9c63a5
+
+pkgname = proton-vpn-qt-app

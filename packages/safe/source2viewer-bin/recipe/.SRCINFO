@@ -1,0 +1,36 @@
+pkgbase = source2viewer-bin
+	pkgdesc = Valve's Source 2 resource file format parser, decompiler, and exporter.
+	pkgver = 21.2
+	pkgrel = 1
+	url = https://github.com/ValveResourceFormat/ValveResourceFormat
+	install = source2viewer-bin.install
+	arch = x86_64
+	arch = aarch64
+	license = MIT
+	license = CC-BY-2.5
+	makedepends = gendesk
+	options = !strip
+	options = !debug
+	source = https://github.com/ValveResourceFormat/ValveResourceFormat/archive/refs/tags/21.2.tar.gz
+	sha256sums = 4b8a63d852d8d669b5714f24075995df25b33cf3434d06c6c1bf60e87c906e5d
+	source_x86_64 = cli-linux-x64-21.2.zip::https://github.com/ValveResourceFormat/ValveResourceFormat/releases/download/21.2/cli-linux-x64.zip
+	source_x86_64 = Source2Viewer-21.2.exe::https://github.com/ValveResourceFormat/ValveResourceFormat/releases/download/21.2/Source2Viewer.exe
+	sha256sums_x86_64 = e097d2d69854fa28d2ae7bd3698de23fc922f64a89037abedb3ed8b34527f8ba
+	sha256sums_x86_64 = 9b34ffe821541995bb9713eea615957c164ec75f73d4172f64064ce8ae999f87
+	source_aarch64 = cli-linux-arm64-21.2.zip::https://github.com/ValveResourceFormat/ValveResourceFormat/releases/download/21.2/cli-linux-arm64.zip
+	sha256sums_aarch64 = d87e721c74e72f8f16bd0fa43e8020412602f24ff063ea5cadcc5f8f66af0df7
+
+pkgname = source2viewer-bin
+	install = source2viewer-bin.install
+	provides = source2viewer
+	conflicts = source2viewer
+	depends_x86_64 = wine
+	depends_x86_64 = bash
+	depends_x86_64 = hicolor-icon-theme
+
+pkgname = source2viewer-cli-bin
+	depends = glibc
+	depends = libstdc++
+	depends = libgcc
+	provides = source2viewer-cli
+	conflicts = source2viewer-cli

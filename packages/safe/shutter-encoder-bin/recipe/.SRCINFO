@@ -1,0 +1,35 @@
+pkgbase = shutter-encoder-bin
+	pkgdesc = Converter for all formats video|audio|image professionnals codecs and standards - swiss knife tool for Linux.
+	pkgver = 20.5
+	pkgrel = 1
+	url = https://www.shutterencoder.com
+	arch = x86_64
+	license = GPL-3.0-only
+	depends = libxml2
+	depends = freetype2
+	depends = libjpeg-turbo
+	depends = libxi
+	depends = libxrender
+	depends = libx11
+	depends = libxext
+	depends = perl
+	depends = util-linux-libs
+	depends = lcms2
+	depends = libbsd
+	depends = alsa-lib
+	depends = vulkan-icd-loader
+	depends = libxtst
+	depends = ffmpeg
+	depends = 7zip
+	depends = yt-dlp
+	depends = mediainfo
+	depends = dvdauthor
+	depends = dcraw
+	provides = shutter-encoder=20.5
+	conflicts = shutter-encoder
+	source = shutter-encoder-20.5.deb::https://www.shutterencoder.com/Shutter%20Encoder%2020.5%20Linux%2064bits.deb
+	source = shutter-encoder.sh
+	sha256sums = 191c6e146c8ee1bdfd3fe974ef256e9a8d73fb8ad709e210c3272d09e3d1f162
+	sha256sums = 54c9c369d98cf70616bcdcf091d13bafc63b630f89db8e476512bf6984591cc5
+
+pkgname = shutter-encoder-bin

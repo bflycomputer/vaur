@@ -1,0 +1,20 @@
+pkgbase = python-viztracer
+	pkgdesc = VizTracer is a low-overhead logging/debugging/profiling tool that can trace and visualize your python code execution.
+	pkgver = 1.1.1
+	pkgrel = 2
+	url = https://github.com/gaogaotiantian/viztracer
+	arch = x86_64
+	license = Apache-2.0
+	makedepends = python-wheel
+	makedepends = python-build
+	makedepends = python-installer
+	depends = python
+	depends = python-objprint
+	optdepends = python-rich: Full function support
+	optdepends = python-orjson: Full function support
+	optdepends = chromium: browser to open html results
+	source = viztracer-1.1.1.tar.gz::https://github.com/gaogaotiantian/viztracer/archive/1.1.1.tar.gz
+	sha512sums = 6ddaab573172f53f940bf2b66f8d384d63378baf4a0b2439e6a816e6aeae69ab44c423dcb1bac3ddd14092667ccfb5323abbc4562e239acbc7c50124726d6476
+	b2sums = a0fc3aca12a93443f1449000c39348f4dae7be80cfeaf6a4829875cc48df515c25dccd102df96f9cfc82c9faf184dedf7d46fa7c76f4eb94a44edcac507dc420
+
+pkgname = python-viztracer

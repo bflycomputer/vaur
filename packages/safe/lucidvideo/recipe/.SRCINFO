@@ -1,0 +1,24 @@
+pkgbase = lucidvideo
+	pkgdesc = Intelligent video library with AI-powered search and semantic understanding
+	pkgver = 0.4.1
+	pkgrel = 1
+	url = https://gitlab.com/leestripp/lucidvideo
+	arch = x86_64
+	license = MIT
+	makedepends = cmake
+	makedepends = ninja
+	makedepends = gcc
+	makedepends = pkg-config
+	depends = gtk4
+	depends = libadwaita
+	depends = sqlite3
+	depends = curl
+	depends = json-glib
+	depends = gst-libav
+	depends = gst-plugins-base
+	depends = gst-plugins-good
+	provides = lucidvideo
+	source = https://gitlab.com/leestripp/lucidvideo/-/archive/0.4.1/lucidvideo-0.4.1.tar.gz
+	sha256sums = SKIP
+
+pkgname = lucidvideo

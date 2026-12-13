@@ -1,0 +1,22 @@
+pkgbase = r-ncdfflow
+	pkgdesc = ncdfFlow: A package that provides HDF5 based storage for flow cytometry data.
+	pkgver = 2.60.0
+	pkgrel = 2
+	url = https://bioconductor.org/packages/ncdfFlow
+	arch = x86_64
+	license = custom
+	depends = r
+	depends = r-bh
+	depends = r-biobase
+	depends = r-biocgenerics
+	depends = r-cpp11
+	depends = r-flowcore
+	depends = r-rhdf5lib
+	optdepends = r-flowstats
+	optdepends = r-knitr
+	optdepends = r-parallel
+	optdepends = r-testthat
+	source = https://bioconductor.org/packages/release/bioc/src/contrib/ncdfFlow_2.60.0.tar.gz
+	sha256sums = 0551d0dd94fd7cf8ebd9d936b7a51049bf8b538e5224f1402bf34a68fa5aa334
+
+pkgname = r-ncdfflow

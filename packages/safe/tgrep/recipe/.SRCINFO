@@ -1,0 +1,15 @@
+pkgbase = tgrep
+	pkgdesc = Trigram-indexed grep: fast regex search for large codebases with a client/server architecture
+	pkgver = 1.1.0
+	pkgrel = 2
+	url = https://github.com/microsoft/tgrep
+	arch = x86_64
+	arch = aarch64
+	license = MIT
+	makedepends = rust
+	depends = glibc
+	depends = libgcc
+	source = tgrep-1.1.0.tar.gz::https://github.com/microsoft/tgrep/archive/refs/tags/v1.1.0.tar.gz
+	sha256sums = 7a9f136ff8f52175231091ae7710dafb946fd85021efcb62ff5deca4bcb1ac09
+
+pkgname = tgrep

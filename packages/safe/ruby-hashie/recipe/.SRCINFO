@@ -1,0 +1,18 @@
+pkgbase = ruby-hashie
+	pkgdesc = a collection of classes and mixins that make Ruby hashes more powerful
+	pkgver = 5.1.0
+	pkgrel = 1
+	url = https://github.com/hashie/hashie
+	arch = any
+	license = MIT
+	checkdepends = ruby-rake
+	checkdepends = ruby-rspec
+	checkdepends = ruby-rspec-pending_for
+	makedepends = rubygems
+	makedepends = ruby-rdoc
+	depends = ruby
+	options = !emptydirs
+	source = https://github.com/hashie/hashie/archive/v5.1.0/hashie-5.1.0.tar.gz
+	sha256sums = 33f3e58043bd1aa82c5eb44ee9313c4170c8b5ebddcf0ae0b9e4114a77931056
+
+pkgname = ruby-hashie

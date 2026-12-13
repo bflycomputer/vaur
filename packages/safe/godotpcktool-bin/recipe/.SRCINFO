@@ -1,0 +1,16 @@
+pkgbase = godotpcktool-bin
+	pkgdesc = Standalone tool for extracting and creating Godot .pck files.(Written in Go,prebuilt version)
+	pkgver = 2.3
+	pkgrel = 1
+	url = https://github.com/hhyyrylainen/GodotPckTool
+	arch = x86_64
+	license = MIT
+	depends = glibc
+	provides = godotpcktool=2.3
+	conflicts = godotpcktool
+	source = godotpcktool-2.3::https://github.com/hhyyrylainen/GodotPckTool/releases/download/v2.3/godotpcktool
+	source = LICENSE-2.3::https://raw.githubusercontent.com/hhyyrylainen/GodotPckTool/v2.3/LICENSE
+	sha256sums = 1add2c22aeacdd7a8372288c885ed0ff4d2f673787aed924c54522a0f000d655
+	sha256sums = a902ccaf62c6de93edac03729dcfd860e7d00ece3e829119cc5609902f8e74d2
+
+pkgname = godotpcktool-bin

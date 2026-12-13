@@ -1,0 +1,16 @@
+pkgbase = cloudflare-warp-panel
+	pkgdesc = A graphical control panel (GUI) for the Cloudflare WARP client for Linux.
+	pkgver = 8.1.0
+	pkgrel = 2
+	url = https://github.com/johnpetersa19/cloudflare_warp_panel
+	arch = x86_64
+	license = GPL3
+	makedepends = flutter
+	makedepends = dart
+	depends = cloudflare-warp-bin
+	depends = gtk3
+	depends = libadwaita
+	source = cloudflare-warp-panel-8.1.0.tar.gz::https://github.com/johnpetersa19/cloudflare_warp_panel/archive/refs/tags/8.1.0.tar.gz
+	sha256sums = 5d485ce5e1b0216bbdcbf5c775ce3ea40f7257a59e675c851ebd87c6c403298f
+
+pkgname = cloudflare-warp-panel

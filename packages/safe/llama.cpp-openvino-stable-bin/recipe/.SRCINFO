@@ -1,0 +1,27 @@
+pkgbase = llama.cpp-openvino-stable-bin
+	pkgdesc = llama.cpp official stable release prebuilt binaries with the OpenVINO backend
+	pkgver = 1.1.1
+	pkgrel = 1
+	url = https://github.com/ggml-org/llama.cpp
+	arch = x86_64
+	license = MIT
+	depends = glibc
+	depends = gcc-libs
+	depends = openssl-3
+	depends = level-zero-loader
+	depends = intel-compute-runtime
+	optdepends = intel-npu-driver: Intel NPU inference
+	provides = llama.cpp
+	conflicts = llama.cpp
+	conflicts = llama.cpp-rocm-bin
+	conflicts = llama.cpp-sycl-bin
+	conflicts = llama.cpp-sycl
+	conflicts = llama.cpp-openvino
+	conflicts = llama.cpp-openvino-bin
+	conflicts = llama-cpp
+	options = !strip
+	options = !debug
+	source = llama.cpp-openvino-stable-bin-1.1.1.tar.gz::https://github.com/ggml-org/llama.cpp/releases/download/b12977/llama-b12977-bin-ubuntu-openvino-2026.5-x64.tar.gz
+	sha256sums = 0edee1d1305417614648490fb093edbcb594a36e8323d8debca1d2b65c3b7740
+
+pkgname = llama.cpp-openvino-stable-bin

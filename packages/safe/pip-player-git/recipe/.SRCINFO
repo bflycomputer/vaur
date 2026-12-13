@@ -1,0 +1,21 @@
+pkgbase = pip-player-git
+	pkgdesc = A simple application to play PiP(Picture-in-Picture) with any links that you like.
+	pkgver = 1.2.4.r0.gd6e674e
+	pkgrel = 1
+	url = https://github.com/WickyPlays/pip-player
+	arch = any
+	license = MIT
+	makedepends = gendesk
+	makedepends = npm
+	makedepends = nvm
+	makedepends = git
+	makedepends = jq
+	depends = electron31
+	provides = pip-player=1.2.4
+	conflicts = pip-player
+	source = pip-player.git::git+https://github.com/WickyPlays/pip-player
+	source = pip-player.sh
+	sha256sums = SKIP
+	sha256sums = bd5358d8f323d3c2c2f0733364ee4ea55f551dd86ba0be2a76846210b60897fc
+
+pkgname = pip-player-git

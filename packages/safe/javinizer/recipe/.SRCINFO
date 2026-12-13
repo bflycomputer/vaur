@@ -1,0 +1,18 @@
+pkgbase = javinizer
+	pkgdesc = A metadata scraper and file organizer for JAV, with CLI, TUI, REST API, and a web UI
+	pkgver = 1.7.0
+	pkgrel = 1
+	url = https://github.com/javinizer/javinizer-go
+	arch = x86_64
+	arch = aarch64
+	license = MIT
+	makedepends = go
+	makedepends = git
+	makedepends = make
+	makedepends = npm
+	provides = javinizer
+	conflicts = javinizer-bin
+	source = javinizer::git+https://github.com/javinizer/javinizer-go/?tag=v1.7.0
+	sha256sums = SKIP
+
+pkgname = javinizer

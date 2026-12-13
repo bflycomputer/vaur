@@ -1,0 +1,39 @@
+pkgbase = librecrypt
+	pkgdesc = Offline-hardenable password hashing
+	pkgver = 1.2
+	pkgrel = 1
+	url = https://codeberg.org/maandree/librecrypt
+	arch = i686
+	arch = x86_64
+	arch = aarch64
+	license = custom:ISC
+	checkdepends = glibc
+	checkdepends = musl
+	checkdepends = libar2>=1.1
+	checkdepends = libar2-musl>=1.1
+	checkdepends = libar2simplified>=1.1.4
+	checkdepends = libar2simplified-musl>=1.1.4
+	makedepends = glibc
+	makedepends = musl
+	makedepends = libar2>=1.1
+	makedepends = libar2-musl>=1.1
+	makedepends = libar2simplified>=1.1
+	makedepends = libar2simplified-musl>=1.1
+	makedepends = gcc
+	source = librecrypt-1.2.tar.gz::https://codeberg.org/maandree/librecrypt/archive/1.2.tar.gz
+	sha256sums = b55f1242ad5a223659e151d80755c4e2a164a3f2e9858ac10eb49a4cfb59a5b9
+
+pkgname = librecrypt
+	pkgdesc = Offline-hardenable password hashing
+	depends = glibc
+	depends = libar2>=1.1
+	depends = libar2simplified>=1.1
+
+pkgname = librecrypt-doc
+	pkgdesc = Offline-hardenable password hashing (documentation)
+
+pkgname = librecrypt-musl
+	pkgdesc = Offline-hardenable password hashing (musl version)
+	depends = musl
+	depends = libar2-musl>=1.1
+	depends = libar2simplified-musl>=1.1

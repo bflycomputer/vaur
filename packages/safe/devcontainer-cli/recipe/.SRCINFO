@@ -1,0 +1,15 @@
+pkgbase = devcontainer-cli
+	pkgdesc = Dev container CLI, which can take a devcontainer.json and create and configure a dev container from it.
+	pkgver = 0.91.0
+	pkgrel = 2
+	url = https://github.com/devcontainers/cli
+	arch = any
+	license = MIT
+	makedepends = npm
+	makedepends = jq
+	depends = nodejs
+	noextract = cli-0.91.0.tgz
+	source = https://registry.npmjs.org/@devcontainers/cli/-/cli-0.91.0.tgz
+	sha256sums = d83e2291a799818ea8abfba634f0bb699f05a8df21376feefb07bb631844f41f
+
+pkgname = devcontainer-cli

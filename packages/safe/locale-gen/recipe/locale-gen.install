@@ -1,0 +1,6 @@
+post_install()
+{
+    cat >&2 <<-'END'
+	locale-gen script is renamed to lc-gen. See NOTE in PKGBUILD for details.
+	END
+}

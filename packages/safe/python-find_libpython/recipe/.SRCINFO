@@ -1,0 +1,16 @@
+pkgbase = python-find_libpython
+	pkgdesc = Finds the libpython associated with your environment, wherever it may be hiding.
+	pkgver = 0.5.1
+	pkgrel = 1
+	url = https://github.com/ktbarrett/find_libpython
+	arch = any
+	license = MIT
+	checkdepends = python-pytest
+	makedepends = python-setuptools
+	makedepends = python-build
+	makedepends = python-installer
+	depends = python
+	source = https://github.com/ktbarrett/find_libpython/archive/refs/tags/v0.5.1.tar.gz
+	sha256sums = 47935e2d0a7442d5097f74a20483297f2d5d2faf76160354b6416034494d2858
+
+pkgname = python-find_libpython

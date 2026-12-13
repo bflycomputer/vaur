@@ -1,0 +1,19 @@
+image: archlinux
+secrets:
+    - dfe6fb71-a8ee-4f35-8d17-dd6ca8617047
+sources:
+    - https://git.sr.ht/~ineptattech/aur-pulseshitter
+packages:
+    - libpulse
+    - cargo
+    - pipewire
+    - pulseaudio
+environment:
+  RUSTFLAGS: -j1
+tasks:
+- build: |
+    cd aur-pulseshitter
+    makepkg
+- install: |
+    cd aur-pulseshitter
+    makepkg --install --noconfirm

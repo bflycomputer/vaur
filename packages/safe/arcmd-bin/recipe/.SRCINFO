@@ -1,0 +1,23 @@
+pkgbase = arcmd-bin
+	pkgdesc = Native Markdown editor with a rich-text canvas
+	pkgver = 0.8.4
+	pkgrel = 2
+	url = https://github.com/Ciao1019/ArcMD
+	arch = x86_64
+	arch = aarch64
+	license = MIT
+	depends = glibc
+	depends = gtk4>=1:4.14
+	depends = hicolor-icon-theme
+	depends = poppler-glib
+	optdepends = gtk4-layer-shell: layer-shell window support on Wayland
+	optdepends = libsecret: store credentials in the system keyring
+	provides = arcmd
+	conflicts = arcmd
+	options = !debug
+	source_x86_64 = arcmd-bin-0.8.4-x86_64.tar.gz::https://github.com/Ciao1019/ArcMD/releases/download/v0.8.4/arcmd-0.8.4-linux-amd64.tar.gz
+	sha256sums_x86_64 = 5e9cdaf9084e5ed3ea5d39329b51625d6332a700f8472285ef7a99991f8d5a09
+	source_aarch64 = arcmd-bin-0.8.4-aarch64.tar.gz::https://github.com/Ciao1019/ArcMD/releases/download/v0.8.4/arcmd-0.8.4-linux-arm64.tar.gz
+	sha256sums_aarch64 = fada532fdec54f251a98b31e7bfd798860f9159d7c4c4f0f52be051bd44af2f3
+
+pkgname = arcmd-bin

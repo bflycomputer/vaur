@@ -1,0 +1,24 @@
+pkgbase = yandex-music
+	pkgdesc = Official Yandex Music App for Linux
+	pkgver = 5.128.0
+	pkgrel = 1
+	url = https://music.yandex.ru/download/
+	arch = x86_64
+	license = LicenseRef-unknown
+	depends = alsa-lib
+	depends = gtk3
+	depends = libnotify
+	depends = nss
+	depends = libxss
+	depends = libxtst
+	depends = xdg-utils
+	depends = at-spi2-core
+	depends = util-linux-libs
+	depends = libsecret
+	optdepends = libappindicator-gtk3
+	options = !strip
+	options = !debug
+	source = https://music-desktop-application.s3.yandex.net/stable/Yandex_Music_amd64_5.128.0.deb
+	sha256sums = 36f35a8d3b30d2cc72f378a7800ab70abdf8af37150e9692009f8e97d93223e9
+
+pkgname = yandex-music

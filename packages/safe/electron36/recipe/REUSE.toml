@@ -1,0 +1,37 @@
+version = 1
+
+[[annotations]]
+path = [
+    "PKGBUILD",
+    "README.md",
+    "keys/**",
+    ".SRCINFO",
+    ".nvchecker.toml",
+    "*.install",
+    "*.sysusers",
+    "*.tmpfiles",
+    "*.logrotate",
+    "*.pam",
+    "*.service",
+    "*.socket",
+    "*.timer",
+    "*.desktop",
+    "*.hook",
+    "electron-launcher.sh",
+    "makepkg-source-roller.py",
+    "prepare-electron-source-tree.sh",
+]
+SPDX-FileCopyrightText = "Arch Linux contributors"
+SPDX-License-Identifier = "0BSD"
+
+[[annotations]]
+path = [
+    "chromium-136-drop-nodejs-ver-check.patch",
+    "compiler-rt-adjust-paths.patch",
+    "default_app-icon.patch",
+    "disable-clang-warning-suppression-flag.patch",
+    "jinja-python-3.10.patch",
+    "use-system-libraries-in-node.patch",
+]
+SPDX-FileCopyrightText = "electron36 contributors"
+SPDX-License-Identifier = "BSD-3-Clause"

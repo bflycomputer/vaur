@@ -1,0 +1,30 @@
+# Maintainer: Fethbita <aur AT fethbita DOT com>
+
+pkgname=verifpal-bin
+_pkgname=verifpal
+pkgver=1.6.9
+pkgrel=1
+pkgdesc="Cryptographic protocol analysis for real-world protocols."
+arch=('x86_64')
+url="https://verifpal.com"
+license=('GPL3' 'custom:cc-by-nc-nd-4.0')
+provides=('verifpal')
+conflicts=('verifpal')
+source=("https://github.com/symbolicsoft/verifpal/releases/download/v${pkgver}/verifpal_${pkgver}_linux_amd64.zip"
+        "$pkgname-$pkgver-manual.pdf::https://static.verifpal.com/manual.pdf"
+        "$pkgname-$pkgver-manual-license.txt::https://creativecommons.org/licenses/by-nc-nd/4.0/legalcode.txt")
+sha256sums=('672cf57a02233341d09894c15cdda08414227a4d835aff616223b9d212f46b35'
+            'ff85682b1b6cf60450ec97c3525074cabdabaa3a87de5c38caba286bb51f790a'
+            '38762e3777f4ec00a6f769062a7c3f704fb78ce08303ecff88558da4c49cf9ea')
+
+package() {
+  install -Dm644 "$pkgname-$pkgver-manual.pdf" "${pkgdir}/usr/share/doc/${_pkgname}/manual.pdf"
+  install -Dm644 "$pkgname-$pkgver-manual-license.txt" "${pkgdir}/usr/share/licenses/${_pkgname}/manual-LICENSE"
+  install -Dm755 "${_pkgname}" "${pkgdir}/usr/bin/${_pkgname}"
+  install -Dm644 LICENSE "${pkgdir}/usr/share/licenses/${_pkgname}/LICENSE"
+  install -Dm644 README.md "${pkgdir}/usr/share/doc/${_pkgname}/README.md"
+  install -dm755 "${pkgdir}/usr/share/doc/${_pkgname}/examples"
+  cp -r examples/* "${pkgdir}/usr/share/doc/${_pkgname}/examples/"
+}
+
+# vim:set ts=2 sw=2 et:

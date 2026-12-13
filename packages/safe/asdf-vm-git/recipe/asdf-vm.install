@@ -1,0 +1,27 @@
+post_install() {
+	cat <<-'EOF'
+:: Shell configuration
+
+Auto-completion shell scripts are automatically installed for Bash, ZSH and Fish.
+
+To update or get auto-completion scripts for other shells, run the following command:
+
+asdf completion <shell>
+
+Where <shell> can be any of: [bash, elvish, fish, nushell, zsh]
+
+https://asdf-vm.com/guide/getting-started.html#_2-configure-asdf
+
+EOF
+}
+
+post_remove() {
+	cat <<-'EOF'
+:: Revert the configuration from your shell
+
+For more information refer to the official instructions.
+
+https://asdf-vm.com/guide/getting-started.html#_2-configure-asdf
+
+EOF
+}

@@ -1,0 +1,14 @@
+pkgbase = whyis
+	pkgdesc = A simple linux troubleshooting utility.
+	pkgver = 0.2.0
+	pkgrel = 1
+	url = https://github.com/xZepyx/whyis
+	arch = x86_64
+	license = MIT
+	makedepends = nim
+	makedepends = git
+	depends = glibc
+	source = whyis-0.2.0.tar.gz::https://github.com/xZepyx/whyis/archive/refs/tags/v0.2.0.tar.gz
+	sha256sums = b5fcba395c457ab42d0259eb8d9c21be25061d42be493f2303a4818e13aa08c2
+
+pkgname = whyis

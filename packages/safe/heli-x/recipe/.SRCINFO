@@ -1,0 +1,21 @@
+pkgbase = heli-x
+	pkgdesc = Professional R/C Flight Simulator
+	pkgver = 11.0.2675
+	pkgrel = 2
+	url = https://www.heli-x.info
+	arch = x86_64
+	license = LicenseRef-HELI-X
+	makedepends = icoutils
+	depends = hicolor-icon-theme
+	depends = xdg-utils
+	depends = bash
+	depends = coreutils
+	options = !strip
+	source = heli-x-11.0.2675.tar.gz::https://www.heli-x.info/2675/HELI-X11.tar.gz
+	source = heli-x-11.0.2675-manual_de.pdf::https://www.heli-x.info/help11/BedienungsanleitungV11.pdf
+	source = heli-x-11.0.2675-manual_en.pdf::https://www.heli-x.info/help11/UsersManualV11.pdf
+	sha512sums = 1f6124ae88b018741942dceb70428ff8bc6a5e20b5716a5d4aa71e3207ba87904b0ddbb878c8b45e95f0d82472e1da089735b929361227862209c0ce7029f591
+	sha512sums = 437439178d651e9693bb08d433043a302436bc0e2484b02f4e9326326b26bcf4af0576c30f119b83a5ac7613ed21927f6a40bdaa792d4bb949ee95b216512b57
+	sha512sums = 96605160f4e10c07ec062d3f7bdf820813b06a70bb8d5fd3ddfe43165dc0e7764ff211190ae1166fcf47403d3c106bea10805bb98688f480986d43eb3f1f1e1d
+
+pkgname = heli-x

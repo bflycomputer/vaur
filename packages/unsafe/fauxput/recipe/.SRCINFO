@@ -1,0 +1,27 @@
+pkgbase = fauxput
+	pkgdesc = Manage virtual displays on Linux
+	pkgver = 0.9.0
+	pkgrel = 1
+	url = https://github.com/bdelwood/fauxput
+	install = fauxput.install
+	arch = x86_64
+	license = MIT
+	makedepends = cargo
+	makedepends = git
+	makedepends = pkgconf
+	makedepends = rust
+	makedepends = clang
+	makedepends = llvm
+	depends = bash
+	depends = libcap
+	depends = libxcvt
+	depends = util-linux
+	depends = wayland
+	optdepends = sunshine: game-streaming server integration (see /usr/share/fauxput/)
+	provides = fauxput
+	conflicts = fauxput-bin
+	options = !lto
+	source = fauxput-0.9.0.tar.gz::https://github.com/bdelwood/fauxput/archive/refs/tags/v0.9.0.tar.gz
+	sha256sums = 27fc3b3353a2501e8904a5a27d474b60795e7962588b7e01233b578e4b26bfd9
+
+pkgname = fauxput

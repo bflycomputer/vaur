@@ -1,0 +1,27 @@
+pkgbase = vala-panel-appmenu-budgie-git
+	pkgdesc = AppMenu (Global Menu) plugin for budgie-panel
+	pkgver = 26.11.1.r83.g10f8d5f
+	pkgrel = 1
+	url = https://gitlab.com/vala-panel-project/vala-panel-appmenu
+	arch = i686
+	arch = x86_64
+	license = LGPL3
+	makedepends = meson
+	makedepends = vala
+	makedepends = git
+	makedepends = glib2-devel
+	depends = gtk3
+	depends = budgie-desktop
+	depends = vala-panel-appmenu-schema-git
+	depends = vala-panel-appmenu-glib-git
+	depends = appmenu-glib-translator
+	optdepends = appmenu-gtk-module: for gtk2/gtk3 menus
+	optdepends = vala-panel-appmenu-registrar: for DBusMenu registrar
+	optdepends = jayatana: for Java applications support
+	optdepends = appmenu-qt4: for qt4 menus
+	provides = vala-panel-appmenu-budgie=26.11.1.r83.g10f8d5f
+	conflicts = vala-panel-appmenu-budgie
+	source = git+https://gitlab.com/vala-panel-project/vala-panel-appmenu.git
+	sha256sums = SKIP
+
+pkgname = vala-panel-appmenu-budgie-git

@@ -1,0 +1,31 @@
+pkgbase = r-nanoarrow
+	pkgdesc = Interface to the 'nanoarrow' 'C' Library
+	pkgver = 0.9.0
+	pkgrel = 1
+	url = https://cran.r-project.org/package=nanoarrow
+	arch = x86_64
+	license = Apache
+	checkdepends = r-bit64
+	checkdepends = r-blob
+	checkdepends = r-hms
+	checkdepends = r-testthat
+	depends = lz4
+	depends = r
+	depends = zstd
+	optdepends = r-arrow
+	optdepends = r-bit64
+	optdepends = r-blob
+	optdepends = r-dplyr
+	optdepends = r-hms
+	optdepends = r-jsonlite
+	optdepends = r-rlang
+	optdepends = r-testthat
+	optdepends = r-tibble
+	optdepends = r-vctrs
+	optdepends = r-withr
+	optdepends = r-reticulate
+	source = https://cran.r-project.org/src/contrib/nanoarrow_0.9.0.tar.gz
+	md5sums = 46568a875b4c8092a7169e87a0fff704
+	b2sums = 7e4a6b55baf45a6ebffb4b7ad485f0c3fb502c7ea12df0b19d046c248ae5f31a135822b1e8d46191898f63826402b547a875536ee52f62ac30f997308eff3df1
+
+pkgname = r-nanoarrow

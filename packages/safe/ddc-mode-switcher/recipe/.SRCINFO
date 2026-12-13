@@ -1,0 +1,14 @@
+pkgbase = ddc-mode-switcher
+	pkgdesc = Switch dual-mode monitor display modes via DDC/CI — toggle or Steam wrapper
+	pkgver = 2.3.0
+	pkgrel = 1
+	url = https://github.com/Gunther-Schulz/ddc-mode-switcher
+	arch = any
+	license = MIT
+	depends = ddcutil
+	optdepends = mutter: gdctl for res/scale restore on GNOME
+	optdepends = libnotify: desktop notifications on error
+	source = https://github.com/Gunther-Schulz/ddc-mode-switcher/archive/refs/tags/v2.3.0.tar.gz
+	sha256sums = edc125b3e5ffa5e061a7503e9d9e9f3fc0e15608822d981ae36fbaef43f67d41
+
+pkgname = ddc-mode-switcher

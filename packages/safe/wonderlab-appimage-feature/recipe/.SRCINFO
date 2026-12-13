@@ -1,0 +1,21 @@
+pkgbase = wonderlab-appimage-feature
+	pkgdesc = The next generation cross-platform Minecraft launcher. (dev branch)
+	pkgver = 2.0.0.0825
+	pkgrel = 1
+	url = https://github.com/Lunova-Studio/WonderLab.Override
+	arch = x86_64
+	arch = aarch64
+	license = AGPL3
+	depends = fuse
+	depends = skia-sharp
+	optdepends = jre-openjdk: for launch Minecraft
+	conflicts = wonderlab
+	conflicts = wonderlab-git
+	conflicts = wonderlab-appimage
+	options = !strip
+	source_x86_64 = wonderlab-x86_64.AppImage::https://github.com/Lunova-Studio/WonderLab.Override/releases/download/v2.0.0.0825/WonderLab.linux.x64.AppImage
+	sha256sums_x86_64 = 4f87b2ccc0a1493f20f8dcc1c6cd4e321d912af2488e6ae470b3e595ef3a6cb5
+	source_aarch64 = wonderlab-x86_64.AppImage::https://github.com/Lunova-Studio/WonderLab.Override/releases/download/v2.0.0.0825/WonderLab.linux.arm64.AppImage
+	sha256sums_aarch64 = 697f3a457bac48c9998619576b1634d4cdd2dc8f513c7d88497a0392bfe25ab6
+
+pkgname = wonderlab-appimage-feature

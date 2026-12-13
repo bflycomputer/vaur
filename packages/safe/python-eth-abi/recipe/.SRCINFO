@@ -1,0 +1,26 @@
+pkgbase = python-eth-abi
+	pkgdesc = Ethereum ABI utilities for python
+	pkgver = 6.0.0
+	pkgrel = 2
+	url = https://github.com/ethereum/eth-abi
+	arch = any
+	license = MIT
+	checkdepends = python-pytest
+	checkdepends = python-hypothesis
+	makedepends = git
+	makedepends = python-build
+	makedepends = python-installer
+	makedepends = python-setuptools
+	makedepends = python-setuptools-scm
+	makedepends = python-wheel
+	makedepends = python-sphinx
+	makedepends = python-sphinx_rtd_theme
+	depends = python
+	depends = python-eth-utils
+	depends = python-eth-typing
+	depends = python-parsimonious
+	optdepends = python-hypothesis: eth_abi.tools module
+	source = git+https://github.com/ethereum/eth-abi.git#tag=v6.0.0
+	sha512sums = d631b0386685bba686eba7b3ef99b47a29b194b931991fc2a7c2378e08cabc52d9cc7bcb48555397c3e46668926ae3bcc115c3ff29238d92e769e46e8cb13411
+
+pkgname = python-eth-abi

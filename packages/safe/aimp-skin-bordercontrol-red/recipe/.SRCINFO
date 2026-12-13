@@ -1,0 +1,17 @@
+pkgbase = aimp-skin-bordercontrol-red
+	pkgdesc = AIMP skin: BorderControl Red 2011-05-31 (by FreeZeek)
+	pkgver = 20261014
+	pkgrel = 1
+	url = https://github.com/badcast/aimpskins
+	arch = any
+	license = custom
+	groups = AIMP_Skins
+	makedepends = libarchive
+	depends = aimp
+	noextract = aimp-skin-bordercontrol-red-134.archive
+	options = !strip
+	options = !debug
+	source = aimp-skin-bordercontrol-red-134.archive::https://aimp.ru/?do=catalog.download&id=134
+	sha256sums = SKIP
+
+pkgname = aimp-skin-bordercontrol-red

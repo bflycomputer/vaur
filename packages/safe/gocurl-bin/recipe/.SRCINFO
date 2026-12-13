@@ -1,0 +1,19 @@
+pkgbase = gocurl-bin
+	pkgdesc = Simplified version of curl written in pure Go with additional features
+	pkgver = 1.6.0
+	pkgrel = 1
+	url = https://github.com/ameshkov/gocurl
+	arch = x86_64
+	arch = i686
+	arch = aarch64
+	license = MIT
+	provides = gocurl
+	conflicts = gocurl
+	source_x86_64 = https://github.com/ameshkov/gocurl/releases/download/v1.6.0/gocurl-linux-amd64-v1.6.0.tar.gz
+	sha256sums_x86_64 = 884eaa4efdf019aaaa049239f38ea6891299e2c964635089a5c6ce9e94495e41
+	source_i686 = https://github.com/ameshkov/gocurl/releases/download/v1.6.0/gocurl-linux-386-v1.6.0.tar.gz
+	sha256sums_i686 = cad2049b8d15e8505db69554a98d5ace2373d25c22861e8c5422e9ce43b44b48
+	source_aarch64 = https://github.com/ameshkov/gocurl/releases/download/v1.6.0/gocurl-linux-arm64-v1.6.0.tar.gz
+	sha256sums_aarch64 = 2e8985d3c77c5950c47a105c7fe8f8375487175ced87296151d2e878c8412e4c
+
+pkgname = gocurl-bin

@@ -1,0 +1,19 @@
+pkgbase = vcvrack-sicko-cv
+	pkgdesc = SickoCV VCV Rack modules
+	pkgver = 2.7.9
+	pkgrel = 1
+	url = https://github.com/sickozell/SickoCV
+	arch = aarch64
+	arch = x86_64
+	groups = pro-audio
+	groups = vcvrack-plugins
+	license = GPL-3.0-or-later
+	makedepends = git
+	makedepends = simde
+	makedepends = zstd
+	depends = gcc-libs
+	depends = vcvrack
+	source = git+https://github.com/sickozell/SickoCV#tag=v2.7.9
+	sha256sums = d64a3733912f0a02b298c577e63f3417f96d87cf8208051717d280c6c9fb5b65
+
+pkgname = vcvrack-sicko-cv

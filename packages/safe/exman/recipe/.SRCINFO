@@ -1,0 +1,19 @@
+pkgbase = exman
+	pkgdesc = manuals for other systems
+	pkgver = 2083.38
+	pkgrel = 1
+	url = https://git.causal.agency/exman
+	arch = any
+	license = ISC
+	makedepends = bmake
+	makedepends = git
+	depends = man
+	depends = sh
+	options = libtool
+	options = staticlibs
+	options = !strip
+	options = !zipman
+	source = https://git.causal.agency/exman/snapshot/exman-2083.38.tar.gz
+	sha256sums = c11b57bf19c6a3a2438875ffd231e3afeba802a68bdc6a2794d001e444a8c179
+
+pkgname = exman

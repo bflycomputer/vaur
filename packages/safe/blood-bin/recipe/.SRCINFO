@@ -1,0 +1,22 @@
+pkgbase = blood-bin
+	pkgdesc = Performant and expressive shell
+	pkgver = 0.1.4
+	pkgrel = 1
+	url = https://github.com/navid-m/blood
+	install = blood.install
+	arch = x86_64
+	arch = aarch64
+	license = GPL-3.0
+	provides = blood
+	conflicts = blood
+	options = !strip
+	source = README-0.1.4.md::https://raw.githubusercontent.com/navid-m/blood/v0.1.4/README.md
+	source = SPECIFICATION-0.1.4.adoc::https://raw.githubusercontent.com/navid-m/blood/v0.1.4/docs/SPECIFICATION.adoc
+	sha256sums = 6119158375bcb39a39f76b9f0f57bc78bafcabec2baf7ccbc630ce420b91aa1a
+	sha256sums = 46139ac971e64e4a0f68d229f667df9269c07d49cf9247c99fd15d58c269cff6
+	source_x86_64 = blood-x86_64-0.1.4.tgz::https://github.com/navid-m/blood/releases/download/v0.1.4/blood-0.1.4-linux-x86_64.tar.gz
+	sha256sums_x86_64 = 2d63a22e1d6436786bdcc8eceb2fb80fcf021698a2574cf3dc78b223756ab0ac
+	source_aarch64 = blood-aarch64-0.1.4.tgz::https://github.com/navid-m/blood/releases/download/v0.1.4/blood-0.1.4-linux-arm64.tar.gz
+	sha256sums_aarch64 = 49686ea77adee8049f93f00f2efc757836a8f3ac08d0f77ca2941d9459cb5c13
+
+pkgname = blood-bin

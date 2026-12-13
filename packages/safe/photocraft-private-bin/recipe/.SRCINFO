@@ -1,0 +1,36 @@
+pkgbase = photocraft-private-bin
+	pkgdesc = 自用维护：开源 clean-room 版 Adobe Photoshop 替代（图像编辑），上游 storytold/photocraft
+	pkgver = 0.24.6
+	pkgrel = 4
+	url = https://getartcraft.com/apps/photocraft
+	arch = x86_64
+	license = MIT
+	license = Apache
+	depends = glibc
+	depends = gcc-libs
+	depends = hicolor-icon-theme
+	depends = libxkbcommon
+	depends = libxkbcommon-x11
+	depends = vulkan-icd-loader
+	optdepends = alsa-lib: sound support
+	optdepends = pipewire-alsa: audio playback and recording via PipeWire
+	optdepends = pulseaudio: audio playback and recording via PulseAudio
+	optdepends = wayland: native Wayland display support
+	optdepends = libx11: X11 and XWayland display support
+	optdepends = libxcursor: X11 cursor handling
+	optdepends = libxi: X11 input handling
+	optdepends = libxrandr: X11 display resolution handling
+	optdepends = libglvnd: GPU rendering through EGL
+	optdepends = mesa: GPU rendering through EGL
+	optdepends = vulkan-driver: GPU rendering through Vulkan
+	optdepends = xdg-desktop-portal: native desktop integration and file dialogs
+	optdepends = cups: printing support
+	provides = photocraft=0.24.6
+	conflicts = photocraft
+	conflicts = photocraft-bin
+	conflicts = photocraft-git
+	conflicts = ai.storyteller.photocraft
+	source = https://github.com/storytold/photocraft/releases/download/v0.24.6/photocraft-0.24.6-linux-x86_64.pkg.tar.zst
+	sha256sums = 86caa8862d6e1004fa35a410ebc6e32e921667309eefa0f287ea2bd47ec80b57
+
+pkgname = photocraft-private-bin

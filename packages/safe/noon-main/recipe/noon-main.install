@@ -1,0 +1,8 @@
+post_install() {
+    echo "==> Run 'noon install' to deploy dotfiles"
+}
+
+post_upgrade() {
+    echo "==> Noon upgraded to version $2"
+    echo "==> Run 'noon install' to update dotfiles"
+}

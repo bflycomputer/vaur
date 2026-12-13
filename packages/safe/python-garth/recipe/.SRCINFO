@@ -1,0 +1,22 @@
+pkgbase = python-garth
+	pkgdesc = Python module for Garmin SSO auth + Connect client
+	pkgver = 0.8.0
+	pkgrel = 1
+	url = https://github.com/matin/garth
+	arch = any
+	license = MIT
+	checkdepends = python-oauthlib
+	makedepends = python-build
+	makedepends = python-installer
+	makedepends = python-setuptools
+	makedepends = python-wheel
+	makedepends = python-hatchling
+	depends = python-oauthlib
+	depends = python-requests-oauthlib
+	depends = python-pydantic
+	depends = python-pydantic-settings
+	depends = python-pdm-backend
+	source = python-garth.tar.gz::https://github.com/matin/garth/archive/refs/tags/v0.8.0.tar.gz
+	sha256sums = 4f7cec1de5f58015e56c712be0eee07a6bfd1563d160f90aabe51d103b917240
+
+pkgname = python-garth

@@ -1,0 +1,38 @@
+pkgbase = maturin-git
+	pkgdesc = Build and publish crates with pyo3, rust-cpython and cffi bindings
+	pkgver = 1.14.1.r11.g5d75a8c3
+	pkgrel = 1
+	url = https://github.com/PyO3/maturin
+	arch = x86_64
+	license = Apache-2.0 OR MIT
+	checkdepends = llvm
+	checkdepends = python-cffi
+	checkdepends = python-pycparser
+	checkdepends = python-virtualenv
+	makedepends = git
+	makedepends = python-build
+	makedepends = python-installer
+	makedepends = python-setuptools
+	makedepends = python-setuptools-rust
+	makedepends = python-wheel
+	makedepends = rust
+	makedepends = xz
+	options = !lto
+	source = maturin::git+https://github.com/PyO3/maturin.git
+	sha512sums = SKIP
+	b2sums = SKIP
+
+pkgname = maturin-git
+	depends = libgcc
+	depends = glibc
+	depends = rust
+	depends = xz
+	provides = maturin
+	conflicts = maturin
+
+pkgname = python-maturin-git
+	pkgdesc = Build and publish crates with pyo3, rust-cpython and cffi bindings - Python bindings
+	depends = maturin-git=1.14.1.r11.g5d75a8c3
+	depends = python
+	provides = python-maturin
+	conflicts = python-maturin

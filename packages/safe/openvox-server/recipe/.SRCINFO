@@ -1,0 +1,33 @@
+pkgbase = openvox-server
+	pkgdesc = Server automation framework and application
+	pkgver = 9.2.0
+	pkgrel = 1
+	url = https://github.com/OpenVoxProject/openvox-server
+	install = openvox-server.install
+	arch = any
+	license = APACHE
+	depends = ruby
+	depends = puppet>=6
+	depends = java-runtime-headless=25
+	depends = logrotate
+	depends = jruby
+	depends = openfact
+	depends = net-tools
+	provides = puppetserver
+	conflicts = puppetserver
+	backup = etc/default/puppetserver
+	backup = etc/logrotate.d/puppetserver
+	backup = etc/puppetlabs/puppetserver/conf.d/auth.conf
+	backup = etc/puppetlabs/puppetserver/conf.d/global.conf
+	backup = etc/puppetlabs/puppetserver/conf.d/puppetserver.conf
+	backup = etc/puppetlabs/puppetserver/conf.d/web-routes.conf
+	backup = etc/puppetlabs/puppetserver/conf.d/webserver.conf
+	backup = etc/puppetlabs/puppetserver/logback.xml
+	backup = etc/puppetlabs/puppetserver/request-logging.xml
+	backup = etc/puppetlabs/puppetserver/services.d/ca.cfg
+	source = openvox-server-9.2.0.tar.gz::https://artifacts.voxpupuli.org/openvox-server/9.2.0/openvox-server-9.2.0.tar.gz
+	source = puppetserver.tmpfiles
+	sha512sums = a9a30eb84a994f714265743837d75bb67326a172f41ca259178baf8f51f0c4042d67daa9651b5e45b9df5baaaa47bc3822eac138dee18c0f264c29cd9ea40619
+	sha512sums = d6266c1f9710fd948f94e1bb085e44fbaffd9bdc2215d610071ca41fa3f8d86af08d34cd746c5f2353b4e5a3ee2adb226ca23617c49d65855078ce5077efa30c
+
+pkgname = openvox-server

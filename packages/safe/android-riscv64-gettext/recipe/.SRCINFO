@@ -1,0 +1,22 @@
+pkgbase = android-riscv64-gettext
+	pkgdesc = GNU internationalization library (Android riscv64)
+	pkgver = 1.0
+	pkgrel = 1
+	url = http://www.gnu.org/software/gettext/
+	arch = any
+	groups = android-riscv64-gettext
+	license = GPL
+	makedepends = android-configure
+	depends = android-riscv64-termcap
+	depends = android-riscv64-libunistring
+	depends = android-riscv64-libxml2
+	options = !strip
+	options = !buildflags
+	options = staticlibs
+	options = !emptydirs
+	source = http://ftp.gnu.org/pub/gnu/gettext/gettext-1.0.tar.gz
+	source = intl.pc
+	md5sums = 4ba57b13fc49183a9b8ef6a691571a90
+	md5sums = b0a123ec7ad1a345d0d712dae986a543
+
+pkgname = android-riscv64-gettext

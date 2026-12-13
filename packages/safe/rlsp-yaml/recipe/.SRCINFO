@@ -1,0 +1,15 @@
+pkgbase = rlsp-yaml
+	pkgdesc = A YAML language server implementing the Language Server Protocol.
+	pkgver = 0.14.0
+	pkgrel = 1
+	url = https://github.com/chdalski/rlsp
+	arch = x86_64
+	license = MIT
+	makedepends = cargo
+	depends = libgcc
+	depends = glibc
+	options = !lto
+	source = rlsp-rlsp-yaml-v0.14.0.tar.gz::https://github.com/chdalski/rlsp/archive/refs/tags/rlsp-yaml-v0.14.0.tar.gz
+	sha256sums = 1464139b42fc4f83b8b5472dfe273c348b3828056e2a32b1ccddfa61a6738b1f
+
+pkgname = rlsp-yaml

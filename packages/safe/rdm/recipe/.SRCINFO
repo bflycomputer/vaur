@@ -1,0 +1,18 @@
+pkgbase = rdm
+	pkgdesc = A simple yet powerful dotfile manager powered by lua
+	pkgver = 1.4.1
+	pkgrel = 1
+	url = https://github.com/Rikaisan/rdm
+	arch = x86_64
+	arch = aarch64
+	license = GPL-3.0-only
+	makedepends = meson
+	makedepends = libgit2
+	depends = glibc
+	depends = gcc-libs
+	depends = lua
+	optdepends = libgit2: repository cloning support
+	source = rdm-1.4.1.tar.gz::https://github.com/Rikaisan/rdm/archive/refs/tags/v1.4.1.tar.gz
+	sha256sums = 9a65a08513562e49c3722e1083cca12da1937fccfa7522985dcd1046638eaa14
+
+pkgname = rdm

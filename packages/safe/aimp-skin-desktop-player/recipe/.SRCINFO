@@ -1,0 +1,17 @@
+pkgbase = aimp-skin-desktop-player
+	pkgdesc = AIMP skin: Desktop Player 2013-12-19 (by NikolavRj)
+	pkgver = 20261014
+	pkgrel = 1
+	url = https://github.com/badcast/aimpskins
+	arch = any
+	license = custom
+	groups = AIMP_Skins
+	makedepends = libarchive
+	depends = aimp
+	noextract = aimp-skin-desktop-player-479.archive
+	options = !strip
+	options = !debug
+	source = aimp-skin-desktop-player-479.archive::https://aimp.ru/?do=catalog.download&id=479
+	sha256sums = SKIP
+
+pkgname = aimp-skin-desktop-player

@@ -1,0 +1,17 @@
+pkgbase = aimp-skin-essence
+	pkgdesc = AIMP skin: Essence 2011-05-17 (by San4o)
+	pkgver = 20261014
+	pkgrel = 1
+	url = https://github.com/badcast/aimpskins
+	arch = any
+	license = custom
+	groups = AIMP_Skins
+	makedepends = libarchive
+	depends = aimp
+	noextract = aimp-skin-essence-111.archive
+	options = !strip
+	options = !debug
+	source = aimp-skin-essence-111.archive::https://aimp.ru/?do=catalog.download&id=111
+	sha256sums = SKIP
+
+pkgname = aimp-skin-essence

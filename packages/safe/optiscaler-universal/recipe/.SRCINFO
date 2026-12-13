@@ -1,0 +1,17 @@
+pkgbase = optiscaler-universal
+	pkgdesc = Intelligent OptiScaler configuration tool for Linux gaming - automatically optimizes GPU settings
+	pkgver = 2.0.0
+	pkgrel = 2
+	url = https://github.com/ind4skylivey/0ptiscaler4linux
+	install = optiscaler-universal.install
+	arch = any
+	license = MIT
+	depends = bash>=4.0
+	depends = pciutils
+	optdepends = mesa-utils: for Mesa/AMD/Intel GPU detection
+	optdepends = git-lfs: for downloading OptiScaler binaries
+	optdepends = python: for advanced YAML parsing
+	source = optiscaler-universal-2.0.0.tar.gz::https://github.com/ind4skylivey/0ptiscaler4linux/archive/v2.0.0.tar.gz
+	sha256sums = eadb1f61e1a1366cb65f9ea0b00d53046ae58048c7e1f57bf8fde4edf53fd1cc
+
+pkgname = optiscaler-universal

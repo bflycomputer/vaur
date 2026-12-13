@@ -1,0 +1,15 @@
+pkgbase = vault-unseal
+	pkgdesc = Auto-unseal utility for Hashicorp Vault
+	pkgver = 1.0.3
+	pkgrel = 1
+	url = https://github.com/lrstanley/vault-unseal
+	arch = aarch64
+	arch = armv7h
+	arch = x86_64
+	license = MIT
+	makedepends = go
+	depends = glibc
+	source = https://github.com/lrstanley/vault-unseal/archive/refs/tags/v1.0.3/vault-unseal-1.0.3.tar.gz
+	sha256sums = 7f392abd5e7fdb59f726e92f8d27e2f5f8290302717910734d5ba63b00849cdb
+
+pkgname = vault-unseal

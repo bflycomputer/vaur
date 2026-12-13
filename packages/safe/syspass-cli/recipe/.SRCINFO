@@ -1,0 +1,17 @@
+pkgbase = syspass-cli
+	pkgdesc = CLI client for sysPass
+	pkgver = 0.12.1
+	pkgrel = 1
+	url = https://github.com/ggnosh/syspass-cli
+	arch = x86_64
+	license = MIT
+	makedepends = cargo
+	makedepends = git
+	depends = glibc
+	depends = libgcc
+	depends = openssl
+	options = !lto
+	source = syspass-cli-0.12.1.tar.gz::https://github.com/ggnosh/syspass-cli/archive/refs/tags/v0.12.1.tar.gz
+	sha256sums = d2eeae04f5e6ab7b3480545b4826b5d7dc2d367ee6df5f86481e2c69d92d6f4d
+
+pkgname = syspass-cli

@@ -1,0 +1,23 @@
+pkgbase = vlang
+	pkgdesc = Simple, fast, safe, compiled language for developing maintainable software
+	pkgver = 0.5.2
+	pkgrel = 1
+	url = https://vlang.io
+	arch = x86_64
+	arch = aarch64
+	license = MIT
+	makedepends = git
+	makedepends = libx11
+	depends = glibc
+	optdepends = glfw: Needed for graphics support
+	optdepends = freetype2: Needed for graphics support
+	optdepends = openssl: Needed for http support
+	conflicts = v
+	source = v-0.5.2.zip::https://github.com/vlang/v/archive/7647ce1c6fad63b5578bc07883139906de74b2f8.zip
+	source = vc-0.5.2.zip::https://github.com/vlang/vc/archive/7eb8c54a3843e5107d5af06d7a8c3e928f322475.zip
+	sha256sums = 0bfb3dbcbc2e45063a87e9703d6e6678c4698361ac8aa09b9d864ae5cfe6c7e0
+	sha256sums = 2d6c1e8f8b90328043994bb1dfdf91185b4dd8c3b70867da942051b1c2c6088a
+	sha512sums = 1cc2511e659da25077a675facaaaae4b649202f3ec4f2232e6531766c270bcc7d016a326e69a7ca4c32d7c4b74a320115eaa7081f80dfe7ca9713ab326e04d28
+	sha512sums = aabee9886e1b4a490d2717717f59d78a4ccb388e411093277701ba548fc4fb5b9dd745271f739d7bf90ca161d720636ee44b3bdfe527df9020af6c0db7fcad6e
+
+pkgname = vlang

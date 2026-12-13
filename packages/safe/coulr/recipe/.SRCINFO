@@ -1,0 +1,18 @@
+pkgbase = coulr
+	pkgdesc = Color box to help developers and designers
+	pkgver = 2.3.1
+	pkgrel = 1
+	url = https://github.com/Huluti/Coulr
+	arch = x86_64
+	arch = aarch64
+	license = MIT
+	checkdepends = appstream-glib
+	makedepends = git
+	makedepends = meson
+	depends = python-gobject
+	depends = libadwaita
+	depends = libportal-gtk4
+	source = https://github.com/Huluti/Coulr/archive/refs/tags/2.3.1.tar.gz
+	sha256sums = d2515588de76be41c5ca9893c5d30bbac3a627e52f37c8037c01e40c265e40f4
+
+pkgname = coulr

@@ -1,9 +1,0 @@
-[Unit]
-Description=Skywire deployment docker auto-update check
-
-[Timer]
-OnCalendar=*:0/30
-Persistent=true
-
-[Install]
-WantedBy=timers.target

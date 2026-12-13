@@ -1,0 +1,23 @@
+pkgbase = katiecad-git
+	pkgdesc = Open-source electrical CAD with full 2D CAD and simple 3D modelling (Python/Tkinter)
+	pkgver = 1.1.1.r0.g0000000
+	pkgrel = 1
+	url = https://github.com/Merecete/KatieCAD
+	arch = any
+	license = MIT
+	makedepends = git
+	makedepends = python
+	depends = python
+	depends = tk
+	depends = python-pillow
+	depends = python-ezdxf
+	depends = python-pypdf
+	optdepends = python-ezdwg: extended DWG import (not packaged for Arch; pip install ezdwg)
+	optdepends = oda-file-converter: DWG conversion via ODA File Converter
+	optdepends = libredwg: DWG conversion via dwg2dxf
+	provides = katiecad
+	conflicts = katiecad
+	source = git+https://github.com/Merecete/KatieCAD.git
+	sha256sums = SKIP
+
+pkgname = katiecad-git

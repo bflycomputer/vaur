@@ -1,0 +1,19 @@
+pkgbase = wispr-flow-appimage
+	pkgdesc = Wispr Flow voice dictation for Linux (unofficial AppImage build)
+	pkgver = 1.0.5+wispr1.6.1337
+	pkgrel = 1
+	url = https://github.com/wispr-flow-linux/wispr-flow-linux
+	arch = x86_64
+	license = LicenseRef-proprietary
+	depends = gtk3
+	depends = nss
+	depends = alsa-lib
+	optdepends = wl-clipboard: clipboard paste-injection on Wayland
+	provides = wispr-flow
+	conflicts = wispr-flow
+	noextract = wispr-flow-1.6.1337-1.0.5-x86_64.AppImage
+	options = !strip
+	source = wispr-flow-1.6.1337-1.0.5-x86_64.AppImage::https://github.com/wispr-flow-linux/wispr-flow-linux/releases/download/v1.0.5+wispr1.6.1337/wispr-flow-1.6.1337-1.0.5-x86_64.AppImage
+	sha256sums = 149b710600ed29d6526e88b09b5e6d181539c17841c72907a7ba982753fd6326
+
+pkgname = wispr-flow-appimage

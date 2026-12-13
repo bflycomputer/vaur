@@ -1,0 +1,15 @@
+pkgbase = rcm-fast
+	pkgdesc = rcm, but faster
+	pkgver = 2.2.0
+	pkgrel = 1
+	url = https://github.com/fictionic/rcm-fast
+	arch = any
+	license = BSD
+	checkdepends = cram
+	provides = rcm
+	conflicts = rcm
+	conflicts = rcm-fast-git
+	source = https://github.com/fictionic/rcm-fast/releases/download/v2.2.0/rcm-fast-2.2.0.tar.gz
+	sha256sums = dc53380ac55acc09564f0a14262735721f843891944d410a374bcc75cdcd05ae
+
+pkgname = rcm-fast

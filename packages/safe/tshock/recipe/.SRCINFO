@@ -1,0 +1,29 @@
+pkgbase = tshock
+	pkgdesc = Terraria Server administration modification that runs on the open source TerrariaAPI.
+	pkgver = 6.1.0
+	pkgrel = 3
+	epoch = 1
+	url = https://github.com/Pryaxis/TShock
+	install = tshock.install
+	arch = x86_64
+	license = GPL-3.0-or-later
+	makedepends = dotnet-sdk-9.0
+	depends = dotnet-runtime-9.0
+	depends = tmux
+	provides = tshock
+	conflicts = tshock
+	backup = etc/conf.d/tshock/default.conf
+	source = tshock::git+https://github.com/Pryaxis/TShock.git#tag=v6.1.0
+	source = tshock.sh
+	source = default.conf
+	source = tshock@.service
+	source = tshock.tmpfiles
+	source = tshock.sysusers
+	sha512sums = 1a3d5a128c6e697bfd3fdd7d04a0d07098facb0b9ee0802cc58768674553ba885ce33a6eadb770997bff9ed7e78ab7cef8214d9ae8b332ef6039478d18fa0594
+	sha512sums = 26c8ef23aba7431d70d8c3b7ad77fdc47d24061bc41e140453f27fd7cea1b43d7a6562f6a0fa5724e60bcd61af4f6c807f4d05c9f63fc30fe9a1f0c004909710
+	sha512sums = 1381a44cac93190bc2e5b1928cacb6bc410394def5a46086fa3bcb2dc123473974293639c15f7cbf96f2c8c90f6e0519d5f7f386ae18c885c7964309d55b230e
+	sha512sums = 6b3078a9f0ed1b91703e2dafc6a7803461ae2a32bab2ec029cfd46486e92e7727cddb034e510b6fbbc9aba8ef83d4f45aa4360747fa07319a3d2d526877bea2e
+	sha512sums = 5421393d134f9954855dc2bdc64179ba1ac3afbd6949937153bb36e1f0b4086389935545484a84c96949def1be14066fa5728c870c63c0eea29c225f063e0d6a
+	sha512sums = 14aee94f6a0053a99bb2c76eb5fd851619f430399807b9af81f3fbeb3ca761de81842eb835407ae3d8c29327b54c7cf45a2c5cd25dd32a815b7ccba3e494d9e6
+
+pkgname = tshock

@@ -1,0 +1,16 @@
+pkgbase = bibtex-tidy
+	pkgdesc = BibTeX Tidy - Cleaner and Formatter for BibTeX files
+	pkgver = 1.16.1
+	pkgrel = 1
+	url = https://github.com/FlamingTempura/bibtex-tidy
+	arch = any
+	license = MIT
+	makedepends = npm
+	makedepends = jq
+	makedepends = txt2man
+	depends = nodejs
+	noextract = bibtex-tidy-1.16.1.tgz
+	source = https://registry.npmjs.org/bibtex-tidy/-/bibtex-tidy-1.16.1.tgz
+	sha256sums = a7a4b6d1984e8dd0002759ecf26113d49e24ab220b30cfb815e89f9af77f1b73
+
+pkgname = bibtex-tidy

@@ -1,0 +1,21 @@
+pkgbase = envio-bin
+	pkgdesc = A Modern And Secure CLI Tool For Managing Environment Variables
+	pkgver = 0.8.0
+	pkgrel = 1
+	url = https://github.com/envio-cli/envio
+	arch = aarch64
+	arch = i686
+	arch = x86_64
+	license = Apache-2.0 OR MIT
+	depends = glibc
+	depends = libgcc
+	provides = envio
+	conflicts = envio
+	source_aarch64 = https://github.com/envio-cli/envio/releases/download/v0.8.0/envio-v0.8.0-aarch64-unknown-linux-gnu.tar.gz
+	sha256sums_aarch64 = f5c68399397da2ef13020e5d419d5fb1c1983ab31bd7d01ddcdbb15cbe7328ab
+	source_i686 = https://github.com/envio-cli/envio/releases/download/v0.8.0/envio-v0.8.0-i686-unknown-linux-gnu.tar.gz
+	sha256sums_i686 = 168be693acf148c59df0e60631ae85a9c5cfe989d7eb83a4ce81bfa23baa9ca1
+	source_x86_64 = https://github.com/envio-cli/envio/releases/download/v0.8.0/envio-v0.8.0-x86_64-unknown-linux-gnu.tar.gz
+	sha256sums_x86_64 = 7896721033b30aeeccf9020bf594241087fb4472779fb75d8268f9866c950509
+
+pkgname = envio-bin

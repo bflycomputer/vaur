@@ -1,0 +1,19 @@
+pkgbase = pdsync
+	pkgdesc = Unofficial Proton Drive sync client with a tray app (third-party, not supported by Proton)
+	pkgver = 0.1.3
+	pkgrel = 1
+	url = https://github.com/broroeror/pdsync
+	arch = any
+	license = GPL-3.0-or-later
+	makedepends = npm
+	depends = nodejs>=22
+	depends = python
+	depends = pyside6
+	depends = qt6-svg
+	depends = libsecret
+	depends = glib2
+	depends = systemd
+	source = pdsync-0.1.3.tar.gz::https://github.com/broroeror/pdsync/archive/refs/tags/v0.1.3.tar.gz
+	sha256sums = 872d93ac4bfacc721ed390e0afd83034d5b157f7f59cd9dd25319432c3ec9e52
+
+pkgname = pdsync

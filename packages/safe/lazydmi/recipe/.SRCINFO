@@ -1,0 +1,15 @@
+pkgbase = lazydmi
+	pkgdesc = CLI tool that uses lazybios for reading SMBIOS/DMI tables easily
+	pkgver = v3.0.0
+	pkgrel = 1
+	url = https://github.com/LazySeldi/lazydmi
+	arch = x86_64
+	arch = aarch64
+	license = LGPL-2.1-or-later
+	makedepends = gcc
+	makedepends = make
+	depends = lib-lazybios
+	source = https://github.com/LazySeldi/lazydmi/releases/download/v3.0.0/lazydmi-v3.0.0.tar.gz
+	sha256sums = 59b2bc64f25cbafe79d9527107c7935916661e6c9a54215a1f58635263ab0f16
+
+pkgname = lazydmi

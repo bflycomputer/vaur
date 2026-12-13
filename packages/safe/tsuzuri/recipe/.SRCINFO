@@ -1,0 +1,19 @@
+pkgbase = tsuzuri
+	pkgdesc = Block-based notebook for the terminal with plain Markdown files and Vim editing
+	pkgver = 0.4.0
+	pkgrel = 1
+	url = https://github.com/jaisuriya-11/tsuzuri
+	arch = x86_64
+	arch = aarch64
+	license = MIT
+	makedepends = go
+	depends = glibc
+	optdepends = wl-clipboard: clipboard access on Wayland
+	optdepends = xclip: clipboard access on X11
+	optdepends = xdg-utils: open links
+	optdepends = zenity: file picker for attachments
+	optdepends = kdialog: file picker for attachments
+	source = tsuzuri-0.4.0.tar.gz::https://github.com/jaisuriya-11/tsuzuri/archive/refs/tags/v0.4.0.tar.gz
+	sha256sums = 9fb1a7ffe01471db44747db60591c8d6072c29639d6409213241bf13be2db796
+
+pkgname = tsuzuri

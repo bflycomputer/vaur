@@ -1,0 +1,25 @@
+pkgbase = cranky-git
+	pkgdesc = A minimalist, performant, and modular bar for Hyprland (git version)
+	pkgver = 0.15.0.r207.g8303cd5
+	pkgrel = 1
+	url = https://github.com/jaoppb/cranky
+	arch = x86_64
+	arch = aarch64
+	license = MIT
+	checkdepends = ttf-dejavu
+	makedepends = cargo
+	makedepends = pkgconf
+	makedepends = git
+	depends = glibc
+	depends = libgcc
+	depends = libxkbcommon
+	depends = fontconfig
+	depends = dbus
+	optdepends = uwsm: for systemd session management
+	provides = cranky=0.15.0.r207.g8303cd5
+	conflicts = cranky
+	options = !lto
+	source = cranky-git::git+https://github.com/jaoppb/cranky.git
+	sha256sums = SKIP
+
+pkgname = cranky-git

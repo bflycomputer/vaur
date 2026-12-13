@@ -1,0 +1,22 @@
+pkgbase = mygo-cloudmusic-bin
+	pkgdesc = MyGo 云音乐 - 第三方网易云音乐原生客户端
+	pkgver = 0.1.24
+	pkgrel = 1
+	url = https://music.egoist.dev
+	arch = x86_64
+	arch = aarch64
+	license = AGPL-3.0-only
+	depends = gtk3
+	depends = webkit2gtk-4.1
+	depends = libsecret
+	depends = libsoup3
+	provides = mygo-cloudmusic
+	conflicts = mygo-cloudmusic
+	options = !strip
+	options = !debug
+	source_x86_64 = mygo-cloudmusic_0.1.24_amd64.deb::https://github.com/egoist/mygo-cloudmusic/releases/download/v0.1.24/mygo-cloudmusic_0.1.24_amd64.deb
+	sha256sums_x86_64 = 1a811919b0ab971cdb6286b16e5a781a019bf0a5d2f99f5ec21975886a3e7005
+	source_aarch64 = mygo-cloudmusic_0.1.24_arm64.deb::https://github.com/egoist/mygo-cloudmusic/releases/download/v0.1.24/mygo-cloudmusic_0.1.24_arm64.deb
+	sha256sums_aarch64 = 781f1b1a1342dfe547dab79cea2561fe6b8cd88a59a100c492700c251c19cc88
+
+pkgname = mygo-cloudmusic-bin

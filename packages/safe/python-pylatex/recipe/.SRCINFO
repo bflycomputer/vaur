@@ -1,0 +1,24 @@
+pkgbase = python-pylatex
+	pkgdesc = Python library for creating LaTeX files and snippets
+	pkgver = 1.4.2
+	pkgrel = 2
+	url = https://jeltef.github.io/PyLaTeX
+	arch = any
+	license = MIT
+	checkdepends = python-pytest
+	checkdepends = python-matplotlib
+	checkdepends = python-quantities
+	checkdepends = texlive-latexextra
+	checkdepends = texlive-fontsrecommended
+	makedepends = python-build
+	makedepends = python-installer
+	makedepends = python-setuptools
+	makedepends = python-wheel
+	depends = python-ordered-set
+	optdepends = python-numpy: for matrices support
+	optdepends = python-matplotlib: for plot support
+	optdepends = python-quantities: for quantities support
+	source = PyLaTeX-1.4.2.tar.gz::https://github.com/JelteF/PyLaTeX/archive/v1.4.2.tar.gz
+	sha512sums = c46661c3be63592bcdb575931ebf9bf53855385753cfc6d5f02a004e38924478e3437416717f0499c705f9bab7b75d8fcc2583e153f74c3de07161fb5020e5c5
+
+pkgname = python-pylatex

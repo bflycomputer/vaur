@@ -1,0 +1,29 @@
+pkgbase = pdcom
+	pkgdesc = The Data Logging Service (DLS) is a data logging system for EtherLab, that is capable of collecting, compressing and storing high-frequency realtime data. The goal is, to allow the user unlimited and performant access to the stored data.
+	pkgver = 5.3.2
+	pkgrel = 7
+	url = https://gitlab.com/etherlab.org/pdcom
+	arch = x86_64
+	license = GPL-3.0-or-later
+	checkdepends = ctest
+	makedepends = git
+	makedepends = cmake
+	makedepends = ninja
+	makedepends = systemd-libs
+	makedepends = pkgconf
+	makedepends = pybind11
+	makedepends = python-build
+	makedepends = python-installer
+	makedepends = python-wheel
+	makedepends = python-setuptools
+	depends = expat
+	depends = gnutls
+	depends = libsasl
+	depends = python
+	depends = python-numpy
+	provides = pdcom
+	conflicts = pdcom
+	source = pdcom::git+https://gitlab.com/etherlab.org/pdcom.git#tag=5.3.2
+	sha256sums = 830801ade083009f78d87852a7cd05cb42e8094e36a85137fd16ae9c7ed30906
+
+pkgname = pdcom

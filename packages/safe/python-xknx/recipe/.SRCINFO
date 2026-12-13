@@ -1,0 +1,19 @@
+pkgbase = python-xknx
+	pkgdesc = An Asynchronous Library for the KNX protocol
+	pkgver = 4.1.1
+	pkgrel = 1
+	url = https://github.com/XKNX/xknx
+	arch = any
+	license = MIT
+	makedepends = python-build
+	makedepends = python-installer
+	makedepends = python-setuptools
+	makedepends = python-wheel
+	depends = python>=3.11
+	depends = python-cryptography>=35.0.0
+	depends = python-ifaddr>=0.1.7
+	optdepends = python-typing_extensions: required for Python < 3.13
+	source = python-xknx-4.1.1.tar.gz::https://github.com/XKNX/xknx/archive/refs/tags/4.1.1.tar.gz
+	sha256sums = f0d27fc43c30bd8a6a3b62355c3a661e3006a94de1baf719f381de7e1ef23ce1
+
+pkgname = python-xknx

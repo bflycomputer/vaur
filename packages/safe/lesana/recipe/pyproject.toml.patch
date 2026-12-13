@@ -1,0 +1,15 @@
+diff --git a/pyproject.toml b/pyproject.toml
+index 5cb59ce..5260f9a 100644
+--- a/pyproject.toml
++++ b/pyproject.toml
+@@ -53,6 +53,9 @@ Tracker = "https://todo.sr.ht/~valhalla/lesana"
+ Changelog = "https://git.sr.ht/~valhalla/lesana/tree/master/item/CHANGELOG.rst"
+ "Mailing lists" = "https://sr.ht/~valhalla/lesana/lists"
+ 
++[tool.setuptools.package-data]
++"*" = ["*"]
++
+ [[tool.mypy.overrides]]
+ module = [
+     "xapian",
+

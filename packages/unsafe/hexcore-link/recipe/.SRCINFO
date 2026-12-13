@@ -1,0 +1,26 @@
+pkgbase = hexcore-link
+	pkgdesc = Hexcore Link for ANNE PRO 2D and other keyboards (firmware > 3.0)
+	pkgver = 2.5.9
+	pkgrel = 7
+	url = https://www.hexcore.xyz/hexcore-link
+	install = hexcore-link.install
+	arch = x86_64
+	license = custom
+	depends = desktop-file-utils
+	depends = hicolor-icon-theme
+	depends = libappindicator-gtk3
+	depends = libnotify
+	depends = libxss
+	depends = libxtst
+	depends = nss
+	depends = libxkbcommon-x11
+	options = !strip
+	options = !emptydirs
+	source_x86_64 = https://pub-0ff293aefb644607ac910219d9762b50.r2.dev/HexcoreLink_2.5.9_x64.tar.gz
+	source_x86_64 = deb_extra_files_hexcore.tar.gz
+	source_x86_64 = 70-hexcore-link.rules
+	sha256sums_x86_64 = 726f2062d2446d2101e6b2eec5e95d186c1a0a15e21ede69e5ff573ec30d24e9
+	sha256sums_x86_64 = 94e4942cc7408feb419e76aa2867e50bdf2bedefd734eb367286b5a7844d2c46
+	sha256sums_x86_64 = 2aaca45668bc444b166f4aa3639df24c4dbbe843486221172010062abd9a0b0c
+
+pkgname = hexcore-link

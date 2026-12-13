@@ -1,0 +1,22 @@
+pkgbase = limesurvey
+	pkgdesc = The most popular FOSS online survey tool on the web.
+	pkgver = 7.14.0+261208
+	pkgrel = 2
+	url = https://www.limesurvey.org
+	arch = any
+	license = GPL2
+	depends = php
+	optdepends = apache: a supported application server
+	optdepends = nginx: a supported application server
+	optdepends = mariadb: MariaDB database support
+	optdepends = mysql: MySQL database support
+	optdepends = postgresql: PostgreSQL database support
+	optdepends = php-imap: email bounce tracking system
+	optdepends = php-gd: for CAPTCHAs and graphs
+	optdepends = php-sodium: for data encryption
+	options = !strip
+	backup = etc/webapps/limesurvey/config.php
+	source = https://download.limesurvey.org/latest-master/limesurvey7.14.0+261208.zip
+	sha256sums = 78cacee0820f722f4b86f55d87fca0d5a2eaf518aa75710bc219f339c6850324
+
+pkgname = limesurvey

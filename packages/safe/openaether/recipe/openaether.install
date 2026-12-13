@@ -1,0 +1,34 @@
+post_install() {
+    docker pull searxng/searxng
+
+    if ! docker ps -a --format '{{.Names}}' | grep -q "^searxng$"; then
+        docker run -d \
+            --name searxng \
+            --restart always \
+            -p 8888:8080 \
+            searxng/searxng
+        sleep 3
+        docker exec searxng sh -c \
+            "sed -i '/^  formats:/a\    - json' /etc/searxng/settings.yml"
+        docker restart searxng
+    fi
+
+    systemctl enable openaether-searxng.service
+    echo ">>> OpenAether installed successfully!"
+    echo ">>> Make sure Ollama is running: systemctl start ollama"
+    echo ">>> Launch with: openaether"
+}
+
+post_upgrade() {
+    post_upgrade() {
+    docker restart searxng 2>/dev/null || true
+    echo ">>> OpenAether upgraded successfully!"
+}
+}
+
+pre_remove() {
+    echo ">>> Stopping SearXNG..."
+    systemctl disable openaether-searxng.service
+    docker stop searxng
+    docker rm searxng
+}

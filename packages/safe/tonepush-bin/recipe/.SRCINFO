@@ -1,0 +1,26 @@
+pkgbase = tonepush-bin
+	pkgdesc = Editor and tone library for Line 6 HX pedals and the StompStation PRO
+	pkgver = 0.13.0
+	pkgrel = 1
+	url = https://tonepush.rocks
+	install = tonepush-bin.install
+	arch = x86_64
+	arch = aarch64
+	license = MIT
+	optdepends = libgl: for the GUI
+	optdepends = libxkbcommon: for the GUI
+	optdepends = wayland: for the GUI on Wayland
+	optdepends = libx11: for the GUI on X11
+	optdepends = p7zip: extract HX Edit model data from inside the app
+	provides = tonepush
+	conflicts = tonepush
+	conflicts = tonepush-git
+	conflicts = stompchain
+	options = !debug
+	options = !strip
+	source_x86_64 = https://github.com/crmne/tonepush/releases/download/v0.13.0/tonepush-v0.13.0-x86_64-unknown-linux-gnu.tar.gz
+	sha256sums_x86_64 = b3a67cbea5b771cc2042cba1899df03578dd4e0244d500b9a952be77d164b732
+	source_aarch64 = https://github.com/crmne/tonepush/releases/download/v0.13.0/tonepush-v0.13.0-aarch64-unknown-linux-gnu.tar.gz
+	sha256sums_aarch64 = ea5080461b4d5b9108e7709c89bfe2ddcab866785c2ffec1b8b4164a7fd1820a
+
+pkgname = tonepush-bin

@@ -1,0 +1,14 @@
+pkgbase = maya-bifrost
+	pkgdesc = Autodesk Maya Bifrost Plugin
+	pkgver = 3.3.0.16
+	pkgrel = 1
+	url = https://area.autodesk.com/bifrost/
+	arch = x86_64
+	license = custom
+	depends = maya>=2027
+	depends = maya<2028.0
+	options = !strip
+	source = manual://Bifrost2027-3.3.0.16-3.3.0.16-1.x86_64.rpm
+	b2sums = e786123f23d02f4f0fb9181e6a1b3522dad248f4801cf5e181d38559a47357420ae8d8df9c918a76c560a7b85750add7fa8244d13755449640ab3a2813b79451
+
+pkgname = maya-bifrost

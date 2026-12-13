@@ -1,0 +1,17 @@
+pkgbase = pipewire-screenaudio
+	pkgdesc = Extension to passthrough pipewire audio to WebRTC Screenshare
+	pkgver = 0.4.2
+	pkgrel = 3
+	url = https://github.com/IceDBorn/pipewire-screenaudio
+	arch = x86_64
+	license = GPL3
+	makedepends = cargo
+	makedepends = clang
+	makedepends = pkgconf
+	depends = pipewire
+	provides = pipewire-screenaudio
+	options = !lto
+	source = https://github.com/IceDBorn/pipewire-screenaudio/archive/refs/tags/0.4.2.tar.gz
+	sha256sums = SKIP
+
+pkgname = pipewire-screenaudio

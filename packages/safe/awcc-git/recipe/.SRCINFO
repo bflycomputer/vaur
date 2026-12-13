@@ -1,0 +1,23 @@
+pkgbase = awcc-git
+	pkgdesc = An unofficial alternative to Alienware Command Centre of Windows for the Dell G series
+	pkgver = r339.ed899a2
+	pkgrel = 1
+	url = https://github.com/tr1xem/AWCC
+	arch = x86_64
+	license = GPL3
+	makedepends = git
+	makedepends = ninja
+	makedepends = cmake
+	makedepends = meson
+	depends = acpi_call-dkms
+	depends = libx11
+	depends = systemd-libs
+	depends = glibc
+	depends = glu
+	depends = libglvnd
+	provides = awcc
+	conflicts = awcc-bin
+	source = awcc::git+https://github.com/tr1xem/AWCC.git#branch=main
+	sha256sums = SKIP
+
+pkgname = awcc-git

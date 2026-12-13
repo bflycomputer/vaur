@@ -1,0 +1,19 @@
+pkgbase = ksud-bin
+	pkgdesc = KernelSU userspace CLI
+	pkgver = 3.3.2
+	pkgrel = 1
+	url = https://kernelsu.org/guide/installation.html#use-the-command-line
+	arch = aarch64
+	arch = x86_64
+	license = GPL-3.0-or-later
+	depends = magiskboot
+	provides = ksud
+	conflicts = ksud
+	source = ksud-3.3.2-LICENSE::https://github.com/tiann/KernelSU/raw/refs/tags/v3.3.2/LICENSE
+	sha256sums = 3972dc9744f6499f0f9b2dbf76696f2ae7ad8af9b23dde66d6af86c9dfb36986
+	source_aarch64 = ksud-3.3.2-aarch64::https://github.com/tiann/KernelSU/releases/download/v3.3.2/ksud-aarch64-unknown-linux-musl
+	sha256sums_aarch64 = f8315b6f2cc7c69f1998eea7604bd2a79e12d5a07aad8bec04ee1d825823a366
+	source_x86_64 = ksud-3.3.2-x86_64::https://github.com/tiann/KernelSU/releases/download/v3.3.2/ksud-x86_64-unknown-linux-musl
+	sha256sums_x86_64 = a9c4fffe1750e13e7f354fa68f59b70ca6c63c3e2c507a6e335fa5658a775b28
+
+pkgname = ksud-bin

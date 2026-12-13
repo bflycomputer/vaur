@@ -1,0 +1,25 @@
+pkgbase = plasma6-themes-nobara-fixed
+	pkgdesc = Nobara appearance for Plasma 6.8 with wallpapers, icons, GTK and Konsole themes
+	pkgver = 0.2.0
+	pkgrel = 1
+	url = https://github.com/orlfman/nobara-plasma-6.8
+	arch = any
+	license = GPL-2.0-only
+	license = GPL-2.0-or-later
+	license = GPL-3.0-only
+	license = LGPL-2.0-or-later
+	checkdepends = python
+	depends = plasma-workspace>=6.8
+	depends = plasma-desktop>=6.8
+	depends = breeze>=6.8
+	depends = breeze-cursors>=6.8
+	depends = breeze-gtk>=6.8
+	depends = papirus-icon-theme>=20260801
+	optdepends = konsole: use the Nobara terminal profile and colors
+	optdepends = plasma-login-manager: apply Nobara appearance to the Plasma login screen
+	options = !strip
+	options = !debug
+	source = https://github.com/orlfman/nobara-plasma-6.8/releases/download/v0.2.0/plasma6-themes-nobara-fixed-0.2.0.tar.gz
+	sha256sums = 396a76e880cf5edf834b286562667d3fadf9b59d8e60d9af884eb84958a60ff9
+
+pkgname = plasma6-themes-nobara-fixed

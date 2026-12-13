@@ -1,0 +1,36 @@
+pkgbase = slade
+	pkgdesc = SLADE3 Doom editor
+	pkgver = 3.2.12
+	pkgrel = 1
+	url = http://slade.mancubus.net/
+	arch = i686
+	arch = x86_64
+	license = GPL-2.0-only
+	makedepends = git
+	makedepends = cmake
+	makedepends = p7zip
+	depends = bzip2
+	depends = fluidsynth
+	depends = libwebp
+	depends = ftgl
+	depends = glu
+	depends = gtk3
+	depends = libgl
+	depends = lua
+	depends = mpg123
+	depends = sfml
+	depends = wxwidgets-common
+	depends = webkit2gtk-4.1
+	depends = wxwidgets-gtk3
+	depends = zlib
+	depends = sdl2-compat
+	depends = pcre2
+	depends = curl
+	depends = expat
+	depends = libsecret
+	depends = gspell
+	depends = xz
+	source = git+https://github.com/sirjuddington/SLADE.git#tag=3.2.12
+	sha256sums = f6f55ce6d6f5249509bca79addd3b5ea488282d9502efa8c37af3c02582880ed
+
+pkgname = slade

@@ -1,0 +1,17 @@
+pkgbase = kickoff
+	pkgdesc = A simple and uncomplicated program launcher for wayland
+	pkgver = 0.7.6
+	pkgrel = 1
+	url = https://github.com/j0ru/kickoff
+	arch = x86_64
+	license = GPL3
+	makedepends = cargo
+	makedepends = cmake
+	makedepends = freetype2
+	makedepends = pkgconf
+	makedepends = fontconfig
+	makedepends = libxkbcommon
+	source = kickoff-0.7.6.tar.gz::https://github.com/j0ru/kickoff/archive/v0.7.6.tar.gz
+	sha512sums = 469da8afc88c643122562065fd5b5b763e80566c17bb82dddd47b6bb4936f93918b13b8f5eb66553f76d124784cbd4cdbb7c3685f94803bc7c1e07e3bc08aabe
+
+pkgname = kickoff

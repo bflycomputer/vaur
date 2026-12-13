@@ -1,0 +1,35 @@
+pkgbase = python-revup
+	pkgdesc = Effortlessly create and manage pull requests without changing branches. Powers a stacked diffs workflow with python and git 'plumbing' commands.
+	pkgver = 0.4.0
+	pkgrel = 1
+	url = https://github.com/Skydio/revup
+	arch = any
+	license = MIT
+	makedepends = make
+	makedepends = m4
+	makedepends = python-setuptools
+	makedepends = python-wheel
+	makedepends = python-pip
+	makedepends = python-build
+	makedepends = python-installer
+	makedepends = pandoc-cli
+	makedepends = gzip
+	makedepends = coreutils
+	makedepends = gawk
+	makedepends = git
+	depends = python
+	depends = python-aiohttp
+	depends = python-async-lru
+	depends = python-attrs
+	depends = python-requests
+	depends = python-rich
+	depends = python-multidict
+	depends = python-yarl
+	depends = python-async-timeout
+	depends = python-charset-normalizer
+	depends = python-aiosignal
+	depends = git>=2.43
+	source = python-revup::git+https://github.com/Skydio/revup#tag=v0.4.0
+	sha256sums = 42a2f8978d2dbafafdbe64f77f7ccddeab05040dcd84e3a1968be98ab7d7d7c3
+
+pkgname = python-revup

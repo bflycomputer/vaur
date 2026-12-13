@@ -1,0 +1,30 @@
+pkgbase = vernier-bin
+	pkgdesc = Cross-platform pixel-measurement overlay in Rust (prebuilt binary)
+	pkgver = 0.5.4
+	pkgrel = 1
+	url = https://github.com/jondkinney/vernier
+	arch = x86_64
+	arch = aarch64
+	license = MIT
+	license = Apache-2.0
+	depends = grim
+	depends = fontconfig
+	depends = freetype2
+	depends = libglvnd
+	depends = libxkbcommon
+	depends = pipewire
+	depends = wayland
+	optdepends = slurp: region selection for the external screenshot shortcut
+	optdepends = wl-clipboard: copy screenshots / measurements to the clipboard
+	optdepends = libnotify: post-capture notifications
+	optdepends = xdg-desktop-portal-hyprland: global hotkey via the GlobalShortcuts portal
+	provides = vernier=0.5.4
+	conflicts = vernier
+	conflicts = vernier-git
+	options = !debug
+	source_x86_64 = vernier-0.5.4-x86_64.tar.gz::https://github.com/jondkinney/vernier/releases/download/v0.5.4/vernier-0.5.4-x86_64.tar.gz
+	sha256sums_x86_64 = 3a520640326d0bf09b5ffbb0cf3091a9396109a20fea58e89cfad9ea0746c365
+	source_aarch64 = vernier-0.5.4-aarch64.tar.gz::https://github.com/jondkinney/vernier/releases/download/v0.5.4/vernier-0.5.4-aarch64.tar.gz
+	sha256sums_aarch64 = 5bc1e96e6da6be3a0764dcebe08883512f3ed3efb9ce9c32a11340878bac22a8
+
+pkgname = vernier-bin

@@ -1,0 +1,15 @@
+pkgbase = cinny
+	pkgdesc = Yet another matrix client — web version
+	pkgver = 5.0.2
+	pkgrel = 1
+	url = https://github.com/cinnyapp/cinny
+	arch = any
+	license = AGPL-3.0-or-later
+	makedepends = npm
+	makedepends = yarn
+	source = cinny-5.0.2.tar.gz::https://github.com/cinnyapp/cinny/archive/refs/tags/v5.0.2.tar.gz
+	sha512sums = 1101f5f20d9a4e81025f7439e33d76871553aff5c1edc7e24bfc46db239beaf7c4068f5c7192413dc74d82b734e0d1c182cb098e27644750dc0293d112497d82
+
+pkgname = cinny-web
+	url = https://github.com/cinnyapp/cinny
+	backup = etc/webapps/cinny/config.json

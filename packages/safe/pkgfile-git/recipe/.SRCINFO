@@ -1,0 +1,27 @@
+pkgbase = pkgfile-git
+	pkgdesc = a pacman .files metadata explorer
+	pkgver = 21.r52.9c45690
+	pkgrel = 1
+	epoch = 1
+	url = https://github.com/falconindy/pkgfile
+	install = pkgfile.install
+	arch = x86_64
+	arch = i686
+	license = MIT
+	checkdepends = gmock
+	checkdepends = gtest
+	checkdepends = python
+	makedepends = git
+	makedepends = meson
+	makedepends = perl
+	depends = curl
+	depends = libarchive
+	depends = pacman
+	depends = pcre
+	depends = systemd-libs
+	provides = pkgfile
+	conflicts = pkgfile
+	source = git+https://github.com/falconindy/pkgfile.git
+	b2sums = SKIP
+
+pkgname = pkgfile-git

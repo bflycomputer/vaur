@@ -1,0 +1,17 @@
+pkgbase = archlink
+	pkgdesc = ArchLink helps Arch Linux users to find the right packages to install
+	pkgver = 0.1.1
+	pkgrel = 2
+	url = https://github.com/amirhosseinghanipour/archlink
+	arch = x86_64
+	license = MIT
+	makedepends = cargo
+	makedepends = git
+	depends = pacman
+	depends = sudo
+	optdepends = yay: for installing AUR packages
+	optdepends = paru: for installing AUR packages
+	source = git+https://github.com/amirhosseinghanipour/archlink.git#tag=v0.1.1
+	sha256sums = 330875c86891639d2aa7783b7a25cb0b823bf252b95793ea2a7082915c84992b
+
+pkgname = archlink

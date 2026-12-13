@@ -1,0 +1,22 @@
+pkgbase = otr
+	pkgdesc = Decode and cut video files from Online TV Recorder (OTR)
+	pkgver = 0.13.0
+	pkgrel = 1
+	url = https://codeberg.org/mipi/otr/
+	arch = aarch64
+	arch = x86_64
+	license = MPL-2.0
+	makedepends = bash
+	makedepends = cargo
+	makedepends = git
+	makedepends = make
+	makedepends = pkgconf
+	depends = ffmpeg
+	depends = ffms2
+	depends = openssl
+	conflicts = otr-git
+	options = !debug
+	source = otr-0.13.0.tar.gz::https://codeberg.org/mipi/otr/archive/0.13.0.tar.gz
+	sha256sums = d38c6e4ac3a80477dd20814dc5163333e7a0cfb1f7d107e991e23bf1732d0c91
+
+pkgname = otr

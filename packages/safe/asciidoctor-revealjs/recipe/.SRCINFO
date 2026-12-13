@@ -1,0 +1,17 @@
+pkgbase = asciidoctor-revealjs
+	pkgdesc = Asciidoctor reveal.js is a converter for Asciidoctor and Asciidoctor.js that transforms an AsciiDoc document into an HTML5 presentation designed to be executed by the reveal.js presentation framework.
+	pkgver = 6.0.1
+	pkgrel = 1
+	url = https://github.com/asciidoctor/asciidoctor-reveal.js
+	arch = any
+	license = MIT
+	makedepends = rubygems
+	makedepends = ruby-bundler
+	makedepends = ruby-nokogiri
+	depends = ruby
+	depends = ruby-rake
+	options = !emptydirs
+	source = https://github.com/asciidoctor/asciidoctor-reveal.js/archive/v6.0.1/asciidoctor-revealjs-6.0.1.tar.gz
+	sha256sums = 04950e545c4c84479809a492857443eaa57eb562e1d22851947291df1b4b7df4
+
+pkgname = asciidoctor-revealjs

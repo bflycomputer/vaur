@@ -1,0 +1,19 @@
+pkgbase = r-arrayexpress
+	pkgdesc = Access the ArrayExpress Microarray Database at EBI and build Bioconductor data structures: ExpressionSet, AffyBatch, NChannelSet
+	pkgver = 1.74.0
+	pkgrel = 1
+	url = https://bioconductor.org/packages/ArrayExpress
+	arch = any
+	license = Artistic2.0
+	depends = r
+	depends = r-biobase
+	depends = r-httr
+	depends = r-jsonlite
+	depends = r-limma
+	depends = r-oligo
+	depends = r-rlang
+	optdepends = r-affy
+	source = https://bioconductor.org/packages/release/bioc/src/contrib/ArrayExpress_1.74.0.tar.gz
+	sha256sums = c82ddb8d1456b959285a9c7f4555dade2d99d0e0c0587f9d7daad21f21302c02
+
+pkgname = r-arrayexpress

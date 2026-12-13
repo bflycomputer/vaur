@@ -1,0 +1,16 @@
+pkgbase = ridecost
+	pkgdesc = Mileage-Based Ride Cost Command-Line Tool.
+	pkgver = 1.1.1
+	pkgrel = 1
+	url = https://gitlab.com/ride-cost/ride-cost-cli
+	arch = any
+	license = Apache 2
+	depends = java-runtime>=17
+	depends = archlinux-java-run
+	depends = bash
+	source = ridecost-1.1.1.tar.bz2::https://gitlab.com/ride-cost/ride-cost-cli/-/archive/v1.1.1/ride-cost-cli-v1.1.1.tar.bz2
+	source = ridecost.sh
+	sha256sums = 3650971b5f262929fad22dbea685bf455f358c1af2c9c220ba5a3bea8bf3dcc8
+	sha256sums = 63f1f5855132ecef82b4551c276bfd20ef3e627262d3553aa391e4fa65038959
+
+pkgname = ridecost

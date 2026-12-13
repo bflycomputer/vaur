@@ -1,0 +1,24 @@
+pkgbase = kwin6-bismuth-decoration-git
+	pkgdesc = Bismuth window decoration for Plasma 6
+	pkgver = r7.c2ba04d
+	pkgrel = 3
+	url = https://github.com/HanabishiRecca/kwin6-bismuth-decoration
+	arch = x86_64
+	arch = i686
+	arch = aarch64
+	arch = armv7h
+	license = MIT
+	makedepends = cmake
+	makedepends = extra-cmake-modules
+	makedepends = git
+	depends = glibc
+	depends = kconfig
+	depends = kcoreaddons
+	depends = kdecoration
+	depends = libgcc
+	depends = libstdc++
+	depends = qt6-base
+	source = git+https://github.com/HanabishiRecca/kwin6-bismuth-decoration
+	sha256sums = SKIP
+
+pkgname = kwin6-bismuth-decoration-git

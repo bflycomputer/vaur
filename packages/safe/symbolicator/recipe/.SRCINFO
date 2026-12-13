@@ -1,0 +1,27 @@
+pkgbase = symbolicator
+	pkgdesc = A sentry symbolication service for native stacktraces
+	pkgver = 26.9.0
+	pkgrel = 1
+	url = https://github.com/getsentry/symbolicator
+	arch = x86_64
+	license = FSL-1.1-MIT
+	makedepends = cargo
+	makedepends = git
+	depends = glibc
+	depends = libgcc
+	depends = libgcc_s.so
+	depends = jemalloc
+	depends = libjemalloc.so
+	depends = openssl
+	depends = libcrypto.so
+	depends = libssl.so
+	depends = zstd
+	depends = libzstd.so
+	options = !lto
+	backup = etc/symbolicator/symbolicator.yml
+	source = symbolicator::git+https://github.com/getsentry/symbolicator#tag=26.9.0
+	source = symbolicator.service
+	sha256sums = e95f89b2f6077ca98e8bd5a19493b82630be4ecd60634570f78bb88de5b6be8f
+	sha256sums = 1e249394e2f17aba6c8c4d44bf6ad473669d020f2a1627085f82c8cc0cc96f47
+
+pkgname = symbolicator

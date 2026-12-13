@@ -1,0 +1,23 @@
+pkgbase = powertop-git
+	pkgdesc = A tool to diagnose issues with power consumption and power management, git version
+	pkgver = 2.16.rc2.r0.g4d5ea4d
+	pkgrel = 1
+	url = https://github.com/fenrus75/powertop/
+	arch = i686
+	arch = x86_64
+	license = GPL2
+	makedepends = meson
+	makedepends = ninja
+	makedepends = git
+	depends = gcc-libs
+	depends = libnl
+	depends = libtracefs
+	depends = ncurses
+	depends = pciutils
+	optdepends = xorg-xset: for the --calibrate function
+	provides = powertop
+	conflicts = powertop
+	source = git+https://github.com/fenrus75/powertop.git
+	sha256sums = SKIP
+
+pkgname = powertop-git

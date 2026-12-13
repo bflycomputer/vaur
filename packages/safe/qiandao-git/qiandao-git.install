@@ -1,9 +1,0 @@
-## arg 1:  the new package version
-## arg 2:  the old package version
-
-post_install() {
-    cat << EOF
-    NOTE: The SQLite database is stored in the working directory (service: /var/lib/qiandao/database.db).
-EOF
-}
-

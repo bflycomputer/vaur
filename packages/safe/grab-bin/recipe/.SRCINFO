@@ -1,0 +1,21 @@
+pkgbase = grab-bin
+	pkgdesc = Asynchronous file downloader.
+	pkgver = 2.1.5
+	pkgrel = 1
+	url = https://github.com/skorotkiewicz/grab
+	arch = x86_64
+	arch = aarch64
+	license = MIT
+	depends = gcc-libs
+	depends = glibc
+	provides = grab
+	conflicts = grab
+	options = !debug
+	source = LICENSE
+	sha256sums = 184086b302ece79e686ac701ca404fe7a49499626c82f684dce1b820af59710c
+	source_x86_64 = grab-x86_64-2.1.5-1::https://github.com/skorotkiewicz/grab/releases/download/v2.1.5/grab-linux-x86_64
+	sha256sums_x86_64 = c09b4627ee65fba353fdf475739dab941aa52f870a03d47fe607724f68178d06
+	source_aarch64 = grab-aarch64-2.1.5-1::https://github.com/skorotkiewicz/grab/releases/download/v2.1.5/grab-linux-aarch64
+	sha256sums_aarch64 = eab0226faf794dc5181b5879e6815c0a5ebdfc05fbbbe42e2592e032e011db99
+
+pkgname = grab-bin

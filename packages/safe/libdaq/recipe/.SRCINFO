@@ -1,0 +1,17 @@
+pkgbase = libdaq
+	pkgdesc = Data Acquisition library for packet I/O.
+	pkgver = 3.0.28
+	pkgrel = 1
+	url = https://www.snort.org/
+	arch = x86_64
+	license = GPL-2.0-only
+	makedepends = ca-certificates
+	depends = libpcap
+	depends = libnetfilter_queue
+	provides = libdaq-nfqueue
+	conflicts = libdaq-nfqueue
+	replaces = libdaq-nfqueue
+	source = libdaq-3.0.28.tar.gz::https://github.com/snort3/libdaq/archive/refs/tags/v3.0.28.tar.gz
+	sha512sums = 7dc8a825a861018cd60ef8d183ef445aa30ed2dfcfcb69a4d451dbeeb4d9286302f19888fbbfa6c9bcb4298a0899823ac9f0ed416213a12e4c704fda1c61632e
+
+pkgname = libdaq

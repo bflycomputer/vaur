@@ -1,0 +1,21 @@
+pkgbase = session-desktop-bin
+	pkgdesc = Private messaging from your desktop
+	pkgver = 1.18.5
+	pkgrel = 1
+	url = https://getsession.org
+	arch = x86_64
+	license = GPL-3.0-only
+	depends = libxtst
+	depends = nss
+	depends = alsa-lib
+	depends = libxss
+	depends = libnotify
+	depends = xdg-utils
+	optdepends = libappindicator-gtk3: for tray support
+	provides = session-desktop
+	conflicts = session-desktop
+	options = !strip
+	source = https://github.com/session-foundation/session-desktop/releases/download/v1.18.5/session-desktop-linux-amd64-1.18.5.deb
+	sha256sums = ff2aec788ba0b02dfcb630448d7b15fcf98e6f224bc23765bc83a2c819fd13d3
+
+pkgname = session-desktop-bin

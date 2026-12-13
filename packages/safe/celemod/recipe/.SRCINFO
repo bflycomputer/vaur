@@ -1,0 +1,26 @@
+pkgbase = celemod
+	pkgdesc = An alternative mod manager for Celeste
+	pkgver = 1.4.0
+	pkgrel = 1
+	url = https://github.com/std-microblock/CeleMod
+	arch = x86_64
+	license = GPL-3.0-or-later
+	makedepends = cargo-nightly
+	makedepends = cmake
+	makedepends = nodejs>=20
+	makedepends = pnpm
+	depends = gcc-libs
+	depends = glib2
+	depends = gtk3
+	depends = libsoup3
+	depends = webkit2gtk-4.1
+	provides = cele-mod
+	options = !lto
+	source = celemod-1.4.0.tar.gz::https://github.com/std-microblock/CeleMod/archive/refs/tags/v1.4.0.tar.gz
+	source = CeleMod.desktop
+	source = disable-self-update.patch
+	sha256sums = ad443cb460a4141e057398af67c5683576240a1c3631e43a65bd2d0f1072a384
+	sha256sums = 683c5ab3017cb560d715576e0eb0342833f22b52ad17d9594499dfd2a7655c42
+	sha256sums = 259c13b178443e0b9787ca1641e59fc44f359b1905a9e8a368c81de5008eda1a
+
+pkgname = celemod

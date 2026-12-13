@@ -1,0 +1,19 @@
+pkgbase = wayper
+	pkgdesc = Wayland-first wallpaper manager with Wallhaven integration
+	pkgver = 2.0.2
+	pkgrel = 1
+	url = https://github.com/yuukidach/wayper
+	arch = x86_64
+	arch = aarch64
+	license = MIT
+	makedepends = npm
+	depends = electron41
+	depends = awww
+	optdepends = hyprland: focused monitor detection
+	optdepends = sway: focused monitor detection
+	options = !strip
+	options = !debug
+	source = wayper-2.0.2.tar.gz::https://github.com/yuukidach/wayper/archive/refs/tags/v2.0.2.tar.gz
+	sha256sums = 9274475d839cd1e8a68cb32f681724d242b6fb9c437b3a9f0ff27eb1975a4d22
+
+pkgname = wayper

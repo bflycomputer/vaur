@@ -1,0 +1,19 @@
+pkgbase = camilo
+	pkgdesc = Terminal camera app for Kitty
+	pkgver = 1.0.1
+	pkgrel = 1
+	url = https://github.com/MiguelRegueiro/camilo
+	arch = x86_64
+	license = MIT
+	makedepends = cargo
+	depends = ffmpeg
+	depends = gcc-libs
+	depends = glibc
+	depends = hicolor-icon-theme
+	optdepends = kitty: recommended terminal with graphics protocol support
+	conflicts = camilo-bin
+	options = !lto
+	source = camilo-1.0.1.crate::https://static.crates.io/crates/camilo/camilo-1.0.1.crate
+	sha256sums = 87d7757ef1e79ec448541450546419b8670c26961c84be835de569b7b15b6f95
+
+pkgname = camilo

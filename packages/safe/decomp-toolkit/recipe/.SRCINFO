@@ -1,0 +1,15 @@
+pkgbase = decomp-toolkit
+	pkgdesc = A GameCube & Wii decompilation toolkit
+	pkgver = 1.8.0
+	pkgrel = 2
+	url = https://github.com/encounter/decomp-toolkit
+	arch = aarch64
+	arch = x86_64
+	license = MIT OR Apache-2.0
+	makedepends = cargo
+	depends = gcc-libs
+	depends = glibc
+	source = decomp-toolkit-1.8.0.tar.gz::https://github.com/encounter/decomp-toolkit/archive/refs/tags/v1.8.0.tar.gz
+	b2sums = 44b3016a8aac2d6e34215236de664a08175903821b00ca3a06a2611788bc7b0b08f85ad0ab574b24b676202d3f747257a8de12484de6cb4774c9c40ed86fd25a
+
+pkgname = decomp-toolkit

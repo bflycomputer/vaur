@@ -1,0 +1,18 @@
+pkgbase = perl-time-duration-parse
+	pkgdesc = Parse string that represents time duration
+	pkgver = 0.16
+	pkgrel = 3
+	url = https://metacpan.org/release/NEILB/Time-Duration-Parse-0.16
+	arch = any
+	license = Artistic-1.0-Perl OR GPL-1.0-or-later
+	checkdepends = perl-test-simple
+	checkdepends = perl-time-duration
+	makedepends = perl-extutils-makemaker
+	depends = perl-carp
+	depends = perl-exporter>=5.57
+	depends = perl>=5.6.0
+	options = !emptydirs
+	source = https://cpan.metacpan.org/authors/id/N/NE/NEILB/Time-Duration-Parse-0.16.tar.gz
+	sha256sums = 1084a6463ee2790f99215bd76b135ca45afe2bfa6998fa6fd5470b69e1babc12
+
+pkgname = perl-time-duration-parse

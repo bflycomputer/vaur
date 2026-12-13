@@ -1,0 +1,17 @@
+pkgbase = r-desolve
+	pkgdesc = Solvers for Initial Value Problems of Differential Equations ('ODE', 'DAE', 'DDE')
+	pkgver = 1.42
+	pkgrel = 1
+	url = https://cran.r-project.org/package=deSolve
+	arch = x86_64
+	license = GPL-2.0-or-later
+	makedepends = gcc-fortran
+	depends = blas
+	depends = r
+	optdepends = r-fme
+	optdepends = r-scatterplot3d
+	source = https://cran.r-project.org/src/contrib/deSolve_1.42.tar.gz
+	md5sums = fd172c984a74de2fd7a456ad7e58c4d3
+	b2sums = 565684542f4e3541912ef4388bda86eb07d8cbb6b4f73c7abc5d62053d49b3027b712708b095d98b2b2bb0d0a8e3e00144249ad266198d6db09cd8547c636c9e
+
+pkgname = r-desolve

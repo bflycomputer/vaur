@@ -1,0 +1,16 @@
+pkgbase = see-cli-bin
+	pkgdesc = Command-line client for the S.EE content sharing platform (prebuilt binary)
+	pkgver = 1.4.0
+	pkgrel = 1
+	url = https://github.com/sdotee/cli
+	arch = x86_64
+	arch = aarch64
+	license = MIT
+	provides = see-cli
+	conflicts = see-cli
+	source_x86_64 = see-cli-bin-1.4.0-x86_64.tar.gz::https://github.com/sdotee/cli/releases/download/v1.4.0/see_Linux_x86_64.tar.gz
+	sha256sums_x86_64 = 0f24152bf887bcd011096351840c703b5ad454c94decd3887a0601ba34dd2c64
+	source_aarch64 = see-cli-bin-1.4.0-aarch64.tar.gz::https://github.com/sdotee/cli/releases/download/v1.4.0/see_Linux_arm64.tar.gz
+	sha256sums_aarch64 = 7575c5e1b0bb8f2aded921edcc0cdd74a51a858acda753993cbb54ae01481a29
+
+pkgname = see-cli-bin

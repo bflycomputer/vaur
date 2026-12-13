@@ -1,0 +1,27 @@
+pkgbase = r-gage
+	pkgdesc = Generally Applicable Gene-set Enrichment for Pathway Analysis
+	pkgver = 2.64.0
+	pkgrel = 1
+	url = https://bioconductor.org/packages/gage
+	arch = any
+	license = GPL
+	depends = r
+	depends = r-annotationdbi
+	depends = r-go.db
+	depends = r-graph
+	depends = r-keggrest
+	optdepends = r-deseq2
+	optdepends = r-edger
+	optdepends = r-gagedata
+	optdepends = r-genomicalignments
+	optdepends = r-gseabase
+	optdepends = r-hgu133a.db
+	optdepends = r-limma
+	optdepends = r-org.hs.eg.db
+	optdepends = r-pathview
+	optdepends = r-rsamtools
+	optdepends = r-txdb.hsapiens.ucsc.hg19.knowngene
+	source = https://bioconductor.org/packages/release/bioc/src/contrib/gage_2.64.0.tar.gz
+	sha256sums = cd60683d5ed236906345f4f1c847a953c0c2a33b8928b58adf3a47a60260ec33
+
+pkgname = r-gage

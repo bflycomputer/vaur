@@ -1,0 +1,30 @@
+pkgbase = marsdev-git
+	pkgdesc = Cross-platform Sega Mega Drive / Super 32X / Sharp X68000 toolchain
+	pkgver = r161.3318d3f
+	pkgrel = 2
+	url = https://github.com/andwn/marsdev
+	arch = x86_64
+	license = MIT
+	makedepends = boost
+	makedepends = texinfo
+	makedepends = wget
+	makedepends = java-environment>=11
+	depends = java-environment>=11
+	optdepends = python-pyelftools: for elf2x.py
+	provides = marsdev
+	provides = x68k-tools
+	provides = sik-tools
+	provides = flamewing-tools
+	provides = sgdk
+	source = git+https://github.com/andwn/marsdev#commit=HEAD
+	source = remove_strip_flag.patch
+	source = marsdev_mflamewing_sgdk_honor_flags.patch
+	source = png2xsp_honor_flags.patch
+	source = sjasm_honor_flags_no_strip.patch
+	sha256sums = SKIP
+	sha256sums = SKIP
+	sha256sums = SKIP
+	sha256sums = SKIP
+	sha256sums = SKIP
+
+pkgname = marsdev-git

@@ -1,0 +1,20 @@
+pkgbase = game-cheetah
+	pkgdesc = High-performance memory scanner/editor and game trainer
+	pkgver = 0.7.6
+	pkgrel = 1
+	url = https://github.com/mkrueger/game_cheetah
+	arch = x86_64
+	license = Apache-2.0
+	makedepends = rust
+	makedepends = cargo
+	depends = gtk3
+	depends = libxcb
+	depends = libxkbcommon
+	depends = wayland
+	depends = libgl
+	depends = fontconfig
+	depends = freetype2
+	source = game-cheetah-0.7.6.tar.gz::https://github.com/mkrueger/game_cheetah/archive/refs/tags/v0.7.6.tar.gz
+	sha256sums = 46448b52854df62f6bb1a62d23853edb44dd2d290b9fcdae39f8529b3eb26133
+
+pkgname = game-cheetah

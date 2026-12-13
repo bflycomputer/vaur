@@ -1,0 +1,19 @@
+pkgbase = portage-manifest
+	pkgdesc = A unified package browser for Arch Linux - search official repos, AUR, and Flatpak with beautiful README rendering
+	pkgver = 1.0.2
+	pkgrel = 1
+	url = https://github.com/Pol-Jak-295/portage-manifest
+	arch = x86_64
+	license = AGPL3
+	makedepends = npm
+	makedepends = nodejs
+	depends = pacman
+	depends = yay
+	depends = flatpak
+	provides = portage-manifest
+	source = portage-manifest-1.0.2.tar.gz::https://github.com/Pol-Jak-295/portage-manifest/archive/refs/tags/v1.0.2.tar.gz
+	source = portage-manifest.desktop
+	sha256sums = SKIP
+	sha256sums = SKIP
+
+pkgname = portage-manifest

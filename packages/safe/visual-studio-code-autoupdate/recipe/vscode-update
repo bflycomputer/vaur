@@ -1,0 +1,115 @@
+#!/usr/bin/python3
+"""Update the system VS Code installation directly from Microsoft.
+
+Invoked by vscode-update.service as the dedicated vscode-autoupdate account.
+Updates are atomic and do not restart open windows. User settings and extensions
+are not modified. To check manually: sudo systemctl start vscode-update.service.
+"""
+import fcntl
+import hashlib
+import json
+import os
+from pathlib import Path
+import re
+import shutil
+import sys
+import tarfile
+import tempfile
+from urllib.parse import urlparse
+from urllib.request import urlopen
+
+ROOT = Path('/var/lib/visual-studio-code-autoupdate')
+API = 'https://update.code.visualstudio.com/api/update/linux-x64/stable/latest'
+
+
+def fetch(url):
+    response = urlopen(url, timeout=120)
+    if urlparse(response.url).scheme != 'https':
+        response.close()
+        raise ValueError('Download redirected outside HTTPS')
+    return response
+
+
+def prune(root):
+    for staging in root.glob('.update-*'):
+        if staging.is_symlink():
+            staging.unlink()
+        elif staging.is_dir():
+            shutil.rmtree(staging)
+    current = (root / 'current').resolve()
+    running = set()
+    for entry in Path('/proc').iterdir():
+        if entry.name.isdigit():
+            try:
+                running.add((entry / 'exe').resolve(strict=True))
+            except (OSError, RuntimeError):
+                # Protected non-editor daemons (agents, systemd) are common.
+                # An editor or a vanished PID can be a CLI-to-GUI handoff.
+                try:
+                    name = (entry / 'comm').read_text().strip()
+                except OSError:
+                    return
+                if name.startswith(('code', 'electron')):
+                    return
+    for release in root.glob('release-*'):
+        if (re.fullmatch(r'release-[0-9a-f]{40}', release.name)
+                and release.is_dir() and not release.is_symlink()
+                and release != current and release / 'code' not in running):
+            shutil.rmtree(release)
+
+
+def update(root):
+    if os.geteuid() == 0:
+        raise SystemExit('Run the updater as its unprivileged service account, not root.')
+    if not root.is_dir() or root.is_symlink() or root.stat().st_uid != os.getuid():
+        raise SystemExit(f'{root} must be a directory owned by your user.')
+    with (root / '.update.lock').open('w') as lock:
+        fcntl.flock(lock, fcntl.LOCK_EX)
+        prune(root)
+        with fetch(API) as response:
+            info = json.load(response)
+        commit, checksum = info['version'], info['sha256hash']
+        url = urlparse(info['url'])
+        if not (re.fullmatch(r'[0-9a-f]{40}', commit)
+                and re.fullmatch(r'[0-9a-f]{64}', checksum)
+                and url.scheme == 'https'
+                and url.hostname == 'vscode.download.prss.microsoft.com'):
+            raise ValueError('Invalid download metadata')
+        release = root / ('release-' + commit)
+        current = root / 'current'
+        if current.resolve().name == release.name:
+            print(f"VS Code {info['productVersion']} is up to date.")
+            return
+        with tempfile.TemporaryDirectory(prefix='.update-', dir=root) as tmp:
+            tmp = Path(tmp)
+            archive = tmp / 'code.tar.gz'
+            print(f"Downloading VS Code {info['productVersion']} from Microsoft...", flush=True)
+            with fetch(info['url']) as response, archive.open('wb') as output:
+                shutil.copyfileobj(response, output)
+            with archive.open('rb') as downloaded:
+                if hashlib.file_digest(downloaded, 'sha256').hexdigest() != checksum:
+                    raise ValueError('Download SHA-256 mismatch')
+            with tarfile.open(archive) as bundle:
+                bundle.extractall(tmp / 'unpacked', filter='data')
+            app = tmp / 'unpacked' / 'VSCode-linux-x64'
+            product = json.loads((app / 'resources/app/product.json').read_text())
+            if product['commit'] != commit or not os.access(app / 'bin/code', os.X_OK):
+                raise ValueError('Archive does not match the advertised release')
+            if not release.exists():
+                app.rename(release)
+            link = tmp / 'current'
+            link.symlink_to(release.name)
+            link.replace(current)
+        prune(root)
+        print(f"VS Code {info['productVersion']} installed. Reopen the editor to use it.")
+
+
+def main():
+    if len(sys.argv) != 1:
+        print(__doc__)
+        return
+    update(ROOT)
+
+
+if __name__ == '__main__':
+    main()

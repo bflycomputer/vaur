@@ -1,0 +1,18 @@
+pkgbase = python-winacl
+	pkgdesc = Platform independent library for interfacing windows security descriptors
+	pkgver = 0.1.9
+	pkgrel = 2
+	url = https://github.com/skelsec/winacl
+	arch = any
+	license = MIT
+	makedepends = python-build
+	makedepends = python-installer
+	makedepends = python-wheel
+	makedepends = python-setuptools>=61.0.0
+	makedepends = git
+	depends = python>=3.6
+	depends = python-cryptography>=38.0.1
+	source = git+https://github.com/skelsec/winacl#tag=0.1.9
+	b2sums = 493ed777d77f845731453ad3b13cc4527911b3310c33dbb05ab4755cd493fa57a423e282289c919c91a553481313580e37fde5e6360a8b034a9e877ab01607bf
+
+pkgname = python-winacl

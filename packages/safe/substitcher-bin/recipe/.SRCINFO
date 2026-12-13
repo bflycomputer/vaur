@@ -1,0 +1,15 @@
+pkgbase = substitcher-bin
+	pkgdesc = Audiobook encoder and player with subtitle support
+	pkgver = 26.12.07
+	pkgrel = 1
+	url = https://github.com/mrfragger/substitcher
+	arch = x86_64
+	license = MIT
+	depends = gtk3
+	depends = fuse2
+	provides = substitcher
+	conflicts = substitcher
+	source = https://github.com/mrfragger/substitcher/releases/download/v26.12.07/substitcher-x64.AppImage
+	sha256sums = SKIP
+
+pkgname = substitcher-bin

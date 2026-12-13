@@ -1,0 +1,19 @@
+pkgbase = element-lk-jwt-service
+	pkgdesc = LiveKit Management Service for Element Call
+	pkgver = 0.11.0
+	pkgrel = 1
+	url = https://github.com/vector-im/lk-jwt-service/
+	arch = x86_64
+	license = AGPL-3
+	makedepends = rust
+	makedepends = git
+	options = !lto
+	backup = etc/lk-jwt-service/env.conf
+	source = https://github.com/element-hq/lk-jwt-service/archive/refs/tags/v0.11.0.tar.gz
+	source = lk-jwt-service.service
+	source = env.conf
+	sha512sums = 5608dac7586600e9a6f4c4eb81078232099a2f2ee3180f8dbd115272278ac36736ea3c03ef84e2e229a18d3f871fe7795530619ab1e6830250a42d0aca1abc3f
+	sha512sums = 48fdad2ad2eb41fbba132cf7a8f2abe9ade07cc0d4d9a80c9a8f9180d7810dd46c41b34d889b4194756cbea15bd8d1875aa611bac4ee0cf993dcbf9079f02290
+	sha512sums = 6fedcc2a33105bd5050d39547947068e27dfb2f091ced8c9d4b045fad306a6df257816b3c5ccf909c9a2936dec156db0396a7d27456745fcfa72bcb5de86fcc8
+
+pkgname = element-lk-jwt-service

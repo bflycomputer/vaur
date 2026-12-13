@@ -1,0 +1,24 @@
+pkgbase = gproxy-bin
+	pkgdesc = Self-hosted LLM API gateway (OpenAI/Claude/Gemini-compatible), prebuilt binary
+	pkgver = 4.3.4
+	pkgrel = 1
+	url = https://github.com/LeenHawk/gproxy
+	install = gproxy-bin.install
+	arch = x86_64
+	arch = aarch64
+	license = AGPL3
+	provides = gproxy
+	conflicts = gproxy
+	options = !strip
+	options = !debug
+	backup = etc/gproxy/gproxy.env
+	source = gproxy.service
+	source = gproxy.env
+	sha256sums = SKIP
+	sha256sums = SKIP
+	source_x86_64 = gproxy-linux-x86_64-4.3.4.zip::https://github.com/LeenHawk/gproxy/releases/download/v4.3.4/gproxy-linux-x86_64.zip
+	sha256sums_x86_64 = 53469ad6bf4b2fd1e608293dd475777f2ccd938181c0b8c25c7bbc72a1cf5453
+	source_aarch64 = gproxy-linux-aarch64-4.3.4.zip::https://github.com/LeenHawk/gproxy/releases/download/v4.3.4/gproxy-linux-aarch64.zip
+	sha256sums_aarch64 = 700c7df334256fcd378f022248a5bda93b64188cdf0514a81afabd531c44a587
+
+pkgname = gproxy-bin

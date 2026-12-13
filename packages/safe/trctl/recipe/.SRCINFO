@@ -1,0 +1,28 @@
+pkgbase = trctl
+	pkgdesc = A transmission daemon CLI
+	pkgver = 2.8.1
+	pkgrel = 1
+	url = https://github.com/routakone/trctl
+	arch = x86_64
+	license = Apache-2.0
+	makedepends = cargo
+	makedepends = git
+	makedepends = mold
+	depends = gcc-libs
+	depends = glibc
+	depends = sqlite
+	depends = bash
+	depends = coreutils
+	depends = findutils
+	depends = rsync
+	depends = util-linux
+	depends = systemd
+	optdepends = transmission-cli: the daemon, when it runs on this host
+	optdepends = s-nail: mail when a torrent has completed
+	options = strip
+	backup = etc/trctl/completed.toml
+	backup = etc/trctl/completed.conf
+	source = trctl-2.8.1::git+https://github.com/routakone/trctl.git#tag=v2.8.1
+	sha256sums = 1825be203e2d5ac4f1f65f5b5cc1253718b68b0a48533510a9a57e0e93de7638
+
+pkgname = trctl

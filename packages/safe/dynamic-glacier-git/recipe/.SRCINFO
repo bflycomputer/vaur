@@ -1,0 +1,32 @@
+pkgbase = dynamic-glacier-git
+	pkgdesc = An experimental dynamic-island style widget for Hyprland, built with QML + Quickshell
+	pkgver = r15.gf0e6d20
+	pkgrel = 1
+	url = https://github.com/mavxa/DynamicGlacier
+	install = dynamic-glacier.install
+	arch = any
+	license = MIT
+	makedepends = git
+	depends = bluez-utils
+	depends = fontconfig
+	depends = hyprland
+	depends = libpulse
+	depends = networkmanager
+	depends = noto-fonts
+	depends = pipewire
+	depends = playerctl
+	depends = psmisc
+	depends = qt6-5compat
+	depends = qt6-declarative
+	depends = quickshell
+	depends = ttf-material-symbols-variable
+	depends = upower
+	optdepends = kitty: WiFi settings via nmtui
+	optdepends = bluedevil: Bluetooth device wizard
+	optdepends = power-profiles-daemon: system power profile switching
+	provides = dynamic-glacier
+	conflicts = dynamic-glacier
+	source = dynamic-glacier::git+https://github.com/mavxa/DynamicGlacier.git#branch=main
+	sha256sums = SKIP
+
+pkgname = dynamic-glacier-git

@@ -1,0 +1,18 @@
+pkgbase = pam_pinlock
+	pkgdesc = Secure, feature-rich PIN-based PAM module for Linux
+	pkgver = 1.2.1
+	pkgrel = 1
+	url = https://github.com/saltnpepper97/pam_pinlock
+	arch = x86_64
+	license = MIT
+	makedepends = git
+	makedepends = make
+	makedepends = gcc
+	depends = pam
+	depends = argon2
+	options = !debug
+	backup = etc/pinlock.conf
+	source = pam_pinlock-1.2.1.tar.gz::https://github.com/saltnpepper97/pam_pinlock/archive/refs/tags/v1.2.1.tar.gz
+	sha256sums = 9f0635f4024b0234182b632c7ff897017092fe835e5eb92ff3070f78a6b7cfa8
+
+pkgname = pam_pinlock

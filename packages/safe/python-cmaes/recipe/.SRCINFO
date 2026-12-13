@@ -1,0 +1,22 @@
+pkgbase = python-cmaes
+	pkgdesc = Lightweight Covariance Matrix Adaptation Evolution Strategy (CMA-ES) implementation for Python 3
+	pkgver = 0.13.1
+	pkgrel = 1
+	url = https://github.com/CyberAgent/cmaes
+	arch = any
+	license = MIT
+	checkdepends = python-hypothesis
+	checkdepends = python-pytest
+	makedepends = python-build
+	makedepends = python-wheel
+	makedepends = python-installer
+	makedepends = python-setuptools
+	depends = python
+	depends = python-numpy
+	optdepends = python-scipy: Support for CMA-ES with Margin (CMAwM)
+	optdepends = python-torch: for safe CMA-ES features
+	optdepends = python-gpytorch: for safe CMA-ES features
+	source = python-cmaes-0.13.1.tar.gz::https://github.com/CyberAgent/cmaes/archive/v0.13.1.tar.gz
+	sha256sums = ca6bffad9bf17ec006e2ddae008bc93d85aed4ff618ac406db0dfa7676a8d3e1
+
+pkgname = python-cmaes

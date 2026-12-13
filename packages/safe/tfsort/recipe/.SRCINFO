@@ -1,0 +1,15 @@
+pkgbase = tfsort
+	pkgdesc = A CLI utility to sort Terraform variables and outputs
+	pkgver = 0.7.5
+	pkgrel = 1
+	url = https://github.com/AlexNabokikh/tfsort
+	arch = x86_64
+	arch = aarch64
+	license = Apache-2.0
+	makedepends = go
+	makedepends = git
+	depends = glibc
+	source = git+https://github.com/AlexNabokikh/tfsort.git#commit=18d780c591cc8ee34045c126346b40550db68346
+	sha256sums = SKIP
+
+pkgname = tfsort

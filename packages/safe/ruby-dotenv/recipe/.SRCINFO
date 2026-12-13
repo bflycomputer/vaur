@@ -1,0 +1,17 @@
+pkgbase = ruby-dotenv
+	pkgdesc = Loads environment variables from .env
+	pkgver = 3.2.0
+	pkgrel = 1
+	url = https://github.com/bkeepers/dotenv
+	install = ruby-dotenv.install
+	arch = any
+	license = MIT
+	checkdepends = ruby-rspec
+	makedepends = git
+	makedepends = rubygems
+	depends = ruby
+	options = !emptydirs
+	source = git+https://github.com/bkeepers/dotenv.git#tag=v3.2.0
+	sha256sums = 6fa13b720fbaca97a6f8f93b8ffba65d1f43ffa8396f5535d36bafa25f86ec39
+
+pkgname = ruby-dotenv

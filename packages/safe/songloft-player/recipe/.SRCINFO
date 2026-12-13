@@ -1,0 +1,32 @@
+# Maintainer: qinhulin <qinhulin@gmail.com>
+
+pkgbase = songloft-player
+	pkgdesc = Cross-platform music player client for Songloft servers (Flutter)
+	pkgver = 2.13.8
+	pkgrel = 1
+	url = https://songloft.hanxi.cc/
+	arch = x86_64
+	license = Apache-2.0
+	makedepends = imagemagick
+	depends = gtk3
+	depends = glib2
+	depends = pango
+	depends = cairo
+	depends = gdk-pixbuf2
+	depends = harfbuzz
+	depends = at-spi2-core
+	depends = libepoxy
+	depends = fontconfig
+	depends = freetype2
+	depends = libayatana-appindicator
+	depends = libayatana-indicator
+	depends = ayatana-ido
+	depends = libdbusmenu-glib
+	depends = libdbusmenu-gtk3
+	depends = mpv
+	source = songloft-player-2.13.8.tar.gz::https://github.com/songloft-org/songloft-player/releases/download/v2.13.8/songloft-linux-x64.tar.gz
+	source = LICENSE::https://raw.githubusercontent.com/songloft-org/songloft-player/v2.13.8/LICENSE
+	sha256sums = 6f892a2b7290b006413984a5e74f375447553cffc0cc505d59ae856a41cfbc4b
+	sha256sums = c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4
+
+pkgname = songloft-player

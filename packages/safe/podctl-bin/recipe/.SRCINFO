@@ -1,0 +1,24 @@
+pkgbase = podctl-bin
+	pkgdesc = Linux control suite for AirPods — daemon, CLI, tray icon and case-open popup
+	pkgver = 0.5.1
+	pkgrel = 1
+	url = https://github.com/Rockykln/podctl
+	arch = x86_64
+	arch = aarch64
+	license = MIT
+	license = Apache-2.0
+	depends = bluez-utils
+	depends = dbus
+	optdepends = libpulse: audio verbs (volume, mute, profile, codec, default sink, latency, podctl meter)
+	optdepends = pipewire-audio: conversation-awareness volume stage measures the music level (pw-record)
+	optdepends = systemd: podctl install / podctl reboot user services
+	provides = podctl
+	conflicts = podctl
+	conflicts = podctl-git
+	options = !strip
+	source_x86_64 = podctl-0.5.1-x86_64-linux-musl.tar.gz::https://github.com/Rockykln/podctl/releases/download/v0.5.1/podctl-0.5.1-x86_64-linux-musl.tar.gz
+	sha256sums_x86_64 = 269ab70d6e51f5dfca41d63bf9b2a5172ea8793e55996a449fe8f54b572b7866
+	source_aarch64 = podctl-0.5.1-aarch64-linux-musl.tar.gz::https://github.com/Rockykln/podctl/releases/download/v0.5.1/podctl-0.5.1-aarch64-linux-musl.tar.gz
+	sha256sums_aarch64 = fbc8fd9ea0449175b0619a150859fc144c7c37e10652c023a7e957bcdba0a775
+
+pkgname = podctl-bin

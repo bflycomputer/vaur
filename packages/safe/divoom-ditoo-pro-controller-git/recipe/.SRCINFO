@@ -1,0 +1,21 @@
+pkgbase = divoom-ditoo-pro-controller-git
+	pkgdesc = Divoom Ditoo Pro controller
+	pkgver = 0.1.0.r0.g9b6a9db
+	pkgrel = 1
+	url = https://github.com/futpib/divoom-ditoo-pro-controller
+	arch = x86_64
+	license = MIT
+	makedepends = rust
+	makedepends = cargo
+	makedepends = git
+	makedepends = pkg-config
+	depends = dbus
+	depends = fontconfig
+	depends = bluez
+	optdepends = bdf-creep: good dot matrix font
+	provides = divoom-ditoo-pro-controller
+	conflicts = divoom-ditoo-pro-controller
+	source = git+https://github.com/futpib/divoom-ditoo-pro-controller.git
+	sha256sums = SKIP
+
+pkgname = divoom-ditoo-pro-controller-git

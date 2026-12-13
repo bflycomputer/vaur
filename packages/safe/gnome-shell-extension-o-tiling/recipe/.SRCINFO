@@ -1,0 +1,16 @@
+pkgbase = gnome-shell-extension-o-tiling
+	pkgdesc = Auto-tiling extension for GNOME Shell with active hint border, customizable workspace overview and theme consistency.
+	pkgver = 2.13.00
+	pkgrel = 1
+	url = https://github.com/oliwebd/o-tiling
+	arch = any
+	license = GPL-3.0-or-later
+	makedepends = jq
+	makedepends = nodejs
+	makedepends = pnpm
+	makedepends = zip
+	depends = gnome-shell
+	source = gnome-shell-extension-o-tiling-2.13.00.tar.gz::https://github.com/oliwebd/o-tiling/archive/refs/tags/v2.13.00.tar.gz
+	sha256sums = 960a07aafb8c9da751daa3baf400ec318c1ecff17cf5c1d40fb51bc58d665d8b
+
+pkgname = gnome-shell-extension-o-tiling

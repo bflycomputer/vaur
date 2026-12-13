@@ -1,0 +1,24 @@
+pkgbase = ttwatch-git
+	pkgdesc = TomTom GPS Watch Utilities
+	pkgver = 20240107
+	pkgrel = 3
+	url = https://github.com/ryanbinns/ttwatch
+	install = ttwatch-git.install
+	arch = i686
+	arch = x86_64
+	license = MIT
+	makedepends = git
+	makedepends = curl
+	makedepends = libusb
+	makedepends = openssl
+	makedepends = cmake
+	depends = libusb
+	depends = curl
+	depends = protobuf
+	depends = protobuf-c
+	source = ttwatch-git::git+https://github.com/ryanbinns/ttwatch.git
+	source = ttwatch-git.install
+	sha256sums = SKIP
+	sha256sums = 7f4a5247d81a572cf7b406242365b1a748d07a9578cc5933822380c4da05301d
+
+pkgname = ttwatch-git

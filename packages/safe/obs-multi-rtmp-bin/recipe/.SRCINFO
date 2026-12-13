@@ -1,0 +1,16 @@
+pkgbase = obs-multi-rtmp-bin
+	pkgdesc = Multiple RTMP outputs plugin for OBS Studio (prebuilt binaries from upstream)
+	pkgver = 0.7.4.5
+	pkgrel = 1
+	url = https://github.com/sorayuki/obs-multi-rtmp
+	arch = x86_64
+	license = GPL-2.0-only
+	makedepends = binutils
+	depends = obs-studio
+	provides = obs-multi-rtmp
+	conflicts = obs-multi-rtmp
+	conflicts = obs-multi-rtmp-git
+	source = obs-multi-rtmp-bin-0.7.4.5.deb::https://github.com/sorayuki/obs-multi-rtmp/releases/download/0.7.4.5/obs-multi-rtmp-0.7.4.5-x86_64-linux-gnu-ubuntu-26.04.deb
+	sha512sums = 0eea020e652798a9028bf140881d32efa01cf99f524dbeeda7f0367fbd6bbc3a3e913de0a4469cfac9c6f523347c00a258657c1aad70b2419c2d8f082527f693
+
+pkgname = obs-multi-rtmp-bin

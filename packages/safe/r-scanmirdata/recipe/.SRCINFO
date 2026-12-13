@@ -1,0 +1,16 @@
+pkgbase = r-scanmirdata
+	pkgdesc = miRNA Affinity models for the scanMiR package
+	pkgver = 1.20.0
+	pkgrel = 1
+	url = https://bioconductor.org/packages/scanMiRData
+	arch = any
+	license = GPL
+	depends = r
+	depends = r-scanmir
+	optdepends = r-biocstyle
+	optdepends = r-knitr
+	optdepends = r-rmarkdown
+	source = https://bioconductor.org/packages/release/data/experiment/src/contrib/scanMiRData_1.20.0.tar.gz
+	sha256sums = d69e652f2f940acfd8dd59186a414c8a268c9d8ff5cc0adcda6227068e6451b4
+
+pkgname = r-scanmirdata

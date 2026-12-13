@@ -1,0 +1,21 @@
+pkgbase = linux-tmpcleaner
+	pkgdesc = Systemd timer that deletes old /tmp entries while protecting files in use
+	pkgver = 1.4.0
+	pkgrel = 1
+	url = https://github.com/eserlxl/tmpCleaner
+	install = linux-tmpcleaner.install
+	arch = any
+	license = GPL-3.0-or-later
+	depends = systemd>=256
+	depends = bash
+	depends = coreutils
+	depends = findutils
+	depends = gawk
+	depends = grep
+	depends = sed
+	conflicts = tmpcleaner
+	backup = etc/tmpcleaner/tmpcleaner.conf
+	source = linux-tmpcleaner-1.4.0.tar.gz::https://github.com/eserlxl/tmpCleaner/archive/refs/tags/v1.4.0.tar.gz
+	b2sums = 4ca94054bf0543da72d56df458b61dea70e467fcb7cb31e3071626a52b97429f4cc2461435bff4971e456cd5def97a994b7040acd709eeab8c3efc982d09c6c9
+
+pkgname = linux-tmpcleaner

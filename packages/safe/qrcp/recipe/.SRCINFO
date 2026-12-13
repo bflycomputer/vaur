@@ -1,0 +1,15 @@
+pkgbase = qrcp
+	pkgdesc = Transfer files over WiFi from computer to mobile by scanning a QR code at the terminal
+	pkgver = 0.12.0
+	pkgrel = 1
+	url = https://github.com/claudiodangelis/qrcp
+	arch = i686
+	arch = x86_64
+	arch = armv7h
+	arch = aarch64
+	license = MIT
+	makedepends = go
+	source = qrcp-0.12.0.tar.gz::https://github.com/claudiodangelis/qrcp/archive/refs/tags/v0.12.0.tar.gz
+	sha256sums = 7aba9290ff94a6265f99a85da2c1a94fadcc47d65c40cc172bbaa19ebcc43cc3
+
+pkgname = qrcp

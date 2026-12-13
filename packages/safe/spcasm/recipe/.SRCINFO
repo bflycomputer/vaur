@@ -1,0 +1,23 @@
+pkgbase = spcasm
+	pkgdesc = Modern SPC700 toolchain
+	pkgver = 2.0.1
+	pkgrel = 1
+	url = https://codeberg.org/filmroellchen/spcasm
+	arch = x86_64
+	arch = aarch64
+	arch = riscv64
+	license = BSD-2-Clause
+	makedepends = rustup
+	makedepends = clang
+	depends = libgcc
+	depends = glibc
+	provides = sapemu
+	provides = brr
+	conflicts = spcasm-git
+	conflicts = spcasm-bin
+	options = !debug
+	options = !lto
+	source = spcasm::https://codeberg.org/filmroellchen/spcasm/archive/v2.0.1.tar.gz
+	b2sums = 39baa88de5cf09d49f23d299e1f39d0790ba0a3e7873595dbbd89f083f04eb73592d3278cd4c9882fc49dd2d9ec36fc501c09b33a590a62a2a71d96dfb2326d1
+
+pkgname = spcasm

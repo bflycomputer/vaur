@@ -1,0 +1,37 @@
+post_install() {
+	if [ ! -f /etc/raspi-sump/secret_key ]; then
+		openssl rand -hex 32 > /etc/raspi-sump/secret_key
+	fi
+	
+  SSL_DIR=/etc/raspi-sump/ssl
+	if [ ! -f "$SSL_DIR/raspi-sump.crt" ]; then
+		install -d -o root -g root -m 0755 "$SSL_DIR"
+		openssl req -x509 -noenc -days 3650 -newkey rsa:2048 \
+			-keyout "$SSL_DIR/raspi-sump.key" \
+			-out    "$SSL_DIR/raspi-sump.crt" \
+			-subj   "/CN=raspi-sump/O=raspi-sump/C=CA" 2>/dev/null \
+		|| echo " >>> Warning: TLS certificate generation failed. HTTPS will not work until a cert is in place." >&2
+	fi
+
+	cat <<-'EOF'
+	  1. If using nginx add this inside the http{} block:   include /etc/nginx/sites-enabled/*;
+    2. Restart nginx
+	  3. Start Raspi-Sump services
+       systemctl enable --now rsumpweb.service
+	     systemctl enable --now raspisump.service
+
+  	 Browse to https://<this-host>/ to complete setup
+	EOF
+}
+
+post_remove() {
+	cat <<-'EOF'
+	Safe to remove:
+      /etc/raspi-sump/secret_key
+      /etc/raspi-sump/ssl/
+	    /etc/raspi-sump/raspisump.conf
+	    /var/lib/raspi-sump
+	    /var/log/raspi-sump
+	    /var/log/journal/*.raspisump (the services' journal namespace)
+	EOF
+}

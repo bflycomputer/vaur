@@ -1,0 +1,15 @@
+pkgbase = yofi-bin
+	pkgdesc = Minimalistic menu for Wayland-based compositors
+	pkgver = 0.3.0
+	pkgrel = 1
+	url = https://github.com/l4l/yofi
+	arch = x86_64
+	license = MIT
+	depends = fontconfig
+	depends = wayland-protocols
+	depends = libxkbcommon
+	provides = yofi
+	source = https://github.com/l4l/yofi/releases/download/0.3.0/yofi-ubuntu-22.04
+	sha256sums = 88e047b96ff87cef922b49d4d26525af6f4b00647ea8bf0b9054cd7fe4c26be5
+
+pkgname = yofi-bin

@@ -1,0 +1,17 @@
+pkgbase = noti-notes
+	pkgdesc = Minimal, keyboard-first Markdown note editor for Linux/Hyprland
+	pkgver = 0.2.0
+	pkgrel = 1
+	url = https://github.com/L3-N0X/noti
+	arch = x86_64
+	arch = aarch64
+	license = MIT
+	makedepends = cargo
+	depends = gtk4
+	depends = libadwaita
+	depends = gtksourceview5
+	conflicts = noti
+	source = noti-notes-0.2.0.tar.gz::https://github.com/L3-N0X/noti/archive/refs/tags/v0.2.0.tar.gz
+	sha256sums = d2747e26a0bca32b6c8e76fed22b644622cea33bbdc347c4815d4e325f62b9a9
+
+pkgname = noti-notes

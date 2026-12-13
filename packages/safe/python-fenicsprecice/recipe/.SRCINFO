@@ -1,0 +1,20 @@
+pkgbase = python-fenicsprecice
+	pkgdesc = preCICE adapter for the open source computing platform FEniCS
+	pkgver = 2.3.1
+	pkgrel = 1
+	url = https://github.com/precice/fenics-adapter
+	arch = any
+	license = LGPL-3.0
+	checkdepends = python-pytest
+	makedepends = python-build
+	makedepends = python-installer
+	makedepends = python-setuptools-git-versioning
+	makedepends = python-wheel
+	makedepends = git
+	depends = python-pyprecice
+	depends = python-dolfin
+	depends = python-scipy
+	source = git+https://github.com/precice/fenics-adapter.git#tag=v2.3.1
+	sha512sums = 08103a3f4162d4dee24c72cfe9356a74e466c76df80798b0c94c5014e3883800a78c5169308f9262a5f851e279f9c72117c8c26cb4e32014833eeb59b5efcc83
+
+pkgname = python-fenicsprecice

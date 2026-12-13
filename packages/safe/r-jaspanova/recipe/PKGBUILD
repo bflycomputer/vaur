@@ -1,0 +1,49 @@
+#Maintainer: sukanka <su975853527 AT gmail.com>
+_pkgname=jaspAnova
+_pkgver=0.96.0
+pkgname=r-${_pkgname,,}
+pkgver=0.96.0
+pkgrel=1
+pkgdesc="ANOVA Module for JASP"
+arch=('any')
+url="https://github.com/jasp-stats/${_pkgname}"
+license=('GPL')
+depends=(r
+  r-afex
+  r-bayesfactor
+  r-boot
+  r-car
+  r-colorspace
+  r-emmeans
+  r-effectsize
+  r-ggplot2
+  r-jaspbase
+  r-jaspdescriptives
+  r-jaspgraphs
+  r-jaspttests
+  r-kernsmooth
+  r-matrixstats
+  r-multcomp
+  r-multcompview
+  r-mvshapirotest
+  r-onewaytests
+  r-plyr
+  r-stringi
+  r-stringr
+  r-restriktor
+)
+groups=(r-jasp r-jaspcommon)
+optdepends=()
+source=("${_pkgname}_${_pkgver}.tar.gz::${url}/archive/refs/tags/v${_pkgver}.tar.gz")
+sha256sums=('627b61f028bc9fdad725da49c4e62eb6576d801de107e6375c520ea97adf0fef')
+
+
+build() {
+
+  R CMD INSTALL ${_pkgname}_${_pkgver}.tar.gz -l "${srcdir}"
+}
+
+package() {
+  install -dm0755 "${pkgdir}/usr/lib/R/library"
+  cp -a --no-preserve=ownership "${_pkgname}" "${pkgdir}/usr/lib/R/library"
+}

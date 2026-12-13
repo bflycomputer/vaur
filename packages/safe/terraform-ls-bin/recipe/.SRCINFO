@@ -1,0 +1,11 @@
+pkgbase = terraform-ls-bin
+	pkgdesc = Terraform Language Server
+	pkgver = 0.39.1
+	pkgrel = 1
+	arch = x86_64
+	license = MPL2
+	optdepends = terraform: Required to support fmt command
+	source = terraform-ls-linux-amd64-0.39.1.zip::https://releases.hashicorp.com/terraform-ls/0.39.1/terraform-ls_0.39.1_linux_amd64.zip
+	sha512sums = b97a680cd47c269f1e9ec14013edbe895305eb7538d8466cafb581fb29430c41e441e59ddfe89a7c9f7829d5ec9f3fc04a1de2fc947cc85f83801e417de1785c
+
+pkgname = terraform-ls-bin

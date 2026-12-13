@@ -1,0 +1,25 @@
+pkgbase = python-phonemizer
+	pkgdesc = Simple text to phones converter for multiple languages
+	pkgver = 3.6.0
+	pkgrel = 1
+	url = https://pypi.org/project/phonemizer
+	arch = any
+	license = MIT
+	makedepends = python-build
+	makedepends = python-installer
+	makedepends = python-wheel
+	makedepends = python-setuptools
+	depends = python
+	depends = python-joblib
+	depends = python-pytest
+	depends = python-typing_extensions
+	depends = python-dlinfo
+	depends = python-segments
+	provides = python-phonemizer
+	conflicts = python-phonemizer
+	options = !strip
+	options = !debug
+	source = phonemizer-3.6.0.tar.gz::https://files.pythonhosted.org/packages/source/p/phonemizer/phonemizer-3.6.0.tar.gz
+	sha256sums = 9808c897773a23def58d89e1a3ac3506f56e8d04ee806d3ee80214880e2c9261
+
+pkgname = python-phonemizer

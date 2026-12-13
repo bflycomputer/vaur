@@ -1,0 +1,25 @@
+pkgbase = openocd-esp32
+	pkgdesc = Fork of OpenOCD that has ESP32 support
+	pkgver = v0.12.0_esp32_20260424
+	pkgrel = 1
+	url = https://github.com/espressif/openocd-esp32
+	arch = i686
+	arch = x86_64
+	arch = arm
+	license = GPL
+	makedepends = git
+	makedepends = automake>=1.11
+	makedepends = autoconf
+	makedepends = libtool
+	makedepends = tcl
+	makedepends = jimtcl
+	depends = libftdi
+	depends = libftdi-compat
+	depends = libusb
+	depends = libusb-compat
+	depends = hidapi
+	options = !strip
+	source = openocd-esp32-v0.12.0_esp32_20260424::git+https://github.com/espressif/openocd-esp32.git#tag=v0.12.0-esp32-20260424
+	sha256sums = fd5a70cf75ee8d4b468d41fb709dc0ceb04e04bba7d4881c4f35c58af905eefd
+
+pkgname = openocd-esp32

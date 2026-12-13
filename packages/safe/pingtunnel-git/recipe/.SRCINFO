@@ -1,0 +1,17 @@
+pkgbase = pingtunnel-git
+	pkgdesc = A tool that advertises TCP/UDP/SOCKS5 traffic as ICMP traffic for forwarding.
+	pkgver = master.a0d08ec7d44f4829c543416542ef3734453a4a55.r0.ga0d08ec
+	pkgrel = 1
+	url = https://github.com/esrrhs/pingtunnel
+	arch = x86_64
+	license = MIT
+	makedepends = go
+	makedepends = git
+	depends = glibc
+	optdepends = geoip-database: geolite country database
+	provides = pingtunnel
+	conflicts = pingtunnel
+	source = pingtunnel::git+https://github.com/esrrhs/pingtunnel.git#branch=master
+	sha512sums = SKIP
+
+pkgname = pingtunnel-git

@@ -1,0 +1,25 @@
+pkgbase = filen-desktop-git
+	pkgdesc = Desktop client including Syncing, Virtual Drive mounting, S3, WebDAV, File Browsing, Chats, Notes, Contacts and more.
+	pkgver = 3.0.55.r0.g938440d
+	pkgrel = 1
+	url = https://filen.io/
+	arch = aarch64
+	arch = x86_64
+	license = AGPL-3.0-only
+	makedepends = gendesk
+	makedepends = npm
+	makedepends = nvm
+	makedepends = git
+	makedepends = jq
+	depends = electron43
+	depends = rclone
+	provides = filen-desktop=3.0.55
+	conflicts = filen-desktop
+	source = filen-desktop.git::git+https://github.com/FilenCloudDienste/filen-desktop
+	source = filen-desktop.js
+	source = filen-desktop.sh
+	sha256sums = SKIP
+	sha256sums = b2190e52307557102005cf35ba6fdc921487428224761ecbc554d4dd91764c2b
+	sha256sums = 739eaf5396ac7f1373d907904f068e8a10a18ef91af7c35ca05adbff46322c97
+
+pkgname = filen-desktop-git

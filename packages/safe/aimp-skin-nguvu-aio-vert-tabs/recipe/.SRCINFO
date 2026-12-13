@@ -1,0 +1,17 @@
+pkgbase = aimp-skin-nguvu-aio-vert-tabs
+	pkgdesc = AIMP skin: NGuvu AIO (Vert.Tabs) v2.01 (by ScrollUnLock)
+	pkgver = 20261014
+	pkgrel = 1
+	url = https://github.com/badcast/aimpskins
+	arch = any
+	license = custom
+	groups = AIMP_Skins
+	makedepends = libarchive
+	depends = aimp
+	noextract = aimp-skin-nguvu-aio-vert-tabs-354.archive
+	options = !strip
+	options = !debug
+	source = aimp-skin-nguvu-aio-vert-tabs-354.archive::https://aimp.ru/?do=catalog.download&id=354
+	sha256sums = SKIP
+
+pkgname = aimp-skin-nguvu-aio-vert-tabs

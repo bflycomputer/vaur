@@ -1,0 +1,20 @@
+pkgbase = quark-downloader
+	pkgdesc = Interactive CLI and GUI wrapper for yt-dlp
+	pkgver = 1.0.1
+	pkgrel = 1
+	url = https://github.com/Aspenini/quark-downloader
+	arch = x86_64
+	license = MIT
+	makedepends = cargo
+	makedepends = pkgconf
+	depends = ffmpeg
+	depends = gcc-libs
+	depends = glibc
+	depends = hicolor-icon-theme
+	depends = qt6-declarative
+	depends = yt-dlp
+	optdepends = qt6-wayland: native Wayland support
+	source = quark-downloader-1.0.1.tar.gz::https://github.com/Aspenini/quark-downloader/archive/refs/tags/v1.0.1.tar.gz
+	sha256sums = SKIP
+
+pkgname = quark-downloader

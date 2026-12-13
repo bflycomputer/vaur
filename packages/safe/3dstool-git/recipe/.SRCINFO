@@ -1,0 +1,21 @@
+pkgbase = 3dstool-git
+	pkgdesc = An all-in-one tool for extracting/creating 3ds roms (git)
+	pkgver = 1.2.6.r15.g3771ae96
+	pkgrel = 2
+	epoch = 1
+	url = https://github.com/dnasdw/3dstool
+	arch = x86_64
+	license = MIT
+	makedepends = cmake
+	makedepends = git
+	depends = glibc
+	depends = curl
+	depends = openssl
+	provides = 3dstool
+	conflicts = 3dstool
+	source = git+https://github.com/dnasdw/3dstool.git
+	source = 3dstool-paths.patch
+	b2sums = SKIP
+	b2sums = 226f75f5154d849aec1816064aa5d87db0e41c07d02edb85df5b2b397172a30b32603bccfdfa09a5431f9fbc12fcbbd9a5baccf6d82523d9253a430af0432108
+
+pkgname = 3dstool-git

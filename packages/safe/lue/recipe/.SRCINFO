@@ -1,0 +1,24 @@
+pkgbase = lue
+	pkgdesc = Terminal eBook reader with text-to-speech for EPUB, PDF, DOCX, HTML, RTF and Markdown
+	pkgver = 0.6.0
+	pkgrel = 1
+	url = https://github.com/paulilaaso/lue
+	arch = any
+	license = GPL-3.0-only
+	makedepends = python-build
+	makedepends = python-installer
+	makedepends = python-wheel
+	makedepends = python-setuptools
+	depends = python
+	depends = python-docx
+	depends = python-edge-tts
+	depends = python-markdown
+	depends = python-numpy
+	depends = python-platformdirs
+	depends = python-pymupdf
+	depends = python-rich
+	depends = python-striprtf
+	source = https://files.pythonhosted.org/packages/source/l/lue_reader/lue_reader-0.6.0.tar.gz
+	sha256sums = 88b5e58de23eae73562e996af699c33512ebe081ef3d935e38f7037759a40feb
+
+pkgname = lue

@@ -1,0 +1,19 @@
+pkgbase = termua-bin
+	pkgdesc = An open-source cross-platform terminal application built with GPUI and powered by the Alacritty / WezTerm terminal backends.(Prebuilt version)
+	pkgver = 0.1.5
+	pkgrel = 1
+	url = https://github.com/iamazy/termua
+	arch = aarch64
+	arch = x86_64
+	license = AGPL-3.0-only
+	depends = libxkbcommon
+	depends = libxkbcommon-x11
+	depends = libxcb
+	provides = termua=0.1.5
+	conflicts = termua
+	source_aarch64 = termua-0.1.5-aarch64.rpm::https://github.com/iamazy/termua/releases/download/v0.1.5/termua-0.1.5-linux.aarch64.rpm
+	sha256sums_aarch64 = 0216a4b05488dd387d79678809b658e001f678410976c86e40198c1795b38b74
+	source_x86_64 = termua-0.1.5-x86_64.rpm::https://github.com/iamazy/termua/releases/download/v0.1.5/termua-0.1.5-linux.x86_64.rpm
+	sha256sums_x86_64 = 595ae78bc6e85c2235739b36410f63692276af8a2bf7395e38451f536ecf2c55
+
+pkgname = termua-bin

@@ -1,0 +1,40 @@
+pkgbase = gnome-software-plugin-snap
+	pkgdesc = Snap support for GNOME Software
+	pkgver = 51.1
+	pkgrel = 1
+	url = https://apps.gnome.org/Software
+	arch = x86_64
+	groups = gnome
+	license = GPL-2.0-or-later
+	makedepends = appstream
+	makedepends = docbook-xsl
+	makedepends = flatpak
+	makedepends = fwupd
+	makedepends = gdk-pixbuf2
+	makedepends = git
+	makedepends = glib2-devel
+	makedepends = gobject-introspection
+	makedepends = gsettings-desktop-schemas
+	makedepends = gtk-doc
+	makedepends = gtk4
+	makedepends = itstool
+	makedepends = json-glib
+	makedepends = libadwaita
+	makedepends = libglib-testing
+	makedepends = libgudev
+	makedepends = libsoup3
+	makedepends = libsysprof-capture
+	makedepends = libxmlb
+	makedepends = malcontent
+	makedepends = meson
+	depends = snapd
+	depends = snapd-glib
+	source = git+https://gitlab.gnome.org/GNOME/gnome-software.git#tag=51.1
+	source = git+https://gitlab.gnome.org/mwleeds/gnome-pwa-list.git
+	source = install_only_snap_plugin.patch
+	b2sums = 7bb085378e42811162fe449a4f4606a8a9f9ae01423887f51c678b636525dc6d54cdb8b6ab31e2fc3b9205b65e0c0345cf88d485a42f7fcd0da9b0d9261a35ef
+	b2sums = SKIP
+	b2sums = 07639c42c37508bed90f1979e5a875c654fd8b2aa0abd974bd22adc83f0a5b8c79b09245fbba73c35bc2c161c638758e6ae0aa46c570cba03979913d9817c7a2
+
+pkgname = gnome-software-plugin-snap
+	depends = gnome-software=51.1

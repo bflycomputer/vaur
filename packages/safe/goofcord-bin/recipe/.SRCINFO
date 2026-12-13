@@ -1,0 +1,23 @@
+pkgbase = goofcord-bin
+	pkgdesc = Take control of your Discord experience with GoofCord – the highly configurable and privacy first discord client.
+	pkgver = 2.3.2
+	pkgrel = 2
+	url = https://github.com/Milkshiift/GoofCord
+	arch = aarch64
+	arch = x86_64
+	license = OSL-3.0
+	depends = electron45
+	provides = goofcord=2.3.2
+	conflicts = goofcord
+	source = LICENSE-2.3.2::https://raw.githubusercontent.com/Milkshiift/GoofCord/v2.3.2/LICENSE
+	source = goofcord.js
+	source = goofcord.sh
+	sha256sums = 4e7f66aa93929feee2db20f14f871e7ddcc69236b0ecfb79a19ade9b859daf51
+	sha256sums = a110ef36cd7a1bedb46b8d137f3a5e273d11c78cc1d24ce78983319ae70fa218
+	sha256sums = 739eaf5396ac7f1373d907904f068e8a10a18ef91af7c35ca05adbff46322c97
+	source_aarch64 = goofcord-2.3.2-aarch64.deb::https://github.com/Milkshiift/GoofCord/releases/download/v2.3.2/GoofCord-2.3.2-linux-arm64.deb
+	sha256sums_aarch64 = 15bf084e3b25287325d3e05cdb9831da9772b1956ca68fd5919fd2b2c70ae490
+	source_x86_64 = goofcord-2.3.2-x86_64.deb::https://github.com/Milkshiift/GoofCord/releases/download/v2.3.2/GoofCord-2.3.2-linux-amd64.deb
+	sha256sums_x86_64 = 34a7a4fb57b2d8ce6433b68eacc96899af828754aea5fe5314aede6c314388d8
+
+pkgname = goofcord-bin

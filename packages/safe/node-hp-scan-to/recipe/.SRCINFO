@@ -1,0 +1,15 @@
+pkgbase = node-hp-scan-to
+	pkgdesc = Scan document to Computer for HP All-in-One Printers
+	pkgver = 1.11.1
+	pkgrel = 1
+	url = https://github.com/manuc66/node-hp-scan-to
+	install = node-hp-scan-to.install
+	arch = any
+	license = MIT
+	makedepends = npm
+	depends = nodejs>=20.11
+	backup = etc/node-hp-scan-to/default.json
+	source = node-hp-scan-to-1.11.1.tgz::https://registry.npmjs.org/node-hp-scan-to/-/node-hp-scan-to-1.11.1.tgz
+	sha256sums = 6b58dd4eb7f54e7a9b22e1f2b5524eeca0c4ad1bfc473ae5125f43309ebe5c07
+
+pkgname = node-hp-scan-to

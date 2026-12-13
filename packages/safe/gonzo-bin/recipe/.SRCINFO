@@ -1,0 +1,18 @@
+pkgbase = gonzo-bin
+	pkgdesc = TUI log analysis tool
+	pkgver = 0.4.3
+	pkgrel = 1
+	url = https://github.com/control-theory/gonzo
+	arch = x86_64
+	arch = aarch64
+	license = MIT
+	provides = gonzo
+	conflicts = gonzo
+	source = USAGE_GUIDE-0.4.3.md::https://raw.githubusercontent.com/control-theory/gonzo/v0.4.3/USAGE_GUIDE.md
+	sha256sums = 3ebf38fe0fce57e39a0f8fd6cde50b92944311825fdfaab78698316bb71d9deb
+	source_x86_64 = gonzo-x86_64-0.4.3.tgz::https://github.com/control-theory/gonzo/releases/download/v0.4.3/gonzo-0.4.3-linux-amd64.tar.gz
+	sha256sums_x86_64 = c4d7db82117a57d35e033fd03d509d0b64802c7d321936aab9948cc1c8c28ab3
+	source_aarch64 = gonzo-aarch64-0.4.3.tgz::https://github.com/control-theory/gonzo/releases/download/v0.4.3/gonzo-0.4.3-linux-arm64.tar.gz
+	sha256sums_aarch64 = b191a21ab72461e9e8d8b4be5617705b413dbae553fb7858a2bdc124e3a340d3
+
+pkgname = gonzo-bin

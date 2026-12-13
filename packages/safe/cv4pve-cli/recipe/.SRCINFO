@@ -1,0 +1,21 @@
+pkgbase = cv4pve-cli
+	pkgdesc = Command-line interface for Proxmox VE: manage API calls, contexts and aliases
+	pkgver = 2.4.0
+	pkgrel = 1
+	url = https://github.com/Corsinvest/cv4pve-cli
+	arch = x86_64
+	arch = aarch64
+	arch = armv7h
+	license = MIT
+	provides = cv4pve-cli
+	conflicts = cv4pve-cli
+	options = !strip
+	options = !debug
+	source_x86_64 = cv4pve-cli-2.4.0-x86_64.zip::https://github.com/Corsinvest/cv4pve-cli/releases/download/v2.4.0/cv4pve-cli-linux-x64.zip
+	sha256sums_x86_64 = 28135b80aecc5632152bc29f8ef67ebc1ab05249126262c43ee82e7b319bf9b9
+	source_aarch64 = cv4pve-cli-2.4.0-aarch64.zip::https://github.com/Corsinvest/cv4pve-cli/releases/download/v2.4.0/cv4pve-cli-linux-arm64.zip
+	sha256sums_aarch64 = 4a479bfcfcd0e1340bd5adba0053c95b21e19a6537c01bb75bddd769d3997b78
+	source_armv7h = cv4pve-cli-2.4.0-armv7h.zip::https://github.com/Corsinvest/cv4pve-cli/releases/download/v2.4.0/cv4pve-cli-linux-arm.zip
+	sha256sums_armv7h = b8d63dc23247686d2368f78b874d0f82228a6c30b03c64f79b232810e4c8dbda
+
+pkgname = cv4pve-cli

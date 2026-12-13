@@ -1,0 +1,18 @@
+pkgbase = structurizr-git
+	pkgdesc = Software architecture models as code
+	pkgver = 2026.03.06.r0.ga465ec4
+	pkgrel = 1
+	url = https://structurizr.com/
+	arch = any
+	license = Apache-2.0
+	makedepends = git
+	makedepends = maven
+	depends = java-runtime
+	conflicts = structurizr
+	options = !strip
+	source = git+https://github.com/structurizr/structurizr.git
+	source = structurizr.sh
+	sha256sums = SKIP
+	sha256sums = 72122d16c7cfe32cef4e63267e461fefb60c893b87349d539e016645b0403698
+
+pkgname = structurizr-git

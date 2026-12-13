@@ -1,0 +1,25 @@
+pkgbase = dar
+	pkgdesc = A full featured command-line backup tool, short for Disk ARchive
+	pkgver = 2.8.6
+	pkgrel = 1
+	url = http://dar.linux.free.fr/
+	arch = i686
+	arch = x86_64
+	license = GPL
+	makedepends = doxygen
+	depends = libgcrypt
+	depends = zlib
+	depends = lzo
+	depends = bzip2
+	depends = xz
+	depends = attr
+	depends = argon2
+	depends = libthreadar
+	optdepends = perl: for running some samples
+	optdepends = librsync: for delta binary
+	options = !libtool
+	backup = etc/darrc
+	source = http://downloads.sourceforge.net/project/dar/dar/2.8.6/dar-2.8.6.tar.gz
+	sha512sums = 3905150dfffaf0c24d7393528cb710ddd18b04ae914949c36064543bdf608165e3232fb8ccc3f817eba762f1e7a3bd57c57ad143e278d19605a92bae2786e1cf
+
+pkgname = dar

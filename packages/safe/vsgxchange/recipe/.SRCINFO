@@ -1,0 +1,24 @@
+pkgbase = vsgxchange
+	pkgdesc = Utility library for converting data+materials to/from VulkanSceneGraph
+	pkgver = 1.1.13
+	pkgrel = 1
+	url = https://github.com/vsg-dev/vsgXchange
+	arch = i686
+	arch = x86_64
+	license = MIT
+	makedepends = cmake
+	makedepends = vulkan-headers
+	makedepends = libxcb
+	makedepends = curl
+	depends = freetype2
+	depends = glibc
+	depends = gdal
+	depends = assimp
+	depends = gcc-libs
+	depends = vulkanscenegraph
+	depends = vulkan-icd-loader
+	depends = openexr
+	source = vsgxchange-1.1.13.tar.gz::https://github.com/vsg-dev/vsgXchange/archive/refs/tags/v1.1.13.tar.gz
+	sha256sums = e1a94460235a0dba9a0dd2f7f407c5397ffa618d0f744cc247259b581beb3ba4
+
+pkgname = vsgxchange

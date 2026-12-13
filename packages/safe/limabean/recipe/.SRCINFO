@@ -1,0 +1,19 @@
+pkgbase = limabean
+	pkgdesc = A new implementation of Beancount using Rust and Clojure and the Lima parser
+	pkgver = 0.6.1
+	pkgrel = 1
+	url = https://github.com/tesujimath/limabean
+	arch = x86_64
+	arch = i686
+	license = MIT
+	license = Apache-2.0
+	makedepends = cargo
+	makedepends = clojure
+	makedepends = git
+	depends = java-runtime
+	depends = gcc-libs
+	depends = glibc
+	source = https://github.com/tesujimath/limabean/archive/0.6.1/limabean-0.6.1.tar.gz
+	sha256sums = a31851016a02a515f6463735b5a9ab39d4dde97e8afa1e8fb690836c0bfa923f
+
+pkgname = limabean

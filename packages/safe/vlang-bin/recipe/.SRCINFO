@@ -1,0 +1,20 @@
+pkgbase = vlang-bin
+	pkgdesc = Simple compiled language for developing maintainable software (binary release)
+	pkgver = 0.5.2
+	pkgrel = 1
+	url = https://vlang.io
+	arch = x86_64
+	license = MIT
+	makedepends = libx11
+	makedepends = git
+	depends = glibc
+	optdepends = glfw: Needed for graphics support
+	optdepends = freetype2: Needed for graphics support
+	optdepends = openssl: Needed for http support
+	provides = vlang
+	conflicts = vlang
+	options = !strip
+	source = vlang-0.5.2.zip::https://github.com/vlang/v/releases/download/0.5.2/v_linux.zip
+	sha256sums = 86caf9e70c3342d48ef19eb4f6c47b709f18c90ae86255520d5c29df6b482e23
+
+pkgname = vlang-bin

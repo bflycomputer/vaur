@@ -1,0 +1,24 @@
+pkgbase = llama-cpp-rocm-git
+	pkgdesc = LLM inference in C/C++
+	pkgver = r12998.16daf82ee2
+	pkgrel = 1
+	url = https://github.com/ggml-org/llama.cpp
+	arch = x86_64
+	license = MIT
+	makedepends = ccache
+	makedepends = cmake
+	makedepends = git
+	makedepends = ninja
+	depends = glibc
+	depends = libgcc
+	depends = libstdc++
+	depends = openssl
+	depends = hipblas
+	provides = llama-cpp
+	conflicts = llama-cpp
+	replaces = llama-cpp-rocm
+	replaces = llama-cpp-vulkan
+	source = llama-cpp-rocm-git::git+https://github.com/ggml-org/llama.cpp.git
+	b2sums = SKIP
+
+pkgname = llama-cpp-rocm-git

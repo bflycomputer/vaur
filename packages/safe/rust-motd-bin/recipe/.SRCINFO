@@ -1,0 +1,13 @@
+pkgbase = rust-motd-bin
+	pkgdesc = Beautiful, useful MOTD generation with zero runtime dependencies
+	pkgver = 2.1.2
+	pkgrel = 1
+	url = https://github.com/rust-motd/rust-motd
+	arch = x86_64
+	license = MIT
+	provides = rust-motd
+	conflicts = rust-motd
+	source = https://github.com/rust-motd/rust-motd/releases/download/v2.1.2/rust-motd-2.1.2-archlinux-x86_64.tar.gz
+	sha256sums = 18b6e43f0c2d3dacc9bf40502490d181d5b3391938aa1ae768d73914e7c711b1
+
+pkgname = rust-motd-bin

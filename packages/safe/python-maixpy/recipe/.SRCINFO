@@ -1,0 +1,15 @@
+pkgbase = python-maixpy
+	pkgdesc = Sipeed Maix Vision Python SDK
+	pkgver = 4.12.1
+	pkgrel = 1
+	url = https://github.com/sipeed/MaixPy
+	arch = x86_64
+	license = Apache-2.0
+	makedepends = python-installer
+	makedepends = python-wheel
+	depends = python-maixtool
+	depends = python>=3.13
+	source = https://files.pythonhosted.org/packages/cp313/m/maixpy/maixpy-4.12.1-cp313-cp313-manylinux2014_x86_64.whl
+	b2sums = 4dfbfa737406aeba5d0e5940a541ca396fcee3cfda9c730a2c275d99c40ffdee23a05f161b8c0e81d2675cd909240859c962a714a9cc1cf518ae52d8c51b1df2
+
+pkgname = python-maixpy

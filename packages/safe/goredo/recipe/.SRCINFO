@@ -1,0 +1,20 @@
+pkgbase = goredo
+	pkgdesc = Go implementation of djb's redo, a Makefile replacement that sucks less
+	pkgver = 2.9.1
+	pkgrel = 1
+	url = http://www.goredo.cypherpunks.su/
+	arch = x86_64
+	arch = i686
+	arch = aarch64
+	license = GPL3
+	makedepends = git
+	makedepends = go>=1.14
+	provides = redo
+	conflicts = redo
+	source = http://www.goredo.cypherpunks.su//download/goredo-2.9.1.tar.zst.asc
+	source = http://www.goredo.cypherpunks.su//download/goredo-2.9.1.tar.zst
+	validpgpkeys = 7531BB84FAF0BF35960C63B93A528DDE952C7E93
+	sha256sums = SKIP
+	sha256sums = dc668707f17b80a62e963e14c05b266f9445e6c88ed137d4108fa8b3833557ad
+
+pkgname = goredo

@@ -1,0 +1,18 @@
+pkgbase = asset-ripper
+	pkgdesc = Tool for extracting assets from Unity serialized files and asset bundles.
+	pkgver = 2.0.0
+	pkgrel = 1
+	url = https://assetripper.github.io/AssetRipper/
+	arch = x86_64
+	license = GPL-3.0-only
+	makedepends = dotnet-sdk-bin
+	depends = dbus
+	depends = glibc
+	depends = xdg-utils
+	optdepends = firefox
+	optdepends = chromium
+	options = !strip
+	source = asset-ripper-2.0.0.tar.gz::https://github.com/AssetRipper/AssetRipper/archive/refs/tags/2.0.0.tar.gz
+	sha256sums = 889c041aef269c1f26af1452b22f85e08c6903dbf6657d611f3ca9f3f2259bb6
+
+pkgname = asset-ripper

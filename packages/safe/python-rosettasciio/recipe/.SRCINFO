@@ -1,0 +1,38 @@
+pkgbase = python-rosettasciio
+	pkgdesc = Rosetta Scientific Input Output library
+	pkgver = 0.16.0
+	pkgrel = 1
+	url = http://hyperspy.org/rosettasciio
+	arch = any
+	license = GPL-3.0-or-later
+	checkdepends = python-filelock
+	checkdepends = python-pooch
+	checkdepends = python-pytest>=3.6
+	checkdepends = python-pytest-cov
+	checkdepends = python-pytest-rerunfailures
+	checkdepends = python-pytest-xdist
+	makedepends = python-setuptools
+	depends = python
+	depends = python-dask>=2024.12.0
+	depends = python-dateutil
+	depends = python-h5py>=3.8.0
+	depends = python-numpy>=1.25.0
+	depends = python-pint>=0.8
+	depends = python-box>7.3.1
+	depends = python-yaml
+	optdepends = python-imageio>=2.27: images
+	optdepends = python-matplotlib>=3.6: scalebar in images
+	optdepends = python-matplotlib-scalebar: scalebar in images
+	optdepends = python-numba>=0.58: speed
+	optdepends = python-pillow>=9.2.0: images
+	optdepends = python-scikit-image>=0.21.0: blockfile
+	optdepends = python-sparse: eds-stream
+	optdepends = python-tifffile>2026.2.24: tiff
+	optdepends = python-imagecodecs: tiff
+	optdepends = python-zarr<3: zspy
+	optdepends = python-msgpack: zspy
+	provides = rsciio
+	source = https://files.pythonhosted.org/packages/source/r/rosettasciio/rosettasciio-0.16.0.tar.gz
+	sha256sums = b59356c851e9c7e8eae026e004121851ad35af735f77fc0ee6d04132f5080ff3
+
+pkgname = python-rosettasciio

@@ -1,0 +1,15 @@
+pkgbase = vault-ssh-plus-bin
+	pkgdesc = An enhanced implementation of vault ssh, wrapping the OpenSSH ssh client to eliminate the management overhead of using of short-lived SSH client keys CA-signed by Hashicorp Vault.
+	pkgver = 0.8.0
+	pkgrel = 1
+	url = https://github.com/isometry/vault-ssh-plus
+	arch = x86_64
+	license = MIT
+	makedepends = unzip
+	depends = vault
+	noextract = ${pkgname/-bin/}_${pkgver}_linux_amd64.zip
+	source = https://github.com/isometry/vault-ssh-plus/releases/download/v0.8.0/vault-ssh-plus_0.8.0_linux_amd64.zip
+	sha512sums = 35ee75bef3340586e42984c898b50dc42727a8d6de8805b55551b258426ec460f10837055de118fdb46dedaaab34f7de9a97989aeb87fa506fadf14192f56722
+	b2sums = 9e1acb69910750f2194f7bbd9b939826175b1d9e61a42ea443166a28f29af60ea608c7ef76d8715222ba911672934778c713b087bc0d2d66837b4d4e881afd25
+
+pkgname = vault-ssh-plus-bin

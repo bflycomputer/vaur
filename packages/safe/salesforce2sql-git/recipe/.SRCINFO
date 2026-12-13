@@ -1,0 +1,29 @@
+pkgbase = salesforce2sql-git
+	pkgdesc = A tool to generate a SQL schema to match a Salesforce Org Schema.
+	pkgver = 0.12.0.r152.g815ee49
+	pkgrel = 1
+	url = https://github.com/acrosman/Salesforce2Sql
+	arch = any
+	license = MIT
+	makedepends = npm
+	makedepends = nvm
+	makedepends = git
+	makedepends = gendesk
+	makedepends = jq
+	makedepends = zip
+	depends = electron44
+	depends = python
+	depends = python-setuptools
+	depends = nodejs
+	provides = salesforce2sql=0.12.0
+	conflicts = salesforce2sql
+	options = !strip
+	options = !emptydirs
+	source = salesforce2sql.git::git+https://github.com/acrosman/Salesforce2Sql.git
+	source = salesforce2sql.js
+	source = salesforce2sql.sh
+	sha256sums = SKIP
+	sha256sums = 562897be8a17076176f8d985c0d7bc1c685f2e7c9b3a932339ce015963243627
+	sha256sums = d1e4e7e73d690e97039739dd1bf8f1eb046c2fd7e44305b15008ad842a503904
+
+pkgname = salesforce2sql-git

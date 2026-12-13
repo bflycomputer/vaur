@@ -1,0 +1,15 @@
+pkgbase = pins
+	pkgdesc = Create your own application shortcuts
+	pkgver = 2.4.6
+	pkgrel = 1
+	url = https://github.com/fabrialberio/Pins
+	arch = any
+	license = GPL3
+	checkdepends = appstream-glib
+	makedepends = meson
+	depends = libadwaita
+	depends = python-gobject
+	source = https://github.com/fabrialberio/Pins/archive/v2.4.6.tar.gz
+	b2sums = 91acf8d4aefde4247c723e69b678603933d03547f053a040e3cc20a430c0aa454eb1b53fe5f9202a0e67bdcfcfadb4d17dcc7e58add083883a7171b531ea9cdf
+
+pkgname = pins

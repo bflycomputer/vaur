@@ -1,0 +1,20 @@
+pkgbase = authpass-bin
+	pkgdesc = Password Manager based on Flutter for all platforms. Keepass 2.x (kdbx 3.x) compatible.
+	pkgver = 1.9.13_2196
+	pkgrel = 1
+	url = https://authpass.app/
+	arch = x86_64
+	license = GPL-3.0-only
+	depends = gtk3
+	depends = libsecret
+	depends = libkeybinder3
+	provides = authpass=1.9.13_2196
+	conflicts = authpass
+	source = authpass-1.9.13_2196.deb::https://authpass-data.codeux.design/data/artifacts/authpass-linux-latest.deb
+	source = pkgver.txt::https://authpass-data.codeux.design/data/artifacts/authpass-linux-latest.deb.txt
+	source = authpass.sh
+	sha256sums = e8ca3a897ab0b6125d71ccd247a67689208f01e6bbed37e4a114938283d30320
+	sha256sums = 8599907dc579a852bae3a663349e8a233272ce69786eb01658d733da94cc4818
+	sha256sums = be541727a3d25cf73924738cde28da88ffd6a72cb71f9f2d748da5abdc5637d2
+
+pkgname = authpass-bin

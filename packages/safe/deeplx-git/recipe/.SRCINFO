@@ -1,0 +1,18 @@
+pkgbase = deeplx-git
+	pkgdesc = DLX - Self-hosted translation API server. Unofficial; not affiliated with DeepL SE
+	pkgver = 1.3.1.r5.g0f2b50d
+	pkgrel = 1
+	url = https://github.com/OwO-Network/DLX
+	install = deeplx-git.install
+	arch = x86_64
+	license = MIT
+	makedepends = go
+	makedepends = git
+	provides = dlx
+	conflicts = dlx
+	source = deeplx-git::git+https://github.com/OwO-Network/DLX.git
+	source = deeplx-git.install
+	sha256sums = SKIP
+	sha256sums = 436441a707b5f22b730ebb378f80d828d1b490b5db1b09219ba961ff4238c9c3
+
+pkgname = deeplx-git

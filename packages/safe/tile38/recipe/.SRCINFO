@@ -1,0 +1,16 @@
+pkgbase = tile38
+	pkgdesc = An in-memory geolocation data store, spatial index, and realtime geofencing server
+	pkgver = 1.39.0
+	pkgrel = 1
+	url = https://tile38.com
+	arch = x86_64
+	arch = armv7h
+	arch = aarch64
+	license = MIT
+	makedepends = git
+	makedepends = go
+	depends = ca-certificates
+	source = git+https://github.com/tidwall/tile38#tag=1.39.0
+	sha256sums = 1c2268d8f6ab8642b1f8568c9431c693f34057a53f925a0f992bfd4f0eacee2f
+
+pkgname = tile38

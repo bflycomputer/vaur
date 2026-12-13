@@ -1,0 +1,16 @@
+pkgbase = sqls
+	pkgdesc = Language Server Protocol implementation for SQL
+	pkgver = 0.2.45
+	pkgrel = 1
+	url = https://github.com/sqls-server/sqls
+	arch = x86_64
+	license = MIT
+	makedepends = go
+	depends = glibc
+	optdepends = mysql
+	optdepends = sqlite3
+	optdepends = postgresql
+	source = sqls-0.2.45.tar.gz::https://github.com/sqls-server/sqls/archive/v0.2.45.tar.gz
+	sha256sums = 7fb0914932176cbe875c53a8ebebf4561dd859a8068295c457d50c417f265602
+
+pkgname = sqls

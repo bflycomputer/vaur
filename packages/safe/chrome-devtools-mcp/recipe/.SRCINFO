@@ -1,0 +1,14 @@
+pkgbase = chrome-devtools-mcp
+	pkgdesc = MCP server for Chrome DevTools
+	pkgver = 1.16.0
+	pkgrel = 1
+	url = https://github.com/ChromeDevTools/chrome-devtools-mcp
+	arch = any
+	license = Apache-2.0
+	depends = nodejs
+	optdepends = ffmpeg: experimental screencast support
+	options = !debug
+	source = chrome-devtools-mcp-1.16.0.tgz::https://registry.npmjs.org/chrome-devtools-mcp/-/chrome-devtools-mcp-1.16.0.tgz
+	sha512sums = d2dd5c19ceef27f9ac22f02a0a494b380ec03e985f4929307734223bbc186cb5e8243d5ab303df881a51dcadbbd62ff9ffa0de9fbb1e5c29e47971953b41b56b
+
+pkgname = chrome-devtools-mcp

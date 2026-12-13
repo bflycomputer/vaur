@@ -1,0 +1,24 @@
+pkgbase = deepseek-harness-git
+	pkgdesc = DeepSeek Harness CLI and agent harness (git)
+	pkgver = 0.1.5.alpha.1.r16089.g5dda764
+	pkgrel = 2
+	url = https://github.com/deepseek-ai/deepseek-harness
+	arch = x86_64
+	arch = aarch64
+	license = MIT
+	makedepends = git
+	makedepends = npm
+	depends = nodejs
+	depends = pnpm
+	provides = deepseek-harness
+	conflicts = deepseek-harness
+	conflicts = deepseek-harness-bin
+	options = !strip
+	source = git+https://github.com/deepseek-ai/deepseek-harness.git
+	source = aur-package.mjs
+	source = check-runtime.mjs
+	sha256sums = SKIP
+	sha256sums = aad05717a929cce13e4dd944f682451c9a082089dd0ed5c22d7b144799ddc991
+	sha256sums = 618b13fc921853382140219303075a167df8a541602cbf81f3b411ca6e159cad
+
+pkgname = deepseek-harness-git

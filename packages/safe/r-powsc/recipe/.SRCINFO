@@ -1,0 +1,24 @@
+pkgbase = r-powsc
+	pkgdesc = Simulation, power evaluation, and sample size recommendation for single cell RNA-seq
+	pkgver = 1.22.0
+	pkgrel = 1
+	url = https://bioconductor.org/packages/POWSC
+	arch = any
+	license = GPL
+	depends = r
+	depends = r-biobase
+	depends = r-ggplot2
+	depends = r-limma
+	depends = r-mast
+	depends = r-pheatmap
+	depends = r-rcolorbrewer
+	depends = r-singlecellexperiment
+	depends = r-summarizedexperiment
+	optdepends = r-biocstyle
+	optdepends = r-knitr
+	optdepends = r-rmarkdown
+	optdepends = r-testthat
+	source = https://bioconductor.org/packages/release/bioc/src/contrib/POWSC_1.22.0.tar.gz
+	sha256sums = be3e49c2e336164dded106d843bca5215b585d5b3e4e262e422e424647bc1c59
+
+pkgname = r-powsc

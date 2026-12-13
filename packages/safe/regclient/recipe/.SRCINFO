@@ -1,0 +1,21 @@
+pkgbase = regclient
+	pkgdesc = Docker and OCI Registry tooling - regctl / regsync / regbot
+	pkgver = 0.11.2
+	pkgrel = 1
+	url = https://github.com/regclient/regclient
+	arch = x86_64
+	arch = aarch64
+	license = Apache-2.0
+	makedepends = go
+	depends = glibc
+	source = https://github.com/regclient/regclient/archive/v0.11.2/regclient-0.11.2.tar.gz
+	sha256sums = f09ccd1a9e9872cc3bff957a4a54729643f0869491932d2a074c2974f8e2cb70
+
+pkgname = regclient-regctl
+	pkgdesc = Utility for accessing docker registries
+
+pkgname = regclient-regsync
+	pkgdesc = Utility for mirroring docker repositories
+
+pkgname = regclient-regbot
+	pkgdesc = Utility for automating repository actions

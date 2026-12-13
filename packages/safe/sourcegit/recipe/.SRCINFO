@@ -1,0 +1,19 @@
+pkgbase = sourcegit
+	pkgdesc = GUI client for GIT users
+	pkgver = 2026.25
+	pkgrel = 1
+	url = https://github.com/sourcegit-scm/sourcegit
+	arch = x86_64
+	license = MIT
+	makedepends = dotnet-sdk-10.0
+	makedepends = desktop-file-utils
+	depends = dotnet-runtime-10.0
+	depends = git
+	depends = xdg-utils
+	optdepends = git-credential-manager: third-party authentication support
+	source = git+https://github.com/sourcegit-scm/sourcegit.git#tag=v2026.25
+	source = git+https://github.com/love-linger/AvaloniaEdit.git
+	sha256sums = 2e1bc4dc7283dc88638987e4094b41652840c5dbb983a3af12580529de8a72e2
+	sha256sums = SKIP
+
+pkgname = sourcegit

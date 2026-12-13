@@ -1,0 +1,30 @@
+pkgbase = jdk17-graalvm-ee-bin
+	pkgdesc = Universal virtual machine for running applications written in a variety of languages (JVM-based, LLVM-based, or other), Java 17 version
+	pkgver = 17.0.21.1
+	pkgrel = 1
+	url = https://www.graalvm.org/
+	install = jdk17-graalvm-ee-bin.install
+	arch = x86_64
+	arch = aarch64
+	license = LicenseRef-OTN
+	depends = java-runtime-common
+	depends = java-environment-common
+	depends = freetype2
+	depends = libx11
+	depends = libxext
+	depends = libxi
+	depends = libxrender
+	depends = libxtst
+	depends = alsa-lib
+	depends = python
+	provides = java-runtime=17
+	provides = java-environment=17
+	provides = java-environment-openjdk=17
+	options = staticlibs
+	options = !debug
+	source_x86_64 = https://archive.org/download/oracle-graalvm-jdk-17/graalvm-jdk-17.0.21.1_linux-x64_bin.tar.gz
+	sha256sums_x86_64 = 046d83884a00d318b78051fe7b889068acb46606d428afa2c2b52d11cb6aac62
+	source_aarch64 = https://archive.org/download/oracle-graalvm-jdk-17/graalvm-jdk-17.0.21.1_linux-aarch64_bin.tar.gz
+	sha256sums_aarch64 = da4bbc639c4b264bb256ae0baeff67b61b3633f6e43f1d06923e0b55a09409dc
+
+pkgname = jdk17-graalvm-ee-bin

@@ -1,0 +1,13 @@
+pkgbase = minecraft-server-jar
+	pkgdesc = Official Minecraft server jar file
+	pkgver = 1.21.11
+	pkgrel = 1
+	url = https://minecraft.net/
+	arch = any
+	license = custom
+	depends = java-runtime-headless>=16
+	noextract = minecraft-server.1.21.11.jar
+	source = minecraft-server-1.21.11.jar::https://launcher.mojang.com/v1/objects/64bb6d763bed0a9f1d632ec347938594144943ed/server.jar
+	sha256sums = f83b8e093865806f931c7e34aae41b177d4c076335263dd124c75d6d65dd1726
+
+pkgname = minecraft-server-jar

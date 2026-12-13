@@ -1,0 +1,26 @@
+pkgbase = lib32-libgnome-keyring-bin
+	pkgdesc = GNOME keyring client library (deprecated, 32-bit)
+	pkgver = 3.12.0_32_43
+	pkgrel = 1
+	url = https://gitlab.gnome.org/Archive/libgnome-keyring
+	arch = x86_64
+	license = GPL-2.0-or-later
+	license = LGPL-2.1-or-later
+	depends = lib32-dbus
+	depends = lib32-glib2
+	depends = lib32-glibc
+	depends = lib32-libgcrypt
+	provides = lib32-libgnome-keyring
+	provides = lib32-libgnome-keyring0
+	provides = libgnome-keyring.so=0
+	conflicts = lib32-libgnome-keyring
+	conflicts = lib32-libgnome-keyring0
+	options = staticlibs
+	options = !buildflags
+	options = !makeflags
+	options = !strip
+	options = !debug
+	source = https://kojipkgs.fedoraproject.org//packages/libgnome-keyring/3.12.0/32.fc43/i686/libgnome-keyring-3.12.0-32.fc43.i686.rpm
+	sha256sums = a33eec012200989be63d7cfecfd590f58337e6a9639557b1284b1ab581d06df9
+
+pkgname = lib32-libgnome-keyring-bin

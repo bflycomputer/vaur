@@ -1,0 +1,20 @@
+pkgbase = rpx
+	pkgdesc = A performant package manager for R
+	pkgver = 2.2.0
+	pkgrel = 1
+	url = https://github.com/scalerail-solutions/rpx
+	arch = x86_64
+	arch = aarch64
+	license = MIT
+	makedepends = rust
+	makedepends = cmake
+	makedepends = nasm
+	depends = glibc
+	depends = libgcc
+	conflicts = rpx-bin
+	options = !lto
+	options = !debug
+	source = rpx-2.2.0.tar.gz::https://github.com/scalerail-solutions/rpx/archive/v2.2.0.tar.gz
+	sha512sums = d4165dec3a783a5dfb77a849f63cce569c9a65a692ed301d19f3fc5c2a70c40ae6c07266cdf679c2c3bef0d1b94b32b987192d9d2066608932060b35dbe58386
+
+pkgname = rpx

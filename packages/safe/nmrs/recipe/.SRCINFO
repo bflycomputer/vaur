@@ -1,0 +1,21 @@
+pkgbase = nmrs
+	pkgdesc = NetworkManager client built on nmrs and gpui
+	pkgver = 2.3.0
+	pkgrel = 1
+	url = https://github.com/freedesktop-rs/nmrs-gui
+	arch = x86_64
+	license = MIT
+	makedepends = cargo
+	depends = networkmanager
+	depends = fontconfig
+	depends = freetype2
+	depends = libxkbcommon
+	depends = libxkbcommon-x11
+	depends = wayland
+	depends = vulkan-icd-loader
+	options = !lto
+	options = !debug
+	source = nmrs-2.3.0.tar.gz::https://github.com/freedesktop-rs/nmrs-gui/archive/refs/tags/v2.3.0.tar.gz
+	sha256sums = a2a4f1bb4436c90a03f8ec34c1b18b02aea1e097f30a00cb20a727ee76cb3476
+
+pkgname = nmrs

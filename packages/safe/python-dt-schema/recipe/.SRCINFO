@@ -1,0 +1,21 @@
+pkgbase = python-dt-schema
+	pkgdesc = Tooling for devicetree validation using YAML and jsonschema
+	pkgver = 2026.09
+	pkgrel = 1
+	url = https://github.com/devicetree-org/dt-schema
+	arch = any
+	license = BSD
+	makedepends = python-build
+	makedepends = python-installer
+	makedepends = python-setuptools-scm
+	makedepends = python-wheel
+	depends = dtc
+	depends = python
+	depends = python-ruamel-yaml
+	depends = python-rfc3987
+	depends = python-jsonschema
+	options = !emptydirs
+	source = https://github.com/devicetree-org/dt-schema/archive/refs/tags/v2026.09.tar.gz
+	sha512sums = 2be2f5cc9d27635d53669a667348c2b33e6599a680e85f190bc1891af1ddd765bc1f0c25fb85cf91cc11cfa8c2873d2e89aab9a67eaa465b3223befbceb382b7
+
+pkgname = python-dt-schema

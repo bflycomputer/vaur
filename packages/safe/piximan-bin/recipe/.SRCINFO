@@ -1,0 +1,19 @@
+pkgbase = piximan-bin
+	pkgdesc = Pixiv batch downloader and local collection viewer
+	pkgver = 0.11.4
+	pkgrel = 1
+	url = https://github.com/fekoneko/piximan
+	arch = x86_64
+	arch = i686
+	arch = aarch64
+	license = GPL-3.0-only
+	provides = piximan
+	conflicts = piximan
+	source_x86_64 = piximan-bin-0.11.4.tar.gz::https://github.com/fekoneko/piximan/releases/download/v0.11.4/piximan_v0.11.4_linux_amd64.tar.gz
+	sha256sums_x86_64 = 094f111836367ab08c61c6397582453500acc99f9dfe89578c1029a1e0699c4a
+	source_i686 = piximan-bin-0.11.4.tar.gz::https://github.com/fekoneko/piximan/releases/download/v0.11.4/piximan_v0.11.4_linux_386.tar.gz
+	sha256sums_i686 = 094f111836367ab08c61c6397582453500acc99f9dfe89578c1029a1e0699c4a
+	source_aarch64 = piximan-bin-0.11.4.tar.gz::https://github.com/fekoneko/piximan/releases/download/v0.11.4/piximan_v0.11.4_linux_arm64.tar.gz
+	sha256sums_aarch64 = 094f111836367ab08c61c6397582453500acc99f9dfe89578c1029a1e0699c4a
+
+pkgname = piximan-bin

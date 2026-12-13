@@ -1,0 +1,34 @@
+pkgbase = libsignal-client
+	pkgdesc = Library for the Signal Protocol.
+	pkgver = 0.108.8
+	pkgrel = 1
+	url = https://github.com/signalapp/libsignal
+	arch = i686
+	arch = x86_64
+	arch = armv6h
+	arch = armv7h
+	arch = aarch64
+	license = AGPL-3.0-only
+	checkdepends = cargo
+	makedepends = cargo
+	makedepends = gradle
+	makedepends = git
+	makedepends = zip
+	makedepends = protobuf
+	makedepends = cmake
+	makedepends = clang
+	makedepends = java-environment=25
+	makedepends = python
+	depends = gcc-libs
+	depends = java-runtime
+	options = !lto
+	source = libsignal-0.108.8.tar.gz::https://github.com/signalapp/libsignal/archive/refs/tags/v0.108.8.tar.gz
+	source = boring::git+https://github.com/signalapp/boring
+	source = curve25519-dalek::git+https://github.com/signalapp/curve25519-dalek
+	source = SparsePostQuantumRatchet.git::git+https://github.com/signalapp/SparsePostQuantumRatchet.git
+	sha512sums = fa1fd8da0f56427feb866ce66ba501065a3bf159b1104be4da5b541f099db4d29b4a57f35fb2631986aec9cc4dfc24466096fcecd1d906562b92ec31329ccff9
+	sha512sums = SKIP
+	sha512sums = SKIP
+	sha512sums = SKIP
+
+pkgname = libsignal-client

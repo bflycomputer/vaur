@@ -1,0 +1,26 @@
+pkgbase = pinch
+	pkgdesc = Small, fast screenshot tool: select an area, annotate it, copy or save (X11 and Wayland)
+	pkgver = 0.2.0
+	pkgrel = 1
+	url = https://github.com/ufna/pinch
+	arch = x86_64
+	license = MIT
+	checkdepends = dbus
+	makedepends = cmake
+	makedepends = qt6-tools
+	depends = qt6-base
+	depends = qt6-wayland
+	depends = wayland
+	depends = kstatusnotifieritem
+	depends = noto-fonts
+	depends = hicolor-icon-theme
+	depends = libgcc
+	depends = libstdc++
+	depends = glibc
+	conflicts = pinch-bin
+	conflicts = pinch-git
+	options = !debug
+	source = https://github.com/ufna/pinch/releases/download/v0.2.0/pinch-0.2.0.tar.gz
+	sha256sums = d17b3a502150639af5298fc24863ecbb8513792a7ec3e667480f654aa5778f98
+
+pkgname = pinch

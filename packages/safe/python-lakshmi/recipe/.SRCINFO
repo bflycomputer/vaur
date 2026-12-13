@@ -1,0 +1,25 @@
+pkgbase = python-lakshmi
+	pkgdesc = Investing library and command-line interface (lak) inspired by the Bogleheads philosophy
+	pkgver = 3.2.0
+	pkgrel = 1
+	url = https://github.com/sarvjeets/lakshmi
+	arch = any
+	license = MIT
+	makedepends = python-build
+	makedepends = python-installer
+	makedepends = python-setuptools
+	makedepends = python-wheel
+	depends = python
+	depends = python-click
+	depends = python-curl_cffi
+	depends = python-ibonds
+	depends = python-numpy
+	depends = python-pyxirr
+	depends = python-yaml
+	depends = python-requests
+	depends = python-tabulate
+	depends = python-yfinance
+	source = https://files.pythonhosted.org/packages/source/l/lakshmi/lakshmi-3.2.0.tar.gz
+	sha256sums = 9a7257f31a29e4a7f3dbed1982d47ba2d27e0a8d1ecdbf506bf995fbcfe91850
+
+pkgname = python-lakshmi

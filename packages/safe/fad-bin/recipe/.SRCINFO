@@ -1,0 +1,16 @@
+pkgbase = fad-bin
+	pkgdesc = Upload, download, and install APK/AAB releases on Firebase App Distribution
+	pkgver = 0.1.5
+	pkgrel = 1
+	url = https://github.com/ntsk/fad
+	arch = x86_64
+	arch = aarch64
+	license = MIT
+	provides = fad
+	conflicts = fad
+	source_x86_64 = fad-0.1.5-x86_64.tar.gz::https://github.com/ntsk/fad/releases/download/v0.1.5/fad-v0.1.5-x86_64-unknown-linux-gnu.tar.gz
+	sha256sums_x86_64 = 28370356f4d1959be145159490acbe53f1bfcc3ca49874255215831132676f27
+	source_aarch64 = fad-0.1.5-aarch64.tar.gz::https://github.com/ntsk/fad/releases/download/v0.1.5/fad-v0.1.5-aarch64-unknown-linux-gnu.tar.gz
+	sha256sums_aarch64 = c68a5597b74729f1e355e5e48d1b3680ca88d050f0eeabaaf0ee8cc47be80d18
+
+pkgname = fad-bin

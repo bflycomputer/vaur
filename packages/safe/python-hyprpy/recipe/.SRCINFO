@@ -1,0 +1,16 @@
+pkgbase = python-hyprpy
+	pkgdesc = Python bindings for Hyprland
+	pkgver = 0.2.1
+	pkgrel = 1
+	url = https://github.com/ulinja/hyprpy
+	arch = x86_64
+	license = MIT
+	makedepends = python-build
+	makedepends = python-installer
+	depends = python
+	depends = python-pydantic
+	options = !debug
+	source = python-hyprpy-0.2.1.tar.gz::https://github.com/ulinja/hyprpy/archive/refs/tags/v0.2.1.tar.gz
+	sha512sums = 27d17c4456195ecb790e8d326dfda83fbba2953ff864f4e1b0781232a7c4b16b4c0afbc516283c4e41031b926ad764c39cca3a4a257187b33acf2fa0ccc7eb59
+
+pkgname = python-hyprpy

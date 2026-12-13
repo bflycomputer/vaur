@@ -1,0 +1,16 @@
+pkgbase = pkglint-bin
+	pkgdesc = Linter for Arch Linux PKGBUILDs
+	pkgver = 1.7.4
+	pkgrel = 1
+	url = https://github.com/jmelahman/pkglint
+	arch = x86_64
+	arch = aarch64
+	license = GPL-3.0
+	provides = pkglint
+	conflicts = pkglint
+	source_x86_64 = https://github.com/jmelahman/pkglint/releases/download/v1.7.4/pkglint_1.7.4_linux_amd64.tar.gz
+	sha256sums_x86_64 = 068fed3f5ca63274824b7824a6887b0e85e5853fc87976ffd2a68888f3d3fe8a
+	source_aarch64 = https://github.com/jmelahman/pkglint/releases/download/v1.7.4/pkglint_1.7.4_linux_arm64.tar.gz
+	sha256sums_aarch64 = 1c3d8e2d592f504e68b631367ae731464529f4a1bf50b48bb7de2d8d77f861eb
+
+pkgname = pkglint-bin

@@ -1,0 +1,16 @@
+pkgbase = make-lvm-snapshot
+	pkgdesc = Make a consistent LVM snapshot of the root volume
+	pkgver = 0.3.3
+	pkgrel = 1
+	url = https://gitlab.com/Marcool04/make-lvm-snapshot/
+	arch = any
+	license = GPL-3.0-or-later
+	depends = bc
+	depends = bash
+	depends = jq
+	depends = lvm2
+	backup = etc/default/make-lvm-snapshot
+	source = https://gitlab.com/Marcool04/make-lvm-snapshot//-/archive/0.3.3/make-lvm-snapshot-0.3.3.tar.gz
+	sha256sums = 4f65678e22c4c994d3e0933342694edf3ba85d3e5efa14ec0936f5c1da05f1fc
+
+pkgname = make-lvm-snapshot

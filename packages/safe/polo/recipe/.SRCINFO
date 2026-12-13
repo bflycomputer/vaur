@@ -1,0 +1,37 @@
+pkgbase = polo
+	pkgdesc = Window manager, compositor, and session authority for the MATE Wayland desktop
+	pkgver = 1.2.0
+	pkgrel = 1
+	url = https://github.com/KeremSoke/polo/
+	arch = x86_64
+	license = GPL-3.0-or-later
+	makedepends = vala
+	makedepends = meson
+	makedepends = wayland-protocols
+	depends = gtk3
+	depends = gtk-layer-shell
+	depends = wayland
+	depends = libxkbcommon
+	depends = libinput
+	depends = libevdev
+	depends = seatd
+	depends = systemd
+	depends = libdisplay-info
+	depends = lcms2
+	depends = libcanberra
+	depends = libsm
+	depends = libice
+	depends = mate-desktop>=1.29.4
+	depends = mate-session-manager>=1.29.0
+	depends = libpulse
+	depends = python-xlib
+	depends = python-pyyaml
+	depends = json-glib
+	depends = xdg-desktop-portal-gtk
+	optdepends = xdg-desktop-portal-wlr: screen sharing
+	optdepends = xorg-xwayland: X11 applications
+	optdepends = mate-utils>=1.29.0: screenshots
+	source = polo-1.2.0.tar.xz::https://github.com/KeremSoke/polo//releases/download/v1.2.0/polo-1.2.0.tar.xz
+	sha256sums = f3bcff572361cc6d90f7f0b695fa19d063c45d746559e48958920d8db7b09ab2
+
+pkgname = polo

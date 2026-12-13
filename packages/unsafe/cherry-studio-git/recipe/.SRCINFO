@@ -1,0 +1,34 @@
+pkgbase = cherry-studio-git
+	pkgdesc = AI productivity studio with smart chat, autonomous agents, and 300+ assistants. Unified access to frontier LLMs.
+	pkgver = 2.2.7.r76.g6e43c77
+	pkgrel = 1
+	url = https://cherryai.com/
+	arch = any
+	license = AGPL-3.0-or-later
+	license = LicenseRef-custom
+	makedepends = gendesk
+	makedepends = npm
+	makedepends = nvm
+	makedepends = git
+	makedepends = pnpm
+	makedepends = jq
+	makedepends = imagemagick
+	depends = electron45
+	depends = libevdev
+	depends = python
+	depends = python-yaml
+	depends = nodejs
+	depends = bun
+	depends = ripgrep
+	depends = uv
+	depends = mise
+	provides = cherry-studio=2.2.7
+	conflicts = cherry-studio
+	source = cherry-studio.git::git+https://github.com/CherryHQ/cherry-studio
+	source = cherry-studio.js
+	source = cherry-studio.sh
+	sha256sums = SKIP
+	sha256sums = a110ef36cd7a1bedb46b8d137f3a5e273d11c78cc1d24ce78983319ae70fa218
+	sha256sums = 739eaf5396ac7f1373d907904f068e8a10a18ef91af7c35ca05adbff46322c97
+
+pkgname = cherry-studio-git

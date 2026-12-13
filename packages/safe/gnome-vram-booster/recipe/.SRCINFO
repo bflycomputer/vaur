@@ -1,0 +1,18 @@
+pkgbase = gnome-vram-booster
+	pkgdesc = Dynamic VRAM prioritization for GNOME
+	pkgver = 0.7.5
+	pkgrel = 1
+	url = https://github.com/sachesi/gnome-vram-booster
+	arch = x86_64
+	arch = aarch64
+	license = GPL-3.0-or-later
+	makedepends = cargo
+	makedepends = glib2
+	depends = dmemcg-booster
+	depends = libgcc
+	depends = glibc
+	optdepends = gnome-shell: the extension that reports the focused window
+	source = gnome-vram-booster-0.7.5.tar.gz::https://github.com/sachesi/gnome-vram-booster/archive/v0.7.5/gnome-vram-booster-0.7.5.tar.gz
+	sha256sums = ed7de12fa57d14626561c677369f610ca8a49e08cddcc5d6491fa887b253c534
+
+pkgname = gnome-vram-booster

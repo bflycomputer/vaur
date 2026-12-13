@@ -1,0 +1,23 @@
+pkgbase = youplaytx
+	pkgdesc = A full-screen, dual-pane YouTube audio player for the terminal
+	pkgver = 0.5.4
+	pkgrel = 1
+	url = https://codeberg.org/ProfP303/youplaytx
+	arch = any
+	license = GPL-3.0-or-later
+	makedepends = python-build
+	makedepends = python-installer
+	makedepends = python-wheel
+	makedepends = python-setuptools
+	depends = python
+	depends = mpv
+	depends = python-mpv
+	depends = yt-dlp
+	depends = python-textual
+	depends = python-pyperclip
+	depends = python-platformdirs
+	depends = python-tomli-w
+	source = youplaytx-0.5.4.tar.gz::https://codeberg.org/ProfP303/youplaytx/archive/v0.5.4.tar.gz
+	sha256sums = 6e5d8e22707b5ee6b61ac1c41a9ba0121b9cb1903af1f69ee8a1b639b83e4e20
+
+pkgname = youplaytx

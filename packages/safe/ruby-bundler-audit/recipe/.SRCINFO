@@ -1,0 +1,16 @@
+pkgbase = ruby-bundler-audit
+	pkgdesc = Patch-level verification for Bundler
+	pkgver = 0.9.3
+	pkgrel = 1
+	url = https://github.com/rubysec/bundler-audit#readme
+	arch = any
+	license = GPL-3.0+
+	depends = ruby
+	depends = ruby-thor
+	depends = ruby-bundler
+	noextract = bundler-audit-0.9.3.gem
+	options = !emptydirs
+	source = https://rubygems.org/downloads/bundler-audit-0.9.3.gem
+	sha1sums = 0c5e4b81a175877fcd0484073a07ea59863ef372
+
+pkgname = ruby-bundler-audit

@@ -1,0 +1,58 @@
+# Maintainer: rilian-la-te <ria.freelander@gmail.com>
+
+_pkgbase=vala-panel-appmenu
+pkgname=vala-panel-appmenu-xfce-git
+pkgver=26.11.1.r83.g10f8d5f
+pkgrel=1
+pkgdesc="AppMenu (Global Menu) plugin for xfce4-panel"
+url="https://gitlab.com/vala-panel-project/vala-panel-appmenu"
+arch=('i686' 'x86_64')
+license=('LGPL3')
+
+_opts=(
+  --prefix=/usr
+  --libdir=lib
+  --libexecdir=lib
+  -Dauto_features=disabled
+  -Dsystem-lib=enabled
+)
+
+makedepends=('meson' 'vala' 'git' 'glib2-devel')
+depends=(
+  'gtk3'
+  'xfce4-panel>=4.11.2'
+  'xfconf'
+  'vala-panel-appmenu-glib-git'
+  'appmenu-glib-translator'
+)
+optdepends=(
+  'appmenu-gtk-module: for gtk2/gtk3 menus'
+  'vala-panel-appmenu-registrar: for DBusMenu registrar'
+  'jayatana: for Java applications support'
+  'appmenu-qt4: for qt4 menus'
+)
+conflicts=('vala-panel-appmenu-xfce')
+provides=("vala-panel-appmenu-xfce=${pkgver}")
+
+source=("git+https://gitlab.com/vala-panel-project/${_pkgbase}.git")
+sha256sums=('SKIP')
+
+pkgver() {
+  cd "${srcdir}/${_pkgbase}"
+  ( set -o pipefail
+    git describe --long --tags 2>/dev/null | sed 's/\([^-]*-g\)/r\1/;s/-/./g' ||
+    printf "r%s.%s" "$(git rev-list --count HEAD)" "$(git rev-parse --short HEAD)"
+  )
+}
+
+build() {
+  meson setup build "${srcdir}/${_pkgbase}" "${_opts[@]}" -Dxfce=enabled
+  meson compile -C build
+}
+
+package() {
+  DESTDIR="${pkgdir}" meson install -C build
+
+  rm -rf "${pkgdir}/usr/share/doc" \
+         "${pkgdir}/usr/share/licenses"
+}

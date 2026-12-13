@@ -1,0 +1,17 @@
+pkgbase = xr0
+	pkgdesc = A verifier for C that aims to guarantee the safety of C programs at compile time
+	pkgver = 0.18.0
+	pkgrel = 1
+	url = https://github.com/xr0-org/xr0
+	arch = any
+	license = Apache-2.0
+	makedepends = gcc
+	makedepends = git
+	makedepends = make
+	provides = xr0
+	options = !buildflags
+	options = !makeflags
+	source = https://github.com/xr0-org/xr0/archive/refs/tags/v0.18.0.zip
+	sha256sums = SKIP
+
+pkgname = xr0

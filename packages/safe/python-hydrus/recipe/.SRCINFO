@@ -1,0 +1,17 @@
+pkgbase = python-hydrus
+	pkgdesc = Python module implementing the Hydrus API.
+	pkgver = 5.4.0
+	pkgrel = 1
+	url = https://gitlab.com/cryzed/hydrus-api
+	arch = any
+	license = AGPL-3.0-or-later
+	makedepends = python-build
+	makedepends = python-installer
+	makedepends = python-wheel
+	makedepends = python-poetry-core
+	depends = python
+	depends = python-requests
+	source = python-hydrus-5.4.0.tar.gz::https://gitlab.com/cryzed/hydrus-api/-/archive/v5.4.0/hydrus-api-v5.4.0.tar.gz
+	sha512sums = 7e4a4463bd7572ff2afab4ce358d070ed8d591c38f97bc23c5eebd22e3e74c22800ad1deacb8b91e611f9fdaf425c3441cfa7e0697f8d2d6defe9bbb15d8453a
+
+pkgname = python-hydrus

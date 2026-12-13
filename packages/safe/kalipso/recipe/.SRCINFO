@@ -1,0 +1,27 @@
+pkgbase = kalipso
+	pkgdesc = Teleprompter that keeps your place: follows your voice on your computer, scrolls at a steady pace or waits for your pedal
+	pkgver = 3.3
+	pkgrel = 1
+	url = https://sansevieria-ou.github.io/kalipso/
+	arch = x86_64
+	license = LicenseRef-SANSEVIERIA-1.0
+	license = AGPL-3.0-or-later
+	makedepends = cmake
+	makedepends = ninja
+	makedepends = python
+	makedepends = qt6-tools
+	depends = glibc
+	depends = hicolor-icon-theme
+	depends = libgcc
+	depends = libpipewire
+	depends = libstdc++
+	depends = pipewire
+	depends = qt6-base
+	depends = qt6-svg
+	optdepends = plasma-workspace: the Plasma widget and the KWin script
+	optdepends = gnome-shell: the GNOME Shell extension
+	optdepends = xdg-desktop-portal: reader colours from the window behind
+	source = kalipso-3.3.tar.gz::https://github.com/SANSEVIERIA-OU/kalipso/archive/refs/tags/v3.3.tar.gz
+	sha256sums = 16ff06a2cb3683b9e154440329e200cd5968be6672c6705b113c47f63e8c738a
+
+pkgname = kalipso

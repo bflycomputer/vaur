@@ -1,0 +1,23 @@
+pkgbase = quark-quick-access-bin
+	pkgdesc = Quick access application for Proton Pass using pass-cli
+	pkgver = 0.2.8
+	pkgrel = 1
+	url = https://github.com/umtdg/quark
+	arch = x86_64
+	license = MIT
+	depends = cairo
+	depends = desktop-file-utils
+	depends = gdk-pixbuf2
+	depends = glib2
+	depends = gtk3
+	depends = hicolor-icon-theme
+	depends = libsoup3
+	depends = pango
+	depends = webkit2gtk-4.1
+	depends = proton-pass-cli-bin
+	options = !strip
+	options = !emptydirs
+	source = https://github.com/umtdg/quark/releases/download/v0.2.8/Quark_0.2.8_amd64.deb
+	sha256sums = ba16d5698e535a9cbd0af033b6ef2c90f58a8cec11426b4d22f0226d6c497323
+
+pkgname = quark-quick-access-bin

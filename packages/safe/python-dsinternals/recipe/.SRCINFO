@@ -1,0 +1,20 @@
+pkgbase = python-dsinternals
+	pkgdesc = Python library containing necessary components to interact with Active Directory.
+	pkgver = 1.2.5
+	pkgrel = 1
+	url = https://github.com/p0dalirius/pydsinternals
+	arch = any
+	license = MIT
+	makedepends = python-build
+	makedepends = python-wheel
+	makedepends = python-installer
+	makedepends = python-setuptools
+	makedepends = git
+	depends = python>=3.4
+	depends = python-pyopenssl
+	depends = python-pycryptodome
+	source = dsinternals::git+https://github.com/p0dalirius/pydsinternals?signed#commit=23b93770731fa83ae164d5f6b159148075d3730a
+	validpgpkeys = 1E9ED6000B97C180E3054AAA486041AD6E31728F
+	b2sums = bb612e3012b8a6e36192fd7ddc16319c0410df0eebe2b0005a81b5780cfa9fe7ed3e8d16e00bb24600955e7127533905cb69412181e02ed044881f4de80bc406
+
+pkgname = python-dsinternals

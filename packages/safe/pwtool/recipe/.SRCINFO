@@ -1,0 +1,14 @@
+pkgbase = pwtool
+	pkgdesc = pwtool, default generated password set is copy/paste friendly without extended characters that would break the default copy selection you get when double-clicking a word
+	pkgver = 0.11.0
+	pkgrel = 1
+	url = https://gitlab.com/edneville/pwtool
+	arch = any
+	license = GPL3
+	makedepends = cargo
+	makedepends = git
+	depends = gcc-libs
+	source = https://gitlab.com/edneville/pwtool/-/archive/v0.11.0/pwtool-v0.11.0.tar.gz
+	sha512sums = 54ea9b1d464632e52a24ce4ec769bc90f63d624aa0c92eea2ab5c0a611cdbf67fcc8764e5b7803706043756705681e988bc1332ef9f7de17356db241d82feb6e
+
+pkgname = pwtool

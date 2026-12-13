@@ -1,0 +1,17 @@
+pkgbase = obs-aitum-multistream-bin
+	pkgdesc = OBS Studio plugin to multistream by aitum
+	pkgver = 1.0.10
+	pkgrel = 1
+	url = https://github.com/Aitum/obs-aitum-multistream
+	arch = x86_64
+	groups = obs-aitum-plugins
+	license = GPL2
+	depends = obs-studio>=33.0.0
+	provides = obs-aitum-multistream
+	conflicts = obs-aitum-multistream
+	conflicts = obs-plugin-aitum-multistream-git
+	source = https://github.com/Aitum/obs-aitum-multistream/releases/download/1.0.10/aitum-multistream-linux-gnu.deb
+	sha512sums = 39f3fb160992a4dda6a07e1cc1e3bd734c0826625b2a04cf2310230329406d5a40575354432bd30d3b8db1dba921a21295222992c9fa68ea141c65472ace84e4
+	b2sums = abaf0c16b533d6bdb68c99c5e2b00b470f367e5f49d9a416a4ebf13742c340773412034117dd097689f582a7bfbb329c1976c65e85beeffb0f088df349a04328
+
+pkgname = obs-aitum-multistream-bin

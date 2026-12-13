@@ -1,0 +1,18 @@
+pkgbase = sang
+        pkgdesc = Sang is not GRUB
+        pkgver = 0.0.4
+        pkgrel = 1
+        url = https://github.com/woowgers/sang
+        arch = any
+        license = WTFPL
+        depends = polkit
+        depends = systemd
+        depends = efibootmgr
+        depends = nushell
+        depends = zenity
+        depends = jq
+        depends = jc
+        source = sang-v0.0.4.tar.gz::https://github.com/woowgers/sang/archive/0.0.4.tar.gz
+        sha256sums = 958dd02aaa07ff404ac184a1a248710fb585b7666e30b120460dd206dd3efa12
+
+pkgname = sang

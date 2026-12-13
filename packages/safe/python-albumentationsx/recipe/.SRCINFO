@@ -1,0 +1,29 @@
+pkgbase = python-albumentationsx
+	pkgdesc = Fast image augmentation library and easy to use wrapper around other libraries
+	pkgver = 2.7.2
+	pkgrel = 1
+	url = https://github.com/albumentations-team/albumentationsx
+	arch = any
+	license = AGPL-3.0
+	makedepends = python-build
+	makedepends = python-installer
+	makedepends = python-setuptools
+	makedepends = python-wheel
+	makedepends = python-hatchling
+	depends = python-albucore
+	depends = python-numkong
+	depends = python-numpy
+	depends = python-opencv
+	depends = python-pydantic
+	depends = python-scipy
+	depends = python-stringzilla
+	depends = python-typing_extensions
+	depends = python-yaml
+	optdepends = python-pytorch: for transforms from pytorch
+	optdepends = python-torchvision: for transforms from torchvision
+	provides = python-albumentations=2.7.2
+	conflicts = python-albumentations
+	source = AlbumentationsX-2.7.2.tar.gz::https://github.com/albumentations-team/albumentationsx/archive/2.7.2.tar.gz
+	sha512sums = 7e13138c6cc7c859606b0863e8107dee016ba40ed6f05fb9623f2ed22565b87fa19ead2dcd660f0c23bd6ebf0aefc2ad35d1c64c91e104ae5f7df2e224e4945d
+
+pkgname = python-albumentationsx

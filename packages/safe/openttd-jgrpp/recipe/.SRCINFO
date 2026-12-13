@@ -1,0 +1,24 @@
+pkgbase = openttd-jgrpp
+	pkgdesc = Engine for running Transport Tycoon Deluxe with JGR's patch pack
+	pkgver = 0.74.0
+	pkgrel = 1
+	url = https://github.com/JGRennison/OpenTTD-patches
+	arch = i686
+	arch = x86_64
+	arch = aarch64
+	license = GPL-2.0-only
+	makedepends = cmake
+	depends = fluidsynth
+	depends = fontconfig
+	depends = hicolor-icon-theme
+	depends = lzo
+	depends = sdl2-compat
+	optdepends = openttd-jgrpp-opengfx: free graphics
+	optdepends = openttd-jgrpp-opensfx: free sound set
+	optdepends = openttd-jgrpp-openmsx: free music set
+	provides = openttd-jgrpp
+	conflicts = openttd-jgrpp
+	source = https://github.com/JGRennison/OpenTTD-patches/archive/jgrpp-0.74.0.tar.gz
+	b2sums = 2e537def7ad31af6de07e0ce6a13c667533a03d9f3c7b4cbab5defb00c269721730e4b3e019552a08c4dfebf6d42010ecaeff89929a0fc1090bda4ed83f731a1
+
+pkgname = openttd-jgrpp

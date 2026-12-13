@@ -1,0 +1,27 @@
+pkgbase = perl-net-ssh-perl
+	pkgdesc = Perl client Interface to SSH
+	pkgver = 2.144
+	pkgrel = 2
+	url = https://metacpan.org/release/BDFOY/Net-SSH-Perl-2.144
+	arch = x86_64
+	license = Artistic-1.0-Perl OR GPL-1.0-or-later
+	checkdepends = perl-test-simple
+	makedepends = perl-extutils-makemaker>=6.64
+	makedepends = perl-pathtools
+	depends = perl-crypt-curve25519>=0.05
+	depends = perl-crypt-idea
+	depends = perl-cryptx>=0.032
+	depends = perl-digest-md5
+	depends = perl-file-homedir
+	depends = perl-io
+	depends = perl-math-gmp>=1.04
+	depends = perl-pathtools
+	depends = perl-scalar-list-utils
+	depends = perl-string-crc32>=1.2
+	depends = perl>=5.10.0
+	optdepends = perl-digest-bubblebabble: create bubble-babble fingerprints
+	options = !emptydirs
+	source = https://cpan.metacpan.org/authors/id/B/BD/BDFOY/Net-SSH-Perl-2.144.tar.gz
+	sha256sums = 2b547bba3336ae324a6a23c4a265e01b9b0d6eeaf7a457205c605387d713e93e
+
+pkgname = perl-net-ssh-perl

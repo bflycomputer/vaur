@@ -1,0 +1,27 @@
+pkgbase = openblas-lapack
+	pkgdesc = Optimized BLAS library based on GotoBLAS2 1.13 BSD (providing blas, lapack, and cblas)
+	pkgver = 0.3.34
+	pkgrel = 1
+	url = http://www.openblas.net/
+	arch = x86_64
+	license = BSD
+	makedepends = perl
+	makedepends = gcc-fortran
+	depends = gcc-libs
+	provides = openblas
+	provides = blas=3.12.0
+	provides = lapack=3.12.0
+	provides = cblas=3.12.0
+	provides = lapacke=3.12.0
+	conflicts = openblas
+	conflicts = blas
+	conflicts = lapack
+	conflicts = cblas
+	conflicts = lapacke
+	options = !emptydirs
+	options = !lto
+	options = staticlibs
+	source = OpenBLAS-0.3.34.tar.gz::https://github.com/xianyi/OpenBLAS/releases/download/v0.3.34/OpenBLAS-0.3.34.tar.gz
+	sha256sums = cd7e129868320cc2d033afa920e31202dfe0b8066a5b66661900ccc0f197dfed
+
+pkgname = openblas-lapack

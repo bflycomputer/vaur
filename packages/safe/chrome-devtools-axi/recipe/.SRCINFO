@@ -1,0 +1,15 @@
+pkgbase = chrome-devtools-axi
+	pkgdesc = AXI-compliant chrome-devtools-mcp wrapper with contextual suggestions
+	pkgver = 0.1.46
+	pkgrel = 1
+	url = https://github.com/kunchenguid/chrome-devtools-axi
+	arch = any
+	license = MIT
+	makedepends = npm
+	depends = nodejs
+	depends = chrome-devtools-mcp
+	options = !debug
+	source = chrome-devtools-axi-0.1.46.tgz::https://registry.npmjs.org/chrome-devtools-axi/-/chrome-devtools-axi-0.1.46.tgz
+	sha512sums = 4ba9c542ed7b8648e505d23d79e282cc2ec554ccf2016f64855a4dfe3a6691aea6886ec201bf8c8da196d4de8762b68da70f2bf0fb2a0f853334ea4d1cc4af16
+
+pkgname = chrome-devtools-axi

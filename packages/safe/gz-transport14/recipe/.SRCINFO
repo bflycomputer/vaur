@@ -1,0 +1,23 @@
+pkgbase = gz-transport14
+	pkgdesc = Transport library for component communication based on publication/subscription and service calls.
+	pkgver = 14.4.1
+	pkgrel = 1
+	url = https://github.com/gazebosim/gz-transport
+	arch = any
+	license = Apache-2.0
+	makedepends = cmake
+	makedepends = doxygen
+	makedepends = gz-cmake=4
+	makedepends = pybind11
+	makedepends = util-linux-libs
+	depends = cppzmq
+	depends = gz-msgs=11
+	depends = gz-utils=3
+	depends = protobuf-c
+	depends = protobuf
+	depends = zeromq
+	provides = gz-transport=14
+	source = https://github.com/gazebosim/gz-transport/archive/gz-transport14_14.4.1.tar.gz
+	sha256sums = 7a90a9b587e2773b4ec09cb2bb7df2fa178aabfded8b1782aaa0ed88bbc45bcb
+
+pkgname = gz-transport14

@@ -1,0 +1,21 @@
+pkgbase = bitwarden-cli-bin
+	pkgdesc = The command line vault
+	pkgver = 2026.11.2
+	pkgrel = 1
+	url = https://bitwarden.com
+	arch = x86_64
+	arch = aarch64
+	license = GPL-3.0-only AND LicenseRef-Bitwarden-License-v1.0
+	depends = libgcc
+	depends = libstdc++
+	provides = bitwarden-cli
+	conflicts = bitwarden-cli
+	options = !strip
+	source = LICENSE_BITWARDEN-2026.11.2.txt::https://raw.githubusercontent.com/bitwarden/clients/refs/tags/cli-v2026.11.2/LICENSE_BITWARDEN.txt
+	sha256sums = 955ba776275f22852e50034ca83acff1e9fffea58e7ffde9f5d1b0c6f0bce79a
+	source_x86_64 = https://github.com/bitwarden/clients/releases/download/cli-v2026.11.2/bw-bit-linux-2026.11.2.zip
+	sha256sums_x86_64 = 977bd4e52e0164285cd0567fc1767d5ce768eb325ca3cf6fde07ae0782f480c1
+	source_aarch64 = https://github.com/bitwarden/clients/releases/download/cli-v2026.11.2/bw-bit-linux-arm64-2026.11.2.zip
+	sha256sums_aarch64 = 194bb99a8c676440568a432d7411268e4cab5f8eed5a72facf21645f6f2e8730
+
+pkgname = bitwarden-cli-bin

@@ -1,0 +1,17 @@
+pkgbase = aimp-skin-a700
+	pkgdesc = AIMP skin: A700 2011-05-31 (by Artego)
+	pkgver = 20261014
+	pkgrel = 1
+	url = https://github.com/badcast/aimpskins
+	arch = any
+	license = custom
+	groups = AIMP_Skins
+	makedepends = libarchive
+	depends = aimp
+	noextract = aimp-skin-a700-138.archive
+	options = !strip
+	options = !debug
+	source = aimp-skin-a700-138.archive::https://aimp.ru/?do=catalog.download&id=138
+	sha256sums = SKIP
+
+pkgname = aimp-skin-a700

@@ -1,0 +1,23 @@
+pkgbase = azion-cli-bin
+	pkgdesc = Efficient creation and management of applications on Azion Edge Platform
+	pkgver = 4.29.0
+	pkgrel = 1
+	url = https://github.com/aziontech/azion
+	arch = x86_64
+	arch = aarch64
+	arch = i686
+	arch = armv7h
+	license = MIT
+	depends = glibc
+	provides = azion-cli
+	conflicts = azion-cli
+	source_x86_64 = azion-cli-bin-4.29.0-x86_64.zip::https://github.com/aziontech/azion/releases/download/4.29.0/azion_4.29.0_linux_amd64.zip
+	sha256sums_x86_64 = c5ad74e55e97d993157a7ec8cdf49fe289bc64272e2ee35b53f9226fa4c80074
+	source_aarch64 = azion-cli-bin-4.29.0-aarch64.zip::https://github.com/aziontech/azion/releases/download/4.29.0/azion_4.29.0_linux_arm64.zip
+	sha256sums_aarch64 = 13f99d9bf533fc48a9da2affedf2af455b5819876688a32fb668e3eb81971a43
+	source_i686 = azion-cli-bin-4.29.0-i686.zip::https://github.com/aziontech/azion/releases/download/4.29.0/azion_4.29.0_linux_386.zip
+	sha256sums_i686 = fc95759acc1522000ed6503d19c5af6e114912ebddf2e6b7b86afbb1fe69f8a8
+	source_armv7h = azion-cli-bin-4.29.0-armv7h.zip::https://github.com/aziontech/azion/releases/download/4.29.0/azion_4.29.0_linux_armv7.zip
+	sha256sums_armv7h = d4454eaf7de373182213e12e45eb4d9202afc773b89b52c965eec6eb02c94458
+
+pkgname = azion-cli-bin

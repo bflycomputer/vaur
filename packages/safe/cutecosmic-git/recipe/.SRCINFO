@@ -1,0 +1,30 @@
+pkgbase = cutecosmic-git
+	pkgdesc = Qt platform theme for the COSMIC™ Desktop environment
+	pkgver = 0.2.0.r12.g707244c
+	pkgrel = 1
+	url = https://github.com/IgKh/cutecosmic
+	arch = x86_64
+	license = GPL-3.0-or-later
+	makedepends = cargo
+	makedepends = cmake
+	makedepends = corrosion
+	makedepends = git
+	makedepends = union
+	depends = libgcc
+	depends = libstdc++
+	depends = qt6-base
+	depends = qt6-declarative
+	source = git+https://github.com/IgKh/cutecosmic.git
+	sha256sums = SKIP
+
+pkgname = cutecosmic-git
+	optdepends = cutecosmic-union-git: KDE Union plugin
+	provides = cutecosmic
+	conflicts = cutecosmic
+
+pkgname = cutecosmic-union-git
+	pkgdesc = CuteCosmic KDE Union plugin
+	depends = cutecosmic-git
+	depends = union
+	provides = cutecosmic-union
+	conflicts = cutecosmic-union

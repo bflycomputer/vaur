@@ -1,0 +1,24 @@
+pkgbase = mailove-git
+	pkgdesc = The fast KDE-only email client
+	pkgver = 3.5.r2.gcacf998
+	pkgrel = 1
+	url = https://github.com/nekromoff/mailove
+	arch = any
+	license = LGPL-3.0
+	makedepends = git
+	makedepends = cmake
+	makedepends = make
+	makedepends = vulkan-headers
+	makedepends = svgo
+	depends = qt6-webengine
+	depends = qtkeychain-qt6
+	depends = kimap
+	depends = kmime
+	depends = ksmtp
+	depends = kcoreaddons
+	depends = qgpgme
+	depends = libglvnd
+	source = git+https://github.com/nekromoff/mailove.git
+	sha256sums = SKIP
+
+pkgname = mailove-git

@@ -1,0 +1,22 @@
+pkgbase = dbt-core
+	pkgdesc = Tool for data analysts to build analytics the way engineers build applications
+	pkgver = 2.0.15
+	pkgrel = 1
+	url = https://www.getdbt.com/
+	arch = x86_64
+	arch = aarch64
+	license = Apache-2.0
+	makedepends = cargo
+	makedepends = protobuf
+	makedepends = python-build
+	makedepends = python-installer
+	makedepends = python-maturin
+	makedepends = python-wheel
+	depends = python
+	depends = python-mashumaro
+	depends = python-msgpack
+	options = !lto
+	source = dbt-core-2.0.15.tar.gz::https://github.com/dbt-labs/dbt-core/archive/v2.0.15.tar.gz
+	b2sums = b84b2dc2ac29db2dc6330a989d378c1afbcc5bead88b72ca86c835a8f312d228fded525f38e2c9fc0f2de63e371b45dd09942164f5195842bdb1deb1dd0dbc01
+
+pkgname = dbt-core

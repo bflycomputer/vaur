@@ -1,0 +1,18 @@
+## 2026-09-11  SARBS
+
+post_install() {
+  printf ':: sarbs-dotfiles-git: Die Dotfiles liegen als Vorlage in /etc/skel.\n'
+  printf ':: Neue Nutzer (z. B. „useradd -m“) erhalten sie automatisch ins\n'
+  printf ':: Home-Verzeichnis kopiert.\n'
+}
+
+post_upgrade() {
+  printf ':: sarbs-dotfiles-git: Die Dotfiles in /etc/skel wurden aktualisiert.\n'
+  printf ':: Bestehende Home-Verzeichnisse bleiben unverändert; nur neu\n'
+  printf ':: angelegte Nutzer erhalten den aktuellen Stand.\n'
+}
+
+post_remove() {
+  printf ':: sarbs-dotfiles-git: /etc/skel wurde wieder bereinigt.\n'
+  printf ':: Bestehende Home-Verzeichnisse bleiben unverändert.\n'
+}

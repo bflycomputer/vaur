@@ -1,0 +1,24 @@
+pkgbase = yaoc-git
+	pkgdesc = Yet Another OpenAI CLI: A simple, feature-rich OpenAI client, with tools and vision.
+	pkgver = r22.395b5f7
+	pkgrel = 1
+	url = https://github.com/doryiii/yaoc
+	arch = any
+	license = GPL-3.0-only
+	makedepends = git
+	makedepends = python-build
+	makedepends = python-installer
+	makedepends = python-setuptools
+	makedepends = python-wheel
+	depends = python
+	depends = python-html2text
+	depends = python-rich
+	depends = python-termcolor
+	depends = python-requests
+	depends = python-pydantic
+	provides = yaoc
+	conflicts = yaoc
+	source = git+https://github.com/doryiii/yaoc.git
+	sha256sums = SKIP
+
+pkgname = yaoc-git

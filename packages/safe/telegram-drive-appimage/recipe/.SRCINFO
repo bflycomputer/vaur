@@ -1,0 +1,27 @@
+pkgbase = telegram-drive-appimage
+	pkgdesc = Turn your Telegram account into an unlimited, secure cloud storage drive (from AppImage)
+	pkgver = 4.2.1
+	pkgrel = 1
+	url = https://github.com/caamer20/Telegram-Drive
+	arch = x86_64
+	license = LicenseRef-Upstream-Unspecified
+	makedepends = squashfs-tools
+	depends = cairo
+	depends = dbus
+	depends = gdk-pixbuf2
+	depends = glib2
+	depends = gtk3
+	depends = hicolor-icon-theme
+	depends = libayatana-appindicator
+	depends = libsoup3
+	depends = webkit2gtk-4.1
+	optdepends = ffmpeg: HLS media transcoding
+	optdepends = gnome-keyring: persistent credential storage
+	options = !strip
+	options = !debug
+	source = telegram-drive-appimage-4.2.1.AppImage::https://github.com/caamer20/Telegram-Drive/releases/download/v4.2.1/Telegram.Drive_4.2.1_amd64.AppImage
+	source = LICENSE::https://raw.githubusercontent.com/caamer20/Telegram-Drive/v4.2.1/packaging/arch/UPSTREAM-LICENSE-NOTICE
+	sha256sums = 994546caa2ca92e6e2b8e0075ee299a11e55dabc02798d7e9604cdd9150d3d37
+	sha256sums = 164994ae2a66a7215deca4a6ebf5822cc1d67737c5c1e1ba2f32b28016e0d6fb
+
+pkgname = telegram-drive-appimage

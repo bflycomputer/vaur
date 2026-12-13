@@ -1,0 +1,13 @@
+pkgbase = hsinstall
+	pkgdesc = Deploy Haskell software for installation
+	pkgver = 3.2
+	pkgrel = 1
+	url = https://codeberg.org/dinofp/hsinstall
+	arch = x86_64
+	license = ISC
+	depends = fuse2
+	options = !strip
+	source = https://codeberg.org/dinofp/hsinstall/releases/download/3.2/hsinstall-3.2-x86_64.AppImage
+	sha256sums = 042598f2c65af26bcdb1686ebffbedaa8919a7535699dba23b9ba8601231e45b
+
+pkgname = hsinstall

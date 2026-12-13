@@ -1,4 +1,0 @@
-post_remove() {
-  getent passwd ptokax &>/dev/null && userdel ptokax >/dev/null
-  true
-}

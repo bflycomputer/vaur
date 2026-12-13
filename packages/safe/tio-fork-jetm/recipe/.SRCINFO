@@ -1,0 +1,18 @@
+pkgbase = tio-fork-jetm
+	pkgdesc = Serial device I/O tool - fork with socket client mode and RFC 2217
+	pkgver = 3.9.r103.g543107c
+	pkgrel = 1
+	url = https://github.com/jetm/tio
+	arch = x86_64
+	license = GPL-2.0-or-later
+	makedepends = git
+	makedepends = meson
+	makedepends = pkgconf
+	depends = glib2
+	depends = lua
+	provides = tio=3.9
+	conflicts = tio
+	source = tio::git+https://github.com/jetm/tio.git#commit=543107cf9f1f4bec993355e9e0d3ecbd2d42f715
+	sha256sums = SKIP
+
+pkgname = tio-fork-jetm

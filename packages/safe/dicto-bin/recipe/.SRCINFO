@@ -1,0 +1,20 @@
+pkgbase = dicto-bin
+	pkgdesc = Minimal native dictionary app for MDX/MDD files
+	pkgver = 0.6.4
+	pkgrel = 1
+	url = https://github.com/logi-camp/dicto
+	arch = x86_64
+	license = AGPL-3.0-or-later
+	depends = gtk3
+	depends = alsa-lib
+	depends = libxkbcommon
+	depends = xdotool
+	depends = hicolor-icon-theme
+	optdepends = vulkan-driver: GPU rendering
+	optdepends = vulkan-intel: Intel GPU support
+	provides = dicto
+	conflicts = dicto
+	source_x86_64 = https://github.com/logi-camp/dicto/releases/download/v0.6.4/dicto-v0.6.4-x86_64-unknown-linux-gnu.tar.gz
+	b2sums_x86_64 = 95d6db97b50fb696dbc1e0b337cbdf1c7dc2c441c0cdc0efc9ec91005932931e9adf346ea2e22a80a8a3f002f7c28831ebedd380639292f2ad0337ce5e189e2d
+
+pkgname = dicto-bin

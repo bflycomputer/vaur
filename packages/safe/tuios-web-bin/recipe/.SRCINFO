@@ -1,0 +1,22 @@
+pkgbase = tuios-web-bin
+	pkgdesc = Web terminal server for TUIOS - Serves TUIOS through the browser
+	pkgver = 0.13.3
+	pkgrel = 1
+	url = https://github.com/Gaurav-Gosain/tuios
+	license = MIT
+	conflicts = tuios-web
+	provides = tuios-web
+	arch = aarch64
+	source_aarch64 = tuios-web-bin_0.13.3_aarch64.tar.gz::https://github.com/Gaurav-Gosain/tuios/releases/download/v0.13.3/tuios-web_0.13.3_Linux_arm64.tar.gz
+	sha256sums_aarch64 = 33e3cb960490810d94b52d43e8ca39dafc93d0039d41f338b967f2050dd88f7a
+	arch = armv7h
+	source_armv7h = tuios-web-bin_0.13.3_armv7h.tar.gz::https://github.com/Gaurav-Gosain/tuios/releases/download/v0.13.3/tuios-web_0.13.3_Linux_armv7.tar.gz
+	sha256sums_armv7h = 10879bc72a293ac1bd56605676121e231d421b08b9078e7bb452a0daccce202f
+	arch = i686
+	source_i686 = tuios-web-bin_0.13.3_i686.tar.gz::https://github.com/Gaurav-Gosain/tuios/releases/download/v0.13.3/tuios-web_0.13.3_Linux_i386.tar.gz
+	sha256sums_i686 = 62d823b719cda234f7525a7cab7bb8887164f57dc36c7c824435a3f3abdff64d
+	arch = x86_64
+	source_x86_64 = tuios-web-bin_0.13.3_x86_64.tar.gz::https://github.com/Gaurav-Gosain/tuios/releases/download/v0.13.3/tuios-web_0.13.3_Linux_x86_64.tar.gz
+	sha256sums_x86_64 = 209531f847fdebeee8998ccab00140b6d254218210f452e30bdb770e93a4c1ca
+	
+pkgname = tuios-web-bin

@@ -1,0 +1,217 @@
+#!/bin/bash
+# pacfzf — fzf-based interactive package manager for Arch Linux
+# Usage: pacfzf <command> [options]
+
+VERSION="0.3.0"
+
+# ── config ─────────────────────────────────────────────────────────────────────
+AUR_QUERY_HELPER="yay"
+AUR_INSTALL_HELPER="paru"
+
+CONFIG_FILE="${XDG_CONFIG_HOME:-$HOME/.config}/pacfzf/config"
+[[ -f $CONFIG_FILE ]] && source "$CONFIG_FILE"
+
+_usage() {
+cat <<EOF
+pacfzf $VERSION — fzf-based interactive package manager for Arch Linux
+
+Usage:
+  pacfzf <command>
+
+Commands:
+  install         Browse and install packages from official repositories
+  remove          Browse and remove installed packages from official repositories
+  aur-install     Browse and install packages from the AUR
+  aur-remove      Browse and remove installed AUR/foreign packages
+  info            Browse installed packages and view package details
+  history         Browse the pacman transaction log (most recent first)
+
+Options:
+  -h, --help      Show this help message
+  -V, --version   Show version information
+
+Key bindings (all commands):
+  TAB             Multi-select a package
+  ENTER           Confirm selection and proceed
+  ESC             Cancel
+  ALT-P           Toggle preview pane
+  ALT-B           Toggle PKGBUILD view (aur-install, aur-remove only)
+  ALT-F           Toggle installed files view (info only)
+  ALT-D / ALT-U   Scroll preview down/up (half page)
+  ALT-J / ALT-K   Scroll preview line by line
+
+Configuration:
+  ~/.config/pacfzf/config   Shell config file sourced at startup
+  AUR_QUERY_HELPER          AUR helper for listing/previews (default: yay)
+  AUR_INSTALL_HELPER        AUR helper for install/remove   (default: paru)
+
+Examples:
+  pacfzf install
+  pacfzf remove
+  pacfzf aur-install
+  pacfzf aur-remove
+  pacfzf info
+  pacfzf history
+
+See pacfzf(1) for full documentation.
+EOF
+}
+
+cmd_install() {
+fzf_args=(
+--multi
+--prompt 'Install > '
+--header 'TAB: multi-select  ENTER: install  ESC: cancel  ALT-P: toggle preview'
+--preview 'pacman -Sii {1}'
+--preview-label ' Package Info '
+--preview-label-pos 'bottom'
+--preview-window 'down:65%:wrap'
+--bind 'alt-p:toggle-preview'
+--bind 'alt-d:preview-half-page-down,alt-u:preview-half-page-up'
+--bind 'alt-k:preview-up,alt-j:preview-down'
+--color 'pointer:green,marker:green,header:italic'
+)
+
+pkg_names=$(pacman -Slq | fzf "${fzf_args[@]}")
+
+if [[ -n $pkg_names ]]; then
+echo "$pkg_names" | tr '\n' ' ' | xargs sudo pacman -S --noconfirm
+fi
+}
+
+cmd_remove() {
+fzf_args=(
+--multi
+--prompt 'Remove > '
+--header 'TAB: multi-select  ENTER: remove  ESC: cancel  ALT-P: toggle preview'
+--preview 'pacman -Qi {1}'
+--preview-label ' Package Info '
+--preview-label-pos 'bottom'
+--preview-window 'down:65%:wrap'
+--bind 'alt-p:toggle-preview'
+--bind 'alt-d:preview-half-page-down,alt-u:preview-half-page-up'
+--bind 'alt-k:preview-up,alt-j:preview-down'
+--color 'pointer:red,marker:red,header:italic'
+)
+
+pkg_names=$(pacman -Qqn | fzf "${fzf_args[@]}")
+
+if [[ -n $pkg_names ]]; then
+echo "$pkg_names" | tr '\n' ' ' | xargs sudo pacman -Rns --noconfirm
+fi
+}
+
+cmd_aur_install() {
+fzf_args=(
+--multi
+--prompt 'AUR Install > '
+--header 'TAB: multi-select  ENTER: install  ESC: cancel  ALT-P: info  ALT-B: PKGBUILD'
+--preview "$AUR_QUERY_HELPER -Siia {1}"
+--preview-label ' AUR Package Info '
+--preview-label-pos 'bottom'
+--preview-window 'down:65%:wrap'
+--bind 'alt-p:toggle-preview'
+--bind 'alt-d:preview-half-page-down,alt-u:preview-half-page-up'
+--bind 'alt-k:preview-up,alt-j:preview-down'
+--bind "alt-b:change-preview:$AUR_QUERY_HELPER -Gpa {1} | tail -n +5"
+--bind 'alt-b:+change-preview-label: PKGBUILD '
+--bind "alt-p:change-preview:$AUR_QUERY_HELPER -Siia {1}"
+--bind 'alt-p:+change-preview-label: AUR Package Info '
+--color 'pointer:green,marker:green,header:italic'
+)
+
+pkg_names=$($AUR_QUERY_HELPER -Slqa | fzf "${fzf_args[@]}")
+
+if [[ -n $pkg_names ]]; then
+echo "$pkg_names" | tr '\n' ' ' | xargs $AUR_INSTALL_HELPER -S --noconfirm
+fi
+}
+
+cmd_aur_remove() {
+fzf_args=(
+--multi
+--prompt 'AUR Remove > '
+--header 'TAB: multi-select  ENTER: remove  ESC: cancel  ALT-P: info  ALT-B: PKGBUILD'
+--preview "$AUR_QUERY_HELPER -Qi {1}"
+--preview-label ' Package Info '
+--preview-label-pos 'bottom'
+--preview-window 'down:65%:wrap'
+--bind 'alt-p:toggle-preview'
+--bind 'alt-d:preview-half-page-down,alt-u:preview-half-page-up'
+--bind 'alt-k:preview-up,alt-j:preview-down'
+--bind "alt-b:change-preview:$AUR_QUERY_HELPER -Gpa {1} | tail -n +5"
+--bind 'alt-b:+change-preview-label: PKGBUILD '
+--bind "alt-p:change-preview:$AUR_QUERY_HELPER -Qi {1}"
+--bind 'alt-p:+change-preview-label: Package Info '
+--color 'pointer:red,marker:red,header:italic'
+)
+
+pkg_names=$($AUR_QUERY_HELPER -Qqm | fzf "${fzf_args[@]}")
+
+if [[ -n $pkg_names ]]; then
+echo "$pkg_names" | tr '\n' ' ' | xargs $AUR_INSTALL_HELPER -Rns --noconfirm
+fi
+}
+
+cmd_info() {
+	fzf_args=(
+		--prompt 'Info > '
+		--header 'ALT-F: files  ESC: cancel  ALT-P: toggle preview'
+		--preview 'pacman -Qi {1}'
+		--preview-label ' Package Info '
+		--preview-label-pos 'bottom'
+		--preview-window 'down:65%:wrap'
+		--bind 'alt-p:toggle-preview'
+		--bind 'alt-d:preview-half-page-down,alt-u:preview-half-page-up'
+		--bind 'alt-k:preview-up,alt-j:preview-down'
+		--bind 'alt-f:change-preview:pacman -Ql {1}'
+		--bind 'alt-f:+change-preview-label: Installed Files '
+		--bind 'alt-p:change-preview:pacman -Qi {1}'
+		--bind 'alt-p:+change-preview-label: Package Info '
+		--color 'pointer:cyan,marker:cyan,header:italic'
+	)
+
+	pacman -Qq | fzf "${fzf_args[@]}" > /dev/null
+}
+
+cmd_history() {
+	fzf_args=(
+		--prompt 'History > '
+		--header 'Filter by typing  ESC: cancel  ALT-P: toggle preview'
+		--preview 'echo {}'
+		--preview-label ' Entry Detail '
+		--preview-label-pos 'bottom'
+		--preview-window 'down:25%:wrap'
+		--bind 'alt-p:toggle-preview'
+		--bind 'alt-d:preview-half-page-down,alt-u:preview-half-page-up'
+		--bind 'alt-k:preview-up,alt-j:preview-down'
+		--color 'pointer:yellow,marker:yellow,header:italic'
+		--no-multi
+	)
+
+	grep '\[ALPM\] \(installed\|removed\|upgraded\)' /var/log/pacman.log \
+		| sed 's/\[ALPM\] //' \
+		| tac \
+		| fzf "${fzf_args[@]}" > /dev/null
+}
+
+# ── entry point ────────────────────────────────────────────────────────────────
+
+case "${1:-}" in
+install)       cmd_install ;;
+remove)        cmd_remove ;;
+aur-install)   cmd_aur_install ;;
+aur-remove)    cmd_aur_remove ;;
+info)          cmd_info ;;
+history)       cmd_history ;;
+-h|--help)     _usage ;;
+-V|--version)  echo "pacfzf $VERSION" ;;
+"")
+echo "pacfzf: no command given. See 'pacfzf --help'" >&2
+exit 1
+;;
+*)
+echo "pacfzf: unknown command '$1'. See 'pacfzf --help'" >&2
+exit 1
+;;
+esac

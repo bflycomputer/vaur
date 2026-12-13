@@ -1,0 +1,32 @@
+pkgbase = pam-fprint-helper
+	pkgdesc = Fingerprint authorization (pam_fprintd) for privileged access on Arch/KDE Plasma: polkit, sudo, su, login, SDDM/LightDM, themed root GUI apps
+	pkgver = 1.0
+	pkgrel = 5
+	url = https://github.com/ixnewton/PamFprint
+	arch = any
+	license = GPL-3.0-or-later
+	source = pam-fprint-helper-1.0-3fc1f97ebd192375ef28068566a570a9d7174461.tar.gz::https://github.com/ixnewton/PamFprint/archive/3fc1f97ebd192375ef28068566a570a9d7174461.tar.gz
+	sha256sums = ec0879cf5750ab5271ee95fd681f8bb8b8f9477262b482299b00cf2678b6f7a3
+
+pkgname = pam-fprint-helper
+	pkgdesc = Fingerprint authorization (pam_fprintd) for privileged access on Arch/KDE Plasma: polkit, sudo, su, login, SDDM/LightDM, themed root GUI apps (fprintd backend)
+	install = pam-fprint-helper.install
+	depends = bash
+	depends = fprintd
+	depends = polkit
+	optdepends = krusader: root file-manager launcher
+	optdepends = ksystemlog: root system-log viewer launcher
+	optdepends = zenmap: root network-scanner launcher
+	conflicts = pam-open-fprint-helper
+
+pkgname = pam-open-fprint-helper
+	pkgdesc = Fingerprint authorization (pam_fprintd) for privileged access on Arch/KDE Plasma: polkit, sudo, su, login, SDDM/LightDM, themed root GUI apps (open-fprintd backend)
+	install = pam-open-fprint-helper.install
+	depends = bash
+	depends = open-fprintd
+	depends = polkit
+	optdepends = krusader: root file-manager launcher
+	optdepends = ksystemlog: root system-log viewer launcher
+	optdepends = zenmap: root network-scanner launcher
+	provides = pam-fprint-helper
+	conflicts = pam-fprint-helper

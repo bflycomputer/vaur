@@ -1,0 +1,39 @@
+pkgbase = vsview
+	pkgdesc = The next-generation VapourSynth previewer
+	pkgver = 0.16.2
+	pkgrel = 1
+	url = https://github.com/Jaded-Encoding-Thaumaturgy/vs-view
+	arch = x86_64
+	license = EUPL-1.2
+	makedepends = git
+	makedepends = python-build
+	makedepends = python-hatchling
+	makedepends = python-installer
+	makedepends = python-hatch-sbom
+	depends = vapoursynth
+	depends = python-jetpytools
+	depends = python-vsjetengine
+	depends = python-vspackrgb
+	depends = python-pydantic
+	depends = python-typer
+	depends = python-pygments
+	depends = python-pluggy
+	depends = python-typing_extensions
+	depends = python-keyring
+	depends = python-dotenv
+	depends = python-cyclopts>=5.1.0
+	depends = pyside6
+	optdepends = vapoursynth-plugin-bestsource: Source filter
+	optdepends = vsview-comp: Make comparisons with Slowpoke Pics
+	optdepends = vsview-fftspectrum: Display the FFT spectrum of a video clip
+	optdepends = vsview-frameprops-extended: Add more categories and formats to frameprops
+	optdepends = vsview-split-planes: Display video clips' constituent planes
+	optdepends = vsview-audio-convert: Convert and resample audio
+	optdepends = vsview-nativeres: Analyze and determine native resolution
+	optdepends = vsview-plugins-all: Meta package for all plugins
+	source = vsview::git+https://github.com/Jaded-Encoding-Thaumaturgy/vs-view.git#tag=vsview/v0.16.2
+	source = vsview.desktop
+	sha256sums = SKIP
+	sha256sums = 20a08e239e1ccd181023f5fa51b2bc98f415b194c86a352777bd441197188755
+
+pkgname = vsview

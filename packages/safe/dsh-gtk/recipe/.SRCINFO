@@ -1,0 +1,18 @@
+pkgbase = dsh-gtk
+	pkgdesc = GTK3+WebKitGTK tray shell for the dsh web UI (front-end window only; install dsh backend separately, e.g. deepseek-harness-bin)
+	pkgver = 0.1.4
+	pkgrel = 1
+	url = https://github.com/abcabc0330/dsh-gtk
+	install = dsh-gtk.install
+	arch = x86_64
+	license = MIT
+	makedepends = pkg-config
+	depends = gtk3
+	depends = webkit2gtk-4.1
+	depends = libayatana-appindicator
+	provides = dsh-gtk
+	conflicts = dsh-gtk
+	source = dsh-gtk-0.1.4.tar.gz::https://github.com/abcabc0330/dsh-gtk/archive/v0.1.4.tar.gz
+	sha256sums = 1c9f63988515433dc9518ec830c59628492c34aff22688eb257509e97179e275
+
+pkgname = dsh-gtk

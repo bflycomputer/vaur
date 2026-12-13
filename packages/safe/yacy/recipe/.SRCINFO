@@ -1,0 +1,18 @@
+pkgbase = yacy
+	pkgdesc = Peer to peer search engine
+	pkgver = 1.940
+	pkgrel = 1
+	url = https://yacy.net/
+	install = yacy.install
+	arch = any
+	license = GPL-2.0-only
+	depends = java-runtime>=11
+	options = !emptydirs
+	source = https://download.yacy.net/yacy_v1.940_202405270005_70454654f.tar.gz
+	source = yacy.sh
+	source = yacy.service
+	sha512sums = 21f63250a9634a7ed41940c6acaf7feb677012b9344b7e56d173849981232bc4ed56e2f66565dbdacf6034d37de99bbbf228ec1cb6c7848b2a0843020f6e57aa
+	sha512sums = 61dc598b975afdbbb1cab1f3aff304747cc3544f0f35d5f6a26d80aa71fcfb9f013f8f1054410eae9870c1472b4aacbef4b28ad9400b9591263c9f6adaa0971d
+	sha512sums = 754b6224ef2a640cbfb50a3d46e92c04955dac3e683239872d2a5c9ba92016a1511c6049903322dd8a21e6d2cc51e2f4e9bd3339b4ef4aada68ae20b3acc189b
+
+pkgname = yacy

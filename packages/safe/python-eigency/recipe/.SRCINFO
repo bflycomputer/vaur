@@ -1,0 +1,18 @@
+pkgbase = python-eigency
+	pkgdesc = Cython interface between the numpy arrays and the Matrix/Array classes of the Eigen C++ library
+	pkgver = 5.0.1.1
+	pkgrel = 1
+	url = https://github.com/wouterboomsma/eigency
+	arch = x86_64
+	license = MIT
+	makedepends = python-build
+	makedepends = python-installer
+	makedepends = python-setuptools-scm
+	makedepends = python-wheel
+	makedepends = cython
+	depends = eigen
+	depends = python-numpy
+	source = eigency-5.0.1.1.tar.gz::https://github.com/wouterboomsma/eigency/archive/5.0.1.1.tar.gz
+	sha512sums = 075da0edfda40fc08c899b0b1fc4d8a2fd6e26c23a9cb2c9ed1c9947f08a26e555863bc61489fc91ea833d823dabf4c157020acf7489bab61185229dd8b34256
+
+pkgname = python-eigency

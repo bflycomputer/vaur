@@ -1,0 +1,27 @@
+pkgbase = qaac-wine
+	pkgdesc = QuickTime AAC/ALAC encoder (wine version)
+	pkgver = 3.07
+	pkgrel = 1
+	url = https://github.com/nu774/qaac
+	arch = x86_64
+	license = LicenseRef-qaac
+	license = LicenseRef-Apple-iTunes-for-Windows
+	license = BSD-3-Clause
+	checkdepends = ffmpeg
+	makedepends = p7zip
+	makedepends = wine
+	depends = wine
+	source = https://github.com/nu774/qaac/releases/download/v3.07/qaac_3.07.zip
+	source = iTunes64Setup.exe::https://www.apple.com/itunes/download/win64
+	source = https://raw.githubusercontent.com/nu774/qaac/master/COPYING
+	source = https://www.apple.com/legal/sla/docs/iTunesWindows.pdf
+	source = https://github.com/xiph/flac/releases/download/1.5.0/flac-1.5.0-win.zip
+	source = wrapper.sh
+	sha256sums = 1fb3ab4aa81725e2607ac1b31afa0e13d2617ee6eb5900f5070c092f5271cbb3
+	sha256sums = SKIP
+	sha256sums = SKIP
+	sha256sums = SKIP
+	sha256sums = 53f1500f0d6e7c61379d7fee50d4a9f7f504c650009506d9ba015530d76c0dde
+	sha256sums = 6591c998319680a4474ee93ffc3a50c9be143e53f2e636d8fe66538cde6aa1e3
+
+pkgname = qaac-wine

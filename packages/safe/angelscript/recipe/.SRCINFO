@@ -1,0 +1,16 @@
+pkgbase = angelscript
+	pkgdesc = An extremely flexible cross-platform scripting library.
+	pkgver = 2.39.0
+	pkgrel = 1
+	url = https://angelcode.com/angelscript
+	arch = x86_64
+	license = custom:ZLIB
+	depends = glibc
+	depends = libgcc
+	depends = libstdc++
+	source = https://angelcode.com/angelscript/sdk/files/angelscript_2.39.0.zip
+	source = https://github.com/anjo76/angelscript/raw/master/LICENSE.md
+	b2sums = 2b52a08998bd2394af13dbe938a619fcc67d2cab19fbd0ec72189d8f541496630742fa6b002212ac027eb190c53de1be21fbd40e9174fc6fb8ee5171563edd5a
+	b2sums = bcab96ba1bcbb031adf29dc246cb83a21093aa446131c753836d46926102d0aeb2c428cd422b92a029e9be206543191ba460ae83f80107a219061ab3cdffe13c
+
+pkgname = angelscript

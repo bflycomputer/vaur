@@ -1,0 +1,19 @@
+pkgbase = plink2-mkl-git
+	pkgdesc = whole-genome association analysis toolset, version 2.00 (beta); dynamically linked to Intel MKL
+	pkgver = 2.0.0b.1.4.r51.g7f3ba4ad
+	pkgrel = 1
+	epoch = 1
+	url = https://www.cog-genomics.org/plink/2.0/
+	arch = x86_64
+	license = GPL-3.0-or-later
+	makedepends = git
+	depends = zlib>=1.2.4
+	depends = intel-oneapi-mkl
+	depends = intel-oneapi-openmp
+	depends = intel-oneapi-compiler-shared-runtime
+	provides = plink2
+	conflicts = plink2
+	source = plink-ng::git+https://github.com/chrchang/plink-ng.git
+	sha256sums = SKIP
+
+pkgname = plink2-mkl-git

@@ -1,0 +1,34 @@
+post_install() {
+    echo "========================================================================"
+    echo " mail-badge-notifier-git successfully installed!"
+    echo "========================================================================"
+    echo " NOTICE REGARDING THUNDERBIRD 161.0+:"
+    echo " Thunderbird 161.0+ added native unread badges on supported Linux taskbars."
+    echo " Running both native badges and this extension may emit duplicate D-Bus"
+    echo " signals or cause counter flickering on some panels."
+    echo ""
+    echo " * Betterbird users: Fully supported (provides taskbar/dock launcher badges)."
+    echo " * Thunderbird users: Recommended for true headless background unread mail"
+    echo "   monitoring via systemd when the GUI window is completely closed."
+    echo "------------------------------------------------------------------------"
+    echo " TO COMPLETE THE SETUP ON YOUR USER ACCOUNT:"
+    echo ""
+    echo " 1. Run the user-space installer script from the shared directory:"
+    echo "     /usr/share/mail-badge-notifier-git/install.sh --thunderbird"
+    echo "    (Or use --betterbird if you are using Betterbird)"
+    echo ""
+    echo " 2. Install the browser extension (.xpi) in your mail client:"
+    echo "    - Open Thunderbird or Betterbird."
+    echo "    - Go to Add-ons and Themes (Ctrl+Shift+A) -> Gear icon (⚙)."
+    echo "    - Click 'Install Add-on From File...'"
+    echo "    - Select: /usr/share/mail-badge-notifier-git/mail-badge-bridge.xpi"
+    echo "    - Restart your mail client once."
+    echo ""
+    echo " To uninstall later, simply run:"
+    echo "     /usr/share/mail-badge-notifier-git/uninstall.sh"
+    echo "========================================================================"
+}
+
+post_upgrade() {
+    post_install
+}

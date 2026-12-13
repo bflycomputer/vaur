@@ -1,0 +1,31 @@
+pkgbase = autopush-rs
+	pkgdesc = Push Server in Rust
+	pkgver = 1.86.0
+	pkgrel = 1
+	url = https://github.com/mozilla-services/autopush-rs
+	arch = x86_64
+	license = MPL-2.0
+	makedepends = rust
+	makedepends = git
+	makedepends = clang
+	depends = libgcc
+	depends = glibc
+	depends = openssl
+	depends = grpc
+	depends = zstd
+	depends = python
+	depends = python-cryptography
+	optdepends = redis
+	optdepends = google-cloud-cli
+	optdepends = postgresql
+	provides = autopush
+	provides = autopush-rs
+	provides = sunup-server
+	conflicts = autopush
+	conflicts = autopush-rs
+	conflicts = sunup-server
+	options = !lto
+	source = git+https://github.com/mozilla-services/autopush-rs.git#tag=1.86.0
+	sha256sums = 4f8f0d78f07143948742ab389f134089bb0422b69988fed02375da33eb42e77c
+
+pkgname = autopush-rs

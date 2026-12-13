@@ -1,0 +1,20 @@
+pkgbase = python-tree-sitter
+	pkgdesc = Python bindings to the tree-sitter parsing library
+	pkgver = 0.27.0
+	pkgrel = 1
+	url = https://github.com/tree-sitter/py-tree-sitter
+	arch = x86_64
+	arch = aarch64
+	license = MIT
+	makedepends = python-build
+	makedepends = python-setuptools
+	makedepends = python-wheel
+	makedepends = python-installer
+	depends = glibc
+	depends = python
+	source = https://pypi.io/packages/source/t/tree-sitter/tree_sitter-0.27.0.tar.gz
+	source = LICENSE
+	sha256sums = 5ac47f29033af9c01b034f79f0234cde40d73a36976bce05256b3dbf05a2db4b
+	sha256sums = SKIP
+
+pkgname = python-tree-sitter

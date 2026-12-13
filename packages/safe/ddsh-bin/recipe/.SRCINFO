@@ -1,0 +1,23 @@
+pkgbase = ddsh-bin
+	pkgdesc = Dynamic Discord Rich Presence based on active Hyprland windows
+	pkgver = 1.7.0
+	pkgrel = 1
+	url = https://github.com/Veridian-Zenith/DDS
+	arch = x86_64
+	license = MIT
+	depends = glibc
+	provides = ddsh
+	conflicts = ddsh
+	conflicts = ddsh-git
+	source = https://github.com/Veridian-Zenith/DDS/releases/download/v1.7.0/ddsh
+	source = https://github.com/Veridian-Zenith/DDS/raw/v1.7.0/scripts/discord-monitor.sh
+	source = https://github.com/Veridian-Zenith/DDS/raw/v1.7.0/scripts/discord-monitor-hyprland.service
+	source = https://github.com/Veridian-Zenith/DDS/raw/v1.7.0/common/src/config/default-config.json
+	source = https://github.com/Veridian-Zenith/DDS/raw/v1.7.0/LICENSE
+	sha256sums = 23c0e47076ffbc5a09ffb5a4ed8decc0fdff3f69f53a4fc580228f4cfaf2c71e
+	sha256sums = bd009eb28a8e0c26545fe2bf759a6c87e26fe723fd2405f8e20521b706c75a31
+	sha256sums = 3aae419a1c290d6ed31bca70f2112359d492fe9e81d9ffebc460824bfe26904a
+	sha256sums = a3fd3088014dc63e38a92b390534f4196a03b1655bdd87e51f68e38fc535503d
+	sha256sums = 2b09f33eb7d5a8918fefa610b03fbf4abdbc5c072d16698f4221b49798183c51
+
+pkgname = ddsh-bin

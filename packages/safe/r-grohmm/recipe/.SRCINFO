@@ -1,0 +1,23 @@
+pkgbase = r-grohmm
+	pkgdesc = GRO-seq Analysis Pipeline
+	pkgver = 1.48.0
+	pkgrel = 1
+	url = https://bioconductor.org/packages/groHMM
+	arch = x86_64
+	license = GPL
+	depends = r
+	depends = r-genomeinfodb
+	depends = r-genomicalignments
+	depends = r-genomicranges
+	depends = r-iranges
+	depends = r-rtracklayer
+	depends = r-s4vectors
+	optdepends = r-biocstyle
+	optdepends = r-edger
+	optdepends = r-genomicfeatures
+	optdepends = r-org.hs.eg.db
+	optdepends = r-txdb.hsapiens.ucsc.hg19.knowngene
+	source = https://bioconductor.org/packages/release/bioc/src/contrib/groHMM_1.48.0.tar.gz
+	sha256sums = 05fd007fd7371fec7fc8163700e4108438cab4bd3b5c90e79df5efbb20efd9f8
+
+pkgname = r-grohmm

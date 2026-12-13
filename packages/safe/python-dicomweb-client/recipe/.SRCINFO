@@ -1,0 +1,22 @@
+pkgbase = python-dicomweb-client
+	pkgdesc = Python client for DICOMweb RESTful services
+	pkgver = 0.61.2
+	pkgrel = 1
+	url = https://github.com/MGHComputationalPathology/dicomweb-client
+	arch = any
+	license = MIT
+	makedepends = git
+	makedepends = python-build
+	makedepends = python-hatchling
+	makedepends = python-installer
+	makedepends = python-uv-dynamic-versioning
+	makedepends = python-wheel
+	depends = python-numpy
+	depends = python-pillow
+	depends = python-pydicom
+	depends = python-requests
+	depends = python-retrying
+	source = dicomweb-client::git+https://github.com/ImagingDataCommons/dicomweb-client.git#tag=v0.61.2
+	sha512sums = 29cca04aa4ef27222c64b6b1865f5d987fbc481f2e82d66538dfd9e475591a46cc5132fb6bb61f72fcc7e38c281264ae30e16236597889714a1532d1e41dcb47
+
+pkgname = python-dicomweb-client

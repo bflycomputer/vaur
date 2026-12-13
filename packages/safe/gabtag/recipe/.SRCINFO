@@ -1,0 +1,20 @@
+pkgbase = gabtag
+	pkgdesc = A Gtk Linux application to handle audio tags
+	pkgver = 15
+	pkgrel = 1
+	url = https://github.com/lachhebo/GabTag
+	arch = any
+	license = GPL-3.0-or-later
+	checkdepends = appstream-glib
+	makedepends = meson
+	depends = gtk4
+	depends = libadwaita
+	depends = python-cairo
+	depends = python-gobject
+	depends = python-musicbrainzngs
+	depends = python-mutagen
+	depends = python-pillow
+	source = gabtag-15.tar.gz::https://github.com/lachhebo/GabTag/archive/refs/tags/15.tar.gz
+	sha256sums = b32a187a42e53a771469865d4e5aa28da36c3b00224f887073c8fea454b13476
+
+pkgname = gabtag

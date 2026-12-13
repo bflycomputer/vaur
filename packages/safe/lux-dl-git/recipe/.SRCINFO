@@ -1,0 +1,21 @@
+pkgbase = lux-dl-git
+	pkgdesc = Fast and simple video download library and CLI tool written in Go
+	pkgver = 0.24.1.r25.dd00f6d
+	pkgrel = 1
+	url = https://github.com/iawia002/lux
+	arch = x86_64
+	arch = i686
+	license = MIT
+	makedepends = go
+	makedepends = git
+	depends = ffmpeg
+	provides = lux-dl
+	conflicts = lux-dl
+	conflicts = lux-dl-bin
+	conflicts = lux-go
+	conflicts = annie
+	conflicts = lux
+	source = lux-dl-git::git+https://github.com/iawia002/lux.git#commit=dd00f6d258d80b6684a0b9402d7124e5c18ef42f
+	sha256sums = SKIP
+
+pkgname = lux-dl-git

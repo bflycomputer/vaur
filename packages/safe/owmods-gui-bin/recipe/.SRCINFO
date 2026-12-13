@@ -1,0 +1,23 @@
+pkgbase = owmods-gui-bin
+	pkgdesc = A GUI To Manage Outer Wilds Mods
+	pkgver = 0.16.0
+	pkgrel = 1
+	url = https://github.com/ow-mods/ow-mod-man/tree/main/owmods_gui
+	arch = x86_64
+	license = GPL3
+	depends = mono
+	depends = cairo
+	depends = desktop-file-utils
+	depends = gdk-pixbuf2
+	depends = glib2
+	depends = gtk3
+	depends = hicolor-icon-theme
+	depends = libsoup3
+	depends = pango
+	depends = webkit2gtk-4.1
+	options = !strip
+	options = !emptydirs
+	source = owmods_gui-0.16.0-x86_64.deb::https://github.com/ow-mods/ow-mod-man/releases/download/gui_v0.16.0/Outer.Wilds.Mod.Manager_0.16.0_amd64.deb
+	sha256sums = 81ae56bd19f3341a319ce11c3ca6dfac2e413488f6b6fd8e98066c2b695d3764
+
+pkgname = owmods-gui-bin

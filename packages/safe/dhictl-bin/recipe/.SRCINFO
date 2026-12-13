@@ -1,0 +1,19 @@
+pkgbase = dhictl-bin
+	pkgdesc = CLI for managing Docker Hardened Images (DHI)
+	pkgver = 1.0.0
+	pkgrel = 1
+	url = https://github.com/docker-hardened-images/dhictl
+	arch = x86_64
+	arch = aarch64
+	license = LicenseRef-Docker-Subscription-Service-Agreement
+	provides = dhictl
+	conflicts = dhictl
+	conflicts = dhictl-git
+	options = !strip
+	options = !debug
+	source_x86_64 = dhictl-1.0.0-linux-amd64::https://github.com/docker-hardened-images/dhictl/releases/download/v1.0.0/dhictl-linux-amd64
+	sha256sums_x86_64 = 112b5ef558896097aac4f769dc52f4b8764f1ca79f9c92d48aac9eaf15896948
+	source_aarch64 = dhictl-1.0.0-linux-arm64::https://github.com/docker-hardened-images/dhictl/releases/download/v1.0.0/dhictl-linux-arm64
+	sha256sums_aarch64 = 1ef2a32a1e43f4e631d9d372e27fd12f78defb8272d200ed188e542ccf12aa58
+
+pkgname = dhictl-bin

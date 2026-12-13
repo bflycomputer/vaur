@@ -1,0 +1,24 @@
+pkgbase = r-ompbam
+	pkgdesc = C++ Library for OpenMP-based multi-threaded sequential profiling of Binary Alignment Map (BAM) files
+	pkgver = 1.18.0
+	pkgrel = 1
+	url = https://bioconductor.org/packages/ompBAM
+	arch = any
+	license = MIT
+	checkdepends = r-devtools
+	checkdepends = r-rcppprogress
+	checkdepends = r-testthat
+	depends = r-rcpp
+	optdepends = r-desc
+	optdepends = r-devtools
+	optdepends = r-knitr
+	optdepends = r-rcppprogress
+	optdepends = r-rmarkdown
+	optdepends = r-roxygen2
+	optdepends = r-testthat
+	optdepends = r-usethis
+	source = https://bioconductor.org/packages/release/bioc/src/contrib/ompBAM_1.18.0.tar.gz
+	md5sums = 13e33aa222d8705e969af021f6456320
+	b2sums = dc7485be8733bbc89795e91e4f31249e3629c29518bffcb1d460c894ec48fc3ab5f5547f585e84e32fc407681fa4f7d6f6437239559e2231be0a9e2443327337
+
+pkgname = r-ompbam

@@ -1,0 +1,34 @@
+pkgbase = exanic-git
+	pkgdesc = Drivers and software for ExaNIC, a low latency network card from Exablaze.
+	pkgver = 2.7.5.r466.gcf0c6fb
+	pkgrel = 1
+	url = http://www.exablaze.com/
+	arch = x86_64
+	license = GPL2
+	makedepends = linux-lts-headers
+	makedepends = git
+	depends = linux-lts
+	depends = linux-lts-headers
+	depends = libnl
+	options = libtool
+	options = !strip
+	options = !makeflags
+	options = !buildflags
+	options = staticlibs
+	source = exanic::git+https://github.com/cisco/exanic-software.git
+	sha256sums = SKIP
+
+pkgname = exanic-git
+	depends = linux-lts
+	depends = linux-lts-headers
+	depends = libnl
+	depends = exanic-dkms-git
+	provides = exanic=2.7.5.r466.gcf0c6fb
+	conflicts = exanic
+
+pkgname = exanic-dkms-git
+	pkgdesc = Linux network drivers for the ExaNIC.
+	depends = dkms
+	depends = linux-lts-headers
+	provides = exanic-dkms=2.7.5.r466.gcf0c6fb
+	conflicts = exanic-dkms

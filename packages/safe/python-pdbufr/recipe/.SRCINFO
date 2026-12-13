@@ -1,0 +1,22 @@
+pkgbase = python-pdbufr
+	pkgdesc = High-level BUFR interface for ecCodes
+	pkgver = 0.17.0
+	pkgrel = 1
+	url = https://github.com/earthobservations/wetterdienst
+	arch = any
+	license = Apache-2.0
+	checkdepends = python-pytest
+	checkdepends = python-requests
+	makedepends = git
+	makedepends = python-build
+	makedepends = python-installer
+	makedepends = python-setuptools
+	makedepends = python-setuptools-scm
+	depends = python-attrs
+	depends = python-eccodes
+	depends = python-pandas
+	depends = python-pint
+	source = pdbufr::git+https://github.com/ecmwf/pdbufr.git#tag=0.17.0
+	b2sums = beec8d03ab76fe6c1e640256280e4154264bacf10ae1195e72ad8131b9117790f31ea1643b7422a9ec1026554b816fe6e66e965a1332d80f7936119eae8ace88
+
+pkgname = python-pdbufr

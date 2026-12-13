@@ -1,0 +1,12 @@
+13c13
+< all: compile build
+---
+> all: build
+18d17
+< 	clear
+22d20
+< 	clear
+42c40
+< build_common:
+---
+> build_common: compile

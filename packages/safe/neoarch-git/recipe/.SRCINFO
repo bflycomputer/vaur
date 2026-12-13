@@ -1,0 +1,23 @@
+pkgbase = neoarch-git
+	pkgver = 4.0.0.r921.g3e9c3b0
+	pkgrel = 1
+	pkgdesc = NeoArch Package Manager for Arch Linux (beta channel for dev builds; use 'neoarch' for stable)
+	url = https://github.com/sanjayadanushka712/Neoarch
+	install = neoarch-git.install
+	arch = any
+	license = GPL-3.0-or-later
+	depends = python-pyqt6
+	depends = python-requests
+	depends = python-keyring
+	depends = python-defusedxml
+	depends = qt6-svg
+	depends = git
+	optdepends = flatpak: Flatpak installs and updates
+	optdepends = nodejs: Discover page (npm)
+	optdepends = npm: Discover page (npm)
+	makedepends = git
+	provides = neoarch
+	conflicts = neoarch
+	source = git+https://github.com/sanjayadanushka712/Neoarch.git#branch=dev
+	sha256sums = SKIP
+	pkgname = neoarch-git

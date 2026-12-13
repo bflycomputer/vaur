@@ -1,0 +1,20 @@
+pkgbase = bashlink
+	pkgdesc = A high reliable bash library.
+	pkgver = 2.0.8
+	pkgrel = 1
+	url = https://tsickert.com/bashlink
+	arch = any
+	license = CC-BY-4.0
+	depends = bash
+	depends = coreutils
+	depends = diffutils
+	depends = grep
+	depends = sed
+	optdepends = pv: for advanced filesystem operations and process visualization
+	provides = bashlink
+	provides = bashlink-doctest
+	provides = bashlink-document
+	source = https://registry.npmjs.org/bashlink/-/bashlink-2.0.8.tgz
+	sha256sums = bf48381a77d582f31cd81fd33be2032d29bdb11bc3310d9c927783df7d42ff57
+
+pkgname = bashlink

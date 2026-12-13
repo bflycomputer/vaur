@@ -1,0 +1,23 @@
+pkgbase = tanin-bin
+	pkgdesc = A TUI ambient sound generator written in Rust
+	pkgver = 0.1.2
+	pkgrel = 1
+	url = https://github.com/AnonMiraj/Tanin
+	arch = x86_64
+	arch = aarch64
+	license = MIT
+	depends = alsa-lib
+	depends = openssl
+	depends = opus
+	depends = gcc-libs
+	optdepends = yt-dlp: for downloading custom sounds from YouTube
+	provides = tanin
+	conflicts = tanin
+	conflicts = tanin-git
+	options = !strip
+	source_x86_64 = https://github.com/AnonMiraj/Tanin/releases/download/v0.1.2/tanin-v0.1.2-x86_64-unknown-linux-gnu.tar.gz
+	sha256sums_x86_64 = f0409dc98fd8d82c63a768cbf48a5b7dee8ffc2bb970729e677a7eaceb81b0bb
+	source_aarch64 = https://github.com/AnonMiraj/Tanin/releases/download/v0.1.2/tanin-v0.1.2-aarch64-unknown-linux-gnu.tar.gz
+	sha256sums_aarch64 = 50bbc2c08d68cb65db183ed64ea571cc4a0486114c4ee3e8a564722012fd4582
+
+pkgname = tanin-bin

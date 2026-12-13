@@ -1,0 +1,18 @@
+pkgbase = stikk
+	pkgdesc = A terminal UI for the prikk version control system
+	pkgver = 0.23.0
+	pkgrel = 1
+	url = https://github.com/prikk-vcs/stikk
+	arch = x86_64
+	arch = aarch64
+	license = Apache-2.0
+	makedepends = cargo
+	depends = prikk>=0.28
+	depends = glibc
+	depends = libgcc
+	options = !lto
+	options = !debug
+	source = stikk-0.23.0.tar.gz::https://static.crates.io/crates/stikk/stikk-0.23.0.crate
+	sha256sums = 5ebb505c42fed2b68be8454ef0a0a32cdb2de20ceb175d37dfc35c3898facda5
+
+pkgname = stikk

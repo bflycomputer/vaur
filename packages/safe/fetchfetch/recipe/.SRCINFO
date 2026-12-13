@@ -1,0 +1,14 @@
+pkgbase = fetchfetch
+	pkgdesc = Fetch info about your *fetch tools
+	pkgver = 2.0.0
+	pkgrel = 1
+	url = https://github.com/spenserblack/fetchfetch
+	arch = x86_64
+	license = GPL-3.0-or-later
+	makedepends = make
+	makedepends = gcc
+	depends = glibc
+	source = fetchfetch-2.0.0.tar.gz::https://github.com/spenserblack/fetchfetch/archive/v2.0.0.tar.gz
+	sha256sums = e67be2f63497b6f75017873e06935218a407e46023fe10f422fb259e92a7d7ae
+
+pkgname = fetchfetch

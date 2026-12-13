@@ -1,0 +1,19 @@
+pkgbase = mouse-debounce
+	pkgdesc = Software mouse button debounce daemon for worn switches
+	pkgver = 0.2.5
+	pkgrel = 1
+	url = https://github.com/mishl-dev/mouse-debounce
+	install = mouse-debounce.install
+	arch = x86_64
+	license = MIT
+	makedepends = rust
+	makedepends = cargo
+	depends = libevdev
+	source = mouse-debounce-0.2.5.tar.gz::https://github.com/mishl-dev/mouse-debounce/archive/v0.2.5.tar.gz
+	source = mouse-debounce.install::https://github.com/mishl-dev/mouse-debounce/raw/main/mouse-debounce.install
+	source = mouse-debounce.service::https://github.com/mishl-dev/mouse-debounce/raw/main/mouse-debounce.service
+	sha256sums = 70c506809ca3b7408212660d6c86fb427f95865f07294c1ce6d393b1303ca59b
+	sha256sums = 1e74ab9bbf6eef0bac57840329200a49eee0eb990a92d4d22ff21796e7ee592b
+	sha256sums = 4a823051c271901cb56d79b7fb0fbca472c0ed5b91dd632f8042aaae140a48c6
+
+pkgname = mouse-debounce

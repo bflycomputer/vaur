@@ -1,0 +1,47 @@
+pkgbase = zls-bin
+	pkgdesc = A language server for Zig
+	pkgver = 0.17.0
+	pkgrel = 2
+	url = https://zigtools.org/zls
+	arch = aarch64
+	arch = i686
+	arch = riscv64
+	arch = x86_64
+	arch = powerpc64le
+	arch = loong64
+	arch = armv7h
+	license = MIT
+	makedepends = minisign
+	depends = zig>=0.17
+	provides = zls=0.17.0
+	conflicts = zls
+	source_aarch64 = https://builds.zigtools.org/zls-aarch64-linux-0.17.0.tar.xz
+	source_aarch64 = https://builds.zigtools.org/zls-aarch64-linux-0.17.0.tar.xz.minisig
+	sha256sums_aarch64 = 0d314f3cab30da770328e1b8c84ab89bb308e56dbc26a85ac82429ff02b44873
+	sha256sums_aarch64 = SKIP
+	source_i686 = https://builds.zigtools.org/zls-x86-linux-0.17.0.tar.xz
+	source_i686 = https://builds.zigtools.org/zls-x86-linux-0.17.0.tar.xz.minisig
+	sha256sums_i686 = 7078dca2564ab8a5ba74b40ca5cee784ebbe35521da6348a0d771bb7ee2ef688
+	sha256sums_i686 = SKIP
+	source_riscv64 = https://builds.zigtools.org/zls-riscv64-linux-0.17.0.tar.xz
+	source_riscv64 = https://builds.zigtools.org/zls-riscv64-linux-0.17.0.tar.xz.minisig
+	sha256sums_riscv64 = 64c1aa60cbf8e4b478c9b687f5352b6e2e08642d8c94c1242b9971bac0a211e1
+	sha256sums_riscv64 = SKIP
+	source_x86_64 = https://builds.zigtools.org/zls-x86_64-linux-0.17.0.tar.xz
+	source_x86_64 = https://builds.zigtools.org/zls-x86_64-linux-0.17.0.tar.xz.minisig
+	sha256sums_x86_64 = dfa4514e1868803fdf2ae56832c88b9d400094d70ea6bb136b57bcc91af10258
+	sha256sums_x86_64 = SKIP
+	source_powerpc64le = https://builds.zigtools.org/zls-powerpc64le-linux-0.17.0.tar.xz
+	source_powerpc64le = https://builds.zigtools.org/zls-powerpc64le-linux-0.17.0.tar.xz.minisig
+	sha256sums_powerpc64le = 86c89db1bb5f528b63cea41aeec9e80ae5f20a99199db6a37a90d9cbc64c3c26
+	sha256sums_powerpc64le = SKIP
+	source_loong64 = https://builds.zigtools.org/zls-loongarch64-linux-0.17.0.tar.xz
+	source_loong64 = https://builds.zigtools.org/zls-loongarch64-linux-0.17.0.tar.xz.minisig
+	sha256sums_loong64 = 7c54b1bb617b33e10572c6560f629585ac70189c6af549a33bd7769fa8dacea6
+	sha256sums_loong64 = SKIP
+	source_armv7h = https://builds.zigtools.org/zls-arm-linux-0.17.0.tar.xz
+	source_armv7h = https://builds.zigtools.org/zls-arm-linux-0.17.0.tar.xz.minisig
+	sha256sums_armv7h = 51542693ec0a19cf870f95e6f06971af84779cbe294d8899fa6484131ced43e7
+	sha256sums_armv7h = SKIP
+
+pkgname = zls-bin

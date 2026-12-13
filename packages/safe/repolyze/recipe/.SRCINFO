@@ -1,0 +1,20 @@
+pkgbase = repolyze
+	pkgdesc = Analyze a git source code repository for health signals and project vitals
+	pkgver = 1.6.0
+	pkgrel = 1
+	url = https://github.com/coderaiser/cloudcmd
+	arch = x86_64
+	license = Apache-2.0
+	makedepends = npm
+	makedepends = jq
+	depends = nodejs
+	provides = repolyze
+	noextract = repolyze-1.6.0.tgz
+	options = !strip
+	options = emptydirs
+	options = staticlibs
+	options = zipman
+	source = repolyze-1.6.0.tgz::https://registry.npmjs.org/repolyze/-/repolyze-1.6.0.tgz
+	b2sums = 7ca7efb84ddc64937d5ac84e678d8b89ad6492f7d7b1980bb61c14806de3faa3b891014d3447f51a157d968c220ec58b7d12b441f448f85b54008bb34bfde8dd
+
+pkgname = repolyze

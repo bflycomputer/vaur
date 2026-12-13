@@ -1,9 +1,0 @@
-[Unit]
-Description=Pterodactyl scheduler timer
-
-[Timer]
-# every minute
-OnCalendar=*-*-* *:*:00
-
-[Install]
-WantedBy=timers.target

@@ -1,0 +1,18 @@
+pkgbase = flatalias
+	pkgdesc = Turn Flatpak application IDs into simple shell commands with Flatalias.
+	pkgver = 1.0.1
+	pkgrel = 1
+	url = https://github.com/PhrozenByte/flatalias
+	arch = any
+	license = GPL-3.0-only
+	makedepends = findutils
+	makedepends = sed
+	depends = bash
+	depends = coreutils
+	depends = awk
+	depends = fzf
+	depends = flatpak
+	source = flatalias-1.0.1.tar.gz::https://github.com/PhrozenByte/flatalias/archive/v1.0.1.tar.gz
+	sha256sums = 5554e8942132a20796d5736b7d03349f99af4b0d087efa3610e7cbe1f9146a14
+
+pkgname = flatalias

@@ -1,0 +1,26 @@
+pkgbase = python-stdatamodels
+	pkgdesc = Core support for DataModel classes used in calibration pipelines
+	pkgver = 5.0.2
+	pkgrel = 1
+	url = https://stdatamodels.readthedocs.io
+	arch = any
+	license = BSD-3-Clause
+	checkdepends = python-pytest-asdf-plugin
+	checkdepends = python-pytest-doctestplus
+	checkdepends = python-gwcs
+	checkdepends = python-crds
+	checkdepends = python-psutil
+	makedepends = python-setuptools-scm
+	makedepends = python-build
+	makedepends = python-installer
+	source = https://files.pythonhosted.org/packages/source/s/stdatamodels/stdatamodels-5.0.2.tar.gz
+	md5sums = 50f67f96b0bd409c96fa54fabba6a155
+
+pkgname = python-stdatamodels
+	depends = python>=3.11
+	depends = python-asdf>=3.3.0
+	depends = python-asdf_transform_schemas>=0.6.0
+	depends = python-asdf-astropy>=0.6.0
+	depends = python-astropy>=6.1
+	depends = python-gwcs>=0.26.1
+	optdepends = python-stdatamodels-doc: Documentation for STDataModel

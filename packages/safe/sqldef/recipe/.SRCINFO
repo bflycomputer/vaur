@@ -1,0 +1,23 @@
+pkgbase = sqldef
+	pkgdesc = Idempotent schema management for MySQL, PostgreSQL, SQLite, and SQL Server
+	pkgver = 3.11.31
+	pkgrel = 1
+	url = https://github.com/sqldef/sqldef
+	arch = x86_64
+	arch = aarch64
+	groups = sqldef
+	license = MIT
+	makedepends = go
+	depends = glibc
+	conflicts = mysqldef-bin
+	options = !lto
+	source = sqldef-3.11.31.tar.gz::https://github.com/sqldef/sqldef/archive/refs/tags/v3.11.31.tar.gz
+	sha256sums = e91ab104c2e4abce847cc9b536ca7534449b0355e314fba4112422014cf1b771
+
+pkgname = mysqldef
+
+pkgname = sqlite3def
+
+pkgname = mssqldef
+
+pkgname = psqldef

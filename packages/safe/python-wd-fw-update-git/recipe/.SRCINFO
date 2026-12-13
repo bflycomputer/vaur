@@ -1,0 +1,27 @@
+pkgbase = python-wd-fw-update-git
+	pkgdesc = Updates the firmware of Western Digital SSDs
+	pkgver = 2.3.0.r0.gf36c723
+	pkgrel = 3
+	url = https://github.com/not-a-feature/wd_fw_update
+	arch = any
+	license = GPL-3.0-only
+	makedepends = git
+	makedepends = python-build
+	makedepends = python-installer
+	makedepends = python-setuptools
+	makedepends = python-setuptools-scm
+	makedepends = python-wheel
+	depends = nvme-cli
+	depends = python
+	depends = python-inquirer
+	depends = python-requests
+	depends = python-urllib3
+	depends = sudo
+	provides = python-wd-fw-update
+	provides = wd-fw-update
+	conflicts = python-wd-fw-update
+	conflicts = wd-fw-update
+	source = wd_fw_update::git+https://github.com/not-a-feature/wd_fw_update.git
+	sha256sums = SKIP
+
+pkgname = python-wd-fw-update-git

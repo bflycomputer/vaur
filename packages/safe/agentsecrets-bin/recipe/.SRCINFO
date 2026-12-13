@@ -1,0 +1,17 @@
+pkgbase = agentsecrets-bin
+	pkgdesc = Zero-knowledge credential infrastructure for AI agents
+	pkgver = 3.4.0
+	pkgrel = 1
+	url = https://github.com/The-17/agentsecrets
+	arch = x86_64
+	arch = aarch64
+	license = MIT
+	provides = agentsecrets
+	conflicts = agentsecrets
+	options = !debug
+	source_x86_64 = agentsecrets-bin-3.4.0-x86_64.tar.gz::https://github.com/The-17/agentsecrets/releases/download/v3.4.0/agentsecrets_3.4.0_linux_amd64.tar.gz
+	sha256sums_x86_64 = f0b7dc657677f7b1b9a3c77830c41b3206f4783ad96dc0e38e153d3ec96c5114
+	source_aarch64 = agentsecrets-bin-3.4.0-aarch64.tar.gz::https://github.com/The-17/agentsecrets/releases/download/v3.4.0/agentsecrets_3.4.0_linux_arm64.tar.gz
+	sha256sums_aarch64 = cb7b360e9b113a60b4ad2d5650b3f08283d99ec19e7e20e0148470f42cec12bb
+
+pkgname = agentsecrets-bin

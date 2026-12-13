@@ -1,0 +1,22 @@
+pkgbase = python-fluids
+	pkgdesc = Fluid dynamics component of Chemical Engineering Design Library
+	pkgver = 1.3.1
+	pkgrel = 1
+	url = https://github.com/CalebBell/fluids
+	arch = any
+	license = MIT
+	checkdepends = python-pytest
+	checkdepends = python-pint
+	checkdepends = python-pytz
+	checkdepends = python-pandas
+	checkdepends = python-numba
+	checkdepends = python-thefuzz
+	makedepends = python-build
+	makedepends = python-installer
+	makedepends = python-setuptools
+	makedepends = python-wheel
+	depends = python-scipy
+	source = https://pypi.org/packages/source/f/fluids/fluids-1.3.1.tar.gz
+	sha512sums = ee4805b9e640721a80e630b4b621f550ba8e0bff6061858f2a7f916856684d4bd2696f5459d13f06fb0aceee0f2d414a33731f561b5d5ccb15756cb95bbf0313
+
+pkgname = python-fluids

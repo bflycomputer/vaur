@@ -1,0 +1,17 @@
+pkgbase = stock_quote
+	pkgdesc = python script to get stock quotes and calculate gains and losses
+	pkgver = 2.1.3
+	pkgrel = 3
+	url = https://github.com/gps1539/stock_quote
+	arch = any
+	license = GPL
+	depends = python
+	depends = python-numpy
+	depends = python-colorama
+	depends = python-pandas
+	depends = python-plotly
+	depends = python-yfinance
+	source = https://raw.githubusercontent.com/gps1539/stock_quote/master/stock_quote/stock_quote
+	md5sums = 1d8c341446f305ebce550b63a85a258f
+
+pkgname = stock_quote

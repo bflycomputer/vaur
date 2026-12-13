@@ -1,0 +1,27 @@
+pkgbase = paru-bin
+	pkgdesc = Feature packed AUR helper
+	pkgver = 2.2.1
+	pkgrel = 1
+	url = https://github.com/morganamilo/paru
+	arch = x86_64
+	arch = aarch64
+	arch = armv7h
+	license = GPL-3.0-or-later
+	depends = git>=2.40
+	depends = pacman>=7.1
+	depends = libalpm.so
+	depends = libssl.so
+	depends = libcrypto.so
+	optdepends = bat: colored pkgbuild printing
+	optdepends = devtools: build in chroot and downloading pkgbuilds
+	provides = paru
+	conflicts = paru
+	backup = etc/paru.conf
+	source_x86_64 = https://github.com/Morganamilo/paru/releases/download/v2.2.1/paru-v2.2.1-x86_64.tar.zst
+	sha256sums_x86_64 = dca66fdd2b7c8e0ceff1133dbf5ba552cfa486af88f807170dd9b6ca0909d745
+	source_aarch64 = https://github.com/Morganamilo/paru/releases/download/v2.2.1/paru-v2.2.1-aarch64.tar.zst
+	sha256sums_aarch64 = 7b3c18574988c64796ee043030f60ea0ce449b967287155d366f5676439f35e3
+	source_armv7h = https://github.com/Morganamilo/paru/releases/download/v2.2.1/paru-v2.2.1-armv7h.tar.zst
+	sha256sums_armv7h = a445e730643472c0f310ea094661c64b133d1e850c1ed25cc8f6160c3533439e
+
+pkgname = paru-bin

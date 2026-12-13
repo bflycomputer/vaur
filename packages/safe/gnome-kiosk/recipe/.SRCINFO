@@ -1,0 +1,27 @@
+pkgbase = gnome-kiosk
+	pkgdesc = Provides a desktop enviroment suitable for fixed purpose, or single application deployments like wall displays and point-of-sale systems
+	pkgver = 51.0
+	pkgrel = 1
+	url = https://gitlab.gnome.org/GNOME/gnome-kiosk
+	arch = x86_64
+	license = GPL-2.0-or-later
+	makedepends = git
+	makedepends = glib2-devel
+	makedepends = meson
+	depends = bash
+	depends = cairo
+	depends = gdk-pixbuf2
+	depends = glib2
+	depends = glibc
+	depends = glycin
+	depends = gnome-desktop-4
+	depends = graphene
+	depends = libgcc
+	depends = libglvnd
+	depends = libibus
+	depends = mutter
+	depends = systemd-libs
+	source = git+https://gitlab.gnome.org/GNOME/gnome-kiosk.git#tag=51.0
+	b2sums = 27504577e7fd7424e91f01f7cb692a16cb9883291b41d96ff33e81c379be8f4bc2a2586273efbce4a481d07ddf0e8457e3317cca5c6d96a10965b4ddd2e218cd
+
+pkgname = gnome-kiosk

@@ -1,0 +1,13 @@
+pkgbase = fishnet-bin
+	pkgdesc = Distributed Stockfish analysis for lichess.org
+	pkgver = 2.15.1
+	pkgrel = 1
+	url = https://github.com/lichess-org/fishnet
+	arch = x86_64
+	license = GPL-3.0-only
+	provides = fishnet
+	conflicts = fishnet
+	source = fishnet-bin-2.15.1::https://github.com/lichess-org/fishnet/releases/download/v2.15.1/fishnet-x86_64-unknown-linux-musl
+	sha256sums = 0f4a71a7fcc11d0bfbce2d6868b402e8634ec0a930e84658a5e00d0fb0977011
+
+pkgname = fishnet-bin

@@ -1,0 +1,18 @@
+pkgbase = b9s-bin
+	pkgdesc = Keyboard-driven terminal UI for Beads issues, modelled on k9s
+	pkgver = 1.4.0
+	pkgrel = 1
+	url = https://github.com/vanderheijden86/b9s
+	arch = x86_64
+	arch = aarch64
+	license = MIT
+	depends = glibc
+	provides = b9s
+	conflicts = b9s
+	options = !debug
+	source_x86_64 = b9s-bin-1.4.0-x86_64.tar.gz::https://github.com/vanderheijden86/b9s/releases/download/v1.4.0/b9s_1.4.0_linux_amd64.tar.gz
+	sha256sums_x86_64 = f63086067fef68d36ec49d58677c358561ea3dbb5b9a398ad348920c2ae01da4
+	source_aarch64 = b9s-bin-1.4.0-aarch64.tar.gz::https://github.com/vanderheijden86/b9s/releases/download/v1.4.0/b9s_1.4.0_linux_arm64.tar.gz
+	sha256sums_aarch64 = 7c62b7e6f60814bb0dc0e1cdfe40045464f7b6ecf70fcf56aaed08f534a73023
+
+pkgname = b9s-bin

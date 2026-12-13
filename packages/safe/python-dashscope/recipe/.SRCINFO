@@ -1,0 +1,23 @@
+pkgbase = python-dashscope
+	pkgdesc = Python sdk for dashscope
+	pkgver = 1.27.7
+	pkgrel = 1
+	url = https://github.com/dashscope/dashscope-sdk-python
+	arch = any
+	license = Apache 2.0
+	makedepends = python-installer
+	makedepends = python-wheel
+	depends = python-aiohttp
+	depends = python-requests
+	depends = python-websocket-client
+	depends = python-cryptography
+	depends = python-certifi
+	depends = python-typer
+	depends = python-rich
+	depends = python-httpx
+	depends = python-httpx-sse
+	depends = python-typing_extensions
+	source = https://files.pythonhosted.org/packages/py3/d/dashscope/dashscope-1.27.7-py3-none-any.whl
+	sha256sums = e034664fc78d487bd949753807abc2640c154cfcecff7a59b8b2a4b6ec156bf9
+
+pkgname = python-dashscope

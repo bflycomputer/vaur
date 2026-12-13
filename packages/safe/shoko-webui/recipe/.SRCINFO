@@ -1,0 +1,14 @@
+pkgbase = shoko-webui
+	pkgdesc = The webui used in Shoko Server.
+	pkgver = 2.5.12
+	pkgrel = 1
+	url = https://github.com/Shokoanime/Shoko-WebUI
+	install = shoko-webui.install
+	arch = any
+	makedepends = unzip
+	depends = shoko-server
+	noextract = shoko-webui-2.5.12.zip
+	source = shoko-webui-2.5.12.zip::https://github.com/ShokoAnime/Shoko-WebUI/releases/download/v2.5.12/Shoko-WebUI-v2.5.12.zip
+	sha512sums = 9c8a358df68817b2c66a778cf1f1c9fe2f056ec891289145ff2d4c7fef181aec05b9894732d6dc702b2aba974850bd5d1e93c627c9754b2cc8cb3df0d2173cfc
+
+pkgname = shoko-webui

@@ -1,0 +1,22 @@
+pkgbase = gz-math7
+	pkgdesc = General purpose math library for robot applications.
+	pkgver = 7.7.0
+	pkgrel = 1
+	url = https://github.com/gazebosim/gz-math
+	arch = any
+	license = Apache-2.0
+	makedepends = cmake
+	makedepends = doxygen
+	makedepends = gz-cmake=3
+	makedepends = pybind11
+	makedepends = python
+	makedepends = ruby
+	makedepends = swig
+	depends = eigen
+	depends = gz-utils=2
+	provides = gz-math=7
+	conflicts = gz-math
+	source = https://github.com/gazebosim/gz-math/archive/gz-math7_7.7.0.tar.gz
+	sha256sums = 137474809023aba98ff411f3f36d1c26d9dc24dd58f8b2ea28f338a65d782aa5
+
+pkgname = gz-math7

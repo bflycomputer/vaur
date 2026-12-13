@@ -1,0 +1,16 @@
+pkgbase = python-innerscope
+	pkgdesc = Expose the inner scope of functions
+	pkgver = 0.8.0
+	pkgrel = 1
+	url = https://github.com/eriknw/innerscope
+	arch = any
+	license = BSD-3-Clause
+	makedepends = python-build
+	makedepends = python-installer
+	makedepends = python-setuptools-git-versioning
+	makedepends = python-wheel
+	depends = python-toolz
+	source = innerscope-0.8.0.tar.gz::https://github.com/eriknw/innerscope/archive/0.8.0.tar.gz
+	sha512sums = 0663c8763ddcf0850a0857490f1cdc252a6032ccbb73efce81a51f7c22331b9dab2034dab5cabc579f2b61f26abe663fbefc309f7734e161d873f60929b60cf3
+
+pkgname = python-innerscope

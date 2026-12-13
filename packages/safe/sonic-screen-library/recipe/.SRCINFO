@@ -1,0 +1,21 @@
+pkgbase = sonic-screen-library
+	pkgdesc = SonicDE screen management library
+	pkgver = 6.8.0
+	pkgrel = 1
+	url = https://github.com/Sonic-DE/sonic-screen-library
+	arch = x86_64
+	groups = sonicde
+	license = LGPL-2.0-or-later
+	makedepends = qt6-tools
+	makedepends = sonic-frameworks-cmake-modules
+	depends = glibc
+	depends = libgcc
+	depends = libstdc++
+	depends = libxcb
+	depends = qt6-base
+	provides = libkscreen
+	conflicts = libkscreen
+	source = sonic-screen-library-6.8.0.tar.gz::https://github.com/Sonic-DE/sonic-screen-library/archive/refs/tags/6.8.0.tar.gz
+	sha256sums = 70bb6cfa1e308883917a1c1b6c327d2fc3a35d6c1e18412e39d7a0dc86e27002
+
+pkgname = sonic-screen-library

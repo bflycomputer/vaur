@@ -1,0 +1,27 @@
+pkgbase = r-cleanupdtseq
+	pkgdesc = cleanUpdTSeq cleans up artifacts from polyadenylation sites from oligo(dT)-mediated 3' end RNA sequending data
+	pkgver = 1.52.0
+	pkgrel = 1
+	url = https://bioconductor.org/packages/cleanUpdTSeq
+	arch = any
+	license = GPL
+	depends = r
+	depends = r-biostrings
+	depends = r-bsgenome
+	depends = r-bsgenome.drerio.ucsc.danrer7
+	depends = r-e1071
+	depends = r-genomeinfodb
+	depends = r-genomicranges
+	depends = r-iranges
+	depends = r-s4vectors
+	depends = r-seqinr
+	depends = r-stringr
+	optdepends = r-biocgenerics
+	optdepends = r-biocstyle
+	optdepends = r-knitr
+	optdepends = r-rmarkdown
+	optdepends = r-runit
+	source = https://bioconductor.org/packages/release/bioc/src/contrib/cleanUpdTSeq_1.52.0.tar.gz
+	sha256sums = d41ab6e05583894c1addaf7788b98da1f979161ddedf94ff694e70aa0801a85e
+
+pkgname = r-cleanupdtseq

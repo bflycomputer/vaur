@@ -1,0 +1,27 @@
+pkgbase = heidisql-gtk2-git
+	pkgdesc = A lightweight GUI for managing MySQL, PostgreSQL, Microsoft SQL and SQLite databases (GTK2)
+	pkgver = r474.71bb25b2
+	pkgrel = 3
+	url = https://www.heidisql.com/
+	arch = x86_64
+	license = GPL-2.0-or-later
+	makedepends = lazarus
+	makedepends = make
+	makedepends = fpc
+	makedepends = gettext
+	makedepends = binutils
+	makedepends = gtk2
+	makedepends = git
+	depends = gtk2
+	depends = heidisql
+	depends = mariadb-clients
+	depends = postgresql-libs
+	depends = sqlite
+	depends = freetds
+	provides = heidisql-gtk2
+	provides = heidisql-client
+	conflicts = heidisql-gtk2
+	source = heidisql-gtk2-git::git+https://github.com/HeidiSQL/HeidiSQL.git#branch=lazarus
+	sha256sums = SKIP
+
+pkgname = heidisql-gtk2-git

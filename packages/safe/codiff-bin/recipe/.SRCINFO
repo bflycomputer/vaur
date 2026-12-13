@@ -1,0 +1,23 @@
+pkgbase = codiff-bin
+	pkgdesc = A beautiful, minimal, local diff viewer for reviewing staged and unstaged Git changes before committing
+	pkgver = 1.22.0
+	pkgrel = 1
+	url = https://github.com/nkzw-tech/codiff
+	arch = x86_64
+	license = MIT
+	depends = gtk3
+	depends = nss
+	depends = at-spi2-core
+	depends = alsa-lib
+	depends = cups
+	depends = mesa
+	depends = libxcomposite
+	depends = libxdamage
+	depends = libxkbcommon
+	depends = libxrandr
+	provides = codiff
+	conflicts = codiff
+	source_x86_64 = codiff_1.22.0_amd64.deb::https://github.com/nkzw-tech/codiff/releases/download/v1.22.0/codiff_1.22.0_amd64.deb
+	sha256sums_x86_64 = e0d7950e50852855227f670b18b1beec56814b4b9834430e4622cd794d8faf9b
+
+pkgname = codiff-bin

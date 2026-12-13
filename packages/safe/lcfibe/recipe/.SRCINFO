@@ -1,0 +1,21 @@
+pkgbase = lcfibe
+	pkgdesc = Offline-first desktop workbench for building, sending, and inspecting FIX traffic
+	pkgver = 0.1.0
+	pkgrel = 2
+	url = https://github.com/lyokha113/lcfibe
+	arch = x86_64
+	license = Apache-2.0
+	makedepends = git
+	makedepends = nodejs-lts-krypton
+	makedepends = patchelf
+	makedepends = pnpm
+	makedepends = rustup
+	depends = gtk3
+	depends = hicolor-icon-theme
+	depends = webkit2gtk-4.1
+	options = !debug
+	options = !lto
+	source = lcfibe::git+https://github.com/lyokha113/lcfibe.git#tag=v0.1.0
+	sha256sums = SKIP
+
+pkgname = lcfibe

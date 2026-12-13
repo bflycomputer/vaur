@@ -1,0 +1,21 @@
+pkgbase = termtastic-bin
+	pkgdesc = Feature-rich handmade Meshtastic console client
+	pkgver = 1.5.0
+	pkgrel = 1
+	url = https://github.com/acelot/termtastic
+	arch = x86_64
+	arch = aarch64
+	license = GPL-3.0-only
+	depends = gcc-libs
+	provides = termtastic
+	conflicts = termtastic
+	source = LICENSE::https://raw.githubusercontent.com/acelot/termtastic/v1.5.0/LICENSE
+	source = README.md::https://raw.githubusercontent.com/acelot/termtastic/v1.5.0/README.md
+	sha256sums = 3ffa9a413dd0013d4d0cb81d16ba51a5caa51b31708b9d5ad2dd10a4d4e534ed
+	sha256sums = 90aa4f482f450586adaf13284972998b07557e225e22fa3081bc595b8294eb00
+	source_x86_64 = https://github.com/acelot/termtastic/releases/download/v1.5.0/termtastic-x86_64-unknown-linux-gnu.tar.gz
+	sha256sums_x86_64 = 7856fb3a945834298220e3d67a5df68afdf9246a41a5dcfb26799ecfc5886e6b
+	source_aarch64 = https://github.com/acelot/termtastic/releases/download/v1.5.0/termtastic-aarch64-unknown-linux-gnu.tar.gz
+	sha256sums_aarch64 = 72947410f968c204d8547b2af76dcf0b4390f3d19018a425d21d76910c0651b2
+
+pkgname = termtastic-bin

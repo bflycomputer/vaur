@@ -1,0 +1,223 @@
+# ----------------------------------------------------------------------------
+# 1. CORE NETFILTER FRAMEWORK (Built-in: =y)
+# These are essential for the kernel's networking stack to provide firewall hooks.
+# ----------------------------------------------------------------------------
+CONFIG_NETFILTER=y
+CONFIG_NETFILTER_ADVANCED=y
+CONFIG_X_TABLES=y                     # x_tables base
+CONFIG_NF_CONNTRACK=y                 # nf_conntrack (Stateful Firewalling)
+CONFIG_NF_NAT=y                       # nf_nat (Network Address Translation)
+CONFIG_NF_TABLES=y                    # nf_tables (New Firewall Backend)
+
+# Essential protocols/defrag for ConnTrack/NAT
+CONFIG_NF_DEFRAG_IPV4=y
+CONFIG_NF_DEFRAG_IPV6=y
+
+# ----------------------------------------------------------------------------
+# 2. IP SETS (IP_SET_*) (Modular: =m)
+# Required for fast matching against lists of IP addresses, ports, etc.
+# ----------------------------------------------------------------------------
+CONFIG_IP_SET=m                       # ip_set
+CONFIG_IP_SET_MAX=y                   # Base setting for IP sets
+CONFIG_IP_SET_PROC_FS=y               # Base setting for IP sets
+CONFIG_IP_SET_BITMAP_IP=m             # ip_set_bitmap_ip
+CONFIG_IP_SET_BITMAP_IPMAC=m          # ip_set_bitmap_ipmac
+CONFIG_IP_SET_BITMAP_PORT=m           # ip_set_bitmap_port
+CONFIG_IP_SET_HASH_IP=m               # ip_set_hash_ip
+CONFIG_IP_SET_HASH_IPMAC=m            # ip_set_hash_ipmac
+CONFIG_IP_SET_HASH_IPMARK=m           # ip_set_hash_ipmark
+CONFIG_IP_SET_HASH_IPPORT=m           # ip_set_hash_ipport
+CONFIG_IP_SET_HASH_IPPORTNET=m        # ip_set_hash_ipportnet
+CONFIG_IP_SET_HASH_IPPORTIP=m         # ip_set_hash_ipportip
+CONFIG_IP_SET_HASH_MAC=m              # ip_set_hash_mac
+CONFIG_IP_SET_HASH_NET=m              # ip_set_hash_net
+CONFIG_IP_SET_HASH_NETNET=m           # ip_set_hash_netnet
+CONFIG_IP_SET_HASH_NETIFACE=m         # ip_set_hash_netiface
+CONFIG_IP_SET_HASH_NETPORT=m          # ip_set_hash_netport
+CONFIG_IP_SET_HASH_NETPORTNET=m       # ip_set_hash_netportnet
+CONFIG_IP_SET_LIST_SET=m              # ip_set_list_set
+
+# ----------------------------------------------------------------------------
+# 3. IP VIRTUAL SERVER (IP_VS_*) (Modular: =m)
+# Required for layer 4 load balancing.
+# ----------------------------------------------------------------------------
+CONFIG_IP_VS=m                        # ip_vs
+CONFIG_IP_VS_IPV6=y                   # IPVS over IPv6 (set to 'y' or 'm')
+CONFIG_IP_VS_PROTO_TCP=y              # IPVS required protocol support
+CONFIG_IP_VS_PROTO_UDP=y              # IPVS required protocol support
+CONFIG_IP_VS_PROTO_SCTP=y             # IPVS required protocol support
+CONFIG_IP_VS_PROTO_AH_ESP=y           # IPVS required protocol support
+CONFIG_IP_VS_NFCT=y                   # IPVS connection tracking support
+
+# IPVS Schedulers (Load Balancing Algorithms)
+CONFIG_IP_VS_DH=m                     # ip_vs_dh (Destination Hashing)
+CONFIG_IP_VS_FO=m                     # ip_vs_fo (Fastest Open)
+CONFIG_IP_VS_FTP=m                    # ip_vs_ftp (FTP Connection Helper)
+CONFIG_IP_VS_LC=m                     # ip_vs_lc (Least-Connection)
+CONFIG_IP_VS_LBLC=m                   # ip_vs_lblc (Locality-Based Least-Connection)
+CONFIG_IP_VS_LBLCR=m                  # ip_vs_lblcr (Locality-Based Least-Connection with Replication)
+CONFIG_IP_VS_MH=m                     # ip_vs_mh (Maglev Hashing)
+CONFIG_IP_VS_NQ=m                     # ip_vs_nq (Never Queue)
+CONFIG_IP_VS_OVS=m                    # ip_vs_ovf (One-Shot Virtual Server - often named OVS)
+CONFIG_IP_VS_OVF=m                    # This specific symbol may be deprecated/merged, but included for completeness.
+CONFIG_IP_VS_RR=m                     # ip_vs_rr (Round-Robin)
+CONFIG_IP_VS_SED=m                    # ip_vs_sed (Shortest Expected Delay)
+CONFIG_IP_VS_SH=m                     # ip_vs_sh (Source Hashing)
+CONFIG_IP_VS_WLC=m                    # ip_vs_wlc (Weighted Least-Connection)
+CONFIG_IP_VS_WRR=m                    # ip_vs_wrr (Weighted Round-Robin)
+
+# IPVS Application Helpers
+CONFIG_IP_VS_PE_SIP=m                 # ip_vs_pe_sip (SIP Persistence Engine)
+
+# ----------------------------------------------------------------------------
+# 4. PREVIOUSLY REQUESTED NETFILTER/NFTABLES/XTABLES MODULES (Modular: =m)
+# This includes the full list from the prior step.
+# ----------------------------------------------------------------------------
+CONFIG_BRIDGE_NETFILTER=m
+CONFIG_NF_CONNCOUNT=m
+CONFIG_NF_CONNTRACK_AMANDA=m
+CONFIG_NF_CONNTRACK_BROADCAST=m
+CONFIG_NF_CONNTRACK_FTP=m
+CONFIG_NF_CONNTRACK_H323=m
+CONFIG_NF_CONNTRACK_IRC=m
+CONFIG_NF_CONNTRACK_NETBIOS_NS=m
+CONFIG_NF_CONNTRACK_NETLINK=m
+CONFIG_NF_CONNTRACK_PPTP=m
+CONFIG_NF_CONNTRACK_SANE=m
+CONFIG_NF_CONNTRACK_SIP=m
+CONFIG_NF_CONNTRACK_SNMP=m
+CONFIG_NF_CONNTRACK_TFTP=m
+CONFIG_NF_DEFRAG_IPV4=y
+CONFIG_NF_DEFRAG_IPV6=y
+CONFIG_NF_DUP_NETDEV=m
+CONFIG_NF_FLOW_TABLE=m
+CONFIG_NF_FLOW_TABLE_INET=m
+CONFIG_NF_LOG_SYSYLOG=m
+CONFIG_NF_NAT_AMANDA=m
+CONFIG_NF_NAT_FTP=m
+CONFIG_NF_NAT_IRC=m
+CONFIG_NF_NAT_SIP=m
+CONFIG_NF_NAT_TFTP=m
+CONFIG_NF_SYNPROXY_CORE=m
+CONFIG_NFNETLINK=m
+CONFIG_NFNETLINK_ACCT=m
+CONFIG_NFNETLINK_CTHELPER=m
+CONFIG_NFNETLINK_CTTIMEOUT=m
+CONFIG_NFNETLINK_HOOK=m
+CONFIG_NFNETLINK_LOG=m
+CONFIG_NFNETLINK_OSF=m
+CONFIG_NFNETLINK_QUEUE=m
+CONFIG_NF_TABLES_INET=y
+CONFIG_NF_TABLES_IPV4=y
+CONFIG_NF_TABLES_IPV6=y
+CONFIG_NETFILTER_TPROXY=m
+CONFIG_NETFILTER_XT_MATCH_ADDRTYPE=m
+CONFIG_NETFILTER_XT_MATCH_AUDIT=m
+CONFIG_NETFILTER_XT_MATCH_BPF=m
+CONFIG_NETFILTER_XT_MATCH_CGROUP=m
+CONFIG_NETFILTER_XT_MATCH_CHECKSUM=m
+CONFIG_NETFILTER_XT_MATCH_CLUSTER=m
+CONFIG_NETFILTER_XT_MATCH_COMMENT=m
+CONFIG_NETFILTER_XT_MATCH_CONNBYTES=m
+CONFIG_NETFILTER_XT_MATCH_CONNLABEL=m
+CONFIG_NETFILTER_XT_MATCH_CONNLIMIT=m
+CONFIG_NETFILTER_XT_MATCH_CONNMARK=m
+CONFIG_NETFILTER_XT_MATCH_CONNSECMARK=m
+CONFIG_NETFILTER_XT_MATCH_CONNTRACK=m
+CONFIG_NETFILTER_XT_MATCH_CPU=m
+CONFIG_NETFILTER_XT_MATCH_DCCP=m
+CONFIG_NETFILTER_XT_MATCH_DEVGROUP=m
+CONFIG_NETFILTER_XT_MATCH_DSCP=m
+CONFIG_NETFILTER_XT_MATCH_ECN=m
+CONFIG_NETFILTER_XT_MATCH_ESP=m
+CONFIG_NETFILTER_XT_MATCH_HASHLIMIT=m
+CONFIG_NETFILTER_XT_MATCH_HELPER=m
+CONFIG_NETFILTER_XT_MATCH_HL=m
+CONFIG_NETFILTER_XT_MATCH_IPCOMP=m
+CONFIG_NETFILTER_XT_MATCH_IPRANGE=m
+CONFIG_NETFILTER_XT_MATCH_IPVS=m
+CONFIG_NETFILTER_XT_MATCH_L2TP=m
+CONFIG_NETFILTER_XT_MATCH_LENGTH=m
+CONFIG_NETFILTER_XT_MATCH_LIMIT=m
+CONFIG_NETFILTER_XT_MATCH_MAC=m
+CONFIG_NETFILTER_XT_MATCH_MARK=m
+CONFIG_NETFILTER_XT_MATCH_MULTIPORT=m
+CONFIG_NETFILTER_XT_MATCH_NFACCT=m
+CONFIG_NETFILTER_XT_MATCH_OSF=m
+CONFIG_NETFILTER_XT_MATCH_OWNER=m
+CONFIG_NETFILTER_XT_MATCH_PHYSDEV=m
+CONFIG_NETFILTER_XT_MATCH_PKTTYPE=m
+CONFIG_NETFILTER_XT_MATCH_POLICY=m
+CONFIG_NETFILTER_XT_MATCH_QUOTA=m
+CONFIG_NETFILTER_XT_MATCH_RATEEST=m
+CONFIG_NETFILTER_XT_MATCH_REALM=m
+CONFIG_NETFILTER_XT_MATCH_RECENT=m
+CONFIG_NETFILTER_XT_MATCH_SCTP=m
+CONFIG_NETFILTER_XT_MATCH_SET=m
+CONFIG_NETFILTER_XT_MATCH_SOCKET=m
+CONFIG_NETFILTER_XT_MATCH_STATE=m
+CONFIG_NETFILTER_XT_MATCH_STATISTIC=m
+CONFIG_NETFILTER_XT_MATCH_STRING=m
+CONFIG_NETFILTER_XT_MATCH_TCPMSS=m
+CONFIG_NETFILTER_XT_MATCH_TCPUDP=m
+CONFIG_NETFILTER_XT_MATCH_TIME=m
+CONFIG_NETFILTER_XT_MATCH_TOS=m
+CONFIG_NETFILTER_XT_MATCH_TTL=m
+CONFIG_NETFILTER_XT_MATCH_U32=m
+CONFIG_NETFILTER_XT_TARGET_CHECKSUM=m
+CONFIG_NETFILTER_XT_TARGET_CLASSIFY=m
+CONFIG_NETFILTER_XT_TARGET_CONNSECMARK=m
+CONFIG_NETFILTER_XT_TARGET_CT=m
+CONFIG_NETFILTER_XT_TARGET_DSCP=m
+CONFIG_NETFILTER_XT_TARGET_HL=m
+CONFIG_NETFILTER_XT_TARGET_HMARK=m
+CONFIG_NETFILTER_XT_TARGET_IDLETIMER=m
+CONFIG_NETFILTER_XT_TARGET_LED=m
+CONFIG_NETFILTER_XT_TARGET_LOG=m
+CONFIG_NETFILTER_XT_TARGET_MARK=m
+CONFIG_NETFILTER_XT_TARGET_MASQUERADE=m
+CONFIG_NETFILTER_XT_TARGET_NAT=m
+CONFIG_NETFILTER_XT_TARGET_NETMAP=m
+CONFIG_NETFILTER_XT_TARGET_NFLOG=m
+CONFIG_NETFILTER_XT_TARGET_NFQUEUE=m
+CONFIG_NETFILTER_XT_TARGET_RATEEST=m
+CONFIG_NETFILTER_XT_TARGET_REDIRECT=m
+CONFIG_NETFILTER_XT_TARGET_REJECT=m
+CONFIG_NETFILTER_XT_TARGET_SECMARK=m
+CONFIG_NETFILTER_XT_TARGET_TCPOPTSTRIP=m
+CONFIG_NETFILTER_XT_TARGET_TCPMSS=m
+CONFIG_NETFILTER_XT_TARGET_TEE=m
+CONFIG_NETFILTER_XT_TARGET_TPROXY=m
+CONFIG_NETFILTER_XT_TARGET_TRACE=m
+CONFIG_NF_NAT_MASQUERADE_IPV4=m
+CONFIG_NF_NAT_MASQUERADE_IPV6=m
+CONFIG_NFT_CHAIN_NAT=m
+CONFIG_NFT_COMPAT=m
+CONFIG_NFT_CONNLIMIT=m
+CONFIG_NFT_COUNTER=m
+CONFIG_NFT_CT=m
+CONFIG_NFT_DUP_NETDEV=m
+CONFIG_NFT_FIB=m
+CONFIG_NFT_FIB_INET=m
+CONFIG_NFT_FIB_NETDEV=m
+CONFIG_NFT_FLOW_OFFLOAD=m
+CONFIG_NFT_FWD_NETDEV=m
+CONFIG_NFT_HASH=m
+CONFIG_NFT_LIMIT=m
+CONFIG_NFT_LOG=m
+CONFIG_NFT_MASQ=m
+CONFIG_NFT_META=m
+CONFIG_NFT_NAT=m
+CONFIG_NFT_NUMGEN=m
+CONFIG_NFT_OSF=m
+CONFIG_NFT_QUEUE=m
+CONFIG_NFT_QUOTA=m
+CONFIG_NFT_REDIR=m
+CONFIG_NFT_REJECT=m
+CONFIG_NFT_REJECT_INET=m
+CONFIG_NFT_REJECT_NETDEV=m
+CONFIG_NFT_SOCKET=m
+CONFIG_NFT_SYNPROXY=m
+CONFIG_NFT_TPROXY=m
+CONFIG_NFT_TUNNEL=m
+CONFIG_NFT_XFRM=m

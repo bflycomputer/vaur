@@ -1,0 +1,21 @@
+pkgbase = python-eccodes
+	pkgdesc = Python interface to the ecCodes GRIB/BUFR decoder/encoder
+	pkgver = 2.50.1
+	pkgrel = 1
+	url = https://github.com/ecmwf/eccodes-python
+	arch = any
+	license = Apache-2.0
+	checkdepends = python-pytest
+	makedepends = git
+	makedepends = python-build
+	makedepends = python-installer
+	makedepends = python-setuptools
+	depends = eccodes
+	depends = python-attrs
+	depends = python-cffi
+	depends = python-findlibs
+	depends = python-numpy
+	source = eccodes::git+https://github.com/ecmwf/eccodes-python.git#tag=2.50.1
+	b2sums = 680c1eddf237b2c62efe0f2f09a28471257432323e8b2e0bb8621d8ec2aaf3103b0e8dc98c993b3197178571603a5bcf71204dc972f9da9a77fcc73e0298b67a
+
+pkgname = python-eccodes

@@ -1,0 +1,16 @@
+pkgbase = fp
+	pkgdesc = fp (FilterPath) is the filter equivalent for the Unix test util
+	pkgver = 0.2.1
+	pkgrel = 1
+	url = https://github.com/cyqsimon/fp
+	arch = x86_64
+	arch = i686
+	arch = armv7h
+	arch = aarch64
+	license = MIT
+	makedepends = cargo
+	depends = libgcc
+	source = filterpath-0.2.1.tar.gz::https://static.crates.io/crates/filterpath/filterpath-0.2.1.crate
+	sha512sums = be8f59c81e386edbdd8a883ca76cb800ed76ac56984060f2de32fc8b9818498ecb2fc2e5dba241da66ab2ff9c22392a9a627cfb40a6e95397c784a9ca2bd02bd
+
+pkgname = fp

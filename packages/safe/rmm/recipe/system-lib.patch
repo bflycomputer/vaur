@@ -1,0 +1,17 @@
+--- cpp/CMakeLists.txt	2026-06-04 02:07:53.000000000 +0800
++++ cpp/CMakeLists.txt.new	2026-06-05 10:53:48.819571659 +0800
+@@ -66,12 +66,11 @@
+ # add third party dependencies using CPM
+ rapids_cpm_init()
+ 
+-include(${rapids-cmake-dir}/cpm/rapids_logger.cmake)
+-rapids_cpm_rapids_logger(BUILD_EXPORT_SET rmm-exports INSTALL_EXPORT_SET rmm-exports)
++find_package(rapids_logger REQUIRED)
+ create_logger_macros(RMM "rmm::default_logger()" include/rmm)
+ 
+ include(cmake/thirdparty/get_cccl.cmake)
+-include(cmake/thirdparty/get_nvtx.cmake)
++find_package(nvtx3 REQUIRED)
+ 
+ # ##################################################################################################
+ # * library targets --------------------------------------------------------------------------------

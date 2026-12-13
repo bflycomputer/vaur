@@ -1,0 +1,19 @@
+pkgbase = bluesky
+	pkgdesc = Unofficial bluesky desktop application
+	pkgver = 1.0.5
+	pkgrel = 1
+	url = https://gitlab.com/linuxbombay/bluesky
+	arch = x86_64
+	arch = aarch64
+	license = GPL
+	makedepends = unzip
+	depends = libelectron-electron-meta
+	depends = libelectron>=2025.5
+	depends = nss
+	depends = gtk3
+	depends = libxss
+	depends = git
+	source = https://gitlab.com/linuxbombay/bluesky/application/-/archive/1.0.5/application-1.0.5.tar.bz2
+	sha256sums = 8abfd8b3e793d1e29721b19bad35fbe7e53117d9a206b495510e54850c8e8353
+
+pkgname = bluesky

@@ -1,0 +1,15 @@
+pkgbase = libfragmentzip
+	pkgdesc = A library allowing to download single files from a remote zip archive
+	pkgver = 77
+	pkgrel = 1
+	url = https://github.com/tihmstar/libfragmentzip
+	arch = x86_64
+	license = LGPL-3.0-only
+	makedepends = git
+	makedepends = libgeneral
+	depends = curl
+	depends = zlib
+	source = git+https://github.com/tihmstar/libfragmentzip.git#tag=77
+	sha256sums = 840b7660b6438ee25bbd18e5bcbc8ada0dfae94bbfe8ea938b551eca7d0c4172
+
+pkgname = libfragmentzip

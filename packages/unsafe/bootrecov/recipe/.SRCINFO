@@ -1,0 +1,19 @@
+pkgbase = bootrecov
+	pkgdesc = TUI/CLI helper for /boot recovery snapshots and bootloader fallback entries
+	pkgver = 0.5.2
+	pkgrel = 1
+	url = https://entire.com/et/marang/bootrecov
+	install = bootrecov.install
+	arch = x86_64
+	arch = aarch64
+	license = MIT
+	makedepends = go>=1.26.10
+	depends = rclone
+	depends = grub
+	depends = squashfs-tools
+	depends = file
+	options = !debug
+	source = bootrecov-0.5.2.tar.gz::https://get.izoone.com/bootrecov/v0.5.2/bootrecov-137fae407daa59b57c76e07eeb9cc5c9419648e5.tar.gz
+	sha256sums = 77795b5b9157c6bfa2899e06c07d4f146667cd53a9e68c1a464332f3badb4c0a
+
+pkgname = bootrecov

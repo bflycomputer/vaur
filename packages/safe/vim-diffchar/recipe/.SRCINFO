@@ -1,0 +1,15 @@
+pkgbase = vim-diffchar
+	pkgdesc = Improve vim's diff mode, by finding exact differences between lines, character by character
+	pkgver = 10.1
+	pkgrel = 1
+	url = http://www.vim.org/scripts/script.php?script_id=4932
+	arch = any
+	groups = vim-plugins
+	license = MIT
+	depends = vim-plugin-runtime
+	source = vim-diffchar-10.1.zip::https://www.vim.org/scripts/download_script.php?src_id=29255
+	source = vim-diffchar-10.1-LICENSE::https://raw.githubusercontent.com/rickhowe/diffchar.vim/master/LICENSE
+	sha256sums = 0eac38cd04ed60c9922f7cde510a35dcb8171cfb67160da2a8317755cb105b81
+	sha256sums = 9a061ca684100f61ff5e218819805d6af3a49b2cd9ed55239ea44c56a2816266
+
+pkgname = vim-diffchar

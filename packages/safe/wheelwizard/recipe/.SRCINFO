@@ -1,0 +1,25 @@
+pkgbase = wheelwizard
+	pkgdesc = Mario Kart Mod Manager & Retro Rewind Auto Updater
+	pkgver = 2.6.7
+	pkgrel = 1
+	url = https://github.com/TeamWheelWizard/WheelWizard
+	arch = x86_64
+	arch = aarch64
+	license = GPL-3.0-only
+	depends = dotnet-sdk-10.0
+	depends = fontconfig
+	depends = glibc
+	depends = hicolor-icon-theme
+	depends = libgcc
+	depends = libstdc++
+	depends = libx11
+	depends = ttf-font
+	optdepends = dolphin-emu: native Dolphin support
+	optdepends = flatpak: Flatpak Dolphin support
+	provides = wheelwizard
+	conflicts = wheelwizard
+	options = !strip
+	source = WheelWizard-2.6.7-1.tar.gz::https://github.com/TeamWheelWizard/WheelWizard/archive/refs/tags/v2.6.7.tar.gz
+	b2sums = 29d7e4b57f90eea1da1c4474a17a8e181d24f89cbf753439f997ce768da94cc66679edd42fbf6dcb1703a6cf08395273732b63cb25250166feac72fd026ca136
+
+pkgname = wheelwizard

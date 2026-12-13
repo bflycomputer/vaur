@@ -1,0 +1,5 @@
+post_install() {
+  echo "Updating MIME database..."
+  update-mime-database /usr/share/mime
+  echo "I guess that's the end of installing that thing"
+}

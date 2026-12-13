@@ -1,0 +1,25 @@
+pkgbase = r-vcfarray
+	pkgdesc = Representing on-disk / remote VCF files as array-like objects
+	pkgver = 1.30.0
+	pkgrel = 1
+	url = https://bioconductor.org/packages/VCFArray
+	arch = any
+	license = GPL
+	depends = r
+	depends = r-biocgenerics
+	depends = r-delayedarray
+	depends = r-genomicfiles
+	depends = r-genomicranges
+	depends = r-rsamtools
+	depends = r-s4vectors
+	depends = r-variantannotation
+	optdepends = r-biocmanager
+	optdepends = r-biocstyle
+	optdepends = r-knitr
+	optdepends = r-rmarkdown
+	optdepends = r-seqarray
+	optdepends = r-testthat
+	source = https://bioconductor.org/packages/release/bioc/src/contrib/VCFArray_1.30.0.tar.gz
+	sha256sums = 88f267ac4c40424067d9d1a74a9e830792175b83bb11fcfd1271225d31879b8b
+
+pkgname = r-vcfarray

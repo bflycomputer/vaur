@@ -1,0 +1,16 @@
+pkgbase = librewolf-extension-protonpass-bin
+	pkgdesc = Free and unlimited password manager to keep your login credentials safe and manage them directly in your browser. (binary release)
+	pkgver = 1.33.2
+	pkgrel = 1
+	url = https://addons.mozilla.org/addon/proton-pass
+	arch = any
+	groups = librewolf-addons
+	license = GPL-3.0-only
+	depends = librewolf
+	provides = librewolf-extension-protonpass
+	conflicts = librewolf-extension-protonpass
+	noextract = proton_pass-1.33.2.xpi
+	source = https://addons.mozilla.org/firefox/downloads/file/4644816/proton_pass-1.33.2.xpi
+	sha256sums = 98c8471383c187da7e157db4cf1f47033c058e65c9ed00d6ff3f876121ad5349
+
+pkgname = librewolf-extension-protonpass-bin

@@ -1,0 +1,27 @@
+pkgbase = matuwall
+	pkgdesc = Fast and lightweight wallpaper picker for Wayland
+	pkgver = 0.6.0
+	pkgrel = 1
+	url = https://github.com/naurissteins/Matuwall
+	arch = x86_64
+	license = GPL-3.0-or-later
+	makedepends = meson
+	makedepends = ninja
+	makedepends = pkgconf
+	makedepends = wayland-protocols
+	makedepends = scdoc
+	depends = wayland
+	depends = libxkbcommon
+	depends = libpng
+	depends = libjpeg-turbo
+	depends = libwebp
+	optdepends = awww: apply wallpapers
+	optdepends = sweetbg: apply wallpapers
+	optdepends = matugen: generate colorschemes from the applied wallpaper
+	optdepends = python-pywal: generate colorschemes from the applied wallpaper
+	conflicts = matuwall-bin
+	conflicts = matuwall-git
+	source = matuwall-0.6.0.tar.xz::https://github.com/naurissteins/Matuwall/releases/download/v0.6.0/matuwall-0.6.0.tar.xz
+	sha256sums = 901bba77b18f082215de692786f5e1c0c1f5b466060a75519128d79bd4530401
+
+pkgname = matuwall

@@ -1,0 +1,17 @@
+pkgbase = aimp-skin-lost-planet
+	pkgdesc = AIMP skin: Lost Planet 2016-05-16 (by ludo)
+	pkgver = 20261014
+	pkgrel = 1
+	url = https://github.com/badcast/aimpskins
+	arch = any
+	license = custom
+	groups = AIMP_Skins
+	makedepends = libarchive
+	depends = aimp
+	noextract = aimp-skin-lost-planet-809.archive
+	options = !strip
+	options = !debug
+	source = aimp-skin-lost-planet-809.archive::https://aimp.ru/?do=catalog.download&id=809
+	sha256sums = SKIP
+
+pkgname = aimp-skin-lost-planet

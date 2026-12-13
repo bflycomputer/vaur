@@ -1,0 +1,14 @@
+pkgbase = hyprmon
+	pkgdesc = TUI for Hyprland monitor configuration
+	pkgver = 1.1.1
+	pkgrel = 1
+	url = https://github.com/ChauVanLoc01/hyprmon
+	arch = x86_64
+	license = MIT
+	makedepends = cargo
+	depends = gcc-libs
+	depends = glibc
+	source = hyprmon-1.1.1.tar.gz::https://github.com/ChauVanLoc01/hyprmon/archive/refs/tags/v1.1.1.tar.gz
+	sha256sums = SKIP
+
+pkgname = hyprmon

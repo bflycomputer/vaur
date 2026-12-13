@@ -1,0 +1,196 @@
+#compdef hr hrDiff hrInstall hrUninstall hrUpgrade helmrelease
+
+function _hr_clean_search_path() {
+  local searchPath="$1"
+  if [[ "${searchPath:0:2}" == "~/" ]]; then
+    searchPath="$HOME/${searchPath:2}"
+  fi
+  if [[ ! -d "${searchPath}" ]]; then
+    searchPath="$(dirname "${searchPath}")"
+  fi
+  if [[ ! -d "${searchPath}" ]]; then
+    searchPath=
+  fi
+  echo "$searchPath"
+}
+
+function _hr_mangle_search_results() {
+  local originalSearchPath="$1"
+  local -a results=( "${@:2}" )
+  if [[ "${originalSearchPath:0:2}" == "~/" ]]; then
+    results=( "${results[@]/#$HOME/~}" )
+  fi
+  echo "${results[@]}"
+}
+
+function _hr_chart_folders() {
+  local -a chartSources
+  local originalSearchPath="${words[CURRENT]}"
+  local searchPath="${originalSearchPath}"
+  searchPath="$(_hr_clean_search_path "$searchPath")"
+  if command -v fd &>/dev/null; then
+    chartSources=( $(fd ${searchPath:+--search-path="${searchPath}"} -t f Chart.yaml -X dirname) )
+  else
+    chartSources=( $(find "${searchPath:-.}" -type f -name Chart.yaml -exec dirname {} \;) )
+  fi
+  chartSources=( $(_hr_mangle_search_results "$originalSearchPath" "${chartSources[@]}") )
+  _wanted sources expl 'Helm Chart source' \
+    _multi_parts -f / chartSources
+}
+
+function _hr_chart_tarballs() {
+  local -a chartTarballs
+  local originalSearchPath="${words[CURRENT]}"
+  local searchPath="${originalSearchPath}"
+  searchPath="$(_hr_clean_search_path "$searchPath")"
+  if command -v fd &>/dev/null; then
+    chartTarballs=( $(fd ${searchPath:+--search-path="${searchPath}"} --no-ignore -t f -e tgz -e tar) )
+  else
+    chartTarballs=( $(find "${searchPath:-.}" -type f \( -name '*.tgz' -o -name '*.tar' \)) )
+  fi
+  if command -v parallel &>/dev/null; then
+    chartTarballs=( $(parallel 'tar --wildcards -taf {} \*/Chart.yaml &>/dev/null && echo {}' ::: "${chartTarballs[@]}") )
+  else
+    chartTarballs=( $(for tarball in "${chartTarballs[@]}"; do tar --wildcards -atf "$tarball" \*/Chart.yaml &>/dev/null && echo "$tarball"; done) )
+  fi
+  chartTarballs=( $(_hr_mangle_search_results "$originalSearchPath" "${chartTarballs[@]}") )
+  _wanted sources expl 'Helm Chart tarballs' \
+    _multi_parts -f / chartTarballs
+}
+
+function _hr_charts() {
+  _alternative 'chart_folders:Helm Chart source:_hr_chart_folders' \
+    'chart_tars:Helm Chart tarballs:_hr_chart_tarballs'
+}
+function _hr_yamls() {
+  local -a hrs
+  local originalSearchPath="${words[CURRENT]}"
+  local searchPath="${originalSearchPath}"
+  searchPath="$(_hr_clean_search_path "$searchPath")"
+  local grepCmd=grep
+  command -v rg &>/dev/null && grepCmd=rg
+  if command -v fd &>/dev/null; then
+    hrs=( $(fd ${searchPath:+--search-path="${searchPath}"} -t f -e yaml -e yml -X $grepCmd '^kind: HelmRelease$' -l) )
+  else
+    hrs=( $(find "${searchPath:-.}" -type f \( -name '*.yaml' -o -name '*.yml' \) -exec $grepCmd -l '^kind: HelmRelease$' {} +) )
+  fi
+  hrs=( $(_hr_mangle_search_results "$originalSearchPath" "${hrs[@]}") )
+  _wanted yamls expl 'HelmRelease yaml' \
+    _multi_parts -f / hrs
+}
+function _hr_index() {
+  local yamlFile
+  local i
+  local w
+  for (( i = 2; i < CURRENT; i++ )); do
+    w="${words[i]}"
+    [[ "${w:0:2}" == "~/" ]] && w="$HOME/${w:2}"
+    if [[ -f "$w" ]]; then
+      yamlFile="$w"
+      break
+    fi
+  done
+  [[ -z "$yamlFile" ]] && return 1
+  local -a indices
+  indices=( ${(f)"$(yq -ers 'map(select(.kind == "HelmRelease")) | . as $hrs | keys[] | "-\(.):HelmRelease \($hrs[.].metadata.namespace)/\($hrs[.].metadata.name)"' < "$yamlFile" 2>/dev/null)"} )
+  [[ ${#indices} -eq 0 ]] && return 1
+  _describe -t indices 'HelmRelease index' indices
+}
+function _hr_helm_opts() {
+  local -a command=( ${words[1]:2:l} )
+  [[ "${#command}" -eq 0 ]] && command=( template )
+  [[ "${command[1]}" == diff ]] && command=( diff upgrade )
+  local seperatorIndex=${words[(Ie)--]}
+  local -a newWords=( helm "${command[@]}" "${words[$seperatorIndex+1,-1]}" )
+  if [[ "${newWords[-1]}" == "" && "$CURRENT" == $(( seperatorIndex + ${#command} )) ]]; then
+    newWords[-1]=-
+  fi
+  local CURRENT=$(( CURRENT - seperatorIndex + ${#command} + 1 ))
+  local words=( "${newWords[@]}" )
+  _helm
+}
+function _hr_both() {
+  [[ "${words[CURRENT]:0:1}" == "-" ]] && return 1
+  _alternative 'yamls:Flux HelmRelease yaml:_hr_yamls' \
+    'sources:Helm Chart source:_hr_charts'
+}
+function _hr_one() {
+  if [[ "${words[CURRENT]:0:1}" == "-" ]]; then
+    _hr_index
+    return
+  fi
+  local firstParam="${words[CURRENT-1]}"
+  if [[ "${firstParam:0:2}" == "~/" ]]; then
+    firstParam="$HOME/${firstParam:2}"
+  fi
+  if [[ -f "${firstParam}" ]] || [[ "$firstParam" == - ]]; then
+    _alternative 'sources:Helm Chart source:_hr_charts' \
+      'indices:HelmRelease index:_hr_index'
+  else
+    _alternative 'yamls:Flux HelmRelease yaml:_hr_yamls' \
+      'indices:HelmRelease index:_hr_index'
+  fi
+}
+function _hr() {
+  local seperatorIndex=${words[(Ie)--]}
+  local nPositional
+  if (( seperatorIndex == 0 )); then
+    nPositional=2
+  else
+    nPositional=$(( seperatorIndex - 2 ))
+    (( nPositional < 0 )) && nPositional=0
+  fi
+  local -a specs=( '(1 -h --help)'{-h,--help}'[show usage and exit]' )
+  local i
+  for (( i = 1; i <= nPositional; i++ )); do
+    case $i in
+      1) specs+=("${i}:first:_hr_both") ;;
+      2) specs+=("${i}:second:_hr_one") ;;
+      *) specs+=("${i}:HelmRelease index:_hr_one") ;;
+    esac
+  done
+  specs+=("$(( nPositional + 1 )):seperator:(--)")
+  specs+=('*:helm:_hr_helm_opts')
+  _arguments -A "-*" "${specs[@]}"
+}
+
+function _helmrelease() {
+  local -a commands=(template diff install upgrade uninstall)
+  if (( CURRENT == 2 )); then
+    _alternative \
+      'commands:helmrelease command:(($commands))' \
+      'options:option:(-h --help)'
+    return
+  fi
+  local subCommand="${words[2]}"
+  local fakeBin
+  case "$subCommand" in
+    template) fakeBin=hr ;;
+    diff) fakeBin=hrDiff ;;
+    install) fakeBin=hrInstall ;;
+    upgrade) fakeBin=hrUpgrade ;;
+    uninstall) fakeBin=hrUninstall ;;
+    -h|--help)
+      _values 'helmrelease command' $commands
+      return
+      ;;
+    *)
+      return
+      ;;
+  esac
+  local -a words=( "$fakeBin" "${words[3,-1]}" )
+  local CURRENT=$(( CURRENT - 1 ))
+  _hr
+}
+
+case $service in
+  hr|hrDiff|hrInstall|hrUninstall|hrUpgrade)
+    _hr
+    ;;
+  helmrelease)
+    _helmrelease
+    ;;
+  *)
+    _message "unknown command ${service}" && ret=1
+    ;;
+esac

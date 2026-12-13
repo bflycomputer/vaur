@@ -1,0 +1,13 @@
+post_install() {
+	echo ":: The Neovim executable is called 'nvim'."
+	echo ":: If you are already familiar with Vim, see ':help nvim-from-vim'"
+	echo "   to get started."
+	echo ":: If you have any questions, see ':help faq' or:"
+	echo "   https://neovim.io/doc/user/faq/"
+}
+
+post_upgrade() {
+	echo ":: This is a nightly (development) build. To see breaking changes"
+	echo "   in unreleased features, see ':help news-breaking-dev' or:"
+	echo "   https://neovim.io/doc/user/news/#news-breaking-dev"
+}

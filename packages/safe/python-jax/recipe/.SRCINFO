@@ -1,0 +1,26 @@
+pkgbase = python-jax
+	pkgdesc = Composable transformations of Python+NumPy programs
+	pkgver = 0.12.1
+	pkgrel = 1
+	url = https://github.com/jax-ml/jax
+	arch = any
+	groups = jax
+	license = Apache-2.0
+	makedepends = python-build
+	makedepends = python-installer
+	makedepends = python-setuptools
+	makedepends = python-wheel
+	depends = python-jaxlib=0.12.1
+	depends = python-ml-dtypes>=0.5.0
+	depends = python-numpy>=2.2
+	depends = python-opt_einsum
+	depends = python-scipy>=1.15
+	optdepends = python-protobuf: Australis
+	optdepends = python-requests: Distributed computations
+	optdepends = python-kubernetes: Distributed support in k8s clusters
+	source = jax-0.12.1.tar.gz::https://github.com/jax-ml/jax/archive/refs/tags/jax-v0.12.1.tar.gz
+	source = python-jax.diff
+	sha256sums = be61de89ec651bd896544cab1bfb458286625c1749a73b0d143971eb5291d96a
+	sha256sums = SKIP
+
+pkgname = python-jax

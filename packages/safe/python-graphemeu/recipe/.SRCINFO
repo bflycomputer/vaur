@@ -1,0 +1,17 @@
+pkgbase = python-graphemeu
+	pkgdesc = Unicode grapheme helpers (updated fork of python-grapheme)
+	pkgver = 0.11.0
+	pkgrel = 1
+	url = https://github.com/timendum/grapheme
+	arch = any
+	license = MIT
+	checkdepends = python-pytest
+	checkdepends = python-pytest-cov
+	makedepends = python-setuptools
+	depends = python
+	provides = python-grapheme
+	conflicts = python-grapheme
+	source = grapheme-0.11.0.tar.gz::https://github.com/timendum/grapheme/archive/refs/tags/v0.11.0.tar.gz
+	sha256sums = cd00c9d3abb8a691ddcc07d024ab420e572600f853c85e98bf42645b2c77ee56
+
+pkgname = python-graphemeu

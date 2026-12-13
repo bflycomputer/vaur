@@ -1,0 +1,20 @@
+pkgbase = updaurpkg-git
+	pkgdesc = Simple tool to automatize checking for upstream updates of arch linux user repository packages
+	pkgver = 6.7008b21
+	pkgrel = 1
+	url = https://github.com/Anty0/updaurpkg
+	arch = any
+	license = GPL-2.0-only
+	makedepends = git
+	depends = bash
+	depends = curl
+	depends = git
+	depends = jq
+	depends = pacman-contrib
+	optdepends = nvchecker: nvchecker source type
+	provides = updaurpkg
+	conflicts = updaurpkg
+	source = git+https://github.com/Anty0/updaurpkg
+	sha512sums = SKIP
+
+pkgname = updaurpkg-git

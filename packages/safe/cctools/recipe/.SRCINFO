@@ -1,0 +1,23 @@
+pkgbase = cctools
+	pkgdesc = Apple's cross-compiling toolchain ported to Linux
+	pkgver = 1030.6.3+ge5dfc56
+	pkgrel = 1
+	url = https://github.com/tpoechtrager/cctools-port
+	arch = x86_64
+	arch = i686
+	license = APSL-2.0
+	makedepends = clang
+	makedepends = git
+	makedepends = llvm
+	depends = gcc-libs
+	depends = glibc
+	depends = libdispatch
+	depends = util-linux-libs
+	optdepends = xar: for bitcode bundle support
+	optdepends = tapi-git: for SDKs with .tdb stubs
+	provides = x86_64-apple-darwin-binutils
+	conflicts = x86_64-apple-darwin-binutils
+	source = git+https://github.com/tpoechtrager/cctools-port.git#commit=e5dfc5633cb9060a94d16b8d78a01eb0b3620021
+	md5sums = SKIP
+
+pkgname = cctools

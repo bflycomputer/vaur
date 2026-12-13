@@ -1,0 +1,16 @@
+pkgbase = bling-git
+	pkgdesc = Minimal system info fetcher made in C
+	pkgver = r38.48d13d2
+	pkgrel = 1
+	url = https://codeberg.org/mazylol/bling
+	arch = x86_64
+	license = GPL-3.0-only
+	makedepends = git
+	makedepends = clang
+	provides = bling
+	conflicts = bling
+	options = !strip
+	source = bling::git+https://codeberg.org/mazylol/bling.git
+	sha256sums = SKIP
+
+pkgname = bling-git

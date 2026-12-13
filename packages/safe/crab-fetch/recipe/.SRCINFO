@@ -1,0 +1,19 @@
+pkgbase = crab-fetch
+	pkgdesc = Extremely fast, featureful and customizable command-line fetcher.
+	pkgver = 0.5.5
+	pkgrel = 1
+	url = https://github.com/LivacoNew/CrabFetch
+	arch = x86_64
+	license = Apache-2.0
+	makedepends = cargo
+	depends = glibc
+	depends = gcc-libs
+	depends = pciutils
+	depends = libdrm
+	optdepends = dbus: Required for the music module
+	provides = crabfetch
+	conflicts = crabfetch
+	source = https://github.com/LivacoNew/CrabFetch/archive/refs/tags/v0.5.5.tar.gz
+	sha512sums = 07d4f4a84980542253f8ce39730c1066c7264236cab557276c4748a13dbf4803b136dc1efc9a62cf1c2d5b0fb0b70140b1ae06ec707812b8f9246f7d88586592
+
+pkgname = crab-fetch

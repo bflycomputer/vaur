@@ -1,0 +1,26 @@
+pkgbase = python-lxst
+	pkgdesc = Lightweight Extensible Signal Transport for Reticulum
+	pkgver = 0.6.2
+	pkgrel = 1
+	url = https://pypi.org/project/lxst
+	arch = aarch64
+	arch = x86_64
+	license = CC-BY-NC-ND-4.0
+	makedepends = python-installer
+	depends = python>=3.13
+	depends = python-rns>=1.6.1
+	depends = python-numpy>=2.3.4
+	depends = python-pycodec2>=4.1.0
+	depends = python-audioop-lts>=0.2.1
+	depends = glibc
+	depends = i2c-tools
+	optdepends = python-simpleaudio: for playing AudioSegments (first preference)
+	optdepends = python-pyaudio: for playing AudioSegments (second preference)
+	optdepends = python-ffpyplayer: for playing AudioSegments (third preference)
+	optdepends = python-scipy: SciPy versions of high_pass_filter, low_pass_filter, and band_pass_filter
+	optdepends = python-cffi>=2.0.0: filter acceleration
+	noextract = lxst-0.6.2-py3-none-any.whl
+	source = https://files.pythonhosted.org/packages/py3/l/lxst/lxst-0.6.2-py3-none-any.whl
+	sha256sums = 6e4822d3e70fa08f12ecee8514033f88b07af75ed4ea7fa21b5e7f4304bd9428
+
+pkgname = python-lxst

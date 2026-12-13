@@ -1,0 +1,19 @@
+pkgbase = instaloader
+	pkgdesc = Command line tool to download pictures, videos and metadata from Instagram
+	pkgver = 4.16.1
+	pkgrel = 1
+	url = https://instaloader.github.io/
+	arch = any
+	license = MIT
+	makedepends = python-build
+	makedepends = python-installer
+	makedepends = python-setuptools
+	makedepends = python-wheel
+	depends = python
+	depends = python-requests
+	optdepends = python-browser-cookie3: Import session cookies from browser
+	options = !emptydirs
+	source = instaloader-4.16.1.tar.gz::https://codeload.github.com/instaloader/instaloader/tar.gz/v4.16.1
+	sha512sums = 00c461d495bc597ec79c010603d2930f7e1b774259e1466dabfed646d3ef09c2cfc33d596252ee8168140e1465927a6bd4679ff8a1b977b177bc347a3caaf399
+
+pkgname = instaloader

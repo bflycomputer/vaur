@@ -1,0 +1,17 @@
+pkgbase = lazymark-bin
+	pkgdesc = Lazy markdown notes, tasks and a Kanban board in your terminal
+	pkgver = 1.2.2
+	pkgrel = 1
+	url = https://github.com/MathiasDrizzy/lazymark
+	arch = x86_64
+	arch = aarch64
+	license = MIT
+	provides = lazymark
+	conflicts = lazymark
+	options = !strip
+	source_x86_64 = lazymark-x86_64-1.2.2.tgz::https://github.com/MathiasDrizzy/lazymark/releases/download/v1.2.2/lazymark_1.2.2_linux_amd64.tar.gz
+	sha256sums_x86_64 = b6f44f3dfb568488f69b11c52d47fafbfd3e4fc178825ca4addb65b0cdcf10d5
+	source_aarch64 = lazymark-aarch64-1.2.2.tgz::https://github.com/MathiasDrizzy/lazymark/releases/download/v1.2.2/lazymark_1.2.2_linux_arm64.tar.gz
+	sha256sums_aarch64 = 91db4649d10f52f1dce4653d939988360b241346052fea78401ec104817adc1d
+
+pkgname = lazymark-bin

@@ -1,0 +1,25 @@
+pkgbase = r-openssl
+	pkgdesc = Toolkit for Encryption, Signatures and Certificates Based on OpenSSL
+	pkgver = 3.0.0
+	pkgrel = 1
+	url = https://cran.r-project.org/package=openssl
+	arch = x86_64
+	license = MIT
+	checkdepends = r-curl
+	checkdepends = r-sodium
+	checkdepends = r-testthat
+	depends = openssl
+	depends = r-askpass
+	optdepends = r-curl
+	optdepends = r-digest
+	optdepends = r-jose
+	optdepends = r-jsonlite
+	optdepends = r-knitr
+	optdepends = r-rmarkdown
+	optdepends = r-sodium
+	optdepends = r-testthat
+	source = https://cran.r-project.org/src/contrib/openssl_3.0.0.tar.gz
+	md5sums = e3c047131c310274ba5e439668a8b44b
+	b2sums = 0177955bb041aa121b30d8f50943c74a0f21a2690b200fd7d391eeab8026c43a238bdfac49f1736b8f95e5e196ef0a0125918eddf31d85b7bbd86c8c95a8c86f
+
+pkgname = r-openssl

@@ -1,0 +1,20 @@
+pkgbase = lcevcdec
+	pkgdesc = Low Complexity Enhancement Video Codec Decoder (LCEVC_DEC)
+	pkgver = 4.3.2
+	pkgrel = 1
+	url = https://github.com/v-novaltd/LCEVCdec/
+	arch = x86_64
+	license = BSD-3-Clause-Clear
+	makedepends = cmake
+	makedepends = git
+	makedepends = python
+	makedepends = range-v3
+	makedepends = rapidjson
+	depends = glibc
+	depends = libgcc
+	depends = libstdc++
+	options = !emptydirs
+	source = git+https://github.com/v-novaltd/LCEVCdec.git#tag=4.3.2
+	sha256sums = b4b656fe136256213d173aa8cceed463742b370fe61810be0a40b7982249d896
+
+pkgname = lcevcdec

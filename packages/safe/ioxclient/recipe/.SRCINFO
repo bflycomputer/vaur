@@ -1,0 +1,17 @@
+pkgbase = ioxclient
+	pkgdesc = CLI tool meant for assisting application development for Cisco's IOx platforms
+	pkgver = 1.18.0.0
+	pkgrel = 1
+	url = https://developer.cisco.com/docs/iox/what-is-ioxclient/
+	arch = aarch64
+	arch = i686
+	arch = x86_64
+	license = custom:Cisco EULA
+	source_aarch64 = https://pubhub.devnetcloud.com/media/iox/docs/artifacts/ioxclient/ioxclient-v1.18.0.0/ioxclient_1.18.0.0_linux_arm64.tar.gz
+	sha512sums_aarch64 = bb062c0b0de0f69741e0f62248280423782a4d0de8afa83a9554f0f38007a400a19a881945106f646670965915744b91a9894694c6a37b0481469019c320cf39
+	source_i686 = https://pubhub.devnetcloud.com/media/iox/docs/artifacts/ioxclient/ioxclient-v1.18.0.0/ioxclient_1.18.0.0_linux_386.tar.gz
+	sha512sums_i686 = 504943e55b3c9d3b9e291c25fa2373faa5b17e42eff0c151e2b61569025c4bb81d7003d4394b1ea56d0714bc44f21e19420946127eecbbd5ac66012fa73a6aaf
+	source_x86_64 = https://pubhub.devnetcloud.com/media/iox/docs/artifacts/ioxclient/ioxclient-v1.18.0.0/ioxclient_1.18.0.0_linux_amd64.tar.gz
+	sha512sums_x86_64 = 716589ece24aa891d0cbc00460e9cf73ef783a8f1eb6b0f615f886eccf0c1c8252d8490918e353a5e358138eac2805fc53d5bf6fe7022606cde9b143ff3f2d59
+
+pkgname = ioxclient

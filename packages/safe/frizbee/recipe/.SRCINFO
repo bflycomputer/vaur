@@ -1,0 +1,14 @@
+pkgbase = frizbee
+	pkgdesc = Throw a tag at it and it comes back with a checksum
+	pkgver = 0.1.11
+	pkgrel = 1
+	url = https://github.com/stacklok/frizbee
+	arch = x86_64
+	license = Apache-2.0
+	makedepends = git
+	makedepends = go
+	depends = glibc
+	source = git+https://github.com/stacklok/frizbee.git#tag=v0.1.11
+	sha256sums = 415879904e4b4985582ecbca8d4c3f140b8a59eb2a427e3b630bf179183cfd84
+
+pkgname = frizbee

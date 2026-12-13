@@ -1,0 +1,26 @@
+pkgbase = bawkseek-bin
+	pkgdesc = Soulseek client and audio player
+	pkgver = 0.1.4
+	pkgrel = 1
+	url = https://github.com/juddisjudd/bawkseek
+	arch = x86_64
+	license = AGPL-3.0-only
+	depends = alsa-lib
+	depends = gcc-libs
+	depends = glibc
+	depends = hicolor-icon-theme
+	depends = libxcb
+	depends = libxkbcommon
+	depends = libxkbcommon-x11
+	depends = vulkan-icd-loader
+	depends = wayland
+	optdepends = gnome-keyring: remember your password
+	optdepends = kwallet: remember your password
+	provides = bawkseek
+	conflicts = bawkseek
+	options = !strip
+	options = !debug
+	source = https://github.com/juddisjudd/bawkseek/releases/download/v0.1.4/bawkseek-v0.1.4-linux-x64.tar.gz
+	sha256sums = 76c7a2a62f01081588952218988849f5b9b9954a45f4b9ab39e88699e67e575a
+
+pkgname = bawkseek-bin

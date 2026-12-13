@@ -1,0 +1,13 @@
+[Unit]
+Description=arRPC (Bun) - Open Discord RPC server
+After=network.target
+
+[Service]
+Type=simple
+ExecStart=/usr/bin/arrpc-bun
+Restart=on-failure
+Environment=ARRPC_STATE_FILE=1
+RestartSec=5s
+
+[Install]
+WantedBy=default.target

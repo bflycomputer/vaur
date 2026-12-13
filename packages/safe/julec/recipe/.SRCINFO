@@ -1,0 +1,25 @@
+pkgbase = julec
+	pkgdesc = The Jule Programming Language Compiler
+	pkgver = 0.2.0
+	pkgrel = 1
+	url = https://github.com/julelang/jule
+	arch = x86_64
+	arch = aarch64
+	arch = i386
+	groups = jule
+	license = BSD-3-Clause
+	makedepends = clang
+	depends = glibc
+	depends = gcc-libs
+	optdepends = clang: clang backend support
+	optdepends = gcc: gcc backend support
+	source = jule-0.2.0.tar.gz::https://github.com/julelang/jule/archive/jule0.2.0.tar.gz
+	sha256sums = 8f810a594d9747edeca3a8890a1b701b75a05bcf2c0789d4284996e9a0fbec74
+	source_x86_64 = jule-ir-0.2.0-x86_64.cpp::https://raw.githubusercontent.com/julelang/julec-ir/e4134d89f34588e9fb5cc5698f27b0471918e057/src/linux-amd64.cpp
+	sha256sums_x86_64 = fafc628658ec4cb585812dc167091e5e4d6801aa59daf48f192cdb05aeabe592
+	source_aarch64 = jule-ir-0.1.7-aarch64.cpp::https://raw.githubusercontent.com/julelang/julec-ir/e4134d89f34588e9fb5cc5698f27b0471918e057/src/linux-arm64.cpp
+	sha256sums_aarch64 = a729f2bb665646be65dad66ea419839a50fd67308d36e47fa0d74d453b5fc9f7
+	source_i386 = jule-ir-0.1.7-i386.cpp::https://raw.githubusercontent.com/julelang/julec-ir/e4134d89f34588e9fb5cc5698f27b0471918e057/src/linux-i386.cpp
+	sha256sums_i386 = b6a189b4e8a0d8cfc35fc4ad566cb9c9d8c195cad2011e70b06022975fa67386
+
+pkgname = julec

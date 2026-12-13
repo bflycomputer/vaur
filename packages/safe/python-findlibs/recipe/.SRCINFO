@@ -1,0 +1,18 @@
+pkgbase = python-findlibs
+	pkgdesc = A Python package that searches for shared libraries on various platforms
+	pkgver = 0.1.5
+	pkgrel = 1
+	url = https://github.com/ecmwf/findlibs
+	arch = any
+	license = Apache-2.0
+	checkdepends = python-pyfakefs
+	checkdepends = python-pytest
+	makedepends = git
+	makedepends = python-build
+	makedepends = python-installer
+	makedepends = python-setuptools
+	depends = python
+	source = findlibs::git+https://github.com/ecmwf/findlibs.git#tag=0.1.5
+	b2sums = d218ba5e182dbbb899d5abd889a0c6669578d77bfad9a51b729a94847f5084d8e57ae57f3c914ce933f0ad8e66b1191bf17e8f81ef1ebb0b0f20aa1efc0b8b38
+
+pkgname = python-findlibs

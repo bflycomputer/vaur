@@ -1,0 +1,20 @@
+pkgbase = python-relatorio
+	pkgdesc = A templating library able to output odt and pdf files
+	pkgver = 1.0.0
+	pkgrel = 1
+	url = https://relatorio.tryton.org
+	arch = any
+	license = GPL
+	makedepends = python-build
+	makedepends = python-installer
+	makedepends = python-setuptools
+	makedepends = python-wheel
+	depends = python-genshi
+	depends = python-lxml
+	optdepends = python-pycha: chart support
+	optdepends = python-yaml: char support
+	optdepends = python-magic: fodt support
+	source = https://pypi.org/packages/source/r/relatorio/relatorio-1.0.0.tar.gz
+	sha512sums = 07ca7db3d7256975c462e483e7cf07721dbfe3ec3f0527ad89517d447cd2e7f080d0bf8aab7a0aabdb488983f88880d043e111fb6472f53c6e26312fc13973fd
+
+pkgname = python-relatorio

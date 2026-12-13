@@ -1,0 +1,20 @@
+pkgbase = binance
+	pkgdesc = The Binance desktop application
+	pkgver = 2.4.1
+	pkgrel = 1
+	url = https://www.binance.com/en/download
+	arch = x86_64
+	license = unknown
+	depends = gtk3
+	depends = nss
+	depends = libxss
+	depends = libxtst
+	depends = xdg-utils
+	depends = libnotify
+	depends = libsecret
+	options = !strip
+	options = !debug
+	source = binance-2.4.1.deb::https://download.binance.com/desktop/linux/production/binance-2.4.1-amd64-linux.deb
+	sha256sums = de369ced61b613afc77f8ab0f24119bc40fc8b3074424f477ac401a96a42b5f7
+
+pkgname = binance

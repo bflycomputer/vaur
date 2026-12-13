@@ -1,0 +1,17 @@
+pkgbase = herdr
+	pkgdesc = Terminal workspace manager for AI coding agents
+	pkgver = 0.9.5
+	pkgrel = 1
+	url = https://herdr.dev
+	arch = x86_64
+	arch = aarch64
+	license = Apache-2.0
+	makedepends = cargo
+	makedepends = git
+	makedepends = zig0.16
+	depends = gcc-libs
+	depends = glibc
+	source = herdr-0.9.5.tar.gz::https://github.com/herdrdev/herdr/archive/refs/tags/v0.9.5.tar.gz
+	sha256sums = a2486b09a8153630f6a19e72606ba1c961a6194bce13c09cba67ccce5e4252de
+
+pkgname = herdr

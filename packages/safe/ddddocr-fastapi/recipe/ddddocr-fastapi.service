@@ -1,0 +1,31 @@
+[Unit]
+Description=ddddocr FastAPI
+Wants=network-online.target
+After=network-online.target
+
+[Service]
+Restart=on-failure
+WorkingDirectory=/usr/share/ddddocr-fastapi
+EnvironmentFile=-/etc/conf.d/ddddocr-fastapi.conf
+ExecStart=/usr/bin/uvicorn app.main:app --reload --host $HOST --port $PORT
+SyslogIdentifier=ddddocr-fastapi
+DynamicUser=yes
+LockPersonality=yes
+NoNewPrivileges=yes
+PrivateMounts=yes
+PrivateTmp=yes
+ProtectClock=yes
+ProtectControlGroups=yes
+ProtectHome=yes
+ProtectHostname=yes
+ProtectKernelLogs=yes
+ProtectKernelModules=no
+ProtectKernelTunables=no
+ProtectSystem=yes
+RemoveIPC=yes
+RestrictNamespaces=yes
+RestrictRealtime=yes
+RestrictSUIDSGID=yes
+
+[Install]
+WantedBy=multi-user.target

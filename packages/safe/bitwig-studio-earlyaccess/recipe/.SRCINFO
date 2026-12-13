@@ -1,0 +1,25 @@
+pkgbase = bitwig-studio-earlyaccess
+	pkgdesc = Digital audio workstation for music production, remixing and live performance - early access version
+	pkgver = 6.2b2
+	pkgrel = 1
+	url = https://www.bitwig.com/
+	arch = x86_64
+	license = custom
+	depends = xdg-utils
+	depends = xcb-util-wm
+	depends = libbsd
+	optdepends = jack
+	optdepends = alsa-lib
+	optdepends = oss
+	optdepends = ffmpeg: MP3 support
+	provides = clap-host
+	provides = vst-host
+	provides = vst3-host
+	conflicts = bitwig-studio-legacy
+	conflicts = bitwig-8-track
+	conflicts = bitwig-studio
+	options = !strip
+	source = bitwig-studio-6.2-beta-2.deb::https://www.bitwig.com/dl/Bitwig%20Studio/6.2%20Beta%202/installer_linux/
+	sha256sums = 204a95a94b5ea85350dacc1bb0c6d31c48bf30ae3695aa640df4835d6dd7a68a
+
+pkgname = bitwig-studio-earlyaccess

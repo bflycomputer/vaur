@@ -1,0 +1,18 @@
+pkgbase = roundcubemail-plugin-carddav
+	pkgdesc = CardDAV plugin for RoundCube Webmailer
+	pkgver = 5.1.5
+	pkgrel = 1
+	url = https://github.com/mstilkerich/rcmcarddav
+	arch = any
+	license = GPL2
+	depends = roundcubemail
+	conflicts = roundcube-rcmcarddav
+	conflicts = roundcube-rcmcarddav-git
+	conflicts = roundcubemail-plugin-carddav-git
+	replaces = roundcube-rcmcarddav
+	options = !strip
+	backup = etc/webapps/roundcubemail/plugins/carddav/config.inc.php
+	source = https://github.com/mstilkerich/rcmcarddav/releases/download/v5.1.5/carddav-v5.1.5.tar.gz
+	b2sums = b1e5324de3ac37c9fed0bfa3b8a07f6abe22d347c03526129c5d451a66e224ad6202ad48e8a6748ee37698905b436b68fa062b7f1b831fd2e95d81938dbf7905
+
+pkgname = roundcubemail-plugin-carddav

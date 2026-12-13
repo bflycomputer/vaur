@@ -1,0 +1,18 @@
+pkgbase = python-svada
+	pkgdesc = General-purpose parser for quickly and efficiently parsing CMSIS SVD files into concise objects for use in various applications.
+	pkgver = 2.2.1
+	pkgrel = 1
+	url = https://pypi.org/project/svada/
+	arch = any
+	license = Apache-2.0
+	depends = python
+	depends = python-click
+	depends = python-lxml
+	depends = python-numpy
+	depends = python-typing_extensions
+	depends = python-packaging
+	depends = python-setuptools
+	source = svada-2.2.1.tar.gz::https://files.pythonhosted.org/packages/source/s/svada/svada-2.2.1.tar.gz
+	sha256sums = 888d69dbefaa21dc73b5be49bee820b7a9c05273f0818938fbbcd802e0f49c4e
+
+pkgname = python-svada

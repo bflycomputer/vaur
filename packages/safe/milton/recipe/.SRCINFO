@@ -1,0 +1,22 @@
+pkgbase = milton
+	pkgdesc = An infinite-canvas paint program
+	pkgver = 1.9.1
+	pkgrel = 3
+	url = https://github.com/serge-rgb/milton
+	arch = x86_64
+	license = GPL-3.0-only
+	makedepends = cmake
+	makedepends = icoutils
+	depends = gtk3
+	depends = sdl2
+	depends = libxi
+	source = milton-1.9.1.tar.gz::https://github.com/serge-rgb/milton/archive/v1.9.1.tar.gz
+	source = fix-deps.patch
+	source = extern-c-fix.patch
+	source = milton.desktop
+	sha512sums = 26b531be432065ab9a683f5a015754853bdd59bdde2e034e862ada6813f6044412d11e4db6bd984693b4c00d186f11b6f3a45092255bda9ca50c5e749e647895
+	sha512sums = 9ef88c35fb08d8626f2f29c097bfaba60d3aedb119707fa87f3051b5ef39eb55a560cbcbb3294e97edf55257f8504ec5f681690fa696a6be48b360616b3e60ed
+	sha512sums = 1ca068baa60e322859b46721d035cdb350b1b4e78365eac375d8346e4ab604492ddc802dde2b05756333ee4cd512f45a456cc5b69ba00194722b4705bc5b40cf
+	sha512sums = f81e8e7fc8218e9ab9f233e4526d71c78e94682570a4e7b1efd09e8343005c627c9d150933462cb7247da847b9012f8e7a602877512e2e80b65e454fc5774a77
+
+pkgname = milton

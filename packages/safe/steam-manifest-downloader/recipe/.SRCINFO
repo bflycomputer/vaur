@@ -1,0 +1,22 @@
+pkgbase = steam-manifest-downloader
+	pkgdesc = Download Steam game depots and manifests via a modern Tauri GUI
+	pkgver = 1.5.0
+	pkgrel = 1
+	url = https://github.com/MCbabel/Steam-Manifest-Downloader
+	arch = x86_64
+	license = GPL-2.0-or-later
+	makedepends = rust
+	makedepends = cargo
+	makedepends = pkgconf
+	makedepends = patchelf
+	makedepends = librsvg
+	makedepends = file
+	depends = webkit2gtk-4.1
+	depends = gtk3
+	depends = libayatana-appindicator
+	depends = openssl
+	options = !lto
+	source = steam-manifest-downloader-1.5.0.tar.gz::https://github.com/MCbabel/Steam-Manifest-Downloader/archive/refs/tags/v1.5.0.tar.gz
+	sha256sums = 082d44c119c3a7af1c8cf3d76c8e05e141fa1a726a6f3dc50ea60ee438918396
+
+pkgname = steam-manifest-downloader

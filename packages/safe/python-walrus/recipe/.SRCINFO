@@ -1,0 +1,19 @@
+pkgbase = python-walrus
+	pkgdesc = Lightweight Python utilities for working with Redis
+	pkgver = 0.9.8
+	pkgrel = 1
+	url = https://github.com/coleifer/walrus
+	arch = any
+	license = MIT
+	makedepends = python-setuptools
+	makedepends = python-wheel
+	makedepends = python-build
+	makedepends = python-installer
+	makedepends = python-uv-build
+	makedepends = python-hatchling
+	depends = python
+	depends = python-redis
+	source = https://files.pythonhosted.org/packages/source/w/walrus/walrus-0.9.8.tar.gz
+	sha256sums = fd2827ac265e857b485792c9da83ed6e22a00fe3e5fb9c2655ad59e2daf7966e
+
+pkgname = python-walrus

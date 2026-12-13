@@ -1,0 +1,22 @@
+pkgbase = dotr-bin
+	pkgdesc = A dotfiles manager that is as dear as a daughter
+	pkgver = 2.7.0
+	pkgrel = 1
+	url = https://github.com/uroybd/DotR
+	arch = x86_64
+	arch = aarch64
+	license = MIT
+	depends = glibc
+	depends = gcc-libs
+	provides = DotR
+	conflicts = DotR
+	source = LICENSE-2.7.0::https://raw.githubusercontent.com/uroybd/DotR/v2.7.0/LICENSE
+	source = README-2.7.0.md::https://raw.githubusercontent.com/uroybd/DotR/v2.7.0/README.md
+	sha256sums = 8cd2c6449c4828698f46c481acab9f8e90e182c7a019946bf4e817e140b19799
+	sha256sums = 9141f0af6055cbbba20f4402a211e3a6449787fa65cb9ecb858118c6f9dcae0b
+	source_x86_64 = dotr-x86_64-2.7.0.tgz::https://github.com/uroybd/DotR/releases/download/v2.7.0/dotr-x86_64-unknown-linux-gnu.tar.gz
+	sha256sums_x86_64 = 36483b2db1fbc03d4bfc559f580e2a83fda2d6336081b819b6a2dcf74cbaf36c
+	source_aarch64 = dotr-aarch64-2.7.0.tgz::https://github.com/uroybd/DotR/releases/download/v2.7.0/dotr-aarch64-unknown-linux-gnu.tar.gz
+	sha256sums_aarch64 = 62ae28f06eaa06daea19e780a8634003060086e12f34088951110622495985c5
+
+pkgname = dotr-bin

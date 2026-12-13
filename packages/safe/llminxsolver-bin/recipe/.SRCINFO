@@ -1,0 +1,17 @@
+pkgbase = llminxsolver-bin
+	pkgdesc = Megaminx Last Layer Solver with Compose Multiplatform GUI
+	pkgver = 1.4.0
+	pkgrel = 1
+	url = https://github.com/Sevilze/llminxsolver-cmp
+	arch = x86_64
+	license = MIT
+	depends = java-runtime>=21
+	depends = xdg-utils
+	depends = hicolor-icon-theme
+	provides = llminxsolver
+	conflicts = llminxsolver
+	options = !strip
+	source = llminxsolver-bin-1.4.0.tar.gz::https://github.com/Sevilze/llminxsolver-cmp/releases/download/v1.4.0/llminxsolver-v1.4.0-x86_64-linux.tar.gz
+	sha256sums = e93f51445596c93dcd750e5e722aa517e8f25ff5ac685ce21079628ff1c5a6be
+
+pkgname = llminxsolver-bin

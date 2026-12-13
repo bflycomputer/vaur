@@ -1,0 +1,24 @@
+pkgbase = art-rawconverter-imageio
+	pkgdesc = add on for ART raw converter to support more image formats
+	pkgver = 1.1.6
+	pkgrel = 1
+	epoch = 1
+	url = https://github.com/artpixls/ART-imageio/
+	arch = any
+	license = GPL-3.0-only
+	makedepends = pkgconf
+	makedepends = git
+	makedepends = fakeroot
+	depends = art-rawconverter
+	depends = python-pillow
+	depends = libwebp
+	depends = libjxl
+	depends = python-numpy
+	depends = python-tifffile
+	depends = perl-image-exiftool
+	depends = siril
+	depends = libavif
+	source = art-rawconverter-imageio-1.1.6::https://github.com/artraweditor/ART-imageio/archive/refs/tags/1.1.6.tar.gz
+	sha256sums = 20b743f03341f1f2a2237c2aacc5d00b48adade0ce19dd9451f593c70a143324
+
+pkgname = art-rawconverter-imageio

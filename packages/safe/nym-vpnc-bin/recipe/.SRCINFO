@@ -1,0 +1,21 @@
+pkgbase = nym-vpnc-bin
+	pkgdesc = NymVPN command-line client
+	pkgver = 2026.17.0
+	pkgrel = 1
+	url = https://github.com/nymtech/nym-vpn-client
+	arch = x86_64
+	arch = aarch64
+	license = GPL-3.0-only
+	depends = glibc
+	depends = gcc-libs
+	depends = polkit
+	depends = nym-vpnd
+	provides = nym-vpnc
+	conflicts = nym-vpnc
+	options = !debug
+	source_x86_64 = https://github.com/nymtech/nym-vpn-client/releases/download/nym-vpn-v2026.17.0/nym-vpn-core-v2026.17.0_linux_x86_64.tar.gz
+	sha256sums_x86_64 = 2312c08bde366f34b18892f2b31554c7fff14f4b8fd59c2a436bbb1a003b9238
+	source_aarch64 = https://github.com/nymtech/nym-vpn-client/releases/download/nym-vpn-v2026.17.0/nym-vpn-core-v2026.17.0_linux_aarch64.tar.gz
+	sha256sums_aarch64 = 674aac1e948bc436081b61ee11f1973fc4e7434426061abb4e2aa8de28de9c1a
+
+pkgname = nym-vpnc-bin

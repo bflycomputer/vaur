@@ -1,0 +1,25 @@
+pkgbase = hnefatafl-copenhagen
+	pkgdesc = Copenhagen Hnefatafl client, engine, server and artificial intelligence
+	pkgver = 7.0.0
+	pkgrel = 1
+	url = https://hnefatafl.org
+	arch = x86_64
+	license = AGPL-3.0-or-later
+	makedepends = clang
+	makedepends = llvm
+	makedepends = mold
+	makedepends = rustup
+	makedepends = wget
+	depends = glibc
+	depends = gcc-libs
+	depends = hicolor-icon-theme
+	depends = alsa-lib
+	depends = openssl
+	source = https://codeberg.org/dcampbell/hnefatafl/archive/v7.0.0.tar.gz
+	source = https://codeberg.org/dcampbell/hnefatafl/media/branch/main/copenhagen-T10-15x192-step673949.onnx
+	source = https://codeberg.org/dcampbell/hnefatafl/media/branch/main/tablut9x9.onnx
+	sha256sums = f2a3516d065c9db738c81e4ef9822a53c3daa49f668d77b0b8b2134a29b335c6
+	sha256sums = dea0f6f802825b4b5269822b4f985504bf22e2dcf3fa51663522c2f50945d4b0
+	sha256sums = c64f58e62454b38c609c7b5cba8f7a7673b6ab42ca6401b5a530a3eb862e6f22
+
+pkgname = hnefatafl-copenhagen

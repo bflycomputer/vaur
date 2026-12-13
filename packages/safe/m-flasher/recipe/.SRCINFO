@@ -1,0 +1,17 @@
+pkgbase = m-flasher
+	pkgdesc = Back up, restore and reinstall the firmware of an M-VAVE FM-1 or SMK-37
+	pkgver = 0.12.1
+	pkgrel = 2
+	url = https://github.com/jvitkauskas/m-flasher
+	arch = x86_64
+	arch = armv7h
+	license = MIT
+	makedepends = cargo
+	depends = glibc
+	depends = libgcc
+	depends = systemd-libs
+	source = https://github.com/jvitkauskas/m-flasher/archive/refs/tags/v0.12.1.tar.gz
+	sha256sums = 719f21226dc3187e13f0a3a91f527bee725c13a42ca52388250906a4171c56d0
+	b2sums = 669e61d25be77b59889ef268e21c6b4377edadaeff2cdd71410a6bbba39e984e3fb4fe468b4823d47ac663367c802d2e3fc7183f4eca5615a0594b3bb9edfbb2
+
+pkgname = m-flasher

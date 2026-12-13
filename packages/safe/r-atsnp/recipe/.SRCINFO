@@ -1,0 +1,25 @@
+pkgbase = r-atsnp
+	pkgdesc = Affinity test for identifying regulatory SNPs
+	pkgver = 1.30.0
+	pkgrel = 1
+	url = https://bioconductor.org/packages/atSNP
+	arch = x86_64
+	license = GPL
+	depends = r
+	depends = r-biocfilecache
+	depends = r-biocparallel
+	depends = r-bsgenome
+	depends = r-data.table
+	depends = r-ggplot2
+	depends = r-lifecycle
+	depends = r-motifstack
+	depends = r-rappdirs
+	depends = r-rcpp
+	depends = r-testthat
+	optdepends = r-biocstyle
+	optdepends = r-knitr
+	optdepends = r-rmarkdown
+	source = https://bioconductor.org/packages/release/bioc/src/contrib/atSNP_1.30.0.tar.gz
+	sha256sums = cad0c6b670a19e467b1f032fe821a3c8cb7b5cd38b1cf8d482868f4afba7b913
+
+pkgname = r-atsnp

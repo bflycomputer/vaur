@@ -1,0 +1,27 @@
+pkgbase = openastro.org
+	pkgdesc = Open source fully-featured astrology software
+	pkgver = 1.2
+	pkgrel = 1
+	url = https://github.com/Uthopik/openastro-astrology
+	arch = any
+	license = GPL-3.0-only
+	makedepends = python-setuptools
+	depends = python
+	depends = gtk3
+	depends = librsvg
+	depends = hicolor-icon-theme
+	depends = python-cairo
+	depends = python-pytz
+	depends = pyswisseph
+	depends = python-gobject
+	conflicts = openastro
+	conflicts = openastro-dev
+	conflicts = swisseph_12
+	conflicts = swisseph_18
+	conflicts = swisseph-fixstars
+	source = openastro.org_1.2.orig.tar.gz::https://github.com/Uthopik/openastro-astrology/releases/download/v1.2/openastro.org_1.2.orig.tar.gz
+	source = openastro.org-data_1.2.orig.tar.gz::https://github.com/Uthopik/openastro-astrology/releases/download/v1.2/openastro.org-data_1.2.orig.tar.gz
+	sha256sums = 17884932ee0a5fc24f8703d7220f6e542e6011fe7e4d53c49a8a13b58929d11a
+	sha256sums = 8042a7722be0f9444f52353dc6ca82f72aec346643d64feafe233d2d60812759
+
+pkgname = openastro.org

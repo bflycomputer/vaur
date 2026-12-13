@@ -1,0 +1,24 @@
+pkgbase = evil-winrm-py
+	pkgdesc = WinRM shell for Windows and Active Directory pentesting
+	pkgver = 1.7.0
+	pkgrel = 1
+	url = https://github.com/adityatelange/evil-winrm-py
+	arch = any
+	license = MIT
+	makedepends = python-build
+	makedepends = python-installer
+	makedepends = python-wheel
+	makedepends = python-setuptools
+	depends = python
+	depends = python-pypsrp
+	depends = python-prompt_toolkit
+	depends = python-tqdm
+	optdepends = python-gssapi: Kerberos authentication support
+	optdepends = python-krb5: Kerberos authentication support
+	optdepends = python-mcp: MCP server support
+	provides = evil-winrm-py
+	conflicts = evil-winrm-py
+	source = https://files.pythonhosted.org/packages/source/e/evil-winrm-py/evil_winrm_py-1.7.0.tar.gz
+	sha256sums = cecbdd23bb0979db47aff57f5e30fa27944c1c750c2cf98b687b736debe8b7a2
+
+pkgname = evil-winrm-py

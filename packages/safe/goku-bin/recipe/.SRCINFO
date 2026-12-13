@@ -1,0 +1,17 @@
+pkgbase = goku-bin
+	pkgdesc = HTTP load testing application
+	pkgver = 3.0.0
+	pkgrel = 1
+	url = https://github.com/jcaromiq/goku
+	arch = x86_64
+	license = MIT
+	provides = goku
+	conflicts = goku
+	source = LICENSE-3.0.0::https://raw.githubusercontent.com/jcaromiq/goku/v3.0.0/LICENSE
+	source = README-3.0.0::https://raw.githubusercontent.com/jcaromiq/goku/v3.0.0/README.md
+	sha256sums = b5f125293d8f7ed90ee6af4e4675e0b6722ba979aa7ac8c77b26cdc5c25b34f6
+	sha256sums = 5884dca06a70339f125bb163bcd873ace383098e0d6dbc22876174b8c7b6c3f4
+	source_x86_64 = goku-3.0.0.tar.gz::https://github.com/jcaromiq/goku/releases/download/v3.0.0/goku-Linux-musl-x86_64.tar.gz
+	sha256sums_x86_64 = e12e9bdf0df078cb09f17914ab368b2601b328e7c99e7d56d0c07d9012dcd9b9
+
+pkgname = goku-bin

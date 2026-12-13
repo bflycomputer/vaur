@@ -1,0 +1,14 @@
+pkgbase = hdmiviewer
+	pkgdesc = Schlanker Qt6/C++ Live-Viewer für HDMI-Grabber (V4L2 + ALSA), Companion zu OBS Studio
+	pkgver = 1.1.0
+	pkgrel = 1
+	url = https://git.projekt-hirnfrei.de/diabolus/hdmiviewer
+	arch = x86_64
+	license = MIT
+	makedepends = cmake
+	depends = qt6-base
+	depends = alsa-lib
+	source = hdmiviewer-1.1.0.tar.gz::https://git.projekt-hirnfrei.de/diabolus/hdmiviewer/archive/v1.1.0.tar.gz
+	sha256sums = 0999f999f3b7cda71484c5d06074ba963406dc26dcc2928abbad1b94320cb809
+
+pkgname = hdmiviewer

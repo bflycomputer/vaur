@@ -1,0 +1,19 @@
+pkgbase = nved-bin
+	pkgdesc = A small REPL-flavored terminal text editor — print a range by line number, climb in, and edit in place.
+	pkgver = 1.5.3
+	pkgrel = 1
+	url = https://github.com/excelano/nved
+	arch = x86_64
+	arch = aarch64
+	license = MIT
+	depends = glibc
+	depends = libgcc
+	provides = nved
+	conflicts = nved
+	options = !strip
+	source_x86_64 = nved-x86_64-1.5.3.tgz::https://github.com/excelano/nved/releases/download/v1.5.3/nved_1.5.3_linux_amd64.tar.gz
+	sha256sums_x86_64 = 0a0c7ffd231feaefec8e8ffc9f2ddfc0118abe7a0a18b7585497d24de5f60710
+	source_aarch64 = nved-aarch64-1.5.3.tgz::https://github.com/excelano/nved/releases/download/v1.5.3/nved_1.5.3_linux_arm64.tar.gz
+	sha256sums_aarch64 = ba8fad476c5b5f9ca83fe2726f582ec93278aa3866185ed477ef98d7de7dee69
+
+pkgname = nved-bin

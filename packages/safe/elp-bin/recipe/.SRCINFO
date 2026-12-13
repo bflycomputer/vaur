@@ -1,0 +1,22 @@
+pkgbase = elp-bin
+	pkgdesc = LSP server and CLI for Erlang (prebuilt)
+	pkgver = 2026.11.30
+	pkgrel = 1
+	url = https://github.com/WhatsApp/erlang-language-platform
+	arch = x86_64
+	arch = aarch64
+	license = Apache-2.0 OR MIT
+	depends = erlang-core
+	depends = glibc
+	depends = libgcc
+	optdepends = rebar3: rebar3 projects
+	provides = elp=2026.11.30
+	conflicts = elp
+	source = elp-2026.11.30-LICENSE-MIT::https://raw.githubusercontent.com/WhatsApp/erlang-language-platform/2026-11-30/LICENSE-MIT
+	sha256sums = da6d3703ed11cbe42bd212c725957c98da23cbff1998c05fa4b3d976d1a58e93
+	source_x86_64 = elp-2026.11.30-otp-29.1-x86_64.tar.gz::https://github.com/WhatsApp/erlang-language-platform/releases/download/2026-11-30/elp-linux-x86_64-unknown-linux-gnu-otp-29.1.tar.gz
+	sha256sums_x86_64 = f3acf1a9992d086af6ba5d07713b96d78f3385a3029d9ffbfc98dca1fc354f83
+	source_aarch64 = elp-2026.11.30-otp-29.1-aarch64.tar.gz::https://github.com/WhatsApp/erlang-language-platform/releases/download/2026-11-30/elp-linux-aarch64-unknown-linux-gnu-otp-29.1.tar.gz
+	sha256sums_aarch64 = 3623b275ffecc4e8c4a1b17e61a9789a45d3887d14aab3117c45ba578a729faa
+
+pkgname = elp-bin

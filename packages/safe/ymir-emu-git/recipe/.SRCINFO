@@ -1,0 +1,36 @@
+pkgbase = ymir-emu-git
+	pkgdesc = Sega Saturn emulator
+	pkgver = 0.4.1.r116.g1526ade
+	pkgrel = 1
+	url = https://github.com/StrikerX3/Ymir
+	arch = x86_64
+	license = GPL-3.0-only
+	makedepends = cmake
+	makedepends = git
+	makedepends = ninja
+	makedepends = cereal
+	makedepends = chrono-date
+	makedepends = cxxopts
+	makedepends = libngtcp2
+	makedepends = nlohmann-json
+	makedepends = tomlplusplus
+	makedepends = directx-shader-compiler
+	makedepends = spirv-tools
+	makedepends = vulkan-headers
+	depends = hicolor-icon-theme
+	depends = libcurl.so
+	depends = libfmt.so
+	depends = liblz4.so
+	depends = librtmidi.so
+	depends = libzstd.so
+	depends = miniz
+	depends = sdl3
+	depends = vulkan-icd-loader
+	provides = ymir-emu
+	conflicts = ymir-emu
+	source = ymir-emu::git+https://github.com/StrikerX3/Ymir.git
+	source = neargye-semver::git+https://github.com/Neargye/semver.git#tag=v1.0.1
+	sha256sums = SKIP
+	sha256sums = 16f7b5086b6223bf0aa057f198b77fe50672f279869f0914fddf53c1439319f0
+
+pkgname = ymir-emu-git

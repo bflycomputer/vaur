@@ -1,0 +1,18 @@
+pkgbase = gprofng-gui
+	pkgdesc = A graphical tool to create, view, or both create as well as view, gprofng performance experiments.
+	pkgver = 2.2
+	pkgrel = 1
+	url = https://www.gnu.org/software/gprofng-gui/
+	arch = any
+	license = GPL-3.0-or-later
+	makedepends = java-environment
+	depends = bash
+	depends = java-runtime
+	provides = gp-display-gui
+	source = https://ftp.gnu.org/gnu/gprofng-gui/gprofng-gui-2.2.tar.gz
+	source = https://ftp.gnu.org/gnu/gprofng-gui/gprofng-gui-2.2.tar.gz.sig
+	validpgpkeys = BDFA5717FC1DD35C2C3832A23EF90523B304AF08
+	sha256sums = 4a974d82f9e360bc442a4b548f170f92f4845b28e17e831007542b7dddfd1d95
+	sha256sums = SKIP
+
+pkgname = gprofng-gui

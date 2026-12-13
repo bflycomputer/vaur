@@ -1,0 +1,17 @@
+pkgbase = aimp-skin-hameleon
+	pkgdesc = AIMP skin: Hameleon 2011-10-17 (by GR-X)
+	pkgver = 20261014
+	pkgrel = 1
+	url = https://github.com/badcast/aimpskins
+	arch = any
+	license = custom
+	groups = AIMP_Skins
+	makedepends = libarchive
+	depends = aimp
+	noextract = aimp-skin-hameleon-184.archive
+	options = !strip
+	options = !debug
+	source = aimp-skin-hameleon-184.archive::https://aimp.ru/?do=catalog.download&id=184
+	sha256sums = SKIP
+
+pkgname = aimp-skin-hameleon

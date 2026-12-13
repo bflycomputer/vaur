@@ -1,0 +1,4 @@
+#!/bin/sh
+
+exec env WINEDEBUG=-all wine "/usr/share/lunar-magic/Lunar Magic.exe" "$@"
+

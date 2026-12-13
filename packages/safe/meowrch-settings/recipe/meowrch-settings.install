@@ -1,0 +1,112 @@
+post_install() {
+    echo "==> Enabling Meowrch optimizations..."
+    
+    # Включаем мониторинг смены часового пояса
+    systemctl enable meowrch-iw-set-regdomain.path
+    # Сервис завершается с ошибкой, если у часового пояса нет своей страны - это нормально
+    systemctl start meowrch-iw-set-regdomain.service || true
+
+    # Включаем и запускаем сервис оптимизаций
+    systemctl enable meowrch-optimizations.service
+    systemctl start meowrch-optimizations.service
+    
+    # Включаем и запускаем PCI latency оптимизацию
+    systemctl enable pci-latency.service
+    systemctl start pci-latency.service
+    
+    # Запускаем ZRAM. Устройство создаётся генератором zram-generator, у его
+    # юнита нет секции [Install], поэтому "enable" для него ничего не делает
+    systemctl start systemd-zram-setup@zram0.service
+    
+    # Настраиваем earlyoom (только если стандартный файл не изменён)
+    if [ ! -f /etc/default/earlyoom.pacnew ] && [ -f /etc/default/earlyoom-meowrch ]; then
+        if cmp -s /etc/default/earlyoom /etc/default/earlyoom-meowrch; then
+            echo "==> Earlyoom already configured with Meowrch settings"
+        else
+            cp /etc/default/earlyoom-meowrch /etc/default/earlyoom
+            echo "==> Applied Meowrch earlyoom configuration"
+        fi
+    fi
+    
+    # Включаем и запускаем earlyoom
+    systemctl enable earlyoom.service
+    systemctl start earlyoom.service
+
+    # Включаем ananicy-cpp если установлен
+    if command -v ananicy-cpp &> /dev/null; then
+        systemctl enable ananicy-cpp.service
+        systemctl start ananicy-cpp.service 2>/dev/null || true
+        echo "==> ananicy-cpp service enabled"
+    else
+        echo "==> Optional: Install ananicy-cpp for automatic process priority management"
+        echo "    yay -S ananicy-cpp cachyos-ananicy-rules"
+        echo "    sudo systemctl enable --now ananicy-cpp.service"
+    fi
+    
+    # Перезагружаем udev правила
+    udevadm control --reload-rules
+    udevadm trigger
+    
+    # Применяем sysctl параметры
+    sysctl --system
+
+    # Оптимизация загрузки системы
+    echo "==> Optimizing system boot performance..."
+    
+    # Отключаем NetworkManager-wait-online для ускорения загрузки (только если NetworkManager включен)
+    if systemctl is-enabled NetworkManager.service >/dev/null 2>&1; then
+        systemctl disable NetworkManager-wait-online.service 2>/dev/null || true
+        echo "==> Disabled NetworkManager-wait-online for faster boot"
+    else
+        echo "==> NetworkManager not enabled, skipping wait-online optimization"
+    fi
+    
+    # Убеждаемся что plocate использует таймер, а не service при загрузке
+    if systemctl list-unit-files plocate-updatedb.service >/dev/null 2>&1; then
+        systemctl disable plocate-updatedb.service 2>/dev/null || true
+        systemctl enable plocate-updatedb.timer 2>/dev/null || true
+        echo "==> Optimized plocate to use timer instead of boot service"
+    fi
+    
+    echo "==> Meowrch system optimizations have been applied!"
+    echo "==> Reboot is recommended to fully activate all optimizations."
+}
+
+post_upgrade() {
+    post_install
+}
+
+pre_remove() {
+    echo "==> Disabling Meowrch optimizations..."
+    
+    # Останавливаем и отключаем сервисы
+    systemctl stop meowrch-optimizations.service
+    systemctl disable meowrch-optimizations.service
+    
+    systemctl stop pci-latency.service
+    systemctl disable pci-latency.service
+
+    systemctl stop meowrch-iw-set-regdomain.path
+    systemctl disable meowrch-iw-set-regdomain.path
+
+    systemctl stop ananicy-cpp.service 2>/dev/null || true
+    systemctl disable ananicy-cpp.service 2>/dev/null || true
+    
+    systemctl stop systemd-zram-setup@zram0.service
+    systemctl disable systemd-zram-setup@zram0.service
+    
+    systemctl stop earlyoom.service
+    systemctl disable earlyoom.service
+    
+    # Перезагружаем udev правила
+    udevadm control --reload-rules
+    udevadm trigger
+    
+    # Восстанавливаем стандартные настройки загрузки
+    echo "==> Restoring standard boot settings..."
+    systemctl enable NetworkManager-wait-online.service 2>/dev/null || true
+    
+    echo "==> Meowrch optimizations have been disabled."
+    echo "==> Reboot is recommended to fully revert all changes."
+}
+

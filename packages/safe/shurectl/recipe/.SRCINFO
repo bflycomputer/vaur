@@ -1,0 +1,18 @@
+pkgbase = shurectl
+	pkgdesc = TUI configurator for Shure MOTIV USB audio interfaces and microphones
+	pkgver = 2.21.1
+	pkgrel = 1
+	url = https://github.com/Humblemonk/shurectl
+	arch = x86_64
+	arch = aarch64
+	license = GPL-3.0-only
+	makedepends = cargo
+	depends = libgcc
+	depends = glibc
+	depends = alsa-lib
+	depends = systemd-libs
+	options = !lto
+	source = shurectl-2.21.1.tar.gz::https://github.com/Humblemonk/shurectl/archive/refs/tags/v2.21.1.tar.gz
+	sha256sums = 9d43b96641021f4fda1312bddb23651b6dc84a434394e896ad6c5928e11219fa
+
+pkgname = shurectl

@@ -1,0 +1,28 @@
+pkgbase = agent-browser-bin
+	pkgdesc = Fast browser automation CLI for AI agents (native binary)
+	pkgver = 0.45.0
+	pkgrel = 1
+	url = https://github.com/vercel-labs/agent-browser
+	arch = x86_64
+	arch = aarch64
+	license = Apache-2.0
+	depends = bash
+	depends = glibc
+	optdepends = chromium: Default browser engine (recommended)
+	optdepends = ffmpeg: Video recording support (record start)
+	optdepends = google-chrome: Alternative browser engine
+	optdepends = lightpanda: Alternative browser engine optimized for AI
+	optdepends = appium: For iOS Simulator support (--provider ios)
+	optdepends = nss: Private proxy CA trust support (--ca-cert)
+	provides = agent-browser=0.45.0
+	conflicts = agent-browser
+	options = !strip
+	options = !debug
+	source = agent-browser-0.45.0-f0a98351ec920bd826b22c98dacf8414f04b9832.tar.gz::https://github.com/vercel-labs/agent-browser/archive/f0a98351ec920bd826b22c98dacf8414f04b9832.tar.gz
+	sha256sums = 79e611b28cecdaa934323cbd405ed4264345ce59fb4cd0f8335d73b34152b356
+	source_x86_64 = agent-browser-bin-0.45.0-x86_64::https://github.com/vercel-labs/agent-browser/releases/download/v0.45.0/agent-browser-linux-x64
+	sha256sums_x86_64 = 5eff2baaabb337ec728e4571ccfb228ad1fb6babce529fcaf7a6062fcdec6087
+	source_aarch64 = agent-browser-bin-0.45.0-aarch64::https://github.com/vercel-labs/agent-browser/releases/download/v0.45.0/agent-browser-linux-arm64
+	sha256sums_aarch64 = dcdab91ae7ce8ee3bd6a189e3e5ce41b8f713e4b07c25cb18506b984960cd224
+
+pkgname = agent-browser-bin

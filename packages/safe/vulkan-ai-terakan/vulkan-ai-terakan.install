@@ -1,9 +1,0 @@
-post_install() {
-  echo "Terakan installed."
-  echo "Test: terakan-vulkan vulkaninfo --summary"
-  echo "Wine: terakan-wine wine /path/to/game.exe"
-}
-
-post_upgrade() {
-  post_install
-}

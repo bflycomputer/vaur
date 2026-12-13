@@ -1,0 +1,43 @@
+# Maintainer: John Kinell <johnkinell@gmail.com>
+
+pkgname=unfocol
+pkgver=2.0.3
+pkgrel=1
+pkgdesc="Unfocused Focus TUI timer that uses colors from your terminal theme"
+arch=('x86_64')
+url="https://github.com/MrOnijohn/unfocol"
+license=('MIT')
+depends=('gcc-libs' 'glibc' 'hicolor-icon-theme')            # no runtime deps beyond glibc, which is implicit
+makedepends=('cargo')
+source=("$pkgname-$pkgver.tar.gz::$url/archive/refs/tags/v$pkgver.tar.gz"
+        "unfocol.desktop")
+sha256sums=('805756dc4358eb49968e4b8e0e021a8a8b945ba32fe94c3a736618c341fc838c'
+            '470a60dd47b96965a1fee6e7f3436e858d1a5fe3cc930a745be7efef28d9cdaa')
+provides=('unfocol-bin' 'unfocol-bin-debug')
+conflicts=('unfocol-bin' 'unfocol-bin-debug')
+
+build() {
+  cd "$srcdir/$pkgname-$pkgver"
+  cargo build --release --locked
+}
+
+package() {
+  cd "$srcdir/$pkgname-$pkgver"
+
+  # binary
+  install -Dm755 "target/release/unfocol" "$pkgdir/usr/bin/unfocol"
+
+  # license
+  install -Dm644 LICENSE "$pkgdir/usr/share/licenses/$pkgname/LICENSE"
+
+  # .desktop entry
+  install -Dm644 "$srcdir/unfocol.desktop" \
+    "$pkgdir/usr/share/applications/unfocol.desktop"
+
+  # icons (from assets/icons/)
+  for icon in assets/icons/icon-*.png; do
+    size=$(basename "$icon" | cut -d'-' -f2 | cut -dx -f1)
+    install -Dm644 "$icon" \
+      "$pkgdir/usr/share/icons/hicolor/${size}x${size}/apps/unfocol.png"
+  done
+}

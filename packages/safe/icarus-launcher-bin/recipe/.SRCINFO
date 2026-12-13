@@ -1,0 +1,20 @@
+pkgbase = icarus-launcher-bin
+	pkgdesc = Privacy-focused Minecraft launcher forked from the Modrinth App
+	pkgver = 0.4.0
+	pkgrel = 1
+	url = https://github.com/fraa2a/Icarus-Launcher
+	arch = x86_64
+	license = AGPL-3.0-only
+	makedepends = binutils
+	depends = gtk3
+	depends = hicolor-icon-theme
+	depends = libsoup3
+	depends = openssl
+	depends = webkit2gtk-4.1
+	provides = icarus-launcher
+	conflicts = icarus-launcher
+	conflicts = icarus-launcher-git
+	source = Icarus_0.4.0_amd64.deb::https://github.com/fraa2a/Icarus-Launcher/releases/download/v0.4.0/Icarus_0.4.0_amd64.deb
+	sha256sums = c61ac4b026b6d564f89ef8bfbc7f43a8959a40a86135e6453d50743cd7c391e4
+
+pkgname = icarus-launcher-bin

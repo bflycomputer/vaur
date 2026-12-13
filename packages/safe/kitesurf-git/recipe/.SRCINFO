@@ -1,0 +1,44 @@
+pkgbase = kitesurf-git
+	pkgdesc = Kitesurf, Cloudflare's browser engine for AI agents
+	pkgver = 0.0.5.r400.gb9b904e
+	pkgrel = 2
+	url = https://github.com/cloudflare/kitesurf
+	arch = x86_64
+	arch = aarch64
+	license = Apache-2.0
+	makedepends = cargo
+	makedepends = git
+	makedepends = nodejs>=22
+	makedepends = npm
+	makedepends = python
+	depends = gcc-libs
+	depends = glibc
+	depends = ca-certificates
+	depends = nodejs>=22
+	optdepends = org.freedesktop.secrets: store the Cloudflare OAuth login (e.g. KWallet, gnome-keyring)
+	optdepends = kitty: Kitty graphics mode (or Ghostty; use --mode=ansi in other terminals)
+	provides = kitesurf
+	provides = kitesurf-cli
+	provides = kitesurf-engine
+	provides = kitesurf-cli-git
+	provides = kitesurf-engine-git
+	conflicts = kitesurf
+	conflicts = kitesurf-cli
+	conflicts = kitesurf-engine
+	conflicts = kitesurf-cli-git
+	conflicts = kitesurf-engine-git
+	replaces = kitesurf-cli-git
+	replaces = kitesurf-engine-git
+	options = !lto
+	options = !strip
+	options = !debug
+	source = kitesurf::git+https://github.com/cloudflare/kitesurf.git
+	source = kitesurf-engine.mjs
+	source = kitesurf-engine.service
+	source = kitesurf-engine.env
+	sha256sums = SKIP
+	sha256sums = 753b12f5832f7fe4b7ed782db835f6385a517382ad488584531b546a88760e87
+	sha256sums = df0d22cc2bc3437212e4bf8a354734926de6df0bd8743a2e8b599eafe16c27e8
+	sha256sums = a98b303f3fc50fc34db501b90aa47903f34cc7921a58963f282f2ab13e894d79
+
+pkgname = kitesurf-git

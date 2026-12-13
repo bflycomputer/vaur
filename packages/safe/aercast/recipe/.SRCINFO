@@ -1,0 +1,27 @@
+pkgbase = aercast
+	pkgdesc = Native Linux/Wayland screen sharing over HTTP
+	pkgver = 0.1.6
+	pkgrel = 1
+	url = https://github.com/Xarth-Mai/Aercast
+	arch = x86_64
+	license = MPL-2.0
+	makedepends = cargo
+	makedepends = clang
+	makedepends = pkgconf
+	depends = gst-libav
+	depends = gst-plugin-pipewire
+	depends = gst-plugin-va
+	depends = gst-plugins-bad-libs
+	depends = gst-plugins-base-libs
+	depends = gst-plugins-good
+	depends = gst-plugins-ugly
+	depends = gstreamer
+	depends = libpipewire
+	depends = libxkbcommon
+	depends = vulkan-icd-loader
+	depends = wayland
+	depends = xdg-desktop-portal
+	source = aercast-0.1.6.tar.gz::https://github.com/Xarth-Mai/Aercast/archive/refs/tags/v0.1.6.tar.gz
+	sha256sums = 2879207970794e9615f32b396b2ee63f59a1503d0735960752f3543d92852ed3
+
+pkgname = aercast

@@ -1,0 +1,23 @@
+pkgbase = syswatch-bin
+	pkgdesc = Single-host system diagnostics TUI
+	pkgver = 0.14.7
+	pkgrel = 1
+	url = https://github.com/matthart1983/syswatch
+	arch = x86_64
+	arch = aarch64
+	license = MIT
+	provides = syswatch
+	conflicts = syswatch
+	conflicts = syswatch-git
+	options = !strip
+	options = !debug
+	source = README-0.14.7.md::https://raw.githubusercontent.com/matthart1983/syswatch/refs/tags/v0.14.7/README.md
+	source = LICENSE-0.14.7::https://raw.githubusercontent.com/matthart1983/syswatch/refs/tags/v0.14.7/LICENSE
+	sha256sums = bb31263561365f7db9e7d13935990a7793fd4b4ec759950c0ef5101d9a57414c
+	sha256sums = e78d969849862ac5abf431de8929c62759311a0cc58fd404eaf30996ab3f9162
+	source_x86_64 = syswatch-x86_64-0.14.7.tgz::https://github.com/matthart1983/syswatch/releases/download/v0.14.7/syswatch-linux-x86_64-static.tar.gz
+	sha256sums_x86_64 = 8e85f2c68b61941bd820309662463bb5c2d6c01efcb5f4be665564db6e253291
+	source_aarch64 = syswatch-aarch64-0.14.7.tgz::https://github.com/matthart1983/syswatch/releases/download/v0.14.7/syswatch-linux-aarch64-static.tar.gz
+	sha256sums_aarch64 = 98f3b090d8b51f72394f8a75630da7a0529d8013ce3cfa27f14220c0b7a0a631
+
+pkgname = syswatch-bin

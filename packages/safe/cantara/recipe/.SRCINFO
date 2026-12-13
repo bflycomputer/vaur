@@ -1,0 +1,17 @@
+pkgbase = cantara
+	pkgdesc = Song Presentation Software
+	pkgver = 2.7.1
+	pkgrel = 1
+	url = https://github.com/reckel-jm/cantara
+	arch = x86_64
+	license = GPL3
+	makedepends = lazarus
+	makedepends = qt6pas
+	depends = qt6pas
+	provides = cantara
+	conflicts = cantara-bin
+	options = !debug
+	source = https://github.com/reckel-jm/cantara/archive/refs/tags/v2.7.1.zip
+	md5sums = 0d849ce6b69f476aed4a7400a26063b2
+
+pkgname = cantara

@@ -1,0 +1,26 @@
+pkgbase = python-xad
+	pkgdesc = Python bindings for the XAD automatic differentiation library
+	pkgver = 2.3.0
+	pkgrel = 1
+	url = https://github.com/auto-differentiation/xad-py
+	arch = x86_64
+	license = AGPL-3.0-or-later
+	checkdepends = python-pytest
+	makedepends = python-build
+	makedepends = python-installer
+	makedepends = python-setuptools
+	makedepends = python-poetry-core
+	makedepends = python-pybind11-stubgen
+	makedepends = python-ninja
+	makedepends = python-wheel
+	makedepends = cmake
+	makedepends = git
+	depends = python
+	source = xad-py-2.3.0::git+https://github.com/auto-differentiation/xad-py.git#tag=v2.3.0
+	source = github.com-src-xad::git+https://github.com/auto-differentiation/xad.git
+	source = github.com-src-pybind11::git+https://github.com/pybind/pybind11.git
+	sha512sums = 63c1936d2e279b91def9a9ea1c4a2231ff1b451235cf8c4070ddfc79a99122bab65ce92a823b9f4a6037930f80892bd7c86b33a456063b7b303b6fee44243455
+	sha512sums = SKIP
+	sha512sums = SKIP
+
+pkgname = python-xad

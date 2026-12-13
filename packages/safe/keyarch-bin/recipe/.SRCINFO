@@ -1,0 +1,17 @@
+pkgbase = keyarch-bin
+	pkgdesc = Feature-rich TUI typing test with sound, training modes, and progress tracking
+	pkgver = 1.1.0
+	pkgrel = 1
+	url = https://github.com/vinayydv3695/keyarch
+	arch = x86_64
+	arch = aarch64
+	license = MIT
+	depends = glibc
+	provides = keyarch
+	conflicts = keyarch
+	source_x86_64 = keyarch-1.1.0-x86_64::https://github.com/vinayydv3695/keyarch/releases/download/v1.1.0/keyarch-linux-amd64
+	sha256sums_x86_64 = 23b82253be5c72308a4b5900b0a7ad39b6b973ce46864b2c234cfb81f0cec1ec
+	source_aarch64 = keyarch-1.1.0-aarch64::https://github.com/vinayydv3695/keyarch/releases/download/v1.1.0/keyarch-linux-arm64
+	sha256sums_aarch64 = 9e84108ae23ca0022a1157c05d8b1737fa70588bf1ef8af27dacc2ec6f25c980
+
+pkgname = keyarch-bin

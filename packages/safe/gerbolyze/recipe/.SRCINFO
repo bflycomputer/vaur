@@ -1,0 +1,16 @@
+pkgbase = gerbolyze
+	pkgdesc = A high-resolution image-to-PCB converter
+	pkgver = 3.0.11
+	pkgrel = 2
+	url = https://jaseg.de/projects/gerbolyze/
+	arch = any
+	license = AGPL-3.0-or-later
+	makedepends = python-setuptools
+	depends = python-pcb-tools-git
+	depends = python-tqdm
+	depends = python-numpy
+	depends = python-opencv
+	source = https://files.pythonhosted.org/packages/source/g/gerbolyze/gerbolyze-3.0.11.tar.gz
+	sha256sums = 06301568531730d948096f9e336c0be11c0d58ed83d84fefa6074ed68c21fd68
+
+pkgname = gerbolyze

@@ -1,0 +1,24 @@
+pkgbase = radae-decoder-git
+	pkgdesc = FreeDV RADEv1 decoder/encoder with GUI (RADAE_Gui) and CLI tools including webrx_rade_decode
+	pkgver = r213.7301646
+	pkgrel = 3
+	url = https://github.com/peterbmarks/radae_decoder
+	arch = x86_64
+	arch = aarch64
+	license = BSD-2-Clause
+	makedepends = git
+	makedepends = cmake
+	depends = cairo
+	depends = gcc-libs
+	depends = glib2
+	depends = gtk3
+	depends = hamlib
+	depends = libpulse
+	provides = radae-decoder
+	conflicts = radae-decoder
+	source = radae_decoder::git+https://github.com/peterbmarks/radae_decoder.git
+	source = radae_nopy::git+https://github.com/peterbmarks/radae_nopy.git
+	sha256sums = SKIP
+	sha256sums = SKIP
+
+pkgname = radae-decoder-git

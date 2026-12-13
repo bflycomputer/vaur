@@ -1,0 +1,18 @@
+pkgbase = python-drawsvg
+	pkgdesc = Programmatically generate SVG (vector) images
+	pkgver = 2.4.2
+	pkgrel = 1
+	url = https://github.com/cduck/drawSvg
+	arch = any
+	license = MIT
+	makedepends = python-build
+	makedepends = python-installer
+	makedepends = python-wheel
+	makedepends = python-setuptools
+	depends = python-numpy
+	depends = python-imageio
+	depends = python-cairosvg
+	source = https://github.com/cduck/drawSvg/archive/2.4.2.tar.gz
+	b2sums = 9fe76780e6b2c5e4f3a009d30791988ab2c470c2d75d19a5be3f1c320a2f414ef34344091350773d20a8225d744cf1b7bf627618a00b6a2eacedf638c6800d4c
+
+pkgname = python-drawsvg

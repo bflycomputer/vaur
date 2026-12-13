@@ -1,4 +1,0 @@
-#!/bin/sh
-set -eu
-mkdir -p /var/log/tigervnc
-exec /usr/bin/svlogd -tt /var/log/tigervnc

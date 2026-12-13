@@ -1,0 +1,17 @@
+pkgbase = chkbit
+	pkgdesc = Check your files for data corruption and deduplicate.
+	pkgver = 6.6.0
+	pkgrel = 1
+	url = https://github.com/laktak/chkbit
+	arch = x86_64
+	arch = arm64
+	arch = riscv64
+	license = MIT
+	makedepends = go
+	makedepends = help2man
+	provides = chkbit
+	options = !debug
+	source = https://github.com/laktak/chkbit/archive/refs/tags/v6.6.0.tar.gz
+	sha256sums = 69a5c709d78604ed9d21b5439b2fbae96e21f729d7d36f417d50348dc9fdcc81
+
+pkgname = chkbit

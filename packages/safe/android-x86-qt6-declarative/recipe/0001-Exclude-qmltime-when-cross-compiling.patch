@@ -1,0 +1,33 @@
+From 7052991a9778f573dc71463bda89526fa56da3b2 Mon Sep 17 00:00:00 2001
+From: Martchus <martchus@gmx.net>
+Date: Fri, 5 Feb 2021 02:22:45 +0100
+Subject: [PATCH] Exclude qmltime when cross compiling
+
+as the build script would attempt to set the property of a target
+which does not exist (leading to a configuration error).
+
+This tool seems not really requird and is already disabled when
+compiling for Android or when compiling static libraries anyways.
+That's likely also why upstream did not notice this problem so far.
+---
+ tools/CMakeLists.txt | 4 +++-
+ 1 file changed, 3 insertions(+), 1 deletion(-)
+
+diff --git a/tools/CMakeLists.txt b/tools/CMakeLists.txt
+index d1102c6fdb..e346a4e58f 100644
+--- a/tools/CMakeLists.txt
++++ b/tools/CMakeLists.txt
+@@ -42,7 +42,9 @@ if(NOT (ANDROID OR WASM OR IOS OR VISIONOS OR rtems OR OHOS))
+     endif()
+     if(QT_BUILD_SHARED_LIBS AND TARGET Qt::Quick)
+         add_subdirectory(qmlscene)
+-        add_subdirectory(qmltime)
++        if(NOT CMAKE_CROSSCOMPILING)
++            add_subdirectory(qmltime)
++        endif()
+     endif()
+     if(QT_BUILD_SHARED_LIBS
+         AND QT_FEATURE_process
+-- 
+2.56.1
+

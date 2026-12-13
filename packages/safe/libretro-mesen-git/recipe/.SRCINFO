@@ -1,0 +1,28 @@
+pkgbase = libretro-mesen-git
+	pkgdesc = Nintendo Entertainment System core
+	pkgver = 0.9.9.r338.g791c5e8
+	pkgrel = 1
+	url = https://www.mesen.ca/
+	arch = aarch64
+	arch = armv7h
+	arch = i486
+	arch = i686
+	arch = pentium4
+	arch = x86_64
+	groups = libretro
+	license = GPL-3.0-only
+	makedepends = git
+	makedepends = libgcc
+	makedepends = libstdc++
+	depends = glibc
+	depends = libretro-core-info
+	provides = libretro-mesen=0.9.9.r338.g791c5e8
+	conflicts = libretro-mesen
+	source = libretro-mesen::git+https://github.com/libretro/Mesen.git
+	b2sums = SKIP
+
+pkgname = libretro-mesen-git
+	depends = glibc
+	depends = libretro-core-info
+	depends = libgcc_s.so
+	depends = libstdc++.so

@@ -1,0 +1,18 @@
+pkgbase = akyuu
+	pkgdesc = Anime list tracker with player and browser detection
+	pkgver = 0.6.1
+	pkgrel = 1
+	url = https://github.com/ligneo/akyuu
+	arch = x86_64
+	license = GPL-3.0-or-later
+	makedepends = cmake
+	makedepends = ninja
+	makedepends = gcc
+	makedepends = qt6-tools
+	depends = qt6-base
+	depends = qt6-svg
+	depends = hicolor-icon-theme
+	source = https://github.com/ligneo/akyuu/releases/download/v0.6.1/akyuu-0.6.1-source.tar.xz
+	sha256sums = ce90369dac6724d02ee78f37094facc9fa5aca8a68b9c39020c6c443fab99e51
+
+pkgname = akyuu

@@ -1,0 +1,19 @@
+pkgbase = maxine-afx-sdk-local
+	pkgdesc = NVIDIA Maxine Audio Effects SDK, packaged from the user's own download (personal use, not redistributable)
+	pkgver = 3.0.0.12
+	pkgrel = 3
+	url = https://catalog.ngc.nvidia.com/orgs/nvidia/teams/maxine/resources/maxine_linux_audio_effects_sdk
+	arch = x86_64
+	license = LicenseRef-NVIDIA-Maxine
+	license = MIT OR Apache-2.0
+	checkdepends = python
+	makedepends = git
+	depends = nvidia-utils
+	provides = maxine-afx-sdk=3.0.0.12
+	options = !strip
+	options = !debug
+	options = staticlibs
+	source = omarchy-nvidia-sdks::git+https://github.com/rsd/omarchy-nvidia-sdks.git#commit=117dce47590cf44943e73811b6bf6b5462c173b3
+	sha256sums = 21e9de83464c9c5d5729b9ee7317576e9b0e79af22cf671c42265ba9a89a5007
+
+pkgname = maxine-afx-sdk-local

@@ -1,0 +1,21 @@
+pkgbase = r-affy
+	pkgdesc = Methods for Affymetrix Oligonucleotide Arrays
+	pkgver = 1.92.0
+	pkgrel = 2
+	url = https://bioconductor.org/packages/affy
+	arch = x86_64
+	license = LGPL
+	depends = r
+	depends = r-affyio
+	depends = r-biobase
+	depends = r-biocgenerics
+	depends = r-biocmanager
+	depends = r-preprocesscore
+	optdepends = r-affydata
+	optdepends = r-hgu95av2cdf
+	optdepends = r-tkwidgets
+	optdepends = r-widgettools
+	source = https://bioconductor.org/packages/release/bioc/src/contrib/affy_1.92.0.tar.gz
+	sha256sums = 02ca740ba7ed4779a98b56b44251294f0590ee7818e1abf0f76bd11398cd58dd
+
+pkgname = r-affy

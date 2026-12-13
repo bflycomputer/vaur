@@ -1,0 +1,11 @@
+post_install() {
+  echo ""
+  echo ">>> Zidle successfully installed!"
+  echo ">>> To activate, add this line to the bottom ~/.zshrc:"
+  echo ">>> source /usr/share/zidle/zidle.plugin.zsh"
+  echo ""
+}
+
+post_upgrade() {
+  post_install
+}

@@ -1,0 +1,22 @@
+pkgbase = mpf3
+	pkgdesc = Local and network music player/control point with UPnP/DLNA, SMB and gapless playback
+	pkgver = 5.10.038
+	pkgrel = 2
+	url = https://penguiner.eu/
+	arch = any
+	license = GPL-3.0-or-later
+	depends = python
+	depends = python-gobject
+	depends = gtk3
+	depends = webkit2gtk-4.1
+	depends = samba
+	depends = avahi
+	depends = nss-mdns
+	depends = zenity
+	depends = ffmpeg
+	depends = python-mutagen
+	depends = python-smbprotocol
+	source = https://penguiner.eu/planetmpf3/downloads/mpf3-5.10.038.tar.gz
+	sha256sums = 9235fa4bc75251db7907a7b7c911250c2f5ec12a0d60f62dd6431c970e8fe3ed
+
+pkgname = mpf3

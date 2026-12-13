@@ -1,0 +1,19 @@
+pkgbase = mavi
+	pkgdesc = MilkDrop presets for any music, drawn in your terminal
+	pkgver = 0.2.3
+	pkgrel = 1
+	url = https://github.com/LargeModGames/mavi
+	arch = x86_64
+	license = MIT
+	makedepends = cargo
+	makedepends = clang
+	depends = alsa-lib
+	depends = pipewire
+	depends = vulkan-icd-loader
+	depends = gcc-libs
+	depends = glibc
+	options = !lto
+	source = mavi-0.2.3.tar.gz::https://github.com/LargeModGames/mavi/archive/refs/tags/v0.2.3.tar.gz
+	sha256sums = b8fa4081fd4adab863ba85517116e05946cf4c6f091486c4f12e3b6b1ff0fadb
+
+pkgname = mavi

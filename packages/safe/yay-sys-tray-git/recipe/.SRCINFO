@@ -1,0 +1,29 @@
+pkgbase = yay-sys-tray-git
+	pkgdesc = Arch Linux system tray update checker using yay (built from source)
+	pkgver = 1.6.8
+	pkgrel = 3
+	url = https://github.com/skint007/yay-sys-tray
+	install = yay-sys-tray-git.install
+	arch = x86_64
+	arch = aarch64
+	license = MIT
+	makedepends = git
+	makedepends = rust
+	makedepends = cargo
+	makedepends = nodejs>=22.13.0
+	makedepends = pnpm
+	depends = webkit2gtk-4.1
+	depends = gtk3
+	depends = libayatana-appindicator
+	depends = pacman-contrib
+	depends = yay
+	optdepends = tailscale: remote server update checking via Tailscale
+	optdepends = openssh: SSH access for remote server update checks
+	provides = yay-sys-tray
+	conflicts = yay-sys-tray
+	conflicts = yay-sys-tray-bin
+	options = !lto
+	source = git+https://github.com/skint007/yay-sys-tray.git
+	sha256sums = SKIP
+
+pkgname = yay-sys-tray-git

@@ -1,0 +1,18 @@
+pkgbase = atch-stellar-git
+	pkgdesc = Lets you attach and detach terminal sessions (with fixes needed by Stellar DE)
+	pkgver = 0.5
+	pkgrel = 1
+	url = https://github.com/mobydeck/atch
+	arch = x86_64
+	license = GPL-2.0-only
+	makedepends = bash
+	makedepends = lowdown
+	makedepends = git
+	depends = glibc
+	provides = atch
+	conflicts = atch
+	options = !debug
+	source = atch-stellar-git::git+https://github.com/miranda/atch.git#branch=timed-drain-filter
+	b2sums = SKIP
+
+pkgname = atch-stellar-git

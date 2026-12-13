@@ -1,0 +1,22 @@
+pkgbase = aunit
+	pkgdesc = Ada unit testing framework.
+	pkgver = 25.0.0
+	pkgrel = 4
+	epoch = 1
+	url = https://github.com/AdaCore/aunit
+	arch = x86_64
+	license = GPL-3.0-or-later WITH GCC-exception-3.1
+	makedepends = gprbuild
+	makedepends = python-sphinx
+	makedepends = python-sphinx_rtd_theme
+	makedepends = texlive-binextra
+	makedepends = texlive-fontsrecommended
+	makedepends = texlive-latexextra
+	depends = gcc-ada
+	options = !lto
+	source = https://github.com/AdaCore/aunit/archive/refs/tags/v25.0.0.tar.gz
+	source = aunit.gpr.patch
+	sha256sums = 6468914556c95504e9aed1dd81a1fc9969e56416bd3bb25dd3bae3905f35d379
+	sha256sums = 81b5f79ae62d43fbb1867059ed448dd88b1475d32ab902a0cabd77a11c330b9e
+
+pkgname = aunit

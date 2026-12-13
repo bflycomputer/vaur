@@ -1,0 +1,13 @@
+post_install() {
+    echo "==> mwu-bot installed."
+    echo "    - Edit /etc/.env with your API keys."
+    echo "    - Enable and start the service with:"
+    echo "        sudo systemctl enable --now mwu-bot.service"
+}
+
+pre_remove() {
+    echo "==> Stopping and disabling mwu-bot.service..."
+    # Stop and disable without checking; systemctl will not fail if unit doesn't exist
+    systemctl stop mwu-bot.service 2>/dev/null || true
+    systemctl disable mwu-bot.service 2>/dev/null || true
+}

@@ -1,0 +1,21 @@
+pkgbase = youta-bin
+	pkgdesc = An audio player for YouTube, Yandex Music, podcasts, audiobooks, radio, and local files
+	pkgver = 1.26.0
+	pkgrel = 1
+	url = https://github.com/vitaly-zdanevich/youta
+	arch = x86_64
+	arch = aarch64
+	license = MIT
+	depends = glibc
+	depends = libgcc
+	provides = youta
+	conflicts = youta
+	options = !debug
+	source = youta-bin-1.26.0-LICENSE::https://raw.githubusercontent.com/vitaly-zdanevich/youta/v1.26.0/LICENSE
+	sha256sums = 40c6322f9ff7ec63f0c23e61a7b9d0d72eb83ca27d468a4704539d6ffbe6e4d5
+	source_x86_64 = youta-bin-1.26.0-x86_64::https://github.com/vitaly-zdanevich/youta/releases/download/v1.26.0/youta-1.26.0-linux-amd64
+	sha256sums_x86_64 = 68cb888943ec6a62ce8e2e450d9e3f573e11a0c27074d737dbfed57250ad1d3e
+	source_aarch64 = youta-bin-1.26.0-aarch64::https://github.com/vitaly-zdanevich/youta/releases/download/v1.26.0/youta-1.26.0-linux-arm64
+	sha256sums_aarch64 = 6ff7d51363fe4d4349cba31b28908fa8544f45d57ac490afcf1dfb79677cfd34
+
+pkgname = youta-bin

@@ -1,0 +1,20 @@
+pkgbase = tencentcloud-sdk-python
+	pkgdesc = Tencent Cloud API 3.0 SDK for Python
+	pkgver = 3.1.186
+	pkgrel = 1
+	url = https://github.com/TencentCloud/tencentcloud-sdk-python
+	arch = any
+	license = Apache-2.0
+	makedepends = git
+	makedepends = python-build
+	makedepends = python-installer
+	makedepends = python-setuptools
+	makedepends = python-wheel
+	depends = python
+	depends = python-requests
+	depends = python-urllib3
+	depends = python-certifi
+	source = tencentcloud-sdk-python-3.1.186.tar.gz::https://github.com/TencentCloud/tencentcloud-sdk-python/archive/refs/tags/3.1.186.tar.gz
+	sha256sums = 024ee9a5d48e61408e0fb0fe545c94063a599eb6169b6a70b7fe7b959c13c697
+
+pkgname = tencentcloud-sdk-python

@@ -1,0 +1,14 @@
+pkgbase = mcp-devtools
+	pkgdesc = A modular MCP server that provides commonly used developer tools for AI coding agents
+	pkgver = 0.59.58
+	pkgrel = 1
+	url = https://github.com/sammcj/mcp-devtools
+	arch = x86_64
+	arch = aarch64
+	license = Apache-2.0
+	makedepends = git
+	makedepends = go
+	source = git+https://github.com/sammcj/mcp-devtools.git#tag=v0.59.58
+	sha256sums = bf26cb6c371b2c9e2d96acb400315c301f2691e1c92d88f514be9140cbe6a0a4
+
+pkgname = mcp-devtools

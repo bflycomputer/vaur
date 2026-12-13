@@ -1,0 +1,21 @@
+pkgbase = flent
+	pkgdesc = The FLExible Network Tester.
+	pkgver = 2.3.0
+	pkgrel = 2
+	url = https://flent.org
+	arch = any
+	license = GPL
+	makedepends = python-build
+	makedepends = python-installer
+	makedepends = python-wheel
+	makedepends = python-setuptools
+	depends = python
+	depends = netperf
+	optdepends = python-matplotlib: for outputting graphs
+	optdepends = python-qtpy: for the GUI
+	conflicts = netperf-wrapper
+	replaces = netperf-wrapper
+	source = https://files.pythonhosted.org/packages/source/f/flent/flent-2.3.0.tar.gz
+	sha256sums = ab2f81bcca410c1b41a8410cf72124a3f19bda9bacc45fcbaa2bad48a952d9e1
+
+pkgname = flent

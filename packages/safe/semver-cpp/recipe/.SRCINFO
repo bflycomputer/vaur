@@ -1,0 +1,14 @@
+pkgbase = semver-cpp
+	pkgdesc = Semantic versioning for modern C++.
+	pkgver = 1.0.1
+	pkgrel = 1
+	url = https://github.com/Neargye/semver
+	arch = x86_64
+	license = MIT
+	checkdepends = cmake
+	makedepends = cmake
+	conflicts = semver-cpp-git
+	source = semver-cpp-v1.0.1.tar.gz::https://github.com/Neargye/semver/archive/refs/tags/v1.0.1.tar.gz
+	sha512sums = ba3a53a5304f62fe40a96b10f4bd611a2a13caf8e634ae049b56363c6f93ec665a8b7e0c6b2e2ffdc9efe7900d3c181f1ef5502643314cfeb304fe84add9ce83
+
+pkgname = semver-cpp

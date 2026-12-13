@@ -1,0 +1,18 @@
+pkgbase = rustlock
+	pkgdesc = A high-performance Wayland screen locker written in Rust, inspired by swaylock-effects
+	pkgver = 1.1
+	pkgrel = 1
+	url = https://github.com/JorySeverijnse/rustlock
+	arch = x86_64
+	license = GPL-3.0-or-later
+	makedepends = rust
+	makedepends = cargo
+	makedepends = pkg-config
+	depends = cairo
+	depends = pam
+	depends = gdk-pixbuf2
+	depends = libxkbcommon
+	source = https://github.com/JorySeverijnse/rustlock/archive/v1.1.tar.gz
+	sha256sums = 667b12f67b297d424ac7d7e57ef8a3d4b0b6fa6271eb69f5c36ed9caabc01365
+
+pkgname = rustlock

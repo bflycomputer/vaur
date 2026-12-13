@@ -1,0 +1,47 @@
+pkgbase = eidklient-native
+	pkgdesc = Slovak eID Client - uses system-provided libraries, supports Wayland, …
+	pkgver = 5.5
+	pkgrel = 2
+	url = https://www.slovensko.sk/
+	arch = i686
+	arch = x86_64
+	license = LicenseRef-custom
+	checkdepends = pcsclite
+	options = !debug
+	options = !strip
+	source = eID_Client
+	source = patch-qt
+	source = qt.hook
+	source = qt6.conf
+	sha256sums = SKIP
+	sha256sums = SKIP
+	sha256sums = SKIP
+	sha256sums = SKIP
+	source_i686 = eID_klient_5.5_i386.tar.gz::https://web.archive.org/web/20261111155815if_/https://eidas.minv.sk/downloadservice/eidklient/linux/eID_klient_i386.tar.gz
+	sha256sums_i686 = 904e6d2efbaa5c1284fac426aa8180f4ec0c6c977d4a769ccbb0312e3c0adfbf
+	source_x86_64 = eID_klient_5.5_x86_64.tar.gz::https://web.archive.org/web/20261111155802if_/https://eidas.minv.sk/downloadservice/eidklient/linux/eID_klient_x86_64.tar.gz
+	sha256sums_x86_64 = 039a8a797f4d402b0a2d381a1cbf77dfbc28b9870017ce670a4299602a565752
+
+pkgname = eidklient-native
+	install = eidklient.install
+	depends = bash
+	depends = binutils
+	depends = glibc
+	depends = hicolor-icon-theme
+	depends = libcrypto.so
+	depends = libgcc_s.so
+	depends = libpcsclite.so
+	depends = libssl.so
+	depends = libstdc++.so
+	depends = qt6-base
+	depends = xdg-utils
+	depends = eidklient-native-unused-libs
+	optdepends = ccid: Generic USB Smart Card reader support
+	optdepends = disig-web-signer: online certificates update support
+	optdepends = gnome-shell-extension-appindicator: for system tray icons on GNOME
+	provides = eidklient
+	conflicts = eidklient
+
+pkgname = eidklient-native-unused-libs
+	pkgdesc = eidklient-native libraries required only for integrity checks
+	depends = eidklient-native=5.5-2

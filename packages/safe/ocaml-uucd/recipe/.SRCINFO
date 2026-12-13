@@ -1,0 +1,19 @@
+pkgbase = ocaml-uucd
+	pkgdesc = Unicode character database decoder for OCaml
+	pkgver = 17.0.0
+	pkgrel = 1
+	url = https://erratique.ch/software/uucd
+	arch = x86_64
+	arch = aarch64
+	license = ISC
+	makedepends = ocamlbuild
+	makedepends = ocaml-findlib
+	makedepends = ocaml-topkg>=1.1.0
+	makedepends = opam
+	depends = ocaml>=4.08.0
+	depends = ocaml-xmlm
+	options = !strip
+	source = ocaml-uucd-17.0.0.tar.gz::https://github.com/dbuenzli/uucd/archive/v17.0.0.tar.gz
+	b2sums = 060fb2ba21bcc0ae1f39d689926e301d05963cd43e867a1836d005811210421cf26bc1fc937a0773e93add583a4e65662c444a7b75b43dc45f32c0026a2cac59
+
+pkgname = ocaml-uucd

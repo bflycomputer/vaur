@@ -1,0 +1,15 @@
+pkgbase = imx471-dkms-git
+	pkgdesc = IMX471 sensor driver via DKMS
+	pkgver = r28.a56bd1b
+	pkgrel = 1
+	url = https://github.com/BenBJD/imx471-dkms
+	arch = x86_64
+	license = GPL2
+	makedepends = git
+	depends = dkms
+	optdepends = libcamera: required to utilize the camera tuning file
+	provides = imx471
+	source = git+https://github.com/BenBJD/imx471-dkms.git
+	sha256sums = SKIP
+
+pkgname = imx471-dkms-git

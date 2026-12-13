@@ -1,0 +1,20 @@
+pkgbase = doppler-cli
+	pkgdesc = CLI utility for Doppler, environment and secrets manager
+	pkgver = 3.77.1
+	pkgrel = 1
+	url = https://github.com/dopplerhq/cli
+	arch = x86_64
+	license = Apache
+	makedepends = go
+	makedepends = git
+	makedepends = gcc
+	depends = glibc
+	provides = doppler-cli
+	conflicts = doppler-cli-bin
+	source = doppler-cli-3.77.1.tar.gz::https://github.com/dopplerhq/cli/releases/download/3.77.1/doppler_3.77.1_src.tar.gz
+	source = doppler-cli-3.77.1.tar.gz.sig::https://github.com/dopplerhq/cli/releases/download/3.77.1/doppler_3.77.1_src.tar.gz.sig
+	validpgpkeys = B70BD7FCA460C4A3D0EEB965D3D593D50EE79DEC
+	sha256sums = db9b59357c79d46b723be1e1a3ba923545b86e5787b64ee1e56901515b4b2524
+	sha256sums = SKIP
+
+pkgname = doppler-cli

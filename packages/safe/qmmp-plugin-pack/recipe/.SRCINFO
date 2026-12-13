@@ -1,0 +1,25 @@
+pkgbase = qmmp-plugin-pack
+	pkgdesc = Qmmp Plugin Pack
+	pkgver = 2.4.0
+	pkgrel = 1
+	url = http://qmmp.ylsoftware.com
+	arch = x86_64
+	license = GPL-1.0-or-later
+	makedepends = cmake>=3.18.0
+	makedepends = qt6-tools
+	makedepends = taglib>=1.12.0
+	makedepends = libmodplug>=0.8.4
+	makedepends = libsamplerate>=0.1.2
+	makedepends = ffmpeg>=3.4.0
+	makedepends = yt-dlp
+	depends = qmmp>=2.4.0
+	depends = taglib>=1.12.0
+	depends = qt6-base
+	optdepends = libmodplug>=0.8.4
+	optdepends = libsamplerate>=0.1.2
+	optdepends = ffmpeg>=3.4.0
+	optdepends = yt-dlp
+	source = https://qmmp.ylsoftware.com/files/qmmp-plugin-pack/2.4/qmmp-plugin-pack-2.4.0.tar.bz2
+	b2sums = 3886c9ff0b05dd554be9284e198eb7efc59ea907f2a3e8a75391877f3df4e8633cd277200954bef5b9a2fea79a176f1b2ad4207a6895622d197e4f7cbef22c3d
+
+pkgname = qmmp-plugin-pack

@@ -1,0 +1,22 @@
+pkgbase = r-lwgeom
+	pkgdesc = Bindings to Selected 'liblwgeom' Functions for Simple Features
+	pkgver = 0.2.17
+	pkgrel = 1
+	url = https://cran.r-project.org/package=lwgeom
+	arch = x86_64
+	license = GPL-2.0-only
+	checkdepends = r-testthat
+	depends = geos
+	depends = proj
+	depends = r-rcpp
+	depends = r-sf
+	depends = r-units
+	optdepends = r-covr
+	optdepends = r-geosphere
+	optdepends = r-sp
+	optdepends = r-testthat
+	source = https://cran.r-project.org/src/contrib/lwgeom_0.2-17.tar.gz
+	md5sums = 6a1425b7df4b8dda1301da13fdca56f4
+	b2sums = 95bbe4eeb472060909eb892e7101249ca82ae9146e1fcd28e8059318e085649143d69460abfef97f8cdfa00f986eb4060aef561eeb77f2162331aff343f2b084
+
+pkgname = r-lwgeom

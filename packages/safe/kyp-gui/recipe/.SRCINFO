@@ -1,0 +1,19 @@
+pkgbase = kyp-gui
+	pkgdesc = Keep Your Passwords — local-first GUI password manager with TOTP support
+	pkgver = 0.2.4
+	pkgrel = 2
+	url = https://github.com/stickpro/kyp
+	arch = x86_64
+	license = MIT
+	makedepends = go
+	makedepends = npm
+	makedepends = nodejs
+	depends = webkit2gtk-4.1
+	depends = gtk3
+	provides = kyp-gui
+	conflicts = kyp-gui-bin
+	conflicts = kyp-gui-git
+	source = https://github.com/stickpro/kyp/archive/v0.2.4.tar.gz
+	sha256sums = 7eaa21276756d78909a8c0e2a9323727d29bd6b746b6ed7e8f81b83a2ba44485
+
+pkgname = kyp-gui

@@ -1,0 +1,20 @@
+pkgbase = php-castor
+	pkgdesc = A lightweight and modern task runner, automate everything in PHP (phar, uses system PHP)
+	pkgver = 1.9.1
+	pkgrel = 1
+	url = https://castor.jolicode.com/
+	arch = x86_64
+	arch = aarch64
+	license = MIT
+	depends = php>=8.4
+	conflicts = php-castor-bin
+	options = !strip
+	options = !debug
+	source = LICENSE-1.9.1::https://raw.githubusercontent.com/jolicode/castor/v1.9.1/LICENSE
+	sha256sums = 873ddfe436c906c14a9069c2358f2f81dd95d140c88a44c390419bcebc920409
+	source_x86_64 = castor-1.9.1-x86_64.phar::https://github.com/jolicode/castor/releases/download/v1.9.1/castor.linux-amd64.phar
+	sha256sums_x86_64 = 3312568da9a593ad7d3ef6548f05c12d994dbc7140634e401531dc8d7de41764
+	source_aarch64 = castor-1.9.1-aarch64.phar::https://github.com/jolicode/castor/releases/download/v1.9.1/castor.linux-arm64.phar
+	sha256sums_aarch64 = 8951e2dd64d2af140cce91788d9445614a941148838101ad87d745ff753a1cfd
+
+pkgname = php-castor

@@ -1,0 +1,16 @@
+pkgbase = uutils-findutils
+	pkgdesc = Rust implementation of findutils
+	pkgver = 0.11.0
+	pkgrel = 1
+	url = https://github.com/uutils/findutils
+	arch = i686
+	arch = x86_64
+	license = MIT
+	makedepends = cargo
+	depends = glibc
+	depends = libgcc
+	depends = oniguruma
+	source = uutils-findutils-0.11.0-src.tar.gz::https://github.com/uutils/findutils/archive/refs/tags/0.11.0.tar.gz
+	sha256sums = 43d1fbb69a0e67e708435bd104966d1dd61357755452b733db9dabfd66cbf974
+
+pkgname = uutils-findutils

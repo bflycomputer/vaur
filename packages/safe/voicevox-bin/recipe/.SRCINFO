@@ -1,0 +1,24 @@
+pkgbase = voicevox-bin
+	pkgdesc = A text-to-speech software
+	pkgver = 0.25.2
+	pkgrel = 1
+	url = https://github.com/VOICEVOX/voicevox
+	arch = x86_64
+	license = LGPL-3.0-only
+	makedepends = 7zip
+	provides = voicevox
+	conflicts = voicevox
+	options = !strip
+	options = !debug
+	source = https://github.com/VOICEVOX/voicevox/releases/download/0.25.2/VOICEVOX-CPU-X64.AppImage.7z.001
+	source = https://github.com/VOICEVOX/voicevox/releases/download/0.25.2/VOICEVOX-CPU-X64.AppImage.7z.002
+	b2sums = e36263391b8af03da7e4e44995f5c65961fbbef7905d4cb107cb8b3fedf7bb0fbc381da261464f587126a123004b28530116170c77c2e578da182ad618ffcdc9
+	b2sums = b0079c64ef268c207fcf870771e2436d440ad6a8465c6ae0a65d05343ae6e0e1500bd7c372e0aeef5229ab80b861776b07432ae79d8a5006824e496d28ffc41d
+
+pkgname = voicevox-bin
+	arch = any
+	depends = 7zip
+	depends = bash
+	optdepends = voicevox-engine
+
+pkgname = voicevox-appimage

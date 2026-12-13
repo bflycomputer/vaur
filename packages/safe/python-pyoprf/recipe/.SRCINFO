@@ -1,0 +1,17 @@
+pkgbase = python-pyoprf
+	pkgdesc = Python bindings for the liboprf library
+	pkgver = 0.9.4
+	pkgrel = 1
+	url = https://pypi.org/project/pyoprf/
+	arch = any
+	license = LGPL-3.0-or-later
+	makedepends = python-build
+	makedepends = python-installer
+	makedepends = python-wheel
+	makedepends = python-setuptools
+	depends = liboprf
+	depends = python-pyserial-asyncio
+	source = https://files.pythonhosted.org/packages/source/p/pyoprf/pyoprf-0.9.4.tar.gz
+	b2sums = 6f9420255ec6b729d3a362833aa7601373022ff5bef6ddee97793e4f999543a518887e3468a2e148c10ed9eb000bb1ed15e83ace6619f2ff6525ea99030d8dae
+
+pkgname = python-pyoprf

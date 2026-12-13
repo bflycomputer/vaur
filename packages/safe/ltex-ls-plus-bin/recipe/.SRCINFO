@@ -1,0 +1,15 @@
+pkgbase = ltex-ls-plus-bin
+	pkgdesc = LTeX Language Server: LSP language server for LanguageTool with support for LaTeX, Markdown, and others (fork of ltex-ls)
+	pkgver = 19.0.0
+	pkgrel = 1
+	url = https://github.com/ltex-plus/ltex-ls-plus
+	arch = any
+	license = MPL2
+	depends = java-runtime>=21
+	depends = bash
+	provides = ltex-ls-plus
+	conflicts = ltex-ls-plus
+	source = https://github.com/ltex-plus/ltex-ls-plus/releases/download/19.0.0/ltex-ls-plus-19.0.0.tar.gz
+	sha256sums = 02755a7ec52a1287df605a7cbb479a5561ef96a89020e51b5a1e6cb24171d6de
+
+pkgname = ltex-ls-plus-bin

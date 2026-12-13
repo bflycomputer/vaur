@@ -1,0 +1,19 @@
+pkgbase = xosview2
+	pkgdesc = A lightweight system monitor
+	pkgver = 2.3.5
+	pkgrel = 1
+	url = https://xosview.sourceforge.net/
+	arch = x86_64
+	arch = armv7h
+	arch = aarch64
+	license = GPL
+	license = BSD
+	depends = gawk
+	depends = libxext
+	depends = libxft
+	depends = libxpm
+	depends = libsm
+	source = https://downloads.sourceforge.net/project/xosview/xosview2-2.3.5.tar.gz
+	sha512sums = 68a06c78737842324c61d875ad23de1d3556b95d84dbef73fad230fb4e0ca3ba743d8258fb8787b2593587cacb489873c224cc95735429df145012075c6345ae
+
+pkgname = xosview2

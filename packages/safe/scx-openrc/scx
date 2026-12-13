@@ -1,9 +1,0 @@
-#!/usr/bin/openrc-run
-# Powered by CachyOS Team
-# Distributed under the terms of the GNU General Public License v2
-
-description="Start scx_scheduler"
-supervisor=supervise-daemon
-
-command="/usr/bin/scx_loader" # set config in scx_loader.toml
-command_user="${SCX_USER:-root}:${SCX_GROUP:-root}"

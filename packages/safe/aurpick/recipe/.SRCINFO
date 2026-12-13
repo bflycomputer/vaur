@@ -1,0 +1,15 @@
+pkgbase = aurpick
+	pkgdesc = Easily install any version of AUR packages — current, historical, or newer.
+	pkgver = 1.1.1
+	pkgrel = 1
+	url = https://github.com/willvar/aurpick
+	arch = any
+	license = MIT
+	depends = git
+	depends = fzf
+	depends = base-devel
+	optdepends = downgrade: for official repository packages
+	source = aurpick-1.1.1.tar.gz::https://github.com/willvar/aurpick/archive/refs/tags/1.1.1.tar.gz
+	sha256sums = 1b0f1ac7c2c22841ae8f69b4381bfe27f461017722b78712708a614cfa4f01dc
+
+pkgname = aurpick

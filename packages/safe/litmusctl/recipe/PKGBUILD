@@ -1,0 +1,43 @@
+# Maintainer: Luis Martinez <luis dot martinez at disroot dot org>
+# Contributor: Ray Del Rosario <michael@raydelrosario.com>
+
+pkgname=litmusctl
+pkgver=1.28.0
+pkgrel=1
+pkgdesc="CLI tool to manage litmuschaos's agent plane"
+url=https://github.com/litmuschaos/litmusctl
+arch=(x86_64 aarch64)
+license=(Apache-2.0)
+makedepends=(go)
+source=("$pkgname-$pkgver.tar.gz::$url/archive/$pkgver.tar.gz")
+sha256sums=('cb165985c5b0756c7eb1d5a8a2f8d94fb2efb943b05b5e003a7e1621850e87fa')
+
+prepare() {
+    export GOPATH="$srcdir"
+    cd "$pkgname-$pkgver"
+    mkdir -p build
+    go mod download -modcacherw
+}
+
+build() {
+    export CGO_CPPFLAGS="${CPPFLAGS}"
+    export CGO_CFLAGS="${CFLAGS}"
+    export CGO_CXXFLAGS="${CXXFLAGS}"
+    export CGO_LDFLAGS="${LDFLAGS}"
+    export GOFLAGS="-buildmode=pie -trimpath -mod=readonly -modcacherw"
+    cd "$pkgname-$pkgver"
+    go build -o build -ldflags="-linkmode=external -X main.CLIVersion=$pkgver"
+}
+
+check() {
+    cd "$pkgname-$pkgver"
+    go test ./...
+}
+
+package() {
+    depends=(kubectl)
+    cd "$pkgname-$pkgver"
+    install -D "build/$pkgname" -t "$pkgdir/usr/bin/"
+    install -Dm644 Usage_0.23.0.md "$pkgdir/usr/share/doc/$pkgname/USAGE.md"
+    install -Dm644 Usage_interactive.md "$pkgdir/usr/share/doc/$pkgname/USAGE_INTERACTIVE.md"
+}

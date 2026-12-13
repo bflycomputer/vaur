@@ -1,0 +1,20 @@
+pkgbase = obs-plugin-aitum-multistream-git
+	pkgdesc = OBS Studio plugin to multistream by aitum
+	pkgver = 1.0.9.r0.g93add98
+	pkgrel = 1
+	url = https://github.com/Aitum/obs-aitum-multistream
+	arch = x86_64
+	groups = obs-plugins
+	license = GPL-2.0-only
+	makedepends = cmake
+	makedepends = make
+	makedepends = gcc
+	makedepends = git
+	depends = obs-studio>=30.0.0
+	depends = qt6-base
+	depends = curl
+	provides = obs-plugin-aitum-multistream
+	source = git+https://github.com/Aitum/obs-aitum-multistream.git#branch=main
+	sha256sums = SKIP
+
+pkgname = obs-plugin-aitum-multistream-git

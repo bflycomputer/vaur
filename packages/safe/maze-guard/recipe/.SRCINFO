@@ -1,0 +1,24 @@
+pkgbase = maze-guard
+	pkgdesc = Maze Guard — public WiFi security monitor: MITM detection, MAC randomization, nftables firewall
+	pkgver = 2.3.0
+	pkgrel = 1
+	url = https://github.com/berk-kucuk/maze-guard
+	install = maze-guard.install
+	arch = x86_64
+	arch = aarch64
+	license = MIT
+	depends = python>=3.11
+	depends = python-dbus
+	depends = nftables
+	depends = iproute2
+	depends = dbus
+	depends = libdbus
+	depends = systemd
+	optdepends = wireless_tools: WiFi interface monitoring (iwgetid)
+	optdepends = imagemagick: resize app icon to multiple sizes during install
+	conflicts = maze
+	replaces = maze
+	source = maze-guard-2.3.0.tar.gz::https://github.com/berk-kucuk/maze-guard/archive/refs/tags/v2.3.0.tar.gz
+	sha256sums = 9af37662cf6078b748474005cc8d09336f5182829be2791df9d81fc33259f79c
+
+pkgname = maze-guard

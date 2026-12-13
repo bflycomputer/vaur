@@ -1,0 +1,22 @@
+pkgbase = python-alibabacloud-credentials-api
+	pkgdesc = Alibaba Cloud Gateway SPI SDK Library for Python
+	pkgver = 1.0.1
+	pkgrel = 2
+	url = https://pypi.org/project/alibabacloud_credentials_api
+	arch = any
+	license = Apache-2.0
+	makedepends = python-build
+	makedepends = python-installer
+	makedepends = python-wheel
+	makedepends = python-setuptools
+	depends = python
+	provides = alibabacloud_credentials_api
+	provides = python-alibabacloud-credentials-api
+	conflicts = alibabacloud_credentials_api
+	conflicts = python-alibabacloud-credentials-api
+	options = !strip
+	options = !debug
+	source = alibabacloud_credentials_api-1.0.1.tar.gz::https://files.pythonhosted.org/packages/source/a/alibabacloud_credentials_api/alibabacloud_credentials_api-1.0.1.tar.gz
+	sha256sums = 8ea0668a6558f6956b8d20b2e561d19a80ea29c22cf56a3004d434b24a981b36
+
+pkgname = python-alibabacloud-credentials-api

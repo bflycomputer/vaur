@@ -1,0 +1,27 @@
+pkgbase = chatterino2-7tv-git
+	pkgdesc = A fork of Chatterino2 with built-in support for 7tv emotes
+	pkgver = 7.5.5.r158.g26b39f3
+	pkgrel = 1
+	url = https://github.com/SevenTV/chatterino7
+	arch = x86_64
+	license = MIT
+	makedepends = boost
+	makedepends = cmake
+	makedepends = expected-lite
+	makedepends = git
+	makedepends = miniaudio
+	makedepends = ninja
+	makedepends = rapidjson
+	depends = hunspell
+	depends = libnotify
+	depends = qt6-base
+	depends = qt6-svg
+	optdepends = kimageformats: For AVIF and other format support
+	optdepends = streamlink: For piping streams to video players
+	provides = chatterino
+	conflicts = chatterino
+	options = !lto
+	source = git+https://github.com/SevenTV/chatterino7
+	sha256sums = SKIP
+
+pkgname = chatterino2-7tv-git

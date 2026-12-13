@@ -1,0 +1,27 @@
+pkgbase = nyx2-emulator-git
+	pkgdesc = PyQt5 game-library frontend that, despite the name, emulates zero Switch 2 hardware
+	pkgver = r16.6f501db
+	pkgrel = 4
+	url = https://github.com/nat-carbonara/NYx-2-Emulator
+	install = nyx2-emulator-git.install
+	arch = any
+	license = GPL-3.0-or-later
+	makedepends = git
+	makedepends = patch
+	depends = python
+	depends = python-pyqt5
+	depends = hicolor-icon-theme
+	provides = nyx2-emulator
+	conflicts = nyx2-emulator
+	source = nyx2-emulator-git::git+https://github.com/nat-carbonara/NYx-2-Emulator.git
+	source = nyx2
+	source = nyx2-emulator.desktop
+	source = nyx2-emulator.svg
+	source = xdg-data-dir.patch
+	sha256sums = SKIP
+	sha256sums = SKIP
+	sha256sums = SKIP
+	sha256sums = SKIP
+	sha256sums = SKIP
+
+pkgname = nyx2-emulator-git

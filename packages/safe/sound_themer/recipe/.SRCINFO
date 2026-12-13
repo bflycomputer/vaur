@@ -1,0 +1,16 @@
+pkgbase = sound_themer
+	pkgdesc = A program to play sounds from a selected sound theme.
+	pkgver = 0.3.4
+	pkgrel = 1
+	url = https://github.com/tmforshaw/sound_themer
+	install = sound_themer.install
+	arch = x86_64
+	license = MIT
+	makedepends = cargo
+	makedepends = git
+	depends = wireplumber
+	depends = sound-theme-freedesktop
+	source = sound_themer-0.3.4.tar.gz::https://github.com/tmforshaw/sound_themer/archive/refs/tags/v0.3.4.tar.gz
+	sha256sums = 174685d7927d5347c99b3cb43e0bdc7d45482fd4e1628e4724bb13c779907878
+
+pkgname = sound_themer

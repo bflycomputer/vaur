@@ -1,0 +1,28 @@
+pkgbase = tesseract-matrix-git
+	pkgdesc = Cross-platform Matrix chat client (latest git build)
+	pkgver = 0.9.10.r0.gd0a11f9c
+	pkgrel = 1
+	url = https://github.com/surakin/tesseract
+	arch = x86_64
+	license = GPL-3.0-or-later
+	makedepends = git
+	makedepends = cmake
+	makedepends = ninja
+	makedepends = rust
+	makedepends = wayland
+	depends = qt6-base
+	depends = qt6-multimedia
+	depends = opus
+	depends = gstreamer
+	depends = gst-plugins-base
+	depends = gst-plugins-good
+	depends = ffmpeg
+	depends = emoji-font
+	depends = libsecret
+	provides = tesseract-matrix
+	conflicts = tesseract-matrix
+	options = !lto
+	source = tesseract-matrix-git::git+https://github.com/surakin/tesseract.git#branch=development
+	sha256sums = SKIP
+
+pkgname = tesseract-matrix-git

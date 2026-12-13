@@ -1,0 +1,19 @@
+pkgbase = turf-bin
+	pkgdesc = TurfLang: a statically typed, LLVM-backed, ahead-of-time compiled language
+	pkgver = 2.4.0
+	pkgrel = 1
+	url = https://github.com/turf-lang/turf-lang
+	arch = x86_64
+	arch = aarch64
+	license = Apache-2.0
+	depends = glibc
+	provides = turf
+	conflicts = turf
+	options = !strip
+	options = !debug
+	source_x86_64 = https://github.com/turf-lang/turf-lang/releases/download/v2.4.0/turf-v2.4.0-linux-x86_64.tar.gz
+	sha256sums_x86_64 = e822b6000c3005dd94dc1d460d3f78d8575bd865b0619e9a04590bdba4d37369
+	source_aarch64 = https://github.com/turf-lang/turf-lang/releases/download/v2.4.0/turf-v2.4.0-linux-arm64.tar.gz
+	sha256sums_aarch64 = 3eeb6b12a9aa2ee52266747ef9d7ed5d0d21eadf2e5dbb1f80c0c213564acddb
+
+pkgname = turf-bin

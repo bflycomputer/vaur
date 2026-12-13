@@ -1,0 +1,14 @@
+pkgbase = mydns
+	pkgdesc = MyDNS.JP IP update script with IPv4/IPv6 support and systemd timer
+	pkgver = 1.0.2
+	pkgrel = 1
+	url = https://github.com/kenichyan/mydns
+	arch = any
+	license = MIT
+	depends = bash
+	depends = curl
+	backup = etc/mydns/mydns.conf
+	source = mydns-1.0.2.tar.gz::https://github.com/kenichyan/mydns/archive/refs/tags/v1.0.2.tar.gz
+	sha256sums = 1a72887619bd7dbb58305b3bef064b7e1e69d5cd48e0cbe0b4a044fb550d6ac8
+
+pkgname = mydns

@@ -1,0 +1,18 @@
+pkgbase = cosmic-ext-applet-dict-git
+	pkgdesc = An English language dictionary applet for the COSMIC™ desktop
+	pkgver = v0.4.1.r6.g9aadd5b
+	pkgrel = 1
+	url = https://github.com/cosmic-ext-orbit/cosmic-ext-applet-dict
+	arch = x86_64
+	arch = aarch64
+	license = GPL-3.0-or-later
+	makedepends = cargo
+	makedepends = git
+	makedepends = just
+	depends = cosmic-applets
+	provides = cosmic-ext-applet-dict
+	conflicts = cosmic-ext-applet-dict
+	source = git+https://github.com/cosmic-ext-orbit/cosmic-ext-applet-dict.git
+	sha256sums = SKIP
+
+pkgname = cosmic-ext-applet-dict-git

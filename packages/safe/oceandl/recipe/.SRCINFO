@@ -1,0 +1,18 @@
+pkgbase = oceandl
+	pkgdesc = Lightweight C++ CLI for NOAA PSL downloads and Copernicus Marine wrapper commands
+	pkgver = 0.3.0
+	pkgrel = 1
+	url = https://github.com/lainx86/oceandl
+	arch = x86_64
+	license = MIT
+	makedepends = cmake
+	makedepends = ninja
+	depends = curl
+	depends = fmt
+	depends = tomlplusplus
+	options = !debug
+	options = !lto
+	source = oceandl-src-v0.3.0.tar.gz::https://github.com/lainx86/oceandl/releases/download/v0.3.0/oceandl-src-v0.3.0.tar.gz
+	sha256sums = ac6d412c4fe7cbd5f550a47ab1296bf1b863dc215fe127ad182b21e5bce424a7
+
+pkgname = oceandl

@@ -1,0 +1,15 @@
+pkgbase = cly
+	pkgdesc = A semantic AUR helper wrapper for Arch Linux written in bash
+	pkgver = 7.6.2
+	pkgrel = 3
+	url = https://github.com/xmlzitos154/cly
+	arch = any
+	license = MIT
+	depends = bash
+	optdepends = flatpak: hybrid AUR/Flatpak mode
+	optdepends = reflector: mirror optimization support
+	optdepends = expac: system statistics
+	source = git+https://github.com/xmlzitos154/cly.git
+	sha256sums = SKIP
+
+pkgname = cly

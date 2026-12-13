@@ -1,0 +1,15 @@
+pkgbase = jivexdv-bin
+	pkgdesc = JiveX DICOM Viewer
+	pkgver = 5.8_RC04
+	pkgrel = 1
+	url = https://www.visus.com/en/downloads/jivex-dicom-viewer.html
+	arch = any
+	makedepends = 7zip
+	makedepends = unzip
+	depends = java-runtime
+	depends = bash
+	options = !strip
+	source = https://www.visus.com/fileadmin/content/pictures/Downloads/JiveX_DICOME_Viewer/SETUP_JiveXdv.exe
+	sha256sums = 706606a7b12f76f3a969f02e82805dbd3054bf6071f2f33049dd852f972a50c1
+
+pkgname = jivexdv-bin

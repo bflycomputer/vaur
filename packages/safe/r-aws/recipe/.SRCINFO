@@ -1,0 +1,17 @@
+pkgbase = r-aws
+	pkgdesc = Adaptive Weights Smoothing
+	pkgver = 2.5.7
+	pkgrel = 1
+	url = https://cran.r-project.org/package=aws
+	arch = x86_64
+	license = GPL-2.0-or-later
+	makedepends = gcc-fortran
+	depends = blas
+	depends = lapack
+	depends = r-awsmethods
+	depends = r-gsl
+	source = https://cran.r-project.org/src/contrib/aws_2.5-7.tar.gz
+	md5sums = 6f422f58642bfe21fe004b38379fa455
+	b2sums = 63f88ee2d0eb5c7f57ad04b5b009b4e617cf4eb5d0f40bdab7c376b6a5e993703006a2395fc887d99eb721c2b37503b727587ad704553d3eb1824da3979f87b0
+
+pkgname = r-aws

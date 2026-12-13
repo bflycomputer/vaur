@@ -1,0 +1,26 @@
+pkgbase = intel-amt-linux
+	pkgdesc = Linux GUI+CLI for Intel AMT/vPro: KVM, SOL, IDER, power control. IPMI/iLO/MeshCommander alt.
+	pkgver = 0.1.2
+	pkgrel = 1
+	url = https://github.com/88plug/intel-amt-linux
+	install = intel-amt-linux.install
+	arch = x86_64
+	license = MIT
+	depends = nodejs
+	depends = npm
+	depends = msitools
+	depends = nss
+	depends = libxtst
+	depends = libxss
+	depends = gtk3
+	depends = alsa-lib
+	optdepends = docker: LMS container for same-machine AMT access via /dev/mei0
+	optdepends = libsecret: GNOME keyring credential vault
+	optdepends = kwallet: KDE keyring credential vault
+	optdepends = libappindicator-gtk3: system tray icon support
+	options = !strip
+	options = !debug
+	source = git+https://github.com/88plug/intel-amt-linux.git#tag=v0.1.2
+	sha256sums = SKIP
+
+pkgname = intel-amt-linux

@@ -1,0 +1,33 @@
+pkgbase = libar2
+	pkgdesc = Library for the Argon2-family of hashing functions
+	pkgver = 1.2.4
+	pkgrel = 1
+	url = https://codeberg.org/maandree/libar2
+	arch = i686
+	arch = x86_64
+	arch = aarch64
+	license = custom:ISC
+	checkdepends = glibc
+	checkdepends = musl
+	checkdepends = libblake>=3.0
+	checkdepends = libblake-musl>=3.0
+	makedepends = glibc
+	makedepends = musl
+	makedepends = libblake>=3.0
+	makedepends = libblake-musl>=3.0
+	makedepends = gcc
+	source = libar2-1.2.4.tar.gz::https://codeberg.org/maandree/libar2/archive/1.2.4.tar.gz
+	sha256sums = 28421732a88da43052d29be846140f2ca3cfb3088b639f618654e0ed67501ac2
+
+pkgname = libar2
+	pkgdesc = Library for the Argon2-family of hashing functions
+	depends = glibc
+	depends = libblake>=3.0
+
+pkgname = libar2-doc
+	pkgdesc = Library for the Argon2-family of hashing functions (documentation)
+
+pkgname = libar2-musl
+	pkgdesc = Library for the Argon2-family of hashing functions (musl version)
+	depends = musl
+	depends = libblake-musl>=3.0

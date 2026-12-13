@@ -1,0 +1,21 @@
+pkgbase = kokon-bin
+	pkgdesc = Kokon creates and edits images from a sentence, privately on your own GPU, with Qwen-Image 2.1 via stable-diffusion.cpp. Everything runs on this PC.
+	pkgver = 0.13.1
+	pkgrel = 1
+	url = https://kokon.app
+	arch = x86_64
+	license = AGPL-3.0-only
+	depends = openssl
+	depends = libgomp
+	depends = vulkan-icd-loader
+	depends = webkit2gtk-4.1
+	depends = gtk3
+	optdepends = cuda: Runtime for NVIDIA GPUs
+	provides = kokon
+	conflicts = kokon
+	noextract = Kokon_0.13.1_amd64.deb
+	options = !strip
+	source = https://github.com/GabrieleLozupone/kokon/releases/download/v0.13.1/Kokon_0.13.1_amd64.deb
+	b2sums = d2c1476f76781dcea8f92bc873f3d304dfe93cf38c185f4b8f7c8ca64fad92cb8aaba118027955905fc9c7689e82674fc9a0f862e4834e6ac2987d4ea6f3fde8
+
+pkgname = kokon-bin

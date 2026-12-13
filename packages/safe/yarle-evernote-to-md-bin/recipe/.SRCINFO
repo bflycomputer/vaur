@@ -1,0 +1,18 @@
+pkgbase = yarle-evernote-to-md-bin
+	pkgdesc = The ultimate converter of Evernote notes to Markdown.(Prebuilt version.Use system-wide electron)
+	pkgver = 6.16.1
+	pkgrel = 1
+	url = https://github.com/akosbalasko/yarle
+	arch = x86_64
+	license = MIT
+	depends = electron22
+	provides = yarle-evernote-to-md=6.16.1
+	conflicts = yarle-evernote-to-md
+	source = yarle-evernote-to-md-6.16.1.rpm::https://github.com/akosbalasko/yarle/releases/download/v6.16.1/yarle-evernote-to-md_linux_x86_64.rpm
+	source = LICENSE-6.16.1::https://raw.githubusercontent.com/akosbalasko/yarle/v6.16.1/LICENSE
+	source = yarle-evernote-to-md.sh
+	sha256sums = c5b5169bf6ae2fbf3837420099a9082e62222b3b65cf45f60023bd1ee09056a9
+	sha256sums = 16691c563f896a0d485a742fbd5a389fc7c798ff606c75cb3f753bb7297a9bdb
+	sha256sums = 31ad33b633744f5361abd964be306cea53ae1050e760c787115f7eca60045ae6
+
+pkgname = yarle-evernote-to-md-bin

@@ -1,0 +1,214 @@
+# $Id$
+# shellcheck disable=SC2034,SC2148,SC2154
+# Maintainer: Masato TOYOSHIMA <phoepsolonix at gmail dot com>
+# Contributor: UTUMI Hirosi <utuhiro78 at yahoo dot co dot jp>
+# Contributor: BrLi <brli at chakralinux dot org>
+# Contributor: Nocifer <apmichalopoulos at gmail dot com>
+# Contributor: Felix Yan <felixonmars@gmail.com>
+# Contributor: ponsfoot <cabezon dot hashimoto at gmail dot com>
+
+## Mozc compile option
+_bldtype=Release
+_mozc_commit=f18c2845d724fcf6bb8c923f127c7fcc5ec9b2ec
+_bcr_commit=907b837bcb378143d924ece26c201b5f7ab275f5
+_dict_to_mozc_commit=cad5cefbb541f4184547241fd35905eb8ba8a81c
+_dict_to_mozc=v0.6.30
+
+_branch=fcitx
+# Sudachi Dictionary
+_sudachidict_date=20261015
+
+pkgbase=mozc-with-jp-dict
+pkgname=("fcitx-$pkgbase")
+pkgver=3.35.6354.2
+pkgrel=3
+arch=('x86_64')
+url="https://github.com/fcitx/mozc"
+license=('Apache-2.0 AND BSD-2-Clause AND BSD-3-Clause AND MIT AND NAIST-2003 AND Unicode-3.0 AND LicenseRef-Okinawa-Dictionary')
+makedepends=('fcitx' 'fcitx-qt6' 'bazelisk' 'git' 'python' 'mold' 'libibus' 'rustup')
+options=(!lto)
+source=("git+$url.git#commit=${_mozc_commit}"
+        "bcr::git+https://github.com/bazelbuild/bazel-central-registry.git#commit=${_bcr_commit}"
+        git+https://github.com/phoepsilonix/dict-to-mozc.git#tag=${_dict_to_mozc}
+        # https://github.com/WorksApplications/SudachiDict
+        "http://sudachi.s3-website-ap-northeast-1.amazonaws.com/sudachidict-raw/${_sudachidict_date}/small_lex.zip"
+        "http://sudachi.s3-website-ap-northeast-1.amazonaws.com/sudachidict-raw/${_sudachidict_date}/core_lex.zip"
+        "http://sudachi.s3-website-ap-northeast-1.amazonaws.com/sudachidict-raw/${_sudachidict_date}/notcore_lex.zip"
+        "LICENSE-SudachiDict::https://github.com/WorksApplications/SudachiDict/raw/develop/LEGAL"
+        # MeCab-unidic-Neologd https://github.com/neologd/mecab-unidic-neologd
+        https://github.com/phoepsilonix/mecab-unidic-neologd/raw/refs/heads/master/seed/mecab-unidic-user-dict-seed.20200910.csv.xz
+        LICENSE-MeCab-unidic-Neologd::https://github.com/phoepsilonix/mecab-unidic-neologd/raw/refs/heads/master/COPYING
+        # MeCab-ipadic-Neologd https://github.com/neologd/mecab-ipadic-neologd
+        https://github.com/phoepsilonix/mecab-ipadic-neologd/raw/refs/heads/master/seed/mecab-user-dict-seed.20200910.csv.xz
+        LICENSE-MeCab-ipadic-Neologd::https://github.com/neologd/mecab-ipadic-neologd/raw/refs/heads/master/COPYING
+        )
+
+sha512sums=('35dee68e7e44cbe3a48cf19845655f8d7fd7445e90071b82ab5d5ba38643383995261b56d00328141dd5fa688eea3098bf11e2a1002d2b62dc17c724c174f3b1'
+            '8e98c215b62bdebc8795b2d418faa8e1fc05db057a387f2c6bbfd1478e4ac094de2c0c0e8a3f1890aa566d6708fac075ec19580ab7afea1ae57586956a44bb1d'
+            'e913bb48b6358eea4ca67397de03d48b8db073a634d078df48a0c13be31a0d52fa73c8390712bf2af28f5c2af4a540282d817658356e5fa996e592044574c3b3'
+            'd69203b3c1b866b7b3c0c4102b69a24ca51ef37f8ddde25f89b6c6d22b05eab7ee2fc5a4fb61b71d3d4b4287a6164f16fdc803935c3ceff2b7d902137a79e8ed'
+            'bf5765a8bf95f153a83d9e6409544592622d65e66a67238140cf041af9c071831a99dad97d0293030a0e01c5c892d0efea377565f158c77ebf99d9e268caab53'
+            'd92bf6e046ee1bf681d70eeccd27a10a950d5a4725c9d47d8fd63525b5b272e869e7f133cfeccd6d03087ac8017aa09b8cc736ce9043d5a22b90e62b20300e0c'
+            '1a5b62c83a08781b44bd73f978a4024d93667df47b1a3f4c179096cbc32f28e803c50dca6b5b7ad20fb788d46797551c36ec1efb7782f4361b695e2e0a6060ca'
+            '3bdbda066130043e2e6403a8196a13b78a35313fc8797769eb8f76033349f420c68ac50a3e0604836c2cb577179f3e123af64a4e45aa05d14575f46707383d28'
+            '44b228264547c4628599b5888bd177dc3ddb845094a0acebcd3d7d7665e2cda8861f7210f80f0f40531f46581f565aab3489a6a2ff3aa75c058d552b23ea8d6e'
+            '5f3aa91974d7ef5633a013effb7acf729cec7d096b4740ceb9915fe7df10e2e45d0d76ffc2d36f1e16d322e7b3974653601a79b6ada05371de8fc7e80af14644'
+            '77a8c1d76a53627f8680f761f9c996b04e6b609bdb813cb5aedc7f8214d9b5f13aea53788814029f6f1e263c50ecb58feb5999e95d51fe7e4707b6a913d4bbe4')
+
+pkgver() {
+  cd "${srcdir}/mozc/src" || exit
+  # https://github.com/google/mozc/discussions/1429
+  # REVISION in mozc_version_template.bzl is no longer used by Bazel builds.
+  # REVISION will be probably removed once GYP builds are completely removed.
+  bazel build --config oss_linux --config stable_channel base:mozc_version_txt >/dev/null 2>&1
+  source <(grep -E '^(MAJOR|MINOR|BUILD_OSS|REVISION)\s*=' bazel-bin/base/mozc_version.txt)
+   _bzr_ver="$MAJOR.$MINOR.$BUILD_OSS.$REVISION"
+  printf "%s" "${_bzr_ver}"
+}
+
+prepare() {
+  cd "$srcdir/mozc/src"
+
+  # disable warning of ANDROID_NDK_HOME.
+  sed -e '/register_toolchains("@androidndk\/\/:all")/d' -i MODULE.bazel
+
+  rustup update stable
+  cd "${srcdir}/dict-to-mozc/" || exit
+  #sed -e "s|channel *=.*|channel = \"stable\"|" -i rust-toolchain.toml
+  #sed -e "/components.*/d" -i rust-toolchain.toml
+  # すだちを優先
+  msg '1. Build the rust program(dict-to-mozc), it may take some time...'
+  TARGETS=$(rustc -vV | sed -n 's|^host: \([^-]*-[^-]*-[^-]*\)-gnu$|\1|p'); TARGETS=$(rustup target list --installed | grep "$TARGETS"); : "${TARGET:=$(echo "$TARGETS" | grep -v musl | head -n1)}" "${TARGET:=$(echo "$TARGETS" | grep musl | head -n1)}"
+  : "${TARGET:=$(rustc -vV | sed -n 's/^host: //p')}"
+  unset RUSTC
+  #CC_=$CC
+  #unset CC
+  #export CC=gcc
+  : "${CC:=$(command -v clang || command -v gcc)}"
+  # warning of mimalloc-rust-sys@1.7.9-source
+  expr "$CC" : ".*gcc" >/dev/null && : "${CFLAGS_:=-std=c11 -Bmold -Wno-implicit-function-declaration -Wno-error=implicit-function-declaration}"
+  CC="$CC" CFLAGS="$CFLAGS $CFLAGS_" RUSTFLAGS="-Clink-arg=-Bmold" cargo build --release --target $TARGET -F use-snmalloc || \
+    CC="$CC" CFLAGS="$CFLAGS $CFLAGS_" RUSTFLAGS="-Clink-arg=-Bmold" cargo build --release --target $TARGET -F use-auto-allocator || \
+    CC="$CC" CFLAGS="$CFLAGS $CFLAGS_" RUSTFLAGS="-Clink-arg=-Bmold" cargo build --release --target $TARGET -F use-mimalloc || \
+    CC="$CC" CFLAGS="$CFLAGS $CFLAGS_" RUSTFLAGS="-Clink-arg=-Bmold" cargo build --release --target $TARGET
+  #export CC=$CC_
+  msg '2. Convert SudachiDict to Mozc System Dictionary format. It may take some time...'
+  #cat "${srcdir}"/mozc/src/data/dictionary_oss/dictionary*.txt > all-dict.txt
+  cat ${srcdir}/small_lex.csv ${srcdir}/core_lex.csv ${srcdir}/notcore_lex.csv > all.csv
+  cp ${srcdir}/mozc/src/data/dictionary_oss/id.def ./
+  ./target/$TARGET/release/dict-to-mozc -s -i ./id.def -f all.csv > all-dict.txt
+  msg '3. Convert MeCab-unidic-Neologd to Mozc System Dictionary format. It may take some time...'
+  sed -E "/(&lt;\/div&gt;|<\/div>|<br >|<hr >)/d" ${srcdir}/mecab-unidic-user-dict-seed.20200910.csv -i
+  ./target/$TARGET/release/dict-to-mozc -n -i ./id.def -f ${srcdir}/mecab-unidic-user-dict-seed.20200910.csv >> all-dict.txt
+  msg '4. Convert MeCab-ipadic-Neologd to Mozc System Dictionary format. It may take some time...'
+  sed -E "/(&lt;\/div&gt;|<\/div>|<br >|<hr >)/d" ${srcdir}/mecab-user-dict-seed.20200910.csv -i
+  ./target/$TARGET/release/dict-to-mozc -n -P 12 -N 10 -i ./id.def -f ${srcdir}/mecab-user-dict-seed.20200910.csv >> all-dict.txt
+  msg '5. Duplicate data will be removed.'
+  # 読み、表記による重複チェック。件数を抑制するために、品詞IDを無視し、読みと表記のみで重複チェック。
+  awk 'BEGIN{FS="\t";OFS="\t"}{if (!a[$1,$5]++) {print $0}}' all-dict.txt|sort > finish-dict-pre.txt
+  # 「ろっ」「ろっき」からはじまる単語が多いと、「ろっき」の入力ができないエラー抑止のため一括削除
+  sed -i "/^ろっき/d" finish-dict-pre.txt
+  # Mozcソースのデータとの重複は品詞IDもチェック
+  cat "${srcdir}"/mozc/src/data/dictionary_oss/dictionary*.txt finish-dict-pre.txt|sort>> finish-dict-pre-2.txt
+  # 読み、品詞ID、右品詞ID、表記による重複チェック
+  awk 'BEGIN{FS="\t";OFS="\t"}{if (!a[$1,$2,$3,$5]++) {print $0}}' finish-dict-pre-2.txt|sort > finish-dict.txt
+  msg '6. Finally, add the SudachiDict, MeCab-unidic-Neologd and MeCab-ipadic-Neologd dictionary to the Mozc source.'
+  mkdir -p tmp
+  cd tmp
+  ROWS=$(echo $(($(wc -l ../finish-dict.txt |cut -f1 -d" ")/10+1)))
+  split -d -l $ROWS --additional-suffix=.txt ../finish-dict.txt dictionary
+  cp -af ./dictionary*.txt "$srcdir/mozc/src/data/dictionary_oss/"
+  sync
+}
+
+build() {
+  cd "$srcdir/mozc/src" || exit
+
+  # Fix compatibility with google-glog 0.3.3 (symbol conflict)
+  CFLAGS="${CFLAGS} -fvisibility=hidden"
+  CXXFLAGS="${CXXFLAGS} -fvisibility=hidden"
+
+  LDFLAGS="${LDFLAGS} -fuse-ld=mold"
+
+  # The bazel rules have changed, so the cache will be deleted.
+  #bazel clean --expunge
+
+  # fcitx4
+  # unix/fcitx:fcitx-mozc.so server:mozc_server gui/tool:mozc_tool
+  ../scripts/build_fcitx_bazel \
+      --config release_build \
+      --config stable_channel \
+      --registry="file://${srcdir}/bcr" \
+      $(echo "${CFLAGS}"|xargs -n1 echo "--copt"|grep -v _FORTIFY_SOURCE) \
+      $(echo "${CXXFLAGS}"|xargs -n1 echo "--cxxopt"|grep -v _FORTIFY_SOURCE) \
+      $(echo "${LDFLAGS}"|xargs -n1 echo "--linkopt") \
+      --nostart_end_lib \
+      --copt="-Wno-uninitialized" \
+      --host_copt="-Wno-uninitialized" --verbose_failures \
+	  package
+
+}
+
+install_mozc-with-jp-dict-common() {
+  cd ${srcdir}/mozc/src || exit
+  export PREFIX="$pkgdir/usr"
+  export _bldtype
+
+  install -d "$pkgdir/usr/share/licenses/$pkgname/"
+  # Unicode-3.0
+  [ -e data/unicode/JIS0201.TXT ] && head -n 50 data/unicode/JIS0201.TXT > LICENSE.JIS0201
+  [ -e data/unicode/JIS0208.TXT ] && head -n 73 data/unicode/JIS0208.TXT > LICENSE.JIS0208
+  #[ -e data/unicode/jisx0213-2004-std.txt ] && head -n 22 data/unicode/jisx0213-2004-std.txt > LICENSE.jisx0213-2004-std
+
+  # BSD-3-Clause
+  sed -n 1,29p unix/fcitx5/fcitx_key_translator.h > Fcitx5
+  sed -i -e 's|^\/\/[ ]\?||g' Fcitx5
+  install -Dm644 Fcitx5 "${pkgdir}"/usr/share/licenses/${pkgname}/Fcitx5
+  # BSD-3-Clause
+  sed -n 67,94p data/installer/credits_en.html > Mozc
+  install -Dm644 Mozc "${pkgdir}"/usr/share/licenses/${pkgname}/Mozc
+  # BSD-3-Clause
+  sed -n 317,344p data/installer/credits_en.html > Breakpad
+  install -Dm644 Breakpad "${pkgdir}"/usr/share/licenses/${pkgname}/Breakpad
+  # NAIST-2003
+  sed -n 355,424p data/installer/credits_en.html > IPAdic
+  install -Dm644 IPAdic "${pkgdir}"/usr/share/licenses/${pkgname}/IPAdic
+  # BSD-2-Clause
+  sed -n 435,457p data/installer/credits_en.html > Japanese-Usage-Dictionary
+  install -Dm644 Japanese-Usage-Dictionary "${pkgdir}"/usr/share/licenses/${pkgname}/Japanese-Usage-Dictionary
+  # Public Domain Data
+  sed -n 468,470p data/installer/credits_en.html > Okinawa-Dictionary
+  install -Dm644 Okinawa-Dictionary "${pkgdir}"/usr/share/licenses/${pkgname}/Okinawa-Dictionary
+  # BSD-3-Clause
+  sed -n 481,513p data/installer/credits_en.html > Protocol-Buffers
+  install -Dm644 Protocol-Buffers "${pkgdir}"/usr/share/licenses/${pkgname}/Protocol-Buffers
+  # MIT
+  sed -n 698,704p data/installer/credits_en.html > Tamachi-Phonetic-Kanji-Alphabet
+  install -Dm644 Tamachi-Phonetic-Kanji-Alphabet "${pkgdir}"/usr/share/licenses/${pkgname}/Tamachi-Phonetic-Kanji-Alphabet
+  # MIT
+  sed -n 762,782p data/installer/credits_en.html > Windows-Implementation-Library
+  sed -i -e 's|^[ \t]*||g' Windows-Implementation-Library
+  install -Dm644 Windows-Implementation-Library "${pkgdir}"/usr/share/licenses/${pkgname}/Windows-Implementation-Library
+
+  install -d "$pkgdir/usr/share/licenses/$pkgname/data/dictionary_oss/"
+  install -D -m 644 "$srcdir/LICENSE-SudachiDict" "$pkgdir/usr/share/licenses/$pkgname/data/dictionary_oss/"
+  install -D -m 644 "$srcdir/LICENSE-MeCab-unidic-Neologd" "$pkgdir/usr/share/licenses/$pkgname/data/dictionary_oss/"
+  install -D -m 644 "$srcdir/LICENSE-MeCab-ipadic-Neologd" "$pkgdir/usr/share/licenses/$pkgname/data/dictionary_oss/"
+
+}
+
+package_fcitx-mozc-with-jp-dict() {
+  pkgdesc="Fcitx Module for Mozc(the Open Source Edition of Google Japanese Input) with SudachiDict and MeCab UniDic Neologd and MeCab IpaDic Neologd"
+  depends=('fcitx' 'fcitx-qt6')
+  optdepends=('fcitx-configtool')
+  provides=("fcitx-mozc=${pkgver}")
+  conflicts=('fcitx5-mozc' 'fcitx-mozc' 'ibus-mozc' fcitx5 fcitx5-qt fcitx5-configtool)
+
+  export PREFIX="$pkgdir/usr"
+  export _bldtype
+  cd ${srcdir}/mozc/src || exit
+  install_mozc-with-jp-dict-common
+  ../scripts/install_server_bazel
+  ../scripts/install_fcitx_bazel
+}
+

@@ -1,0 +1,21 @@
+pkgbase = stackablectl
+	pkgdesc = Command line tool to interact with a Stackable Data Platform
+	pkgver = 1.5.3
+	pkgrel = 1
+	epoch = 1
+	url = https://github.com/stackabletech/stackablectl/
+	arch = x86_64
+	license = Apache-2.0
+	makedepends = go
+	makedepends = cargo
+	makedepends = git
+	depends = gcc-libs
+	depends = glibc
+	provides = stackablectl
+	conflicts = stackablectl-bin
+	conflicts = stackablectl-git
+	options = !lto
+	source = stackablectl::git+https://github.com/stackabletech/stackablectl.git#commit=7840b64c22bffa0c912e09b92d604282507e3680
+	b2sums = 4bf3444f15b9622c716daac9f275a746db0cf7029692e93bba35484809be4b5493eed3ee271b4db6d4cffb94613913e3f99578765b80b054a7b9a881e1b3f3b2
+
+pkgname = stackablectl

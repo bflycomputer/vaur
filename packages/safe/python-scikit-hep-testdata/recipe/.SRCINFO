@@ -1,0 +1,21 @@
+pkgbase = python-scikit-hep-testdata
+	pkgdesc = A common package to provide example files (e.g. ROOT) for testing and developing packages against
+	pkgver = 0.6.3
+	pkgrel = 1
+	url = https://github.com/scikit-hep/scikit-hep-testdata
+	arch = any
+	license = BSD-3-Clause
+	checkdepends = python-pytest
+	makedepends = git
+	makedepends = python-build
+	makedepends = python-installer
+	makedepends = python-wheel
+	makedepends = python-setuptools-scm
+	makedepends = python-toml
+	depends = python
+	depends = python-yaml
+	depends = python-requests
+	source = scikit-hep-testdata::git+https://github.com/scikit-hep/scikit-hep-testdata#tag=v0.6.3
+	b2sums = 8f888598a9c229612ecb31a194306788522a360722778628fb071ff845ed258d8fb6b4b0078f239c873a8a54f2dee82603aabc4f69f0eaa9148b61dc8c304d94
+
+pkgname = python-scikit-hep-testdata

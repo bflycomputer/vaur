@@ -1,0 +1,14 @@
+[Unit]
+Description=iroh-ssh server
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=simple
+EnvironmentFile=-%h/.config/iroh-ssh/environment
+ExecStart=/usr/bin/iroh-ssh server --persist $IROH_SSH_EXTRA_ARGS
+Restart=on-failure
+RestartSec=5
+
+[Install]
+WantedBy=default.target

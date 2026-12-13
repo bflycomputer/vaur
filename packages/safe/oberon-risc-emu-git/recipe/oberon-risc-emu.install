@@ -1,0 +1,12 @@
+BUILDDATE=$(cat /usr/share/oberon-risc-emu/BUILD_DATE 2>/dev/null)
+
+post_install() {
+  echo "Start the Oberon emulator with a disc image in /usr/share/oberon-risc-emu"
+  echo "e.g."
+  echo "risc /usr/share/oberon-risc-emu/Oberon-${BUILDDATE}.dsk"
+  echo ""
+}
+
+post_upgrade() {
+  post_install $1
+}

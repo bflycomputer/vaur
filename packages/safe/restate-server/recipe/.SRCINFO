@@ -1,0 +1,23 @@
+pkgbase = restate-server
+	pkgdesc = Building resilient applications made easy! (server)
+	pkgver = 1.7.2
+	pkgrel = 1
+	url = https://github.com/restatedev/restate
+	arch = x86_64
+	arch = aarch64
+	license = BUSL
+	backup = etc/restate.toml
+	source = restate.toml
+	source = restate.service
+	source = restate.sysusers
+	source = restate-tmpfile.conf
+	sha256sums = 7a0a1cb51229527e3b42c9da00240aa492c51d110537090f7d23cb2d883825ce
+	sha256sums = 5345cfcd6b9fc4a1957c279f500a02bd554c9449e122c7b8e91b74c6ae97c5ab
+	sha256sums = 88660438134c7e01d96919b33e215a83456c847bd317c17dc8c8d4a5faccb989
+	sha256sums = a602e5a6f17f5d424ab2a6c85b216846528d93db30eb9604631882921cbb3cdf
+	source_x86_64 = https://restate.gateway.scarf.sh/v1.7.2/restate-server-x86_64-unknown-linux-musl.tar.xz
+	sha256sums_x86_64 = d702d2db5d47490dce0ef8cded509963d1a4d434ac5d645d61df216d6b5df19b
+	source_aarch64 = https://restate.gateway.scarf.sh/v1.7.2/restate-server-aarch64-unknown-linux-musl.tar.xz
+	sha256sums_aarch64 = d818f5cfd2e0be7b9fe1af28b96b94b6d44daa93c641338d0405594e7664f555
+
+pkgname = restate-server

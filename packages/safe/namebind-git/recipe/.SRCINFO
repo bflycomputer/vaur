@@ -1,0 +1,35 @@
+pkgbase = namebind-git
+	pkgdesc = Per-app network namespaces; reach host services by name, not port number (git version)
+	pkgver = 0.36.0.r1.g61ee948
+	pkgrel = 1
+	url = https://git.disroot.org/0zitro-public/namebind
+	install = namebind.install
+	arch = any
+	license = Elastic-2.0
+	checkdepends = python-pytest
+	checkdepends = python-hypothesis
+	makedepends = python-build
+	makedepends = python-installer
+	makedepends = python-poetry-core
+	makedepends = python-wheel
+	makedepends = git
+	depends = python
+	depends = python-typer
+	depends = python-kdl-py
+	depends = python-pydantic
+	depends = python-pydantic-settings
+	depends = podman
+	depends = nftables
+	depends = passt
+	depends = sudo
+	optdepends = dnsmasq: resolve <svc>.<app>.<domain> names by watching /var/lib/namebind/hosts.d
+	optdepends = docker: join Docker containers to the fabric via the libnetwork driver (namebind-docker.service)
+	optdepends = iptables-nft: kernel host egress (egress "host" via="kernel") -- reads the FORWARD policy, inserts the DOCKER-USER accept
+	optdepends = iputils: arping for the managed-egress external-ip duplicate-address check (best-effort)
+	provides = namebind=0.36.0.r1.g61ee948-1
+	conflicts = namebind
+	source = namebind::git+https://git.disroot.org/0zitro-public/namebind.git?signed
+	validpgpkeys = E627ACE54546B9DA33F31C47EA82A8B4E968D242
+	sha256sums = SKIP
+
+pkgname = namebind-git

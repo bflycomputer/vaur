@@ -1,0 +1,20 @@
+pkgbase = python-aleatory
+	pkgdesc = Stochastic Processes Simulation and Visualisation
+	pkgver = 1.2.4
+	pkgrel = 1
+	url = https://github.com/quantgirluk/aleatory
+	arch = any
+	license = BSD-2-Clause
+	checkdepends = python-pytest
+	checkdepends = python-ipywidgets
+	makedepends = python-build
+	makedepends = python-installer
+	makedepends = python-setuptools
+	makedepends = python-wheel
+	depends = python-matplotlib
+	depends = python-parameterized
+	depends = python-statsmodels
+	source = https://pypi.org/packages/source/a/aleatory/aleatory-1.2.4.tar.gz
+	sha512sums = ffb125bbf9dc50ad23b925b64deba5f00fde474bb87109c7d7e29e685cfd6f757d1ea0c13ff954fa7691b69de0b427005ae455571f7d86252a54bcb339798eef
+
+pkgname = python-aleatory

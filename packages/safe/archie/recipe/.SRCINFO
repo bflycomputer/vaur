@@ -1,0 +1,17 @@
+pkgbase = archie
+	pkgdesc = Fast & Easy package management for Arch Linux
+	pkgver = 4.1.0
+	pkgrel = 1
+	url = https://github.com/Gur0v/archie-ng
+	arch = x86_64
+	license = GPL-3.0-only
+	makedepends = rust
+	makedepends = cargo
+	depends = pacman
+	depends = git
+	depends = curl
+	depends = sudo
+	source = archie-4.1.0.tar.gz::https://github.com/Gur0v/archie-ng/archive/refs/tags/v4.1.0.tar.gz
+	sha256sums = b999bebbc3e2254e93a73c845c27b51a43b58b313a6f1d2cea8891a00d21a2b4
+
+pkgname = archie

@@ -1,0 +1,28 @@
+pkgbase = overbright-bin
+	pkgdesc = Native reimplementation of Need for Speed: Underground 2 in Rust and wgpu (requires original PC game files)
+	pkgver = 0.8.0
+	pkgrel = 1
+	url = https://github.com/j0braun/overbright
+	arch = x86_64
+	license = GPL-3.0-or-later
+	depends = alsa-lib
+	depends = glibc
+	depends = hicolor-icon-theme
+	depends = libgcc
+	depends = libx11
+	depends = libxcursor
+	depends = libxi
+	depends = libxkbcommon
+	depends = libxkbcommon-x11
+	depends = systemd-libs
+	depends = vulkan-driver
+	depends = vulkan-icd-loader
+	depends = wayland
+	provides = overbright=0.8.0
+	conflicts = overbright
+	options = !strip
+	options = !debug
+	source = https://github.com/j0braun/overbright/releases/download/v0.8.0/overbright-0.8.0-linux-x86_64.tar.gz
+	sha256sums = a02250ae768f075790d19f20e5d964d26179dfbf9786ed0125df53b299516257
+
+pkgname = overbright-bin

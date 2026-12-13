@@ -1,0 +1,26 @@
+pkgbase = libstoragemgmt
+	pkgdesc = A library for storage management
+	pkgver = 1.12.0
+	pkgrel = 1
+	url = https://github.com/libstorage/libstoragemgmt
+	arch = x86_64
+	arch = aarch64
+	license = LGPL
+	checkdepends = check
+	checkdepends = valgrind
+	makedepends = chrpath
+	makedepends = python-pywbem
+	makedepends = python-six
+	makedepends = procps-ng
+	depends = sqlite
+	depends = openssl
+	depends = libconfig
+	depends = ledmon
+	depends = sg3_utils
+	depends = systemd
+	optdepends = arcconf: support for Microsemi (Adaptec) controllers
+	optdepends = storcli: support for Broadcom (LSI) controllers
+	source = libstoragemgmt-1.12.0.tar.gz::https://codeload.github.com/libstorage/libstoragemgmt/tar.gz/refs/tags/1.12.0
+	sha256sums = f1197ce316d2a562f0e28ca288472b1626eefe7274fd8ebb70e082530c50fb01
+
+pkgname = libstoragemgmt

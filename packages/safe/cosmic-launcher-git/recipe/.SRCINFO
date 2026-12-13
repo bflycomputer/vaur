@@ -1,0 +1,24 @@
+pkgbase = cosmic-launcher-git
+	pkgdesc = Layer Shell frontend for Pop Launcher.
+	pkgver = 1.11.0.r3.g528f7a5
+	pkgrel = 1
+	url = https://github.com/pop-os/cosmic-launcher
+	arch = x86_64
+	arch = aarch64
+	license = GPL-3.0-only
+	makedepends = cargo
+	makedepends = clang
+	makedepends = git
+	makedepends = intltool
+	makedepends = just
+	makedepends = mold
+	depends = cosmic-icons-git
+	depends = libxkbcommon
+	depends = pop-launcher-git
+	depends = wayland
+	provides = cosmic-launcher
+	conflicts = cosmic-launcher
+	source = git+https://github.com/pop-os/cosmic-launcher.git
+	sha256sums = SKIP
+
+pkgname = cosmic-launcher-git

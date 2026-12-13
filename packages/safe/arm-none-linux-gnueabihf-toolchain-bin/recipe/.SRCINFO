@@ -1,0 +1,19 @@
+pkgbase = arm-none-linux-gnueabihf-toolchain-bin
+	pkgdesc = GNU Toolchain for the Cortex-A Family
+	pkgver = 16.2.rel1
+	pkgrel = 1
+	url = https://gitlab.arm.com/tooling/gnu-toolchains-for-arm
+	arch = x86_64
+	arch = aarch64
+	license = GPL
+	license = LGPL
+	depends = binutils
+	options = !emptydirs
+	options = !strip
+	options = staticlibs
+	source_x86_64 = https://gitlab.arm.com/api/v4/projects/tooling%2Fgnu-toolchains-for-arm/packages/generic/gnu-toolchain/16.2.rel1/arm-gnu-toolchain-16.2.rel1-x86_64-arm-none-linux-gnueabihf.tar.xz
+	sha256sums_x86_64 = bdc97c12025d655cbfd07333773f8b1b9ad15519e72e057f7634e3dfe5898bfc
+	source_aarch64 = https://gitlab.arm.com/api/v4/projects/tooling%2Fgnu-toolchains-for-arm/packages/generic/gnu-toolchain/16.2.rel1/arm-gnu-toolchain-16.2.rel1-aarch64-arm-none-linux-gnueabihf.tar.xz
+	sha256sums_aarch64 = dc4c4523c1a071ee48f8f12c768c17a5a41b8c9936bd7b0f5e798789475be3e5
+
+pkgname = arm-none-linux-gnueabihf-toolchain-bin

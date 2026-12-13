@@ -1,0 +1,50 @@
+# Maintainer: David Gonzalez <neko.eth0 AT gmail DOT com>
+# Contributor: Ricardo Band <email AT ricardo DOT band>
+_pkgver="11.4.2.0-1990"
+_folder_num="FOLDER14927789M"
+_folder_gpg="FOLDER14927774M"
+_driver_id="2FGYM"
+pkgname=dell-idractools
+pkgver=${_pkgver/-/.}
+pkgrel=5
+pkgdesc="Dell iDRAC Tools (RACADM, VMCLI, IPMI Tool)"
+arch=('x86_64')
+url="https://www.dell.com/support/home/en-us/drivers/driversdetails?driverid=${_driver_id}"
+license=('custom:Dell EULA rev 23OCT2024')
+install=${pkgname}.install
+conflicts=(dell-srvadmin dell-mgmtstat)
+makedepends=(rpmextract)
+source=("https://dl.dell.com/${_folder_gpg}/1/Dell-iDRACTools-Web-LX-${_pkgver}_A00.tar.gz.sign"
+        "https://dl.dell.com/${_folder_num}/1/Dell-iDRACTools-Web-LX-${_pkgver}_A00.tar.gz"
+        LICENSE)
+sha256sums=('SKIP'
+            '17ef224d5cb4b646b87dbb4bff3f4f5af901bc7e3589f0f27142caa0b4a130b0'
+            'b5b881bb6dc37eac319dcd4f7be4b78fefdd9a5c1d81d2f5fb2671c1c76f4d8b')
+validpgpkeys=("42550ABD1E80D7C1BC0BAD851285491434D8786F")
+
+# dl.dell.com doesn't like cURL
+DLAGENTS=("https::/usr/bin/curl -A 'Mozilla' -fLC - --retry 3 --retry-delay 3 -o %o %u")
+
+package() {
+    rpm2cpio ${srcdir}/iDRACTools/racadm/RHEL8/${arch}/srvadmin-argtable2-${_pkgver}.el8.${arch}.rpm | bsdtar -xf - -C ${pkgdir}
+    rpm2cpio ${srcdir}/iDRACTools/racadm/RHEL8/${arch}/srvadmin-hapi-${_pkgver}.el8.${arch}.rpm | bsdtar -xf - -C ${pkgdir}
+    rpm2cpio ${srcdir}/iDRACTools/racadm/RHEL8/${arch}/srvadmin-idracadm7-${_pkgver}.el8.${arch}.rpm | bsdtar -xf - -C ${pkgdir}
+
+    # cleanup
+    rm -rf ${pkgdir}/usr/lib/.build-id
+    
+    # remove redundant service file
+    rm -rf ${pkgdir}/etc/systemd/system/instsvcdrv.service
+
+    # merge /usr/lib64 with /usr/lib
+    mv ${pkgdir}/usr/lib64/* ${pkgdir}/usr/lib/
+    rm -rf ${pkgdir}/usr/lib64
+
+    # create symlink to racadm
+    mkdir -p ${pkgdir}/usr/local/bin
+    ln -s /opt/dell/srvadmin/bin/idracadm7 ${pkgdir}/usr/local/bin/idracadm7
+    ln -s /usr/local/bin/idracadm7 ${pkgdir}/usr/local/bin/racadm
+
+    # add LICENSE file
+    install -Dm644 LICENSE "${pkgdir}/usr/share/licenses/${pkgname}/LICENSE"
+}

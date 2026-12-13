@@ -1,0 +1,19 @@
+pkgbase = python-huey
+	pkgdesc = huey, a little task queue
+	pkgver = 3.5.5
+	pkgrel = 1
+	url = https://github.com/coleifer/huey
+	arch = any
+	license = MIT
+	checkdepends = python-pytest
+	checkdepends = python-redis
+	makedepends = python-build
+	makedepends = python-installer
+	makedepends = python-wheel
+	makedepends = python-setuptools
+	depends = python
+	optdepends = python-redis
+	source = https://github.com/coleifer/huey/archive/3.5.5/huey-3.5.5.tar.gz
+	sha256sums = b2275239686644ea5bd2a4a4a9966f7edf589f4215472f338e71a942eb4268f1
+
+pkgname = python-huey

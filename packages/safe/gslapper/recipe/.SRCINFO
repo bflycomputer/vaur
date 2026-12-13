@@ -1,0 +1,23 @@
+pkgbase = gslapper
+	pkgdesc = Modern mpvpaper replacement - Wayland wallpaper utility with video/image support and instant switching via RAM cache
+	pkgver = 1.6.0
+	pkgrel = 1
+	url = https://github.com/Nomadcxx/gSlapper
+	install = gslapper.install
+	arch = x86_64
+	license = GPL-3.0-only
+	makedepends = meson
+	makedepends = ninja
+	makedepends = wayland-protocols
+	depends = gstreamer
+	depends = gst-plugins-base
+	depends = gst-plugins-good
+	depends = gst-plugins-bad
+	depends = wayland
+	depends = systemd-libs
+	optdepends = gst-plugins-ugly: additional codec support
+	optdepends = gst-libav: FFmpeg-based codec support
+	source = gslapper-1.6.0.tar.gz::https://github.com/Nomadcxx/gSlapper/archive/v1.6.0.tar.gz
+	sha256sums = dec2321847c857f98c305423e6fb876d34eb5684ecafc1891c1d7da739c17c38
+
+pkgname = gslapper

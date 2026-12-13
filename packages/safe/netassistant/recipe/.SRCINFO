@@ -1,0 +1,17 @@
+pkgbase = netassistant
+	pkgdesc = A network debugging assistant based on Qt GUI.
+	pkgver = 1.1.0
+	pkgrel = 1
+	url = https://github.com/busyluo/NetAssistant
+	arch = x86_64
+	license = GPL-3.0-only
+	makedepends = git
+	makedepends = qt5-tools
+	depends = qt5-base
+	provides = netassistant
+	conflicts = netassistant
+	options = !strip
+	source = NetAssistant::git+https://github.com/busyluo/NetAssistant.git#tag=v1.1.0
+	sha256sums = 76d47cca62e4e27ae11459481bb2955570c67b30f6d82b32a8147a43b78c4c0b
+
+pkgname = netassistant

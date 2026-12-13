@@ -1,0 +1,23 @@
+pkgbase = rusbmux-git
+	pkgdesc = A usbmuxd replacement in pure Rust
+	pkgver = 0.2.0.r204.gdb4acfd
+	pkgrel = 1
+	url = https://github.com/abdubanna/rusbmux
+	install = rusbmux-git.install
+	arch = x86_64
+	arch = aarch64
+	license = MIT
+	license = Apache-2.0
+	makedepends = cargo
+	makedepends = git
+	depends = gcc-libs
+	depends = glibc
+	provides = usbmuxd
+	provides = rusbmux
+	conflicts = usbmuxd
+	options = !lto
+	options = !debug
+	source = git+https://github.com/abdubanna/rusbmux.git
+	sha256sums = SKIP
+
+pkgname = rusbmux-git

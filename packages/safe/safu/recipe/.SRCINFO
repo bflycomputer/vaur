@@ -1,0 +1,15 @@
+pkgbase = safu
+	pkgdesc = C to library to reduce boiler plate code when use standard c-libs
+	pkgver = 0.64.4
+	pkgrel = 1
+	url = https://github.com/Elektrobit/safu
+	arch = x86_64
+	license = MIT
+	makedepends = cmake
+	makedepends = git
+	depends = glibc
+	depends = json-c
+	source = safu-0.64.4.tar.gz::https://github.com/Elektrobit/safu/archive/refs/tags/safu-0.64.4.tar.gz
+	sha256sums = 2d7ca2881ea1e22c65763fa1ac149920fd15ce7f86c9de023d77fa9b27f20242
+
+pkgname = safu

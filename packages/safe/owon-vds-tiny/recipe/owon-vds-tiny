@@ -1,0 +1,5 @@
+#!/bin/bash
+export LD_LIBRARY_PATH=/usr/lib/owon-vds-tiny
+java \
+  -cp '/usr/share/owon-vds-tiny/lib/*' \
+  com.owon.vds.tiny.Main

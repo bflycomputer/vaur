@@ -1,0 +1,24 @@
+pkgbase = xfce4-screenshooter-git
+	pkgdesc = An application to take screenshots
+	pkgver = 1.11.3.r6.g34ba26d
+	pkgrel = 1
+	url = https://docs.xfce.org/apps/screenshooter/start
+	arch = i686
+	arch = x86_64
+	arch = armv7h
+	arch = aarch64
+	groups = xfce4-goodies
+	license = GPL-2.0-or-later
+	makedepends = git
+	makedepends = glib2-devel
+	makedepends = meson
+	makedepends = xfce4-dev-tools
+	makedepends = wayland-protocols
+	depends = xfce4-panel
+	depends = hicolor-icon-theme
+	provides = xfce4-screenshooter
+	conflicts = xfce4-screenshooter
+	source = xfce4-screenshooter-git::git+https://gitlab.xfce.org/apps/xfce4-screenshooter.git
+	sha256sums = SKIP
+
+pkgname = xfce4-screenshooter-git

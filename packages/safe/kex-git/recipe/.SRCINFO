@@ -1,0 +1,25 @@
+pkgbase = kex-git
+	pkgdesc = KolibriOS emulator for running applications in Linux.
+	pkgver = r59.14764a6
+	pkgrel = 1
+	url = https://github.com/tsdima/kex
+	install = kex-git.install
+	arch = x86_64
+	license = GPL-3.0-or-later
+	makedepends = git
+	makedepends = libpulse
+	depends = curl
+	depends = 7zip
+	depends = bash
+	depends = xz
+	depends = pipewire-pulse
+	depends = libxrender
+	depends = libx11
+	provides = kex
+	conflicts = kex
+	source = git+https://github.com/tsdima/kex.git
+	source = kex-setup
+	sha256sums = SKIP
+	sha256sums = 4631599b738deb6f4c3eea8a2e14dd221d26ac33a0d9ae0b027280c9de46e1a0
+
+pkgname = kex-git

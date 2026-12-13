@@ -1,0 +1,22 @@
+pkgbase = behavior3editor-git
+	pkgdesc = Behavior Tree Editor.行为树编辑器(Use system-wide electron)
+	pkgver = 1.8.2.r30.g9d0261f
+	pkgrel = 1
+	url = https://github.com/zhandouxiaojiji/behavior3editor
+	arch = any
+	license = MIT
+	makedepends = npm
+	makedepends = git
+	makedepends = nvm
+	makedepends = gendesk
+	makedepends = jq
+	makedepends = curl
+	depends = electron33
+	provides = behavior3editor=1.8.2
+	conflicts = behavior3editor
+	source = behavior3editor.git::git+https://github.com/zhandouxiaojiji/behavior3editor.git
+	source = behavior3editor.sh
+	sha256sums = SKIP
+	sha256sums = a774c2f54fbbeeaac3cefc0f7250796d30c86d27f0fd40b7eaf9c0fdb021623d
+
+pkgname = behavior3editor-git

@@ -1,0 +1,19 @@
+pkgbase = dateutils-static
+	pkgdesc = nifty command line date and time utilities; fast date calculations and conversion in the shell
+	pkgver = 0.4.12
+	pkgrel = 1
+	url = https://www.fresse.org/dateutils/
+	arch = x86_64
+	arch = aarch64
+	license = BSD
+	makedepends = gperf
+	makedepends = gcc
+	makedepends = musl
+	makedepends = make
+	conflicts = dateutils
+	replaces = dateutils
+	source = https://github.com/hroptatyr/dateutils/releases/download/v0.4.12/dateutils-0.4.12.tar.xz
+	validpgpkeys = 6CB0D61E23A4275CC2CFA16194C9A1AC82C9390E
+	sha512sums = f953a2dc9bf2cddb1f7f8bde8f2bc4318f7485d26ae64a8b637ef18571b23c1a83c45d92a5537957dc2662da67db8f8586e588bc2bf926ce9276c599d9e96c13
+
+pkgname = dateutils-static

@@ -1,0 +1,20 @@
+pkgbase = way-thumbsense-git
+	pkgdesc = ThumbSense for Linux/Wayland — hold a virtual key while touching the trackpad (git)
+	pkgver = r9.gceb9953
+	pkgrel = 1
+	url = https://github.com/nagamine-git/way-thumbsense
+	install = way-thumbsense.install
+	arch = x86_64
+	arch = aarch64
+	license = MIT
+	makedepends = cargo
+	makedepends = git
+	depends = gcc-libs
+	provides = way-thumbsense=r9.gceb9953
+	conflicts = way-thumbsense
+	source = way-thumbsense::git+https://github.com/nagamine-git/way-thumbsense.git
+	source = 99-uinput.rules
+	sha256sums = SKIP
+	sha256sums = 85abd3fb5c0351281a3e4a6001f138c251d791c92c0c45baf984fefa1bdb58c7
+
+pkgname = way-thumbsense-git

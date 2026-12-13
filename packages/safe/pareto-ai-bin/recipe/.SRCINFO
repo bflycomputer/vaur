@@ -1,0 +1,17 @@
+pkgbase = pareto-ai-bin
+	pkgdesc = Pareto AI: local AI model router with a spend and quality console (headless server, prebuilt)
+	pkgver = 0.2.0
+	pkgrel = 1
+	url = https://github.com/mohamadkhani/pareto-ai
+	arch = x86_64
+	license = MIT
+	depends = glibc
+	depends = gcc-libs
+	provides = pareto-ai
+	conflicts = pareto-ai
+	conflicts = pareto-ai-desktop
+	conflicts = pareto-ai-desktop-bin
+	source_x86_64 = https://github.com/mohamadkhani/pareto-ai/releases/download/v0.2.0/pareto-ai-0.2.0-linux-x86_64.tar.gz
+	b2sums_x86_64 = ee7e4d37627f2cd02fd563897df332c29c790186a7d01f5a37ce9c74e25063e3614e379c01320c0a9ea0a1832bd0ddc5bb63e436eed3b038906d19eaa9c63c4a
+
+pkgname = pareto-ai-bin

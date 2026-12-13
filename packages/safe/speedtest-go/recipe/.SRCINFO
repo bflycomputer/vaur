@@ -1,0 +1,14 @@
+pkgbase = speedtest-go
+	pkgdesc = CLI and Go API to Test Internet Speed using speedtest.net
+	pkgver = 1.8.3
+	pkgrel = 2
+	url = https://github.com/showwin/speedtest-go
+	arch = x86_64
+	license = MIT
+	makedepends = go
+	provides = speedtest-go
+	conflicts = speedtest-go
+	source = https://github.com/showwin/speedtest-go/archive/refs/tags/v1.8.3.tar.gz
+	sha256sums = 48d01137468da9d419a3940a652803dafd8a6820abcd985b85c9d0c86b417ba3
+
+pkgname = speedtest-go

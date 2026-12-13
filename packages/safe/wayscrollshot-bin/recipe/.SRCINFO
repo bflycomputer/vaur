@@ -1,0 +1,22 @@
+pkgbase = wayscrollshot-bin
+	pkgdesc = A scrolling screenshot tool for Wayland
+	pkgver = 0.1.10
+	pkgrel = 1
+	url = https://github.com/jswysnemc/wayscrollshot
+	arch = x86_64
+	license = MIT
+	depends = gcc-libs
+	depends = glibc
+	depends = grim
+	depends = libxkbcommon
+	depends = opencv
+	depends = slurp
+	optdepends = wl-clipboard: copy screenshots to the Wayland clipboard
+	optdepends = xclip: X11 clipboard fallback
+	provides = wayscrollshot=0.1.10
+	conflicts = wayscrollshot
+	conflicts = wayscrollshot-git
+	source = wayscrollshot-bin-0.1.10.tar.gz::https://github.com/jswysnemc/wayscrollshot/releases/download/v0.1.10/wayscrollshot-archlinux-x86_64.tar.gz
+	sha256sums = 67c40a3964dc97c215712d721049907f9bb537cb3212bbeb9ee7f10178f59416
+
+pkgname = wayscrollshot-bin

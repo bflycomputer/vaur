@@ -1,0 +1,18 @@
+pkgbase = sequeler
+	pkgdesc = Friendly SQL Client
+	pkgver = 0.9.1
+	pkgrel = 1
+	url = https://github.com/Alecaddd/sequeler
+	arch = x86_64
+	license = GPL-3.0-or-later
+	makedepends = meson
+	makedepends = vala
+	depends = granite
+	depends = libgda5-mysql
+	depends = libgda5-postgres
+	depends = gtksourceview4
+	depends = libsecret
+	source = sequeler-0.9.1.tar.gz::https://github.com/Alecaddd/sequeler/archive/v0.9.1.tar.gz
+	sha256sums = 780b5066cce3a7ef333b0d2033b947623804cfbb8ff9a89ab273954845049292
+
+pkgname = sequeler

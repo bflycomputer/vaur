@@ -1,0 +1,25 @@
+pkgbase = cine-encoder
+	pkgdesc = Desktop video and audio encoder with batch processing and customizable presets
+	pkgver = 5.0.0
+	pkgrel = 1
+	url = https://github.com/CineEncoder/cine-encoder
+	arch = x86_64
+	license = GPL-3.0-or-later
+	makedepends = cmake>=3.16
+	makedepends = ninja
+	makedepends = pkgconf
+	makedepends = gcc
+	depends = gtk3>=3.22
+	depends = ffmpeg>=5.1
+	depends = gstreamer>=1.10
+	depends = gst-plugins-base
+	depends = gst-plugins-good
+	depends = gst-libav
+	optdepends = gst-plugins-bad: additional preview formats
+	optdepends = gst-plugins-ugly: additional preview codecs
+	optdepends = intel-media-driver: Intel hardware encoding
+	optdepends = libva-intel-driver: older Intel GPUs
+	source = cine-encoder-5.0.0.tar.gz::https://github.com/CineEncoder/cine-encoder/archive/refs/tags/5.0.0.tar.gz
+	sha256sums = 6116f2ee0f4e33e311881bac997f237a0e8e44e624323ca0f606ac5ff967a440
+
+pkgname = cine-encoder

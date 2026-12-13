@@ -1,0 +1,22 @@
+pkgbase = reels-bin
+	pkgdesc = Instagram reels in the terminal
+	pkgver = 1.4.11
+	pkgrel = 1
+	url = https://github.com/njyeung/reels
+	arch = x86_64
+	arch = aarch64
+	license = MIT
+	optdepends = chromium: browser backend
+	optdepends = google-chrome: browser backend
+	optdepends = brave-bin: browser backend
+	optdepends = kitty: terminal with Kitty graphics protocol
+	optdepends = wezterm: terminal with Kitty graphics protocol
+	optdepends = konsole: terminal with Kitty graphics protocol
+	provides = reels
+	conflicts = reels
+	source_x86_64 = reels-1.4.11-linux-amd64::https://github.com/njyeung/reels/releases/download/v1.4.11/reels-linux-amd64
+	sha256sums_x86_64 = c7398a3e1335263a2f0f015ffc3a619609fab01ec78a0556d5cfd484b35f0b65
+	source_aarch64 = reels-1.4.11-linux-arm64::https://github.com/njyeung/reels/releases/download/v1.4.11/reels-linux-arm64
+	sha256sums_aarch64 = c39f0d29ebea7485e1cb66f35c02cf0a60cce03280a0fb41343ac7b0dd21cf60
+
+pkgname = reels-bin

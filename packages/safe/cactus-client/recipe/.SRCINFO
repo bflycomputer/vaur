@@ -1,0 +1,27 @@
+pkgbase = cactus-client
+	pkgdesc = A DDRaceNetwork modification adding new feauters
+	pkgver = 1.15
+	pkgrel = 1
+	url = https://cactuss.top//
+	arch = x86_64
+	checkdepends = gmock
+	depends = freetype2
+	depends = opusfile
+	depends = curl
+	depends = glew
+	depends = wavpack
+	depends = ffmpeg
+	depends = libnotify
+	depends = miniupnpc
+	depends = sqlite
+	depends = mariadb-libs
+	depends = vulkan-icd-loader
+	optdepends = ddnet-maps-git: All the maps used on the official DDNet Servers.
+	optdepends = discord-game-sdk: Enable rich presence in Discord desktop client.
+	backup = usr/share/ddnet/data/autoexec_server.cfg
+	source = https://dw.cactuss.top/1.15/Cactus-1.15-public-linux_x86_64.tar.xz
+	source = cactus-client.png
+	sha256sums = 70b5afcdbf7f8ec875780391b2238a29dec3fc2c420bc72f7dbfaf86d56f397b
+	sha256sums = 8508552983950820bd5c8829bd43e714a4a958a084211dc1a8be6619f8d0b742
+
+pkgname = cactus-client

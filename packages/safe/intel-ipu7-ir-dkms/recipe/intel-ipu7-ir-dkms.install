@@ -1,0 +1,104 @@
+_modules=(hm1092 intel-cvs ipu-bridge-patched ov05c10)
+_ver=1.0.5
+
+_dkms_build() {
+  local failed=0 built=0 kernels=0
+  for k in $(ls /usr/lib/modules 2>/dev/null); do
+    [[ -d /usr/lib/modules/$k/build ]] && kernels=$((kernels + 1))
+  done
+  if [[ $kernels -eq 0 ]]; then
+    printf '\n  !! No kernel with headers installed — nothing could be built.\n'
+    printf '     Install the headers for your kernel (e.g. linux-headers) and\n'
+    printf '     reinstall this package.\n\n'
+    return
+  fi
+  for m in "${_modules[@]}"; do
+    dkms add "$m/$_ver" >/dev/null 2>&1 || true
+    for k in $(ls /usr/lib/modules); do
+      [[ -d /usr/lib/modules/$k/build ]] || continue
+      if dkms install --force "$m/$_ver" -k "$k" >/dev/null 2>&1; then
+        built=$((built + 1))
+      else
+        printf '  !! %s failed to build for %s\n' "$m" "$k"
+        failed=$((failed + 1))
+      fi
+    done
+  done
+  # Never let a partial result read as success. A module that failed for one
+  # kernel leaves the camera dead when that kernel is booted, and saying nothing
+  # is how people end up debugging the wrong component entirely.
+  if [[ $built -eq 0 ]]; then
+    printf '\n  !! Nothing was built. The camera will not work.\n\n'
+  elif [[ $failed -gt 0 ]]; then
+    printf '\n  !! %d per-kernel build(s) failed. Booting those kernels leaves the\n' "$failed"
+    printf '     camera broken. Fix the errors above and reinstall.\n\n'
+  fi
+}
+
+_dkms_remove() {
+  for m in "${_modules[@]}"; do
+    dkms remove "$m/$_ver" --all >/dev/null 2>&1 || true
+  done
+}
+
+post_install() {
+  _dkms_build
+  cat <<'EOF'
+
+  Intel IPU7 infrared camera support installed.
+
+  REBOOT is required. hm1092 leaks module references and cannot be swapped
+  live: unbind succeeds, the refcount stays above zero, and rmmod reports
+  "Module is in use".
+
+  THIS IS NOT SUFFICIENT ON ITS OWN. It provides the sensor, bridge and
+  swnode-graph drivers. You also need Intel's IPU7 ISYS/PSYS drivers, which
+  are not in mainline:
+
+      intel-ipu7-dkms-git   (AUR)
+
+  ** Pin that package. ** Revisions r76 and later append fields to
+  struct ipu7_bus_device and make psys write to one of them. That struct is
+  allocated by the kernel's intel_ipu7, which does not have them, so psys
+  writes past the end of a kernel-owned allocation: /dev/ipu7-psys0 never
+  appears and the RGB camera is gone, with no error anywhere.
+  See https://github.com/intel/ipu7-drivers/issues/93
+
+      # /etc/pacman.conf
+      IgnorePkg = intel-ipu7-dkms-git
+
+  ** On kernel 7.1 and newer you MUST apply the psys patches, ** or
+  /dev/ipu7-psys0 never appears and NO application sees a camera --
+  even though `cam -l` and `cam -c` keep working perfectly, because
+  PipeWire's libcamera monitor needs that device node.
+
+  Upstream ipu-psys.c puts its char device on a custom bus but only
+  ever calls module_auxiliary_driver(), never bus_register(). Kernels
+  up to ~7.0 tolerated that; 7.1 rejects it, so probe reaches its last
+  step and fails with device_register -22.
+
+  That, and recovery from an ipu7-drivers update that broke the
+  camera, are both handled by:
+
+      sudo /usr/share/intel-ipu7-ir-dkms/tools/install-ipu7-r74.sh
+
+  After rebooting, check everything:
+
+      sudo /usr/share/intel-ipu7-ir-dkms/tools/verify.sh
+
+  For face unlock with Howdy, the IR recorder is in
+  /usr/share/intel-ipu7-ir-dkms/howdy/ — see the README. Note that
+  /dev/videoN numbers shuffle between boots; find-ir-node.sh identifies the
+  right one.
+
+EOF
+}
+
+post_upgrade() {
+  _dkms_build
+  printf '\n  REBOOT to load the rebuilt modules.\n\n'
+}
+
+pre_remove() {
+  _dkms_remove
+}

@@ -1,0 +1,14 @@
+pkgbase = openscad-scad-utils-git
+	pkgdesc = OpenSCAD utility functions
+	pkgver = r22.ccf430e
+	pkgrel = 1
+	url = https://github.com/openscad/scad-utils
+	arch = x86_64
+	arch = i686
+	license = MIT
+	makedepends = git
+	depends = openscad
+	source = git+https://github.com/openscad/scad-utils.git
+	sha512sums = SKIP
+
+pkgname = openscad-scad-utils-git

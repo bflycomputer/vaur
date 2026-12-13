@@ -1,0 +1,14 @@
+pkgbase = hyprls
+	pkgdesc = A LSP server for Hyprland config files
+	pkgver = 0.14.0
+	pkgrel = 2
+	url = https://github.com/hyprland-community/hyprls
+	arch = x86_64
+	arch = aarch64
+	license = MIT
+	makedepends = go
+	optdepends = hyprland
+	source = hyprls-0.14.0.tar.gz::https://github.com/hyprland-community/hyprls/archive/refs/tags/v0.14.0.tar.gz
+	b2sums = d159b0caa649b1599061f9e6d155ca43bd2303a25a9d59d887849e9c67fd84123c2a6a94910055ea97cdee6293925e8cf7fe07b88e880fd62f416d75c8babafa
+
+pkgname = hyprls

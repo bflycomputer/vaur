@@ -1,0 +1,17 @@
+pkgbase = webdump-static
+	pkgdesc = HTML to plain-text converter tool
+	pkgver = 0.4
+	pkgrel = 1
+	url = https://codemadness.org/webdump.html
+	arch = x86_64
+	arch = aarch64
+	license = ISC
+	makedepends = musl
+	makedepends = gcc
+	makedepends = make
+	provides = webdump
+	conflicts = webdump-git
+	source = https://codemadness.org/releases/webdump/webdump-0.4.tar.gz
+	sha512sums = 59618e5e7b5ead87d0a6b5c3e67f9686bdda7ebc956f209d66464134d21f6b622625e9754be91c595f28fe8abfe075d81b36f4b1ef12efbc633b9f2ac55357c6
+
+pkgname = webdump-static

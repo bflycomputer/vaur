@@ -1,0 +1,34 @@
+pkgbase = python-moteus
+	pkgdesc = moteus brushless controller library and tools
+	pkgver = 1.1.3
+	pkgrel = 2
+	url = https://pypi.org/project/moteus/
+	arch = any
+	license = Apache-2.0
+	makedepends = python-build
+	makedepends = python-installer
+	makedepends = python-setuptools
+	makedepends = python-wheel
+	makedepends = mypy
+	makedepends = nodejs
+	source = python-moteus::git+https://github.com/mjbots/moteus.git#tag=python/v1.1.3
+	source = https://raw.githubusercontent.com/mjbots/fdcanusb/refs/heads/master/70-fdcanusb.rules
+	sha256sums = 4c94bf6bad8c61761c14864869ac0e5d08aface7f9b14b3c6caa15c53c6c3fee
+	sha256sums = 6008f3b20baca0e4a077bc45c8e541717d6e3fc63ba7621dc3b1bcb14d86cb23
+
+pkgname = python-moteus
+	depends = python-importlib-metadata
+	depends = python-pyelftools
+	depends = python-pyserial
+	depends = python-can
+	depends = python-scipy
+	depends = python-packaging
+
+pkgname = python-moteus-gui
+	depends = pyside6
+	depends = python-asyncqt
+	depends = python-matplotlib
+	depends = python-moteus
+	depends = python-scipy
+	depends = python-qtconsole
+	depends = python-qtpy

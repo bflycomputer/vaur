@@ -1,0 +1,18 @@
+pkgbase = twitch-drops-miner-bin
+	pkgdesc = An app that allows you to AFK mine timed Twitch drops, with automatic drop claiming and channel switching.
+	pkgver = 20261028.230155
+	pkgrel = 1
+	url = https://github.com/DevilXD/TwitchDropsMiner
+	arch = x86_64
+	arch = aarch64
+	license = MIT
+	makedepends = unzip
+	provides = twitch-drops-miner
+	conflicts = twitch-drops-miner
+	options = !strip
+	source_x86_64 = Twitch.Drops.Miner.Linux.AppImage-x86_64.zip::https://github.com/DevilXD/TwitchDropsMiner/releases/download/dev-build/Twitch.Drops.Miner.Linux.AppImage-x86_64.zip
+	sha256sums_x86_64 = b2bf7f9f22eb8df723514f8033d1e5aabb86b1554ab9bcbf8acf17d88b567f6d
+	source_aarch64 = Twitch.Drops.Miner.Linux.AppImage-aarch64.zip::https://github.com/DevilXD/TwitchDropsMiner/releases/download/dev-build/Twitch.Drops.Miner.Linux.AppImage-aarch64.zip
+	sha256sums_aarch64 = fc299096effe9334147d18bf382d234ff919cccb5c4e4a555738ff695080545f
+
+pkgname = twitch-drops-miner-bin

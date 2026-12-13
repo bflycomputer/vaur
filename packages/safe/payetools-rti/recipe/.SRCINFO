@@ -1,0 +1,15 @@
+pkgbase = payetools-rti
+	pkgdesc = UK HMRC Basic PAYE Tools for Linux
+	pkgver = 26.1.26134.173934
+	pkgrel = 1
+	url = https://www.gov.uk/basic-paye-tools
+	arch = x86_64
+	license = custom
+	makedepends = unzip
+	noextract = payetools-rti-26.1.26134.173934-linux.zip
+	options = !strip
+	options = !debug
+	source = https://www.gov.uk/government/uploads/uploaded/hmrc/payetools-rti-26.1.26134.173934-linux.zip
+	sha256sums = 78948b59c305f9bf8dca2541480beb37ae35ca0edecfa371681670ae5f92de85
+
+pkgname = payetools-rti

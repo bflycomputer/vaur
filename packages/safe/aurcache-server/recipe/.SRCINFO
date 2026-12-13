@@ -1,0 +1,26 @@
+pkgbase = aurcache-server
+	pkgdesc = Build server and pacman repository for Arch Linux packages from the AUR
+	pkgver = 0.6.0
+	pkgrel = 6
+	url = https://github.com/Lukas-Heiligenbrunner/AURCache
+	arch = x86_64
+	arch = aarch64
+	arch = armv7h
+	license = MIT
+	makedepends = cargo
+	makedepends = git
+	makedepends = libgit2
+	makedepends = rust-wasm
+	depends = gcc-libs
+	depends = libgit2
+	depends = xz
+	depends = alpm-pkgbuild-bridge
+	depends = aurcache-sandbox=0.6.0
+	options = !strip
+	options = !lto
+	options = !debug
+	backup = etc/aurcache/server.env
+	source = aurcache-server-0.6.0.tar.gz::https://github.com/Lukas-Heiligenbrunner/AURCache/archive/refs/tags/v0.6.0.tar.gz
+	sha256sums = a9acb44acf00bfbb98dabec4d99355e7af6e4851c1b5cfbd9cecc0b890e8bd8c
+
+pkgname = aurcache-server

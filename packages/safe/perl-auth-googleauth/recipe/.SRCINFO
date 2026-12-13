@@ -1,0 +1,19 @@
+pkgbase = perl-auth-googleauth
+	pkgdesc = Google Authenticator TBOT Abstraction
+	pkgver = 1.09
+	pkgrel = 1
+	url = https://metacpan.org/release/Auth-GoogleAuth
+	arch = any
+	license = Artistic2.0
+	depends = perl-class-accessor
+	depends = perl-convert-base32
+	depends = perl-cryptx
+	depends = perl-digest-hmac
+	depends = perl-uri
+	depends = perl>=5.010
+	options = !emptydirs
+	source = http://search.cpan.org/CPAN/authors/id/G/GR/GRYPHON/Auth-GoogleAuth-1.09.tar.gz
+	md5sums = ae954ac932599fff862a08a6a08805e2
+	sha512sums = 53249ebbccdf2a4a28e0692adcbea777fbd7a128fb3418209216f2dec47d93fce45ae399a6fc256fad58ddd8b0f764210db5bc0b316dd0696ab75a7254630674
+
+pkgname = perl-auth-googleauth

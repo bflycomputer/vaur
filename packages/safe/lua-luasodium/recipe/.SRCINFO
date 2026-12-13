@@ -1,0 +1,43 @@
+pkgbase = lua-luasodium
+	pkgver = 2.4.1
+	pkgrel = 3
+	url = https://buffering.party/software/luasodium/
+	arch = x86_64
+	arch = i686
+	arch = aarch64
+	license = MIT
+	makedepends = cmake
+	makedepends = lua>=5.5
+	makedepends = lua<5.6
+	makedepends = lua51
+	makedepends = lua52
+	makedepends = lua53
+	makedepends = lua54
+	depends = libsodium
+	source = https://buffering.party/software/luasodium/luasodium-2.4.1.tar.gz
+	sha512sums = 1f3bcb1d9d91300ba3cd45915edc565667770662a5c4fd6b064b42458ae52551bf8c28fa3c9df4834058d734d765482116323ec028c91e48746dd529bc168892
+
+pkgname = lua-luasodium
+	pkgdesc = Lua bindings for libsodium
+	depends = libsodium
+	depends = lua
+
+pkgname = lua51-luasodium
+	pkgdesc = Lua bindings for libsodium for Lua 5.1
+	depends = libsodium
+	depends = lua51
+
+pkgname = lua52-luasodium
+	pkgdesc = Lua bindings for libsodium for Lua 5.2
+	depends = libsodium
+	depends = lua52
+
+pkgname = lua53-luasodium
+	pkgdesc = Lua bindings for libsodium for Lua 5.3
+	depends = libsodium
+	depends = lua53
+
+pkgname = lua54-luasodium
+	pkgdesc = Lua bindings for libsodium for Lua 5.4
+	depends = libsodium
+	depends = lua54

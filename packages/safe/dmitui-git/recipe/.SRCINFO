@@ -1,0 +1,17 @@
+pkgbase = dmitui-git
+	pkgdesc = TUI version of dmidecode tool
+	pkgver = r18.81ce7a8
+	pkgrel = 2
+	url = https://github.com/pythops/dmitui
+	arch = x86_64
+	license = GPL-3.0-or-later
+	makedepends = cargo
+	makedepends = git
+	depends = glibc
+	depends = libgcc
+	provides = dmitui
+	conflicts = dmitui
+	source = dmitui-git::git+https://github.com/pythops/dmitui.git
+	sha256sums = SKIP
+
+pkgname = dmitui-git

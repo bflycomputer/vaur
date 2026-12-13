@@ -1,0 +1,20 @@
+pkgbase = kubernetes-mcp-server-bin
+	pkgdesc = Model Context Protocol (MCP) server for Kubernetes and OpenShift (prebuilt)
+	pkgver = 0.2.0
+	pkgrel = 1
+	url = https://github.com/containers/kubernetes-mcp-server
+	arch = x86_64
+	arch = aarch64
+	arch = powerpc64le
+	license = Apache-2.0
+	depends = glibc
+	provides = kubernetes-mcp-server=0.2.0
+	conflicts = kubernetes-mcp-server
+	source_x86_64 = kubernetes-mcp-server-0.2.0-linux-amd64::https://github.com/containers/kubernetes-mcp-server/releases/download/v0.2.0/kubernetes-mcp-server-linux-amd64
+	sha256sums_x86_64 = cac9b4475bc94d2ba40041b9c1fc828459ad8bbc77c8b1d3804f4ed6a3ef2e61
+	source_aarch64 = kubernetes-mcp-server-0.2.0-linux-arm64::https://github.com/containers/kubernetes-mcp-server/releases/download/v0.2.0/kubernetes-mcp-server-linux-arm64
+	sha256sums_aarch64 = 72b1c54c4781d291451daac7bde86b1aa3a1a6754563f4e0531e875c593f3705
+	source_powerpc64le = kubernetes-mcp-server-0.2.0-linux-ppc64le::https://github.com/containers/kubernetes-mcp-server/releases/download/v0.2.0/kubernetes-mcp-server-linux-ppc64le
+	sha256sums_powerpc64le = 23e94e9aca481ea1c00642efdf9c85e29e323040b3adffa95f2eef12df603f8c
+
+pkgname = kubernetes-mcp-server-bin

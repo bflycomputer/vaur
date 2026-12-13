@@ -1,0 +1,18 @@
+pkgbase = urdfdom
+	pkgdesc = The URDF (U-Robot Description Format) library provides core data structures and a simple XML parsers for populating the class data structures from an URDF file.
+	pkgver = 6.0.2
+	pkgrel = 1
+	url = https://github.com/ros/urdfdom
+	arch = i686
+	arch = x86_64
+	license = BSD-3-Clause
+	makedepends = cmake
+	depends = tinyxml2
+	depends = console-bridge
+	depends = urdfdom-headers
+	depends = gcc-libs
+	depends = glibc
+	source = urdfdom-6.0.2.tar.gz::https://github.com/ros/urdfdom/archive/6.0.2.tar.gz
+	sha256sums = 47e26b6553afe8bb49cc675a5209fb9f2feb91ab9310360f8015d4cb98cc094a
+
+pkgname = urdfdom

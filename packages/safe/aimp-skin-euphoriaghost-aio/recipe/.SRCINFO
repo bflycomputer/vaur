@@ -1,0 +1,17 @@
+pkgbase = aimp-skin-euphoriaghost-aio
+	pkgdesc = AIMP skin: EuphoriaGhost AiO v1.11 (by Nitehost)
+	pkgver = 20261014
+	pkgrel = 1
+	url = https://github.com/badcast/aimpskins
+	arch = any
+	license = custom
+	groups = AIMP_Skins
+	makedepends = libarchive
+	depends = aimp
+	noextract = aimp-skin-euphoriaghost-aio-175.archive
+	options = !strip
+	options = !debug
+	source = aimp-skin-euphoriaghost-aio-175.archive::https://aimp.ru/?do=catalog.download&id=175
+	sha256sums = SKIP
+
+pkgname = aimp-skin-euphoriaghost-aio

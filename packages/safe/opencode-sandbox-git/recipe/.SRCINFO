@@ -1,0 +1,17 @@
+pkgbase = opencode-sandbox-git
+	pkgdesc = Run OpenCode inside an isolated container (git master)
+	pkgver = 1.10.0
+	pkgrel = 1
+	url = https://github.com/Antiquete/opencode-sandbox
+	arch = any
+	license = GPL-3.0-or-later
+	makedepends = git
+	makedepends = make
+	makedepends = gcc
+	depends = bash
+	optdepends = docker: Docker runtime
+	optdepends = podman: Podman runtime
+	source = opencode-sandbox::git+https://github.com/Antiquete/opencode-sandbox.git
+	sha256sums = SKIP
+
+pkgname = opencode-sandbox-git

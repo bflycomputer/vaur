@@ -1,0 +1,17 @@
+pkgbase = aimp-skin-mi-sk-black-and-white
+	pkgdesc = AIMP skin: MI-SK (Black&White) 2013-10-18 (by Zigar)
+	pkgver = 20261014
+	pkgrel = 1
+	url = https://github.com/badcast/aimpskins
+	arch = any
+	license = custom
+	groups = AIMP_Skins
+	makedepends = libarchive
+	depends = aimp
+	noextract = aimp-skin-mi-sk-black-and-white-405.archive
+	options = !strip
+	options = !debug
+	source = aimp-skin-mi-sk-black-and-white-405.archive::https://aimp.ru/?do=catalog.download&id=405
+	sha256sums = SKIP
+
+pkgname = aimp-skin-mi-sk-black-and-white

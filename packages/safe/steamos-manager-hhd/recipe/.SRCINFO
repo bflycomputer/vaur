@@ -1,0 +1,24 @@
+pkgbase = steamos-manager-hhd
+	pkgdesc = Fork of Valve's steamos-manager with Handheld Daemon (HHD) TDP integration
+	pkgver = 26.3.0
+	pkgrel = 5
+	url = https://gitlab.steamos.cloud/holo/steamos-manager
+	arch = x86_64
+	license = MIT
+	makedepends = git
+	makedepends = rust
+	makedepends = clang
+	makedepends = speech-dispatcher
+	depends = hhd>=4.1
+	depends = dbus
+	depends = systemd-libs
+	provides = steamos-manager
+	conflicts = steamos-manager
+	source = steamos-manager::git+https://gitlab.steamos.cloud/holo/steamos-manager.git#tag=v26.3.0
+	source = hhd.patch
+	source = hhd.rs
+	sha256sums = aa1fdab11b18515d4bfabc7a0b18dece17c51ad32da85111d97c881222f5da3a
+	sha256sums = 79f8a1d9c83b83f6bd8ece3079bea779be8b5814bcbec3a4bcf9ba572337f98e
+	sha256sums = 2875a68e76ba63b4bdd73781c7f96d16b2e95ba256d4c6552155138033dbfdae
+
+pkgname = steamos-manager-hhd

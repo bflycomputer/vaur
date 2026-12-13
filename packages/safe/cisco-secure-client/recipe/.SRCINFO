@@ -1,0 +1,19 @@
+pkgbase = cisco-secure-client
+	pkgdesc = Cisco AnyConnect Secure Mobility Client
+	pkgver = 5.1.17.3394
+	pkgrel = 2
+	url = https://www.cisco.com/site/us/en/products/security/secure-client/index.html
+	arch = x86_64
+	license = custom
+	depends = libxml2-legacy
+	depends = ca-certificates
+	optdepends = hicolor-icon-theme: required by desktop shortcuts
+	optdepends = glib2: required by vpnui
+	optdepends = gtk3: required by vpnui
+	optdepends = webkit2gtk: required by acwebhelper
+	conflicts = cisco-anyconnect
+	options = !strip
+	source = https://archive.org/download/cisco-secure-client-linux64-5.1.17.3394/cisco-secure-client-linux64-5.1.17.3394-predeploy-deb-k9.tgz
+	sha256sums = 5c4cafb4694e64cbf041481f5df3d70389399926f8aa2a469d480c0555b58c2c
+
+pkgname = cisco-secure-client

@@ -1,0 +1,22 @@
+pkgbase = anifetch-cli
+	pkgdesc = Animated terminal fetch with video and audio support
+	pkgver = 1.0.8
+	pkgrel = 1
+	url = https://github.com/Notenlish/anifetch
+	arch = any
+	license = MIT
+	makedepends = python-build
+	makedepends = python-installer
+	makedepends = python-wheel
+	depends = python
+	depends = chafa
+	depends = ffmpeg
+	depends = fastfetch
+	depends = python-platformdirs
+	depends = python-wcwidth
+	depends = python-rich
+	depends = python-pynput
+	source = anifetch-cli-1.0.8.tar.gz::https://github.com/Notenlish/anifetch/archive/refs/tags/1.0.8.tar.gz
+	sha256sums = 1c2a82e6f303d74c9c2c31917adb394170c401c72f2f9aae69a0fabeab75397f
+
+pkgname = anifetch-cli

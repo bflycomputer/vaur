@@ -1,0 +1,22 @@
+pkgbase = finduncommonshares
+	pkgdesc = Python script allowing to quickly find uncommon shares in vast Windows Domains...
+	pkgver = 3.3
+	pkgrel = 1
+	url = https://github.com/p0dalirius/pyfinduncommonshares
+	arch = any
+	license = GPL-2.0-only
+	depends = python
+	depends = impacket
+	depends = python-xlsxwriter
+	depends = python-sectools
+	depends = python-pycryptodome
+	depends = python-dnspython
+	provides = finduncommonshares
+	conflicts = finduncommonshares-git
+	conflicts = finduncommonshares-bin
+	source = https://github.com/p0dalirius/pyfinduncommonshares/archive/refs/tags/3.3.tar.gz
+	source = https://raw.githubusercontent.com/p0dalirius/pyFindUncommonShares/refs/heads/main/LICENSE
+	sha512sums = 863dfedf860a230292dc4d00c1794768fdd6a9c2ca14cf8eb44921e4fca8bf35e5475154c1b4edc2f802c8aa974a5d0d35897ad32c127f43387789cb60357e6f
+	sha512sums = aee80b1f9f7f4a8a00dcf6e6ce6c41988dcaedc4de19d9d04460cbfb05d99829ffe8f9d038468eabbfba4d65b38e8dbef5ecf5eb8a1b891d9839cda6c48ee957
+
+pkgname = finduncommonshares

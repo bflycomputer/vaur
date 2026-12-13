@@ -1,0 +1,20 @@
+pkgbase = plasma6-applets-fokus
+	pkgdesc = A simple pomodoro KDE plasmoid
+	pkgver = 3.2.0
+	pkgrel = 1
+	url = https://gitlab.com/divinae/focus-plasmoid
+	arch = any
+	license = GPL-3.0-only
+	makedepends = git
+	depends = libplasma
+	depends = plasma5support
+	depends = plasma-workspace
+	depends = python-gobject
+	depends = qt6-multimedia
+	conflicts = kdeplasma-applets-fokus
+	conflicts = plasma5-applets-fokus
+	replaces = kdeplasma-applets-fokus
+	source = focus-plasmoid::git+https://gitlab.com/divinae/focus-plasmoid.git#tag=v3.2.0
+	b2sums = 8c63c46f945d16884331a13385e1f2f9715ca696006194b94ea92c68721d86002eddd9e92fc280b5d03eabb4042d8190f4f23e493fae9a7fc395e2264fc272dc
+
+pkgname = plasma6-applets-fokus

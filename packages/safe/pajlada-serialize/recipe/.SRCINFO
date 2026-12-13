@@ -1,0 +1,15 @@
+pkgbase = pajlada-serialize
+	pkgdesc = c++ serialize/deserialize helper functions based on rapidjson
+	pkgver = 0.2.1
+	pkgrel = 1
+	url = https://github.com/pajlada/serialize
+	arch = any
+	license = MIT
+	makedepends = git
+	makedepends = cmake
+	makedepends = gtest
+	makedepends = rapidjson
+	source = git+https://github.com/pajlada/serialize.git#tag=v0.2.1
+	sha256sums = 87078a66e951bc7926597df20b6c85a55d14a062b7d6ce1116573274c47a0588
+
+pkgname = pajlada-serialize

@@ -1,0 +1,17 @@
+pkgbase = r-jaspbff
+	pkgdesc = A Bayes factor function module for JASP
+	pkgver = 0.96.0
+	pkgrel = 1
+	url = https://github.com/jasp-stats/jaspBFF
+	arch = any
+	groups = r-jasp
+	groups = r-jaspextra
+	license = GPL-3.0-or-later
+	depends = r
+	depends = r-bff
+	depends = r-jaspbase
+	depends = r-jaspgraphs
+	source = jaspBFF_0.96.0.tar.gz::https://github.com/jasp-stats/jaspBFF/archive/refs/tags/v0.96.0.tar.gz
+	sha256sums = 061900d721402b41ebd827bd7e141f757c8ca08c0e8d44dcdd062bd957f66529
+
+pkgname = r-jaspbff

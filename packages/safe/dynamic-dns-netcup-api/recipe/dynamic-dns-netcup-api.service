@@ -1,0 +1,14 @@
+[Unit]
+Description=periodic update of netcup dynDNS
+After=network-online.target
+
+[Service]
+ExecStart=/usr/bin/php -d open_basedir=/usr/share/dynamic-dns-netcup-api/:/etc/dynamic-dns-netcup-api/ -f /usr/share/dynamic-dns-netcup-api/update.php -- -c /etc/dynamic-dns-netcup-api/config.php
+
+Type=oneshot
+ProtectSystem=strict
+ProtectHome=true
+NoNewPrivileges=true
+PrivateTmp=true
+PrivateDevices=true
+ReadWritePaths=/usr/share/dynamic-dns-netcup-api

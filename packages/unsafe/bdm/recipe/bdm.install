@@ -1,0 +1,12 @@
+post_install() {
+    echo ">>> To switch to BDM as your display manager, run:"
+    echo ">>>   sudo systemctl enable --force bdm.service"
+    echo ">>> Edit /etc/bdm/config.lua to configure screensavers, blackout timeout, compositor, and Lua plugins."
+}
+
+post_upgrade() {
+    if id greeter >/dev/null 2>&1; then
+        usermod -d /var/lib/bdm/greeter greeter >/dev/null 2>&1 || true
+    fi
+    echo ">>> BDM upgraded. Reload systemd if needed: sudo systemctl daemon-reload"
+}

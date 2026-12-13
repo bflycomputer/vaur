@@ -1,0 +1,14 @@
+pkgbase = gokvm-bin
+	pkgdesc = Tiny KVM-based x86 hypervisor that boots Linux
+	pkgver = 0.0.8
+	pkgrel = 1
+	url = https://github.com/bobuhiro11/gokvm
+	arch = x86_64
+	license = MIT
+	provides = gokvm
+	conflicts = gokvm
+	options = !debug
+	source_x86_64 = gokvm-bin-0.0.8-x86_64.tar.gz::https://github.com/bobuhiro11/gokvm/releases/download/v0.0.8/gokvm_0.0.8_linux_amd64.tar.gz
+	sha256sums_x86_64 = 0a3791e8ad63235d6c4c8d4e7b872781a946df733cce5f68dad46d3f92207d7a
+
+pkgname = gokvm-bin

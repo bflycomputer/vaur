@@ -1,0 +1,18 @@
+pkgbase = zivid-cuda
+	pkgdesc = Defining the Future of 3D Machine Vision
+	pkgver = 2.19.0+b5c53d0f_1
+	pkgrel = 1
+	url = https://www.zivid.com
+	arch = x86_64
+	groups = zivid-all
+	license = custom
+	depends = nvidia-utils
+	provides = zivid
+	conflicts = zivid
+	conflicts = zivid-opencl
+	replaces = zivid
+	options = !strip
+	source = https://downloads.zivid.com/sdk/releases/2.19.0+b5c53d0f-1/u20/zivid-cuda_2.19.0+b5c53d0f-1_amd64.deb
+	sha256sums = c1657f7066b04fa6344a2a5bc5fb0fc45a106c590f02b5cbc80cffc65f8ed17b
+
+pkgname = zivid-cuda

@@ -1,0 +1,35 @@
+pkgbase = libpdfium-nojs
+	pkgdesc = Open-source PDF rendering engine.
+	pkgver = 8127.r3.65a1784fbc
+	pkgrel = 1
+	url = https://pdfium.googlesource.com/pdfium/
+	arch = x86_64
+	license = BSD
+	makedepends = git
+	makedepends = python
+	makedepends = gn
+	makedepends = ninja
+	makedepends = fast_float
+	depends = freetype2
+	depends = lcms2
+	depends = libjpeg-turbo
+	depends = openjpeg2
+	depends = icu
+	depends = harfbuzz
+	depends = highway
+	provides = libpdfium
+	conflicts = libpdfium-bin
+	source = git+https://pdfium.googlesource.com/pdfium
+	source = git+https://chromium.googlesource.com/chromium/src/build.git
+	source = git+https://chromium.googlesource.com/chromium/src/third_party/abseil-cpp
+	source = git+https://chromium.googlesource.com/chromium/src/third_party/simdutf
+	source = git+https://chromium.googlesource.com/external/github.com/jk-jeon/dragonbox.git#branch=upstream/master
+	source = libpdfium.pc
+	md5sums = SKIP
+	md5sums = SKIP
+	md5sums = SKIP
+	md5sums = SKIP
+	md5sums = SKIP
+	md5sums = feb270967925a0844b1b9a9e15288eb3
+
+pkgname = libpdfium-nojs

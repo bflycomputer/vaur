@@ -1,0 +1,18 @@
+pkgbase = android-x86-libxinerama
+	pkgdesc = X11 Xinerama extension library (Android x86)
+	pkgver = 1.1.6
+	pkgrel = 1
+	url = https://xorg.freedesktop.org/
+	arch = any
+	license = custom
+	makedepends = android-x86-xorg-util-macros
+	makedepends = android-x86-xorgproto
+	depends = android-x86-libxext
+	options = !strip
+	options = !buildflags
+	options = staticlibs
+	options = !emptydirs
+	source = https://xorg.freedesktop.org//archive/individual/lib/libXinerama-1.1.6.tar.xz
+	md5sums = 5f3f5754a40730d1518233a60ba5c48e
+
+pkgname = android-x86-libxinerama

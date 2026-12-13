@@ -1,0 +1,16 @@
+pkgbase = wazuh-manager
+	pkgdesc = Wazuh Manager for Arch Linux
+	pkgver = 4.14.10
+	pkgrel = 1
+	url = https://wazuh.com/
+	install = wazuh-manager.install
+	arch = x86_64
+	groups = wazuh-siem
+	license = gpl2
+	depends = wazuh-filebeat
+	depends = curl
+	conflicts = wazuh-agent
+	source = https://packages.wazuh.com/4.x/yum/wazuh-manager-4.14.10-1.x86_64.rpm
+	sha512sums = f71db57241ec42ef3e68c617edf010e516d85a217e7b2cc019edd945b49ae077bccc5e0ed031d848fd903a9c31a1522f007f9399956b694a4a34d7cad0a71f30
+
+pkgname = wazuh-manager

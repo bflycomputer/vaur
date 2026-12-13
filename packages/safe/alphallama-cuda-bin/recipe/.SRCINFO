@@ -1,0 +1,20 @@
+pkgbase = alphallama-cuda-bin
+	pkgdesc = Fast local MoE LLM inference engine with OpenAI-compatible API (prebuilt NVIDIA CUDA 12.8)
+	pkgver = 2.0.14
+	pkgrel = 1
+	url = https://github.com/AlphaChat-dotcom/alphallama
+	arch = x86_64
+	license = Apache-2.0
+	license = MIT
+	license = LicenseRef-NVIDIA-CUDA-EULA
+	depends = gcc-libs
+	depends = glibc
+	optdepends = nvidia-utils: NVIDIA GPU driver (525+, or 570+ for RTX 20/50 series) required for CUDA inference
+	provides = alphallama
+	conflicts = alphallama
+	options = !strip
+	options = !debug
+	source = alphallama-cuda-bin-2.0.14-x86_64.tar.zst::https://github.com/AlphaChat-dotcom/alphallama/releases/download/v2.0.14/alphallama-v2-linux-x64-cuda12.tar.zst
+	sha256sums = 645eeeb1b9b9e430c55bc6fd48aced8bc5f3fe99d989df5ea19338e6c1831082
+
+pkgname = alphallama-cuda-bin

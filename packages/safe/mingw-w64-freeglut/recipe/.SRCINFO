@@ -1,0 +1,16 @@
+pkgbase = mingw-w64-freeglut
+	pkgdesc = Provides functionality for small OpenGL programs (mingw-w64)
+	pkgver = 3.8.0
+	pkgrel = 1
+	url = http://freeglut.sourceforge.net/
+	arch = any
+	license = MIT
+	makedepends = mingw-w64-cmake
+	depends = mingw-w64-crt
+	options = !strip
+	options = !buildflags
+	options = staticlibs
+	source = https://downloads.sourceforge.net/freeglut/freeglut-3.8.0.tar.gz
+	sha256sums = 674dcaff25010e09e450aec458b8870d9e98c46f99538db457ab659b321d9989
+
+pkgname = mingw-w64-freeglut

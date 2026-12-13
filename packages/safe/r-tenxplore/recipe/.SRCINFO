@@ -1,0 +1,25 @@
+pkgbase = r-tenxplore
+	pkgdesc = ontological exploration of scRNA-seq of 1.3 million mouse neurons from 10x genomics
+	pkgver = 1.36.0
+	pkgrel = 1
+	url = https://bioconductor.org/packages/tenXplore
+	arch = any
+	license = Artistic-2.0
+	checkdepends = r-testthat
+	depends = r-annotationdbi
+	depends = r-biocfilecache
+	depends = r-matrixstats
+	depends = r-ontoproc
+	depends = r-org.mm.eg.db
+	depends = r-shiny
+	depends = r-summarizedexperiment
+	optdepends = r-biocstyle
+	optdepends = r-knitr
+	optdepends = r-org.hs.eg.db
+	optdepends = r-rmarkdown
+	optdepends = r-testthat
+	source = https://bioconductor.org/packages/release/bioc/src/contrib/tenXplore_1.36.0.tar.gz
+	md5sums = c65bb09d13773313dc19661eab2b6c95
+	b2sums = 3d53f6ceb09843863eba3b5e53362a9f80f76acf8e8d8d56f7defbe7a57ea27296c2cf612a187bf08efc4bbe91a5932497c00ec99d307c311e4281300eb141c5
+
+pkgname = r-tenxplore

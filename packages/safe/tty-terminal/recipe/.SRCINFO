@@ -1,0 +1,17 @@
+pkgbase = tty-terminal
+	pkgdesc = Vibe-coded terminal emulator that looks like a TTY interface
+	pkgver = 1.0.0
+	pkgrel = 1
+	url = https://github.com/lunagoat/tty-terminal
+	arch = any
+	license = MIT
+	license = GPL-2.0-only
+	checkdepends = desktop-file-utils
+	makedepends = python-fonttools
+	depends = python>=3.11
+	depends = kitty>=0.48.2
+	depends = fontconfig
+	source = tty-terminal-1.0.0.tar.gz::https://github.com/lunagoat/tty-terminal/releases/download/1.0.0/tty-terminal-1.0.0.tar.gz
+	sha256sums = e5489a05030b5b9a36fa8d3b5e3eb3be7861c3c520c1e0d3172a39d5a7d626d2
+
+pkgname = tty-terminal

@@ -1,3 +1,0 @@
-[ros2-lyrical]
-source = "cmd"
-cmd = "git ls-remote --tags --refs https://github.com/ros2/ros2.git | grep -oP 'refs/tags/release-lyrical-\\K\\d{8}' | sort -V | tail -1"

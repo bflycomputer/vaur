@@ -1,0 +1,21 @@
+pkgbase = ueli
+	pkgdesc = Cross-Platform Keystroke Launcher.
+	pkgver = 9.29.2
+	pkgrel = 1
+	url = https://ueli.app/
+	arch = x86_64
+	license = MIT
+	makedepends = npm
+	makedepends = nvm
+	makedepends = gendesk
+	makedepends = git
+	makedepends = jq
+	depends = electron45
+	source = ueli-9.29.2::https://github.com/oliverschwendener/ueli/archive/refs/tags/v9.29.2.tar.gz
+	source = ueli.js
+	source = ueli.sh
+	sha256sums = bee06f1c737505ed559534aabacc512c94abe63eefb66da82ecddff65f1c10d3
+	sha256sums = 4e629b50633624a4092c6d105aa2300bb0b1c7d979599a843b4468d903886f3b
+	sha256sums = 739eaf5396ac7f1373d907904f068e8a10a18ef91af7c35ca05adbff46322c97
+
+pkgname = ueli

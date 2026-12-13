@@ -1,0 +1,18 @@
+pkgbase = ndppd-git
+	pkgdesc = NDP Proxy Daemon, version 0.x (git version)
+	pkgver = 0.2.6.r14.g0b78ff2
+	pkgrel = 2
+	url = https://github.com/DanielAdolfsson/ndppd
+	arch = x86_64
+	license = GPL-3.0-or-later
+	makedepends = git
+	depends = glibc
+	depends = libgcc
+	depends = libstdc++
+	provides = ndppd
+	conflicts = ndppd
+	backup = etc/ndppd.conf
+	source = git+https://github.com/DanielAdolfsson/ndppd#branch=0.2.7-devel
+	sha256sums = SKIP
+
+pkgname = ndppd-git

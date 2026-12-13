@@ -1,0 +1,15 @@
+pkgbase = cove-bin
+	pkgdesc = Media streaming desktop app — discover, track, and stream movies and TV shows
+	pkgver = 1.6.0
+	pkgrel = 1
+	url = https://github.com/coveninja/cove
+	arch = x86_64
+	license = AGPL-3.0-or-later
+	depends = mpv
+	depends = yt-dlp
+	provides = cove
+	conflicts = cove
+	source = cove-bin-1.6.0.tar.gz::https://github.com/coveninja/cove/releases/download/v1.6.0/cove-linux-amd64.tar.gz
+	sha256sums = 9e8946e880ffb699a638f8aebd070c4b34ad3fc30305c8d4cb642e9a558f04e1
+
+pkgname = cove-bin

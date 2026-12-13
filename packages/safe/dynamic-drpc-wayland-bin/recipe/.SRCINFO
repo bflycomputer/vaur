@@ -1,0 +1,14 @@
+pkgbase = dynamic-drpc-wayland-bin
+	pkgdesc = Dynamic Discord Rich Presence based on active Hyprland / Niri windows
+	pkgver = 2.0.2
+	pkgrel = 1
+	url = https://github.com/mrkirill046/discord-dynamic-status-wayland
+	install = dynamic-drpc-wayland-bin.install
+	arch = x86_64
+	license = MIT
+	options = !strip
+	options = !debug
+	source_x86_64 = https://github.com/mrkirill046/discord-dynamic-status-wayland/releases/download/v2.0.2/discord-dynamic-status-wayland
+	sha256sums_x86_64 = sha256:547b557c2452c72b10d15e1e871d399eeea57b51893d853020704963caddeb5c
+
+pkgname = dynamic-drpc-wayland-bin

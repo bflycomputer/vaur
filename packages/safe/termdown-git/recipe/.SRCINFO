@@ -1,0 +1,23 @@
+pkgbase = termdown-git
+	pkgdesc = Countdown timer and stopwatch in your terminal
+	pkgver = 2.0.0.r0.g2ebf6fc
+	pkgrel = 1
+	url = https://github.com/trehn/termdown
+	arch = any
+	license = GPL3
+	makedepends = git
+	makedepends = python-build
+	makedepends = python-installer
+	makedepends = python-wheel
+	makedepends = python-hatchling
+	depends = python
+	depends = python-pillow
+	depends = python-art
+	depends = python-dateutil
+	optdepends = espeak: voice support for spoken countdowns
+	provides = termdown
+	conflicts = termdown
+	source = git+https://github.com/trehn/termdown
+	md5sums = SKIP
+
+pkgname = termdown-git

@@ -1,0 +1,29 @@
+pkgbase = hydra64-bin
+	pkgdesc = Chess databases, engine analysis, play against an engine and engine tournaments
+	pkgver = 1.1.0
+	pkgrel = 1
+	url = https://antidote1911.github.io/Hydra64/
+	arch = x86_64
+	license = GPL-3.0-only
+	depends = glibc
+	depends = gcc-libs
+	depends = zlib
+	depends = gmp
+	depends = fontconfig
+	depends = freetype2
+	depends = libglvnd
+	depends = libx11
+	depends = libxcb
+	depends = wayland
+	depends = libgpg-error
+	depends = e2fsprogs
+	depends = hicolor-icon-theme
+	optdepends = fuse3: endgame tablebases read from ISO disc images
+	provides = hydra64=1.1.0
+	conflicts = hydra64
+	options = !strip
+	options = !debug
+	source = Hydra64-v1.1.0-linux-x86_64.AppImage::https://github.com/Antidote1911/Hydra64/releases/download/v1.1.0/Hydra64-v1.1.0-linux-x86_64.AppImage
+	sha256sums = f070cfaba5b82ed765134970b5adf9a9721bda529e82a72bf3c7ea601756fc80
+
+pkgname = hydra64-bin

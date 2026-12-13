@@ -1,0 +1,17 @@
+pkgbase = foondot
+	pkgdesc = A simple dotfile sync utility written in Go.
+	pkgver = 1.0.4
+	pkgrel = 1
+	url = https://github.com/foonly/foondot
+	arch = x86_64
+	license = GPL-2.0-or-later
+	makedepends = go
+	optdepends = git: for the sync command
+	provides = foondot
+	conflicts = foondot
+	options = !debug
+	options = !lto
+	source = foondot-1.0.4.tar.gz::https://github.com/foonly/foondot/archive/refs/tags/v1.0.4.tar.gz
+	sha256sums = d74c4711ee05c86c5879a387db077a4fce856497cb7827a0d81868e6c177a29b
+
+pkgname = foondot

@@ -1,0 +1,5 @@
+#!/bin/sh
+mkdir -p ~/.config/quik && cd ~/.config/quik
+
+rm -f info.log
+LANG=ru_RU.UTF8 wine /usr/lib/quik/bin/info.exe

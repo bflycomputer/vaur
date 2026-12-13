@@ -1,0 +1,15 @@
+pkgbase = badclip
+	pkgdesc = Extract breakends and structural-variant signals from long-read alignments
+	pkgver = 20261112
+	pkgrel = 1
+	url = https://github.com/lh3/badclip
+	arch = x86_64
+	arch = aarch64
+	license = MIT
+	makedepends = rust
+	depends = glibc
+	depends = gcc-libs
+	source = badclip-20261112.tar.gz::https://github.com/lh3/badclip/archive/177c1d3515c7766bf66f0f7cf24c16ac4ba81951.tar.gz
+	sha256sums = 977a32f89995cb0cdcc6f2def199e1d772885fc78a0402d2252b14b7227f4367
+
+pkgname = badclip

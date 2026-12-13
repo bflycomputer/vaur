@@ -1,0 +1,24 @@
+pkgbase = gryt-chat-bin
+	pkgdesc = Gryt Chat — real-time voice chat desktop client
+	pkgver = 1.16.7
+	pkgrel = 1
+	url = https://gryt.chat
+	arch = x86_64
+	license = AGPL-3.0-or-later
+	depends = alsa-lib
+	depends = gtk3
+	depends = libnotify
+	depends = libxss
+	depends = libxtst
+	depends = nss
+	depends = xdg-utils
+	optdepends = libappindicator-gtk3: tray icon support
+	optdepends = avahi: LAN server discovery via mDNS
+	provides = gryt-chat
+	conflicts = gryt-chat
+	options = !strip
+	options = !debug
+	source = https://github.com/Gryt-chat/gryt/releases/download/v1.16.7/Gryt-Chat-1.16.7-linux-amd64.deb
+	sha256sums = 28e7e1c5e479e7acb2917d680005d04a424061d538687168b97c1a97dc8f3fb5
+
+pkgname = gryt-chat-bin

@@ -1,0 +1,22 @@
+pkgbase = mingw-w64-openssl-3
+	pkgdesc = The Open Source toolkit for cryptography and Transport Layer Security (mingw-w64)
+	pkgver = 3.5.9
+	pkgrel = 1
+	url = https://www.openssl.org
+	arch = any
+	license = Apache-2.0
+	makedepends = mingw-w64-gcc
+	makedepends = mingw-w64-environment
+	makedepends = perl
+	depends = mingw-w64-zlib
+	options = !strip
+	options = staticlibs
+	options = !buildflags
+	options = !lto
+	source = https://github.com/openssl/openssl/releases/download/openssl-3.5.9/openssl-3.5.9.tar.gz
+	source = https://github.com/openssl/openssl/releases/download/openssl-3.5.9/openssl-3.5.9.tar.gz.asc
+	validpgpkeys = B146647E45A7B33947AB226B2A2C87D161692D40
+	sha256sums = 603f5602e2eef00d77fbd429d34dcd5822bb301757a1bc9cdb24c670f1eb859a
+	sha256sums = SKIP
+
+pkgname = mingw-w64-openssl-3

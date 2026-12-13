@@ -1,0 +1,19 @@
+pkgbase = safe-anything-bin
+	pkgdesc = Security scanner for code vulnerabilities, secrets, configs and dependencies
+	pkgver = 1.2.1
+	pkgrel = 1
+	url = https://github.com/erkamyaman/safe-anything
+	arch = x86_64
+	arch = aarch64
+	license = MIT
+	depends = glibc
+	depends = libgcc
+	provides = safe-anything
+	conflicts = safe-anything
+	options = !debug
+	source_x86_64 = safe-anything-bin-1.2.1-x86_64.tar.gz::https://github.com/erkamyaman/safe-anything/releases/download/v1.2.1/safe-anything-v1.2.1-x86_64-unknown-linux-gnu.tar.gz
+	sha256sums_x86_64 = 06ab9950c8e3d6441f31d01a0f4fa19c7652b4f46f90c12108bf47acfdacbe50
+	source_aarch64 = safe-anything-bin-1.2.1-aarch64.tar.gz::https://github.com/erkamyaman/safe-anything/releases/download/v1.2.1/safe-anything-v1.2.1-aarch64-unknown-linux-gnu.tar.gz
+	sha256sums_aarch64 = 8833d77ec1aed1bc8d5b5fa7d3823b2616fb4515f93a8adf5b7b2302b4dcd2cc
+
+pkgname = safe-anything-bin

@@ -1,0 +1,21 @@
+pkgbase = r-ctsv
+	pkgdesc = Identification of cell-type-specific spatially variable genes accounting for excess zeros
+	pkgver = 1.16.0
+	pkgrel = 1
+	url = https://bioconductor.org/packages/CTSV
+	arch = any
+	license = GPL-3.0-only
+	checkdepends = r-testthat
+	depends = r-biocparallel
+	depends = r-knitr
+	depends = r-pscl
+	depends = r-qvalue
+	depends = r-spatialexperiment
+	depends = r-summarizedexperiment
+	optdepends = r-biocstyle
+	optdepends = r-testthat
+	source = https://bioconductor.org/packages/release/bioc/src/contrib/CTSV_1.16.0.tar.gz
+	md5sums = b0180c78be2b2c3c27204c3fe4a2014d
+	b2sums = 655fa5e86220dcffcb280dc57d568f275a0dda536c4eb613414c6b9dfd879cc0b8838fbf083ad6c71c56fe759640ab287a10fdc91943a2a82062c5c5a30f6e15
+
+pkgname = r-ctsv

@@ -1,3 +1,0 @@
-# ATK A9 Ultra
-SUBSYSTEM=="hidraw", ATTRS{idVendor}=="373b", MODE="0660", TAG+="uaccess"
-SUBSYSTEMS=="usb*", ATTRS{idVendor}=="373b", MODE="0660", TAG+="uaccess"

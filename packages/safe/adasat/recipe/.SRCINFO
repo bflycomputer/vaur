@@ -1,0 +1,13 @@
+pkgbase = adasat
+	pkgdesc = Implementation of a DPLL-based SAT solver in Ada.
+	pkgver = 27.0w
+	pkgrel = 3
+	url = https://github.com/AdaCore/AdaSAT
+	arch = x86_64
+	license = Apache-2.0 WITH LLVM-exception
+	makedepends = gprbuild
+	depends = gcc-ada
+	source = https://github.com/charlie5/archlinux-gnatstudio-support/raw/refs/heads/main/gnatstudio-sources-2026/adasat-src.tar.gz
+	sha256sums = f9576c214c980680dc4ef13375b464679679e0de5e3d9770b8e0c2f32d84576f
+
+pkgname = adasat

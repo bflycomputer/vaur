@@ -1,0 +1,18 @@
+pkgbase = android-riscv64-brotli
+	pkgdesc = Brotli compression library (Android riscv64)
+	pkgver = 1.2.0
+	pkgrel = 1
+	url = https://github.com/google/brotli.git
+	arch = any
+	groups = android-brotli
+	license = MIT
+	makedepends = android-cmake
+	depends = android-ndk
+	options = !strip
+	options = !buildflags
+	options = staticlibs
+	options = !emptydirs
+	source = https://github.com/google/brotli/archive/v1.2.0.tar.gz
+	md5sums = 8fbfae9a5ecbc278ae7f761ecb6d1285
+
+pkgname = android-riscv64-brotli

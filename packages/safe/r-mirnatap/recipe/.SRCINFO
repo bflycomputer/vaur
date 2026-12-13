@@ -1,0 +1,22 @@
+pkgbase = r-mirnatap
+	pkgdesc = miRNAtap: microRNA Targets - Aggregated Predictions
+	pkgver = 1.48.0
+	pkgrel = 1
+	url = https://bioconductor.org/packages/miRNAtap
+	arch = any
+	license = GPL
+	depends = r
+	depends = r-annotationdbi
+	depends = r-dbi
+	depends = r-plyr
+	depends = r-rsqlite
+	depends = r-sqldf
+	depends = r-stringr
+	optdepends = r-mirnatap.db
+	optdepends = r-org.hs.eg.db
+	optdepends = r-testthat
+	optdepends = r-topgo
+	source = https://bioconductor.org/packages/release/bioc/src/contrib/miRNAtap_1.48.0.tar.gz
+	sha256sums = 7855683363117ec5a42ebb88b50c392e355f04e5daea824abdb936aafeb9cbd9
+
+pkgname = r-mirnatap

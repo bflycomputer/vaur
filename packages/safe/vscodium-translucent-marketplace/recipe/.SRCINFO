@@ -1,0 +1,20 @@
+pkgbase = vscodium-translucent-marketplace
+	pkgdesc = Enable vscode marketplace in VSCodium
+	pkgver = 2.0.0
+	pkgrel = 1
+	url = https://github.com/microsoft/vscode
+	install = vscodium-translucent-marketplace.install
+	arch = any
+	license = unknown
+	depends = vscodium-translucent
+	depends = python
+	provides = vscodium-translucent-marketplace
+	conflicts = vscodium-translucent-marketplace
+	source = vscodium-translucent-marketplace.hook
+	source = vscodium-translucent-marketplace.install
+	source = patch.py
+	sha512sums = 8666098e51dbc40967020670d5ae48b6adb88adf8798aa32969bc56f98cb5378844db4a46a30070838fe46345bac5a49cd674caf767caa2084326f9a9e26232a
+	sha512sums = 8cac34d5819739685de1cfec1d2c09cdf2817e78482ed3a2f305c96ef3958b131ba021051b5d4f82292c9225768df246ff37750058688488140b695e7ca81bd3
+	sha512sums = e275b4f9990cc0f8f173f94adc0cc6d667286feec096f87c05fb01e3f57ef2002d88d513416e1dd93e8227ad6092be4917751daa37ed1418e0addc15d2ba861b
+
+pkgname = vscodium-translucent-marketplace

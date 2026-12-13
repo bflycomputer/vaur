@@ -1,0 +1,17 @@
+pkgbase = mpv-mpris2-bin
+	pkgdesc = Rust implementation of the MPRIS v2 D-Bus interface for mpv
+	pkgver = 0.1.3
+	pkgrel = 1
+	url = https://github.com/eNV25/mpv-mpris2
+	arch = x86_64
+	license = GPL-3.0-or-later
+	depends = ffmpeg
+	depends = mpv
+	conflicts = mpv-mpris
+	conflicts = mpv-mpris-git
+	options = !strip
+	options = !debug
+	source = https://github.com/eNV25/mpv-mpris2/releases/download/v0.1.3/mpv-mpris2-x86_64-unknown-linux-musl.tar.zst
+	sha256sums = SKIP
+
+pkgname = mpv-mpris2-bin

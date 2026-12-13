@@ -1,0 +1,17 @@
+pkgbase = deezer-discord-rpc-bin
+	pkgdesc = A Discord RPC for Deezer
+	pkgver = 1.5.1
+	pkgrel = 1
+	url = https://github.com/CuteTenshii/deezer-discord-rpc
+	arch = x86_64
+	license = MIT
+	depends = gtk3
+	depends = nss
+	depends = alsa-lib
+	depends = mesa
+	depends = xdg-utils
+	source = deezer-discord-rpc-1.5.1.deb::https://github.com/CuteTenshii/deezer-discord-rpc/releases/download/1.5.1/DeezerDiscordRPC-linux-amd64.deb
+	md5sums = acc2016a22a2d855218ea07935ec17c8
+	sha256sums = e51b4bc9d948b7b6407d0c281f99f1ca8bfdae7d5285c7c040a5d81bb66def5f
+
+pkgname = deezer-discord-rpc-bin

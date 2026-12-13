@@ -1,0 +1,21 @@
+pkgbase = smassh
+	pkgdesc = TUI based typing test application inspired by MonkeyType
+	pkgver = 3.2.1
+	pkgrel = 2
+	url = https://github.com/kraanzu/smassh
+	arch = any
+	license = GPL-3.0-only
+	makedepends = python-build
+	makedepends = python-installer
+	makedepends = python-wheel
+	makedepends = python-hatchling
+	depends = python>=3.8.1
+	depends = python-textual>=0.81.0
+	depends = python-click>=8.1.7
+	depends = python-requests>=2.31.0
+	depends = python-platformdirs>=4.3.6
+	depends = python-rich
+	source = smassh-3.2.1.tar.gz::https://github.com/kraanzu/smassh/archive/v3.2.1.tar.gz
+	sha256sums = 29550e1dd204ccf93a9f314bbf7b8977a6a8b1f3fb33a808b43420ca935e8bc4
+
+pkgname = smassh

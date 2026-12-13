@@ -1,0 +1,18 @@
+pkgbase = nautilus-custom-icon-name
+	pkgdesc = A Nautilus-python extension that enables setting custom folder icons using a theme-aware icon name
+	pkgver = 0.6.4
+	pkgrel = 2
+	url = https://gitlab.com/benleppke/nautilus-custom-icon-name
+	arch = any
+	license = GPL-3.0-or-later
+	depends = gtk4
+	depends = libadwaita
+	depends = libnotify
+	depends = nautilus-python
+	depends = python-gobject
+	optdepends = papirus-icon-theme: Papirus folder icons
+	optdepends = papirus-folder-icons: extra folder icons for the Papirus theme
+	source = https://gitlab.com/benleppke/nautilus-custom-icon-name/-/archive/v0.6.4/nautilus-custom-icon-name-v0.6.4.tar.gz
+	sha256sums = 6795a1924248038349fadf4e5e48f95d70509ef3a274643df8b9fa2791cd8e6b
+
+pkgname = nautilus-custom-icon-name

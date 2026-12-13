@@ -1,0 +1,33 @@
+pkgbase = sayall-git
+	pkgdesc = Linux voice dictation application and CLI (development version)
+	pkgver = 0.4.0.r0.gb288ecb
+	pkgrel = 1
+	url = https://github.com/saiemsaeed/sayall
+	install = sayall-git.install
+	arch = x86_64
+	license = MIT
+	makedepends = cargo
+	makedepends = git
+	makedepends = pkgconf
+	makedepends = python
+	makedepends = zig
+	depends = ca-certificates
+	depends = gcc-libs
+	depends = glibc
+	depends = gtk4
+	depends = gtk4-layer-shell
+	depends = libnotify
+	depends = pipewire-audio
+	depends = wl-clipboard
+	depends = wtype
+	depends = xdotool
+	depends = xsel
+	provides = sayall=0.4.0.r0.gb288ecb
+	conflicts = sayall
+	conflicts = sayall-bin
+	conflicts = sayall-src
+	options = !debug
+	source = sayall::git+https://github.com/saiemsaeed/sayall.git
+	sha256sums = SKIP
+
+pkgname = sayall-git

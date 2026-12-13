@@ -1,0 +1,22 @@
+pkgbase = r-blima
+	pkgdesc = Tools for the preprocessing and analysis of the Illumina microarrays on the detector (bead) level
+	pkgver = 1.48.0
+	pkgrel = 1
+	url = https://bioconductor.org/packages/blima
+	arch = x86_64
+	license = GPL
+	depends = r
+	depends = r-beadarray
+	depends = r-biobase
+	depends = r-biocgenerics
+	depends = r-rcpp
+	optdepends = r-biocstyle
+	optdepends = r-blimatestingdata
+	optdepends = r-illuminahumanv4.db
+	optdepends = r-knitr
+	optdepends = r-lumi
+	optdepends = r-xtable
+	source = https://bioconductor.org/packages/release/bioc/src/contrib/blima_1.48.0.tar.gz
+	sha256sums = 6c2f9df2cc4ddc251ff3ecdf112543170f3abdaee20b58025102e6699c815f1a
+
+pkgname = r-blima

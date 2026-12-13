@@ -1,0 +1,26 @@
+pkgbase = r-genestructuretools
+	pkgdesc = Tools for spliced gene structure manipulation and analysis
+	pkgver = 1.34.0
+	pkgrel = 1
+	url = https://bioconductor.org/packages/GeneStructureTools
+	arch = any
+	license = BSD
+	depends = r
+	depends = r-biostrings
+	depends = r-bsgenome.mmusculus.ucsc.mm10
+	depends = r-data.table
+	depends = r-genomicranges
+	depends = r-gviz
+	depends = r-iranges
+	depends = r-plyr
+	depends = r-rtracklayer
+	depends = r-s4vectors
+	depends = r-stringdist
+	depends = r-stringr
+	optdepends = r-biocstyle
+	optdepends = r-knitr
+	optdepends = r-rmarkdown
+	source = https://bioconductor.org/packages/release/bioc/src/contrib/GeneStructureTools_1.34.0.tar.gz
+	sha256sums = 39ce41acf4487b1b040cb96ed7ebcac8d0d353c603c2e3a2e5bdcea7815aeb4a
+
+pkgname = r-genestructuretools

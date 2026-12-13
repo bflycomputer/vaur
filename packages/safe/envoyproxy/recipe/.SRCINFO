@@ -1,0 +1,16 @@
+pkgbase = envoyproxy
+	pkgdesc = A high performance, open source, general RPC framework that puts mobile and HTTP/2 first.
+	pkgver = 1.38.0
+	pkgrel = 1
+	url = https://envoyproxy.io
+	arch = i686
+	arch = x86_64
+	license = Apache2
+	makedepends = bazelisk
+	makedepends = git
+	makedepends = ncurses5-compat-libs
+	makedepends = lsb-release
+	source = https://github.com/envoyproxy/envoy/archive/v1.38.0.tar.gz
+	sha512sums = a9afec52355104630c088f1c91b8b45993e1c73c9bae7f8afdc614cc2ca3422595dff82c5f0b9c2a2ff356f8f31953d2b570b9c007e0bc64cab1f167d7e3bae7
+
+pkgname = envoyproxy

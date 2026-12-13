@@ -1,0 +1,20 @@
+pkgbase = codex-switcher-bin
+	pkgdesc = A multi-account manager for OpenAI Codex CLI
+	pkgver = 0.2.25
+	pkgrel = 1
+	url = https://github.com/Lampese/codex-switcher
+	arch = x86_64
+	license = MIT
+	depends = webkit2gtk-4.1
+	depends = gtk3
+	depends = openssl-3
+	provides = codex-switcher
+	conflicts = codex-switcher
+	conflicts = codex-switcher-git
+	options = !strip
+	source = codex-switcher-0.2.25.deb::https://github.com/Lampese/codex-switcher/releases/download/v0.2.25/Codex.Switcher_0.2.25_amd64.deb
+	source = LICENSE-0.2.25::https://raw.githubusercontent.com/Lampese/codex-switcher/v0.2.25/LICENSE
+	sha256sums = f3144acd978a5699cea4a09612cd2db9b1ab5f33d3f5b2ff07cbc5322fa2d654
+	sha256sums = 538d73a8b1861422ad06eccfd5dc9677907f4aeee419eccb8eec13643d3f6abd
+
+pkgname = codex-switcher-bin

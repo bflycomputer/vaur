@@ -1,0 +1,19 @@
+pkgbase = mx-locale
+	pkgdesc = GUI configuration tool for locales
+	pkgver = 26.12
+	pkgrel = 1
+	url = https://github.com/MX-Linux/mx-locale
+	arch = x86_64
+	arch = i686
+	license = GPL-3.0-or-later
+	makedepends = cmake
+	makedepends = ninja
+	makedepends = qt6-tools
+	depends = glibc
+	depends = qt6-base
+	depends = polkit
+	options = !debug
+	source = https://github.com/MX-Linux/mx-locale/archive/refs/tags/26.12.tar.gz
+	sha256sums = 74d986df38cfdf4e5032ada6341a1ff25a507c9c794731e57459f75f00b075c9
+
+pkgname = mx-locale

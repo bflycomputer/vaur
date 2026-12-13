@@ -1,0 +1,23 @@
+pkgbase = felixweb-ide-bin
+	pkgdesc = FelixWeb IDE — desktop IDE for the FelixWeb language (prebuilt binary for arch)
+	pkgver = 1.0.1
+	pkgrel = 1
+	url = https://github.com/benzenma123/felixweb-ide
+	arch = x86_64
+	license = MIT
+	depends = nss
+	depends = libxtst
+	depends = gtk3
+	depends = libxss
+	depends = alsa-lib
+	depends = at-spi2-atk
+	depends = libdrm
+	depends = mesa
+	depends = xdg-utils
+	depends = xdg-user-dirs
+	provides = felixweb-ide
+	conflicts = felixweb-ide
+	source_x86_64 = felixweb-ide-bin-1.0.1.tar.gz::https://github.com/benzenma123/felixweb-ide/releases/download/v1.0.1/felixweb-ide-1.0.1.tar.gz
+	sha256sums_x86_64 = a5dcce94cfd37f6f67924101c1b97c5c37ffd4c1d139f151c42cf53fbcef5979
+
+pkgname = felixweb-ide-bin

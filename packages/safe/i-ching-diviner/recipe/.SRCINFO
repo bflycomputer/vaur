@@ -1,0 +1,19 @@
+pkgbase = i-ching-diviner
+	pkgdesc = I Ching oracle with AI interpretations of hexagrams.
+	pkgver = 1.0.4
+	pkgrel = 2
+	url = https://github.com/alamahant/IChingDiviner
+	arch = i686
+	arch = x86_64
+	arch = aarch64
+	license = GPL-3.0-only
+	makedepends = cmake
+	makedepends = ninja
+	makedepends = qt6-tools
+	depends = qt6-base
+	depends = qt6-multimedia
+	depends = qt6-svg
+	source = i-ching-diviner-1.0.4.tar.gz::https://github.com/alamahant/IChingDiviner/archive/refs/tags/v1.0.4.tar.gz
+	sha256sums = 446effd6d0ac20f8ba5c7b682217405ad985e3f5ea7b2f4b88edbaca97ab9dc0
+
+pkgname = i-ching-diviner

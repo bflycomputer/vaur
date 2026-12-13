@@ -1,0 +1,18 @@
+pkgbase = aethertune-bin
+	pkgdesc = A terminal-based internet radio player with real-time audio visualization, built in Rust
+	pkgver = 0.12.1
+	pkgrel = 1
+	url = https://github.com/nevermore23274/AetherTune
+	arch = x86_64
+	license = MIT
+	depends = mpv
+	depends = libpulse
+	optdepends = pipewire-pulse: PipeWire-based audio capture for visualizer
+	optdepends = pulseaudio: PulseAudio-based audio capture for visualizer
+	provides = aethertune
+	conflicts = aethertune
+	conflicts = aethertune-git
+	source = aethertune-bin-0.12.1.tar.gz::https://github.com/nevermore23274/AetherTune/releases/download/v0.12.1/AetherTune-v0.12.1-linux-x86_64.tar.gz
+	sha256sums = 1682ba4d3459af8575dd19d43704f955c2c6016e928a60797fb3eaa0f5d643c8
+
+pkgname = aethertune-bin

@@ -1,0 +1,16 @@
+pkgbase = ocaml-lo
+	pkgdesc = OCaml bindings for LO library
+	pkgver = 0.2.1
+	pkgrel = 1
+	url = https://github.com/savonet/ocaml-lo
+	arch = x86_64
+	license = LicenseRef-LGPL2.1-with-linking-exception
+	makedepends = dune
+	makedepends = ocaml-findlib
+	depends = ocaml
+	depends = liblo
+	options = !strip
+	source = https://github.com/savonet/ocaml-lo/archive/v0.2.1.tar.gz
+	sha256sums = 6a85c0b9fc8ae28c021c3a0288d28d14b87744d4b69420e74fff520adee84cc8
+
+pkgname = ocaml-lo

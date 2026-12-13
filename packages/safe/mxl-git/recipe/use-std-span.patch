@@ -1,0 +1,21 @@
+diff --git a/tools/mxl-info/main.cpp b/tools/mxl-info/main.cpp
+index 00dd3706..3c437faa 100644
+--- a/tools/mxl-info/main.cpp
++++ b/tools/mxl-info/main.cpp
+@@ -15,7 +15,6 @@
+ #include <CLI/CLI.hpp>
+ #include <fmt/color.h>
+ #include <fmt/format.h>
+-#include <gsl/span>
+ #include <picojson/wrapper.h>
+ #include <mxl/flow.h>
+ #include <mxl/flowinfo.h>
+@@ -202,7 +201,7 @@ namespace
+ 
+         std::ostream& operator<<(std::ostream& os, mxlFlowInfo const& info)
+         {
+-            auto const span = uuids::span<std::uint8_t, sizeof info.config.common.id>{
++            auto const span = std::span<std::uint8_t, sizeof info.config.common.id>{
+                 const_cast<std::uint8_t*>(info.config.common.id), sizeof info.config.common.id};
+             auto const id = uuids::uuid(span);
+             os << "- Flow [" << uuids::to_string(id) << ']' << '\n'

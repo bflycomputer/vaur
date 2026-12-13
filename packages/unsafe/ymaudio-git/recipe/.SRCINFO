@@ -1,0 +1,21 @@
+pkgbase = ymaudio-git
+	pkgdesc = Yandex.Music CLI Audio Player (git version)
+	pkgver = r21.f7ab2ee
+	pkgrel = 1
+	url = https://apps.sdore.me/YMAudio
+	arch = any
+	license = LGPL3
+	makedepends = git
+	makedepends = python-build
+	depends = python-yandex-music-api
+	depends = python-vlc
+	depends = python-scurses
+	depends = python-sutils
+	depends = python-scimg
+	optdepends = dbus-python: for MPRIS support
+	optdepends = python-gobject: for MPRIS support
+	optdepends = python-notify2: for playback notifications when MPRIS is not available
+	source = git+https://apps.sdore.me/YMAudio.git
+	sha256sums = SKIP
+
+pkgname = ymaudio-git

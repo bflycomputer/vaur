@@ -1,0 +1,18 @@
+pkgbase = mesonfe
+	pkgdesc = PyQt5 GUI frontend for the Meson build system
+	pkgver = 0.1.2
+	pkgrel = 1
+	url = https://github.com/andy5995/mesonfe
+	arch = any
+	license = GPL-3.0-or-later
+	checkdepends = python-pytest
+	checkdepends = ruff
+	makedepends = gettext
+	depends = hicolor-icon-theme
+	depends = meson
+	depends = python-platformdirs
+	depends = python-pyqt5
+	source = mesonfe-0.1.2.tar.gz::https://github.com/andy5995/mesonfe/archive/refs/tags/v0.1.2.tar.gz
+	sha256sums = 236b49bb476e44f4085b2b8192b2e5c200991cbc1d659a32bd65e65b2d344b2c
+
+pkgname = mesonfe

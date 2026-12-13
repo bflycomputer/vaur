@@ -1,0 +1,19 @@
+pkgbase = bkmr
+	pkgdesc = A Unified CLI Tool for Bookmark, Snippet, and Knowledge Management
+	pkgver = 8.10.1
+	pkgrel = 1
+	url = https://github.com/sysid/bkmr
+	arch = x86_64
+	arch = i686
+	arch = aarch64
+	arch = arm
+	license = BSD-3-Clause
+	makedepends = cargo
+	depends = glibc
+	depends = libgcc
+	depends = openssl
+	options = !lto
+	source = bkmr-8.10.1.tar.gz::https://github.com/sysid/bkmr/archive/v8.10.1.tar.gz
+	sha256sums = 1dde97ef2a413690a05eb14137d243a3757b6aeccfe864d23ad8fc5400758c8d
+
+pkgname = bkmr

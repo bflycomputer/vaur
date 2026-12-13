@@ -1,0 +1,14 @@
+pkgbase = joker
+	pkgdesc = Small Clojure interpreter, linter, and formatter
+	pkgver = 1.10.0
+	pkgrel = 1
+	url = https://github.com/candid82/joker
+	arch = x86_64
+	arch = aarch64
+	license = EPL-1.0
+	makedepends = go
+	depends = glibc
+	source = joker-1.10.0.tar.gz::https://github.com/candid82/joker/archive/v1.10.0.tar.gz
+	sha256sums = cdb2878f1a6b46fe0ed54dc4296dfae0e4ac9a3fa1b7e842e12b8b5b703f3949
+
+pkgname = joker

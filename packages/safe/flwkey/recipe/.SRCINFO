@@ -1,0 +1,23 @@
+pkgbase = flwkey
+	pkgdesc = Ham Radio / Morse Code - WinKeyer CW Interface control & logbook
+	pkgver = 1.2.4
+	pkgrel = 1
+	url = https://sourceforge.net/projects/fldigi/files/flwkey/
+	arch = i686
+	arch = x86_64
+	license = GPL-2.0-only
+	makedepends = autoconf
+	makedepends = automake
+	makedepends = pkg-config
+	depends = fltk
+	depends = flxmlrpc
+	depends = hamradio-menus
+	optdepends = fldigi: for digital mode interface
+	source = http://downloads.sourceforge.net/project/fldigi/flwkey/flwkey-1.2.4.tar.gz
+	source = http://downloads.sourceforge.net/project/fldigi/flwkey/flwkey-help.zip
+	md5sums = 9a8402e85a872262b6ee5b1801126bac
+	md5sums = 48430b102ce571866f69a5b1296b9d28
+	sha256sums = e36e86788d7543261cd8f809b4e127d62df5578a39660353c0c0e6d1a4f7c09d
+	sha256sums = 9ddf00109347fe737d26a3d85929e12de658a9bb6c4ecbcb02f4f41bfa6956ab
+
+pkgname = flwkey

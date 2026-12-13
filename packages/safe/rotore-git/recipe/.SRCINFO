@@ -1,0 +1,23 @@
+pkgbase = rotore-git
+	pkgdesc = Magnetic download tool based on Electron + VUE3 + WEBTORRENT (with tracking function).(Use system-wide electron)
+	pkgver = 1.0.2.r5.gf874fe1
+	pkgrel = 1
+	url = https://github.com/LinneRELLa/ROTORE
+	arch = any
+	license = LicenseRef-unknown
+	makedepends = npm
+	makedepends = nvm
+	makedepends = git
+	makedepends = curl
+	makedepends = gendesk
+	makedepends = jq
+	depends = electron34
+	depends = python
+	provides = rotore=1.0.2
+	conflicts = rotore
+	source = rotore.git::git+https://github.com/LinneRELLa/ROTORE.git
+	source = rotore.sh
+	sha256sums = SKIP
+	sha256sums = 31ad33b633744f5361abd964be306cea53ae1050e760c787115f7eca60045ae6
+
+pkgname = rotore-git

@@ -1,0 +1,22 @@
+pkgbase = inky
+	pkgdesc = Editor for ink: inkle's narrative scripting language
+	pkgver = 0.15.2
+	pkgrel = 1
+	url = http://www.inklestudios.com/ink
+	arch = x86_64
+	license = MIT
+	makedepends = npm
+	depends = icu
+	depends = electron
+	optdepends = mono: for exporting to web and JSON
+	provides = inky
+	conflicts = inky-bin
+	options = !strip
+	source = inky-0.15.2.tar.gz::https://github.com/inkle/inky/archive/refs/tags/0.15.2.tar.gz
+	source = inky-0.15.2.png::https://github.com/inkle/inky/raw/0.15.2/resources/Icon1024.png
+	source = inky.desktop
+	sha512sums = 51a603539ac4e16f40948d51abee6f510df19dec43432107a7a521bac6699f81cf88ac1cc88d8d281c7824cbb23386977ec419a54c8ae170c7343c437e61a6bc
+	sha512sums = 9b88362b61635a2328bd2439aaeca7b26875e158b3c15f7317d0f0f26306891f48d147cd1d63602e36ee249880c0b500397a20cdff14e090a699925f37e18ef9
+	sha512sums = 84fd0f87bfdf5e1fd6df5f9e253e3aa71373b9ad28a1d027522eceb6cf94a9a370ef239bfe0738ce64efabb3685945fc40c054265418b0a639e26e4213211481
+
+pkgname = inky

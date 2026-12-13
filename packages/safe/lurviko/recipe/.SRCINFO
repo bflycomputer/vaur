@@ -1,0 +1,74 @@
+pkgbase = lurviko
+	pkgdesc = Qt Quick file manager with media libraries, cloud storage and an encrypted vault
+	pkgver = 1.7.2
+	pkgrel = 1
+	url = https://github.com/G-grbz/Lurviko
+	install = lurviko.install
+	arch = x86_64
+	license = GPL-3.0-or-later
+	license = CC-BY-4.0
+	checkdepends = git
+	checkdepends = python
+	checkdepends = python-pytest
+	checkdepends = python-cryptography
+	checkdepends = breeze-icons
+	checkdepends = desktop-file-utils
+	checkdepends = libarchive
+	checkdepends = 7zip
+	checkdepends = ttf-dejavu
+	checkdepends = dbus
+	checkdepends = mesa
+	checkdepends = xorg-server-xvfb
+	checkdepends = xorg-xauth
+	makedepends = cmake>=3.21
+	makedepends = extra-cmake-modules
+	makedepends = ninja
+	makedepends = zig
+	depends = gcc-libs
+	depends = glibc
+	depends = qt6-base>=6.8
+	depends = qt6-declarative>=6.8
+	depends = qt6-multimedia>=6.8
+	depends = qt6-networkauth>=6.8
+	depends = qt6-svg>=6.8
+	depends = kio
+	depends = kservice
+	depends = kwallet
+	depends = kiconthemes
+	depends = karchive
+	depends = kwindowsystem
+	depends = kcoreaddons
+	depends = openssl>=3.2
+	depends = ffmpeg
+	depends = hicolor-icon-theme
+	optdepends = git: repository management, synchronization and status badges
+	optdepends = samba: folder sharing in Properties, Samba password and share status
+	optdepends = udisks2: mounting disk images (ISO, IMG, SquashFS, ...) from the context menu
+	optdepends = qemu-img: mounting qcow2, VMDK, VDI, VHD and VHDX images (qemu-nbd)
+	optdepends = python-cryptography: standalone vault recovery tool
+	optdepends = qt6-wayland: Wayland desktop sessions
+	optdepends = qt6-imageformats: additional image formats
+	optdepends = ffmpegthumbnailer: video thumbnails
+	optdepends = poppler: PDF thumbnails
+	optdepends = kimageformats: HEIC, AVIF, JXL, PSD, KRA, XCF and camera RAW thumbnails
+	optdepends = ghostscript: PostScript and EPS thumbnails
+	optdepends = djvulibre: DjVu thumbnails
+	optdepends = 7zip: additional archive extraction formats
+	optdepends = libarchive: creating ZIP, 7z and tar archives
+	optdepends = squashfs-tools: AppImage icon previews
+	optdepends = mkvtoolnix-cli: Matroska subtitle extraction
+	optdepends = python: optional AI subtitle workers
+	optdepends = python-pip: installing optional AI worker dependencies in the user cache
+	optdepends = python-certifi: optional subtitle worker HTTPS support
+	optdepends = python-numpy: optional subtitle worker audio processing
+	optdepends = python-pillow: optional media worker artwork processing
+	optdepends = breeze-icons: fallback icon theme
+	optdepends = kio-extras: additional network and filesystem protocols (SFTP, SMB, ...)
+	optdepends = avahi: finding SSH/SFTP servers on the local network
+	optdepends = kio-admin: authenticated administrator locations
+	optdepends = polkit: administrator authentication for permissions, Samba password and share status
+	optdepends = xdg-desktop-portal: optional system-wide native Open/Save dialogs
+	source = Lurviko-1.7.2-1.tar::https://github.com/G-grbz/Lurviko/releases/download/v1.7.2/Lurviko-1.7.2.tar
+	sha256sums = 806d443f78f65710a546c805fcbf2a737c066ddfea7d44c93a17d1c58ac2ed2d
+
+pkgname = lurviko

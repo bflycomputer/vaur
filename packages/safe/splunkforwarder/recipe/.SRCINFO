@@ -1,0 +1,27 @@
+pkgbase = splunkforwarder
+	pkgdesc = Splunk Universal Forwarder
+	pkgver = 10.6.1.1
+	pkgrel = 2
+	epoch = 3
+	url = https://www.splunk.com/
+	install = splunkforwarder.install
+	arch = x86_64
+	arch = aarch64
+	license = custom
+	conflicts = splunk
+	options = !strip
+	options = libtool
+	options = staticlibs
+	options = !zipman
+	source = splunkforwarder.service
+	source = splunkforwarder.sysusers
+	source = splunkforwarder.tmpfiles
+	sha256sums = a2e28b83efc9a390c490ae26f991eee99d7e122c6278b581b457c8b81757a9bc
+	sha256sums = 27d1d172add8c64a275ec3356f0fa0b9d56036a7e64b7b882e066a67f6173b5b
+	sha256sums = bca1b7720a827973f1c959cb78d788324f47dd6fcfc03bf4452c457f2d044db5
+	source_x86_64 = https://download.splunk.com/products/universalforwarder/releases/10.6.1.1/linux/splunkforwarder-10.6.1.1-b2ae2962645c-linux-amd64.tgz
+	sha256sums_x86_64 = 4ecc838e054628692269156723ab2427fb757687c335ae1dbad2fb6ed5686aa8
+	source_aarch64 = https://download.splunk.com/products/universalforwarder/releases/10.6.1.1/linux/splunkforwarder-10.6.1.1-b2ae2962645c-linux-arm64.tgz
+	sha256sums_aarch64 = 28bb63601e669fb26881bcd16b11f926c2b35f2c6f5484b69827cddadb284bfb
+
+pkgname = splunkforwarder

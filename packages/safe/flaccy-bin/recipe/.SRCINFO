@@ -1,0 +1,24 @@
+pkgbase = flaccy-bin
+	pkgdesc = Lossless music player with gapless playback and Last.fm scrobbling (GTK4/libadwaita)
+	pkgver = 2.3.0
+	pkgrel = 1
+	url = https://github.com/guitaripod/flaccy
+	arch = x86_64
+	license = GPL-3.0-only
+	depends = gtk4
+	depends = libadwaita
+	depends = gstreamer
+	depends = gst-plugins-base
+	depends = gst-plugins-good
+	depends = gst-libav
+	optdepends = yt-dlp: music video mode and the Downloads page
+	optdepends = ffmpeg: lyric videos, tagging downloads and aligning music videos to your audio
+	optdepends = ollama: lets a local model break ties when picking a music video
+	provides = flaccy
+	conflicts = flaccy
+	options = !strip
+	options = !debug
+	source = https://github.com/guitaripod/flaccy/releases/download/linux-v2.3.0/flaccy-linux-x86_64.tar.gz
+	sha256sums = ebe4a1babf0906feeceedc9185d3a2580aa64202d0fa418227efb2050ca44ffa
+
+pkgname = flaccy-bin

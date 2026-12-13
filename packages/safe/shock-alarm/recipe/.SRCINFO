@@ -1,0 +1,15 @@
+pkgbase = shock-alarm
+	pkgdesc = A flutter app for controlling OpenShock devices
+	pkgver = 0.4.9
+	pkgrel = 1
+	url = https://codeberg.org/Kaiya/ShockAlarmApp
+	arch = x86_64
+	license = GPL3
+	depends = gtk3
+	depends = libnotify
+	depends = libsystemd
+	depends = xdg-utils
+	source = https://codeberg.org/Kaiya/ShockAlarmApp/releases/download/0.4.9-1/shock_alarm_linux_x64.tar.gz
+	sha256sums = e28312a6fcefa889fd0d8fdaa9a90f91783ff3d4c422301690052d4512eb9450
+
+pkgname = shock-alarm

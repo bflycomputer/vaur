@@ -1,0 +1,23 @@
+pkgbase = sigye-bin
+	pkgdesc = A beautiful terminal clock with ASCII art fonts
+	pkgver = 0.7.0
+	pkgrel = 1
+	url = https://github.com/am2rican5/sigye
+	arch = x86_64
+	arch = aarch64
+	license = MIT
+	depends = glibc
+	depends = libgcc
+	provides = sigye
+	conflicts = sigye
+	options = !strip
+	source = README-0.7.0.md::https://raw.githubusercontent.com/am2rican5/sigye/v0.7.0/README.md
+	source = LICENSE-0.7.0::https://raw.githubusercontent.com/am2rican5/sigye/v0.7.0/LICENSE
+	sha256sums = 2079e1f6e823cedd33ec9575b99820150e759a354964c815041c8ee96741a320
+	sha256sums = 679f179395bbc24603397c0676553b4ffc57aa64eea701d565a3b8421fc13a1b
+	source_x86_64 = sigye-x86_64-0.7.0.tgz::https://github.com/am2rican5/sigye/releases/download/v0.7.0/sigye-x86_64-unknown-linux-gnu.tar.gz
+	sha256sums_x86_64 = 1e5dd69d63283e849a24370a93acd92c8f1622f07e300312d4a2afe246ce4557
+	source_aarch64 = sigye-aarch64-0.7.0.tgz::https://github.com/am2rican5/sigye/releases/download/v0.7.0/sigye-aarch64-unknown-linux-gnu.tar.gz
+	sha256sums_aarch64 = 08de28e43a07ad26b38a30eda70eba4a4aec38ffee0165302821a9aa12ecab55
+
+pkgname = sigye-bin

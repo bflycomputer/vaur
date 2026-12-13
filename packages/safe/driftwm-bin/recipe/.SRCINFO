@@ -1,0 +1,19 @@
+pkgbase = driftwm-bin
+	pkgdesc = Trackpad-first infinite canvas Wayland compositor - Prebuilt binary distribution
+	pkgver = 0.22.1
+	pkgrel = 1
+	url = https://github.com/malbiruk/driftwm
+	arch = x86_64
+	license = GPL-3.0-or-later
+	depends = libdisplay-info
+	depends = libinput
+	depends = seatd
+	depends = mesa
+	depends = libxkbcommon
+	provides = driftwm=0.22.1
+	conflicts = driftwm
+	noextract = driftwm-linux-x86_64.tar.gz
+	source = https://github.com/qofqoflop/driftwm-bin/releases/download/v0.22.1/driftwm-linux-x86_64.tar.gz
+	sha256sums = b9ba5dfe7035d9bd600782432d92288cbb88fe7bb36dc290bfe9403dd5a8b5cd
+
+pkgname = driftwm-bin

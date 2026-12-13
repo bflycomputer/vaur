@@ -1,0 +1,17 @@
+pkgbase = versitygw
+	pkgdesc = S3 object storage server for a filesystem
+	pkgver = 1.12.0
+	pkgrel = 1
+	url = https://github.com/versity/versitygw
+	arch = x86_64
+	arch = aarch64
+	license = Apache-2.0
+	makedepends = go
+	depends = glibc
+	depends = bash
+	backup = etc/versitygw.d/example.conf
+	backup = etc/versitygw.d/example-iam.conf
+	source = versitygw-1.12.0.tar.gz::https://github.com/versity/versitygw/archive/refs/tags/v1.12.0.tar.gz
+	sha256sums = e6d0d149767e2b11862ebaec16f785f480ba2e423a60f16f2134fd941d7d6cf4
+
+pkgname = versitygw

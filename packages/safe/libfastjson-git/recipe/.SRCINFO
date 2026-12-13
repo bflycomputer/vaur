@@ -1,0 +1,16 @@
+pkgbase = libfastjson-git
+	pkgdesc = A performance-focused json library for C
+	pkgver = 1.2609.0.r2.g2c76164
+	pkgrel = 1
+	url = https://github.com/rsyslog/libfastjson
+	arch = x86_64
+	arch = i686
+	arch = aarch64
+	arch = armv7h
+	license = GPL
+	provides = libfastjson
+	conflicts = libfastjson
+	source = git+https://github.com/rsyslog/libfastjson
+	b2sums = SKIP
+
+pkgname = libfastjson-git

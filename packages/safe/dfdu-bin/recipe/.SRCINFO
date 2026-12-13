@@ -1,0 +1,18 @@
+pkgbase = dfdu-bin
+	pkgdesc = Disk usage browser for the terminal
+	pkgver = 0.6.1
+	pkgrel = 1
+	url = https://github.com/jordond/dfdu
+	arch = x86_64
+	arch = aarch64
+	license = MIT
+	provides = dfdu
+	conflicts = dfdu
+	options = !debug
+	options = !strip
+	source_x86_64 = https://github.com/jordond/dfdu/releases/download/v0.6.1/dfdu-x86_64-unknown-linux-musl.tar.xz
+	sha256sums_x86_64 = 7ceb1fc1bca8d47adbd2c70d59a40722b5542d861dda3017e733caa25016f0b3
+	source_aarch64 = https://github.com/jordond/dfdu/releases/download/v0.6.1/dfdu-aarch64-unknown-linux-musl.tar.xz
+	sha256sums_aarch64 = aacb0f998fffc53e12770aa3c4527b6e58ac767ae34f384ae44edebbe6fc1369
+
+pkgname = dfdu-bin

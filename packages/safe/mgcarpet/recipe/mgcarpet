@@ -1,0 +1,9 @@
+#!/bin/bash -eu
+
+readonly DATA_DIR="${XDG_DATA_HOME:-${HOME}/.local/share}/mgcarpet"
+
+export MGC_CONFIG_DIR="${XDG_CONFIG_HOME:-${HOME}/.config}/mgcarpet"
+export MGC_GAMEDATA="${DATA_DIR}/gamedata"
+export MGC_SAVES_DIR="${DATA_DIR}/saves"
+export MGC_BAKED_DIR="${XDG_CACHE_HOME:-${HOME}/.cache}/mgcarpet"
+exec /usr/lib/mgcarpet/mgcarpet "$@"

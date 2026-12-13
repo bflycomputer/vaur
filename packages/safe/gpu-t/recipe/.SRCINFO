@@ -1,0 +1,23 @@
+pkgbase = gpu-t
+	pkgdesc = A lightweight GPU-Z clone for Linux
+	pkgver = 0.2.2
+	pkgrel = 1
+	url = https://github.com/lseurttyuu/GPU-T
+	arch = x86_64
+	license = MIT
+	makedepends = desktop-file-utils
+	makedepends = dotnet-sdk-10.0
+	depends = clinfo
+	depends = dotnet-runtime-10.0
+	depends = fontconfig
+	depends = libva-utils
+	depends = mesa-utils
+	depends = pciutils
+	depends = vulkan-tools
+	optdepends = opencl-driver: packaged OpenCL driver
+	optdepends = opengl-driver: packaged OpenGL driver
+	optdepends = vulkan-driver: packaged Vulkan driver
+	source = GPU-T-0.2.2.tar.gz::https://github.com/lseurttyuu/GPU-T/archive/refs/tags/v0.2.2.tar.gz
+	sha256sums = 0576cc86d51b5c5e93f6ea34a6b262bfa100880614a55aff5f40486d5e31ec51
+
+pkgname = gpu-t

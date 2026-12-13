@@ -1,0 +1,43 @@
+pkgbase = qdigidoc4
+	pkgdesc = DigiDoc4 Client is an application for digitally signing and encrypting documents; the software includes functionality to manage Estonian ID-card - change pin codes, update certificates etc.
+	pkgver = 4.12.0.0.r52.ge372090
+	pkgrel = 1
+	url = https://www.id.ee/
+	arch = x86_64
+	license = LGPL-2.1-or-later
+	makedepends = git
+	makedepends = cmake
+	makedepends = gettext
+	makedepends = flatbuffers
+	makedepends = qt6-tools
+	makedepends = qt6-translations
+	depends = zlib
+	depends = openssl
+	depends = libdigidocpp>=4.6.0
+	depends = libldap
+	depends = pcsclite
+	depends = opensc
+	depends = qt6-base
+	depends = qt6-svg
+	depends = hicolor-icon-theme
+	optdepends = ccid: Smart Card support
+	optdepends = python-nautilus: Nautilus Extension
+	source = qdigidoc4-4.12.0.0.r52.ge372090::git+https://github.com/open-eid/DigiDoc4-Client.git?#commit=e372090
+	source = open-eid-common::git+https://github.com/open-eid/qt-common.git
+	source = open-eid-libcdoc::git+https://github.com/open-eid/libcdoc.git
+	source = eu-lotl.xml-4.12.0.0.r52.ge372090::https://ec.europa.eu/tools/lotl/eu-lotl.xml
+	source = EE.xml-4.12.0.0.r52.ge372090::https://sr.riik.ee/tsl/estonian-tsl.xml
+	source = config.json-4.12.0.0.r52.ge372090::https://id.eesti.ee/config.json
+	source = config.rsa-4.12.0.0.r52.ge372090::https://id.eesti.ee/config.rsa
+	source = config.pub-4.12.0.0.r52.ge372090::https://id.eesti.ee/config.pub
+	validpgpkeys = D1EBC666EFCBFBD3CFC2EBAA90C0B5E75C3B195D
+	sha256sums = 47ab67de755f770180b7ea661c8f00f655fed47952bf006822715fae5a5bbcf3
+	sha256sums = SKIP
+	sha256sums = SKIP
+	sha256sums = SKIP
+	sha256sums = SKIP
+	sha256sums = SKIP
+	sha256sums = SKIP
+	sha256sums = SKIP
+
+pkgname = qdigidoc4

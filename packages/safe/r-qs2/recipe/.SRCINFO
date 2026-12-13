@@ -1,0 +1,21 @@
+pkgbase = r-qs2
+	pkgdesc = Efficient Serialization of R Objects
+	pkgver = 0.5.0
+	pkgrel = 1
+	url = https://cran.r-project.org/package=qs2
+	arch = x86_64
+	license = GPLv3
+	makedepends = gcc-fortran
+	depends = r
+	depends = r-charport
+	depends = r-rcpp
+	depends = r-rcppparallel
+	optdepends = r-data.table
+	optdepends = r-dplyr
+	optdepends = r-knitr
+	optdepends = r-rmarkdown
+	optdepends = r-stringi
+	source = https://cran.r-project.org/src/contrib/qs2_0.5.0.tar.gz
+	sha256sums = c67a7b872d25a84a9149f4f5cea39ef494479ab68fed98d0ce69c6a9674abbf6
+
+pkgname = r-qs2

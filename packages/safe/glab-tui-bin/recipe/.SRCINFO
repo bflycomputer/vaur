@@ -1,0 +1,23 @@
+pkgbase = glab-tui-bin
+	pkgdesc = A terminal user interface (TUI) for GitLab/GitHub, built on top of glab/gh.
+	pkgver = 0.10.0
+	pkgrel = 1
+	url = https://github.com/rcieri/glab-tui
+	arch = x86_64
+	arch = aarch64
+	license = MIT
+	depends = github-cli
+	depends = glab
+	provides = glab-tui
+	conflicts = glab-tui
+	options = !strip
+	source = README-0.10.0.md::https://raw.githubusercontent.com/rcieri/glab-tui/v0.10.0/README.md
+	source = LICENSE-0.10.0::https://raw.githubusercontent.com/rcieri/glab-tui/v0.10.0/LICENSE.md
+	sha256sums = b42333141dbbd31c9732740ba77f31858360946e1bc3f6219349cddc4d606fda
+	sha256sums = 2c646a32a456e9806f205883e28aaaef78bc308ddad1f7e15ab9874753bbe203
+	source_x86_64 = glab-tui-x86_64-0.10.0.tgz::https://github.com/rcieri/glab-tui/releases/download/v0.10.0/glab-tui-linux-amd64-musl.tar.gz
+	sha256sums_x86_64 = 01d211d1855536136df96a76062530dc08a5582498b53b556d69d8283110017e
+	source_aarch64 = glab-tui-aarch64-0.10.0.tgz::https://github.com/rcieri/glab-tui/releases/download/v0.10.0/glab-tui-linux-arm64-musl.tar.gz
+	sha256sums_aarch64 = 51bc7262efbf0d36034d498cad489401e514f0c795f35455c15fe68b8680cc3b
+
+pkgname = glab-tui-bin

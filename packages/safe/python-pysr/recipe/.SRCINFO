@@ -1,0 +1,22 @@
+pkgbase = python-pysr
+	pkgdesc = Simple and efficient symbolic regression
+	pkgver = 2.7.3
+	pkgrel = 1
+	url = https://github.com/MilesCranmer/PySR
+	arch = x86_64
+	license = Apache-2.0
+	checkdepends = python-pytest
+	checkdepends = python-nbval
+	makedepends = python-build
+	makedepends = python-installer
+	makedepends = python-hatchling
+	depends = python-sympy
+	depends = python-pandas
+	depends = python-scikit-learn
+	depends = python-juliacall
+	depends = python-click
+	depends = python-typing_extensions
+	source = PySR-2.7.3.tar.gz::https://github.com/MilesCranmer/PySR/archive/v2.7.3.tar.gz
+	sha512sums = 5edd0d21bcb40fd33776e1cd2cb9e656c052f38c340fbdfa2006501a1dc32bc5d4e19c6f36414a8ef57a8ecefb185be2015e005a6e3d4f93340cd904b4f5338d
+
+pkgname = python-pysr

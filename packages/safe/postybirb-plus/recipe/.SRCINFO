@@ -1,0 +1,20 @@
+pkgbase = postybirb-plus
+	pkgdesc = An application that helps artists post art and other multimedia to multiple websites more quickly. Postybirb plus version (Client/Server).
+	pkgver = 3.1.77
+	pkgrel = 1
+	url = https://www.postybirb.com
+	arch = any
+	license = BSD-3-Clause
+	makedepends = npm
+	makedepends = nvm
+	makedepends = git
+	makedepends = gendesk
+	makedepends = yarn
+	makedepends = jq
+	depends = electron19
+	source = postybirb-plus-3.1.77.tar.gz::https://github.com/mvdicarlo/postybirb-plus/archive/refs/tags/v3.1.77.tar.gz
+	source = postybirb-plus.sh
+	sha256sums = 1fde5f99ce6a793a556437b75c3570861c472664dd48c4296fa6aeae34b2f1be
+	sha256sums = dfcd6603d29c7b8d88e019b517a2e5c1a7b5ab905a0961a8b81adfa508b258b8
+
+pkgname = postybirb-plus

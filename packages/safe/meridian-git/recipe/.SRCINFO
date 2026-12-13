@@ -1,0 +1,17 @@
+pkgbase = meridian-git
+	pkgdesc = Use your Claude Max subscription with OpenCode, OpenClaw, Pi, Droid, Aider, Crush, Cline.
+	pkgver = 1.60.0.r40.g54fce0b
+	pkgrel = 1
+	url = https://github.com/rynfar/meridian
+	install = meridian-git.install
+	arch = any
+	license = MIT
+	makedepends = bun
+	makedepends = git
+	depends = nodejs
+	provides = meridian
+	conflicts = meridian
+	source = meridian::git+https://github.com/Nowaker/meridian.git#branch=feat/active-priority-and-limit-detection
+	sha512sums = SKIP
+
+pkgname = meridian-git

@@ -1,0 +1,14 @@
+pkgbase = ca-certificates-russian-root
+	pkgdesc = Russian root certificates
+	pkgver = 20260804
+	pkgrel = 1
+	url = https://gu-st.ru
+	arch = any
+	license = unknown
+	depends = ca-certificates-utils
+	source = https://gu-st.ru/content/lending/russian_trusted_sub_ca_pem.zip
+	source = https://gu-st.ru/content/lending/linux_russian_trusted_root_ca_pem.zip
+	sha256sums = 35d8ce3ed079b1cd3a1650bf2ed2d873eee288799924dbbe128c172b65d3594e
+	sha256sums = ca99ca9b0022ec8b99d5822502cf3f38d4797bdd02cc098996778421d72d7e24
+
+pkgname = ca-certificates-russian-root

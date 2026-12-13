@@ -1,0 +1,20 @@
+pkgbase = python-numba-mpi
+	pkgdesc = Numba @njittable MPI wrappers tested on Linux, macOS and Windows
+	pkgver = 1.6.0
+	pkgrel = 1
+	url = https://github.com/numba-mpi/numba-mpi
+	arch = any
+	license = GPL-3.0-or-later
+	checkdepends = python-pytest
+	checkdepends = python-matplotlib
+	makedepends = python-build
+	makedepends = python-installer
+	makedepends = python-setuptools-scm
+	makedepends = python-wheel
+	depends = python-numba
+	depends = python-mpi4py
+	depends = python-psutil
+	source = numba-mpi-1.6.0.tar.gz::https://github.com/numba-mpi/numba-mpi/archive/v1.6.0.tar.gz
+	sha512sums = 57348d984ec95d6e1bf3f91e5e41fcdfd116078100ed2d5a9a24649732c10a8f25e676728c935b34712865bfc68cd35be38ee43700c56358164581cac8258130
+
+pkgname = python-numba-mpi

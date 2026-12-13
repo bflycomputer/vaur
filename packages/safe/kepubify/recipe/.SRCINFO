@@ -1,0 +1,15 @@
+pkgbase = kepubify
+	pkgdesc = Convert EPUBs into Kobo EPUBs using a command-line tool
+	pkgver = 5.0.0
+	pkgrel = 1
+	url = https://pgaskin.net/kepubify/
+	arch = x86_64
+	license = MIT
+	makedepends = go>=1.26.10
+	depends = glibc
+	conflicts = kepubify-bin
+	options = !lto
+	source = kepubify-5.0.0.tar.gz::https://github.com/pgaskin/kepubify/archive/v5.0.0.tar.gz
+	sha256sums = bd8053d3927440a9bd54022bbda697b937ab0365e55ad70b73c998233e57c030
+
+pkgname = kepubify

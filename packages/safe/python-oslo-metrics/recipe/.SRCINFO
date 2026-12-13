@@ -1,0 +1,27 @@
+pkgbase = python-oslo-metrics
+	pkgdesc = OpenStack library for collecting metrics from Oslo libraries
+	pkgver = 0.13.0
+	pkgrel = 1
+	url = https://opendev.org/openstack/oslo.metrics
+	arch = any
+	license = Apache-2.0
+	checkdepends = python-hacking
+	checkdepends = python-oslotest
+	checkdepends = bandit
+	checkdepends = python-coverage
+	checkdepends = python-stestr
+	makedepends = python-build
+	makedepends = python-installer
+	makedepends = python-setuptools
+	makedepends = python-wheel
+	makedepends = git
+	depends = python
+	depends = python-oslo-utils
+	depends = python-oslo-log
+	depends = python-oslo-config
+	depends = python-prometheus_client
+	depends = python-oslotest
+	source = python-oslo-metrics-0.13.0::git+https://opendev.org/openstack/oslo.metrics.git#tag=0.13.0
+	b2sums = dd7aa384af35e23a2050756ed8cb627ed940ac92ab6d96ea3852779b97934ebbfa7678ada9c3e8c14ebf86f3d6f71c9e1f8754b52bd15d054e0b36be16e8d52d
+
+pkgname = python-oslo-metrics

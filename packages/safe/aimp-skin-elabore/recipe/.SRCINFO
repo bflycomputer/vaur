@@ -1,0 +1,17 @@
+pkgbase = aimp-skin-elabore
+	pkgdesc = AIMP skin: Elabore 2013-11-19 (by Aleksandr009)
+	pkgver = 20261014
+	pkgrel = 1
+	url = https://github.com/badcast/aimpskins
+	arch = any
+	license = custom
+	groups = AIMP_Skins
+	makedepends = libarchive
+	depends = aimp
+	noextract = aimp-skin-elabore-451.archive
+	options = !strip
+	options = !debug
+	source = aimp-skin-elabore-451.archive::https://aimp.ru/?do=catalog.download&id=451
+	sha256sums = SKIP
+
+pkgname = aimp-skin-elabore

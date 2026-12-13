@@ -1,0 +1,16 @@
+pkgbase = riprip
+	pkgdesc = Specialized audio CD-ripper optimized for track recovery
+	pkgver = 0.8.0
+	pkgrel = 1
+	url = https://github.com/Blobfolio/riprip
+	arch = x86_64
+	license = WTFPL
+	makedepends = git
+	makedepends = cargo
+	makedepends = clang
+	depends = glibc
+	depends = libgcc
+	source = git+https://github.com/Blobfolio/riprip.git#tag=v0.8.0
+	sha256sums = 39ad71a6ff19f86ad9acba788d14bf1a0971134b467fc2d687f1b4751cb7d3d4
+
+pkgname = riprip

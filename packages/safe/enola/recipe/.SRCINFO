@@ -1,0 +1,14 @@
+pkgbase = enola
+	pkgdesc = CLI tool to hunt down social media accounts by username across social networks
+	pkgver = 1.0.0
+	pkgrel = 1
+	url = https://github.com/TheYahya/enola
+	arch = x86_64
+	license = MIT
+	makedepends = go
+	provides = enola
+	conflicts = enola
+	source = enola-1.0.0.tar.gz::https://github.com/TheYahya/enola/archive/refs/tags/v1.0.0.tar.gz
+	sha256sums = b5dc8aa505305ccc387ef1ced54a2f356f6c547de38dcefe03ce9533f660aafb
+
+pkgname = enola

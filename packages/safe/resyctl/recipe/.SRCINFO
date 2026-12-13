@@ -1,0 +1,17 @@
+pkgbase = resyctl
+	pkgdesc = Automation-friendly Resy command-line client
+	pkgver = 0.2.4
+	pkgrel = 1
+	url = https://github.com/evanpurkhiser/resyctl
+	arch = x86_64
+	arch = aarch64
+	license = MIT
+	makedepends = cargo
+	depends = glibc
+	depends = gcc-libs
+	options = !lto
+	source = resyctl-0.2.4.tar.gz::https://github.com/evanpurkhiser/resyctl/archive/refs/tags/v0.2.4.tar.gz
+	sha256sums = 90a69d47a7111843c55152bc2083bb7656eebe2205e428b4cb169d299e0b8685
+
+pkgname = resyctl
+

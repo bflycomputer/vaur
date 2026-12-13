@@ -1,0 +1,23 @@
+pkgbase = cmdcreate
+	pkgdesc = Easily create and manage your own custom commands
+	pkgver = 1.4.4
+	pkgrel = 1
+	url = https://github.com/owen-debiasio/cmdcreate
+	arch = x86_64
+	arch = i686
+	arch = aarch64
+	arch = armv7h
+	license = GPL-3.0-or-later
+	makedepends = cargo
+	makedepends = git
+	makedepends = zig
+	makedepends = cargo-zigbuild
+	depends = curl
+	depends = git
+	depends = less
+	provides = cmdcreate
+	conflicts = cmdcreate-git
+	source = cmdcreate-v1.4.4::git+https://github.com/owen-debiasio/cmdcreate.git#tag=v1.4.4
+	sha256sums = SKIP
+
+pkgname = cmdcreate

@@ -1,5 +1,0 @@
-#!/bin/sh
-export INSTALL4J_JAVA_HOME=/usr/lib/jvm/jre25-temurin
-pushd /usr/share/java/downlords-faf-client
-exec ./faf-client "$@"
-popd

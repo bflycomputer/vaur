@@ -1,0 +1,19 @@
+pkgbase = r-filterffpe
+	pkgdesc = FFPE Artificial Chimeric Read Filter for NGS data
+	pkgver = 1.24.0
+	pkgrel = 1
+	url = https://bioconductor.org/packages/FilterFFPE
+	arch = any
+	license = LGPL
+	depends = r
+	depends = r-doparallel
+	depends = r-foreach
+	depends = r-genomicranges
+	depends = r-iranges
+	depends = r-rsamtools
+	depends = r-s4vectors
+	optdepends = r-biocstyle
+	source = https://bioconductor.org/packages/release/bioc/src/contrib/FilterFFPE_1.24.0.tar.gz
+	sha256sums = 6856a991370b381e7dfde1280effc4056c8005101bdb0319d714075f76aef8bf
+
+pkgname = r-filterffpe

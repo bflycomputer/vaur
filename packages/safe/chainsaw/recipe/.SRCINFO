@@ -1,0 +1,16 @@
+pkgbase = chainsaw
+	pkgdesc = Declarative Kubernetes end-to-end testing framework
+	pkgver = 0.2.15
+	pkgrel = 2
+	url = https://github.com/kyverno/chainsaw
+	arch = x86_64
+	arch = aarch64
+	license = Apache-2.0
+	makedepends = go
+	depends = glibc
+	conflicts = chainsaw-bin
+	options = !lto
+	source = chainsaw-0.2.15-e166f7755b0d6098476c5c6677082203c877bfef.tar.gz::https://github.com/kyverno/chainsaw/archive/e166f7755b0d6098476c5c6677082203c877bfef.tar.gz
+	sha256sums = 11a94984ed6c4feb414e31305b3e226cd761a0dcc72aad7385fd547ead10fad9
+
+pkgname = chainsaw

@@ -1,0 +1,20 @@
+pkgbase = foosynth-plugin-lsmashsource-git
+	pkgdesc = Plugin for Vapoursynth: lsmashsource (GIT version)
+	pkgver = 1310.0.0.0.3.g7e63c84
+	pkgrel = 1
+	url = https://github.com/HomeOfAviSynthPlusEvolution/L-SMASH-Works
+	arch = x86_64
+	license = LGPL
+	makedepends = git
+	makedepends = meson
+	depends = vapoursynth
+	depends = l-smash
+	depends = ffmpeg
+	provides = vapoursynth-plugin-lsmashsource
+	conflicts = vapoursynth-plugin-lsmashsource
+	source = lsmashsource::git+https://github.com/HomeOfAviSynthPlusEvolution/L-SMASH-Works.git
+	source = ffmpeg9-compat.patch
+	sha256sums = SKIP
+	sha256sums = 2ecd493118b36cdc3ab21c3a387c1f4d83c5d0915139057cf69e3667ad765343
+
+pkgname = vapoursynth-plugin-lsmashsource-git

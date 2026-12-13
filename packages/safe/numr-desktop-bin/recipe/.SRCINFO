@@ -1,0 +1,25 @@
+pkgbase = numr-desktop-bin
+	pkgdesc = Desktop app for the numr text calculator: variables, units, currencies, live rates
+	pkgver = 0.9.3
+	pkgrel = 1
+	url = https://github.com/nasedkinpv/numr-desktop
+	arch = x86_64
+	arch = aarch64
+	license = MIT
+	depends = webkit2gtk-4.1
+	depends = gtk3
+	depends = libayatana-appindicator
+	depends = librsvg
+	depends = gcc-libs
+	depends = glibc
+	provides = numr-desktop
+	conflicts = numr-desktop
+	conflicts = numr-desktop-git
+	source = LICENSE-0.9.3::https://github.com/nasedkinpv/numr-desktop/raw/v0.9.3/LICENSE
+	sha256sums = SKIP
+	source_x86_64 = numr-desktop-bin-0.9.3-amd64.deb::https://github.com/nasedkinpv/numr-desktop/releases/download/v0.9.3/numr_0.9.3_amd64.deb
+	sha256sums_x86_64 = e347bb01177ff8bae77f1a1b0acdc800e279388e6ba1bf4f28a260996fd654dc
+	source_aarch64 = numr-desktop-bin-0.9.3-arm64.deb::https://github.com/nasedkinpv/numr-desktop/releases/download/v0.9.3/numr_0.9.3_arm64.deb
+	sha256sums_aarch64 = 4587141aa801a912f9b537770bfc307658d5e9a9fd640485a5dd5c196f22655c
+
+pkgname = numr-desktop-bin

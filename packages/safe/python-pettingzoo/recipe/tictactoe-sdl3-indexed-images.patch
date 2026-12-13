@@ -1,0 +1,18 @@
+--- a/pettingzoo/classic/tictactoe/tictactoe.py
++++ b/pettingzoo/classic/tictactoe/tictactoe.py
+@@ -89,6 +89,15 @@
+ 
+     cwd = os_path.dirname(__file__)
+     image = pygame.image.load(cwd + "/" + path)
++    if not 1 <= image.get_bytesize() <= 4:
++        # SDL3 cannot scale or blit sub-byte PNG surfaces. Decode to RGBA
++        # without using a display or the SDL surface conversion.
++        from PIL import Image
++
++        with Image.open(os_path.join(cwd, path)) as png:
++            rgba = png.convert("RGBA")
++            image = pygame.image.fromstring(rgba.tobytes(), rgba.size, "RGBA")
++
+     return image
+ 
+ 

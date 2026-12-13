@@ -1,0 +1,18 @@
+pkgbase = python-html-sanitizer
+	pkgdesc = Allowlist-based and very opinionated HTML sanitizer that can be used both for untrusted and trusted sources.
+	pkgver = 2.8.0
+	pkgrel = 1
+	url = https://pypi.org/project/html-sanitizer/
+	arch = any
+	license = BSD-3-Clause
+	makedepends = python-setuptools
+	makedepends = python-hatchling
+	makedepends = python-build
+	makedepends = python-installer
+	depends = python
+	depends = python-lxml-html-clean
+	optdepends = python-django: Ships with a module that can use Django settings
+	source = https://files.pythonhosted.org/packages/af/50/090382bdd6533fec92177c687a9a5624ef13d6b8f8c3c42b8c500c690709/html_sanitizer-2.8.0.tar.gz
+	sha256sums = 78fb6991a66f3a3da97d31d1ed0a6157f9d2b959deb111f83c4908f945c1ba0a
+
+pkgname = python-html-sanitizer

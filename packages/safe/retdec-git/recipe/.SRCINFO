@@ -1,0 +1,24 @@
+pkgbase = retdec-git
+	pkgdesc = A retargetable machine-code decompiler based on LLVM
+	pkgver = v5.0.r81.g94505857
+	pkgrel = 2
+	url = https://retdec.com/
+	arch = i686
+	arch = x86_64
+	license = MIT
+	makedepends = git
+	makedepends = cmake
+	depends = openssl
+	depends = python
+	depends = zlib
+	optdepends = upx
+	optdepends = graphviz
+	provides = retdec
+	conflicts = retdec
+	options = !debug
+	source = retdec-git::git+https://github.com/avast/retdec.git
+	source = gcc15.patch
+	sha256sums = SKIP
+	sha256sums = 06f610199a13b9832b152a7f62b6256f5b43a6d73927a9366c4cdca0289e32f0
+
+pkgname = retdec-git

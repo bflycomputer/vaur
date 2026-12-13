@@ -1,0 +1,11 @@
+--- a/Src/vs7.c
++++ b/Src/vs7.c
+@@ -35,7 +35,7 @@
+ 	version = v;
+ 	printf("Generating Visual Studio %d solution and project files:\n", version);
+ 
+-	vs_AssignPackageData(version);
++	vs_AssignPackageData();
+ 
+ 	/* Generate the project files */
+ 	for (i = 0; i < project->numPackages; ++i)

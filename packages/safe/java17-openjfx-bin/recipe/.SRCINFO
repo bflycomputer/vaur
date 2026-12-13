@@ -1,0 +1,25 @@
+pkgbase = java17-openjfx-bin
+	pkgdesc = Java OpenJFX 17.0.19 client application platform (Gluon build).
+	pkgver = 17.0.19
+	pkgrel = 1
+	url = https://openjfx.io/
+	arch = x86_64
+	license = GPL-2.0-only
+	depends = ffmpeg
+	depends = gstreamer
+	depends = java-environment=17
+	depends = libxtst
+	depends = qt5-base
+	depends = webkit2gtk
+	provides = java17-openjfx
+	provides = java-openjfx=17
+	conflicts = java17-openjfx
+	options = !strip
+	source = https://download2.gluonhq.com/openjfx/17.0.19/openjfx-17.0.19_linux-x64_bin-sdk.zip
+	source = https://download2.gluonhq.com/openjfx/17.0.19/openjfx-17.0.19_linux-x64_bin-jmods.zip
+	source = https://download2.gluonhq.com/openjfx/17.0.19/openjfx-17.0.19-javadoc.zip
+	sha256sums = d5f70e96001872e84593f149dc6cb645f3bfbc71e519fa085608070c401f6d5e
+	sha256sums = ab22097c4e6679547333172a017ced4e3210dc572f51a96a3be1d1dbfcd61f37
+	sha256sums = 428602563746012027c1e0549171a14180f2c77b07a3ecb758ea1f4352ef81f2
+
+pkgname = java17-openjfx-bin

@@ -1,0 +1,32 @@
+pkgbase = inkcut
+	pkgdesc = An application for controlling 2D plotters, cutters, engravers, and CNC machines.
+	pkgver = 2.1.8
+	pkgrel = 2
+	url = https://github.com/inkcut/inkcut
+	arch = any
+	license = GPLv3
+	checkdepends = python-pytest
+	checkdepends = python-pytest-qt
+	makedepends = python-build
+	makedepends = python-installer
+	makedepends = python-setuptools
+	makedepends = python-setuptools-scm
+	makedepends = python-wheel
+	depends = inkscape
+	depends = python
+	depends = python-enaml
+	depends = python-enamlx>=0.6.6
+	depends = python-twisted
+	depends = python-pyqtgraph
+	depends = python-qtconsole
+	depends = python-pyserial
+	depends = python-jsonpickle
+	depends = python-lxml
+	depends = python-pycups
+	depends = python-pyqt6
+	depends = python-qt-reactor
+	depends = python-numpy
+	source = https://github.com/inkcut/inkcut/archive/refs/tags/v2.1.8.tar.gz
+	sha256sums = 11c9be49b4ef24e58c2051a59f480953facc2c64770c464a6313ca996968505d
+
+pkgname = inkcut

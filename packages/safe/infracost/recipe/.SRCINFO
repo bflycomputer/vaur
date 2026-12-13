@@ -1,0 +1,17 @@
+pkgbase = infracost
+	pkgdesc = Cloud cost estimates for Terraform
+	pkgver = 0.10.54
+	pkgrel = 1
+	url = https://github.com/infracost/infracost
+	arch = x86_64
+	license = Apache
+	makedepends = go
+	makedepends = git
+	makedepends = gcc
+	depends = glibc
+	provides = infracost
+	conflicts = infracost-bin
+	source = infracost-0.10.54.tar.gz::https://github.com/infracost/infracost/archive/v0.10.54.tar.gz
+	sha256sums = 4d305b5d38bce5438c6f2e288815dfed9eba644d1a0851a51d2b91a3031e4bcb
+
+pkgname = infracost

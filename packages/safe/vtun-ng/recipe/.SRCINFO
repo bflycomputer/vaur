@@ -1,0 +1,15 @@
+pkgbase = vtun-ng
+	pkgdesc = Easy network tunneling with encryption and traffic shaping and rewrite of vtun.
+	pkgver = 3.1.3
+	pkgrel = 1
+	url = https://github.com/leakingmemory/vtun-ng
+	arch = x86_64
+	arch = i686
+	arch = aarch64
+	license = GPL-2.0-or-later
+	makedepends = cargo
+	depends = net-tools
+	source = https://github.com/leakingmemory/vtun-ng/releases/download/v3.1.3/vtun-ng-3.1.3.tar.gz
+	sha256sums = 676aeef169dbd30ffe20d7ac6d25bd5f61d5edae7a72b623314feb990ad6dfbe
+
+pkgname = vtun-ng

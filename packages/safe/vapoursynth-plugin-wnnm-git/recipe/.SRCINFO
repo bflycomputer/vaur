@@ -1,0 +1,22 @@
+pkgbase = vapoursynth-plugin-wnnm-git
+	pkgdesc = Plugin for Vapoursynth: wnnm (GIT Version)
+	pkgver = 57.6d476bd
+	pkgrel = 2
+	url = https://github.com/WolframRhodium/VapourSynth-WNNM
+	arch = x86_64
+	license = MIT
+	makedepends = git
+	makedepends = gcc
+	makedepends = ninja
+	makedepends = cmake
+	depends = vapoursynth
+	depends = intel-oneapi-mkl
+	provides = vapoursynth-plugin-wnnm
+	conflicts = vapoursynth-plugin-wnnm
+	options = debug
+	source = wnnm::git+https://github.com/WolframRhodium/VapourSynth-WNNM.git
+	source = vectorclass.zip::https://github.com/vectorclass/version2/archive/refs/tags/v2.01.04.zip
+	sha256sums = SKIP
+	sha256sums = 01e1cce8e88dae24d28ff2d8e150fc6606fcc43ec350fb2c90b66aedb3a1ba06
+
+pkgname = vapoursynth-plugin-wnnm-git

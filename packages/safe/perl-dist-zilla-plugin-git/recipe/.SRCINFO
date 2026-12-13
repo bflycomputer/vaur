@@ -1,0 +1,37 @@
+pkgbase = perl-dist-zilla-plugin-git
+	pkgdesc = Update your git repository after release
+	pkgver = 2.052
+	pkgrel = 1
+	url = https://metacpan.org/release/Dist-Zilla-Plugin-Git
+	arch = any
+	license = PerlArtistic
+	license = GPL
+	checkdepends = perl-dist-zilla>=0
+	checkdepends = perl-test-fatal>=0
+	depends = perl-cpan-meta-check>=0.011
+	depends = perl-datetime>=0
+	depends = perl-dist-zilla>=4
+	depends = perl-dist-zilla-plugin-config-git>=0
+	depends = perl-file-copy-recursive>=0
+	depends = perl-file-which>=0
+	depends = perl-file-chdir>=0
+	depends = perl-file-pushd>=0
+	depends = perl-git-wrapper>=0.021
+	depends = perl-ipc-system-simple>=0
+	depends = perl-log-dispatchouli>=0
+	depends = perl-module-runtime>=0
+	depends = perl-moose>=0
+	depends = perl-path-tiny>=0.048
+	depends = perl-string-formatter>=0
+	depends = perl-try-tiny>=0
+	depends = perl-type-tiny>=0
+	depends = perl-types-path-tiny>=0
+	depends = perl-version-next>=0
+	depends = perl-namespace-autoclean>=0.09
+	depends = perl>=5.010
+	options = !emptydirs
+	source = http://search.cpan.org/CPAN/authors/id/E/ET/ETHER/Dist-Zilla-Plugin-Git-2.052.tar.gz
+	md5sums = 297f5964a64ce4ec3fbcb2ec8930df07
+	sha512sums = 533c05ab9aba8bceb6b2472230e2b8d14ed11f681dc40daebb9230359f2a14bfbdc822e73ba412998aefa1eaa6513e22d2fe4509beecf16fffc796ad10bdb4ba
+
+pkgname = perl-dist-zilla-plugin-git

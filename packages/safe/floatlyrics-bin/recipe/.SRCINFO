@@ -1,0 +1,21 @@
+pkgbase = floatlyrics-bin
+	pkgdesc = Floating synchronized lyrics for MPRIS players on Linux Wayland (prebuilt binary)
+	pkgver = 1.4.0
+	pkgrel = 1
+	url = https://github.com/ChouChiu/FloatLyrics
+	arch = x86_64
+	license = AGPL-3.0-only
+	depends = cairo
+	depends = glib2
+	depends = glibc
+	depends = gtk4
+	depends = gtk4-layer-shell
+	depends = libgcc
+	depends = pango
+	depends = webkitgtk-6.0
+	provides = floatlyrics=1.4.0
+	conflicts = floatlyrics
+	source_x86_64 = floatlyrics-bin-1.4.0.rpm::https://github.com/ChouChiu/FloatLyrics/releases/download/v1.4.0/floatlyrics-1.4.0-1.x86_64.rpm
+	sha256sums_x86_64 = 5528abdfdba94ac4d7a2241f07e02182b1f974f7363100800edf4c355a014236
+
+pkgname = floatlyrics-bin

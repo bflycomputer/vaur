@@ -1,0 +1,18 @@
+pkgbase = mmm
+	pkgdesc = Markdown Mixed Media - A powerful terminal markdown viewer with image support, Mermaid diagrams, and PDF/ODT export
+	pkgver = 1.1.1
+	pkgrel = 1
+	url = https://github.com/aaronsb/markdown-mixed-media
+	arch = any
+	license = MIT
+	makedepends = npm
+	makedepends = git
+	depends = nodejs>=22
+	optdepends = chafa: Terminal image rendering support
+	optdepends = mermaid-cli: Mermaid diagram rendering
+	optdepends = chromium: PDF generation support
+	options = !strip
+	source = mmm-1.1.1.tar.gz::https://github.com/aaronsb/markdown-mixed-media/archive/v1.1.1.tar.gz
+	sha256sums = c5e8923692c9dfc7a83763054effcfb489931be2e422196851b294173526aaf2
+
+pkgname = mmm

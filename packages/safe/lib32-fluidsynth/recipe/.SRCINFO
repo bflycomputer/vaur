@@ -1,0 +1,47 @@
+pkgbase = lib32-fluidsynth
+	pkgdesc = A real-time software synthesizer based on the SoundFont 2 specifications (32-bit)
+	pkgver = 2.6.3
+	pkgrel = 1
+	url = https://www.fluidsynth.org/
+	arch = x86_64
+	license = LGPL-2.1-or-later
+	makedepends = cmake
+	makedepends = lib32-alsa-lib
+	makedepends = lib32-dbus
+	makedepends = lib32-jack
+	makedepends = lib32-ladspa
+	makedepends = lib32-libpipewire
+	makedepends = lib32-libpulse
+	makedepends = lib32-libsndfile
+	makedepends = lib32-portaudio
+	makedepends = lib32-readline
+	makedepends = lib32-systemd
+	depends = fluidsynth=2.6.3
+	depends = lib32-gcc-libs
+	depends = lib32-glibc
+	depends = lib32-sdl3
+	provides = libfluidsynth.so
+	source = fluidsynth-2.6.3.tar.gz::https://github.com/fluidsynth/fluidsynth/archive/v2.6.3.tar.gz
+	sha512sums = 7c6bf266fdf0bb7b2be48a2a78430279fdbe72dac736eba4d428337da176ecaa50b0f81519ba8f8a6732dff13f68b299078f567d0a7acf2d9e9978015523302c
+	b2sums = 86e70a1fe0f46e619a6c220499c864b47370ef8cd758f9c1cb168cb215213f978f1cffacce8ce4f5ef36f6a06223742c217d14004245a01b76ed1d62970a1d09
+
+pkgname = lib32-fluidsynth
+	depends = fluidsynth=2.6.3
+	depends = lib32-gcc-libs
+	depends = lib32-glibc
+	depends = lib32-sdl3
+	depends = lib32-alsa-lib
+	depends = libasound.so
+	depends = lib32-dbus
+	depends = libdbus-1.so
+	depends = lib32-jack
+	depends = libjack.so
+	depends = lib32-libpipewire
+	depends = libpipewire-0.3.so
+	depends = lib32-libpulse
+	depends = lib32-libsndfile
+	depends = libsndfile.so
+	depends = lib32-portaudio
+	depends = libportaudio.so
+	depends = lib32-readline
+	depends = lib32-systemd

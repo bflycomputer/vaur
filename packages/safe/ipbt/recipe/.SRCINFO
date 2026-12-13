@@ -1,0 +1,16 @@
+pkgbase = ipbt
+	pkgdesc = A high-tech ttyrec player
+	pkgver = 20261203.cdc0540
+	pkgrel = 1
+	url = https://www.chiark.greenend.org.uk/~sgtatham/ipbt
+	arch = x86_64
+	license = MIT
+	makedepends = cmake
+	depends = ncurses
+	depends = perl
+	source = https://www.chiark.greenend.org.uk/~sgtatham/ipbt/ipbt-20261203.cdc0540.tar.gz
+	source = ipbt.patch
+	sha256sums = 2974fb657e4c1b7c5da7bcfe7621e93d615efbc6dd9fb2b03349b9451e38000c
+	sha256sums = 807e7118fa321125a039a94ce9c6da2b0c01ed1b1088a0577f4fd7c49791b8dc
+
+pkgname = ipbt

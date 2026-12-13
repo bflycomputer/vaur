@@ -1,0 +1,20 @@
+pkgbase = python-abi3audit
+	pkgdesc = Scans Python wheels for abi3 violations and inconsistencies
+	pkgver = 0.0.26
+	pkgrel = 1
+	url = https://pypi.org/project/abi3audit/
+	arch = any
+	license = MIT
+	makedepends = python-setuptools
+	depends = python-abi3info
+	depends = python-kaitaistruct
+	depends = python-packaging
+	depends = python-pefile
+	depends = python-pyelftools
+	depends = python-requests
+	depends = python-requests-cache
+	depends = python-rich
+	source = https://github.com/pypa/abi3audit/archive/refs/tags/v0.0.26.tar.gz
+	sha256sums = 05da8fb72a5006c24917e1e6b89dc294ce49a2c38ae6c4096aa6d87e72ae4ac3
+
+pkgname = python-abi3audit

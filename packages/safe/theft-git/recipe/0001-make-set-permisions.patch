@@ -1,0 +1,13 @@
+--- a/Makefile
++++ b/Makefile
+@@ -123 +123 @@
+-	${INSTALL} -c ${BUILD}/lib${PROJECT}.a ${DESTDIR}${PREFIX}/lib/lib${PROJECT}.a
++	${INSTALL} -m644 -c ${BUILD}/lib${PROJECT}.a ${DESTDIR}${PREFIX}/lib/lib${PROJECT}.a
+@@ -125,2 +125,2 @@
+-	${INSTALL} -c ${INC}/${PROJECT}.h ${DESTDIR}${PREFIX}/include/
+-	${INSTALL} -c ${INC}/${PROJECT}_types.h ${DESTDIR}${PREFIX}/include/
++	${INSTALL} -m644 -c ${INC}/${PROJECT}.h ${DESTDIR}${PREFIX}/include/
++	${INSTALL} -m644 -c ${INC}/${PROJECT}_types.h ${DESTDIR}${PREFIX}/include/
+@@ -128 +128 @@
+-	${INSTALL} -c ${BUILD}/lib${PROJECT}.pc ${DESTDIR}${PKGCONFIG_DST}/
++	${INSTALL} -m644 -c ${BUILD}/lib${PROJECT}.pc ${DESTDIR}${PKGCONFIG_DST}/

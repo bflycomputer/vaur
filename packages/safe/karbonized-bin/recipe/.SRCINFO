@@ -1,0 +1,16 @@
+pkgbase = karbonized-bin
+	pkgdesc = a visual editor for creating images of code snippets, mockups and social graphics. Arrange blocks — code, text, images, devices, shapes, QR codes and your own HTML components — on a canvas and export the result in seconds.
+	pkgver = 2.2.0
+	pkgrel = 1
+	url = https://karbonized.onrender.com/
+	arch = x86_64
+	license = Apache-2.0
+	depends = electron29
+	provides = karbonized=2.2.0
+	conflicts = karbonized
+	source = karbonized-2.2.0.pacman::https://github.com/yossTheDev/karbonized/releases/download/v2.2.0/karbonized-2.2.0.pacman
+	source = karbonized.sh
+	sha256sums = 4667fee881370dadd5d38258de54614e047a5d5c03aa15399dd2937f2cc8d4e6
+	sha256sums = fe033c7446c688abcb9a007d75f40eb9ca62756880cfde6be54fdf27a5bd94a8
+
+pkgname = karbonized-bin

@@ -1,0 +1,17 @@
+pkgbase = disc-image-studio
+	pkgdesc = Generate CD, DVD and Blu-ray images that show a picture on the burned disc
+	pkgver = 1.8.0
+	pkgrel = 1
+	url = https://github.com/JiaFeiMiao-K-Cat/DiscImageStudio
+	arch = x86_64
+	license = GPL-3.0-or-later
+	makedepends = dotnet-sdk-10.0
+	depends = dotnet-runtime-10.0
+	depends = glibc
+	depends = libgcc
+	depends = libstdc++
+	options = !debug
+	source = disc-image-studio-1.8.0.tar.gz::https://github.com/JiaFeiMiao-K-Cat/DiscImageStudio/archive/refs/tags/v1.8.0.tar.gz
+	sha256sums = 74e021d1619e007547b2385877cf2d1a8481b67febd1c4e00c89096d6ae37151
+
+pkgname = disc-image-studio

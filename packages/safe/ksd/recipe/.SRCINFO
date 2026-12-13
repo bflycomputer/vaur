@@ -1,0 +1,15 @@
+pkgbase = ksd
+	pkgdesc = kubernetes secret decoder
+	pkgver = 1.0.8
+	pkgrel = 1
+	url = https://github.com/mfuentesg/ksd
+	arch = x86_64
+	arch = i686
+	arch = aarch64
+	license = MIT
+	makedepends = go
+	depends = glibc
+	source = https://github.com/mfuentesg/ksd/archive/v1.0.8/ksd-1.0.8.tar.gz
+	sha1sums = f9111e7a29eab2931d782e3a7fe34477d62fd856
+
+pkgname = ksd

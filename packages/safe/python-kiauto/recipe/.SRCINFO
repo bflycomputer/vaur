@@ -1,0 +1,22 @@
+pkgbase = python-kiauto
+	pkgdesc = KiCad automation scripts. In particular to automate tasks that can't be done using the KiCad native Python interface. The automation is carried out emulating the user interaction.
+	pkgver = 2.3.10
+	pkgrel = 2
+	url = https://pypi.org/project/kiauto
+	arch = any
+	license = Apache-2.0
+	makedepends = python-build
+	makedepends = python-installer
+	makedepends = python-wheel
+	makedepends = python-setuptools
+	depends = glibc
+	depends = python
+	depends = python-xvfbwrapper
+	depends = python-psutil
+	provides = kiauto
+	conflicts = kiauto
+	options = !strip
+	source = kiauto-2.3.10.tar.gz::https://files.pythonhosted.org/packages/source/k/kiauto/kiauto-2.3.10.tar.gz
+	sha256sums = f466e271991550c6f304bbbc22e7229be0d87f906df4a421409d55d893b406f1
+
+pkgname = python-kiauto

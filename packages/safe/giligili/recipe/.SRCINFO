@@ -1,0 +1,29 @@
+pkgbase = giligili
+	pkgdesc = A native Bilibili desktop client
+	pkgver = 0.1.13
+	pkgrel = 1
+	url = https://github.com/mengdehong/GiliGili
+	arch = x86_64
+	license = MIT
+	makedepends = fontconfig
+	makedepends = git
+	makedepends = rust
+	depends = gcc-libs
+	depends = glib-networking
+	depends = glib2
+	depends = glibc
+	depends = libglvnd
+	depends = libxcb
+	depends = libxkbcommon
+	depends = libxkbcommon-x11
+	depends = mesa
+	depends = mpv
+	depends = openssl
+	depends = wayland
+	options = !debug
+	options = !lto
+	options = !strip
+	source = giligili::git+https://github.com/mengdehong/GiliGili.git#commit=6f9539c3847488a466fb8b48b495cb6f4a02498a
+	sha256sums = SKIP
+
+pkgname = giligili

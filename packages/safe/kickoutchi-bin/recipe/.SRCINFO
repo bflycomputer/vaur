@@ -1,0 +1,18 @@
+pkgbase = kickoutchi-bin
+	pkgdesc = TUI and CLI to see which process owns a local port and kill it safely (prebuilt)
+	pkgver = 1.7.4
+	pkgrel = 1
+	url = https://github.com/nuggocto/kickoutchi
+	arch = x86_64
+	arch = aarch64
+	license = MIT
+	depends = gcc-libs
+	provides = kickoutchi=1.7.4
+	conflicts = kickoutchi
+	options = !debug
+	source_x86_64 = kickoutchi-bin-1.7.4-x86_64-unknown-linux-gnu.tar.xz::https://github.com/nuggocto/kickoutchi/releases/download/v1.7.4/kickoutchi-x86_64-unknown-linux-gnu.tar.xz
+	sha256sums_x86_64 = 25d4e17e951f1edceb13c718ff75a76f44541f1c4157c052eff0027929b1127a
+	source_aarch64 = kickoutchi-bin-1.7.4-aarch64-unknown-linux-gnu.tar.xz::https://github.com/nuggocto/kickoutchi/releases/download/v1.7.4/kickoutchi-aarch64-unknown-linux-gnu.tar.xz
+	sha256sums_aarch64 = 00822d04558fdc558a106a96bf6639696f51beb56d9fa74dfb3b33a6bfbc5720
+
+pkgname = kickoutchi-bin

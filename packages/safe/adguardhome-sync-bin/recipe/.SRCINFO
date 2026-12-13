@@ -1,0 +1,17 @@
+pkgbase = adguardhome-sync-bin
+	pkgdesc = Synchronize AdGuard Home config to replicas
+	pkgver = 0.10.2
+	pkgrel = 1
+	url = https://github.com/bakito/adguardhome-sync
+	arch = x86_64
+	arch = aarch64
+	license = Apache-2.0
+	provides = adguardhome-sync
+	conflicts = adguardhome-sync
+	options = !debug
+	source_x86_64 = adguardhome-sync-bin-0.10.2-x86_64.tar.gz::https://github.com/bakito/adguardhome-sync/releases/download/v0.10.2/adguardhome-sync_0.10.2_linux_amd64.tar.gz
+	sha256sums_x86_64 = 60dc3a56e480421168d5058559a4dea0c1e6a70e41a008e17c4ea6b2f971e863
+	source_aarch64 = adguardhome-sync-bin-0.10.2-aarch64.tar.gz::https://github.com/bakito/adguardhome-sync/releases/download/v0.10.2/adguardhome-sync_0.10.2_linux_arm64.tar.gz
+	sha256sums_aarch64 = 19126c7f2605859a0fa5c169780a595159a8297b606f185bd73fc792f88b8e78
+
+pkgname = adguardhome-sync-bin

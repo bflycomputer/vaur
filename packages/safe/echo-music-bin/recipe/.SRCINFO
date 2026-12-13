@@ -1,0 +1,27 @@
+pkgbase = echo-music-bin
+	pkgdesc = A simple, sophisticated, and powerful third-party music player designed for the desktop.一个专为桌面端打造的简约、精致、功能强大的第三方音乐播放器。
+	pkgver = 2.3.3
+	pkgrel = 1
+	url = https://echomusic.cc.cd/
+	arch = aarch64
+	arch = x86_64
+	license = GPL-3.0-or-later
+	depends = electron43
+	depends = nodejs
+	depends = python
+	depends = libpipewire
+	provides = echo-music=2.3.3
+	conflicts = echo-music
+	conflicts = echomusic
+	conflicts = echomusic-appimage
+	options = !emptydirs
+	source = echo-music.js
+	source = echo-music.sh
+	sha256sums = a110ef36cd7a1bedb46b8d137f3a5e273d11c78cc1d24ce78983319ae70fa218
+	sha256sums = 739eaf5396ac7f1373d907904f068e8a10a18ef91af7c35ca05adbff46322c97
+	source_aarch64 = echo-music-2.3.3-aarch64.deb::https://github.com/hoowhoami/EchoMusic/releases/download/v2.3.3/EchoMusic-2.3.3-linux-arm64.deb
+	sha256sums_aarch64 = edccfbdaa26608fb4d854662b65ea82ba0c582b615221cbb6f84090047d383e2
+	source_x86_64 = echo-music-2.3.3-x86_64.deb::https://github.com/hoowhoami/EchoMusic/releases/download/v2.3.3/EchoMusic-2.3.3-linux-amd64.deb
+	sha256sums_x86_64 = a440a6eaf85731935a83a490e519e63f6ea8bb405fd48c02962973e46c893189
+
+pkgname = echo-music-bin

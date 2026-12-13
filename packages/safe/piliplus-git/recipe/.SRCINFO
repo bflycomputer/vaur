@@ -1,0 +1,23 @@
+pkgbase = piliplus-git
+	pkgdesc = A third-party Bilibili client developed in Flutter
+	pkgver = 2.2.1.r0.g217fb54
+	pkgrel = 1
+	url = https://github.com/bggRGjQaUbCoE/PiliPlus
+	arch = x86_64
+	license = GPL-3.0-or-later
+	makedepends = git
+	makedepends = clang
+	makedepends = cmake
+	makedepends = ninja
+	makedepends = fvm
+	makedepends = patchelf
+	depends = gtk3
+	depends = mpv
+	depends = webkit2gtk-4.1
+	provides = piliplus
+	conflicts = piliplus
+	options = !debug
+	source = git+https://github.com/bggRGjQaUbCoE/PiliPlus.git
+	sha256sums = SKIP
+
+pkgname = piliplus-git

@@ -1,0 +1,22 @@
+pkgbase = scaphandre
+	pkgdesc = Energy consumption metrology agent
+	pkgver = 1.0.2
+	pkgrel = 1
+	url = https://github.com/hubblo-org/scaphandre/
+	arch = x86_64
+	license = Apache-2.0
+	makedepends = rust
+	depends = gcc-libs
+	depends = zlib
+	depends = openssl
+	options = !lto
+	source = scaphandre-1.0.2.tar.gz::https://github.com/hubblo-org/scaphandre/archive/v1.0.2.tar.gz
+	source = systemd-service
+	source = conf
+	source = scaphandre.sysusers
+	sha512sums = 0a568091027182d413334e11936a1e69c3be200f4b369ed83693912798af4b404d8009e478a41579de5fcf6a7982683b782efbd22dc50ff1345b99799fd92e73
+	sha512sums = SKIP
+	sha512sums = SKIP
+	sha512sums = SKIP
+
+pkgname = scaphandre

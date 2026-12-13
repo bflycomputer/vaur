@@ -1,0 +1,16 @@
+pkgbase = tapes
+	pkgdesc = Atomic dotfiles switcher for Linux and ricing
+	pkgver = 0.1.11beta
+	pkgrel = 1
+	url = https://github.com/futurekismo-oss/tapes
+	arch = x86_64
+	arch = aarch64
+	license = MIT
+	makedepends = cargo
+	depends = gcc-libs
+	conflicts = tapes-bin
+	conflicts = tapes-git
+	source = tapes-0.1.11beta.tar.gz::https://github.com/futurekismo-oss/tapes/archive/refs/tags/v0.1.11-beta.tar.gz
+	sha256sums = 64e598a0b133be7bf9fff44aaed1f779a0ff7cd6a9caf5ecbbffbb6e29652780
+
+pkgname = tapes

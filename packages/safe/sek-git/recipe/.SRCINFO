@@ -1,0 +1,21 @@
+pkgbase = sek-git
+	pkgdesc = the sek shell
+	pkgver = 0.1.0.218.g98a6a23
+	pkgrel = 3
+	url = https://github.com/quininer/sek
+	arch = x86_64
+	arch = i686
+	arch = aarch64
+	license = MIT
+	makedepends = cargo
+	makedepends = git
+	optdepends = fish
+	optdepends = starship
+	optdepends = atuin
+	optdepends = bubblewrap
+	provides = sek
+	conflicts = sek
+	source = sek-git::git+https://github.com/quininer/sek.git
+	sha256sums = SKIP
+
+pkgname = sek-git

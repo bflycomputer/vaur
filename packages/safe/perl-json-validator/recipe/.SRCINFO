@@ -1,0 +1,21 @@
+pkgbase = perl-json-validator
+	pkgdesc = Perl/CPAN Module JSON::Validator: Validate data against a JSON schema
+	pkgver = 5.15
+	pkgrel = 1
+	url = https://metacpan.org/release/JSON-Validator
+	arch = any
+	license = PerlArtistic
+	license = GPL
+	checkdepends = perl-test-deep
+	depends = perl>=5.016
+	depends = perl-mojolicious>=7.28
+	depends = perl-yaml-libyaml
+	optdepends = perl-data-validate-ip: IPv4 and IPv6 validation
+	optdepends = perl-net-idn-encode: IDNs validation
+	optdepends = perl-data-validate-domain: Domain and host name validation
+	options = !emptydirs
+	source = http://search.cpan.org/CPAN/authors/id/J/JH/JHTHORSEN/JSON-Validator-5.15.tar.gz
+	md5sums = 63f2f0bcfaa0ce2b09fdbfbd5de3590a
+	sha512sums = ed8cae5a35f1e535296c821660fb41ba0e1a22605f6297431dbf15a39f922415fae1b978a74c21eeb4661ea9989713392a0bcb85bd32141bfafc58769de86502
+
+pkgname = perl-json-validator

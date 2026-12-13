@@ -1,0 +1,17 @@
+pkgbase = wfview-bin
+	pkgdesc = Interface for Icom transceivers - binary version
+	pkgver = 3.0
+	pkgrel = 1
+	url = https://wfview.org/
+	arch = x86_64
+	arch = aarch64
+	license = GPL-3.0-only
+	depends = hicolor-icon-theme
+	optdepends = pipewire: PipeWire audio backend
+	provides = wfview
+	conflicts = wfview
+	options = !debug
+	source = wfview-linux-installer.sh::https://github.com/wf-group/wfview/releases/download/v3.0/wfview-linux-installer.sh
+	sha256sums = ba118bc4521dfe9f56e5eb3ac29ab48ac3dbc78066fc8da3df02cfc682a85ec3
+
+pkgname = wfview-bin

@@ -1,0 +1,21 @@
+pkgbase = stream-overlay
+	pkgdesc = Borderless, transparent, click-through browser windows for streaming
+	pkgver = 6.1.0
+	pkgrel = 2
+	url = https://github.com/hperrin/stream-overlay/
+	arch = any
+	license = Apache
+	makedepends = npm
+	depends = hicolor-icon-theme
+	depends = bash
+	depends = nodejs
+	source = https://github.com/hperrin/stream-overlay/archive/refs/tags/v6.1.0.tar.gz
+	source = stream-overlay.png
+	source = stream-overlay.desktop
+	source = stream-overlay.sh
+	sha256sums = 9b8b97a4686e70461e10a56eef736e3359041402ba7a7de7a24fb5f5dc91f759
+	sha256sums = SKIP
+	sha256sums = SKIP
+	sha256sums = SKIP
+
+pkgname = stream-overlay

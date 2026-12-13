@@ -1,0 +1,19 @@
+pkgbase = ytunnel-bin
+	pkgdesc = A TUI-first CLI for managing Cloudflare Tunnels with custom domains
+	pkgver = 1.1.2
+	pkgrel = 1
+	url = https://github.com/yetidevworks/ytunnel
+	arch = x86_64
+	arch = aarch64
+	license = MIT
+	provides = ytunnel
+	conflicts = ytunnel
+	options = !debug
+	source = ytunnel-bin-1.1.2-LICENSE::https://raw.githubusercontent.com/yetidevworks/ytunnel/v1.1.2/LICENSE
+	sha256sums = a73c0b7efb80d9589f06f165a0d6159a1b1e7c2167c812ce588f06073d9dcc99
+	source_x86_64 = ytunnel-bin-1.1.2-x86_64.tar.gz::https://github.com/yetidevworks/ytunnel/releases/download/v1.1.2/ytunnel-linux-x86_64.tar.gz
+	sha256sums_x86_64 = 041b9ae65c1b9cfd9fdf4ee9fd867aee18bd6eac38efc84d5af64101aaa634f8
+	source_aarch64 = ytunnel-bin-1.1.2-aarch64.tar.gz::https://github.com/yetidevworks/ytunnel/releases/download/v1.1.2/ytunnel-linux-aarch64.tar.gz
+	sha256sums_aarch64 = 66f9cc1f84c51a74e802330bbed3c92b1310df8584f987c797eb968358de4660
+
+pkgname = ytunnel-bin

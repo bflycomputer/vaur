@@ -1,0 +1,18 @@
+pkgbase = ytarchive
+	pkgdesc = Garbage Youtube livestream downloader
+	pkgver = 0.5.3
+	pkgrel = 1
+	url = https://github.com/dreammu/ytarchive
+	arch = aarch64
+	arch = armv7h
+	arch = x86_64
+	license = MIT
+	makedepends = git
+	makedepends = go
+	depends = ffmpeg
+	depends = glibc
+	depends = yt-dlp
+	source = ytarchive::git+https://github.com/dreammu/ytarchive.git#tag=v0.5.3
+	b2sums = d406374997c706431e50a79aa9e9768f357ddefb58148803759afae442dce2d6e7364836d57b308616b28b78b84254a65da06530b0dbabc4ab520f2c4460ade6
+
+pkgname = ytarchive

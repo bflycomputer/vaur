@@ -1,0 +1,32 @@
+pkgbase = rust-anything
+	pkgdesc = Incrementally port applications to Rust and verify them against recorded behavior
+	pkgver = 5.3.1
+	pkgrel = 1
+	url = https://github.com/erkamyaman/rust-anything
+	arch = x86_64
+	arch = aarch64
+	license = MIT OR Apache-2.0
+	makedepends = rust>=1:1.97
+	depends = glibc
+	depends = libgcc
+	depends = procps-ng
+	optdepends = rust>=1:1.97: build Rust ports and run gate checks with Cargo, rustfmt, and Clippy
+	optdepends = nodejs>=22.6: record JavaScript and TypeScript behavior
+	optdepends = python>=3.9: run the Python and C recording and replay harnesses
+	optdepends = gcc: compile C originals for recording
+	optdepends = go>=2:1.22: record Go behavior
+	optdepends = ruby>=3: record Ruby behavior
+	optdepends = java-environment>=17: provide the JDK for Java and Kotlin workflows
+	optdepends = kotlin: compile Kotlin originals for recording and replay
+	optdepends = php>=8: run PHP recording and replay with the FFI extension enabled
+	optdepends = dotnet-sdk: build and run the C# harness
+	optdepends = powershell-bin>=7.4: run the PowerShell harness
+	optdepends = rust-wasm: provide the wasm32-unknown-unknown target for the Arch Rust toolchain
+	optdepends = wasm-bindgen: build WebAssembly bindings with the exact version from Cargo.lock
+	optdepends = android-tools: provide adb for Android on-device recording and diffing
+	conflicts = rust-anything-bin
+	options = !lto
+	source = rust-anything-5.3.1.tar.gz::https://github.com/erkamyaman/rust-anything/archive/refs/tags/v5.3.1.tar.gz
+	sha256sums = e1aa01b2c974900cb5febb47357f7e6a76c2af5b31630ae9926fd580c5865ade
+
+pkgname = rust-anything

@@ -1,0 +1,17 @@
+--- a/third_party/extensions/llvm.bzl
++++ b/third_party/extensions/llvm.bzl
+@@ -80,14 +80,8 @@
+         name = "llvm-project",
+         targets = [
+             "AArch64",
+-            "AMDGPU",
+-            "ARM",
+             "NVPTX",
+-            "PowerPC",
+-            "RISCV",
+-            "SystemZ",
+             "X86",
+-            "SPIRV",
+         ],
+     )
+     return mctx.extension_metadata(reproducible = True)

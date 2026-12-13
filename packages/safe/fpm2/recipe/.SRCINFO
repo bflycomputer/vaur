@@ -1,0 +1,17 @@
+pkgbase = fpm2
+	pkgdesc = Figaro's Password Manager 2
+	pkgver = 0.90.2
+	pkgrel = 2
+	url = http://als.regnet.cz/fpm2/
+	arch = i686
+	arch = x86_64
+	license = GPL
+	makedepends = meson
+	makedepends = pkgconf>=1.0
+	depends = gtk3
+	source = https://als.regnet.cz/fpm2/download/fpm2-0.90.2.tar.xz
+	source = fix-nettle-digest.patch
+	sha256sums = 85b2a996bdbf65028b92a8c1d7ceed62787560562344a3f66397e7cd85d72030
+	sha256sums = 913dde987f4e7ef924a396b5801723eccf87c2c788a71c913391b51075ae76a6
+
+pkgname = fpm2

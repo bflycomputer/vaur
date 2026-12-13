@@ -1,0 +1,24 @@
+pkgbase = yvid
+	pkgdesc = Modern Video Downloader — interactive YouTube search, playlist downloads, smart resume, desktop notifications
+	pkgver = 1.1.5
+	pkgrel = 1
+	url = https://github.com/zaidejjo/yvid
+	arch = any
+	license = MIT
+	makedepends = python-build
+	makedepends = python-installer
+	makedepends = python-wheel
+	makedepends = python-setuptools
+	depends = python
+	depends = yt-dlp
+	depends = python-rich
+	depends = python-questionary
+	depends = python-colorama
+	depends = python-pillow
+	depends = python-customtkinter
+	depends = ffmpeg
+	depends = python-secretstorage
+	source = https://github.com/zaidejjo/yvid/archive/v1.1.5/yvid-v1.1.5.tar.gz
+	sha256sums = 77aafe38c668daf7b2cf2c14b97f1d4b224a355a07017c17b5d1af5a5bc76e95
+
+pkgname = yvid

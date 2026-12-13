@@ -1,0 +1,17 @@
+pkgbase = aimp-skin-aimpshield
+	pkgdesc = AIMP skin: AIMPshield v1.003 (by samix)
+	pkgver = 20261014
+	pkgrel = 1
+	url = https://github.com/badcast/aimpskins
+	arch = any
+	license = custom
+	groups = AIMP_Skins
+	makedepends = libarchive
+	depends = aimp
+	noextract = aimp-skin-aimpshield-814.archive
+	options = !strip
+	options = !debug
+	source = aimp-skin-aimpshield-814.archive::https://aimp.ru/?do=catalog.download&id=814
+	sha256sums = SKIP
+
+pkgname = aimp-skin-aimpshield

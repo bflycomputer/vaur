@@ -1,0 +1,19 @@
+pkgbase = dotbot
+	pkgdesc = A tool that bootstraps your dotfiles
+	pkgver = 1.24.0
+	pkgrel = 1
+	url = https://github.com/anishathalye/dotbot
+	arch = any
+	license = MIT
+	checkdepends = python-pytest
+	makedepends = git
+	makedepends = python-build
+	makedepends = python-hatchling
+	makedepends = python-installer
+	makedepends = python-wheel
+	depends = python
+	depends = python-yaml
+	source = git+https://github.com/anishathalye/dotbot.git#tag=v1.24.0
+	sha256sums = bb7d56b2a66f407d017274506ea1b920fb5279a4fd45aaa1bcbc28b400c4df87
+
+pkgname = dotbot

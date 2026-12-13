@@ -1,0 +1,19 @@
+pkgbase = cavif-git
+	pkgdesc = AVIF image creator in pure Rust
+	pkgver = 1.6.0.r7.ge9b4542
+	pkgrel = 2
+	url = https://lib.rs/crates/cavif
+	arch = i686
+	arch = x86_64
+	license = BSD-3-Clause
+	makedepends = git
+	makedepends = cargo
+	makedepends = nasm
+	depends = glibc
+	depends = libgcc
+	provides = cavif=1.6.0.r7.ge9b4542
+	conflicts = cavif
+	source = git+https://github.com/kornelski/cavif-rs.git
+	sha256sums = SKIP
+
+pkgname = cavif-git

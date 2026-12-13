@@ -1,0 +1,30 @@
+pkgbase = python-git-changelog
+	pkgdesc = Automatic changelog generator using Jinja2 templates
+	pkgver = 2.13.0
+	pkgrel = 1
+	url = https://github.com/pawamoy/git-changelog
+	arch = any
+	license = ISC
+	checkdepends = mkdocstrings>=0.29
+	checkdepends = python-griffe>=2.0
+	checkdepends = python-pytest>=8.2
+	checkdepends = python-pytest-cov>=5.0
+	checkdepends = python-pytest-gitconfig>=0.7
+	checkdepends = python-pytest-randomly>=3.15
+	checkdepends = python-pytest-xdist>=3.6
+	checkdepends = python-tomli-w>=1.2
+	makedepends = python-build
+	makedepends = python-installer
+	makedepends = python-pdm-backend
+	depends = git
+	depends = python>=3.11
+	depends = python-jinja>=3.0
+	depends = python-packaging>=26.0
+	depends = python-platformdirs>=4.4
+	depends = python-semver>=3.0
+	depends = python-typing_extensions
+	options = !zipman
+	source = python-git-changelog-2.13.0.tar.gz::https://github.com/pawamoy/git-changelog/archive/refs/tags/2.13.0.tar.gz
+	sha256sums = 885d165cde6a574ce0700bb122cfbc72e1342d7b144fdcdc7bb960deca3035c9
+
+pkgname = python-git-changelog

@@ -1,0 +1,18 @@
+pkgbase = vot-cli-live
+	pkgdesc = VOT-CLI with Yandex live voices support
+	pkgver = 2.0.0
+	pkgrel = 1
+	url = https://github.com/fantomcheg/vot-cli-live
+	arch = any
+	license = Unlicense
+	makedepends = npm
+	depends = nodejs
+	optdepends = ffmpeg: for merging video and audio streams
+	optdepends = yt-dlp: for downloading original video and audio
+	provides = vot-cli
+	conflicts = vot-cli
+	options = !debug
+	source = https://github.com/fantomcheg/vot-cli-live/archive/v2.0.0/vot-cli-live-2.0.0.tar.gz
+	b2sums = a8792288528ef27adad6befdbef87ca2d2f6e1e7d13ca519c03578498517458f15e30e5c59d50df3d302406ed590fddbb1866f4d633cc184b2d197497cfc3b27
+
+pkgname = vot-cli-live

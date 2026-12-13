@@ -1,0 +1,24 @@
+pkgbase = r-rig-bin
+	pkgdesc = The R Installation Manager
+	pkgver = 0.12.0
+	pkgrel = 1
+	url = https://github.com/r-lib/rig
+	arch = x86_64
+	arch = aarch64
+	license = MIT
+	depends = gcc-libs
+	depends = glibc
+	conflicts = r-rig
+	options = !debug
+	source_x86_64 = r-rig-bin-0.12.0-x86_64.tar.gz::https://github.com/r-lib/rig/releases/download/v0.12.0/rig-linux-x86_64-0.12.0.tar.gz
+	source_x86_64 = LICENSE-0.12.0::https://raw.githubusercontent.com/r-lib/rig/refs/tags/v0.12.0/LICENSE
+	provides_x86_64 = r-rig=0.12.0
+	sha256sums_x86_64 = c317e16cf926b853c58bd31debdab854a1e09de3c331d2fb1658e097d5470d67
+	sha256sums_x86_64 = 6cd5c8d39a38fe457509cb88b5ab333f078c7b05014d27dfebeb69fd4b490db2
+	source_aarch64 = r-rig-bin-0.12.0-aarch64.tar.gz::https://github.com/r-lib/rig/releases/download/v0.12.0/rig-linux-aarch64-0.12.0.tar.gz
+	source_aarch64 = LICENSE-0.12.0::https://raw.githubusercontent.com/r-lib/rig/refs/tags/v0.12.0/LICENSE
+	provides_aarch64 = r-rig=0.12.0
+	sha256sums_aarch64 = 6ef3940e5a81601baff7f7f76a385cb252490143116c82cd7c991d612be91c94
+	sha256sums_aarch64 = 6cd5c8d39a38fe457509cb88b5ab333f078c7b05014d27dfebeb69fd4b490db2
+
+pkgname = r-rig-bin

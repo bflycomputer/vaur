@@ -1,0 +1,27 @@
+pkgbase = gitmun
+	pkgdesc = A cross-platform Git GUI built with Tauri
+	pkgver = 0.15.1
+	pkgrel = 1
+	url = https://github.com/cst8t/gitmun
+	arch = x86_64
+	license = GPL-3.0-only
+	makedepends = npm
+	makedepends = cargo-tauri
+	depends = cairo
+	depends = desktop-file-utils
+	depends = gdk-pixbuf2
+	depends = git
+	depends = glib2
+	depends = gtk-update-icon-cache
+	depends = gtk3
+	depends = hicolor-icon-theme
+	depends = libsoup3
+	depends = pango
+	depends = webkit2gtk-4.1
+	depends = xdg-desktop-portal
+	depends = zenity
+	options = !lto
+	source = gitmun::git+https://github.com/cst8t/gitmun#commit=1abbc93
+	sha256sums = 302bd443ea9755878507f7af5830176c0acd28d3f3e79300560c0752536a832b
+
+pkgname = gitmun

@@ -1,0 +1,36 @@
+pkgbase = solana-bin
+	pkgdesc = A fast, secure, and censorship resistant blockchain.
+	pkgver = 4.2.2
+	pkgrel = 2
+	url = https://solana.com
+	arch = x86_64
+	license = Apache-2.0
+	options = !strip
+	source = solana-4.2.2.tar.bz2::https://github.com/anza-xyz/agave/releases/download/v4.2.2/solana-release-x86_64-unknown-linux-gnu.tar.bz2
+	source = solana.sysusers
+	source = solana.tmpfiles
+	source = solana-bin.install
+	sha256sums = 5fc8684f7430038105fde953d4308ed56addf627f658daa61709f345448247ee
+	sha256sums = bf7e015436e3d15e70fc67f323bbd04163f79a4de7d06a254a5409bd031227b0
+	sha256sums = a0f9ee2a24ab97da977eed1dd68a92165c2f2e6d5467462fe83c762031f4e02b
+	sha256sums = e77902c49d76fb103b2e3b7c59925d6b43e3772204dc5e484c2375bffb421ac0
+
+pkgname = solana-bin
+	pkgdesc = Solana CLI tools for wallets, staking, and token management
+	install = solana-bin.install
+	depends = glibc
+	depends = libgcc
+	depends = libudev.so
+	provides = solana=4.2.2
+	provides = spl-token
+	conflicts = solana
+
+pkgname = solana-dev-bin
+	pkgdesc = Solana developer tools: SBF compiler toolchain, test validator, and ledger tool
+	depends = glibc
+	depends = libgcc
+	depends = libstdc++
+	depends = openssl
+	optdepends = rustup: required for cargo-build-sbf and cargo-test-sbf
+	optdepends = solana-bin=4.2.2: CLI tools for interacting with clusters
+	conflicts = solana

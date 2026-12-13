@@ -1,0 +1,17 @@
+pkgbase = zxc
+	pkgdesc = Asymmetric lossless compression CLI — ultra-fast decode, 40%+ faster than LZ4 on ARM64 (source build)
+	pkgver = 1.0.3
+	pkgrel = 1
+	url = https://github.com/hellobertrand/zxc
+	arch = x86_64
+	arch = aarch64
+	license = BSD-3-Clause
+	makedepends = cmake
+	makedepends = gcc
+	depends = glibc
+	depends = bash
+	options = !debug
+	source = zxc-1.0.3.tar.gz::https://github.com/hellobertrand/zxc/releases/download/v1.0.3/zxc-1.0.3.tar.gz
+	sha256sums = 3a73fee64e3da8f59c0551d5d75884414d1a56ce8826ab3650d91f2e75d1529c
+
+pkgname = zxc

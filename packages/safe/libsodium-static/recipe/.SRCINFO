@@ -1,0 +1,14 @@
+pkgbase = libsodium-static
+	pkgdesc = P(ortable|ackageable) NaCl-based crypto library (static library)
+	pkgver = 1.0.22
+	pkgrel = 1
+	url = https://github.com/jedisct1/libsodium
+	arch = i686
+	arch = x86_64
+	license = custom:ISC
+	optdepends = libsodium: headers and pkg-config files
+	options = staticlibs
+	source = https://download.libsodium.org/libsodium/releases/libsodium-1.0.22.tar.gz
+	sha512sums = 8f392de781f09578d9a32000a4198e8d199ab910743017af3b3c5cae8053f745bcc885a9417fcaffb03b832400d829aef3a93c065bbb77b92598d882b6dcf187
+
+pkgname = libsodium-static

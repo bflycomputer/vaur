@@ -1,0 +1,33 @@
+pkgbase = xfce4-panel-compiz
+	pkgdesc = Panel for the Xfce desktop environment with fixes for Compiz
+	pkgver = 4.20.7
+	pkgrel = 1
+	url = https://www.xfce.org/
+	arch = i686
+	arch = x86_64
+	groups = xfce4
+	license = GPL2
+	makedepends = intltool
+	makedepends = gobject-introspection
+	makedepends = vala
+	makedepends = xfce4-dev-tools
+	makedepends = glib2-devel
+	depends = exo
+	depends = garcon
+	depends = libxfce4ui
+	depends = xfconf
+	depends = libwnck3
+	depends = libdbusmenu-gtk3
+	depends = hicolor-icon-theme
+	depends = desktop-file-utils
+	depends = libxfce4windowing
+	provides = xfce4-panel=4.20.7
+	conflicts = xfce4-panel
+	source = https://archive.xfce.org/src/xfce/xfce4-panel/4.20/xfce4-panel-4.20.7.tar.bz2
+	source = xfce4-panel-4.20.7-invert_scroll_workspaces-1.patch
+	source = xfce4-panel-4.20.7-viewport_mode-1.patch
+	sha256sums = 696e3eff0b1b5bfa8ba90fd7afdea58f5b06e5547840a7443d11388f2fd578ea
+	sha256sums = fbb4ba79a761f80eb59615a7bc0f71c10793238e43f26919fe896c0624395ac3
+	sha256sums = a21a9ff3c68ad6164942163d996613071521e6917a2b28df35c120583d510bcb
+
+pkgname = xfce4-panel-compiz

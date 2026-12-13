@@ -1,0 +1,17 @@
+pkgbase = aimp-skin-aero-style
+	pkgdesc = AIMP skin: Aero Style 2014-02-26 (by vid50)
+	pkgver = 20261014
+	pkgrel = 1
+	url = https://github.com/badcast/aimpskins
+	arch = any
+	license = custom
+	groups = AIMP_Skins
+	makedepends = libarchive
+	depends = aimp
+	noextract = aimp-skin-aero-style-548.archive
+	options = !strip
+	options = !debug
+	source = aimp-skin-aero-style-548.archive::https://aimp.ru/?do=catalog.download&id=548
+	sha256sums = SKIP
+
+pkgname = aimp-skin-aero-style

@@ -1,0 +1,17 @@
+pkgbase = dunk
+	pkgdesc = Prettier git diffs in the terminal
+	pkgver = 0.5.0b0
+	pkgrel = 1
+	url = https://github.com/darrenburns/dunk
+	arch = any
+	license = MIT
+	makedepends = uv
+	makedepends = python-installer
+	makedepends = python-hatchling
+	depends = python
+	depends = python-unidiff
+	depends = python-rich
+	source = dunk-0.5.0b0.tar.gz::https://github.com/darrenburns/dunk/archive/refs/tags/0.5.0b0.tar.gz
+	sha256sums = 2349a8139481e94678debc57db4d09244a46303d3373ac8424ad9e3fc1c8fa03
+
+pkgname = dunk

@@ -1,0 +1,16 @@
+pkgbase = dxvk-nvapi-vkreflex-layer
+	pkgdesc = Alternative NVAPI implementation on top of DXVK, Vulkan Reflex layer
+	pkgver = 0.9.3
+	pkgrel = 1
+	url = https://github.com/jp7677/dxvk-nvapi
+	arch = x86_64
+	license = MIT
+	makedepends = ninja
+	makedepends = meson>=0.43
+	makedepends = glslang
+	makedepends = git
+	source = git+https://github.com/jp7677/dxvk-nvapi.git#tag=v0.9.3
+	sha256sums = 126ea036f3bd6b215c469f7dfdb80f7fcf212d5da09eef654a5494e2f504770c
+
+pkgname = dxvk-nvapi-vkreflex-layer
+	depends = vulkan-icd-loader

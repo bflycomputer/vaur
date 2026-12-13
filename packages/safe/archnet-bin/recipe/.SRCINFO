@@ -1,0 +1,20 @@
+pkgbase = archnet-bin
+	pkgdesc = A VPN GUI client supporting v2ray, xray, sing-box, clash, and mihomo cores
+	pkgver = 0.9.108
+	pkgrel = 11
+	url = https://github.com/ArchNets/ArchNet-app
+	arch = x86_64
+	license = custom
+	depends = gtk3
+	depends = libsecret
+	optdepends = libayatana-appindicator: for system tray support
+	provides = archnet
+	conflicts = archnet
+	source = archnet-bin-0.9.108.zip::https://github.com/ArchNets/ArchNet-app/releases/download/v0.9.108+11/archnet-linux.zip
+	source = archnet.desktop
+	source = archnet.sh
+	sha256sums = ce34ec3d4246b51f2a1dfee473ebb4d676705bf1ecd6f9a33fda2896924f2b41
+	sha256sums = b23a236988a94cc8373fa6505cdf7ea6e247570d04f238463d160b37917723c6
+	sha256sums = 290420620f618e7cb4e423749f2bfb0e7cb8afdb4f6c5e5c494c55b4889c0fc2
+
+pkgname = archnet-bin

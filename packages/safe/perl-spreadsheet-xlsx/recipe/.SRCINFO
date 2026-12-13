@@ -1,0 +1,17 @@
+pkgbase = perl-spreadsheet-xlsx
+	pkgdesc = Perl extension for reading MS Excel 2007 files;
+	pkgver = 0.21
+	pkgrel = 1
+	url = https://metacpan.org/release/Spreadsheet-XLSX
+	arch = any
+	license = Artistic-1.0-Perl
+	license = GPL-3.0-or-later
+	checkdepends = perl-test-nowarnings>=0
+	checkdepends = perl-test-warnings>=0
+	depends = perl-archive-zip>=1.18
+	depends = perl-spreadsheet-parseexcel>=0
+	options = !emptydirs
+	source = https://search.cpan.org/CPAN/authors/id/A/AS/ASB/Spreadsheet-XLSX-0.21.tar.gz
+	sha512sums = c2f67bd8f455bcd15640e1770ec657108ab38dd516da1988c53044d9708b3719fb5424489e12dde3cb0297470ea45e3475b6749d0ef12ac7649dd458bb31144e
+
+pkgname = perl-spreadsheet-xlsx

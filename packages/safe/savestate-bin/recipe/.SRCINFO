@@ -1,0 +1,14 @@
+pkgbase = savestate-bin
+	pkgdesc = A versatile game save backup manager, featuring Steam detection, Minecraft support, drag & drop, desktop shortcuts and emulator compatible.
+	pkgver = 2.7.1
+	pkgrel = 1
+	url = https://github.com/Matteo842/SaveState
+	arch = x86_64
+	license = GPL-3.0-only
+	depends = libgl
+	provides = savestate
+	conflicts = savestate
+	source = https://github.com/Matteo842/SaveState/releases/download/v2.7.1/SaveState_v2.7.1_Linux.tar.xz
+	sha256sums = 0956b04058a1f58d368d95daccdf77089b16c8c1f03d16c9f8ac3b671f280b6c
+
+pkgname = savestate-bin

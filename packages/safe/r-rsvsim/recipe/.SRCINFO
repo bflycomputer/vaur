@@ -1,0 +1,20 @@
+pkgbase = r-rsvsim
+	pkgdesc = RSVSim: an R/Bioconductor package for the simulation of structural variations
+	pkgver = 1.54.0
+	pkgrel = 1
+	url = https://bioconductor.org/packages/RSVSim
+	arch = any
+	license = LGPL
+	depends = r
+	depends = r-biostrings
+	depends = r-genomicranges
+	depends = r-iranges
+	depends = r-shortread
+	optdepends = r-bsgenome.hsapiens.ucsc.hg19
+	optdepends = r-bsgenome.hsapiens.ucsc.hg19.masked
+	optdepends = r-mass
+	optdepends = r-rtracklayer
+	source = https://bioconductor.org/packages/release/bioc/src/contrib/RSVSim_1.54.0.tar.gz
+	sha256sums = 8bfb9d3b7856126be76809858fb7f3e2e94b566e0540d0959cc6a2ea7204c829
+
+pkgname = r-rsvsim

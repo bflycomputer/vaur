@@ -1,0 +1,23 @@
+pre_install(){
+exit 0
+}
+
+post_install() {
+xdg-desktop-menu install /opt/btrustbiss/lib/btrustbiss-BISS.desktop
+sudo cp /opt/btrustbiss/lib/btrustbiss-BISS.desktop /etc/xdg/autostart
+systemctl enable pcscd
+systemctl start pcscd
+exit 0
+}
+
+pre_remove(){
+xdg-desktop-menu uninstall /opt/btrustbiss/lib/btrustbiss-BISS.desktop
+sudo rm /etc/xdg/autostart/btrustbiss-BISS.desktop
+systemctl disable pcscd
+systemctl start pcscd
+exit 0
+}
+
+post_remove() {
+exit 0
+}

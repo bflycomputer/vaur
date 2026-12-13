@@ -1,0 +1,25 @@
+pkgbase = torrentngd-git
+	pkgdesc = TorrentNG Engine: native Rust BitTorrent client with the shared WebUI/API
+	pkgver = 0.1.0
+	pkgrel = 1
+	url = https://github.com/snapetech-org/TorrentNG
+	arch = x86_64
+	license = GPL-3.0-or-later
+	makedepends = cargo
+	makedepends = git
+	makedepends = npm
+	depends = gcc-libs
+	depends = sqlite
+	backup = etc/torrentngd/config.toml
+	source = git+https://github.com/snapetech-org/TorrentNG.git
+	source = torrentngd.service
+	source = torrentngd.sysusers
+	source = torrentngd.tmpfiles
+	source = torrentngd.config.toml
+	sha256sums = SKIP
+	sha256sums = SKIP
+	sha256sums = SKIP
+	sha256sums = SKIP
+	sha256sums = SKIP
+
+pkgname = torrentngd-git

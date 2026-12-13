@@ -1,0 +1,19 @@
+pkgbase = lizzie
+	pkgdesc = Analysis interface for Leela Zero
+	pkgver = 0.7.4
+	pkgrel = 3
+	url = https://github.com/featurecat/lizzie
+	arch = any
+	license = GPL-3.0-or-later
+	makedepends = maven
+	depends = bash
+	depends = java-runtime
+	depends = leela-zero
+	source = lizzie-0.7.4.tar.gz::https://github.com/featurecat/lizzie/archive/0.7.4.tar.gz
+	source = lizzie.sh
+	source = lizzie.desktop
+	sha256sums = 9c984ebe6c44f5b4798c3396dabd337f335a91c5eca890bd03f6abef974e4c91
+	sha256sums = 1812e49fd066a9a8a1ef59607b35dd72d47cbc6b2f85280d3f76c67196477da6
+	sha256sums = b36a950ea984459fbb931ce2beb0aed9f6aafded97ceff70a8a734b19554a802
+
+pkgname = lizzie

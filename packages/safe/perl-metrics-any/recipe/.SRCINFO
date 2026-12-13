@@ -1,0 +1,16 @@
+pkgbase = perl-metrics-any
+	pkgdesc = abstract collection of monitoring metrics
+	pkgver = 0.10
+	pkgrel = 1
+	url = https://metacpan.org/release/PEVANS/Metrics-Any-0.10
+	arch = any
+	license = Artistic-1.0-Perl OR GPL-1.0-or-later
+	checkdepends = perl-test-simple
+	makedepends = perl-module-build>=0.4004
+	depends = perl-scalar-list-utils>=1.29
+	depends = perl>=5.14.0
+	options = !emptydirs
+	source = https://cpan.metacpan.org/authors/id/P/PE/PEVANS/Metrics-Any-0.10.tar.gz
+	sha256sums = a90eadf9c8af24a516bb9a1b67061f641853f90b8fee9ffc24d2bb9720e8b99b
+
+pkgname = perl-metrics-any

@@ -1,0 +1,18 @@
+pkgbase = ruby-sdl2
+	pkgdesc = Ruby wrapper for SDL 2.x
+	pkgver = 0.3.6.r16.g3ef0a71
+	pkgrel = 1
+	url = https://github.com/ohai/ruby-sdl2
+	arch = any
+	license = LGPL
+	makedepends = git
+	makedepends = ruby-rake
+	depends = ruby
+	depends = sdl2
+	depends = sdl2_image
+	depends = sdl2_mixer
+	depends = sdl2_ttf
+	source = git+https://github.com/ohai/ruby-sdl2.git#commit=3ef0a714eb75b43a86674b25b8739d1e5626b669
+	sha256sums = 2cf9cce287fdaa237265fe8afdce9684fbd677286cac33683f9a3bd346e53137
+
+pkgname = ruby-sdl2

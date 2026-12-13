@@ -1,0 +1,18 @@
+pkgbase = oled-care
+	pkgdesc = HDMI-safe OLED blanker for KDE/Wayland — black screens without killing your AVR
+	pkgver = 2026.11.24.2
+	pkgrel = 1
+	url = https://github.com/JochemKuipers/oled-care
+	arch = any
+	license = MIT
+	makedepends = python-build
+	makedepends = python-installer
+	makedepends = python-setuptools
+	makedepends = python-wheel
+	depends = python
+	depends = pyside6
+	depends = python-pywayland
+	source = oled-care-2026.11.24.2.tar.gz::https://github.com/JochemKuipers/oled-care/archive/refs/tags/v2026.11.24.2.tar.gz
+	sha256sums = 7491efa6050dc55ac60923a1f5ba7a60cd0ca3a7c93c45b76bd030762b89b921
+
+pkgname = oled-care

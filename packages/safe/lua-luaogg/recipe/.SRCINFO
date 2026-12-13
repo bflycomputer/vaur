@@ -1,0 +1,43 @@
+pkgbase = lua-luaogg
+	pkgver = 1.2.1
+	pkgrel = 3
+	url = https://buffering.party/software/luaogg/
+	arch = x86_64
+	arch = i686
+	arch = aarch64
+	license = MIT
+	makedepends = cmake
+	makedepends = lua>=5.5
+	makedepends = lua<5.6
+	makedepends = lua51
+	makedepends = lua52
+	makedepends = lua53
+	makedepends = lua54
+	depends = libogg
+	source = https://buffering.party/software/luaogg/luaogg-1.2.1.tar.gz
+	sha512sums = 8c97a95064bd2dab610e34debcaee9360c65125ab08a452274bf52effc60555418d097eb13ff441a3f91c26c1c6204870e7def8d4de9ff10255062bba356f2e2
+
+pkgname = lua-luaogg
+	pkgdesc = Lua 5.5 bindings for libogg
+	depends = libogg
+	depends = lua
+
+pkgname = lua51-luaogg
+	pkgdesc = Lua 5.1 bindings for libogg
+	depends = libogg
+	depends = lua51
+
+pkgname = lua52-luaogg
+	pkgdesc = Lua 5.2 bindings for libogg
+	depends = libogg
+	depends = lua52
+
+pkgname = lua53-luaogg
+	pkgdesc = Lua 5.3 bindings for libogg
+	depends = libogg
+	depends = lua53
+
+pkgname = lua54-luaogg
+	pkgdesc = Lua 5.4 bindings for libogg
+	depends = libogg
+	depends = lua54

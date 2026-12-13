@@ -1,0 +1,17 @@
+pkgbase = yksresults-git
+	pkgdesc = A TUI application to track TYT and AYT rehearsal results imported from Okulizyon HTML exports
+	pkgver = 0.1.0.r23.g23cc28c
+	pkgrel = 1
+	url = https://github.com/chlorine3539/yksresults
+	arch = x86_64
+	arch = aarch64
+	license = MIT
+	makedepends = cargo
+	makedepends = git
+	depends = gcc-libs
+	provides = yksresults
+	conflicts = yksresults
+	source = yksresults-git::git+https://github.com/chlorine3539/yksresults.git
+	sha256sums = SKIP
+
+pkgname = yksresults-git

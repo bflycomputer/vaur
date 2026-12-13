@@ -1,0 +1,13 @@
+pkgbase = jsoncons
+	pkgdesc = A C++, header-only library for constructing JSON and JSON-like data formats
+	pkgver = 1.10.0
+	pkgrel = 1
+	url = https://github.com/danielaparker/jsoncons
+	arch = any
+	license = BSL-1.0
+	makedepends = cmake
+	options = !debug
+	source = jsoncons-1.10.0.tar.gz::https://github.com/danielaparker/jsoncons/archive/refs/tags/v1.10.0.tar.gz
+	sha256sums = c829350a2eece662beb378143e2ab1c1cbb07d703687bf168626665a8a7d8bc1
+
+pkgname = jsoncons

@@ -1,0 +1,36 @@
+include:
+  - project: "common/gitlab-helper"
+    ref: master
+    file: "ci-helper.yml"
+
+workflow: !reference [ .common, workflow ]
+
+variables:
+  PKG_NAME: "gnudatalanguage"
+
+stages:
+  - containerize
+  - extract
+  - build
+  - test
+  - deploy
+
+container-build-and-test:
+  extends: .arch-containerize
+  needs: []
+
+build-gnudatalanguage:
+  artifacts:
+    paths:
+      - $PKG_NAME*.pkg.tar.zst
+      - src/build/Testing/Temporary/LastTest.log
+    when: always
+  extends: .arch-buildx
+  needs: ["container-build-and-test"]
+  
+test-gnudatalanguage:
+  extends: .arch-test
+  needs: ["build-gnudatalanguage"]
+
+deploy-gnudatalanguage:
+  extends: .arch-deploy

@@ -1,0 +1,19 @@
+pkgbase = tagwerk-git
+	pkgdesc = Passive time tracker for Hyprland, nothing to start or stop
+	pkgver = r118.2f59dd4
+	pkgrel = 1
+	url = https://github.com/espadat-studio/tagwerk
+	install = tagwerk-git.install
+	arch = any
+	license = AGPL-3.0-or-later
+	makedepends = git
+	depends = python
+	depends = hyprland
+	depends = hypridle
+	optdepends = kitty: cwd stays exact with several tabs or splits open
+	provides = tagwerk
+	conflicts = tagwerk
+	source = git+https://github.com/espadat-studio/tagwerk.git
+	sha256sums = SKIP
+
+pkgname = tagwerk-git

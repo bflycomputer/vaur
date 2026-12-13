@@ -1,0 +1,20 @@
+pkgbase = kdrive-bin
+	pkgdesc = Infomaniak Drive desktop synchronization client (pre-compiled version)
+	pkgver = 3.8.9.2
+	pkgrel = 2
+	url = https://drive.infomaniak.com
+	arch = x86_64
+	license = GPL2
+	depends = org.freedesktop.secrets
+	depends = fuse2
+	provides = kdrive
+	conflicts = kdrive
+	options = !strip
+	source = https://download.storage.infomaniak.com/drive/desktopclient/kDrive-3.8.9.2-amd64.AppImage
+	source = kDrive.desktop
+	source = kDrive.png
+	sha256sums = d853495427d7ac19334d3ee5a0ef1ce33b66c2e6ae12f08293022c4a5673d9df
+	sha256sums = 32ad48544a175176453e97c99870fc98f9a847c8e7c2c2bf32f2e7410d6b577d
+	sha256sums = b142e3a06de916f47e8666bddc74dfe37249616fd578ab9ae63b17a945d46813
+
+pkgname = kdrive-bin

@@ -1,0 +1,16 @@
+pkgbase = perl-string-tokenizer
+	pkgdesc = A simple string tokenizer.
+	pkgver = 0.06
+	pkgrel = 1
+	url = https://metacpan.org/release/STEVAN/String-Tokenizer-0.06
+	arch = any
+	license = Artistic-1.0-Perl OR GPL-1.0-or-later
+	checkdepends = perl-test-simple
+	makedepends = perl-extutils-makemaker
+	depends = perl-constant
+	depends = perl>=5.6.0
+	options = !emptydirs
+	source = https://cpan.metacpan.org/authors/id/S/ST/STEVAN/String-Tokenizer-0.06.tar.gz
+	sha256sums = a921507044b7db43a06abb96bc0aeedafdc68657dd21d3f5a8cfd37d2478e697
+
+pkgname = perl-string-tokenizer

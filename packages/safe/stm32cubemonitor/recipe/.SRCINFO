@@ -1,0 +1,23 @@
+pkgbase = stm32cubemonitor
+	pkgdesc = Monitoring tool to test STM32 applications at run-time
+	pkgver = 1.13.0
+	pkgrel = 1
+	url = https://www.st.com/en/development-tools/stm32cubemonitor.html
+	arch = x86_64
+	license = custom:SLA0048
+	depends = gtk3
+	depends = nss
+	depends = libxss
+	depends = libnotify
+	depends = libxtst
+	depends = xdg-utils
+	depends = at-spi2-core
+	depends = util-linux-libs
+	depends = stlink
+	options = !strip
+	source = local://STM32CubeMonitor_lin.zip
+	source = http_headers
+	sha256sums = 2dfd7b7929a51d79c23904d8dfcd77dfac9e8ee70f3551510545267c9950382c
+	sha256sums = 177c920f68668f7a435e952b265163fe25376ae6332dcb4f924931370b113fed
+
+pkgname = stm32cubemonitor

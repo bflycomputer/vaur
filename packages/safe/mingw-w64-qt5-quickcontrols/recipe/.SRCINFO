@@ -1,0 +1,22 @@
+pkgbase = mingw-w64-qt5-quickcontrols
+	pkgdesc = Reusable Qt Quick based UI controls to create classic desktop-style user interfaces (mingw-w64)
+	pkgver = 5.15.19+kde+r0
+	pkgrel = 1
+	url = https://www.qt.io/
+	arch = any
+	groups = mingw-w64-qt5
+	license = GPL3
+	license = LGPL
+	license = FDL
+	license = custom
+	makedepends = mingw-w64-gcc
+	makedepends = mingw-w64-pkg-config
+	makedepends = git
+	depends = mingw-w64-qt5-declarative
+	options = !strip
+	options = !buildflags
+	options = staticlibs
+	source = git+https://invent.kde.org/qt/qt/qtquickcontrols#commit=af7fc486c8910b51733e1c7e758d50ca1a158b36
+	sha256sums = 2e811cb67944dbd5d1e0a2ed292f1cfe9360d82fca479d969a96cabcee37f2cc
+
+pkgname = mingw-w64-qt5-quickcontrols

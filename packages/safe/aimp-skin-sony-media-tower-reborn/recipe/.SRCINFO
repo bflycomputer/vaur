@@ -1,0 +1,17 @@
+pkgbase = aimp-skin-sony-media-tower-reborn
+	pkgdesc = AIMP skin: Sony Media Tower Reborn v1.31 (by IK94)
+	pkgver = 20261014
+	pkgrel = 1
+	url = https://github.com/badcast/aimpskins
+	arch = any
+	license = custom
+	groups = AIMP_Skins
+	makedepends = libarchive
+	depends = aimp
+	noextract = aimp-skin-sony-media-tower-reborn-905.archive
+	options = !strip
+	options = !debug
+	source = aimp-skin-sony-media-tower-reborn-905.archive::https://aimp.ru/?do=catalog.download&id=905
+	sha256sums = SKIP
+
+pkgname = aimp-skin-sony-media-tower-reborn

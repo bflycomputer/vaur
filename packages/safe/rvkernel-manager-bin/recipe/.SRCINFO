@@ -1,0 +1,22 @@
+pkgbase = rvkernel-manager-bin
+	pkgdesc = Linux Kernel Manager with Material 3 Expressive Design
+	pkgver = 1.0.1
+	pkgrel = 1
+	url = https://github.com/Rve27/RvKernel-Manager-Linux
+	arch = x86_64
+	license = GPL3
+	depends = glibc
+	depends = bash
+	depends = sudo
+	depends = systemd
+	depends = pciutils
+	depends = hicolor-icon-theme
+	provides = rvkernel-manager
+	conflicts = rvkernel-manager
+	options = !strip
+	source = https://github.com/Rve27/RvKernel-Manager-Linux/releases/download/1.0.1/rvkernel-manager_1.0.1_amd64.deb
+	source = rvkernel-manager-LICENSE::https://raw.githubusercontent.com/Rve27/RvKernel-Manager-Linux/main/LICENSE
+	sha256sums = fb59b0f49ed6bd7bcbb805f313717662f8e4795aa8175963648933142c33ca81
+	sha256sums = 3972dc9744f6499f0f9b2dbf76696f2ae7ad8af9b23dde66d6af86c9dfb36986
+
+pkgname = rvkernel-manager-bin

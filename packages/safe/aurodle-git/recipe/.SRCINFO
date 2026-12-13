@@ -1,0 +1,27 @@
+pkgbase = aurodle-git
+	pkgver = r468.326196b
+	pkgrel = 1
+	url = https://github.com/rmarquis/aurodle
+	arch = x86_64
+	license = MIT
+	makedepends = git
+	makedepends = pacman
+	makedepends = zig
+	makedepends = scdoc
+	source = aurodle::git+https://github.com/rmarquis/aurodle.git
+	sha256sums = SKIP
+
+pkgname = aurodle-git
+	pkgdesc = An AUR helper that builds packages into a local repository
+	depends = git
+	depends = pacman
+	provides = aurodle
+	conflicts = aurodle
+
+pkgname = pacsaur-git
+	pkgdesc = An AUR helper that uses pacman's syntax
+	depends = aurodle
+	depends = git
+	depends = pacman
+	provides = pacsaur
+	conflicts = pacsaur

@@ -1,0 +1,15 @@
+pkgbase = fsel
+	pkgdesc = Fast TUI app launcher and fuzzy finder for GNU/Linux and *BSD
+	pkgver = 3.3.1
+	pkgrel = 1
+	url = https://github.com/Mjoyufull/fsel
+	arch = x86_64
+	license = BSD-2-Clause
+	makedepends = rust
+	depends = glibc
+	depends = libgcc
+	provides = fsel
+	source = fsel-3.3.1.tgz::https://github.com/Mjoyufull/fsel/archive/refs/tags/3.3.1.tar.gz
+	sha256sums = adc5a9d10fb46602bc07b35883517af868e1ddf9f467ebc0feed924022ca12a0
+
+pkgname = fsel

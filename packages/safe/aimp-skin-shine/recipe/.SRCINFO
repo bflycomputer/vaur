@@ -1,0 +1,17 @@
+pkgbase = aimp-skin-shine
+	pkgdesc = AIMP skin: Shine v1.3 (by massman)
+	pkgver = 20261014
+	pkgrel = 1
+	url = https://github.com/badcast/aimpskins
+	arch = any
+	license = custom
+	groups = AIMP_Skins
+	makedepends = libarchive
+	depends = aimp
+	noextract = aimp-skin-shine-582.archive
+	options = !strip
+	options = !debug
+	source = aimp-skin-shine-582.archive::https://aimp.ru/?do=catalog.download&id=582
+	sha256sums = SKIP
+
+pkgname = aimp-skin-shine

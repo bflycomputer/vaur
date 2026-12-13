@@ -1,0 +1,43 @@
+pkgbase = visual-studio-code-electron-bin
+	pkgdesc = Visual Studio Code (vscode): Editor for building and debugging modern web and cloud applications.
+	pkgver = 1.150.0
+	pkgrel = 1
+	url = https://code.visualstudio.com/
+	arch = aarch64
+	arch = armv7h
+	arch = x86_64
+	license = LicenseRef-scancode-commercial-license
+	makedepends = imagemagick
+	depends = electron43
+	depends = libx11
+	depends = libxkbfile
+	depends = webkit2gtk-4.1
+	depends = libsecret
+	depends = glibc>=2.28
+	depends = gcc-libs>=8.1.0
+	depends = openssl-3
+	depends = ripgrep
+	depends = nodejs
+	optdepends = gvfs: For move to trash functionality
+	optdepends = libdbusmenu-glib: For KDE global menu
+	provides = visual-studio-code
+	provides = vscode
+	provides = code
+	conflicts = visual-studio-code-electron
+	conflicts = visual-studio-code
+	conflicts = code
+	conflicts = visual-studio-code-insiders
+	conflicts = visual-studio-code-marketplace
+	options = !strip
+	source = visual-studio-code-electron.js
+	source = visual-studio-code-electron.sh
+	sha256sums = a110ef36cd7a1bedb46b8d137f3a5e273d11c78cc1d24ce78983319ae70fa218
+	sha256sums = 3211b90722e2c34c51d41c31726eb6f7c3cecbb6d215c4a281e47b264ba6239e
+	source_aarch64 = visual-studio-code-electron-1.150.0-aarch64.rpm::https://update.code.visualstudio.com/1.150.0/linux-rpm-arm64/stable
+	sha256sums_aarch64 = 9a3f0fe363f0e5f8618ffdbb95e86039d278faeae9f51e94d6bd1175b934e6e1
+	source_armv7h = visual-studio-code-electron-1.150.0-armv7h.rpm::https://update.code.visualstudio.com/1.150.0/linux-rpm-armhf/stable
+	sha256sums_armv7h = 55395807772cfd73cc462420a45af63067f2e5f1d4c086d3b341a474e3e1495c
+	source_x86_64 = visual-studio-code-electron-1.150.0-x86_64.rpm::https://update.code.visualstudio.com/1.150.0/linux-rpm-x64/stable
+	sha256sums_x86_64 = ef078bc5995a7b588c5c3ddcf4176f8eea758b775a92c97e8b7d6cf87a4c082e
+
+pkgname = visual-studio-code-electron-bin

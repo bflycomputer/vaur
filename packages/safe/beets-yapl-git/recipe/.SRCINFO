@@ -1,0 +1,16 @@
+pkgbase = beets-yapl-git
+	pkgdesc = Beets plugin to handle yaml playlists
+	pkgver = r24.7ddc67f
+	pkgrel = 1
+	url = https://codeberg.org/nichobi/beets-yapl
+	arch = any
+	license = MIT
+	makedepends = git
+	depends = python
+	depends = beets>=1.4.7
+	provides = beets-yapl
+	conflicts = beets-yapl
+	source = git+https://codeberg.org/nichobi/beets-yapl.git
+	md5sums = SKIP
+
+pkgname = beets-yapl-git

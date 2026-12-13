@@ -1,0 +1,19 @@
+pkgbase = epsxe-appimage
+	pkgdesc = ePSXe PS1 emulator for 64-bit Linux (self-built AppImage)
+	pkgver = 2.0.5
+	pkgrel = 16
+	url = https://github.com/Twilight0/epsxe-appimage
+	arch = x86_64
+	license = unknown
+	makedepends = imagemagick
+	depends = fuse2
+	depends = glibc
+	provides = epsxe
+	conflicts = epsxe
+	conflicts = epsxe-git
+	options = !strip
+	options = !debug
+	source = ePSXe-2.0.5-16-x86_64.AppImage::https://github.com/Twilight0/epsxe-appimage/releases/download/v2.0.5-16/ePSXe-2.0.5-16-x86_64.AppImage
+	sha256sums = 32cc3ffee9ad51ab2f2830ed5e04c92c99544ee6d46544334b2a13c0f6cdaea0
+
+pkgname = epsxe-appimage

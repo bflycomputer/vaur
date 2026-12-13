@@ -1,0 +1,30 @@
+pkgbase = python-cotengra
+	pkgdesc = Hyper optimized contraction trees for large tensor networks and einsums
+	pkgver = 0.8.4
+	pkgrel = 1
+	url = https://github.com/jcmgray/cotengra
+	arch = any
+	license = Apache-2.0
+	checkdepends = python-matplotlib
+	checkdepends = python-pytest
+	checkdepends = python-seaborn
+	makedepends = git
+	makedepends = python-build
+	makedepends = python-installer
+	makedepends = python-hatch-vcs
+	makedepends = python-hatchling
+	depends = python-autoray
+	depends = python-networkx
+	depends = python-numpy
+	depends = python-tqdm
+	optdepends = python-cmaes: support for CMA evolution strategy
+	optdepends = python-cotengrust: rust accelerated contraction ordering primitives
+	optdepends = python-cytoolz: high performance functional utilities
+	optdepends = python-kahypar: partitioning graphs and hypergraphs
+	optdepends = python-opt_einsum: optimized einsum functions
+	optdepends = python-optuna: hyperparameter optimization
+	optdepends = python-ray: support for distributed applications
+	source = cotengra::git+https://github.com/jcmgray/cotengra.git#tag=v0.8.4
+	b2sums = a58a37b7d94df55e623727754d2d91a6bef2e30efb9cad3d8559f69e5818f5cab7b2ea70133c9d797a056b7fc96ecea822c4c329da290fc48c00858973e824a0
+
+pkgname = python-cotengra

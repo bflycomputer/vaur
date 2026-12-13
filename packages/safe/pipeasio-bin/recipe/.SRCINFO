@@ -1,0 +1,26 @@
+pkgbase = pipeasio-bin
+	pkgdesc = PipeWire-native ASIO driver for Wine, with a Qt install and settings manager (prebuilt)
+	pkgver = 1.10.1
+	pkgrel = 1
+	url = https://github.com/M0n7y5/pipeasio
+	arch = x86_64
+	license = GPL-3.0-or-later
+	depends = hicolor-icon-theme
+	depends = libarchive
+	depends = libgcc
+	depends = libglvnd
+	depends = libpipewire
+	depends = libstdc++
+	depends = pipewire
+	depends = qt6-base
+	depends = wine
+	depends = yaml-cpp
+	depends = zlib
+	provides = pipeasio=1.10.1
+	conflicts = pipeasio
+	options = !strip
+	options = !debug
+	source_x86_64 = pipeasio-bin-1.10.1-x86_64.tar.gz::https://github.com/M0n7y5/pipeasio/releases/download/v1.10.1/pipeasio-v1.10.1-archlinux-x86_64.tar.gz
+	b2sums_x86_64 = bce0bcbff8ffba850ca21ccb2c3928e669aec0da8640245d0aae46b19ac22de9e31ad90be7a896a419a5e0505145ee94699fd765c3c9914c3d1323da2f550d36
+
+pkgname = pipeasio-bin

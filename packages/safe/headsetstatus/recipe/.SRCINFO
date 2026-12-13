@@ -1,0 +1,19 @@
+pkgbase = headsetstatus
+	pkgdesc = A fast Linux tray app for headset battery and connection status with desktop notifications
+	pkgver = 1.2.2
+	pkgrel = 1
+	url = https://github.com/mewset/headsetstatus
+	arch = x86_64
+	license = MIT
+	makedepends = cmake
+	makedepends = git
+	depends = qt6-base
+	depends = upower
+	optdepends = libnotify: desktop notifications
+	optdepends = dunst: notification daemon
+	optdepends = mako: notification daemon for Wayland
+	optdepends = swaync: notification daemon for Sway
+	source = headsetstatus-1.2.2.tar.gz::https://github.com/mewset/headsetstatus/archive/refs/tags/v1.2.2.tar.gz
+	sha256sums = b6c41b61c980d9ba610c12c4e8dec5edbb78efdc29ad4841d5c243a66461f735
+
+pkgname = headsetstatus

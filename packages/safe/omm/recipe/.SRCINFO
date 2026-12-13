@@ -1,0 +1,16 @@
+pkgbase = omm
+	pkgdesc = "on-my-mind": A keyboard-driven task manager for the command line
+	pkgver = 0.7.0
+	pkgrel = 1
+	url = https://github.com/dhth/omm
+	arch = x86_64
+	arch = i686
+	arch = arm64
+	license = MIT
+	makedepends = go
+	conflicts = omm-bin
+	conflicts = omm-git
+	source = omm-0.7.0.tar.gz::https://github.com/dhth/omm/archive/v0.7.0.tar.gz
+	sha256sums = 92d4d36f13c40fd3b14dc4dde00d0edccdc816706c2238c3429a2a1f2be30842
+
+pkgname = omm

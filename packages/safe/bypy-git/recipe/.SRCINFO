@@ -1,0 +1,19 @@
+pkgbase = bypy-git
+	pkgdesc = Python client for Baidu Cloud Storage (百度网盘)
+	pkgver = 1.8.9.r0.gd5a0a75
+	pkgrel = 2
+	epoch = 1
+	url = https://github.com/houtianze/bypy
+	arch = any
+	license = MIT
+	makedepends = git
+	makedepends = python-setuptools
+	depends = python-requests
+	depends = python-multiprocess
+	depends = python-requests-toolbelt
+	optdepends = tk: for bypygui
+	provides = bypy
+	source = git+https://github.com/houtianze/bypy
+	md5sums = SKIP
+
+pkgname = bypy-git

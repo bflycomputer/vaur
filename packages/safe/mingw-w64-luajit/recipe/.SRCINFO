@@ -1,0 +1,19 @@
+pkgbase = mingw-w64-luajit
+	pkgdesc = Just-in-time compiler and drop-in replacement for Lua 5.1
+	pkgver = 2.1.1795877850+b82d612
+	pkgrel = 1
+	url = https://luajit.org/
+	arch = any
+	license = MIT
+	makedepends = gcc-libs
+	makedepends = lib32-gcc-libs
+	makedepends = mingw-w64-gcc
+	depends = mingw-w64-crt
+	options = !debug
+	options = !strip
+	options = !buildflags
+	options = staticlibs
+	source = LuaJIT-b82d612.tar.gz::https://github.com/LuaJIT/LuaJIT/archive/b82d612.tar.gz
+	sha256sums = f3d3ac2702e8fac5e7db30d8ac8092e5180113f769d6f5ae0ac88d1f79c2ae9e
+
+pkgname = mingw-w64-luajit

@@ -1,0 +1,15 @@
+pkgbase = pylnker-git
+	pkgdesc = A tool to parse Windows .lnk files.
+	pkgver = r35.1473061
+	pkgrel = 1
+	url = https://github.com/KillerInstinct/pylnker
+	arch = any
+	license = GPL
+	makedepends = git
+	depends = python
+	provides = pylnker
+	conflicts = pylnker
+	source = pylnker-git::git+https://github.com/KillerInstinct/pylnker
+	md5sums = SKIP
+
+pkgname = pylnker-git

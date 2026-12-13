@@ -1,0 +1,22 @@
+pkgbase = apache-tools
+	pkgdesc = Useful Apache tools - htdigest, htpasswd, ab (Apache Benchmark), htdbm
+	pkgver = 2.4.72
+	pkgrel = 1
+	url = http://httpd.apache.org/
+	arch = i686
+	arch = x86_64
+	arch = armv6h
+	arch = armv7h
+	arch = aarch64
+	license = Apache-2.0
+	makedepends = apr-util
+	makedepends = db
+	depends = apr-util
+	depends = pcre
+	conflicts = apache
+	source = https://dlcdn.apache.org/httpd/httpd-2.4.72.tar.bz2
+	source = apache-tools-Makefile.patch
+	sha256sums = da1f6afbe82a8f4425a0b1990c7faf1f8dc0432e12ed540680c6d9054ec37051
+	sha256sums = 2dc48d34773b0c873d10e3542f77a4f7b50d5fb9bd8c52e3bb28b76ff9587f3f
+
+pkgname = apache-tools

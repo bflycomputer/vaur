@@ -1,0 +1,19 @@
+pkgbase = synapse-http-antispam
+	pkgdesc = A Synapse module that forwards spam checking to an HTTP server.
+	pkgver = 0.5.1
+	pkgrel = 1
+	url = https://github.com/maunium/synapse-http-antispam
+	arch = any
+	license = MIT
+	makedepends = python-build
+	makedepends = python-installer
+	makedepends = python-wheel
+	makedepends = git
+	makedepends = python-hatchling
+	depends = python
+	depends = python-twisted
+	depends = matrix-synapse
+	source = git+https://github.com/maunium/synapse-http-antispam.git#tag=v0.5.1
+	sha256sums = 1b026d58e1492f53d5dae25bfac05d66f4bfac9f05b8c2448c46816607b56490
+
+pkgname = synapse-http-antispam

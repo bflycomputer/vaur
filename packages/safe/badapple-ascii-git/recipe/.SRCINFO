@@ -1,0 +1,16 @@
+pkgbase = badapple-ascii-git
+	pkgdesc = Bad Apple!! ASCII art player for terminal with synchronized audio playback
+	pkgver = r27.68bfda6
+	pkgrel = 1
+	url = https://github.com/reimunyancat/badapple-with-ascii
+	arch = x86_64
+	license = MIT
+	makedepends = git
+	depends = sfml
+	depends = bash
+	provides = badapple
+	conflicts = badapple
+	source = git+https://github.com/reimunyancat/badapple-with-ascii.git
+	sha256sums = SKIP
+
+pkgname = badapple-ascii-git

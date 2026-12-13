@@ -1,0 +1,18 @@
+pkgbase = ydiff
+	pkgdesc = Colored, incremental, side-by-side diff viewer
+	pkgver = 1.5
+	pkgrel = 1
+	url = http://pypi.python.org/pypi/ydiff/
+	arch = any
+	license = BSD-3-Clause
+	makedepends = python-setuptools
+	makedepends = python-build
+	makedepends = python-installer
+	makedepends = python-wheel
+	depends = python
+	optdepends = patchutils: uses filterdiff for context diffs
+	conflicts = cdiff
+	source = ydiff-1.5.tar.gz::https://github.com/ymattw/ydiff/archive/refs/tags/1.5.tar.gz
+	b2sums = 86e89b7b8edf81b7ec7e132c1e46ea185beb6c1e89977cb86d89898d6aad6368624f64a36d86e70f802d20ed7ca0ce2d49a1f548b184e681e996c78b0f77d93f
+
+pkgname = ydiff

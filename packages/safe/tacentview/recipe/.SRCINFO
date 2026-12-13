@@ -1,0 +1,18 @@
+pkgbase = tacentview
+	pkgdesc = Image viewer/editor for tga, png, apng, exr, dds, pvr, ktx, ktx2, astc, pkm, qoi, gif, hdr, jpg, tif, ico, webp, and bmp files
+	pkgver = 1.0.47
+	pkgrel = 1
+	url = https://github.com/bluescan/tacentview
+	arch = x86_64
+	license = ISC
+	makedepends = clang
+	makedepends = cmake
+	makedepends = git
+	makedepends = ninja
+	depends = hicolor-icon-theme
+	depends = libx11
+	depends = libxcb
+	source = git+https://github.com/bluescan/tacentview.git#commit=5e9d93c1d3e6cd77b7373edce16b3b1c27aceb9f
+	sha256sums = SKIP
+
+pkgname = tacentview

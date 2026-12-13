@@ -1,0 +1,24 @@
+pkgbase = perl-cpan-checksums
+	pkgdesc = Write a CHECKSUMS file for a directory as on CPAN
+	pkgver = 2.14
+	pkgrel = 1
+	url = https://metacpan.org/release/ANDK/CPAN-Checksums-2.14
+	arch = any
+	license = Artistic-1.0-Perl OR GPL-1.0-or-later
+	makedepends = perl-extutils-makemaker
+	depends = perl
+	depends = perl-compress-bzip2
+	depends = perl-data-compare
+	depends = perl-data-dumper
+	depends = perl-digest-md5>=2.36
+	depends = perl-digest-sha
+	depends = perl-file-temp
+	depends = perl-io-compress
+	depends = perl-io>=1.14
+	depends = perl-module-signature
+	depends = perl-pathtools
+	options = !emptydirs
+	source = https://cpan.metacpan.org/authors/id/A/AN/ANDK/CPAN-Checksums-2.14.tar.gz
+	sha256sums = 4080716c5da7e03b504e3cc0ea1fd5ef9ed6915f6fb737564e9e13d355a89e39
+
+pkgname = perl-cpan-checksums

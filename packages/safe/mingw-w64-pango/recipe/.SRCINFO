@@ -1,0 +1,27 @@
+pkgbase = mingw-w64-pango
+	pkgdesc = A library for layout and rendering of text (mingw-w64)
+	pkgver = 1.58.0
+	pkgrel = 1
+	url = https://pango.gnome.org/
+	arch = any
+	license = LGPL-2.1-or-later
+	makedepends = glib2-devel
+	makedepends = gobject-introspection
+	makedepends = gtk-doc
+	makedepends = mingw-w64-poppler
+	makedepends = mingw-w64-meson
+	makedepends = mingw-w64-wine
+	makedepends = git
+	depends = mingw-w64-harfbuzz
+	depends = mingw-w64-fribidi
+	depends = mingw-w64-fontconfig
+	depends = mingw-w64-freetype2
+	depends = mingw-w64-cairo
+	depends = mingw-w64-libthai
+	options = !strip
+	options = staticlibs
+	options = !buildflags
+	source = git+https://gitlab.gnome.org/GNOME/pango.git#tag=1.58.0
+	b2sums = 7dd0165514f32f1167c7960e3d92227570527732daf5f3fa4645e48f72657494df080d6e07f2f8bc0a3983a20888d1439d57a46d7feb406b18c7da000644ab69
+
+pkgname = mingw-w64-pango

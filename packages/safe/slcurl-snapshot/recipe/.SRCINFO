@@ -1,0 +1,20 @@
+pkgbase = slcurl-snapshot
+	pkgdesc = A cURL module for the S-Lang interpreter (development snapshot)
+	pkgver = 0.2.2.18
+	pkgrel = 1
+	url = https://jedsoft.org/snapshots/
+	changelog = slcurl.changelog
+	arch = aarch64
+	arch = x86_64
+	license = GPL-2.0-or-later
+	depends = glibc
+	depends = libcurl.so
+	depends = slang
+	provides = slcurl
+	conflicts = slcurl
+	options = !makeflags
+	source = https://jedsoft.org/snapshots/slcurl-pre0.2.2-18.tar.gz
+	md5sums = e522e25e4ed6bdc18a3f2963958bb4cf
+	sha256sums = d1b7c080d67db4642f74b829ca5b653ad33ece07399ebfba4139331f314c4696
+
+pkgname = slcurl-snapshot

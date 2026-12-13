@@ -1,0 +1,16 @@
+pkgbase = gotatun
+	pkgdesc = Userspace WireGuard® Implementation in Rust
+	pkgver = 0.10.3
+	pkgrel = 1
+	url = https://github.com/mullvad/gotatun
+	arch = x86_64
+	license = BSD-3-Clause AND MPL-2.0
+	makedepends = cargo
+	depends = glibc
+	depends = libgcc
+	source = https://github.com/mullvad/gotatun/archive/refs/tags/v0.10.3.tar.gz
+	sha256sums = 17c2df7d9dcfc0836f34364614b3696f4fd9e803d74ac93e94938890b993383d
+
+pkgname = gotatun
+
+pkgname = libgotatun

@@ -1,0 +1,37 @@
+pkgbase = mark-shot
+	pkgdesc = Native screenshot, annotation and recording tool
+	pkgver = 0.2.8
+	pkgrel = 1
+	url = https://mark-shot.github.io/
+	arch = x86_64
+	arch = aarch64
+	license = MIT
+	license = Apache-2.0
+	makedepends = git
+	makedepends = rust
+	makedepends = clang
+	makedepends = pkgconf
+	makedepends = python
+	makedepends = nasm
+	makedepends = curl
+	makedepends = xz
+	depends = glibc
+	depends = fontconfig
+	depends = libxkbcommon
+	depends = libxkbcommon-x11
+	depends = libxcb
+	depends = openssl
+	depends = pipewire
+	depends = libpulse
+	depends = libva
+	depends = libdrm
+	depends = mesa
+	optdepends = noto-fonts: fallback fonts
+	optdepends = noto-fonts-cjk: CJK fonts
+	optdepends = xdg-desktop-portal: portal capture
+	conflicts = mark-shot-bin
+	options = !debug
+	source = mark-shot::git+https://github.com/jswysnemc/mark-shot.git#commit=82685b45add0a0e28f0924b0f2f4d945511b0424
+	sha256sums = SKIP
+
+pkgname = mark-shot

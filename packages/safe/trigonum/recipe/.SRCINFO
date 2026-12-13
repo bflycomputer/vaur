@@ -1,0 +1,24 @@
+pkgbase = trigonum
+	pkgdesc = Lightweight viewer for STL 3D models
+	pkgver = 0.2.0
+	pkgrel = 1
+	url = https://github.com/devedetti/trigonum
+	arch = x86_64
+	arch = aarch64
+	license = GPL-3.0-or-later
+	checkdepends = appstream
+	checkdepends = desktop-file-utils
+	makedepends = cargo
+	makedepends = meson
+	depends = glib2
+	depends = glibc
+	depends = gtk4
+	depends = hicolor-icon-theme
+	depends = libepoxy
+	depends = libgcc
+	depends = pango
+	options = !debug
+	source = trigonum-0.2.0.tar.gz::https://github.com/devedetti/trigonum/archive/refs/tags/v0.2.0.tar.gz
+	sha256sums = 0c0a388745c9f61bb8bfe8f6d71b1204a739ff255a0f031b82ff0cb5b4e6ebd3
+
+pkgname = trigonum

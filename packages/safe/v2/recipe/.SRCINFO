@@ -1,0 +1,32 @@
+pkgbase = v2
+	pkgdesc = A local-first, privacy oriented rich text editor with Git-style version control
+	pkgver = 0.18.6
+	pkgrel = 1
+	url = https://v2editor.com
+	arch = x86_64
+	arch = aarch64
+	license = AGPL-3.0-only
+	makedepends = git
+	makedepends = git-lfs
+	makedepends = gendesk
+	makedepends = jq
+	makedepends = moreutils
+	makedepends = node-gyp
+	makedepends = nodejs-lts-krypton
+	makedepends = npm
+	makedepends = pnpm
+	makedepends = sqlite3
+	makedepends = typescript
+	depends = electron43
+	depends = glibc
+	depends = libstdc++
+	depends = libstdc++.so
+	depends = libgcc
+	depends = libgcc_s.so
+	optdepends = libappindicator-gtk3: tray icon support
+	source = git+https://github.com/oktana-coop/v2.git#tag=v0.18.6
+	source = v2.sh.in
+	sha256sums = 202841ae75d7a4ce9ee5468cd3ea7ed13e165b049b9f8755ab7703c317a909f6
+	sha256sums = 4426132f3455e44ae2698752dfd4d748a9bd831079f7fed038d18814dc5088f1
+
+pkgname = v2

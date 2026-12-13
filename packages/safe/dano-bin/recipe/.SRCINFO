@@ -1,0 +1,18 @@
+pkgbase = dano-bin
+	pkgdesc = A hashdeep/md5tree (but much more) for media files
+	pkgver = 0.10.1
+	pkgrel = 1
+	url = https://github.com/kimono-koans/dano
+	arch = x86_64
+	license = MPL-2.0
+	makedepends = tar
+	depends = ffmpeg
+	depends = gcc-libs
+	depends = glibc
+	optdepends = flac: to import FLAC file's checksums
+	provides = dano
+	conflicts = dano
+	source_x86_64 = https://github.com/kimono-koans/dano/releases/download/0.10.1/dano_0.10.1-1_amd64.deb
+	sha256sums_x86_64 = bfa808e723e686de91d47c838a4a03ddd1fa7d1eef7741e5a10a95dfc069bb17
+
+pkgname = dano-bin

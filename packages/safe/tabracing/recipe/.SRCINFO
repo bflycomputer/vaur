@@ -1,0 +1,19 @@
+pkgbase = tabracing
+	pkgdesc = Unofficial TAB Australia desktop application.
+	pkgver = 1.0.4
+	pkgrel = 1
+	url = https://gitlab.com/linuxbombay/tab/
+	arch = x86_64
+	arch = arm7h
+	arch = aarch64
+	license = GPL
+	makedepends = unzip
+	depends = libelectron>=2026.2
+	depends = nss
+	depends = gtk3
+	depends = libxss
+	depends = git
+	source = https://gitlab.com/linuxbombay/tab//application/-/archive/1.0.4/application-1.0.4.tar.bz2
+	sha256sums = 7bf5033530a8b5ed478ef025cbfd1a493a71a624c93d74e440ee1ff5f3841182
+
+pkgname = tabracing

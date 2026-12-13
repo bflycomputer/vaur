@@ -1,0 +1,17 @@
+pkgbase = kanagawa-gtk-theme-git
+	pkgdesc = GTK theme with the Kanagawa colour palette
+	pkgver = r47.55ca4ba2
+	pkgrel = 2
+	url = https://github.com/Fausto-Korpsvart/Kanagawa-GKT-Theme
+	arch = any
+	license = GPL-3.0-only
+	makedepends = git
+	makedepends = sassc
+	depends = gtk-engine-murrine
+	depends = gnome-themes-extra
+	source = kanagawa-gtk-theme-git::git+https://github.com/Fausto-Korpsvart/Kanagawa-GKT-Theme.git
+	sha256sums = SKIP
+
+pkgname = kanagawa-icon-theme-git
+
+pkgname = kanagawa-gtk-theme-git

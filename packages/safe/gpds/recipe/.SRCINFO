@@ -1,0 +1,21 @@
+pkgbase = gpds
+	pkgdesc = A general purpose data serializer
+	pkgver = 1.10.0
+	pkgrel = 6
+	url = https://github.com/simulton/gpds
+	arch = x86_64
+	license = LicenseRef-SimultonGmbH
+	makedepends = cmake
+	makedepends = ninja
+	makedepends = git
+	makedepends = pkgconf
+	depends = libgcc_s.so
+	depends = libstdc++.so
+	depends = tinyxml2
+	depends = yaml-cpp
+	provides = gpds
+	conflicts = gpds
+	source = gpds::git+https://github.com/simulton/gpds.git#tag=1.10.0
+	sha256sums = 932d2696a4a1bb9218c8791f4e9fc82320b9e13f3df5ff8f7e1d797b7c45cfce
+
+pkgname = gpds

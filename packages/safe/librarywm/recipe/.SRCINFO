@@ -1,0 +1,20 @@
+pkgbase = librarywm
+	pkgdesc = A tiling WM for X11 with floating, tiling, and scrolling layouts
+	pkgver = 0.2
+	pkgrel = 1
+	url = https://codeberg.org/kelseythedreamer/librarywm
+	arch = x86_64
+	license = GPL2
+	makedepends = cmake
+	makedepends = ninja
+	depends = libxcb
+	depends = xcb-util
+	depends = xcb-util-wm
+	depends = xcb-util-keysyms
+	depends = xcb-util-cursor
+	depends = lua
+	depends = cairo
+	source = librarywm-0.2.tar.gz::https://codeberg.org/kelseythedreamer/librarywm/archive/0.2.tar.gz
+	sha256sums = 05a3d9e3691acc4ff3deb2d4ac6bb231ea9e71a873d751ac66ae4b7327d6c891
+
+pkgname = librarywm

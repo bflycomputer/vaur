@@ -1,0 +1,20 @@
+pkgbase = adacurses
+	pkgdesc = An Ada binding to the ncurses C library.
+	pkgver = 20261205
+	pkgrel = 3
+	epoch = 1
+	url = https://invisible-island.net/ncurses/ncurses-Ada95.html
+	arch = x86_64
+	license = MIT
+	makedepends = gcc-ada
+	makedepends = gprbuild
+	depends = bash
+	depends = gcc-ada
+	depends = ncurses
+	options = !lto
+	source = https://invisible-mirror.net/archives/AdaCurses/current/AdaCurses-20261205.tgz
+	source = adacurses.gpr.in
+	sha256sums = 02d3a560c6df81ffd5fa3d3e3887c156e603c5e6dccad80f01f4a7cd084d743f
+	sha256sums = 3d722aac3df43e5baad8ee1054de86a4d3c41b234efdff97ae2bac0ee22e3b4a
+
+pkgname = adacurses

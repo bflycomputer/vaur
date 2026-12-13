@@ -1,0 +1,28 @@
+pkgbase = icingadb-web
+	pkgdesc = Provides a graphical interface to your Icinga monitoring
+	pkgver = 1.5.2
+	pkgrel = 1
+	epoch = 0
+	url = https://github.com/Icinga/icingadb-web
+	install = icingadb-web.install
+	changelog = icingadb-web.changelog
+	arch = any
+	license = GPL-3.0-only
+	depends = icingaweb2>=2.9
+	depends = icinga-php-library>=0.18.0
+	depends = icinga-php-thirdparty>=0.14.0
+	provides = icingadb-web
+	provides = icingaweb2-module-icingadb
+	backup = etc/icingaweb2/modules/icingadb/commandtransports.ini
+	backup = etc/icingaweb2/modules/icingadb/config.ini
+	backup = etc/icingaweb2/modules/icingadb/redis.ini
+	source = https://github.com/Icinga/icingadb-web/archive/refs/tags/v1.5.2.tar.gz
+	source = commandtransports.ini
+	source = config.ini
+	source = redis.ini
+	sha256sums = ca3e42e8737c0b72947bd2c3de810426bb5eb7dcfa4abbac005a04645766e4c6
+	sha256sums = SKIP
+	sha256sums = SKIP
+	sha256sums = SKIP
+
+pkgname = icingadb-web

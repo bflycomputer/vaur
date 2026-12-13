@@ -1,0 +1,18 @@
+pkgbase = siun
+	pkgdesc = siun stands for, and tries to answer, the question Should I upgrade now?
+	pkgver = 2.2.2
+	pkgrel = 1
+	url = https://github.com/t4k1t/siun
+	arch = any
+	license = MIT
+	makedepends = uv
+	makedepends = python-installer
+	depends = python-click
+	depends = python-pydantic
+	depends = python-feedparser
+	depends = python-dbus
+	provides = siun
+	source = https://github.com/t4k1t/siun/archive/refs/tags/v2.2.2.tar.gz
+	b2sums = 6633a2556c66b37cc1502729f7a476b5f27dc3dd4c7f613dfb40187f649e789b773c49dda57b6ae509dfccf46e0aee1e6437f29144a22297349e7b4c0e74c5a1
+
+pkgname = siun

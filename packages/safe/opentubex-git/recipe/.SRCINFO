@@ -1,0 +1,25 @@
+pkgbase = opentubex-git
+	pkgdesc = A highly customizable, privacy-focused desktop YouTube client
+	pkgver = 0.37.4.r15.g02d0717ed
+	pkgrel = 2
+	url = https://opentubex.org
+	arch = x86_64
+	arch = aarch64
+	license = AGPL-3.0-or-later
+	makedepends = git
+	makedepends = npm
+	makedepends = pnpm
+	makedepends = go
+	depends = electron45
+	optdepends = ffmpeg: Use the system FFmpeg when installed before first launch; configurable later in Settings
+	optdepends = yt-dlp: Use the system yt-dlp when installed before first launch; configurable later in Settings
+	provides = opentubex
+	conflicts = opentubex
+	source = git+https://github.com/OpenTubeX/OpenTubeX
+	source = opentubex.desktop
+	source = opentubex.sh
+	sha256sums = SKIP
+	sha256sums = 70ef7749ceb85a37945e69eef29933cc48114e420f795f682d0031e74455dba2
+	sha256sums = 208ba840c7f7db9921a509c4d9b8d9b98336038f3ad1f341386f7ba2b3971139
+
+pkgname = opentubex-git

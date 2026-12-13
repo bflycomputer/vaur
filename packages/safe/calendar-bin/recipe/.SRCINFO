@@ -1,0 +1,23 @@
+pkgbase = calendar-bin
+	pkgdesc = Task, calendar, Vision protection.
+	pkgver = 1.0.26
+	pkgrel = 1
+	url = https://github.com/KangLin/Calendar
+	arch = aarch64
+	arch = x86_64
+	license = GPL-3.0-or-later
+	depends = qt6-scxml
+	depends = openssl
+	depends = qt6-base
+	depends = qt6-multimedia
+	depends = qt6-svg
+	provides = calendar=1.0.26
+	conflicts = calendar
+	source = calendar.sh
+	sha256sums = 0329c178e2f06a774d0dc991ced6af7ce746ff5e53c8e5be45cf471dec04d974
+	source_aarch64 = calendar-1.0.26-aarch64.deb::https://github.com/KangLin/Calendar/releases/download/v1.0.26/rabbitcalendar_1.0.26_ubuntu26.04_aarch64.deb
+	sha256sums_aarch64 = 7ae8a55982a0a54e1b6460a734ebf2b1ca59f3675f01eeef85e66aaa1cd420a8
+	source_x86_64 = calendar-1.0.26-x86_64.deb::https://github.com/KangLin/Calendar/releases/download/v1.0.26/rabbitcalendar_1.0.26_ubuntu26.04_x86_64.deb
+	sha256sums_x86_64 = 71deac3ed04769c80ca7c538012d2d42197631b95106c1f1c84130bf75aed1fa
+
+pkgname = calendar-bin

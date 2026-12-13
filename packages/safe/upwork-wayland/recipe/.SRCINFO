@@ -1,0 +1,26 @@
+pkgbase = upwork-wayland
+	pkgdesc = Allows Upwork screenshots to work under Wayland by replacing its GDK API calls
+	pkgver = 20250925.143605
+	pkgrel = 3
+	url = https://github.com/tiesselune/upwork-wayland
+	arch = x86_64
+	license = GPL-3.0-or-later
+	makedepends = gcc
+	makedepends = git
+	makedepends = make
+	makedepends = pkgconf
+	depends = flameshot
+	depends = gdk-pixbuf2
+	depends = glib
+	depends = libx11
+	depends = upwork
+	options = !buildflags
+	options = !debug
+	options = !makeflags
+	options = !strip
+	source = git+https://github.com/tiesselune/upwork-wayland.git
+	source = upwork-wayland.desktop
+	b2sums = SKIP
+	b2sums = 31611a894135d824c678084151a87ebb4c345e899d78cf7e80d7661606e4da89db7188d9dcb01878dab64b76a232e9bbdcaa386b7e0002a208ec88e118e6e1a6
+
+pkgname = upwork-wayland

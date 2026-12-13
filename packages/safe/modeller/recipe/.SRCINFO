@@ -1,0 +1,22 @@
+pkgbase = modeller
+	pkgdesc = 3D Structure Homology Modeller
+	pkgver = 10.8
+	pkgrel = 1
+	url = https://salilab.org/modeller/
+	arch = x86_64
+	arch = armv7h
+	arch = aarch64
+	license = custom
+	makedepends = python
+	depends = glib2
+	optdepends = python: python support
+	backup = etc/modeller/config.py
+	source = https://www.salilab.org/modeller/10.8/modeller-10.8.tar.gz
+	source = https://www.salilab.org/modeller/10.8/modeller-10.8.tar.gz.sign
+	source = LICENSE
+	validpgpkeys = 0EE4B5E734E7AF8C67AF2632F67207CBE6414C85
+	sha256sums = dde99dcad8e2945d48f9d87ea21addfad90f61ade14bbd7a7ad38b72530c5927
+	sha256sums = SKIP
+	sha256sums = 7d1fb18e362298bc606d6d99852479dc107ad336e1bcd33362fdeef18cf207fe
+
+pkgname = modeller

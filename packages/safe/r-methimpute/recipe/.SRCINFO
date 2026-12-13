@@ -1,0 +1,23 @@
+pkgbase = r-methimpute
+	pkgdesc = Imputation-guided re-construction of complete methylomes from WGBS data
+	pkgver = 1.36.0
+	pkgrel = 1
+	url = https://bioconductor.org/packages/methimpute
+	arch = x86_64
+	license = Artistic2.0
+	depends = r
+	depends = r-biostrings
+	depends = r-data.table
+	depends = r-genomeinfodb
+	depends = r-genomicranges
+	depends = r-ggplot2
+	depends = r-iranges
+	depends = r-minpack.lm
+	depends = r-rcpp
+	depends = r-reshape2
+	optdepends = r-biocstyle
+	optdepends = r-knitr
+	source = https://bioconductor.org/packages/release/bioc/src/contrib/methimpute_1.36.0.tar.gz
+	sha256sums = 64f02a01a8d05be59de19ef078e55db0df301ac3ffe36ddd4cc9ff1354be5e9b
+
+pkgname = r-methimpute

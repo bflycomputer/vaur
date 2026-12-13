@@ -1,0 +1,18 @@
+pkgbase = jasmine-wallpaper
+	pkgdesc = GTK wallpaper helper for matugen + swww
+	pkgver = 1.0.0
+	pkgrel = 1
+	url = https://github.com/xo-xo-xo-xo/jasmine-wallpaper
+	arch = any
+	license = unknown
+	depends = python
+	depends = python-gobject
+	depends = gtk3
+	depends = gdk-pixbuf2
+	depends = matugen
+	depends = swww
+	optdepends = python-cairo: smoother sparkle rendering
+	source = https://github.com/xo-xo-xo-xo/jasmine-wallpaper/archive/refs/tags/1.0.0.zip
+	sha256sums = 54b0d35f27392a19a6012ac93ff16a3acdc62b8e98efd91d8d8b2126bc163406
+
+pkgname = jasmine-wallpaper

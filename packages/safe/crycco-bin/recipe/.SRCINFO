@@ -1,0 +1,23 @@
+pkgbase = crycco-bin
+	pkgdesc = A literate programming tool
+	pkgver = 0.6.0
+	pkgrel = 1
+	url = https://github.com/ralsina/crycco
+	arch = x86_64
+	arch = aarch64
+	license = MIT
+	provides = crycco
+	conflicts = crycco
+	options = !strip
+	source = LICENSE-0.6.0::https://raw.githubusercontent.com/ralsina/crycco/v0.6.0/LICENSE
+	source = README-0.6.0.md::https://raw.githubusercontent.com/ralsina/crycco/v0.6.0/README.md
+	source = CHANGELOG-0.6.0.md::https://raw.githubusercontent.com/ralsina/crycco/v0.6.0/CHANGELOG.md
+	sha256sums = 91c5a6fc53adf00971f7b4851ae27b91291e470a67f2474d00c965d05dc7d286
+	sha256sums = 0fed41562abf1b65f32c86019ce630e75848d7f4d772bd04e3b5f5c903f6db8c
+	sha256sums = 35ddea34349d7ae57e0d885ecbfdc26d6fd3cdf83ae1d0cdcd04699646faeb1b
+	source_x86_64 = https://github.com/ralsina/crycco/releases/download/v0.6.0/crycco-static-linux-amd64
+	sha256sums_x86_64 = b084094ceaa487c414a386874fa210deef62512fb2585a9d4bd14aa3337d7097
+	source_aarch64 = https://github.com/ralsina/crycco/releases/download/v0.6.0/crycco-static-linux-arm64
+	sha256sums_aarch64 = fa36f40191e83d95672fc2c1429c78793a55be34c1f509f7e9921dbd8804f11f
+
+pkgname = crycco-bin

@@ -1,0 +1,17 @@
+pkgbase = aimp-skin-polymeric-sunrise
+	pkgdesc = AIMP skin: Polymeric Sunrise 2013-10-22 (by Nordschamane)
+	pkgver = 20261014
+	pkgrel = 1
+	url = https://github.com/badcast/aimpskins
+	arch = any
+	license = custom
+	groups = AIMP_Skins
+	makedepends = libarchive
+	depends = aimp
+	noextract = aimp-skin-polymeric-sunrise-412.archive
+	options = !strip
+	options = !debug
+	source = aimp-skin-polymeric-sunrise-412.archive::https://aimp.ru/?do=catalog.download&id=412
+	sha256sums = SKIP
+
+pkgname = aimp-skin-polymeric-sunrise

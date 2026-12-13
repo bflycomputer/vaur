@@ -1,0 +1,16 @@
+pkgbase = zeptofetch-git
+	pkgdesc = Blazingly fast, ultra-minimal system information tool for Linux (git version)
+	pkgver = r160.3e692c3
+	pkgrel = 1
+	url = https://gitlab.archlinux.org/gurov/zeptofetch
+	arch = x86_64
+	license = GPL-3.0-or-later
+	makedepends = git
+	depends = glibc
+	provides = zeptofetch
+	conflicts = zeptofetch
+	conflicts = zeptofetch-bin
+	source = zeptofetch-git::git+https://gitlab.archlinux.org/gurov/zeptofetch.git
+	sha256sums = SKIP
+
+pkgname = zeptofetch-git

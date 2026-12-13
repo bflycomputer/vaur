@@ -1,0 +1,20 @@
+pkgbase = whatevr-bin
+	pkgdesc = Native WhatsApp client for Linux (prebuilt whatevrd daemon + whattui terminal frontend)
+	pkgver = 0.9.1
+	pkgrel = 1
+	url = https://github.com/codelif/whatevr
+	install = whatevr.install
+	arch = x86_64
+	license = BSD-3-Clause
+	depends = glibc
+	depends = libjpeg-turbo
+	optdepends = ffmpeg: video posters and voice note waveforms
+	provides = whatevr
+	provides = whatevrd
+	provides = whattui
+	conflicts = whatevr
+	conflicts = whatevr-git
+	source_x86_64 = whatevr-0.9.1-linux-x86_64.tar.zst::https://github.com/codelif/whatevr/releases/download/v0.9.1/whatevr-0.9.1-linux-x86_64.tar.zst
+	sha256sums_x86_64 = 140cdd54e727e4e9ae99ed5a16ec4740c4943c13a6cb14a0aa1ac13a258b9c9e
+
+pkgname = whatevr-bin

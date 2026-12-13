@@ -1,0 +1,17 @@
+pkgbase = acl2
+	pkgdesc = ACL2 theorem prover.
+	pkgver = 8.7
+	pkgrel = 1
+	url = http://www.cs.utexas.edu/users/moore/acl2/
+	install = acl2.install
+	arch = i686
+	arch = x86_64
+	license = BSD
+	depends = sbcl
+	options = !strip
+	source = https://github.com/acl2-devel/acl2-devel/releases/download/8.7/acl2-8.7.tar.gz
+	source = acl2
+	sha256sums = 370433766f56737e597b09c0fd8f837d2df889ec8ed51efa9fc869a93185ce89
+	sha256sums = 7c04f9c55f86a07133323e0489c0ba876dac24bc5bf3fc83e8e70f65410e1ba9
+
+pkgname = acl2

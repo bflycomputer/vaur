@@ -1,0 +1,18 @@
+pkgbase = rutile-bin
+	pkgdesc = GNOME-native terminal emulator with split tiling and synchronized input (pre-built binary)
+	pkgver = 0.14.0
+	pkgrel = 1
+	url = https://github.com/yatoub/Rutile
+	arch = x86_64
+	license = MIT
+	depends = gtk4
+	depends = libadwaita
+	depends = vte4
+	provides = rutile
+	conflicts = rutile
+	source = https://github.com/yatoub/Rutile/archive/refs/tags/v0.14.0.tar.gz
+	b2sums = 9f43842b97ef8d122307e54b61dfb071cbe595aa054c921bf8ba31b352eb29dee16e2603efa03816a3f1d7a31d60f650a21167856fc39cf718521007818bda43
+	source_x86_64 = rutile-0.14.0-linux-x86_64::https://github.com/yatoub/Rutile/releases/download/v0.14.0/rutile-linux-x86_64
+	b2sums_x86_64 = c42ea070fb1800f99fc69cc0e8091d56513a744f087510e61a16529234fd1b214451e09379de24bb1eb0a452c05b33876662d45a801c903504bd3203b16ee5d1
+
+pkgname = rutile-bin

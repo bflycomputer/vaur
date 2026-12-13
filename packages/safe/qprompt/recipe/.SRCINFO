@@ -1,0 +1,25 @@
+pkgbase = qprompt
+	pkgdesc = Teleprompter software for video creators
+	pkgver = 2.0.3
+	pkgrel = 1
+	url = https://qprompt.app/
+	arch = x86_64
+	license = GPL-3.0-only
+	makedepends = extra-cmake-modules
+	makedepends = kcrash
+	makedepends = ki18n
+	makedepends = kiconthemes
+	makedepends = ninja
+	makedepends = qt6-shadertools
+	makedepends = qt6-tools
+	makedepends = vulkan-headers
+	depends = hicolor-icon-theme
+	depends = kcoreaddons
+	depends = kirigami
+	depends = qhotkey-qt6
+	depends = qt6-declarative
+	options = !lto
+	source = QPrompt-Teleprompter-2.0.3.tar.gz::https://github.com/Cuperino/QPrompt-Teleprompter/archive/refs/tags/v2.0.3.tar.gz
+	b2sums = 4d19440d547cf5c504c30c4cb207b0503b7e7a5c9b689fe464a32914ac19bd9ea491c404c5fae2249c6b1fc08f6c1f2d66f0c9d8f32ba24b450eb1ccb315500c
+
+pkgname = qprompt

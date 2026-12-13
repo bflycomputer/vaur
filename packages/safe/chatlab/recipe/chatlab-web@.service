@@ -1,0 +1,17 @@
+[Unit]
+Description=ChatLab WebUI and HTTP API Service for %I
+Documentation=https://chatlab.fun
+After=network.target
+Conflicts=chatlab-api@%i.service
+
+[Service]
+Type=simple
+ExecStart=/usr/bin/chatlab start --no-open
+Restart=always
+RestartSec=5
+SyslogIdentifier=chatlab-web
+PrivateTmp=true
+User=%i
+
+[Install]
+WantedBy=multi-user.target

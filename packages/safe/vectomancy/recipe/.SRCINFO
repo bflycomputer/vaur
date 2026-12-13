@@ -1,0 +1,16 @@
+pkgbase = vectomancy
+	pkgdesc = Image-to-Equation Converter CLI
+	pkgver = 8.1.0
+	pkgrel = 1
+	url = https://github.com/Xuepoo/vectomancy
+	arch = x86_64
+	arch = aarch64
+	license = MIT
+	makedepends = cargo
+	makedepends = pkgconf
+	depends = gcc-libs
+	depends = vulkan-icd-loader
+	source = vectomancy-8.1.0.tar.gz::https://github.com/Xuepoo/vectomancy/archive/refs/tags/v8.1.0.tar.gz
+	sha256sums = 89df39c77663d6a4455d31b6ca1c2b05c00d8a6bbd41d288f5b848e2ced276fd
+
+pkgname = vectomancy

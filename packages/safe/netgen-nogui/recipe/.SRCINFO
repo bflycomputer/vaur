@@ -1,0 +1,20 @@
+pkgbase = netgen-nogui
+	pkgdesc = Netgen mesh generator
+	pkgver = 6.2.2608
+	pkgrel = 1
+	url = https://github.com/NGSolve/netgen
+	arch = i686
+	arch = x86_64
+	license = LGPL-2.1-only
+	makedepends = cmake
+	makedepends = pybind11
+	makedepends = git
+	depends = metis
+	depends = opencascade
+	depends = openmpi
+	depends = python-mpi4py
+	depends = cgns
+	source = netgen-6.2.2608.tar.gz::https://github.com/NGSolve/netgen/archive/v6.2.2608.tar.gz
+	sha512sums = 570964b7e48fa3a7f1ef66145a751ecca9f3d2b7c4900a7156af5f302427f36f01ab4dba00fb48ef4e32dac801efaa379df45d67c3288add4d794576e1042db0
+
+pkgname = netgen-nogui

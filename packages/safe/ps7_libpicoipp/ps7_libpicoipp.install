@@ -1,7 +1,0 @@
-#!/bin/bash
-
-post_install() {
-	echo "Running ps7_libpicoipp deb postinst..."
-	/opt/picoscope/scripts/ps7_libpicoipp_postinst
-	find /opt/picoscope/lib -name "libpicoipp.so*" -type f -exec execstack -c {} +
-}

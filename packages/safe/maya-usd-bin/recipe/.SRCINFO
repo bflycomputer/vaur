@@ -1,0 +1,16 @@
+pkgbase = maya-usd-bin
+	pkgdesc = Autodesk Maya Universal Scene Description Plugin
+	pkgver = 0.38.0
+	pkgrel = 1
+	url = https://github.com/Autodesk/maya-usd
+	arch = x86_64
+	license = Apache-2.0
+	depends = maya>=2027
+	depends = maya<2028
+	provides = maya-usd
+	conflicts = maya-usd
+	options = !strip
+	source = https://github.com/Autodesk/maya-usd/releases/download/v0.38.0/MayaUSD_0.38.0_Maya2027_Linux.run
+	b2sums = 740115dd5d7fd39f7ed27beb30311c5ac1c45b2ae67f62b88d17d770ebc610d1c6761fa8c8e12598b91b8b3292869f886c4362563514b980129c9b92c84da6c6
+
+pkgname = maya-usd-bin

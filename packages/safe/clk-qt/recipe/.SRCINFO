@@ -1,0 +1,22 @@
+pkgbase = clk-qt
+	pkgdesc = a latency hating emulator for 8 and 16 bit platforms(qt version)
+	pkgver = 2026_12_10
+	pkgrel = 1
+	url = https://github.com/TomHarte/CLK
+	install = clk.install
+	arch = x86_64
+	license = MIT
+	makedepends = cmake
+	depends = qt6-base
+	depends = qt6-multimedia
+	depends = zlib
+	depends = libglvnd
+	depends = libx11
+	provides = clksignal
+	conflicts = clk-sdl
+	conflicts = clk-qt-git
+	conflicts = clk-sdl-git
+	source = https://github.com/TomHarte/CLK/archive/refs/tags/2026-12-10.tar.gz
+	sha256sums = b7985a969ee53304ce64cbd2e704bb6e3317b0538d119928458bb84331be8f4e
+
+pkgname = clk-qt

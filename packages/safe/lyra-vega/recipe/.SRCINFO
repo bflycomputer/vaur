@@ -1,0 +1,20 @@
+pkgbase = lyra-vega
+	pkgdesc = Centro de controle para Linux
+	pkgver = 1.8.1
+	pkgrel = 1
+	url = https://github.com/britors/Vega
+	arch = x86_64
+	license = GPL-3.0-only
+	makedepends = npm
+	depends = electron43-bin
+	depends = vegad
+	optdepends = flatpak: origem Flathub para o módulo Software
+	optdepends = restic: motor do módulo Backup
+	provides = vega
+	provides = lyrae
+	conflicts = vega
+	conflicts = lyrae
+	source = Vega::git+https://github.com/britors/Vega.git#tag=v1.8.1
+	sha256sums = SKIP
+
+pkgname = lyra-vega

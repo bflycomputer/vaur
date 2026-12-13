@@ -1,0 +1,45 @@
+pkgbase = godot-export-templates-bin
+	pkgdesc = Godot export templates
+	pkgver = 4.7.2
+	pkgrel = 1
+	url = https://github.com/godotengine/godot
+	arch = any
+	license = MIT
+	optdepends = godot: use the templates
+	provides = godot-export-templates
+	options = !strip
+	options = !debug
+	source = https://github.com/godotengine/godot/releases/download/4.7.2-stable/Godot_v4.7.2-stable_export_templates.tpz
+	source = godot-4.7.2-LICENSE.MIT::https://github.com/godotengine/godot/raw/refs/tags/4.7.2-stable/LICENSE.txt
+	sha256sums = f298490b8d44d934be425a5a65a51bf15f422428b229a06a6e11d9ffea248011
+	sha256sums = b0435e3b3e4e55238f05f4b306f30524a1b2e20147810d436eaa554fa6855c80
+
+pkgname = godot-export-templates-android-bin
+	pkgdesc = Godot export templates - android
+	provides = godot-export-templates
+	provides = godot-export-templates-android
+	conflicts = godot-export-templates-android
+
+pkgname = godot-export-templates-apple-bin
+	pkgdesc = Godot export templates - apple
+	provides = godot-export-templates
+	provides = godot-export-templates-apple
+	conflicts = godot-export-templates-apple
+
+pkgname = godot-export-templates-linux-bin
+	pkgdesc = Godot export templates - linux
+	provides = godot-export-templates
+	provides = godot-export-templates-linux
+	conflicts = godot-export-templates-linux
+
+pkgname = godot-export-templates-web-bin
+	pkgdesc = Godot export templates - web
+	provides = godot-export-templates
+	provides = godot-export-templates-web
+	conflicts = godot-export-templates-web
+
+pkgname = godot-export-templates-windows-bin
+	pkgdesc = Godot export templates - windows
+	provides = godot-export-templates
+	provides = godot-export-templates-windows
+	conflicts = godot-export-templates-windows

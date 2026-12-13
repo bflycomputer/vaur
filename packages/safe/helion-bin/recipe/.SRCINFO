@@ -1,0 +1,19 @@
+pkgbase = helion-bin
+	pkgdesc = A modern Doom FPS engine, made with C# and GPU usage in mind (pre-compiled binary version)
+	pkgver = 1.1.0.0
+	pkgrel = 1
+	url = https://github.com/Helion-Engine/Helion
+	arch = x86_64
+	license = GPL-3.0-or-later
+	depends = libsndfile
+	depends = mpg123
+	depends = gcc-libs
+	depends = alsa-lib
+	depends = glibc
+	depends = glib2
+	provides = helion
+	conflicts = helion
+	source = https://github.com/Helion-Engine/Helion/releases/download/1.1.0.0/Helion-1.1.0.0-linux-x64_AOT.zip
+	sha256sums = 76e140ad0f2611e9fe4eca30bc6930d8954148bf1e52f977929ce6d6799798ec
+
+pkgname = helion-bin

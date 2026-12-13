@@ -1,0 +1,17 @@
+pkgbase = aimp-skin-technophilia
+	pkgdesc = AIMP skin: Technophilia 2014-03-17 (by Victor Sanz)
+	pkgver = 20261014
+	pkgrel = 1
+	url = https://github.com/badcast/aimpskins
+	arch = any
+	license = custom
+	groups = AIMP_Skins
+	makedepends = libarchive
+	depends = aimp
+	noextract = aimp-skin-technophilia-557.archive
+	options = !strip
+	options = !debug
+	source = aimp-skin-technophilia-557.archive::https://aimp.ru/?do=catalog.download&id=557
+	sha256sums = SKIP
+
+pkgname = aimp-skin-technophilia

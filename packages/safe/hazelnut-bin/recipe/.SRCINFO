@@ -1,0 +1,23 @@
+pkgbase = hazelnut-bin
+	pkgdesc = Terminal-based automated file organizer
+	pkgver = 0.3.2
+	pkgrel = 1
+	url = https://github.com/ricardodantas/hazelnut
+	arch = x86_64
+	arch = aarch64
+	license = GPL-3.0
+	depends = glibc
+	depends = libgcc
+	provides = hazelnut
+	provides = hazelnutd
+	conflicts = hazelnut
+	source = README-0.3.2.md::https://raw.githubusercontent.com/ricardodantas/hazelnut/v0.3.2/README.md
+	source = LICENSE-0.3.2::https://raw.githubusercontent.com/ricardodantas/hazelnut/v0.3.2/LICENSE
+	sha256sums = 1aad299cc62f7e65a478e7c5c08580a0561ad5307a7947520ba467e18ac34b9c
+	sha256sums = 3972dc9744f6499f0f9b2dbf76696f2ae7ad8af9b23dde66d6af86c9dfb36986
+	source_x86_64 = hazelnut-x86_64-0.3.2.tgz::https://github.com/ricardodantas/hazelnut/releases/download/v0.3.2/hazelnut-0.3.2-x86_64-unknown-linux-gnu.tar.gz
+	sha256sums_x86_64 = 9fd43e7edf28d9434826935a16319d5359b466f3e8dbd28eb90e114b3aa503fc
+	source_aarch64 = hazelnut-aarch64-0.3.2.tgz::https://github.com/ricardodantas/hazelnut/releases/download/v0.3.2/hazelnut-0.3.2-aarch64-unknown-linux-gnu.tar.gz
+	sha256sums_aarch64 = a2bec946d3421139ce97507ca32fcb575dfe3f6c9175a318a994be17bc8767b9
+
+pkgname = hazelnut-bin

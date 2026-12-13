@@ -1,0 +1,18 @@
+pkgbase = python-tree-sitter-kotlin
+	pkgdesc = Kotlin grammar for tree-sitter
+	pkgver = 1.1.0
+	pkgrel = 10
+	url = https://github.com/tree-sitter-grammars/tree-sitter-kotlin
+	arch = x86_64
+	arch = aarch64
+	license = MIT
+	makedepends = python-build
+	makedepends = python-installer
+	makedepends = python-wheel
+	makedepends = python-setuptools
+	depends = python
+	depends = python-tree-sitter
+	source = python-tree-sitter-kotlin-1.1.0-77dd60ea0a9003ce062c9728a513ffe1aaff8c82.tar.gz::https://github.com/tree-sitter-grammars/tree-sitter-kotlin/archive/77dd60ea0a9003ce062c9728a513ffe1aaff8c82.tar.gz
+	sha256sums = 6141d81811c33195e6f7c37142db396043b385cf668ecf73acffa19a18203448
+
+pkgname = python-tree-sitter-kotlin

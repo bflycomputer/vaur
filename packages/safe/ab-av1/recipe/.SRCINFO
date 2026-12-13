@@ -1,0 +1,16 @@
+pkgbase = ab-av1
+	pkgdesc = AV1 encoding tool with fast VMAF sampling.
+	pkgver = 0.12.0
+	pkgrel = 1
+	url = https://github.com/alexheretic/ab-av1
+	arch = x86_64
+	license = MIT
+	makedepends = cargo
+	makedepends = git
+	depends = svt-av1
+	depends = ffmpeg
+	depends = vmaf
+	source = ab-av1-0.12.0.tar.gz::https://github.com/alexheretic/ab-av1/archive/v0.12.0.tar.gz
+	sha256sums = 2117ebd7091f6d22423bbfbf24bfffa53178babc24ae984174ae20014bd8bf7e
+
+pkgname = ab-av1

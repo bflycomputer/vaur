@@ -1,0 +1,21 @@
+pkgbase = veil-host-bin
+	pkgdesc = The Ultimate Desktop Environment for lightweight and free
+	pkgver = 4.21
+	pkgrel = 1
+	url = https://github.com/viewerofall/veilTDC
+	install = veil-host-bin.install
+	arch = x86_64
+	arch = aarch64
+	license = MIT
+	provides = veil-host
+	conflicts = veil-host
+	source_x86_64 = veil-host::https://github.com/viewerofall/veilTDC/releases/download/v4.21/veil-host-x86_64-unknown-linux-gnu
+	source_x86_64 = config.toml::https://raw.githubusercontent.com/viewerofall/veilTDC/v4.21/config.toml
+	sha256sums_x86_64 = 19a5c79f8954c6e7aea422434f9122c40140f991fdd1a59f1419f5e1c96e1964
+	sha256sums_x86_64 = be0b57d753a2e444bbaadafa0f421e0de6327f051acad5379091f65dd6519532
+	source_aarch64 = veil-host::https://github.com/viewerofall/veilTDC/releases/download/v4.21/veil-host-aarch64-unknown-linux-gnu
+	source_aarch64 = config.toml::https://raw.githubusercontent.com/viewerofall/veilTDC/v4.21/config.toml
+	sha256sums_aarch64 = 21e3cdc0d31c0ef915443127522990cc588480f349990c16ef4177b8403cd36e
+	sha256sums_aarch64 = be0b57d753a2e444bbaadafa0f421e0de6327f051acad5379091f65dd6519532
+
+pkgname = veil-host-bin

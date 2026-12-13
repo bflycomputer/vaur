@@ -1,0 +1,15 @@
+pkgbase = qtasksmanager
+	pkgdesc = Graphical work packages manager written in Qt
+	pkgver = 2.0.0
+	pkgrel = 1
+	url = https://github.com/bbilas/QTasksManager
+	arch = i686
+	arch = x86_64
+	license = GPL3
+	makedepends = cmake
+	depends = qt6-base
+	depends = qt6-declarative
+	source = QTasksManager-2.0.0.tar.gz::https://github.com/bbilas/QTasksManager/archive/v2.0.0.tar.gz
+	sha256sums = 1e7ff40fa73da1547d18bcdd633ac304d2478635a546e099cba48146d825f8af
+
+pkgname = qtasksmanager

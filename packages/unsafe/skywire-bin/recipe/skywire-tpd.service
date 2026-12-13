@@ -1,0 +1,14 @@
+[Unit]
+Description=Skywire transport-discovery service
+Wants=network-online.target redis.service postgresql.service
+
+[Service]
+Environment="GODEBUG=madvdontneed=1"
+Type=simple
+ExecStart=/usr/bin/skywire svc tpd --keyfile /etc/skywire-tpd.key
+Restart=always
+RestartSec=20
+TimeoutSec=30
+
+[Install]
+WantedBy=multi-user.target

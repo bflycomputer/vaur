@@ -1,0 +1,31 @@
+pkgbase = ecubus-pro
+	pkgdesc = A powerful automotive ECU development tool Easy of use, Cross platform, Multi dongle, Powerful script ability, CLI support
+	pkgver = 0.8.70
+	pkgrel = 1
+	url = https://github.com/ecubus/EcuBus-Pro
+	arch = x86_64
+	license = Apache-2.0
+	makedepends = cargo
+	makedepends = git
+	makedepends = npm
+	makedepends = poppler
+	makedepends = ghostscript
+	makedepends = node-gyp
+	makedepends = nodejs-lts-jod
+	depends = sh
+	depends = libgcc_s.so
+	depends = libstdc++.so
+	depends = java-runtime
+	depends = python
+	depends = python-doipclient
+	depends = python-odxtools
+	depends = python-udsoncan
+	provides = ecubus-pro
+	conflicts = ecubus-pro
+	options = !debug
+	options = !strip
+	options = !lto
+	source = ecubus-pro::git+https://github.com/ecubus/EcuBus-Pro.git#tag=v0.8.70
+	sha256sums = b2bc066ecab119a0673d4810df4b7ccb52fc0f538e0013740d3e7c0bd59efa64
+
+pkgname = ecubus-pro

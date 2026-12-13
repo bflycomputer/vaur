@@ -1,0 +1,23 @@
+pkgbase = r-mogsa
+	pkgdesc = Multiple omics data integrative clustering and gene set analysis
+	pkgver = 1.48.0
+	pkgrel = 1
+	url = https://bioconductor.org/packages/mogsa
+	arch = any
+	license = GPL
+	depends = r
+	depends = r-biobase
+	depends = r-biocgenerics
+	depends = r-corpcor
+	depends = r-genefilter
+	depends = r-gplots
+	depends = r-graphite
+	depends = r-gseabase
+	depends = r-svd
+	optdepends = r-biocstyle
+	optdepends = r-knitr
+	optdepends = r-org.hs.eg.db
+	source = https://bioconductor.org/packages/release/bioc/src/contrib/mogsa_1.48.0.tar.gz
+	sha256sums = 2ffe340ce37c26337014b6c7f01dbe0e785343cdaae701ebfae511c89d52b84e
+
+pkgname = r-mogsa

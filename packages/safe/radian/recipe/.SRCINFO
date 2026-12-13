@@ -1,0 +1,21 @@
+pkgbase = radian
+	pkgdesc = A 21st century R console
+	pkgver = 0.8.0
+	pkgrel = 1
+	url = https://github.com/randy3k/radian
+	arch = any
+	license = MIT
+	makedepends = python-build
+	makedepends = python-installer
+	makedepends = python-wheel
+	makedepends = python-setuptools
+	depends = python-pygments
+	depends = python-prompt_toolkit<3.1
+	depends = python-rchitect>=0.6.0
+	depends = python-rchitect<0.7.0
+	optdepends = python-jedi: Python console completion
+	optdepends = python-coverage: coverage instrumentation
+	source = radian-0.8.0.tar.gz::https://github.com/randy3k/radian/archive/v0.8.0.tar.gz
+	sha256sums = ad92b7601cfd955ab1304bf40c76ccae22a88148305253a94d9ef71dbb5ae959
+
+pkgname = radian

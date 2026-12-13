@@ -1,0 +1,23 @@
+pkgbase = usbtree-bin
+	pkgdesc = Cross-platform TUI for inspecting the USB device tree
+	pkgver = 0.1.4
+	pkgrel = 1
+	url = https://github.com/gnomeria/usbtree
+	arch = x86_64
+	arch = aarch64
+	license = MIT
+	depends = glibc
+	depends = libgcc
+	provides = usbtree
+	conflicts = usbtree
+	options = !strip
+	source = README-0.1.4.md::https://raw.githubusercontent.com/gnomeria/usbtree/v0.1.4/README.md
+	source = LICENSE-0.1.4::https://raw.githubusercontent.com/gnomeria/usbtree/v0.1.4/LICENSE
+	sha256sums = 5e47da9edfa3aa7e89ddec6384cc33fed99b8b1fb36c97a5ebbb737b0aa3c36e
+	sha256sums = 9be541594ab169eaf1bb278300d81a1fe2bf399980ca2505e978a225ba9d8e0e
+	source_x86_64 = usbtree-x86_64-0.1.4.tgz::https://github.com/gnomeria/usbtree/releases/download/v0.1.4/usbtree_0.1.4_linux-amd64.tar.gz
+	sha256sums_x86_64 = ddc9b499232a2e4b95f9d8d29877d65fe54c9212edb43e436be8031a4f79ec92
+	source_aarch64 = usbtree-aarch64-0.1.4.tgz::https://github.com/gnomeria/usbtree/releases/download/v0.1.4/usbtree_0.1.4_linux-arm64.tar.gz
+	sha256sums_aarch64 = 441f7c994f7a9384f795936e52bc8e82b97827808aa462963e4a913142a7549b
+
+pkgname = usbtree-bin

@@ -1,7 +1,0 @@
-post_install() {
-  setcap cap_net_raw=ep usr/bin/netctl-tray-auto  2>/dev/null || chmod +s usr/bin/netctl-tray-auto
-}
-
-post_upgrade() {
-  post_install "$1"
-}

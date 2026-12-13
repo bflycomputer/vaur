@@ -1,0 +1,16 @@
+pkgbase = xelector
+	pkgdesc = A TUI for managing desktop environments
+	pkgver = 1.2.2
+	pkgrel = 1
+	url = https://codeberg.org/univ/Xelector
+	arch = x86_64
+	license = GPL-2.0-only
+	makedepends = gcc
+	makedepends = make
+	depends = glibc
+	depends = ncurses
+	depends = gcc-libs
+	source = xelector-v1.2.2.tar.gz::https://codeberg.org/univ/Xelector/archive/1.2.2.tar.gz
+	sha256sums = d173b55c92381cbb1ab83dc3629f8b7c3f17ecc25f7873fb6efacebb962768c1
+
+pkgname = xelector

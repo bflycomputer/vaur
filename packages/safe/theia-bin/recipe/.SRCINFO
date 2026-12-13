@@ -1,0 +1,25 @@
+pkgbase = theia-bin
+	pkgdesc = Cloud and Desktop IDE Platform
+	pkgver = 1.77.0
+	pkgrel = 1
+	url = https://www.theia-ide.org/
+	arch = x86_64
+	license = EPL-2.0
+	depends = gtk3
+	depends = libnotify
+	depends = nss
+	depends = libxss
+	depends = libxtst
+	depends = xdg-utils
+	depends = at-spi2-core
+	depends = util-linux-libs
+	depends = libsecret
+	depends = alsa-lib
+	optdepends = libappindicator-gtk3: Systray indicator
+	provides = theia
+	conflicts = theia
+	options = !strip
+	source = TheiaIDE_x64_1.77.0.deb::https://download.eclipse.org/theia/ide/1.77.0/linux/TheiaIDE.deb
+	sha256sums = 62f23c9e5befb9b6ce8b804e96d87736c053e20703848f48039b1a2192137fbc
+
+pkgname = theia-bin

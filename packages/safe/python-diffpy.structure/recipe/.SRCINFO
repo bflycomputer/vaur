@@ -1,0 +1,20 @@
+pkgbase = python-diffpy.structure
+	pkgdesc = Storage and manipulation of crystal structure data in python
+	pkgver = 3.5.1
+	pkgrel = 1
+	url = https://www.diffpy.org/diffpy.structure/
+	arch = any
+	license = BSD-3-Clause
+	makedepends = python-setuptools>=62.0
+	makedepends = python-setuptools-git-versioning>=2.0
+	makedepends = python-wheel
+	makedepends = python-build
+	makedepends = python-installer
+	depends = python<3.15
+	depends = python-numpy
+	depends = python-pycifrw
+	provides = diffpy.structure
+	source = https://github.com/diffpy/diffpy.structure/archive/3.5.1.tar.gz
+	sha256sums = e264cde68b16cf743a2509c71e08b2e5aaf666b2f6fcba520ac47121ae667fb7
+
+pkgname = python-diffpy.structure

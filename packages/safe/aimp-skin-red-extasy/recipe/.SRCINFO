@@ -1,0 +1,17 @@
+pkgbase = aimp-skin-red-extasy
+	pkgdesc = AIMP skin: Red Extasy v1.3 (by shox)
+	pkgver = 20261014
+	pkgrel = 1
+	url = https://github.com/badcast/aimpskins
+	arch = any
+	license = custom
+	groups = AIMP_Skins
+	makedepends = libarchive
+	depends = aimp
+	noextract = aimp-skin-red-extasy-253.archive
+	options = !strip
+	options = !debug
+	source = aimp-skin-red-extasy-253.archive::https://aimp.ru/?do=catalog.download&id=253
+	sha256sums = SKIP
+
+pkgname = aimp-skin-red-extasy

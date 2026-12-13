@@ -1,0 +1,20 @@
+pkgbase = drill-search
+	pkgdesc = Very fast file searcher without indexing
+	pkgver = 325
+	pkgrel = 1
+	epoch = 1
+	url = https://drill.software
+	arch = x86_64
+	license = GPL-2.0-only
+	makedepends = cargo
+	depends = gtk3
+	depends = libxkbcommon
+	provides = drill
+	conflicts = drill-search-cli
+	conflicts = drill-search-gtk
+	source = Drill-rust-release-46880193095-1.tar.gz::https://github.com/yatima1460/Drill/archive/refs/tags/rust-release-46880193095-1.tar.gz
+	source = drill.desktop
+	sha256sums = 1d1a1d4e8bb31285eed6463862a42bae7b424c0db7680b13dcd5022e2170c85b
+	sha256sums = 4b60e933f70b8114ef01abe00f893e9dc3ed7ec390f7bb1fb3dfac65b212ebf6
+
+pkgname = drill-search

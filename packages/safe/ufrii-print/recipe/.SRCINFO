@@ -1,0 +1,18 @@
+pkgbase = ufrii-print
+	pkgdesc = Install the official Canon UFRII/UFRII LT driver made for Debian on ArchLinux
+	pkgver = 3
+	pkgrel = 1
+	url = https://www.usa.canon.com/support/p/color-imageclass-mf644cdw
+	install = install.sh
+	arch = x86_64
+	depends = cups
+	depends = ghostscript
+	depends = gtk3
+	depends = libjpeg6-turbo
+	depends = libgcrypt
+	depends = jbigkit
+	depends = zlib
+	source = https://gdlp01.c-wss.com/gds/0/0100009240/39/linux-UFRII-drv-v620-m17n-20.tar.gz
+	sha256sums = e9025a68006e6c46844692717d51b182107cc886f6a4269067af95a2a8e662b9
+
+pkgname = ufrii-print

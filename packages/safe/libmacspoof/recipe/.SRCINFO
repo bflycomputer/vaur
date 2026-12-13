@@ -1,0 +1,15 @@
+pkgbase = libmacspoof
+	pkgdesc = Preloadable library for spoofing the MAC address
+	pkgver = 1.1.0
+	pkgrel = 1
+	url = https://aur.archlinux.org/packages/libmacspoof
+	arch = x86_64
+	license = 0BSD
+	depends = glibc
+	provides = libmacspoof.so
+	source = macspoof.c
+	source = LICENSE
+	sha256sums = 98f4191156225946df91e4493a68092ea3a9d3656c29ba70c12afd8b85851505
+	sha256sums = 7056c04df17a4e0f0bac9f787f347c9cd892cee6323d1c89528090afd0b934a3
+
+pkgname = libmacspoof

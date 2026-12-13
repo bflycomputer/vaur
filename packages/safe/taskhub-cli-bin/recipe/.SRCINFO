@@ -1,0 +1,19 @@
+pkgbase = taskhub-cli-bin
+	pkgdesc = Command-line client and MCP server for TaskHub
+	pkgver = 0.1.1
+	pkgrel = 1
+	url = https://github.com/MachineLearning-Nerd/taskhub-cli
+	arch = x86_64
+	arch = aarch64
+	license = MIT
+	provides = taskhub-cli
+	conflicts = taskhub-cli
+	conflicts = taskhub
+	options = !strip
+	options = !debug
+	source_x86_64 = https://github.com/MachineLearning-Nerd/taskhub-cli/releases/download/v0.1.1/taskhub-cli-x86_64-unknown-linux-musl.tar.xz
+	sha256sums_x86_64 = 3f0d34263f734f00a00850f5f2a6030d521737eaa083e95d404b7bb86a46308d
+	source_aarch64 = https://github.com/MachineLearning-Nerd/taskhub-cli/releases/download/v0.1.1/taskhub-cli-aarch64-unknown-linux-musl.tar.xz
+	sha256sums_aarch64 = 5458ac3671d39b4579809b08a931d7544948f5e164e38edf007b4ecdfcd2aac9
+
+pkgname = taskhub-cli-bin

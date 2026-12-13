@@ -1,0 +1,17 @@
+pkgbase = nextdns
+	pkgdesc = NextDNS DNS/53 to DoH Proxy
+	pkgver = 1.50.2
+	pkgrel = 1
+	url = https://github.com/nextdns/nextdns
+	install = nextdns.install
+	arch = x86_64
+	arch = i686
+	arch = aarch64
+	arch = armv7h
+	license = MIT
+	makedepends = go
+	options = !lto
+	source = https://github.com/nextdns/nextdns/archive/v1.50.2.tar.gz
+	sha256sums = 46ab8b64c36bb1db8fe6cd3b6ded9fbbd2af7c3ab4960c01e566ff2969fe97ee
+
+pkgname = nextdns

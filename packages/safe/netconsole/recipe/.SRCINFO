@@ -1,0 +1,18 @@
+pkgbase = netconsole
+	pkgdesc = Service for initializing of network console logging
+	pkgver = 10.27
+	pkgrel = 1
+	url = https://github.com/fedora-sysv/initscripts
+	arch = any
+	license = GPL2
+	depends = sed
+	depends = iproute2
+	depends = iputils
+	depends = util-linux
+	depends = kmod
+	conflicts = systemd-netconsole
+	backup = etc/sysconfig/netconsole
+	source = initscripts-10.27.tar.gz::https://codeload.github.com/fedora-sysv/initscripts/tar.gz/refs/tags/10.27
+	sha256sums = 5265f110f1d94e6719fa5e57f0f63ce490cc7eb66132fe75e30ffb653a597184
+
+pkgname = netconsole

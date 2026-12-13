@@ -1,0 +1,22 @@
+pkgbase = fluidx3d
+	pkgdesc = The fastest and most memory efficient lattice Boltzmann CFD software, using OpenCL
+	pkgver = 3.9
+	pkgrel = 1
+	url = https://github.com/ProjectPhysX/FluidX3D
+	arch = x86_64
+	arch = aarch64
+	license = LicenseRef-FluidX3D
+	license = CC0-1.0
+	license = CC-BY-4.0
+	license = CC-BY-NC-4.0
+	license = CC-BY-NC-ND-4.0
+	makedepends = opencl-clhpp
+	makedepends = ninja
+	depends = ocl-icd
+	depends = libxrandr
+	source = https://github.com/ProjectPhysX/FluidX3D/archive/refs/tags/v3.9.tar.gz
+	source = https://github.com/krant/fluidx3d-stl/releases/download/1.0/fluidx3d-stl.tar.zst
+	sha256sums = 2697dce876e089169c1109d02665b3c6d2ed7181853967f886aabfee3d9b68b0
+	sha256sums = 3695e17d203debf0603f50c7456394d1be9eb8c7ae67f3095222e7ade41ddae7
+
+pkgname = fluidx3d

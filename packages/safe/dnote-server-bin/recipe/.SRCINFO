@@ -1,0 +1,16 @@
+pkgbase = dnote-server-bin
+	pkgdesc = A simple command line notebook for programmers (Server)
+	pkgver = 3.4.0
+	pkgrel = 1
+	url = https://www.getdnote.com/
+	arch = x86_64
+	arch = aarch64
+	license = AGPL3
+	provides = dnote-server
+	conflicts = dnote-server
+	source_x86_64 = https://github.com/dnote/dnote/releases/download/server-v3.4.0/dnote_server_3.4.0_linux_amd64.tar.gz
+	sha256sums_x86_64 = 01b0502cb644595a6c26cf0377bc4a175a9cfedd1653729b8a5779968d8722f7
+	source_aarch64 = https://github.com/dnote/dnote/releases/download/server-v3.4.0/dnote_server_3.4.0_linux_arm64.tar.gz
+	sha256sums_aarch64 = 01a2c98a26a926ed50223bd1609ec2a2b5484e028c48d67311dec3635af5359e
+
+pkgname = dnote-server-bin

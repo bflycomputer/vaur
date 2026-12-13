@@ -1,0 +1,18 @@
+pkgbase = mboxshell
+	pkgdesc = Fast terminal viewer for MBOX files of any size without loading them into memory
+	pkgver = 1.4.1
+	pkgrel = 1
+	url = https://github.com/dcarrero/mboxshell
+	arch = i686
+	arch = pentium4
+	arch = x86_64
+	arch = arm
+	arch = armv7h
+	arch = armv6h
+	arch = aarch64
+	license = MIT
+	makedepends = cargo
+	source = mboxshell-v1.4.1.tar.gz::https://github.com/dcarrero/mboxshell/archive/refs/tags/v1.4.1.tar.gz
+	sha256sums = 13874305379272392b7475d3c0ece815c30e24d2d0b52822df993318793d6e5e
+
+pkgname = mboxshell

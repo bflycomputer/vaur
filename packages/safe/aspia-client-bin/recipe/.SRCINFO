@@ -1,0 +1,21 @@
+pkgbase = aspia-client-bin
+	pkgdesc = Remote desktop control and file transfer tool (client, official binary)
+	pkgver = 3.8.3
+	pkgrel = 1
+	url = https://aspia.org/
+	arch = x86_64
+	license = GPL-3.0-only
+	depends = dbus
+	depends = glibc
+	depends = hicolor-icon-theme
+	depends = libgcc
+	depends = libstdc++
+	depends = ttf-font
+	provides = aspia-client
+	conflicts = aspia-client
+	options = !debug
+	options = !strip
+	source_x86_64 = https://github.com/dchapyshev/aspia/releases/download/v3.8.3/aspia-client-3.8.3-x86_64.deb
+	sha256sums_x86_64 = ea81eaafc643c91d223f410145a22011fde761776eca0ee7184d09739ad6a63f
+
+pkgname = aspia-client-bin

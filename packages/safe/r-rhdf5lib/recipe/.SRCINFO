@@ -1,0 +1,20 @@
+pkgbase = r-rhdf5lib
+	pkgdesc = hdf5 library as an R package
+	pkgver = 2.2.0
+	pkgrel = 1
+	url = https://bioconductor.org/packages/Rhdf5lib
+	arch = x86_64
+	license = Artistic-2.0
+	makedepends = r-biocmake
+	depends = r
+	depends = zlib
+	optdepends = r-biocstyle
+	optdepends = r-knitr
+	optdepends = r-mockery
+	optdepends = r-rmarkdown
+	optdepends = r-tinytest
+	source = https://bioconductor.org/packages/release/bioc/src/contrib/Rhdf5lib_2.2.0.tar.gz
+	md5sums = 388117feab3a94ee676935a1eb5f409d
+	b2sums = 02a7bd240413eba6f1dfe5ecf3e6f2c05bc7f6ff53f1e7b89edb6404259b6a7a16b4b6bf9d015b117dae1e81f24d2f64347c4f216d1b08435593320d073cd25f
+
+pkgname = r-rhdf5lib

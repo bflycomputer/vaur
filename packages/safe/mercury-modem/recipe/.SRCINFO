@@ -1,0 +1,21 @@
+pkgbase = mercury-modem
+	pkgdesc = Digital Radio OFDM HF modem protocol for ARQ data connections
+	pkgver = 1.9.27
+	pkgrel = 1
+	url = https://github.com/Rhizomatica/mercury
+	arch = x86_64
+	arch = aarch64
+	arch = armv7h
+	license = GPL-3.0-or-later
+	makedepends = pkgconf
+	depends = alsa-lib
+	depends = glibc
+	depends = hamlib
+	depends = hidapi
+	depends = libpulse
+	depends = openssl
+	backup = etc/mercury/mercury.ini
+	source = mercury-1.9.27.tar.gz::https://github.com/Rhizomatica/mercury/archive/refs/tags/v1.9.27.tar.gz
+	sha256sums = 0b7984255afb736e14321b828a7196221b7a6fe9e2d3c35117aecbd62614332d
+
+pkgname = mercury-modem

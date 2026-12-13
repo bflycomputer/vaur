@@ -1,0 +1,40 @@
+pkgbase = taigikeyboard
+	pkgver = 2026.12.0
+	pkgrel = 1
+	url = https://taigikeyboard.tw
+	arch = x86_64
+	license = Apache-2.0
+	makedepends = make
+	makedepends = cargo
+	makedepends = pkgconf
+	makedepends = protobuf-c
+	makedepends = cmake
+	makedepends = extra-cmake-modules
+	makedepends = ibus
+	makedepends = fcitx5
+	depends = libgcc
+	depends = glibc
+	depends = hicolor-icon-theme
+	depends = glib2
+	depends = gtk4
+	depends = pango
+	depends = libadwaita
+	optdepends = ttf-jf-openhuninn: font with more support for Taigi
+	optdepends = ttf-iansui-git: font with more support for Taigi
+	options = !lto
+	source = taigikeyboard-2026.12.0.tar.gz::https://github.com/taigikeyboard/taigikeyboard/archive/refs/tags/desktop-2026.12.0.tar.gz
+	sha512sums = 52ceb92d8ab71238b2fc9eae184153098f4a6b02ebfb7a457fcbfdd61abf1f1cc221cb91867222956067ecb12a42a7b279104d69633331bc85ea4a307b84f497
+
+pkgname = fcitx5-taigikeyboard
+	pkgdesc = Taigi input method for Fcitx5
+	depends = fcitx5
+	depends = taigikeyboard-common
+
+pkgname = ibus-taigikeyboard
+	pkgdesc = Taigi input method for IBus
+	depends = ibus
+	depends = taigikeyboard-common
+
+pkgname = taigikeyboard-common
+	pkgdesc = Common files for Taigi Keyboard
+	optdepends = 

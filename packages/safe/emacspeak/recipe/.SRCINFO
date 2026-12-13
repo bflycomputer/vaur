@@ -1,0 +1,27 @@
+pkgbase = emacspeak
+	pkgdesc = Emacs extension that provides spoken output
+	pkgver = 60.0
+	pkgrel = 1
+	url = http://emacspeak.sf.net/
+	arch = x86_64
+	arch = aarch64
+	license = GPL
+	license = LGPL
+	license = APACHE
+	depends = emacs
+	depends = tcl
+	depends = tclx
+	depends = espeak-ng
+	depends = sox
+	optdepends = python: for Stream The World
+	optdepends = perl
+	source = https://github.com/tvraman/emacspeak/releases/download/60.0/emacspeak-60.0.tar.bz2
+	source = emacspeak-60.0-directorys.patch
+	source = emacspeak-60.0-flags.patch
+	source = emacspeak.sh
+	sha512sums = f48040f2dfaf7cb67d779d219c59477aaddb9c8b400666e5e9d9850e75575d5276f5b596ab1e8976057e5078d914a610cd537068ccc748e6c45aef64b02eaba9
+	sha512sums = b298f72d42eb4334054e8580dc488ac78f2a96f4728e1b6f646c6371a0846ca19a0f607fbaf73d37ed6502bf76d34a820f7e37fbd1047971514a3976dc88daba
+	sha512sums = 83343badf4adc9758d3d2d63303e64ebb054d461744d8d6603bcc55eaa040f64d9311d303a70cca1483fed38b9e1efc473d9bf4ddfaf62f9b2761b3e6b1a7076
+	sha512sums = 69456a0dd45b09469a6d345e5528b3eadef5fc4a379425153aa51a597d9faceef85036ca195eef86ae4c08485e38aeff3b64d88662fad4f5c4999117798537ec
+
+pkgname = emacspeak

@@ -1,0 +1,26 @@
+pkgbase = python-george
+	pkgdesc = Blazingly fast Gaussian Processes for regression..
+	pkgver = 0.4.4
+	pkgrel = 1
+	url = https://github.com/dfm/george
+	arch = x86_64
+	arch = aarch64
+	license = MIT
+	checkdepends = python-pytest
+	makedepends = python-scikit-build-core
+	makedepends = pybind11
+	makedepends = python-setuptools-scm
+	makedepends = python-build
+	makedepends = python-installer
+	makedepends = eigen
+	depends = python-numpy
+	depends = python-scipy
+	depends = glibc
+	depends = libstdc++
+	depends = libgcc
+	source = george-0.4.4.tar.gz::https://github.com/dfm/george/archive/refs/tags/v0.4.4.tar.gz
+	source = python-george-system-eigen.patch
+	sha256sums = ab89513c4eb3f34764dfe82babca8f8b7e09c856fc385f19f19a4149b76e60cb
+	sha256sums = 30fc45339c9b1479941c8614e602077c68f1f3e400d040e9783cb6f3c1cc48f7
+
+pkgname = python-george

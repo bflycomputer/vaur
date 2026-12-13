@@ -1,0 +1,21 @@
+pkgbase = viewer-rs-bin
+	pkgdesc = Universal TUI file viewer written in Rust
+	pkgver = 0.1.6
+	pkgrel = 1
+	url = https://github.com/isene/viewer
+	arch = x86_64
+	arch = aarch64
+	license = Unlicense
+	depends = glibc
+	depends = libgcc
+	provides = viewer
+	conflicts = viewer-rs
+	options = !strip
+	source = README-0.1.6.md::https://raw.githubusercontent.com/isene/viewer/v0.1.6/README.md
+	sha256sums = f5c24c97e5e1c5bca8ffdbb9c166c5597d168b8a3b2869c893f86eaf3928fa1e
+	source_x86_64 = viewer-x86_64-0.1.6::https://github.com/isene/viewer/releases/download/v0.1.6/viewer-linux-x86_64
+	sha256sums_x86_64 = c2f40fdc2b9c674cf39bd7b81a077fe7f8af4d6a7dfb1dbcab28e5ff8dc9a6f5
+	source_aarch64 = viewer-aarch64-0.1.6::https://github.com/isene/viewer/releases/download/v0.1.6/viewer-linux-aarch64
+	sha256sums_aarch64 = 296d889a8863149d641aad6da5ceec0f1cfbd297943ca33fe337debc3e988434
+
+pkgname = viewer-rs-bin

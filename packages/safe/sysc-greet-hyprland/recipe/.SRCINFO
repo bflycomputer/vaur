@@ -1,0 +1,26 @@
+pkgbase = sysc-greet-hyprland
+	pkgdesc = Graphical console greeter for greetd (Hyprland compositor)
+	pkgver = 1.4.0
+	pkgrel = 1
+	url = https://github.com/Nomadcxx/sysc-greet
+	install = sysc-greet-hyprland.install
+	arch = x86_64
+	arch = aarch64
+	license = GPL-3.0-only
+	makedepends = go>=1.26
+	depends = greetd
+	depends = kitty
+	depends = hyprland>=0.55
+	depends = gslapper
+	optdepends = swww: Legacy wallpaper support (fallback)
+	provides = sysc-greet
+	conflicts = sysc-greet
+	conflicts = sysc-greet-sway
+	conflicts = sysc-greet-cagebreak
+	conflicts = sysc-greet-mango
+	backup = etc/greetd/hyprland-greeter-config.lua
+	backup = etc/polkit-1/rules.d/85-greeter.rules
+	source = sysc-greet-1.4.0.tar.gz::https://github.com/Nomadcxx/sysc-greet/archive/refs/tags/v1.4.0.tar.gz
+	sha256sums = 12b4401ab7877a7f68b44ccb002c28c767426a3d4d6afd1b467a40d3d6a182de
+
+pkgname = sysc-greet-hyprland

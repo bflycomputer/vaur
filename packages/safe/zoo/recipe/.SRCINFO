@@ -1,0 +1,15 @@
+pkgbase = zoo
+	pkgdesc = archiving and compressing utility
+	pkgver = 2.10.r133.g2b2f9b6
+	pkgrel = 3
+	url = https://github.com/troglobit/zoo
+	arch = i686
+	arch = x86_64
+	license = Unlicense
+	depends = glibc
+	options = !debug
+	options = zipman
+	source = git+https://github.com/troglobit/zoo.git
+	sha512sums = SKIP
+
+pkgname = zoo

@@ -1,0 +1,15 @@
+pkgbase = fgj
+	pkgdesc = A command-line tool for working with Forgejo instances (including Codeberg.org)
+	pkgver = 0.6.1
+	pkgrel = 1
+	url = https://codeberg.org/romaintb/fgj
+	arch = x86_64
+	arch = aarch64
+	arch = armv7h
+	license = MIT
+	makedepends = go
+	depends = glibc
+	source = fgj-0.6.1.tar.gz::https://codeberg.org/romaintb/fgj/archive/v0.6.1.tar.gz
+	sha256sums = 1033add9e8ce34c4545d7d9ceecee1cf0363ec108d6bbd76cee31d07e8429b58
+
+pkgname = fgj

@@ -1,0 +1,20 @@
+pkgbase = nnote
+	pkgdesc = A plain, file-based note-taking CLI
+	pkgver = 0.3.5
+	pkgrel = 2
+	url = https://github.com/stiermid/nnote
+	arch = any
+	license = GPL-3.0-or-later
+	makedepends = python-build
+	makedepends = python-installer
+	makedepends = python-wheel
+	makedepends = python-flit-core
+	depends = python
+	depends = python-click
+	depends = python-pyyaml
+	provides = python-nnote
+	conflicts = python-nnote
+	source = https://files.pythonhosted.org/packages/source/n/nnote/nnote-0.3.5.tar.gz
+	sha256sums = db77876791ea4d5fdbd91b4bc18d652073a30bfc683a14cabe1048092aa32f69
+
+pkgname = nnote

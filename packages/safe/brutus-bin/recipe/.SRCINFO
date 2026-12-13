@@ -1,0 +1,17 @@
+pkgbase = brutus-bin
+	pkgdesc = Fast, zero-dependency credential testing tool for 20+ protocols
+	pkgver = 1.15.0
+	pkgrel = 1
+	url = https://github.com/praetorian-inc/brutus
+	arch = x86_64
+	arch = aarch64
+	license = Apache-2.0
+	provides = brutus
+	conflicts = brutus
+	options = !strip
+	source_x86_64 = brutus-x86_64-1.15.0.tgz::https://github.com/praetorian-inc/brutus/releases/download/v1.15.0/brutus-linux-amd64.tar.gz
+	sha256sums_x86_64 = cbc97904238e605b3348d4fa474ad22022755dde8e22a09ce0fac0784972cf40
+	source_aarch64 = brutus-aarch64-1.15.0.tgz::https://github.com/praetorian-inc/brutus/releases/download/v1.15.0/brutus-linux-arm64.tar.gz
+	sha256sums_aarch64 = 4be908f7b6e35a4d5c4b3cd73c27bcda024ec71d1e4089778bb16f78264775c0
+
+pkgname = brutus-bin

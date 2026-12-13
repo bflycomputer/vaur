@@ -1,0 +1,18 @@
+pkgbase = netcoredbg-bin
+	pkgdesc = Debugger for .NET Core runtime
+	pkgver = 3.2.0_1092
+	pkgrel = 1
+	url = https://github.com/Samsung/netcoredbg
+	arch = x86_64
+	license = MIT
+	depends = dotnet-runtime-10.0
+	depends = glibc
+	depends = gcc-libs
+	provides = netcoredbg
+	conflicts = netcoredbg
+	source = netcoredbg-bin-3.2.0-1092.tar.gz::https://github.com/Samsung/netcoredbg/releases/download/3.2.0-1092/netcoredbg-linux-amd64.tar.gz
+	source = netcoredbg-3.2.0-1092-LICENSE::https://raw.githubusercontent.com/Samsung/netcoredbg/3.2.0-1092/LICENSE
+	sha256sums = 080eb3b2d2152465f599d3b33d1ee6e747794e11cc0a3773ec689f5e5f2c5afa
+	sha256sums = 6cd03b0de8299b0800f22b35ae842c931ded7684a2d1ba4f1d4188bab9b09a11
+
+pkgname = netcoredbg-bin

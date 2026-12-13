@@ -1,0 +1,18 @@
+pkgbase = tccx-git
+	pkgdesc = Tiny C Compiler, cross compile support
+	pkgver = 0.9.27.r1348.gfada98b1
+	pkgrel = 1
+	url = https://bellard.org/tcc/
+	arch = x86_64
+	arch = i686
+	license = LGPL2.1
+	makedepends = texi2html
+	makedepends = git
+	provides = tcc
+	conflicts = tcc
+	options = staticlibs
+	options = !lto
+	source = git+https://repo.or.cz/tinycc.git
+	md5sums = SKIP
+
+pkgname = tccx-git

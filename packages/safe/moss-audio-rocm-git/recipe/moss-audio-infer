@@ -1,0 +1,22 @@
+#!/bin/sh
+# Run MOSS-Audio inference (or an arbitrary python program) inside its
+# private venv.  With no arguments, a ready-to-use inference CLI runs:
+#
+#   moss-audio-infer                              # text-only query, default model
+#   moss-audio-infer audio.mp3 "Describe this audio."
+#   moss-audio-infer --model <id-or-path> audio.wav "Transcribe this."
+#   moss-audio-infer --python infer.py [args...]  # escape hatch: run a .py file
+#
+# The venv uses --system-site-packages, so torch/torchaudio/ROCm, numpy,
+# safetensors, scipy, ... are all reused from system pacman packages; only
+# transformers 4.57.1 + tokenizers 0.22.2 + huggingface-hub 0.36.2 are pinned.
+set -e
+
+_venv=/usr/lib/moss-audio-rocm-git/venv
+
+if [ "${1:-}" = "--python" ]; then
+    shift
+    exec "$_venv/bin/python" "$@"
+fi
+
+exec "$_venv/bin/python" /usr/lib/moss-audio-rocm-git/moss_infer_cli.py "$@"

@@ -1,0 +1,16 @@
+pkgbase = kri
+	pkgdesc = Simple, compact & very fast text editor
+	pkgver = 0.9
+	pkgrel = 1
+	url = https://github.com/ikozyris/kri
+	arch = x86_64
+	license = GPL-3.0-or-later
+	makedepends = gcc
+	makedepends = make
+	depends = gcc-libs
+	depends = glibc
+	depends = ncurses
+	source = kri-0.9.tar.gz::https://github.com/ikozyris/kri/archive/v0.9.tar.gz
+	sha256sums = 4551ee0112eed9d07bc2d991cb14899368a743c80f69a6a07c996ea7d884e570
+
+pkgname = kri

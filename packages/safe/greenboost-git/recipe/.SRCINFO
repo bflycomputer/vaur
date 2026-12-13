@@ -1,0 +1,18 @@
+pkgbase = greenboost-git
+	pkgdesc = CUDA memory orchestrator for NVIDIA GPUs — unified VRAM + System RAM + SSD pool
+	pkgver = 3.2.r45.157ee71
+	pkgrel = 1
+	url = https://gitlab.com/IsolatedOctopi/greenboost
+	install = greenboost-git.install
+	arch = x86_64
+	license = GPL-2.0-or-later
+	makedepends = git
+	depends = dkms
+	optdepends = cuda: for TurboQuant KV cache compression
+	optdepends = lib32-glibc: needed if 32-bit audit library is shipped (built automatically when multilib is present)
+	provides = greenboost
+	conflicts = greenboost
+	source = git+https://gitlab.com/IsolatedOctopi/greenboost.git
+	sha256sums = SKIP
+
+pkgname = greenboost-git

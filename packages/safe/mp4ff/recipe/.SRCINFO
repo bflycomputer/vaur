@@ -1,0 +1,15 @@
+pkgbase = mp4ff
+	pkgdesc = Tools for parsing and manipulating MP4/ISOBMFF files
+	pkgver = 0.65.0
+	pkgrel = 1
+	url = https://github.com/Eyevinn/mp4ff
+	arch = x86_64
+	arch = aarch64
+	license = MIT
+	makedepends = git
+	makedepends = go
+	depends = glibc
+	source = mp4ff::git+https://github.com/Eyevinn/mp4ff.git#tag=v0.65.0
+	sha256sums = 33bc307c93cfa2ab9931c29a91ea6e6fc915ca08fcb08a33b9f0b7bc7b91e1e9
+
+pkgname = mp4ff

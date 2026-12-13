@@ -1,0 +1,17 @@
+pkgbase = bt-w
+	pkgdesc = CLI and tray icon for the Creative BT-W5 and BT-W6 Bluetooth audio dongles
+	pkgver = 0.2.0
+	pkgrel = 1
+	url = https://github.com/emaspa/bt-w
+	arch = x86_64
+	arch = aarch64
+	license = GPL-3.0-or-later
+	makedepends = cargo
+	depends = gcc-libs
+	depends = glibc
+	depends = systemd-libs
+	options = !lto
+	source = bt-w-0.2.0.tar.gz::https://github.com/emaspa/bt-w/archive/refs/tags/v0.2.0.tar.gz
+	sha256sums = 51be031f0ef52576c60e79a819ffcd453a5bc971c0888b3800faf8048fa91221
+
+pkgname = bt-w

@@ -1,0 +1,18 @@
+pkgbase = r-tweedeseq
+	pkgdesc = RNA-seq data analysis using the Poisson-Tweedie family of distributions
+	pkgver = 1.60.0
+	pkgrel = 1
+	url = https://bioconductor.org/packages/tweeDEseq
+	arch = x86_64
+	license = GPL
+	depends = r
+	depends = r-cqn
+	depends = r-edger
+	depends = r-limma
+	depends = r-rcpp
+	optdepends = r-tweedeseqcountdata
+	optdepends = r-xtable
+	source = https://bioconductor.org/packages/release/bioc/src/contrib/tweeDEseq_1.60.0.tar.gz
+	sha256sums = 8a132407f463b3928a353174db00cd0f48430904933313f55c493d7803e2d2a3
+
+pkgname = r-tweedeseq

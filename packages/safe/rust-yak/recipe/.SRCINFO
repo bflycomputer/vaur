@@ -1,0 +1,23 @@
+pkgbase = rust-yak
+	pkgdesc = A plugin-based harness for LLMs in Rust
+	pkgver = 0.5.10
+	pkgrel = 1
+	url = https://github.com/imjiaoyuan/yak
+	arch = x86_64
+	arch = aarch64
+	license = MIT
+	makedepends = rust
+	makedepends = gcc
+	depends = glibc
+	depends = gcc-libs
+	provides = yak=0.5.10
+	conflicts = yak
+	conflicts = yak-bin
+	conflicts = yak-git
+	conflicts = rust-yak-bin
+	conflicts = rust-llm
+	conflicts = rust-llm-bin
+	source = yak-0.5.10.tar.gz::https://github.com/imjiaoyuan/yak/archive/refs/tags/v0.5.10.tar.gz
+	sha256sums = ea13f54f019916efc5b577f708f41d694b6a79535a6f449769b6db10b5540547
+
+pkgname = rust-yak

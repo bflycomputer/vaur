@@ -1,0 +1,25 @@
+pkgbase = r-paa
+	pkgdesc = PAA (Protein Array Analyzer)
+	pkgver = 1.48.0
+	pkgrel = 1
+	url = https://bioconductor.org/packages/PAA
+	arch = x86_64
+	license = BSD
+	depends = r
+	depends = r-e1071
+	depends = r-gplots
+	depends = r-gtools
+	depends = r-limma
+	depends = r-mrmre
+	depends = r-randomforest
+	depends = r-rcpp
+	depends = r-rocr
+	depends = r-sva
+	optdepends = r-biocgenerics
+	optdepends = r-biocstyle
+	optdepends = r-runit
+	optdepends = r-vsn
+	source = https://bioconductor.org/packages/release/bioc/src/contrib/PAA_1.48.0.tar.gz
+	sha256sums = 9846cc948a6115d393d8c07855c5ffa000a595f71215871d2aee12565ab82d56
+
+pkgname = r-paa

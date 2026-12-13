@@ -1,0 +1,21 @@
+pkgbase = openbitfun-cli-bin
+	pkgdesc = Terminal coding agent and assistant from the OpenBitFun project
+	pkgver = 1.0.13
+	pkgrel = 1
+	url = https://github.com/gcwing/openbitfun
+	arch = x86_64
+	arch = aarch64
+	license = MIT
+	depends = glibc
+	depends = libgcc
+	depends = zlib
+	provides = openbitfun-cli
+	conflicts = openbitfun-cli
+	options = !debug
+	options = !strip
+	source_x86_64 = openbitfun-cli-bin-1.0.13-x86_64.tar.gz::https://github.com/gcwing/openbitfun/releases/download/v1.0.13/openbitfun-cli-1.0.13-x86_64-unknown-linux-gnu.tar.gz
+	sha256sums_x86_64 = 745a9725acd611b643e92a9a490a522d7af6f05f0e325c323c07c13c13a79836
+	source_aarch64 = openbitfun-cli-bin-1.0.13-aarch64.tar.gz::https://github.com/gcwing/openbitfun/releases/download/v1.0.13/openbitfun-cli-1.0.13-aarch64-unknown-linux-gnu.tar.gz
+	sha256sums_aarch64 = 9c019770f6f381ef327988449a10268b9ba34ef661a18c8398c95bb488579d07
+
+pkgname = openbitfun-cli-bin

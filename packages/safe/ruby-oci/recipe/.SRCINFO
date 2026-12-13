@@ -1,0 +1,17 @@
+pkgbase = ruby-oci
+	pkgdesc = Ruby SDK for Oracle Cloud Infrastructure
+	pkgver = 2.24.0
+	pkgrel = 1
+	url = https://github.com/oracle/oci-ruby-sdk
+	arch = any
+	license = Apache-2.0 OR UPL-1.0
+	depends = ruby
+	depends = ruby-circuitbox
+	depends = ruby-event_stream_parser
+	depends = ruby-inifile
+	depends = ruby-jwt
+	options = !strip
+	source = ruby-oci-2.24.0.tar.gz::https://github.com/oracle/oci-ruby-sdk/archive/v2.24.0.tar.gz
+	sha256sums = 3823dd87ca5655de65b23b456fcdf986d29b1f740fbd09fb02d6d2c4cb1bafcc
+
+pkgname = ruby-oci

@@ -1,0 +1,23 @@
+pkgbase = python-crfsuite
+	pkgdesc = A Python binding for crfsuite
+	pkgver = 0.9.12
+	pkgrel = 2
+	url = https://github.com/scrapinghub/python-crfsuite
+	arch = x86_64
+	license = MIT
+	makedepends = python-build
+	makedepends = python-installer
+	makedepends = python-wheel
+	makedepends = python-setuptools
+	makedepends = cython
+	depends = python
+	noextract = crfsuite.zip
+	noextract = liblbfgs.zip
+	source = python-crfsuite-0.9.12.tar.gz::https://github.com/scrapinghub/python-crfsuite/archive/refs/tags/0.9.12.tar.gz
+	source = crfsuite.zip::https://github.com/chokkan/crfsuite/archive/refs/heads/master.zip
+	source = liblbfgs.zip::https://github.com/chokkan/liblbfgs/archive/refs/heads/master.zip
+	b2sums = 1575895071b9a2cbfd2da19824404c0a21aaa582d331e3ccce76c7f9adc1a6cc44151c20b95307d91daaf8c7beb2e27da76e4312f6f7de79255b4862e71e1cb6
+	b2sums = 8cb74727595702862e0bdcf24a5b1c175121a7e717f3e4856cd2dba0fc122287b459b96992a45448c919b68fa1f6c1a2cef3fdbce7c7041782f8453ce973878b
+	b2sums = 16cb5681cb00e6600304730a0792770da574ba533a6167571f22004020bd92ea1f0edaa11d9f0eea91cb23be0a78969d8a5b9d13906dd77a3ad869fb242f7d7b
+
+pkgname = python-crfsuite

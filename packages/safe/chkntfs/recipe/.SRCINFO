@@ -1,0 +1,18 @@
+pkgbase = chkntfs
+	pkgdesc = Linux-native NTFS checker, repair, and read-only recovery tool
+	pkgver = 0.20.1
+	pkgrel = 1
+	url = https://github.com/aperkins81/chkntfs
+	arch = x86_64
+	arch = aarch64
+	license = MIT
+	checkdepends = ntfs-3g
+	makedepends = cargo
+	depends = glibc
+	depends = libgcc
+	optdepends = ntfs-3g: mount/probe the volume after repair; userspace NTFS utilities
+	optdepends = smartmontools: optional SMART health in info/check/rescue
+	source = chkntfs-0.20.1.tar.gz::https://github.com/aperkins81/chkntfs/archive/refs/tags/v0.20.1.tar.gz
+	sha256sums = 220f44f5e8d01c0bfe5c2bca89ccc6bd590f740f213e52a1233a212fa821a581
+
+pkgname = chkntfs

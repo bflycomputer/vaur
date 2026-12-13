@@ -1,0 +1,27 @@
+pkgbase = gcc-arm-none-eabi-bin
+	pkgdesc = GNU Tools ARM Embedded Processors (binary distribution, includes newlib, does NOT include GDB)
+	pkgver = 15.3.rel2
+	pkgrel = 1
+	url = https://gitlab.arm.com/tooling/gnu-toolchains-for-arm
+	arch = aarch64
+	arch = x86_64
+	license = custom
+	depends = glibc
+	optdepends = arm-none-eabi-gdb: GNU Debugger for ARM EABI
+	provides = gcc-arm-none-eabi
+	provides = arm-none-eabi-gcc
+	provides = arm-none-eabi-binutils
+	provides = arm-none-eabi-newlib
+	conflicts = gcc-arm-none-eabi
+	conflicts = arm-none-eabi-gcc
+	conflicts = arm-none-eabi-binutils
+	conflicts = arm-none-eabi-newlib
+	options = !strip
+	options = staticlibs
+	options = !debug
+	source_aarch64 = https://gitlab.arm.com/api/v4/projects/tooling%2Fgnu-toolchains-for-arm/packages/generic/gnu-toolchain/15.3.rel2/arm-gnu-toolchain-15.3.rel2-aarch64-arm-none-eabi.tar.xz
+	sha256sums_aarch64 = a0dc18893171d39dec82fd8d57eeab3da836fd3df4b61978db3eccbf4a6bb948
+	source_x86_64 = https://gitlab.arm.com/api/v4/projects/tooling%2Fgnu-toolchains-for-arm/packages/generic/gnu-toolchain/15.3.rel2/arm-gnu-toolchain-15.3.rel2-x86_64-arm-none-eabi.tar.xz
+	sha256sums_x86_64 = 463df9665c246fa13bab2102115bbf83440661b6eb70b44f3dfd4712ca30037a
+
+pkgname = gcc-arm-none-eabi-bin

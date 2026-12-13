@@ -1,0 +1,8 @@
+post_install() {
+  cat << EOF
+To activate zsh-directory-history, add the following line at the end of ~/.zshrc:
+    source /usr/share/zsh/plugins/zsh-directory-history/zsh-directory-history.zsh
+EOF
+}
+
+# vim:set ts=2 sw=2 et:

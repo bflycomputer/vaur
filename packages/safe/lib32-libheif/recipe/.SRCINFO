@@ -1,0 +1,42 @@
+pkgbase = lib32-libheif
+	pkgdesc = HEIF file format decoder and encoder (32-bit)
+	pkgver = 1.21.2
+	pkgrel = 2
+	url = https://github.com/strukturag/libheif
+	arch = x86_64
+	license = GPL3
+	makedepends = cmake
+	makedepends = git
+	makedepends = lib32-libjpeg-turbo
+	makedepends = lib32-libpng
+	makedepends = lib32-svt-av1
+	makedepends = lib32-rav1e
+	makedepends = lib32-libde265
+	makedepends = lib32-x265
+	makedepends = lib32-libdav1d
+	makedepends = lib32-aom
+	depends = lib32-gcc-libs
+	depends = lib32-glibc
+	depends = libheif=1.21.2
+	depends = lib32-gdk-pixbuf2
+	depends = libgdk_pixbuf-2.0.so
+	depends = libglib-2.0.so
+	depends = libgobject-2.0.so
+	depends = lib32-libwebp
+	depends = libsharpyuv.so
+	optdepends = lib32-libjpeg-turbo: for heif-convert-32 and heif-enc-32
+	optdepends = lib32-libpng: for heif-convert-32 and heif-enc-32
+	optdepends = lib32-svt-av1: svt-av1 encoder
+	optdepends = lib32-rav1e: rav1e encoder
+	optdepends = lib32-libde265: de265 encoder
+	optdepends = lib32-x265: x265 encoder
+	optdepends = lib32-aom: AOM plugin
+	optdepends = lib32-libdav1d: DAV1D encoder
+	provides = libheif.so
+	options = debug
+	source = git+https://github.com/strukturag/libheif.git#tag=v1.21.2
+	source = https://gitlab.archlinux.org/archlinux/packaging/packages/libheif/-/raw/c70b9768700829f3303bddc88789e8c8a5dac5e0/svt-av1-4.patch
+	sha256sums = SKIP
+	sha256sums = 84c9298918dcb1de59acb3eb25aff657eee2a602bf3d2572c93663dd1374b15f
+
+pkgname = lib32-libheif

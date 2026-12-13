@@ -1,0 +1,13 @@
+pkgbase = img
+	pkgdesc = Standalone, daemon-less, unprivileged Dockerfile and OCI compatible container image builder
+	pkgver = 0.5.11
+	pkgrel = 2
+	url = https://github.com/genuinetools/img
+	arch = x86_64
+	license = MIT
+	makedepends = go
+	depends = runc
+	source = https://github.com/genuinetools/img/archive/refs/tags/v0.5.11.tar.gz
+	md5sums = 80cc8ee2c21aebec3c2957708298577e
+
+pkgname = img

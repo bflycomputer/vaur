@@ -1,0 +1,29 @@
+pkgbase = rocketchat-desktop-git
+	pkgdesc = The Ultimate Open Source WebChat Platform.
+	pkgver = 4.12.1_alpha.5.r263.g230a125
+	pkgrel = 1
+	url = https://rocket.chat/
+	arch = any
+	license = MIT
+	makedepends = gendesk
+	makedepends = npm
+	makedepends = nvm
+	makedepends = git
+	makedepends = yarn
+	makedepends = jq
+	makedepends = patch
+	depends = electron43
+	optdepends = libnotify: For sending desktop notifications
+	optdepends = libindicator-gtk3: For the system tray icon
+	provides = rocketchat-desktop=4.12.1_alpha.5
+	conflicts = rocketchat-desktop
+	source = rocketchat-desktop.git::git+https://github.com/RocketChat/Rocket.Chat.Electron
+	source = rocketchat-desktop-rollup.patch
+	source = rocketchat-desktop.js
+	source = rocketchat-desktop.sh
+	sha256sums = SKIP
+	sha256sums = 1c186ddc7dc31bf46c92c58e235f2d5b99ef309b0b81663e38778ef397bdd41a
+	sha256sums = 4e629b50633624a4092c6d105aa2300bb0b1c7d979599a843b4468d903886f3b
+	sha256sums = 739eaf5396ac7f1373d907904f068e8a10a18ef91af7c35ca05adbff46322c97
+
+pkgname = rocketchat-desktop-git

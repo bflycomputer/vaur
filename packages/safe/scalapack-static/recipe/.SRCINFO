@@ -1,0 +1,16 @@
+pkgbase = scalapack-static
+	pkgdesc = subset of scalable LAPACK routines redesigned for distributed memory MIMD parallel computers, static version.
+	pkgver = 2.2.3
+	pkgrel = 1
+	url = https://github.com/Reference-ScaLAPACK/scalapack
+	arch = i686
+	arch = x86_64
+	license = BSD-3-Clause
+	makedepends = cmake
+	makedepends = gcc-fortran
+	depends = scalapack=2.2.3
+	options = staticlibs
+	source = scalapack-2.2.3.tar.gz::https://github.com/Reference-ScaLAPACK/scalapack/archive/v2.2.3.tar.gz
+	sha512sums = 08c6073f8d1295df4f7f2a2449f189a2afb0ce30e94f2bc55613a94fc6404bb60ee5179ecba02641bff8bd4a088a3f621698e03347fddc6b0895bf14a87ca88a
+
+pkgname = scalapack-static

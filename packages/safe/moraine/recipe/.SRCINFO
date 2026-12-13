@@ -1,0 +1,20 @@
+pkgbase = moraine
+	pkgdesc = Snapshot-based backup over SSH/rsync and rclone (CLI + GTK desktop app)
+	pkgver = 0.3.1
+	pkgrel = 1
+	url = https://github.com/TheJonaz/moraine-backup
+	arch = x86_64
+	arch = aarch64
+	license = MIT
+	makedepends = cargo
+	depends = gtk4
+	depends = rsync
+	depends = openssh
+	optdepends = rclone: cloud/FTP/SMB/WebDAV/S3 backends
+	optdepends = gnupg: encrypted config export/import
+	optdepends = networkmanager: per-target VPN
+	options = !debug
+	source = moraine-0.3.1.tar.gz::https://github.com/TheJonaz/moraine-backup/archive/refs/tags/v0.3.1.tar.gz
+	sha256sums = 0cd525849d6f824e857f34929d07db389e42033d71f4f3f7a6b87644b4fe5a42
+
+pkgname = moraine

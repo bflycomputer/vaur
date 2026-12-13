@@ -1,0 +1,24 @@
+pkgbase = hypseus-singe-git
+	pkgdesc = A drop-in replacement to daphne, to play laserdisc arcade games on a PC.
+	pkgver = v3.0.1.r1.gb1bebb8
+	pkgrel = 1
+	url = https://github.com/DirtBagXon/hypseus-singe
+	arch = x86_64
+	arch = aarch64
+	license = GPL3
+	makedepends = git
+	makedepends = cmake
+	depends = zlib
+	depends = libzip
+	depends = sdl3
+	depends = sdl3_image
+	depends = sdl3_mixer
+	depends = sdl3_ttf
+	depends = libvorbis
+	provides = hypseus-singe
+	conflicts = hypseus-singe
+	options = !lto
+	source = hypseus-singe::git+https://github.com/DirtBagXon/hypseus-singe.git
+	md5sums = SKIP
+
+pkgname = hypseus-singe-git

@@ -1,0 +1,23 @@
+pkgbase = omaread-bin
+	pkgdesc = A fast, keyboard-first EPUB reader for Omarchy (prebuilt)
+	pkgver = 0.4.4
+	pkgrel = 1
+	url = https://github.com/sarrietav-dev/omaread
+	arch = x86_64
+	license = MIT
+	depends = gtk4
+	depends = libadwaita
+	depends = webkitgtk-6.0
+	depends = glibc
+	depends = gcc-libs
+	depends = alsa-lib
+	optdepends = speech-dispatcher: read aloud with Piper
+	optdepends = hyphen-en: English hyphenation
+	optdepends = hyphen-es: Spanish hyphenation
+	provides = omaread
+	conflicts = omaread
+	options = !debug
+	source = https://github.com/sarrietav-dev/omaread/releases/download/v0.4.4/omaread-0.4.4-x86_64.tar.gz
+	sha256sums = 649e18ff0b970383fc006f0b1db803a463bd86e08f48d058d9b0668565850edf
+
+pkgname = omaread-bin

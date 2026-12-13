@@ -1,0 +1,20 @@
+pkgbase = mailspring
+	pkgdesc = A beautiful and fast mail client
+	pkgver = 1.26.2
+	pkgrel = 1
+	url = https://github.com/Foundry376/Mailspring
+	arch = x86_64
+	license = GPL-3.0-only
+	makedepends = git
+	makedepends = nvm
+	makedepends = python
+	makedepends = patchelf
+	depends = db5.3
+	depends = gnome-keyring
+	source = mailspring::git+https://github.com/Foundry376/Mailspring.git#tag=1.26.2
+	sha256sums = f1e560d32e026eaa392ad0f6be49a8c3380c82844bcc6677ce7a60452a47e7e0
+
+pkgname = mailspring
+	depends = db5.3
+	depends = gnome-keyring
+	depends = electron

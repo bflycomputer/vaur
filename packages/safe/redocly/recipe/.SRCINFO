@@ -1,0 +1,15 @@
+pkgbase = redocly
+	pkgdesc = Redocly CLI toolbox with rich validation and bundling features
+	pkgver = 2.17.0
+	pkgrel = 1
+	url = https://github.com/Redocly/redoc
+	arch = any
+	license = MIT
+	makedepends = npm
+	depends = nodejs
+	noextract = redocly-2.17.0.tar.gz
+	options = !strip
+	source = redocly-2.17.0.tar.gz::https://registry.npmjs.org/@redocly/cli/-/cli-2.17.0.tgz
+	sha256sums = d8036faca5c4140c03be2d39920e3f65345c4d9169e76568caa341a9273a0d6e
+
+pkgname = redocly

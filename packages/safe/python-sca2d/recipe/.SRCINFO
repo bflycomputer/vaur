@@ -1,0 +1,20 @@
+pkgbase = python-sca2d
+	pkgdesc = Static Code Analysis for SCAD
+	pkgver = 0.4.0
+	pkgrel = 1
+	url = https://gitlab.com/bath_open_instrumentation_group/sca2d
+	arch = any
+	license = GPL3
+	makedepends = python-hatchling
+	depends = python
+	depends = python-lark-parser
+	depends = python-colorama
+	depends = python-pygments
+	depends = python-jinja
+	depends = python-markdown
+	provides = python-sca2d
+	conflicts = python-sca2d
+	source = https://files.pythonhosted.org/packages/eb/3f/474a80aaf5882a15bd178b2cf2e1ee17ddd376779b4bd3cb6bbb5c49c690/sca2d-0.4.0.tar.gz
+	sha256sums = 418a48add8e04cfa3c9903a86f476ea81e6aefe212f572e84af1070e7c95b374
+
+pkgname = python-sca2d

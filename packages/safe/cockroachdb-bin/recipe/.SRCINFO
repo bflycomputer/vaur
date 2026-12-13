@@ -1,0 +1,20 @@
+pkgbase = cockroachdb-bin
+	pkgdesc = Cloud-native, distributed SQL database
+	pkgver = 26.2.14
+	pkgrel = 1
+	url = https://www.cockroachlabs.com
+	arch = x86_64
+	license = LicenseRef-CockroachDB
+	makedepends = patchelf
+	depends = glibc
+	depends = sh
+	provides = cockroachdb
+	conflicts = cockroachdb
+	options = !debug
+	backup = etc/default/cockroach
+	source = cockroachdb-26.2.14.tar.gz::https://binaries.cockroachdb.com/cockroach-v26.2.14.linux-amd64.tgz
+	source = cockroachdb-26.2.14-LICENSE.txt::https://github.com/cockroachdb/cockroach/raw/v26.2.14/LICENSE
+	sha256sums = e3b9222192357d6bcd5e91507654d07c8e7ac9c9dbe6e99f45a902f1c60ab505
+	sha256sums = cb4f34a516b09ec1815bd8376a34de7ea5e6da06c70bed756110943ad1b340e4
+
+pkgname = cockroachdb-bin

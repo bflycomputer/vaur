@@ -1,0 +1,25 @@
+pkgbase = qamp
+	pkgdesc = A modernized Winamp style audio player with vector and classic skins
+	pkgver = 0.2.5
+	pkgrel = 1
+	url = https://gitlab.com/remanifest/qamp
+	arch = x86_64
+	license = AGPL-3.0-or-later
+	makedepends = cmake
+	makedepends = ninja
+	depends = qt6-base
+	depends = qt6-multimedia
+	depends = qt6-multimedia-ffmpeg
+	depends = qt6-svg
+	depends = libzip
+	depends = taglib
+	depends = ffmpeg
+	depends = libcdio
+	depends = libdiscid
+	depends = libxcb
+	optdepends = xdg-utils: make qamp the default player for audio files from its menu
+	options = !debug
+	source = qamp-0.2.5-1.tar.gz::https://gitlab.com/remanifest/qamp/-/archive/v0.2.5/qamp-v0.2.5.tar.gz
+	sha256sums = f7bcf16f0d12389f8b91e0b56d4770d915ac3fade8354839041b2901c968bb92
+
+pkgname = qamp

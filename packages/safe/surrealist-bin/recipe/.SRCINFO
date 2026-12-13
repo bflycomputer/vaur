@@ -1,0 +1,18 @@
+pkgbase = surrealist-bin
+	pkgdesc = [DISCONTINUED] Surrealist was the ultimate way to visually manage your SurrealDB database
+	pkgver = 3.9.12
+	pkgrel = 2
+	url = https://github.com/surrealdb/surrealist
+	install = surrealist-bin.install
+	arch = x86_64
+	license = MIT
+	depends = webkit2gtk-4.1
+	depends = gtk3
+	optdepends = surrealdb: non-sandboxed SurrealDB instance
+	provides = surrealist
+	conflicts = surrealist
+	conflicts = surrealist-cef
+	source = https://github.com/surrealdb/surrealist/releases/download/surrealist-v3.9.12/Surrealist_3.9.12_amd64.deb
+	sha256sums = e40a11dd859df5702f8d44c05c0749d2d9fdeb9dfa33498919b318f2b5468803
+
+pkgname = surrealist-bin

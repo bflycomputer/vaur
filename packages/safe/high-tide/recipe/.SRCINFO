@@ -1,0 +1,34 @@
+pkgbase = high-tide
+	pkgdesc = Linux client for TIDAL streaming service
+	pkgver = 1.16.0
+	pkgrel = 1
+	url = https://github.com/Nokse22/high-tide
+	arch = any
+	license = GPL-3.0-or-later
+	makedepends = blueprint-compiler
+	makedepends = meson
+	depends = dconf
+	depends = glib2
+	depends = gst-plugins-base
+	depends = gst-plugins-good
+	depends = gst-plugin-gtk4
+	depends = gstreamer
+	depends = gtk4
+	depends = hicolor-icon-theme
+	depends = libadwaita
+	depends = libportal
+	depends = libsecret
+	depends = org.freedesktop.secrets
+	depends = python
+	depends = python-gobject
+	depends = python-pypresence>=4.6.2
+	depends = python-requests
+	depends = python-tidalapi>=0.8.11
+	depends = python-urllib3
+	depends = xdg-desktop-portal
+	optdepends = alsa-utils: Advanced details in ALSA device picker
+	source = high-tide-1.16.0.tar.gz::https://github.com/Nokse22/high-tide/archive/refs/tags/v1.16.0.tar.gz
+	sha256sums = bba6158b17feefd059ab3b1434e1a0982a3538094da6522928d1ce8a8c00d792
+	b2sums = 7b7e845b140b9afe072b9b327efa7c2a882d82d1ae18379608b9656d14c7704f0d719090f6c4048416b89f823596431723be50748467c3e03ad3b45db00b92cf
+
+pkgname = high-tide

@@ -1,0 +1,72 @@
+diff -ru a/browser/components/preferences/config/appearance.mjs b/browser/components/preferences/config/appearance.mjs
+--- a/browser/components/preferences/config/appearance.mjs
++++ b/browser/components/preferences/config/appearance.mjs
+@@ -278,13 +278,13 @@
+ 
+ Preferences.addSetting({
+   id: "librewolfRFPWarning",
+-  deps: ["librewolfRFP"],
+-  visible: ({librewolfRFP}) => {
++  deps: ["librewolfRFP","librewolfRFPOverrideColor"],
++  visible: ({librewolfRFP,librewolfRFPOverrideColor}) => {
+     const interval = setInterval(() => {
+       const chooser = document.getElementById("web-appearance-chooser");
+       if (chooser) {
+         clearInterval(interval);
+-        if (librewolfRFP.value) {
++        if (librewolfRFP.value && !librewolfRFPOverrideColor.value) {
+           chooser.style.opacity = "0.3";
+           chooser.style.pointerEvents = "none";
+         } else {
+@@ -293,7 +293,7 @@
+         }
+       }
+     }, 100);
+-    return librewolfRFP.value;
++    return librewolfRFP.value && !librewolfRFPOverrideColor.value;
+   },
+ });
+ 
+diff -ru a/browser/components/preferences/librewolf.js b/browser/components/preferences/librewolf.js
+--- a/browser/components/preferences/librewolf.js
++++ b/browser/components/preferences/librewolf.js
+@@ -146,6 +146,10 @@
+   pref: "privacy.resistFingerprinting",
+ });
++Preferences.addSetting({
++  id: "librewolfRFPOverrideColor",
++  pref: "privacy.override_rfp_for_color_scheme",
++});
+ Preferences.addSetting({
+   id: "librewolfLetterboxing",
+   pref: "privacy.resistFingerprinting.letterboxing",
+ });
+diff -ru a/modules/libpref/init/StaticPrefList.yaml b/modules/libpref/init/StaticPrefList.yaml
+--- a/modules/libpref/init/StaticPrefList.yaml
++++ b/modules/libpref/init/StaticPrefList.yaml
+@@ -18360,6 +18360,12 @@
+   value: false
+   mirror: always
+ 
++# Allows overriding RFP for only the dark/light pref
++- name: privacy.override_rfp_for_color_scheme
++  type: RelaxedAtomicBool
++  value: false
++  mirror: always
++
+ # Enforce tracking protection in all modes.
+ - name: privacy.trackingprotection.enabled
+   type: bool
+diff -ru a/toolkit/components/resistfingerprinting/nsRFPService.cpp b/toolkit/components/resistfingerprinting/nsRFPService.cpp
+--- a/toolkit/components/resistfingerprinting/nsRFPService.cpp
++++ b/toolkit/components/resistfingerprinting/nsRFPService.cpp
+@@ -349,7 +349,8 @@
+   }
+ 
+   if (mode == FingerprintingProtectionType::RFP) {
+-    return true;
++    return aTarget != RFPTarget::CSSPrefersColorScheme ||
++           !Preferences::GetBool("privacy.override_rfp_for_color_scheme", false);
+   }
+ 
+   if (aOverriddenFingerprintingSettings) {

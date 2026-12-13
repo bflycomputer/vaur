@@ -1,0 +1,18 @@
+pkgbase = python-wslink
+	pkgdesc = Python/JavaScript library for communicating over WebSocket
+	pkgver = 2.7.0
+	pkgrel = 1
+	url = https://github.com/kitware/wslink
+	arch = any
+	license = BSD-3-Clause
+	makedepends = python-build
+	makedepends = python-installer
+	makedepends = python-hatchling
+	makedepends = python-wheel
+	depends = python-aiohttp
+	depends = python-msgpack
+	optdepends = python-cryptography: SSL support
+	source = wslink-2.7.0.tar.gz::https://github.com/kitware/wslink/archive/v2.7.0.tar.gz
+	sha512sums = cb2288f4a38025ac4fb3358aee8dbd103f276b09519b074623e293463f8c691e919018f8c115cc014560c6d5998a3d22de35401ce85477fb0230b3ce805ae953
+
+pkgname = python-wslink

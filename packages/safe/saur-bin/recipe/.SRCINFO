@@ -1,0 +1,22 @@
+pkgbase = saur-bin
+	pkgdesc = A safer AUR helper with Claude security review baked in
+	pkgver = 1.4.0
+	pkgrel = 1
+	url = https://git.josf.dev/josefandersson/saur
+	arch = x86_64
+	arch = aarch64
+	license = MIT
+	depends = claude-code
+	provides = saur
+	conflicts = saur
+	options = !strip
+	source = LICENSE-1.4.0::https://git.josf.dev/josefandersson/saur/raw/tag/v1.4.0/LICENSE
+	source = README-1.4.0.md::https://git.josf.dev/josefandersson/saur/raw/tag/v1.4.0/README.md
+	sha256sums = 2c1933e87f06646fff53ead8554e5d3243a7e969fbeea777bcb8673e9a7904aa
+	sha256sums = 289aeed941d46fbb453ab16b51290fb5530e763e90e910db98627a81f1a1c82f
+	source_x86_64 = saur-1.4.0-x86_64::https://git.josf.dev/josefandersson/saur/releases/download/v1.4.0/saur-linux-x64
+	sha256sums_x86_64 = a5d1d820afe8d6c5f60305c1ab9a1db02296cc5b807d95b8cf5b6a353b1b61ff
+	source_aarch64 = saur-1.4.0-aarch64::https://git.josf.dev/josefandersson/saur/releases/download/v1.4.0/saur-linux-arm64
+	sha256sums_aarch64 = b4f9a98688a66473099046998b878cee6f125c98ee19d01b283edf3c87825339
+
+pkgname = saur-bin

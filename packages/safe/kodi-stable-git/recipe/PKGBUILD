@@ -1,0 +1,279 @@
+# vim:set ts=2 sw=2 et:
+# Maintainer graysky <therealgraysky AT protonmail DOT com>
+# Contributor: BlackIkeEagle < ike DOT devolder AT gmail DOT com >
+# Contributor: Sergej Pupykin <pupykin.s+arch@gmail.com>
+# Contributor: DonVla <donvla@users.sourceforge.net>
+# Contributor: Ulf Winkelvos <ulf [at] winkelvos [dot] de>
+# Contributor: Ralf Barth <archlinux dot org at haggy dot org>
+# Contributor: B & monty - Thanks for your hints :)
+# Contributor: marzoul
+# Contributor: Sergej Pupykin <pupykin.s+arch@gmail.com>
+# Contributor: Brad Fanella <bradfanella@archlinux.us>
+# Contributor: [vEX] <niechift.dot.vex.at.gmail.dot.com>
+# Contributor: Zeqadious <zeqadious.at.gmail.dot.com>
+# Contributor: Bartłomiej Piotrowski <bpiotrowski@archlinux.org>
+# Contributor: Maxime Gauduin <alucryd@gmail.com>
+#
+# Original credits go to Edgar Hucek <gimli at dark-green dot com>
+# for his xbmc-vdpau-vdr PKGBUILD at https://archvdr.svn.sourceforge.net/svnroot/archvdr/trunk/archvdr/xbmc-vdpau-vdr/PKGBUILD
+
+# set this to anything to build with clang rather than with gcc
+_clangbuild=
+
+# define the applicaton render system, valid values are either 'gl' or 'gles'
+_renderer=gles
+
+pkgbase=kodi-stable-git
+pkgname=("$pkgbase" "$pkgbase-eventclients" "$pkgbase-tools-texturepacker" "$pkgbase-dev")
+pkgver=r74132.f870f7a8bc6
+pkgrel=1
+arch=(x86_64)
+url="https://kodi.tv"
+license=(GPL-2.0-or-later)
+makedepends=(
+  avahi bluez-libs cmake curl dav1d doxygen exiv2 fmt ghostscript giflib
+  git glew gperf graphviz gtest hicolor-icon-theme libass libbluray libcdio
+  libcec libdisplay-info libgl libinput libmicrohttpd libmodplug libmpeg2
+  libnfs libpulse libva libxkbcommon libxrandr libxslt lirc lzo
+  mariadb-libs mesa meson nasm nlohmann-json pcre2 pipewire python-pillow
+  python-pybluez python-pycryptodomex python-setuptools python-simplejson
+  smbclient sndio spdlog swig taglib tinyxml tinyxml2 upower
+  wayland-protocols waylandpp
+)
+
+[[ -n "$_clangbuild" ]] && makedepends+=(clang lld llvm)
+[[ "$_renderer" == gl ]] && makedepends+=(libvdpau)
+
+_gitname=xbmc
+_codename=Piers
+
+options=(!lto !debug)
+
+
+_libdvdcss_version="1.5.0"
+_libdvdnav_version="7.0.0"
+_libdvdread_version="7.0.1"
+_ffmpeg_version="9.0.3"
+_crossguid_version="ca1bf4b810e2d188d04cb6286f957008ee1b7681"
+_fstrcmp_version="0.7.D001"
+_flatbuffers_version="23.3.3"
+_libudfread_version="1.2.0"
+source=(
+  "git+https://github.com/xbmc/xbmc.git#branch=$_codename"
+  "https://mirrors.kodi.tv/build-deps/sources/libdvdcss-$_libdvdcss_version.tar.bz2"
+  "https://mirrors.kodi.tv/build-deps/sources/libdvdnav-$_libdvdnav_version.tar.bz2"
+  "https://mirrors.kodi.tv/build-deps/sources/libdvdread-$_libdvdread_version.tar.bz2"
+  "https://ffmpeg.org/releases/ffmpeg-$_ffmpeg_version.tar.xz"
+  "https://mirrors.kodi.tv/build-deps/sources/crossguid-$_crossguid_version.tar.gz"
+  "https://mirrors.kodi.tv/build-deps/sources/fstrcmp-$_fstrcmp_version.tar.gz"
+  "https://mirrors.kodi.tv/build-deps/sources/flatbuffers-$_flatbuffers_version.tar.gz"
+  "https://mirrors.kodi.tv/build-deps/sources/libudfread-$_libudfread_version.tar.bz2"
+)
+noextract=(
+  "libdvdcss-$_libdvdcss_version.tar.bz2"
+  "libdvdnav-$_libdvdnav_version.tar.bz2"
+  "libdvdread-$_libdvdread_version.tar.bz2"
+  "ffmpeg-$_ffmpeg_version.tar.xz"
+  "crossguid-$_crossguid_version.tar.gz"
+  "fstrcmp-$_fstrcmp_version.tar.gz"
+  "flatbuffers-$_flatbuffers_version.tar.gz"
+  "libudfread-$_libudfread_version.tar.bz2"
+)
+b2sums=('SKIP'
+        '0fbaf0fef65c9c538100cc48257c0cbf52c4d6b45bc90b2373ebcf4c12405f506260a04d21dd85172f80964d9ec70397f680795f892a318ade2b89fe351eb2db'
+        'f6e5cd2ae45d61392fa2c1c01dd0eb7bc1f0ab8d2fe5153f44107eaf3e12b78b96482ad3f54dd1cabb92cb456f204927f179f133f88f1598949438067516aca5'
+        'b4d7f6e760100a55b96e412b0e36196f82c508c97a53f96f84013b5427a4add1ae7ae02db43dace6429b98f3bedf5baaf118219701255c1475c4505c021bbdf9'
+        '832cf07db7722ed4d0b8efd0a4e4a229d1ac2d863e4877dbe64c9b6b67a03bf7d7f96d7cbe41a2797d932dbfa6c35728f610c26492213dfb9fd22f6b630a43a1'
+        '0f78a8ab5a420297f666b3b8156d499a9141ec25c049d4d2bb2ba594dc585abe211a149b83c605cce4f5530207231a065d5f3a87a0c969781de8c6381afa2527'
+        'a8b68fcb8613f0d30e5ff7b862b37408472162585ca71cdff328e3299ff50476fd265467bbd77b352b22bb88c590969044f74d91c5468475504568fd269fa69e'
+        'be5e3c8ea81ce4b6f2e2c1b2f22e1172434c435f096fa7dade060578c506cff0310e3e2ef0627e26ce2be44f740652eb9a8e1b63578c18f430f7925820f04e66'
+        '954caea7ae3cc91034ce1ba802e445f4989b9a75ec34b9373b523a312d7ed6296f14c32579edb5ef094379fbd1f48dd94d7dbc9a34ecdb263d765c23b63a81d4')
+
+pkgver() {
+  cd "$_gitname"
+  printf "r%s.%s" "$(git rev-list --count HEAD)" "$(git rev-parse --short HEAD)"
+}
+
+prepare() {
+  [[ -d kodi-build ]] && rm -rf kodi-build
+  mkdir "$srcdir/kodi-build"
+
+  cd "$_gitname"
+
+  rm -rf system/certs # remove not needed cacert
+
+  if [[ -n "$_clangbuild" ]]; then
+    msg "Building with clang"
+    export CC=clang CXX=clang++
+  fi
+}
+
+build() {
+  cd "$srcdir/kodi-build"
+  # disable https://rfc.archlinux.page/0023-pack-relative-relocs/
+  export LDFLAGS=${LDFLAGS/-Wl,-z,pack-relative-relocs}
+
+  _args=(
+    -DCMAKE_BUILD_TYPE=Release
+    -DCMAKE_INSTALL_PREFIX=/usr
+    -DCMAKE_INSTALL_LIBDIR=/usr/lib
+    -DUSE_LTO=$(nproc)
+    -DENABLE_AIRTUNES=OFF
+    -DENABLE_PLIST=OFF
+    -DENABLE_AVAHI=ON
+    -DENABLE_BLURAY=ON
+    -DENABLE_CEC=ON
+    -DENABLE_DBUS=ON
+    -DENABLE_DVDCSS=ON
+    -DENABLE_EGL=ON
+    -DENABLE_EVENTCLIENTS=ON
+    -DENABLE_MICROHTTPD=ON
+    -DENABLE_MYSQLCLIENT=ON
+    -DENABLE_NFS=ON
+    -DENABLE_OPTICAL=ON
+    -DENABLE_SMBCLIENT=ON
+    -DENABLE_UDEV=ON
+    -DENABLE_UPNP=ON
+    -DENABLE_VAAPI=ON
+    -DENABLE_VDPAU=ON
+    -DENABLE_XSLT=ON
+    -DENABLE_LIRCCLIENT=ON
+    -DENABLE_INTERNAL_FFMPEG=ON
+    -DENABLE_INTERNAL_CROSSGUID=ON
+    -DENABLE_INTERNAL_FSTRCMP=ON
+    -DENABLE_INTERNAL_FLATBUFFERS=ON
+    -DENABLE_INTERNAL_UDFREAD=ON
+    -DLIBDVDCSS_URL="$srcdir/libdvdcss-$_libdvdcss_version.tar.bz2"
+    -DLIBDVDNAV_URL="$srcdir/libdvdnav-$_libdvdnav_version.tar.bz2"
+    -DLIBDVDREAD_URL="$srcdir/libdvdread-$_libdvdread_version.tar.bz2"
+    -DFFMPEG_URL="$srcdir/ffmpeg-$_ffmpeg_version.tar.xz"
+    -DCROSSGUID_URL="$srcdir/crossguid-$_crossguid_version.tar.gz"
+    -DFSTRCMP_URL="$srcdir/fstrcmp-$_fstrcmp_version.tar.gz"
+    -DFLATBUFFERS_URL="$srcdir/flatbuffers-$_flatbuffers_version.tar.gz"
+    -DFLATC_URL="$srcdir/flatbuffers-$_flatbuffers_version.tar.gz"
+    -DUDFREAD_URL="$srcdir/libudfread-$_libudfread_version.tar.bz2"
+    -DAPP_RENDER_SYSTEM=$_renderer
+  )
+
+  _args+=(
+    -DENABLE_SSE=ON -DENABLE_SSE2=ON -DENABLE_SSE3=ON -DENABLE_SSSE3=ON
+    -DENABLE_SSE4_1=ON -DENABLE_SSE4_2=ON -DENABLE_AVX=ON -DENABLE_AVX2=ON
+  )
+
+  echo "building kodi"
+  cmake "${_args[@]}" ../"$_gitname"
+  make
+}
+
+# kodi
+# components: kodi
+package_kodi-stable-git() {
+  pkgdesc="A software media player and entertainment hub for digital media (Piers branch, $_renderer renderer)"
+  depends=(
+  avahi bluez-libs curl dav1d exiv2 fmt hicolor-icon-theme
+  lcms2 libass libbluray libcdio libcec libdisplay-info libinput
+  libmicrohttpd libnfs libpipewire libpulse libva libxkbcommon
+  libxrandr libxslt lirc lzo mariadb-libs mesa pcre2 python-pillow
+  python-pycryptodomex python-simplejson smbclient sndio spdlog sqlite
+  taglib tinyxml tinyxml2 waylandpp
+)
+  [[ -n "$_clangbuild" ]] && depends+=(glu)
+  [[ "$_renderer" == gl ]] && depends+=(libvdpau)
+
+  optdepends=(
+    'bluez: Blutooth support'
+    'python-pybluez: Bluetooth support'
+    'pulseaudio: PulseAudio support'
+    'pipewire: PipeWire support'
+    'upower: Display battery level'
+  )
+  provides=("kodi-common=${pkgver}" kodi-x11 kodi-wayland kodi-gbm)
+  conflicts=(kodi kodi-gles kodi-x11 kodi-wayland kodi-gbm)
+
+  _components=(
+    kodi
+    kodi-bin
+  )
+
+  cd kodi-build
+  for _cmp in ${_components[@]}; do
+  DESTDIR="$pkgdir" /usr/bin/cmake \
+    -DCMAKE_INSTALL_COMPONENT="$_cmp" \
+     -P cmake_install.cmake
+  done
+
+  # avoid error <general>: GetDirectory - Error getting /usr/lib/kodi/addons
+  # https://bugs.archlinux.org/task/77366
+  mkdir -p "$pkgdir"/usr/lib/kodi/addons
+
+  # https://gitlab.archlinux.org/archlinux/packaging/packages/kodi/-/issues/2
+  mkdir -p "$pkgdir"/usr/share/kodi/system/certs
+  ln -s /etc/ssl/cert.pem "$pkgdir"/usr/share/kodi/system/certs/cacert.pem
+
+}
+
+# kodi-eventclients
+# components: kodi-eventclients-common kodi-eventclients-ps3 kodi-eventclients-kodi-send
+package_kodi-stable-git-eventclients() {
+  pkgdesc="Kodi Event Clients (Piers branch)"
+  provides=("kodi-eventclients=${pkgver}")
+  conflicts=(kodi-eventclients)
+  optdepends=(
+    'kodi: local machine eventclient use'
+    'python: most eventclients are implemented in python'
+  )
+
+  _components=(
+    kodi-eventclients-common
+    kodi-eventclients-ps3
+    kodi-eventclients-kodi-send
+  )
+
+  cd kodi-build
+  for _cmp in ${_components[@]}; do
+    DESTDIR="$pkgdir" /usr/bin/cmake \
+      -DCMAKE_INSTALL_COMPONENT="$_cmp" \
+      -P cmake_install.cmake
+  done
+}
+
+# kodi-tools-texturepacker
+# components: kodi-tools-texturepacker
+package_kodi-stable-git-tools-texturepacker() {
+  pkgdesc="Kodi Texturepacker tool (Piers branch)"
+  provides=("kodi-tools-texturepacker=${pkgver}")
+  conflicts=(kodi-tools-texturepacker)
+  depends=(giflib libjpeg-turbo libpng lzo)
+
+  _components=(
+    kodi-tools-texturepacker
+  )
+
+  cd kodi-build
+  for _cmp in ${_components[@]}; do
+    DESTDIR="$pkgdir" /usr/bin/cmake \
+      -DCMAKE_INSTALL_COMPONENT="$_cmp" \
+      -P cmake_install.cmake
+  done
+}
+
+# kodi-dev
+# components: kodi-addon-dev kodi-eventclients-dev
+package_kodi-stable-git-dev() {
+  pkgdesc="Kodi dev files (Piers branch)"
+  depends=(kodi-stable-git)
+  provides=("kodi-dev=${pkgver}")
+  conflicts=(kodi-dev)
+
+  _components=(
+    kodi-addon-dev
+    kodi-eventclients-dev
+  )
+
+  cd kodi-build
+  for _cmp in ${_components[@]}; do
+    DESTDIR="$pkgdir" /usr/bin/cmake \
+      -DCMAKE_INSTALL_COMPONENT="$_cmp" \
+      -P cmake_install.cmake
+  done
+}

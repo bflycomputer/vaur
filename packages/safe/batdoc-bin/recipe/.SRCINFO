@@ -1,0 +1,18 @@
+pkgbase = batdoc-bin
+	pkgdesc = cat(1) for doc, docx, xls, xlsx, pptx, pdf, and image files (OCR) -- renders to markdown with bat. Pre-compiled.
+	pkgver = 1.8.1
+	pkgrel = 1
+	url = https://github.com/daemonp/batdoc
+	arch = x86_64
+	arch = aarch64
+	license = MIT
+	provides = batdoc
+	conflicts = batdoc
+	conflicts = batdoc-debug
+	options = !debug
+	source_x86_64 = https://github.com/daemonp/batdoc/releases/download/v1.8.1/batdoc_1.8.1_x86_64.tar.gz
+	sha256sums_x86_64 = 27df06c9f986639783bcafef0ea075ac5d6ceb823616b7dd927a28c9c85a623f
+	source_aarch64 = https://github.com/daemonp/batdoc/releases/download/v1.8.1/batdoc_1.8.1_aarch64.tar.gz
+	sha256sums_aarch64 = d9ed0be3033d5bcb82c9939fced8f75c5398273aee86c8f2239d2d7357a4bd2c
+
+pkgname = batdoc-bin

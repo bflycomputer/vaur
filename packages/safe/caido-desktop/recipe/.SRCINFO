@@ -1,0 +1,14 @@
+pkgbase = caido-desktop
+	pkgdesc = A lightweight web security auditing toolkit.
+	pkgver = 0.60.0
+	pkgrel = 1
+	url = https://caido.io/
+	arch = x86_64
+	license = private
+	depends = glibc
+	depends = gcc-libs
+	provides = caido
+	source = https://caido.download/releases/v0.60.0/caido-desktop-v0.60.0-linux-x86_64.AppImage
+	sha256sums = 4a86424e1e583ddb00bc49230a49f3ec0081df82e9082086c475c813dc75aed3
+
+pkgname = caido-desktop

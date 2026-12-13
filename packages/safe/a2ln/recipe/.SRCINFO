@@ -1,0 +1,20 @@
+pkgbase = a2ln
+	pkgdesc = Android 2 Linux Notifications Server
+	pkgver = 1.1.17
+	pkgrel = 1
+	url = https://github.com/patri9ck/a2ln-server
+	arch = any
+	license = GPL3
+	makedepends = python-build
+	makedepends = python-installer
+	makedepends = python-wheel
+	makedepends = python-setuptools
+	depends = python
+	depends = python-pyzmq
+	depends = python-gobject
+	depends = python-pillow
+	depends = python-qrcode
+	source = a2ln-1.1.17.tar.gz::https://github.com/patri9ck/a2ln-server/archive/1.1.17.tar.gz
+	sha256sums = b3dff28ce9636da4e3984e9ebe6f6589f84e08eba7f0ee4c4605395bd6db5e38
+
+pkgname = a2ln

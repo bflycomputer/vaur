@@ -1,0 +1,22 @@
+pkgbase = nosqlbooster-mongodb
+	pkgdesc = Shell-centric GUI tool for MongoDB
+	pkgver = 11.1.6
+	pkgrel = 1
+	url = https://nosqlbooster.com
+	arch = x86_64
+	license = custom
+	depends = gconf
+	depends = libnotify
+	depends = libxss
+	depends = libxtst
+	noextract = nsqlb4m-11.1.6.AppImage
+	source = nsqlb4m-11.1.6.AppImage::https://s3.nosqlbooster.com/download/releasesv11/nosqlbooster4mongo-11.1.6-x64.AppImage
+	source = LICENSE
+	md5sums = b6eb7ab05f53e1f1939dee2ba06d1e77
+	md5sums = fab008e596133037239e4a206bba3ccf
+	sha1sums = ea92fb95098acbe080e11c1ec3b4e09f05720c67
+	sha1sums = de718440354eb3c4844eda1b90bf092dcec4cf87
+	sha256sums = 1c1f401a43627507fef8d1e344ac7f881827c7dc5b4e9bca4e7f046275702060
+	sha256sums = 1640d17baeee24279f7d998719e37a331c8e12627c755b4b250f1c95b16f032f
+
+pkgname = nosqlbooster-mongodb

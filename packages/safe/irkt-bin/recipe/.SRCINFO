@@ -1,0 +1,20 @@
+pkgbase = irkt-bin
+	pkgdesc = Modern terminal IRC client: full IRCv3, SASL/CertFP, inline images (Kitty/iTerm2/Sixel)
+	pkgver = 0.3.22
+	pkgrel = 1
+	url = https://github.com/prietus/irkt
+	arch = x86_64
+	arch = aarch64
+	license = MIT
+	depends = gcc-libs
+	optdepends = hunspell-en_us: English autocomplete (ghost text)
+	optdepends = hunspell-es_es: Spanish autocomplete (ghost text)
+	provides = irkt
+	conflicts = irkt
+	conflicts = irkt-git
+	source_x86_64 = irkt-0.3.22-x86_64.tar.gz::https://github.com/prietus/irkt/releases/download/v0.3.22/irkt-x86_64-unknown-linux-gnu.tar.gz
+	sha256sums_x86_64 = f78cff64f16b4b2bff234beeb45c5704dbead2e2ab5d15c8b674a36376b1e750
+	source_aarch64 = irkt-0.3.22-aarch64.tar.gz::https://github.com/prietus/irkt/releases/download/v0.3.22/irkt-aarch64-unknown-linux-gnu.tar.gz
+	sha256sums_aarch64 = 5332807dfd4f5363259c05b3a526fac8d44c712c15c3ccc237d3f8b50278fc58
+
+pkgname = irkt-bin

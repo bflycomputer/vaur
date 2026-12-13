@@ -1,0 +1,23 @@
+pkgbase = dangerzone-bin
+	pkgdesc = Take potentially dangerous PDFs, office documents, or images and convert them to a safe PDF
+	pkgver = 0.11.2
+	pkgrel = 1
+	url = https://github.com/freedomofpress/dangerzone
+	arch = x86_64
+	license = AGPL-3.0
+	makedepends = python-setuptools
+	depends = python-appdirs
+	depends = python-markdown
+	depends = python-click
+	depends = python-colorama
+	depends = python-pyxdg
+	depends = python-requests
+	depends = pyside6
+	depends = python-termcolor
+	depends = python-pip
+	depends = podman
+	options = !debug
+	source = dangerzone-0.11.2.deb::https://packages.freedom.press/apt-tools-prod/pool/main/d/dangerzone/dangerzone_0.11.2_amd64.deb
+	sha256sums = 2b7f8fcd6886da4bc847b34fdf70fc17e5a336889ac89e7b2306b1f9f792dfe2
+
+pkgname = dangerzone-bin

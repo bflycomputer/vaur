@@ -1,0 +1,15 @@
+pkgbase = perl-file-rename
+	pkgdesc = Renames multiple files using Perl regular expressions.
+	pkgver = 2.02
+	pkgrel = 1
+	url = https://metacpan.org/release/File-Rename
+	arch = any
+	license = PerlArtistic
+	depends = perl
+	provides = perl-rename
+	conflicts = perl-rename
+	options = !emptydirs
+	source = https://cpan.metacpan.org/authors/id/R/RM/RMBARKER/File-Rename-2.02.tar.gz
+	sha256sums = 537b608008b68136dae0b8bd1afe5eab75264bb64bb17839ee65bdb474c520df
+
+pkgname = perl-file-rename

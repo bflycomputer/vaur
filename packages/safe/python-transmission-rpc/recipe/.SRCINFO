@@ -1,0 +1,19 @@
+pkgbase = python-transmission-rpc
+	pkgdesc = Python module that implements the Transmission bittorent client JSON-RPC protocol
+	pkgver = 7.0.13
+	pkgrel = 1
+	url = https://github.com/trim21/transmission-rpc
+	arch = any
+	license = MIT
+	checkdepends = python-coverage
+	checkdepends = python-pytest
+	checkdepends = python-yarl
+	makedepends = python-build
+	makedepends = python-installer
+	makedepends = python-setuptools
+	depends = python-requests
+	depends = python-typing_extensions
+	source = transmission-rpc-7.0.13.tar.gz::https://github.com/trim21/transmission-rpc/archive/refs/tags/v7.0.13.tar.gz
+	sha256sums = d29694bec8e6e1178da3d8eb9617673aea0ed1921a7f7e17623106072e7e0176
+
+pkgname = python-transmission-rpc

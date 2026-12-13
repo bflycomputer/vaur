@@ -1,0 +1,23 @@
+pkgbase = wrkflw-bin
+	pkgdesc = Validate and execute GitHub Actions workflows locally
+	pkgver = 0.9.0
+	pkgrel = 1
+	url = https://github.com/bahdotsh/wrkflw
+	arch = x86_64
+	arch = aarch64
+	license = MIT
+	depends = glibc
+	depends = libgcc
+	depends = openssl
+	provides = wrkflw
+	conflicts = wrkflw
+	source = README-0.9.0.md::https://raw.githubusercontent.com/bahdotsh/wrkflw/v0.9.0/README.md
+	source = LICENSE-0.9.0::https://raw.githubusercontent.com/bahdotsh/wrkflw/v0.9.0/LICENSE
+	sha256sums = e8541fc2191c94f95ac8b1f724370fd3c99db0c6bc9f9e3a1689e8f62fbeb2a8
+	sha256sums = e635a29d3556c9b030c44f42c52aee20aa6d22c0e448003baef320e9dc2e1764
+	source_x86_64 = wrkflw-x86_64-0.9.0.tgz::https://github.com/bahdotsh/wrkflw/releases/download/v0.9.0/wrkflw-x86_64-unknown-linux-gnu.tar.gz
+	sha256sums_x86_64 = f96fa5a4dead76eb416a22c939a552f7ef63ed89c799342a8029f36d4c5426c9
+	source_aarch64 = wrkflw-aarch64-0.9.0.tgz::https://github.com/bahdotsh/wrkflw/releases/download/v0.9.0/wrkflw-aarch64-unknown-linux-gnu.tar.gz
+	sha256sums_aarch64 = d7f71f5ba3a711d2cfad1a42dc5d24465f093fea6b17b6d1b03390ce5199f47e
+
+pkgname = wrkflw-bin

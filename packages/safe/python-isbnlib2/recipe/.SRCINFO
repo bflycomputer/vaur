@@ -1,0 +1,18 @@
+pkgbase = python-isbnlib2
+	pkgdesc = Extract, clean, transform, hyphenate and metadata for ISBNs
+	pkgver = 3.11.26
+	pkgrel = 1
+	url = https://github.com/hans-fritz-pommes/isbnlib
+	arch = any
+	license = LGPL-3.0-or-later
+	checkdepends = python-pytest
+	makedepends = python-build
+	makedepends = python-installer
+	makedepends = python-setuptools
+	depends = python
+	provides = python-isbnlib
+	conflicts = python-isbnlib
+	source = isbnlib-3.11.26.tar.gz::https://github.com/hans-fritz-pommes/isbnlib/archive/v3.11.26.tar.gz
+	sha256sums = 34afb35570e414996dc02382367ae552270684f2a26f66c1f34bffd8494a79fa
+
+pkgname = python-isbnlib2

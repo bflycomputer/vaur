@@ -1,0 +1,23 @@
+pkgbase = netsonar-bin
+	pkgdesc = A network diagnostics tool for pinging hosts (ICMP/TCP/UDP/HTTP), managing network interfaces, and discovering local devices/services.
+	pkgver = 0.7.0
+	pkgrel = 1
+	url = https://github.com/sn4k3/NetSonar
+	arch = aarch64
+	arch = x86_64
+	license = AGPL-3.0-or-later
+	depends = fontconfig
+	depends = glibc
+	depends = hicolor-icon-theme
+	provides = netsonar=0.7.0
+	conflicts = netsonar
+	options = !strip
+	options = staticlibs
+	source = netsonar.sh
+	sha256sums = 39ff2b47adf8848ef48d8868791d48d0093e963b77dd9464fd40991631f05062
+	source_aarch64 = netsonar-0.7.0-aarch64.deb::https://github.com/sn4k3/NetSonar/releases/download/0.7.0/NetSonar_linux-arm64_v0.7.0.deb
+	sha256sums_aarch64 = 74aaf1711d163c7cb2398abf92d66c44ffd769348c1e578f2c2160e140401e25
+	source_x86_64 = netsonar-0.7.0-x86_64.deb::https://github.com/sn4k3/NetSonar/releases/download/0.7.0/NetSonar_linux-x64_v0.7.0.deb
+	sha256sums_x86_64 = b9b48958134ebce243896a1859ab0626a56d3c11dd44721d688bbb764e211abc
+
+pkgname = netsonar-bin

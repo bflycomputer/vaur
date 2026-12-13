@@ -1,0 +1,23 @@
+pkgbase = tabdock-bin
+	pkgdesc = Autohiding side panel for Firefox-family browsers on X11 and Wayland, signed extension
+	pkgver = 0.17.0
+	pkgrel = 1
+	url = https://github.com/musqz/tabdock
+	install = tabdock.install
+	arch = any
+	license = MIT
+	depends = python
+	depends = python-gobject
+	depends = python-xlib
+	depends = gtk3
+	optdepends = gtk-layer-shell: run on Wayland compositors such as labwc
+	optdepends = python-pywayland: follow the active window on Wayland
+	provides = tabdock
+	conflicts = tabdock
+	noextract = tabdock-0.17.0.xpi
+	source = tabdock-0.17.0.tar.gz::https://github.com/musqz/tabdock/archive/refs/tags/v0.17.0.tar.gz
+	source = tabdock-0.17.0.xpi::https://github.com/musqz/tabdock/releases/download/v0.17.0/tabdock-0.17.0.xpi
+	sha256sums = c1ffbde4f5a75195e0b52ea195044683a0a0ea618d86434f188a1243206a283c
+	sha256sums = 94ee9d6657455f8d2629ba3ad5a3d65e99ba892e0d3f15df547806abdf97f3db
+
+pkgname = tabdock-bin

@@ -1,0 +1,18 @@
+pkgbase = python-nbsphinx-link
+	pkgdesc = A sphinx extension for including notebook files from outside sphinx source root
+	pkgver = 1.4.1
+	pkgrel = 1
+	url = https://github.com/vidartf/nbsphinx-link
+	arch = any
+	license = BSD-3-Clause
+	makedepends = python-build
+	makedepends = python-installer
+	makedepends = python-setuptools
+	makedepends = python-wheel
+	depends = python-nbsphinx
+	source = nbsphinx-link-1.4.1.tar.gz::https://github.com/vidartf/nbsphinx-link/archive/1.4.1.tar.gz
+	source = docutils.patch::https://github.com/vidartf/nbsphinx-link/pull/26.patch
+	sha512sums = c000de040607bae0065b68a1109a1f9e5fe2e391a6e492fe6eb019e08e450e8e093749093706eee2558f91bf8be2583c55c8abbd202d814a19547b9012dc38ea
+	sha512sums = 3c8009fa41b552a16acf1dde6fe27585c17c25dd7e67fa8ab9c8898895e490214925e5c199994d88399ad1a94daee37dabaf7c7ec1279a457be9c7ed3708315b
+
+pkgname = python-nbsphinx-link

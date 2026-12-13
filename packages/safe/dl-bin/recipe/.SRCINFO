@@ -1,0 +1,16 @@
+pkgbase = dl-bin
+	pkgdesc = Deploy Local - site deployment assistant locally. A convenient wrapper over docker-compose, which simplifies the local deployment of the project.
+	pkgver = 1.3.0
+	pkgrel = 1
+	url = https://local-deploy.github.io
+	arch = aarch64
+	arch = x86_64
+	license = MIT
+	provides = dl
+	conflicts = dl
+	source_aarch64 = dl-bin_1.3.0_aarch64.tar.gz::https://github.com/local-deploy/dl/releases/download/1.3.0/dl-1.3.0-linux-arm64.tar.gz
+	sha256sums_aarch64 = 55d930ecc29e273632e5628dfab7cc975fe335430608673448ffac77765e23fe
+	source_x86_64 = dl-bin_1.3.0_x86_64.tar.gz::https://github.com/local-deploy/dl/releases/download/1.3.0/dl-1.3.0-linux-amd64.tar.gz
+	sha256sums_x86_64 = a630ad25e6cde88c04b5232d7a2f997e27dcebc89dab92185190ac165f1b3426
+
+pkgname = dl-bin

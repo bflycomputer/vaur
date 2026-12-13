@@ -1,0 +1,21 @@
+pkgbase = arpack-git
+	pkgdesc = Collection of Fortran77 subroutines designed to solve large scale eigenvalue problems
+	pkgver = 3.9.1.r38.gf73592d
+	pkgrel = 1
+	url = https://github.com/opencollab/arpack-ng
+	arch = i686
+	arch = x86_64
+	license = BSD-3-Clause
+	makedepends = gcc-fortran
+	makedepends = git
+	depends = glibc
+	depends = libgfortran
+	depends = lapack
+	depends = openmpi
+	provides = arpack=3.9.1.r38.gf73592d
+	conflicts = arpack
+	options = staticlibs
+	source = git+https://github.com/opencollab/arpack-ng.git
+	sha256sums = SKIP
+
+pkgname = arpack-git

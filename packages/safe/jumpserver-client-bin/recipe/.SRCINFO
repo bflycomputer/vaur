@@ -1,0 +1,14 @@
+pkgbase = jumpserver-client-bin
+	pkgdesc = JumpServer linux Client.
+	pkgver = 4.1.1
+	pkgrel = 1
+	url = https://www.jumpserver.com
+	arch = x86_64
+	license = custom
+	provides = jumpserver-client
+	conflicts = jumpserver-client
+	options = !strip
+	source_x86_64 = jumpserver-client-bin-4.1.1-x86_64.deb::https://github.com/jumpserver/clients/releases/download/v4.1.1/JumpServerClient_4.1.1_amd64.deb
+	sha256sums_x86_64 = 8978509d1d02c28ead167f225208c625822196d9e16ffef876f0aef10f40b450
+
+pkgname = jumpserver-client-bin

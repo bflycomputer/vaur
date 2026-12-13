@@ -1,0 +1,20 @@
+pkgbase = openscad-snapshot-appimage
+	pkgdesc = The Programmers Solid 3D CAD Modeller (Snapshot AppImage version)
+	pkgver = 2026.07.26
+	pkgrel = 1
+	url = https://www.openscad.org/
+	arch = x86_64
+	license = GPL2
+	depends = fuse2
+	depends = shared-mime-info
+	provides = openscad
+	conflicts = openscad
+	options = !strip
+	source = OpenSCAD-2026.07.26-x86_64.AppImage::https://files.openscad.org/snapshots/OpenSCAD-2026.07.26-x86_64.AppImage
+	source = openscad.desktop
+	source = openscad.png::https://openscad.org/assets/img/logo.png
+	sha256sums = 570a39a199b443c2072312db458a405e18efe51d4c83756e76048ea1069d946c
+	sha256sums = 2fe98b0d6359549219d45b40c1a92c15be5762fa1aaddb04208b3627e3d90c53
+	sha256sums = 9839be1ae8e9203798713b2d0377d265354f4c5d70fc457c3ff6f015e0e5f56d
+
+pkgname = openscad-snapshot-appimage

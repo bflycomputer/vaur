@@ -1,0 +1,16 @@
+pkgbase = cloud-nuke
+	pkgdesc = AWS cloud account cleaning tool
+	pkgver = 0.53.0
+	pkgrel = 1
+	url = https://github.com/gruntwork-io/cloud-nuke
+	install = cloud-nuke.install
+	arch = x86_64
+	arch = i686
+	arch = aarch64
+	license = MIT
+	makedepends = go
+	depends = glibc
+	source = cloud-nuke-0.53.0.tar.gz::https://github.com/gruntwork-io/cloud-nuke/archive/v0.53.0.tar.gz
+	sha512sums = db38d1b9f7e536e6bdb5d23b420611db651194dfe5fb5a8b092e10399a4d31cb256447e1e28b6719171ac68737fa41981e4f865a21c3347ebad05d4a535d46b7
+
+pkgname = cloud-nuke

@@ -1,0 +1,22 @@
+pkgbase = plasma6-applet-truelink-monitor
+	pkgdesc = Real WiFi physical layer monitor for KDE Plasma 6 - shows RSSI dBm, PHY Rate, MCS, MIMO
+	pkgver = 1.1.17
+	pkgrel = 1
+	url = https://github.com/xycld/truelink-monitor
+	arch = x86_64
+	license = MIT
+	makedepends = cmake
+	makedepends = extra-cmake-modules>=6.0
+	makedepends = qt6-base
+	makedepends = qt6-declarative
+	makedepends = ki18n
+	makedepends = libplasma
+	makedepends = networkmanager
+	depends = plasma-workspace>=6.0
+	depends = libplasma
+	depends = networkmanager-qt
+	depends = libnl
+	source = plasma6-applet-truelink-monitor-1.1.17.tar.gz::https://github.com/xycld/truelink-monitor/releases/download/v1.1.17/truelink-monitor-v1.1.17.tar.gz
+	sha256sums = bf639635ca4b1e0a1390333106895c2d8d59c8802a3d45545dd16dffbd6bfb9e
+
+pkgname = plasma6-applet-truelink-monitor

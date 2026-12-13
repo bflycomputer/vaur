@@ -1,0 +1,18 @@
+pkgbase = r-air
+	pkgdesc = An R language server and formatter
+	pkgver = 0.13.0
+	pkgrel = 1
+	url = https://github.com/posit-dev/air
+	arch = x86_64
+	arch = aarch64
+	license = MIT
+	makedepends = rust
+	depends = libgcc
+	depends = glibc
+	conflicts = r-air-bin
+	options = !lto
+	options = !debug
+	source = air-0.13.0.tar.gz::https://github.com/posit-dev/air/archive/0.13.0.tar.gz
+	sha512sums = 9fc878afbf79e98feacaab6f5e0e7fb8669d31a85eff34ad0fda6b92755cc618f9431faecf901128ed32e893379fe1802b05ca959b15a45643a78503fa28b1ab
+
+pkgname = r-air

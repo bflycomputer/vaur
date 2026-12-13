@@ -1,0 +1,17 @@
+pkgbase = kwin-effects-burn-my-windows
+	pkgdesc = Disintegrate your windows with style.
+	pkgver = 49
+	pkgrel = 1
+	url = https://github.com/Schneegans/Burn-My-Windows
+	arch = any
+	license = GPL-3.0-or-later
+	depends = kwin
+	source = kwin-effects-burn-my-windows-49.tar.gz::https://github.com/Schneegans/Burn-My-Windows/archive/refs/tags/v49.tar.gz
+	sha256sums = 7f53fced0a14f6cf952774c1f64a1e97e43d63ab1171a3fd6a66c1d722e97bc5
+	b2sums = 2e6cf6d2029b607e0bfc281e947c2a95d135fba00e8e457e82c1c529bac00b1be83fc906fff1aa8c0541e96a8e4b0e390590316eca962a2ed96c74ee608d2e85
+
+pkgname = kwin5-effects-burn-my-windows
+
+pkgname = kwin6-effects-burn-my-windows
+	conflicts = kwin-effects-burn-my-windows
+	replaces = kwin-effects-burn-my-windows

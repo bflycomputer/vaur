@@ -1,0 +1,17 @@
+pkgbase = waylend
+	pkgdesc = A calm and simple logout menu
+	pkgver = 0.2.0
+	pkgrel = 1
+	url = https://sr.ht/~bitfehler/waylend
+	arch = x86_64
+	license = EUPL-1.2
+	makedepends = cargo
+	depends = egl-wayland
+	depends = fontconfig
+	depends = freetype2
+	depends = gcc-libs
+	depends = glibc
+	source = waylend-0.2.0.tar.gz::https://git.sr.ht/~bitfehler/waylend/archive/0.2.0.tar.gz
+	sha512sums = f5030d7f6c3c485ff886fac9890c12ad5f4a9fac8cbab284212b4a44d3a5c9dbb2f860be08d2ccf14c5bcc66ab1ec5cb284eba70e0a81c37aedb72e51cf032fe
+
+pkgname = waylend

@@ -1,0 +1,56 @@
+pkgbase = libinput-epp
+	pkgdesc = Replaces Adaptive acceleration with Windows' Enhance Pointer Precision
+	pkgver = 1.32.0
+	pkgrel = 1
+	url = https://gitlab.freedesktop.org/tehabstract/libinput-epp
+	arch = x86_64
+	license = MIT
+	checkdepends = python-pytest
+	makedepends = cairo
+	makedepends = check
+	makedepends = glib2
+	makedepends = gtk4
+	makedepends = libx11
+	makedepends = meson
+	makedepends = python
+	makedepends = python-libevdev
+	makedepends = python-pyudev
+	makedepends = python-yaml
+	makedepends = wayland
+	makedepends = wayland-protocols
+	depends = glibc
+	depends = libevdev
+	depends = libgcc
+	depends = libwacom
+	depends = lua54
+	depends = mtdev
+	depends = systemd-libs
+	source = libinput-epp-1.32.0.tar.gz::https://gitlab.freedesktop.org/tehabstract/libinput-epp/-/archive/1.32.0/libinput-epp-1.32.0.tar.gz
+	sha256sums = cb656162767e5ef5c3eaf882b62e8b482753962eb8f73794f38c1a1f591324a9
+
+pkgname = libinput-epp
+	optdepends = libinput-epp-tools: debug utilities
+	provides = libinput=1.32.0
+	provides = libinput
+	provides = libinput.so
+	conflicts = libinput
+
+pkgname = libinput-epp-tools
+	pkgdesc = Replaces Adaptive acceleration with Windows' Enhance Pointer Precision (debug utilities)
+	depends = cairo
+	depends = glib2
+	depends = glibc
+	depends = gtk4
+	depends = libevdev
+	depends = libgcc
+	depends = libinput-epp
+	depends = libx11
+	depends = python
+	depends = python-libevdev
+	depends = python-pyudev
+	depends = python-yaml
+	depends = systemd-libs
+	depends = wayland
+	provides = libinput-tools=1.32.0
+	provides = libinput-tools
+	conflicts = libinput-tools

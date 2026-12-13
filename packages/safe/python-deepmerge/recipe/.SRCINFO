@@ -1,0 +1,23 @@
+pkgbase = python-deepmerge
+	pkgdesc = A deep merging tool for Python core data structures
+	pkgver = 4.0.1
+	pkgrel = 3
+	url = https://github.com/toumorokoshi/deepmerge
+	arch = any
+	license = MIT
+	makedepends = git
+	makedepends = python-build
+	makedepends = python-installer
+	makedepends = python-setuptools
+	makedepends = python-setuptools-scm
+	makedepends = python-toml
+	makedepends = python-wheel
+	depends = python
+	depends = python-pytest
+	depends = python-typing_extensions
+	options = !strip
+	options = !debug
+	source = deepmerge::git+https://github.com/toumorokoshi/deepmerge.git#tag=v4.0.1
+	sha512sums = a04b7be16bf418f955c4684a38568fdfdcbf376f42a3b1b028ad97f106b2e16f66902b47598326639f613b1c50d59d8b840b96d3589f3975e2f873a4d8efc159
+
+pkgname = python-deepmerge

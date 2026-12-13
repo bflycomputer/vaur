@@ -1,0 +1,16 @@
+pkgbase = octave-signal
+	pkgdesc = Signal processing tools, including filtering, windowing and display functions.
+	pkgver = 1.4.8
+	pkgrel = 1
+	url = https://gnu-octave.github.io/packages/signal/
+	install = octave-signal.install
+	arch = any
+	groups = octave-forge
+	license = GPL-3.0-or-later AND public domain
+	depends = octave>=3.8.0
+	depends = octave-control>=2.4.0
+	noextract = signal-1.4.8.tar.gz
+	source = https://github.com/gnu-octave/octave-signal/releases/download/1.4.8/signal-1.4.8.tar.gz
+	b2sums = efac545014e005595df1c17251983f05ce3d1f3fcb98cf7a857316c375e156a4b12b4cb931ca6ec323672856bd651773ebd565a11f05c913b0159307b0942adc
+
+pkgname = octave-signal

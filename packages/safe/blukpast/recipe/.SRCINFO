@@ -1,0 +1,16 @@
+pkgbase = blukpast
+	pkgdesc = Lightweight Vulkan graphics library in C — pipelines, descriptors, buffers, textures, GLTF/OBJ/PLY/STL loaders
+	pkgver = 1.0.6
+	pkgrel = 1
+	url = https://github.com/wypifu/blukpast
+	arch = x86_64
+	license = LGPL2.1
+	makedepends = cmake
+	makedepends = ninja
+	makedepends = shaderc
+	depends = vulkan-icd-loader
+	depends = glfw
+	source = blukpast-1.0.6.tar.gz::https://github.com/wypifu/blukpast/archive/refs/tags/v1.0.6.tar.gz
+	sha256sums = 8bfdf2017fd4f2e0e5e5002613bf9f14c07fba8e01ab879ae42628ed9e0e1368
+
+pkgname = blukpast

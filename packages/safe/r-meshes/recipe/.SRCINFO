@@ -1,0 +1,22 @@
+pkgbase = r-meshes
+	pkgdesc = MeSH Enrichment and Semantic analyses
+	pkgver = 1.40.0
+	pkgrel = 1
+	url = https://bioconductor.org/packages/meshes
+	arch = any
+	license = Artistic2.0
+	depends = r
+	depends = r-annotationdbi
+	depends = r-annotationhub
+	depends = r-enrichit
+	depends = r-gosemsim
+	depends = r-gson
+	depends = r-meshdbi
+	depends = r-yulab.utils
+	optdepends = r-knitr
+	optdepends = r-prettydoc
+	optdepends = r-rmarkdown
+	source = https://bioconductor.org/packages/release/bioc/src/contrib/meshes_1.40.0.tar.gz
+	sha256sums = c39fbae7be21e60fe9911885afbaedefd107633acfeccb484f862551a3d2fdb5
+
+pkgname = r-meshes

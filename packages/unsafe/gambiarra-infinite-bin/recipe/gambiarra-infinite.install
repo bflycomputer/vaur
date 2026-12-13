@@ -1,0 +1,27 @@
+post_install() {
+  cat <<'EOM'
+GambiarraInfinite V5 (Linux port) installed.
+
+  Launcher : gambiarra-infinite
+  Menu     : "GambiarraInfinite V5"
+
+The desktop shell starts the bundled Gambiarra CLI locally and opens the web UI
+it serves. The CLI is the Gambiarra fork of OpenCode (with the /_larpcode/* API:
+GambiarraAPI Marketplace, jailbreaks, images, free-route and Tor), not the stock
+upstream CLI.
+
+Your sessions and settings live in ~/.config/ai.larpcode.desktop.dev and are kept
+across upgrades.
+EOM
+}
+
+post_upgrade() {
+  post_install
+}
+
+pre_remove() {
+  cat <<'EOM'
+GambiarraInfinite V5 removed.
+Config/data stays in ~/.config/ai.larpcode.desktop.dev if you want to clean it.
+EOM
+}

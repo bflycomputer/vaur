@@ -1,0 +1,18 @@
+pkgbase = ur44-control
+	pkgdesc = Configure the DSP mixer and effects of the Steinberg UR44 audio interface
+	pkgver = 0.3.1
+	pkgrel = 1
+	url = https://github.com/Dethware/UR-44
+	arch = x86_64
+	arch = aarch64
+	license = MS-PL
+	makedepends = cmake
+	makedepends = ninja
+	makedepends = python
+	depends = qt6-base
+	depends = alsa-lib
+	depends = hicolor-icon-theme
+	source = ur44-control-0.3.1.tar.gz::https://github.com/Dethware/UR-44/archive/refs/tags/v0.3.1.tar.gz
+	sha256sums = e8e84dd852f256d0a7c4f712c58d70a8584e0bb37fbbadcae9a4e11d7c30ecdd
+
+pkgname = ur44-control

@@ -1,0 +1,21 @@
+pkgbase = yakit-bin
+	pkgdesc = Cyber Security ALL-IN-ONE Platform (official AppImage release)
+	pkgver = 1.4.8_0814
+	pkgrel = 1
+	url = https://github.com/yaklang/yakit
+	arch = x86_64
+	license = AGPL-3.0-only
+	depends = sh
+	depends = glibc
+	depends = fuse2
+	depends = hicolor-icon-theme
+	depends = zlib
+	provides = yakit
+	conflicts = yakit
+	conflicts = yakit-appimage
+	noextract = Yakit-1.4.8-0814-linux-amd64.AppImage
+	options = !strip
+	source = Yakit-1.4.8-0814-linux-amd64.AppImage::https://github.com/yaklang/yakit/releases/download/v1.4.8-0814/Yakit-1.4.8-0814-linux-amd64.AppImage
+	sha256sums = 2580de8e1981f54d3dee78d14b93326d4b94cdbca5f9273d33dd182953e00613
+
+pkgname = yakit-bin

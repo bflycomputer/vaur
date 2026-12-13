@@ -1,0 +1,28 @@
+pkgbase = perl-sql-abstract
+	pkgdesc = Generate SQL from Perl data structures
+	pkgver = 2.000003
+	pkgrel = 1
+	url = https://metacpan.org/dist/SQL-Abstract
+	arch = any
+	license = Artistic-1.0-Perl OR GPL-1.0-or-later
+	checkdepends = perl-data-dumper-concise
+	checkdepends = perl-storable
+	checkdepends = perl-test-exception>=0.31
+	checkdepends = perl-test-simple
+	checkdepends = perl-test-warn
+	makedepends = perl-extutils-makemaker
+	depends = perl-exporter>=5.57
+	depends = perl-hash-merge>=0.12
+	depends = perl-moo>=2.000001
+	depends = perl-mro-compat>=0.12
+	depends = perl-scalar-list-utils
+	depends = perl-sub-quote>=2.000001
+	depends = perl-test-deep>=0.101
+	depends = perl-test-simple
+	depends = perl-text-balanced>=2.00
+	depends = perl>=5.6.0
+	options = !emptydirs
+	source = https://cpan.metacpan.org/authors/id/G/GE/GETTY/SQL-Abstract-2.000003.tar.gz
+	sha256sums = 29713cb19949b420c1266a11630a9961552cd50943eaaff04c8b7aca44249592
+
+pkgname = perl-sql-abstract

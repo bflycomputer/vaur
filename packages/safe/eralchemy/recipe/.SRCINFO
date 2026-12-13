@@ -1,0 +1,21 @@
+pkgbase = eralchemy
+	pkgdesc = Entity Relation Diagrams generation tool
+	pkgver = 1.7.0
+	pkgrel = 1
+	url = https://github.com/eralchemy/eralchemy
+	arch = any
+	license = Apache-2.0
+	checkdepends = python-flask-sqlalchemy
+	checkdepends = python-pytest
+	makedepends = git
+	makedepends = python-build
+	makedepends = python-installer
+	makedepends = python-setuptools
+	depends = python
+	depends = python-pygraphviz
+	depends = python-sqlalchemy
+	source = git+https://github.com/eralchemy/eralchemy.git?signed#commit=v1.7.0
+	validpgpkeys = 65290D3F6915674534D87357D5B29CD0C9E06237
+	sha256sums = 52b368579fb2d3c9d4fc49abb96d5780ab0cfaf9f537a221110e083226ee1e66
+
+pkgname = eralchemy

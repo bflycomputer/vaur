@@ -1,0 +1,18 @@
+pkgbase = museeks
+	pkgdesc = 🎵 A simple, clean and cross-platform music player.
+	pkgver = 0.23.4
+	pkgrel = 1
+	url = https://museeks.io
+	arch = any
+	license = MIT
+	makedepends = npm
+	makedepends = nvm
+	makedepends = curl
+	makedepends = rustup
+	makedepends = git
+	depends = webkit2gtk-4.1
+	depends = gtk3
+	source = museeks-0.23.4::git+https://github.com/martpie/museeks#tag=0.23.4
+	sha256sums = 4f4ef0e97cb87c1ffd081f5c8b8be4bb68ff7d6744c8fe6759c8381fc527b564
+
+pkgname = museeks

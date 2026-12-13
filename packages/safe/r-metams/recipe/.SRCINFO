@@ -1,0 +1,18 @@
+pkgbase = r-metams
+	pkgdesc = MS-based metabolomics annotation pipeline
+	pkgver = 1.50.0
+	pkgrel = 1
+	url = https://bioconductor.org/packages/metaMS
+	arch = any
+	license = GPL
+	depends = r
+	depends = r-biocgenerics
+	depends = r-camera
+	depends = r-robustbase
+	depends = r-xcms
+	optdepends = r-metamsdata
+	optdepends = r-runit
+	source = https://bioconductor.org/packages/release/bioc/src/contrib/metaMS_1.50.0.tar.gz
+	sha256sums = f2e251547a10afd319ac0fe75392067a573433fbdb3b0bb2bcb82a25d9e857e6
+
+pkgname = r-metams

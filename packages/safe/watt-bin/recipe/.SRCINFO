@@ -1,0 +1,21 @@
+pkgbase = watt-bin
+	pkgdesc = CPU frequency and power management utility
+	pkgver = 2.0.0rc2
+	pkgrel = 1
+	url = https://github.com/NotAShelf/watt
+	arch = x86_64
+	arch = aarch64
+	license = MPL-2.0
+	depends = glibc
+	depends = libgcc
+	provides = watt
+	conflicts = watt
+	options = !debug
+	source = watt-bin-2.0.0rc2-LICENSE::https://raw.githubusercontent.com/NotAShelf/watt/v2.0.0-rc2/LICENSE
+	sha256sums = dc85005949e0479365d7828d938e0ecbe46990076ee90166f4c6f062c515ecae
+	source_x86_64 = watt-bin-2.0.0rc2-x86_64::https://github.com/NotAShelf/watt/releases/download/v2.0.0-rc2/watt-linux-amd64
+	sha256sums_x86_64 = a109df428cbd165d9dcbd569b59403f4d695b3f62537c3f67595ff67929e9f65
+	source_aarch64 = watt-bin-2.0.0rc2-aarch64::https://github.com/NotAShelf/watt/releases/download/v2.0.0-rc2/watt-linux-arm64
+	sha256sums_aarch64 = 3be9818867da830189c580213ce37946f2678e41aef129cd963b2b19206c7be7
+
+pkgname = watt-bin

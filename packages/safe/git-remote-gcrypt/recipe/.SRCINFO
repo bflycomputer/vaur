@@ -1,0 +1,18 @@
+pkgbase = git-remote-gcrypt
+	pkgdesc = A git remote helper for GPG-encrypted remotes.
+	pkgver = 1.5
+	pkgrel = 4
+	url = https://spwhitton.name/tech/code/git-remote-gcrypt/
+	arch = any
+	license = GPL-2.0-or-later OR GPL-3.0-or-later
+	makedepends = python-docutils
+	depends = bash
+	depends = git
+	depends = gnupg
+	optdepends = curl: sftp backend support
+	optdepends = rclone: rclone backend support
+	optdepends = rsync: rsync backend support
+	source = git+https://git.spwhitton.name/git-remote-gcrypt#tag=1.5
+	sha256sums = 1d4ea10547f3948902e030d1f40687746ad02ef13534efcf2a9daaa9a7747c1b
+
+pkgname = git-remote-gcrypt

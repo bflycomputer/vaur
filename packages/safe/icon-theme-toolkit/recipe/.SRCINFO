@@ -1,0 +1,15 @@
+pkgbase = icon-theme-toolkit
+	pkgdesc = Toolkit for editing Linux icon themes (comparer, editor, problem-fixer)
+	pkgver = 1.0.2.1
+	pkgrel = 1
+	url = https://github.com/nestoris/icon-theme-toolkit
+	arch = any
+	license = GPLv3
+	depends = gjs
+	depends = gtk3
+	depends = gdk-pixbuf2
+	optdepends = icoutils: support of importing/exporting ICO
+	source = icon-theme-toolkit-1.0.2.1.tar.gz::https://github.com/nestoris/icon-theme-toolkit/archive/refs/tags/1.0.2.1.tar.gz
+	sha256sums = 22ea1a62abec9c732a2c1356a98dbf2e9f6e0a754f9b371f77b676d49becfa0a
+
+pkgname = icon-theme-toolkit

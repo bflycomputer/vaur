@@ -1,0 +1,17 @@
+pkgbase = sidex
+	pkgdesc = Extract files from Steam .sim / .sid files (Old Steam games on DVD's).
+	pkgver = 1.0.0
+	pkgrel = 2
+	url = https://codeberg.org/CYBERDEV/SIDEx
+	arch = x86_64
+	license = GPL-3.0-or-later
+	makedepends = make
+	makedepends = gcc
+	makedepends = gzip
+	depends = openssl
+	depends = zlib
+	depends = glibc
+	source = sidex-1.0.0.tar.gz::https://codeberg.org/CYBERDEV/SIDEx/archive/v1.0.0.tar.gz
+	sha512sums = e40a21c1409ad5054ad53ac63b2c5b1f70f0a21e27e8640d9e277fbd67dbbb63ad4fd56e9b0b1610eb0339061b2c9379f091d146b7ec1001e5ca2a97b20caa57
+
+pkgname = sidex

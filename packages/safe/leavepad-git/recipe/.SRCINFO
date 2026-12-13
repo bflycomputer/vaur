@@ -1,0 +1,24 @@
+pkgbase = leavepad-git
+	pkgdesc = A simple note-taking app with integrated file editor, built with Electron and Monaco Editor.
+	pkgver = 2.10.7.r0.g98cde52
+	pkgrel = 1
+	url = https://github.com/kaishuu0123/leavepad
+	arch = any
+	license = AGPL-3.0-only
+	makedepends = npm
+	makedepends = pnpm
+	makedepends = gendesk
+	makedepends = nvm
+	makedepends = git
+	makedepends = jq
+	depends = electron45
+	provides = leavepad=2.10.7
+	conflicts = leavepad
+	source = leavepad.git::git+https://github.com/kaishuu0123/leavepad.git
+	source = leavepad.js
+	source = leavepad.sh
+	sha256sums = SKIP
+	sha256sums = 4e629b50633624a4092c6d105aa2300bb0b1c7d979599a843b4468d903886f3b
+	sha256sums = 739eaf5396ac7f1373d907904f068e8a10a18ef91af7c35ca05adbff46322c97
+
+pkgname = leavepad-git

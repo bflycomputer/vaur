@@ -1,0 +1,27 @@
+pkgbase = wherry
+	pkgdesc = A modern dual-pane file manager with SFTP/FTP/FTPS support
+	pkgver = 0.1.0
+	pkgrel = 5
+	url = https://git.wihuk.pro/boba/Wherry
+	arch = x86_64
+	license = GPL3
+	makedepends = cargo
+	makedepends = pkg-config
+	makedepends = git
+	depends = gcc-libs
+	depends = gtk3
+	depends = webkit2gtk-4.1
+	depends = libsoup3
+	depends = cairo
+	depends = gdk-pixbuf2
+	depends = glib2
+	depends = librsvg
+	depends = openssl
+	depends = libssh2
+	depends = dbus
+	optdepends = mold: faster linking
+	source = git+https://git.wihuk.pro/boba/Wherry.git#tag=v0.1.0?signed
+	validpgpkeys = CB67D9090663FFB2E21E0CB0253067914055423B
+	sha256sums = SKIP
+
+pkgname = wherry

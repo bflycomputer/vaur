@@ -1,0 +1,22 @@
+pkgbase = kokkos-cuda
+	pkgdesc = C++ performance portability programming ecosystem (with CUDA)
+	pkgver = 5.3.1
+	pkgrel = 1
+	url = https://github.com/kokkos/kokkos
+	arch = x86_64
+	license = Apache-2.0 WITH LLVM-exception
+	makedepends = cmake
+	depends = bash
+	depends = glibc
+	depends = libgcc
+	depends = libstdc++
+	depends = hwloc
+	depends = libquadmath
+	depends = cuda
+	provides = kokkos=5.3.1
+	conflicts = kokkos
+	options = !lto
+	source = kokkos-5.3.1.tar.gz::https://github.com/kokkos/kokkos/archive/refs/tags/5.3.1.tar.gz
+	sha256sums = 65eee92984a3ea04358a5f3ee8d6c9bde2218319573ce162fc4cf34164d97374
+
+pkgname = kokkos-cuda

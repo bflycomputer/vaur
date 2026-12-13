@@ -1,0 +1,24 @@
+# Makepkg build artifacts
+src/
+pkg/
+*.tar.gz
+*.tar.xz
+*.tar.zst
+*.tar
+*.pkg.tar.*
+
+# Build outputs
+bin/
+/doubletake
+/doubletake-ctl
+/doubletake-[0-9]*
+/doubletake-ctl-[0-9]*
+/doubletake-test-receiver-[0-9]*
+/doubletake.service-[0-9]*
+
+# Editor/IDE
+.vscode/
+*.swp
+*.swo
+*~
+.DS_Store

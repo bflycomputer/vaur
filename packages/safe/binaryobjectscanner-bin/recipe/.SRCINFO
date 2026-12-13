@@ -1,0 +1,19 @@
+pkgbase = binaryobjectscanner-bin
+	pkgdesc = Protection, packer, and archive scanning library
+	pkgver = 3.8.0
+	pkgrel = 1
+	url = https://github.com/SabreTools/BinaryObjectScanner
+	arch = x86_64
+	license = MIT
+	provides = binaryobjectscanner
+	conflicts = binaryobjectscanner
+	options = !strip
+	options = !debug
+	source = https://github.com/SabreTools/BinaryObjectScanner/releases/download/3.8.0/ProtectionScan_3.8.0_net10.0_linux-x64_release.zip
+	source = https://raw.githubusercontent.com/SabreTools/BinaryObjectScanner/master/README.md
+	source = https://raw.githubusercontent.com/SabreTools/BinaryObjectScanner/master/LICENSE
+	sha256sums = 96ef35b920ac0d050571306d995f14873c817a3d6d6f397842e446fe5d9393aa
+	sha256sums = SKIP
+	sha256sums = SKIP
+
+pkgname = binaryobjectscanner-bin

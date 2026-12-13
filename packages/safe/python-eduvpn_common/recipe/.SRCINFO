@@ -1,0 +1,21 @@
+pkgbase = python-eduvpn_common
+	pkgdesc = EduVPN common library for python clients
+	pkgver = 5.0.4
+	pkgrel = 1
+	url = https://codeberg.org/eduVPN/eduvpn-common
+	arch = x86_64
+	license = MIT
+	makedepends = go
+	makedepends = python-build
+	makedepends = python-installer
+	makedepends = python-wheel
+	makedepends = python-setuptools
+	depends = python
+	depends = glibc
+	source = https://codeberg.org/eduVPN/eduvpn-common/releases/download/5.0.4/eduvpn-common-5.0.4.tar.xz
+	source = https://codeberg.org/eduVPN/eduvpn-common/releases/download/5.0.4/eduvpn-common-5.0.4.tar.xz.asc
+	validpgpkeys = 227FF3F8F829D9A9314D9EBA02BB8048BBFF222C
+	sha256sums = 3d6fcd88e0ded34ab64a6963123924082c21178e500645546994d76269ccb7ca
+	sha256sums = SKIP
+
+pkgname = python-eduvpn_common

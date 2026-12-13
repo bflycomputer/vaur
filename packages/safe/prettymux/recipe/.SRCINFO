@@ -1,0 +1,22 @@
+pkgbase = prettymux
+	pkgdesc = GPU-accelerated terminal multiplexer
+	pkgver = 0.2.62
+	pkgrel = 1
+	url = https://github.com/patcito/prettymux
+	arch = x86_64
+	license = GPL-3.0-only
+	makedepends = meson
+	makedepends = ninja
+	makedepends = gcc
+	makedepends = zig
+	makedepends = git
+	depends = gtk4
+	depends = libadwaita
+	depends = json-glib
+	options = !debug
+	source = prettymux::git+https://github.com/patcito/prettymux.git
+	source = ghostty::git+https://github.com/patcito/ghostty.git#commit=bd604e89a70455c99ecc7ed38a6ffe16c20a8871
+	sha256sums = SKIP
+	sha256sums = SKIP
+
+pkgname = prettymux

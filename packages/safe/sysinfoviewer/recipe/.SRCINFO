@@ -1,0 +1,26 @@
+pkgbase = sysinfoviewer
+	pkgdesc = SysMon — Clean, fast Linux system monitor with interactive visual disk usage analysis
+	pkgver = 1.1
+	pkgrel = 1
+	url = https://github.com/Magpiny/sysmon
+	arch = x86_64
+	license = MIT
+	makedepends = cmake
+	makedepends = gcc
+	makedepends = git
+	makedepends = pkgconf
+	makedepends = boost
+	depends = wxwidgets-gtk3
+	depends = curl
+	depends = alsa-lib
+	depends = libdrm
+	depends = pciutils
+	depends = upower
+	depends = util-linux
+	provides = sysmon
+	conflicts = sysmon
+	options = !debug
+	source = sysmon::git+https://github.com/Magpiny/sysmon.git#tag=v1.1
+	sha256sums = SKIP
+
+pkgname = sysinfoviewer

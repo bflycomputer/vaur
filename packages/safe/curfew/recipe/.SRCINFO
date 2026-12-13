@@ -1,0 +1,23 @@
+pkgbase = curfew
+	pkgdesc = Curfew - 电脑定时关机/睡眠工具，智能管理电脑使用时间
+	pkgver = 2.11.0
+	pkgrel = 1
+	url = https://github.com/aura-deak/Curfew
+	arch = any
+	license = GPL3
+	makedepends = python-build
+	makedepends = python-installer
+	makedepends = python-hatchling
+	makedepends = python-hatch-vcs
+	makedepends = git
+	depends = python
+	depends = python-flask
+	depends = python-chinese-calendar
+	depends = python-daemon
+	depends = python-plyer
+	provides = curfew
+	conflicts = curfew
+	source = curfew-2.11.0.tar.gz::https://github.com/aura-deak/Curfew/archive/refs/tags/v2.11.0.tar.gz
+	sha256sums = 21915b7d5ce63e470c37e7ee62fd0d643eacea5b226af0a25fcb0b53165a4b51
+
+pkgname = curfew

@@ -1,0 +1,24 @@
+pkgbase = projectforge-bin
+	pkgdesc = Project Forge helps you build applications with Go.(Prebuilt version)
+	pkgver = 2.1.6
+	pkgrel = 1
+	url = https://projectforge.dev/
+	arch = aarch64
+	arch = armv7h
+	arch = i686
+	arch = x86_64
+	license = MIT
+	provides = projectforge=2.1.6
+	conflicts = projectforge
+	source = LICENSE-2.1.6.md::https://raw.githubusercontent.com/kyleu/projectforge/v2.1.6/LICENSE.md
+	sha256sums = c13f88f8f26e1959cebd757842d7c7b067c7ec10a637fed994ccf7f6f6d6763e
+	source_aarch64 = projectforge-2.1.6-aarch64.rpm::https://github.com/kyleu/projectforge/releases/download/v2.1.6/projectforge_2.1.6_linux_arm64.rpm
+	sha256sums_aarch64 = 928bd6f91b5fc5703978d62cbdb15c82185ff5883798ffa4744d4ac5067e744f
+	source_armv7h = projectforge-2.1.6-armv7h.rpm::https://github.com/kyleu/projectforge/releases/download/v2.1.6/projectforge_2.1.6_linux_armv7.rpm
+	sha256sums_armv7h = 9f6853fc95f49060b442856e2f9c2d10be48ede0e696c29b42bb965dd2d8b714
+	source_i686 = projectforge-2.1.6-i686.rpm::https://github.com/kyleu/projectforge/releases/download/v2.1.6/projectforge_2.1.6_linux_386.rpm
+	sha256sums_i686 = 2b5bd548e90eb13c1a4efa1334613d875261a479a4271198354a27b57c1d58eb
+	source_x86_64 = projectforge-2.1.6-x86_64.rpm::https://github.com/kyleu/projectforge/releases/download/v2.1.6/projectforge_2.1.6_linux_amd64.rpm
+	sha256sums_x86_64 = d12b69060b2071ac67610812bdb9c636b5b458c51971a895bf0f0e5cd5acb630
+
+pkgname = projectforge-bin

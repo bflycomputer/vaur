@@ -1,0 +1,18 @@
+pkgbase = clever-tools
+	pkgdesc = Command Line Interface for Clever Cloud. (Node.js)
+	pkgver = 5.6.0
+	pkgrel = 1
+	url = https://github.com/CleverCloud/clever-tools
+	arch = any
+	license = Apache-2.0
+	makedepends = npm
+	depends = nodejs>=22
+	conflicts = clever-tools-bin
+	options = !strip
+	options = !debug
+	source = clever-tools-5.6.0.tgz::https://registry.npmjs.org/clever-tools/-/clever-tools-5.6.0.tgz
+	source = clever-tools-5.6.0-package-lock.json::https://raw.githubusercontent.com/CleverCloud/clever-tools/5.6.0/package-lock.json
+	sha512sums = 18729524c2b0c7b3e31fde85396d17f120d99a8f14d66cd7f3f41420f3d50faeb144445a27db7024ca33c0191f51d6ea13927901baf537279c3a95f7d7a46370
+	sha512sums = 38a5be1e864ade660a5fba602dd4b98e838398def3a1927b272e83c021b19191b5650985cb2362785097b6059e34cc2bc224c0b4b11022a07fe23cedfbdb3b13
+
+pkgname = clever-tools

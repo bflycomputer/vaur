@@ -1,0 +1,18 @@
+pkgbase = foundationdb-clients-bin
+	pkgdesc = FoundationDB clients and library. FoundationDB is a scalable, fault-tolerant, ordered key-value store with full ACID transactions. This package contains client utilities and libraries.
+	pkgver = 7.4.8
+	pkgrel = 1
+	url = https://www.foundationdb.org
+	install = foundationdb-clients-bin.install
+	arch = x86_64
+	groups = foundationdb
+	license = Apache 2.0
+	depends = glibc>=2,
+	depends = coreutils>=8,
+	depends = tar>=1
+	options = !strip
+	options = !emptydirs
+	source_x86_64 = https://github.com/apple/foundationdb/releases/download/7.4.8/foundationdb-clients_7.4.8-1_amd64.deb
+	sha256sums_x86_64 = 4a97efef549c583c3938266cfa71a17199421be5747c2cf0a4cca65b8e64fb63
+
+pkgname = foundationdb-clients-bin

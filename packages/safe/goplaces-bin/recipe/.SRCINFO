@@ -1,0 +1,19 @@
+pkgbase = goplaces-bin
+	pkgdesc = Google Places command-line client
+	pkgver = 0.5.1
+	pkgrel = 1
+	url = https://github.com/openclaw/goplaces
+	arch = x86_64
+	arch = aarch64
+	license = MIT
+	provides = goplaces
+	conflicts = goplaces
+	options = !debug
+	source = goplaces-bin-0.5.1-LICENSE::https://raw.githubusercontent.com/openclaw/goplaces/v0.5.1/LICENSE
+	sha256sums = 14293556b79940745123d0160c71d27ed0e9fe9b8a848093f3ed78f4853caafe
+	source_x86_64 = goplaces-bin-0.5.1-x86_64.tar.gz::https://github.com/openclaw/goplaces/releases/download/v0.5.1/goplaces_0.5.1_linux_amd64.tar.gz
+	sha256sums_x86_64 = ad33f744eda3b4eb8e0711b3f2d512b49ac3d69e5fe4cc509fcd1e1b6398bbc3
+	source_aarch64 = goplaces-bin-0.5.1-aarch64.tar.gz::https://github.com/openclaw/goplaces/releases/download/v0.5.1/goplaces_0.5.1_linux_arm64.tar.gz
+	sha256sums_aarch64 = 8785b7225291c6d040f127c1fe3e3823970fa71aa02260d61174d98d5126e484
+
+pkgname = goplaces-bin

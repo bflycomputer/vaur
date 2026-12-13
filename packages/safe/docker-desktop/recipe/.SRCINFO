@@ -1,0 +1,33 @@
+pkgbase = docker-desktop
+	pkgdesc = Docker Desktop is an easy-to-install application that enables you to locally build and share containerized applications and microservices.
+	pkgver = 4.102.0
+	pkgrel = 1
+	url = https://www.docker.com/products/docker-desktop/
+	install = docker-desktop.install
+	arch = x86_64
+	license = custom: Docker Agreement
+	makedepends = w3m
+	depends = docker>=28.3.0
+	depends = curl>=8.5.0
+	depends = qemu>=8.0.4
+	depends = libseccomp>=2.5.5
+	depends = libcap-ng>=0.8.4
+	depends = pass
+	depends = desktop-file-utils
+	depends = gtk3
+	depends = libx11
+	depends = shadow>=4.14.2
+	provides = docker-compose
+	provides = docker-buildx
+	provides = docker-debug
+	provides = docker-mcp
+	provides = docker-scout
+	conflicts = docker-compose
+	conflicts = docker-buildx
+	conflicts = docker-debug
+	conflicts = docker-mcp
+	conflicts = docker-scout
+	source = docker-desktop-4.102.0-x86_64.tar.zst::https://desktop.docker.com/linux/main/amd64/247973/docker-desktop-x86_64.pkg.tar.zst
+	sha256sums = b439a613cf1a97a4dbba8c957506617bbcd4edb6629ba9e5d8caf19ac40e14f4
+
+pkgname = docker-desktop

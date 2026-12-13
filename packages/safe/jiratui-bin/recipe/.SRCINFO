@@ -1,0 +1,22 @@
+pkgbase = jiratui-bin
+	pkgdesc = Fast, local-first Jira TUI for daily sprint workflows
+	pkgver = 0.4.1
+	pkgrel = 1
+	url = https://github.com/Ret2Hell/jiratui
+	arch = x86_64
+	arch = aarch64
+	arch = armv7h
+	license = MIT
+	provides = jiratui
+	conflicts = jiratui
+	options = !debug
+	source = LICENSE
+	sha256sums = 36cf4e83e979eab805898d24cf06ad161126286bce2c0203a4cd6ba610c11dc2
+	source_x86_64 = https://github.com/Ret2Hell/jiratui/releases/download/v0.4.1/jiratui-v0.4.1-linux-x64.tar.gz
+	sha256sums_x86_64 = c0b2d139765b97caaf88070a76bc2a630b89f8006ba9326267295940a553a045
+	source_aarch64 = https://github.com/Ret2Hell/jiratui/releases/download/v0.4.1/jiratui-v0.4.1-linux-arm64.tar.gz
+	sha256sums_aarch64 = 41be6c8149ec31e6c0a3b84ec39b2a2caa162d9bfbf4b708bd7ea8832a951948
+	source_armv7h = https://github.com/Ret2Hell/jiratui/releases/download/v0.4.1/jiratui-v0.4.1-linux-armv7.tar.gz
+	sha256sums_armv7h = f51b9fc0c12b747871bf60c3a68e7fa0d8f91d968138057cfe08b096a3a2dfb2
+
+pkgname = jiratui-bin

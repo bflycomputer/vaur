@@ -1,0 +1,15 @@
+pkgbase = mmlang
+	pkgdesc = Mobius Machine toolchain - assembler, VM and debugger for an esoteric language
+	pkgver = 2.0.0.4
+	pkgrel = 1
+	url = https://github.com/aura-deak/MMLang
+	arch = any
+	license = Apache-2.0
+	depends = python
+	depends = python-bitarray
+	provides = mmlang
+	conflicts = mmlang-git
+	source = mmlang-2.0.0.4.tar.gz::https://github.com/aura-deak/MMLang/archive/refs/tags/v2.0.0.4.tar.gz
+	sha256sums = 3774ebdff5dfc2cb05e861bc2f2b0d2b99847dc02fe554049e75edebaf7fdabd
+
+pkgname = mmlang

@@ -1,0 +1,16 @@
+pkgbase = golem-bin
+	pkgdesc = A clay body, animated by words. Rust AI agent with ReAct loop, pluggable tools, and SQLite memory.
+	pkgver = 0.28.0
+	pkgrel = 1
+	url = https://github.com/assapir/golem
+	arch = x86_64
+	arch = aarch64
+	license = GPL-2.0-only
+	provides = golem
+	conflicts = golem
+	source_x86_64 = golem-0.28.0-x86_64::https://github.com/assapir/golem/releases/download/v0.28.0/golem-x86_64-linux
+	sha256sums_x86_64 = 126c3395f51a3b159b87420d4116d70dfe3d85acf6086ab5a72b138461e2e4b7
+	source_aarch64 = golem-0.28.0-aarch64::https://github.com/assapir/golem/releases/download/v0.28.0/golem-aarch64-linux
+	sha256sums_aarch64 = f2dc7c37572a43fcee78972a5fc3c80a934f2fc88b4fc81d98855ae17a92e893
+
+pkgname = golem-bin

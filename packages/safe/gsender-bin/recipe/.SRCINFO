@@ -1,0 +1,25 @@
+pkgbase = gsender-bin
+	pkgdesc = Connect to and control Grbl-based CNCs
+	pkgver = 1.6.4
+	pkgrel = 1
+	url = https://github.com/Sienci-Labs/gsender
+	arch = x86_64
+	license = GNU
+	makedepends = debugedit
+	depends = gtk3
+	depends = libnotify
+	depends = libxss
+	depends = libxtst
+	depends = xdg-utils
+	depends = at-spi2-core
+	depends = util-linux-libs
+	depends = libsecret
+	optdepends = libappindicator-gtk3
+	provides = gsender
+	conflicts = gsender
+	source = https://github.com/Sienci-Labs/gsender/releases/download/v1.6.4/gSender-1.6.4-Linux-Intel-64Bit.deb
+	source = https://raw.githubusercontent.com/Sienci-Labs/gsender/master/LICENSE
+	sha256sums = b282c99b80a01e70d56fda09b715f746c7333399c7479305ca018c8139553bcb
+	sha256sums = fb4594571c8142643b5a121b585b8a218e450ee0c13446802480a5586106cec0
+
+pkgname = gsender-bin

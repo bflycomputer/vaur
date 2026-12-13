@@ -1,0 +1,19 @@
+pkgbase = crc-bin
+	pkgdesc = Red Hat CodeReady Containers is a tool that manages a local OpenShift 4.x cluster optimized for testing and development purposes
+	pkgver = 2.65.0
+	pkgrel = 1
+	url = https://github.com/code-ready/crc
+	arch = x86_64
+	arch = aarch64
+	license = APACHE
+	depends = firewalld
+	depends = libvirt
+	depends = networkmanager
+	depends = qemu-base
+	provides = crc
+	source_x86_64 = crc-v2.65.0-linux-amd64.tar.xz::https://developers.redhat.com/content-gateway/rest/mirror/pub/cgw/crc/2.65.0/crc-linux-amd64.tar.xz
+	b2sums_x86_64 = bc2596ce55aae4c30877dd2c101104fc35b69808037b672ab60da50eaf1e71112f84f319d980c75b0c2ecd797b2bba9dc4d5828e1652b01b492bdcaf16c02c4e
+	source_aarch64 = crc-v2.65.0-linux-arm64.tar.xz::https://developers.redhat.com/content-gateway/rest/mirror/pub/cgw/crc/2.65.0/crc-linux-arm64.tar.xz
+	b2sums_aarch64 = ff3da0a245ee83907eeb3ddbd8a5102c90633ec937adb20a4709df1e247763588ec208f2867cb6113551574ea276aeb14ff120bdadceace27e87b6bcbae2c39e
+
+pkgname = crc-bin

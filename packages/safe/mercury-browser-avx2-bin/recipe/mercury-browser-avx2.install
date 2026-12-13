@@ -1,0 +1,44 @@
+msg_blue() {
+  printf "${BLUE}==>${BOLD} $1${ALL_OFF}\n"
+}
+
+note1() {
+  printf "${BLUE}==>${YELLOW} NOTE:${BOLD} $1${ALL_OFF}\n"
+}
+
+note2() {
+  printf "${BLUE}==>      ${BOLD} $1${ALL_OFF}\n"
+}
+
+ALL_OFF="$(tput sgr0)"
+BOLD="${ALL_OFF}$(tput bold)"
+BLACK="${BOLD}$(tput setaf 0)"
+RED="${BOLD}$(tput setaf 1)"
+GREEN="${BOLD}$(tput setaf 2)"
+YELLOW="${BOLD}$(tput setaf 3)"
+BLUE="${BOLD}$(tput setaf 4)"
+MAGENTA="${BOLD}$(tput setaf 5)"
+CYAN="${BOLD}$(tput setaf 6)"
+WHITE="${BOLD}$(tput setaf 7)"
+
+post_install() {
+  # Display security warning
+  msg_blue "${RED}WARNING:${ALL_OFF} Mercury Browser is currently unmaintained and has not been"
+  note1 "updated to address ${RED}CVE-2024-9680${ALL_OFF}, a critical security vulnerability"
+  note2 "that has been exploited in the wild. It is strongly recommended to"
+  note2 "switch to an alternative browser unless you absolutely require Mercury."
+  note2 "Proceed with caution."
+
+  # Display CPU-specific notes
+  if grep -qE '\bpni\b' /proc/cpuinfo ; then
+    note1 "Custom flags may be put directly in: ~/.config/mercury-flags.conf"
+    note2 "The launcher is called: 'mercury-browser'"
+  else
+    note1 "Your processor does not support SSE3 instructions."
+    note2 "mercury-browser may not work on your computer."
+  fi
+}
+
+post_upgrade() {
+  post_install
+}

@@ -1,0 +1,19 @@
+pkgbase = ccgui-bin
+	pkgdesc = Multi-engine AI coding desktop client (prebuilt binary)
+	pkgver = 1.2.8
+	pkgrel = 1
+	url = https://github.com/zhukunpenglinyutong/desktop-cc-gui
+	arch = x86_64
+	license = NOASSERTION
+	depends = gtk3
+	depends = webkit2gtk-4.1
+	depends = gst-plugins-base-libs
+	depends = gst-plugins-good
+	provides = ccgui
+	conflicts = ccgui
+	noextract = ccgui_1.2.8_amd64.AppImage
+	options = !strip
+	source = ccgui_1.2.8_amd64.AppImage::https://github.com/zhukunpenglinyutong/desktop-cc-gui/releases/download/v1.2.8/CC.GUI_1.2.8_amd64.AppImage
+	sha256sums = b8e527768fa69466b58ab4b52c6468bb71110bfe59154a201f2913b37d258aa6
+
+pkgname = ccgui-bin

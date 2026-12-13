@@ -1,0 +1,27 @@
+pkgbase = yavcpdf
+	pkgdesc = A minimal, keyboard-driven PDF viewer
+	pkgver = 0.13.0
+	pkgrel = 1
+	url = https://github.com/araaha/yavcpdf
+	arch = x86_64
+	license = MIT OR Apache-2.0
+	makedepends = cargo
+	depends = gcc-libs
+	depends = glibc
+	depends = dbus
+	depends = fontconfig
+	depends = libglvnd
+	depends = libx11
+	depends = libxcursor
+	depends = libxi
+	depends = libxkbcommon
+	depends = libxkbcommon-x11
+	depends = libxrender
+	depends = wayland
+	optdepends = xdg-desktop-portal: file chooser for Ctrl-t / :open
+	optdepends = xdg-utils: open links in a browser
+	conflicts = yavcpdf-bin
+	source = yavcpdf-0.13.0.tar.gz::https://github.com/araaha/yavcpdf/releases/download/v0.13.0/yavcpdf-0.13.0.tar.gz
+	sha256sums = 22f332e0592bc50a36efa20a6ec62f0d264581a1212bb730f6d2a6989b2c1fe4
+
+pkgname = yavcpdf

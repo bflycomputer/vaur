@@ -1,0 +1,19 @@
+pkgbase = hwatch-bin
+	pkgdesc = A modern alternative to the watch command
+	pkgver = 0.4.2
+	pkgrel = 1
+	url = https://github.com/blacknon/hwatch
+	arch = x86_64
+	license = MIT
+	depends = glibc
+	depends = libgcc
+	provides = hwatch
+	conflicts = hwatch
+	source = LICENSE-0.4.2::https://raw.githubusercontent.com/blacknon/hwatch/0.4.2/LICENSE
+	source = README-0.4.2.md::https://raw.githubusercontent.com/blacknon/hwatch/0.4.2/README.md
+	sha256sums = 83e4dd21429a91fb7cea67a476032a9641425e5355df2e0f589a738b6ec9fd2c
+	sha256sums = 521ef0f689ad3c8e01a1bab30a63b1e318b5d9e0dadddf0210afede15662a211
+	source_x86_64 = https://github.com/blacknon/hwatch/releases/download/0.4.2/hwatch-0.4.2.x86_64-unknown-linux-gnu.tar.gz
+	sha256sums_x86_64 = f601d0e7011257861eb2512f98f1d67612d1fadf86c6e3183d981f1ffb09f6e8
+
+pkgname = hwatch-bin

@@ -1,0 +1,27 @@
+pkgbase = r-cellbaser
+	pkgdesc = Querying annotation data from the high performance Cellbase web
+	pkgver = 1.38.0
+	pkgrel = 1
+	url = https://bioconductor.org/packages/cellbaseR
+	arch = any
+	license = Apache
+	depends = r
+	depends = r-biocparallel
+	depends = r-data.table
+	depends = r-doparallel
+	depends = r-foreach
+	depends = r-httr
+	depends = r-jsonlite
+	depends = r-pbapply
+	depends = r-r.utils
+	depends = r-rsamtools
+	depends = r-tidyr
+	optdepends = r-biocstyle
+	optdepends = r-gviz
+	optdepends = r-knitr
+	optdepends = r-rmarkdown
+	optdepends = r-variantannotation
+	source = https://bioconductor.org/packages/release/bioc/src/contrib/cellbaseR_1.38.0.tar.gz
+	sha256sums = e5cdbbf8d55ea7651ee831d223d9f6231fb15926b7fb17c8b9845f65c2a19dd0
+
+pkgname = r-cellbaser

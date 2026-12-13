@@ -1,0 +1,15 @@
+pkgbase = csharp-language-server
+	pkgdesc = A wrapper around Roslyn language server which makes compatible with editors other than VSCode
+	pkgver = 5.4.0_2.26060.1
+	pkgrel = 1
+	url = https://github.com/SofusA/csharp-language-server
+	arch = x86_64
+	license = MIT
+	makedepends = cargo
+	depends = gcc-libs
+	depends = glibc
+	depends = dotnet-runtime
+	source = csharp-language-server-5.4.0_2.26060.1.tar.gz::https://github.com/SofusA/csharp-language-server/archive/refs/tags/5.4.0-2.26060.1.tar.gz
+	sha256sums = 8698f42eb786d2cea1086fad9bd3c7a5bb5ff88746530953327eb101d0b2af29
+
+pkgname = csharp-language-server

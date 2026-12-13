@@ -1,0 +1,19 @@
+pkgbase = simplify
+	pkgdesc = Generic Android deobfuscator
+	pkgver = 2.0.0
+	pkgrel = 1
+	url = https://github.com/CalebFenton/simplify
+	arch = any
+	license = Apache-2.0
+	depends = java-runtime>=21
+	options = !debug
+	source = simplify
+	source = sdbg
+	source = simplify-2.0.0.jar::https://github.com/CalebFenton/simplify/releases/download/v2.0.0/simplify-2.0.0.jar
+	source = sdbg-2.0.0.jar::https://github.com/CalebFenton/simplify/releases/download/v2.0.0/sdbg-2.0.0.jar
+	sha256sums = 8afa8de0114ea2ec43863eff0ef4e17047e6d6def4095348f79217e6373cae47
+	sha256sums = 630f92c5a34a67ffe389b074131df58279f0ff61e495b50840040efbef33b047
+	sha256sums = 66626b449b0528c529fc7e55ad18b05b3741f137974d170fdad14febd6ea02a0
+	sha256sums = cbc04b4ff6fba5dbbd42841698fbcbc32ff44788738c0ab9bc50224efaa42c0d
+
+pkgname = simplify

@@ -1,0 +1,24 @@
+pkgbase = epic-asset-manager
+	pkgdesc = A frontend to Assets purchased on Epic Games Store
+	pkgver = 3.9.4
+	pkgrel = 1
+	url = https://github.com/AchetaGames/Epic-Asset-Manager
+	arch = x86_64
+	license = MIT
+	makedepends = cargo
+	makedepends = meson
+	depends = glibc
+	depends = libgcc
+	depends = gtk4
+	depends = graphene
+	depends = openssl
+	depends = glib2
+	depends = libadwaita
+	depends = hicolor-icon-theme
+	depends = dconf
+	provides = eam
+	conflicts = eam
+	source = https://github.com/AchetaGames/Epic-Asset-Manager/archive/refs/tags/v3.9.4.tar.gz
+	sha256sums = 7562dc38594c0348c539bfdcd185b0bbaf9a321cbc8a32fad3fdb38047b4b42b
+
+pkgname = epic-asset-manager

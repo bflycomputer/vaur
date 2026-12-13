@@ -1,0 +1,17 @@
+pkgbase = perl-object-pad
+	pkgdesc = a simple syntax for lexical field-based objects
+	pkgver = 0.825
+	pkgrel = 2
+	url = https://metacpan.org/pod/Object::Pad
+	arch = any
+	license = Artistic-1.0-Perl
+	license = GPL-1.0-or-later
+	makedepends = perl-module-build
+	depends = perl-file-sharedir
+	depends = perl-xs-parse-keyword
+	depends = perl-xs-parse-sublike
+	options = !emptydirs
+	source = https://cpan.metacpan.org/authors/id/P/PE/PEVANS/Object-Pad-0.825.tar.gz
+	sha512sums = 515a6c003ff582a14f23818e402d3c1f0ff598cf7cd38dd55771a4e010b7a520fd0b811ec4befc5de374fe316b4c39e56d3ec3fe8b619cc8b772e707a7dff7f6
+
+pkgname = perl-object-pad

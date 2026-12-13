@@ -1,0 +1,24 @@
+pkgbase = hyprscreen
+	pkgdesc = A first-class screenshot and screen-recording app built for Hyprland
+	pkgver = 0.1.6
+	pkgrel = 1
+	url = https://github.com/franlol/hyprscreen
+	arch = x86_64
+	license = MIT
+	makedepends = cargo
+	makedepends = pkg-config
+	depends = gtk4
+	depends = grim
+	depends = slurp
+	depends = wf-recorder
+	depends = wl-clipboard
+	depends = hyprland
+	depends = ffmpeg
+	depends = gstreamer
+	depends = gst-plugins-base
+	depends = gst-plugins-good
+	depends = gst-plugin-gtk4
+	source = hyprscreen-0.1.6.tar.gz::https://github.com/franlol/hyprscreen/archive/refs/tags/v0.1.6.tar.gz
+	sha256sums = 262a4a7cf6fcf6cbeacf36dffe6ed305b0bb49ed90c1ba6d7c94a1913f88390f
+
+pkgname = hyprscreen

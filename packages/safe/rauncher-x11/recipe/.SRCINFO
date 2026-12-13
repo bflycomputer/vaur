@@ -1,0 +1,22 @@
+pkgbase = rauncher-x11
+	pkgdesc = Application launcher for Linux X11 desktop
+	pkgver = 0.3.1
+	pkgrel = 1
+	url = https://github.com/h3poteto/rauncher
+	arch = x86_64
+	license = GPL-3.0
+	makedepends = rust
+	makedepends = make
+	depends = gtk4
+	depends = libx11
+	depends = libxcb
+	depends = libxkbcommon
+	depends = dbus
+	depends = snixembed
+	depends = hicolor-icon-theme
+	provides = rauncher-x11
+	conflicts = rauncher-wayland
+	source = https://github.com/h3poteto/rauncher/archive/refs/tags/v0.3.1.tar.gz
+	md5sums = b32f88f2a28f5328909d304a0d68e0fd
+
+pkgname = rauncher-x11

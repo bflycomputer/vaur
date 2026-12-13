@@ -1,0 +1,17 @@
+pkgbase = python-isocodes
+	pkgdesc = Provides lists of various ISO standards (e.g. country, language, language scripts, and currency names) in one place
+	pkgver = 2026.9.2
+	pkgrel = 1
+	url = https://github.com/Atem18/isocodes
+	arch = any
+	license = MIT
+	makedepends = python-build
+	makedepends = python-installer
+	makedepends = python-setuptools
+	makedepends = python-wheel
+	depends = python
+	options = !debug
+	source = python-isocodes-2026.9.2.tar.gz::https://github.com/Atem18/isocodes/archive/refs/tags/2026.9.2.tar.gz
+	sha256sums = b05331432cf8fde703588eec242915a8189550f0c883cedc286d4441ac63de3d
+
+pkgname = python-isocodes

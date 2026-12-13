@@ -1,0 +1,18 @@
+pkgbase = perimeter81
+	pkgdesc = Perimeter81 agent application
+	pkgver = 10.1.1.339
+	pkgrel = 2
+	url = https://support.perimeter81.com/docs/downloading-the-agent
+	arch = x86_64
+	license = custom:LICENSE
+	depends = systemd
+	depends = netcat
+	options = !strip
+	source = https://static.perimeter81.com/agents/linux/Perimeter81_10.1.1.339.deb
+	source = perimeter81helper.service
+	source = LICENSE
+	sha256sums = 03868c3c0a52dee87594a6d74af47479023da726f655066887c5e7d94366724e
+	sha256sums = ff96b99097667e770b30837026e308736c264ac63c7c0361ef581692b294af61
+	sha256sums = c505b227d3f2222305800c16805f29b8da3bf841bf71df36674a695528bd0731
+
+pkgname = perimeter81

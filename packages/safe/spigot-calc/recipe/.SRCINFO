@@ -1,0 +1,24 @@
+pkgbase = spigot-calc
+	pkgdesc = a command-line exact real calculator
+	pkgver = 20260410
+	pkgrel = 1
+	url = https://www.chiark.greenend.org.uk/~sgtatham/spigot
+	arch = i686
+	arch = x86_64
+	arch = aarch64
+	license = MIT
+	makedepends = cmake
+	makedepends = halibut
+	depends = glibc
+	depends = gmp
+	depends = ncurses
+	depends = libgcc
+	depends = libstdc++
+	provides = spigot
+	conflicts = spigot
+	source = spigot-calc-20260410.tar.gz::https://www.chiark.greenend.org.uk/~sgtatham/spigot/spigot-20260410.ed81b83.tar.gz
+	source = spigot.bash
+	sha256sums = 6c57887dedc4a8d9919e799bc25cec8eead35ce21d149d6dcef3f4ba08e4b30c
+	sha256sums = 6b1c50b816fdec961142e3a8fedffe160248bda463092708e812459909715781
+
+pkgname = spigot-calc

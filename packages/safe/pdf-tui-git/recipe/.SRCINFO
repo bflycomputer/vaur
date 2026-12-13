@@ -1,0 +1,26 @@
+pkgbase = pdf-tui-git
+	pkgdesc = Terminal PDF reader built with ratatui and terminal graphics protocols.
+	pkgver = 0.2.16.r0.gd559475
+	pkgrel = 1
+	url = https://github.com/WindustH/pdf-tui
+	arch = x86_64
+	arch = aarch64
+	license = MIT
+	makedepends = git
+	makedepends = rust
+	depends = chafa
+	depends = mupdf-tools
+	depends = pdfium-binaries-bin
+	depends = pdftk
+	depends = poppler
+	optdepends = perl-image-exiftool: edit PDF metadata
+	optdepends = wl-clipboard: copy selected text and PNGs on Wayland
+	optdepends = xclip: copy selected text and PNGs on X11
+	optdepends = xsel: copy selected text on X11
+	provides = pdf-tui
+	conflicts = pdf-tui
+	options = !lto
+	source = pdf-tui::git+https://github.com/WindustH/pdf-tui.git
+	sha256sums = SKIP
+
+pkgname = pdf-tui-git

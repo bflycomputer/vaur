@@ -1,0 +1,18 @@
+pkgbase = flashy
+	pkgdesc = Java tool to handle firmware and logic flashing for iniVation devices.
+	pkgver = 2.0.2
+	pkgrel = 1
+	url = https://gitlab.com/inivation/dv/flashy/
+	arch = x86_64
+	license = GPL2
+	depends = freetype2
+	depends = alsa-lib
+	depends = libx11
+	depends = libxext
+	depends = libxi
+	depends = libxrender
+	depends = libxtst
+	source = https://release.inivation.com/flashy/flashy-linux-2.0.2.zip
+	sha256sums = 0cfaa2d95e1389cb011f0acbf007d49a2f708d6a0817a1656cf4e30f23812596
+
+pkgname = flashy

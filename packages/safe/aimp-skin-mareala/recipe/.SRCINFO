@@ -1,0 +1,17 @@
+pkgbase = aimp-skin-mareala
+	pkgdesc = AIMP skin: Mareala 2017-12-28 (by amdpastrana)
+	pkgver = 20261014
+	pkgrel = 1
+	url = https://github.com/badcast/aimpskins
+	arch = any
+	license = custom
+	groups = AIMP_Skins
+	makedepends = libarchive
+	depends = aimp
+	noextract = aimp-skin-mareala-940.archive
+	options = !strip
+	options = !debug
+	source = aimp-skin-mareala-940.archive::https://aimp.ru/?do=catalog.download&id=940
+	sha256sums = SKIP
+
+pkgname = aimp-skin-mareala

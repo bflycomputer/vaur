@@ -1,0 +1,15 @@
+pkgbase = fatrace
+	pkgdesc = Reports file access events from running processes.
+	pkgver = 0.20.0
+	pkgrel = 1
+	url = https://github.com/martinpitt/fatrace
+	arch = x86_64
+	arch = aarch64
+	arch = armv6l
+	license = GPL
+	depends = python
+	depends = powertop
+	source = https://github.com/martinpitt/fatrace/archive/0.20.0.tar.gz
+	sha256sums = 242d17dbb7695b1011d97bd856f0756043e6ad73470d38aa0ae69a1df7a490eb
+
+pkgname = fatrace

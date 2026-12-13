@@ -1,0 +1,23 @@
+pkgbase = lottieconv
+	pkgdesc = Convert lottie files to WEBP or GIF
+	pkgver = 0.3.1
+	pkgrel = 2
+	url = https://crates.io/crates/lottieconv
+	arch = aarch64
+	arch = i686
+	arch = x86_64
+	license = MIT
+	makedepends = cargo
+	makedepends = cargo-auditable
+	makedepends = clang
+	depends = libgcc
+	depends = libwebp
+	depends = rlottie
+	conflicts = lottie2gif
+	conflicts = lottie2webp
+	replaces = lottie2gif
+	replaces = lottie2webp
+	source = lottieconv-0.3.1.tar.gz::https://static.crates.io/crates/lottieconv/0.3.1/download
+	sha512sums = 5e3777171f39a82013dfcedf9cf15bb2eacec4d20fbd5097d5a4a5ac1e44d0baf2af2e3ebb15e27adec6a85bf5f4840f533c0ebc65b0e0518f4e46faffdc174f
+
+pkgname = lottieconv

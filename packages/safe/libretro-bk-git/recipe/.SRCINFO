@@ -1,0 +1,19 @@
+pkgbase = libretro-bk-git
+	pkgdesc = BK-0010/0011/Terak 8510a core
+	pkgver = r144.fe64da4
+	pkgrel = 1
+	url = https://github.com/libretro/bk-emulator
+	arch = i686
+	arch = x86_64
+	arch = arm
+	arch = armv6h
+	arch = armv7h
+	groups = libretro
+	license = HPND
+	makedepends = git
+	depends = glibc
+	depends = libretro-core-info
+	source = bk-emulator::git+https://github.com/libretro/bk-emulator.git
+	sha256sums = SKIP
+
+pkgname = libretro-bk-git

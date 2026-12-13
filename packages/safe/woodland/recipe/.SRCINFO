@@ -1,0 +1,27 @@
+pkgbase = woodland
+	pkgdesc = minimal Wayland compositor based on wlroots
+	pkgver = 2.1.1
+	pkgrel = 1
+	url = https://github.com/DiogenesN/woodland
+	arch = x86_64
+	license = GPL-2.0-or-later
+	makedepends = stb
+	depends = cairo
+	depends = dbus
+	depends = gdk-pixbuf2
+	depends = glibc
+	depends = glib2
+	depends = libdrm
+	depends = libinput
+	depends = librsvg
+	depends = libwlroots-0.18.so
+	depends = libxkbcommon
+	depends = libxml2
+	depends = pixman
+	depends = wayland
+	source = woodland-2.1.1.tar.gz::https://github.com/DiogenesN/woodland/archive/refs/tags/v2.1.1.tar.gz
+	source = 0001_adj-makefile.patch
+	b2sums = f1409608ccf3ce7a16469085ab28a3dd57a4a17ea67666e0280ec3a261f03bab1d04b17097934d552cf94cef6c4ec50f9fea9eb016b6c1b8c587ee32b5ec7d86
+	b2sums = 2fb12e9800bb86827f0a6ca16e4a33c7fe2a32f91aec63bec973e7cfb5cbed5e49f521b45a9db19e279c0596e743061e6a9cdd5dd1ca1caf814ca7b99976aceb
+
+pkgname = woodland

@@ -1,0 +1,25 @@
+pkgbase = xoreos
+	pkgdesc = A reimplementation of BioWare's Aurora engine
+	pkgver = 0.0.6
+	pkgrel = 1
+	url = https://github.com/xoreos/xoreos
+	arch = x86_64
+	license = GPL-3.0-or-later
+	makedepends = git
+	makedepends = boost
+	depends = zlib
+	depends = xz
+	depends = libxml2
+	depends = boost-libs
+	depends = sdl2
+	depends = freetype2
+	depends = openal
+	depends = libmad
+	depends = libvorbis
+	depends = faad2
+	depends = xvidcore
+	depends = libvpx
+	source = git+https://github.com/xoreos/xoreos.git#tag=v0.0.6
+	sha256sums = 5b0a0fab5d568ba2c39c640cf45d42ddc6b9acac4cca07e1fa5dd3d8e01ce01d
+
+pkgname = xoreos

@@ -1,0 +1,18 @@
+pkgbase = ocaml-gen-git
+	pkgdesc = Iterators for OCaml
+	pkgver = r141.7eb42b1
+	pkgrel = 1
+	url = https://github.com/c-cube/gen/
+	arch = x86_64
+	license = BSD-2-Clause
+	makedepends = ocaml-findlib
+	makedepends = dune
+	depends = ocaml
+	provides = ocaml-gen
+	conflicts = ocaml-gen
+	options = !strip
+	options = !makeflags
+	source = ocaml-gen-git::git+https://github.com/c-cube/gen
+	sha256sums = SKIP
+
+pkgname = ocaml-gen-git

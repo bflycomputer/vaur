@@ -1,0 +1,33 @@
+pkgbase = python-quimb
+	pkgdesc = Quantum information and many-body calculations including tensor networks
+	pkgver = 1.16.0
+	pkgrel = 1
+	url = https://github.com/jcmgray/quimb
+	arch = any
+	license = Apache-2.0
+	checkdepends = python-pytest
+	makedepends = git
+	makedepends = python-build
+	makedepends = python-installer
+	makedepends = python-hatch-vcs
+	makedepends = python-hatchling
+	makedepends = python-wheel
+	depends = python-autoray
+	depends = python-cotengra
+	depends = python-cytoolz
+	depends = python-numba
+	depends = python-numpy
+	depends = python-psutil
+	depends = python-scipy
+	depends = python-tqdm
+	optdepends = python-autograd: support for gradient-based optimizations
+	optdepends = python-cmaes: support for Covariance Matrix Adaptation Evolution Strategy (CMA-ES)
+	optdepends = python-matplotlib: for plotting
+	optdepends = python-mpi4py: support for solvers using MPI
+	optdepends = python-networkx: for computing distances between pairs of qubits
+	optdepends = pyton-plotly: for plotting
+	optdepends = python-pygraphviz: for plotting
+	source = quimb::git+https://github.com/jcmgray/quimb.git#tag=v1.16.0
+	b2sums = d271f1f7c9250e47f17bd2925c4468e68083d47389745d4cc1255a5e22f9d41430d44e1b8c24a079e7ec04b8d5d70562959c51effdb39fd597cfc1efcabce6d6
+
+pkgname = python-quimb

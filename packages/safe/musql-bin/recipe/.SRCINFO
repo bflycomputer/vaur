@@ -1,0 +1,18 @@
+pkgbase = musql-bin
+	pkgdesc = SQLite-compatible SQL, accelerated by columnar storage and a JIT compiler
+	pkgver = 0.9.0
+	pkgrel = 1
+	url = https://github.com/samyfodil/musql
+	arch = x86_64
+	arch = aarch64
+	license = Apache-2.0
+	provides = musqld
+	provides = musql-convert
+	conflicts = musql
+	options = !strip
+	source_x86_64 = musql-x86_64-0.9.0.tgz::https://github.com/samyfodil/musql/releases/download/v0.9.0/musql-linux-amd64.tar.gz
+	sha256sums_x86_64 = c1d4db9d173cfa17a4bcef27a88e4b1008c739625114338b0e8741bfa98e29bb
+	source_aarch64 = musql-aarch64-0.9.0.tgz::https://github.com/samyfodil/musql/releases/download/v0.9.0/musql-linux-arm64.tar.gz
+	sha256sums_aarch64 = 82ba534b088cdc90fef99d132a01890b01d786f4144148765b6158bff9a5065d
+
+pkgname = musql-bin

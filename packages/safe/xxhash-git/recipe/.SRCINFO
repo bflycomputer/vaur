@@ -1,0 +1,19 @@
+pkgbase = xxhash-git
+	pkgdesc = Extremely fast non-cryptographic hash algorithm
+	pkgver = 0.8.3.r145.g136cc1f
+	pkgrel = 2
+	url = https://xxhash.com/
+	arch = i686
+	arch = x86_64
+	license = BSD-2-Clause
+	checkdepends = time
+	checkdepends = valgrind
+	makedepends = git
+	depends = glibc
+	provides = xxhash=0.8.3.r145.g136cc1f
+	provides = libxxhash.so
+	conflicts = xxhash
+	source = git+https://github.com/Cyan4973/xxHash.git
+	sha256sums = SKIP
+
+pkgname = xxhash-git

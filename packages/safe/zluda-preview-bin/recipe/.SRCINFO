@@ -1,0 +1,26 @@
+pkgbase = zluda-preview-bin
+	pkgdesc = CUDA on AMD GPUs (pre-release ZLUDA binary).
+	pkgver = 7.preview.24
+	pkgrel = 1
+	url = https://github.com/vosen/ZLUDA
+	arch = x86_64
+	license = Apache-2.0 OR MIT
+	depends = gcc-libs
+	depends = glibc
+	depends = hip-runtime-amd
+	depends = hipblaslt
+	depends = miopen-hip
+	depends = rocblas
+	depends = rocm-smi-lib
+	provides = zluda
+	conflicts = zluda
+	conflicts = zluda-git
+	conflicts = nvidia-utils
+	options = !strip
+	options = !debug
+	source = zluda-linux-ddfd719e.tar.gz::https://github.com/vosen/ZLUDA/releases/download/v7-preview.24/zluda-linux-ddfd719e.tar.gz
+	source = LICENSE-MIT::https://raw.githubusercontent.com/vosen/ZLUDA/v7-preview.24/LICENSE-MIT
+	sha256sums = 19fa1f6b27ffc4d9ed81c838f2dbd5034d87e5861d7f5fcde6d33bbd6e0222f9
+	sha256sums = 23f18e03dc49df91622fe2a76176497404e46ced8a715d9d2b67a7446571cca3
+
+pkgname = zluda-preview-bin

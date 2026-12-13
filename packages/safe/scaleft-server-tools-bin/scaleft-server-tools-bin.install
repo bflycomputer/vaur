@@ -1,6 +1,0 @@
-# 
-pre_remove() {
-  systemctl --no-reload disable sftd
-  systemctl stop sftd
-}
-

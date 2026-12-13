@@ -1,0 +1,20 @@
+pkgbase = gnome-shell-extension-gnome-clipboard-history-git
+	pkgdesc = Gnome Clipboard History is a Gnome extension that saves what you've copied into an easily accessible, searchable history panel.
+	pkgver = 37.r290.g806d852
+	pkgrel = 1
+	url = https://github.com/SUPERCILEX/gnome-clipboard-history
+	arch = any
+	license = MIT
+	makedepends = git
+	makedepends = zip
+	depends = dconf
+	depends = gnome-shell>=1:48
+	provides = gnome-shell-extension-gnome-clipboard-history
+	conflicts = gnome-shell-extension-gnome-clipboard-history
+	conflicts = gnome-shell-extension-clipboard-history
+	conflicts = gnome-shell-extension-clipboard-indicator-git
+	conflicts = gnome-shell-extension-clipboard-indicator
+	source = gnome-shell-extension-gnome-clipboard-history::git+https://github.com/SUPERCILEX/gnome-clipboard-history.git
+	sha256sums = SKIP
+
+pkgname = gnome-shell-extension-gnome-clipboard-history-git

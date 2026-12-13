@@ -1,6 +1,0 @@
-post_install() {
-    echo "Reloading udev rules for B15F board..."
-    udevadm control --reload-rules
-    udevadm trigger
-    echo "If your B15F board is already plugged in, remove and re-plug it now."
-}

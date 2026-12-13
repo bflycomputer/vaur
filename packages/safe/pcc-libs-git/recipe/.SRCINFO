@@ -1,0 +1,20 @@
+pkgbase = pcc-libs-git
+	pkgdesc = Libraries for the Portable C Compiler.
+	pkgver = 20260208
+	pkgrel = 2
+	url = https://github.com/PortableCC/
+	arch = i686
+	arch = x86_64
+	arch = aarch64
+	arch = pentium4
+	license = BSD-3-Clause
+	makedepends = git
+	provides = pcc-libs
+	conflicts = pcc-libs
+	options = !lto
+	source = pcc-libs-git::git+https://github.com/PortableCC/pcc-libs.git
+	source = license
+	md5sums = SKIP
+	md5sums = 51f6cc02b26af53f26cfe87494ca5c87
+
+pkgname = pcc-libs-git

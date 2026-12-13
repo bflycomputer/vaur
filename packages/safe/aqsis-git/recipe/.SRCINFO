@@ -1,0 +1,21 @@
+pkgbase = aqsis-git
+	pkgdesc = A Pixar RenderMan-compliant REYES renderer
+	pkgver = 20250822.937ead9a
+	pkgrel = 1
+	url = https://github.com/aqsis/aqsis
+	arch = i686
+	arch = x86_64
+	license = GPL3
+	makedepends = boost
+	makedepends = git
+	makedepends = cmake
+	depends = libtiff
+	depends = flex
+	depends = bison
+	depends = zlib
+	depends = libjpeg-turbo
+	depends = openexr
+	source = git+https://github.com/aqsis/aqsis.git
+	md5sums = SKIP
+
+pkgname = aqsis-git

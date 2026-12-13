@@ -1,0 +1,14 @@
+pkgbase = haus-bin
+	pkgdesc = Command-line interface for Home Assistant
+	pkgver = 0.13.0
+	pkgrel = 1
+	url = https://github.com/kevinboss/haus
+	arch = x86_64
+	license = GPL-3.0-or-later
+	provides = haus
+	conflicts = haus
+	options = !strip
+	source_x86_64 = https://github.com/kevinboss/haus/releases/download/v0.13.0/haus-v0.13.0-linux-x64.tar.gz
+	sha256sums_x86_64 = 7018834f3f3c30f18787db5cc0416345ee9bb442bf0a472af2ebcf2104a3617b
+
+pkgname = haus-bin

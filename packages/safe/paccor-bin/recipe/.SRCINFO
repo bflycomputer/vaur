@@ -1,0 +1,24 @@
+pkgbase = paccor-bin
+	pkgdesc = Platform Attribute Certificate Creator: gather components, create, sign and validate TCG Platform Certificates
+	pkgver = 2.0r20
+	pkgrel = 1
+	url = https://github.com/nsacyber/paccor
+	arch = x86_64
+	license = Apache-2.0
+	depends = java-runtime-headless>=25
+	depends = bash
+	depends = gcc-libs
+	optdepends = dmidecode: component collection scripts
+	optdepends = ethtool: network component collection
+	optdepends = jq: component collection scripts
+	optdepends = lshw: component collection scripts
+	optdepends = nvme-cli: NVMe component collection
+	optdepends = tpm2-tools: read the endorsement key (get_ek.sh)
+	provides = paccor
+	conflicts = paccor
+	options = !strip
+	options = !debug
+	source = paccor-2.0r20.zip::https://github.com/nsacyber/paccor/releases/download/v2.0r20/paccor.2.0r20.linux-x64.zip
+	sha256sums = 7337c8fba5d5d7a17286f7c4add5bf1031c0cfeb107a09fd2f42bc9d0fcc1c1d
+
+pkgname = paccor-bin

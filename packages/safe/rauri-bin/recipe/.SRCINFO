@@ -1,0 +1,17 @@
+pkgbase = rauri-bin
+	pkgdesc = A minimal AUR helper written in Rust
+	pkgver = 0.6.0
+	pkgrel = 1
+	url = https://github.com/ognrdrch/rauri
+	arch = x86_64
+	license = MIT
+	depends = pacman
+	depends = git
+	depends = sudo
+	depends = util-linux
+	provides = rauri
+	conflicts = rauri
+	source_x86_64 = rauri-bin-0.6.0.tar.gz::https://github.com/ognrdrch/rauri/releases/download/v0.6.0/rauri-0.6.0-x86_64-unknown-linux-gnu.tar.gz
+	sha256sums_x86_64 = a0b9babbea6823e38b5e3a4ce5d02870b4e114cdfc2cc503ccfd3fb939749cb0
+
+pkgname = rauri-bin

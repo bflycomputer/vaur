@@ -1,0 +1,16 @@
+pkgbase = relaybar-bin
+	pkgdesc = GTK manager for SSH local port forwards
+	pkgver = 0.1.4
+	pkgrel = 1
+	url = https://github.com/skorotkiewicz/RelayBar
+	arch = x86_64
+	license = MIT
+	depends = gtk4
+	depends = openssh
+	provides = relaybar
+	conflicts = relaybar
+	options = !debug
+	source = relaybar-v0.1.4-x86_64-unknown-linux-gnu.tar.gz::https://github.com/skorotkiewicz/RelayBar/releases/download/v0.1.4/relaybar-v0.1.4-x86_64-unknown-linux-gnu.tar.gz
+	sha256sums = d7c6dba82460b4db7fb635de7a5c3cc128cb2c7fa42e7df0f1451633ee8d3f9c
+
+pkgname = relaybar-bin

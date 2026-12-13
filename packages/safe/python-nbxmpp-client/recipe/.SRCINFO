@@ -1,0 +1,24 @@
+pkgbase = python-nbxmpp-client
+	pkgdesc = A small GTK test client to test various ways to connect to a server.
+	pkgver = 2.0.1
+	pkgrel = 1
+	url = https://gitlab.com/gajim/nbxmpp-client
+	arch = any
+	license = MIT
+	makedepends = git
+	makedepends = python
+	makedepends = python-setuptools
+	makedepends = python-build
+	makedepends = python-installer
+	depends = python
+	depends = python-nbxmpp
+	depends = gtksourceview5
+	depends = python-gobject
+	depends = gobject-introspection
+	depends = gtk4
+	depends = libadwaita
+	provides = nbc
+	source = https://gitlab.com/gajim/nbxmpp-client/-/archive/v2.0.1/nbxmpp-client-v2.0.1.tar.gz
+	sha256sums = c31bef5b4205981c0b3b9f18831a3784769522f62ae0f4986188780ceb9cb09f
+
+pkgname = python-nbxmpp-client

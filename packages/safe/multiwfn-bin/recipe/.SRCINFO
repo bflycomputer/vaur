@@ -1,0 +1,16 @@
+pkgbase = multiwfn-bin
+	pkgdesc = A program for realizing electronic wavefunction analysis, stable binary version
+	pkgver = 3.8
+	pkgrel = 1
+	url = http://sobereva.com/multiwfn
+	install = multiwfn-bin.install
+	arch = x86_64
+	license = custom
+	depends = openmotif
+	depends = libglvnd
+	provides = multiwfn
+	backup = etc/Multiwfn/settings.ini
+	source = http://sobereva.com/multiwfn/misc/Multiwfn_3.8_bin_Linux.zip
+	sha256sums = cc1459b938e2fe294693c2f2fe6e22d43ce09809c191fe4cd5b0821213f0132b
+
+pkgname = multiwfn-bin

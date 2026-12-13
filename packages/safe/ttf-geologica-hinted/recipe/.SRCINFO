@@ -1,0 +1,36 @@
+pkgbase = ttf-geologica-hinted
+	pkgdesc = Geologica, a humanist-geometric sans with Sharp/Cursive/Slant/Weight axes, tuned with fonttune (optionally static / Nerd Fonts patched)
+	pkgver = 1.010
+	pkgrel = 10
+	url = https://github.com/googlefonts/geologica
+	arch = any
+	license = OFL-1.1
+	makedepends = git
+	makedepends = python
+	makedepends = python-fonttools
+	makedepends = python-freetype-py
+	makedepends = python-skia-pathops
+	makedepends = fontforge
+	makedepends = parallel
+	makedepends = ttfautohint
+	makedepends = libarchive
+	provides = ttf-geologica
+	conflicts = ttf-geologica
+	noextract = font-patcher-3.5.1.zip
+	options = !strip
+	source = GeologicaVariable.ttf::https://raw.githubusercontent.com/googlefonts/geologica/685f38d7c9e86b0c8530204c97ddcaf6558dd17b/fonts/variable/Geologica%5BCRSV%2CSHRP%2Cslnt%2Cwght%5D.ttf
+	source = OFL.txt::https://raw.githubusercontent.com/googlefonts/geologica/685f38d7c9e86b0c8530204c97ddcaf6558dd17b/OFL.txt
+	source = font-patcher-3.5.1.zip::https://github.com/ryanoasis/nerd-fonts/releases/download/v3.5.1/FontPatcher.zip
+	source = make_ui.py
+	source = measure.py
+	source = 79-geologica-families.conf
+	source = fonttune::git+https://github.com/gaou-piou/fonttune.git#branch=main
+	sha256sums = 9124d9e88ac6c11d761f35241713a51d68e2c4ebedce0edaca834717a00959ec
+	sha256sums = 778186245840aea0e60bec6a46e7fb1442e0cd78e41afeadffcd3e8824b379e0
+	sha256sums = 42bcb32145499a35732274c7fc48deb434ad0d2e0e118f98527c1479c6fa251a
+	sha256sums = 5844c645e7d4f9a445be4ec9c049d2b84fa450efbf0179b47add06533561c478
+	sha256sums = cfc6aa1b72cd6649d102a0a97ad1be0fcfc12476fc75a9d8251b6afd2a724fe1
+	sha256sums = be02c70c77195b258b9333d32c7eabfbc3e19d74232bd4f31e2b1a02d8424f0c
+	sha256sums = SKIP
+
+pkgname = ttf-geologica-hinted

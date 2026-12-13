@@ -1,0 +1,15 @@
+pkgbase = amneziawg-dkms-git
+	pkgdesc = AmneziaWG is a contemporary version of the popular VPN protocol, WireGuard
+	pkgver = r1344.ac946a9
+	pkgrel = 2
+	url = https://github.com/amnezia-vpn/amneziawg-linux-kernel-module
+	arch = any
+	license = GPLv2
+	makedepends = git
+	depends = dkms
+	provides = AMNEZIAWG-MODULE
+	conflicts = amneziawg-linux-kernel-module
+	source = git+https://github.com/amnezia-vpn/amneziawg-linux-kernel-module.git
+	sha256sums = SKIP
+
+pkgname = amneziawg-dkms-git

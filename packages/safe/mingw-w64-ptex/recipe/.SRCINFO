@@ -1,0 +1,19 @@
+pkgbase = mingw-w64-ptex
+	pkgdesc = Per-Face Texture Mapping for Production Rendering (mingw-w64)
+	pkgver = 2.5.4
+	pkgrel = 1
+	url = http://ptex.us/
+	arch = any
+	license = BSD-3-Clause
+	checkdepends = mingw-w64-wine
+	checkdepends = dos2unix
+	makedepends = mingw-w64-cmake
+	depends = mingw-w64-zlib
+	depends = mingw-w64-libdeflate
+	options = !strip
+	options = !buildflags
+	options = staticlibs
+	source = ptex-2.5.4.tar.gz::https://github.com/wdas/ptex/archive/v2.5.4.tar.gz
+	sha256sums = 435c116ea5bbe6f0054f8227e204d255b2d91bf35786b007c77a894c729c1fbc
+
+pkgname = mingw-w64-ptex

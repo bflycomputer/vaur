@@ -1,0 +1,23 @@
+pkgbase = bitcoin-knots
+	pkgdesc = enhanced Bitcoin node/wallet software
+	pkgver = 29.5.1.knots20260508
+	pkgrel = 1
+	url = https://bitcoinknots.org
+	arch = x86_64
+	groups = bitcoin
+	license = MIT
+	checkdepends = python3
+	makedepends = boost
+	makedepends = cmake
+	depends = gcc-libs
+	depends = sqlite
+	depends = libevent
+	depends = glibc
+	conflicts = bitcoin
+	options = !debug
+	backup = etc/bitcoin/bitcoin.conf
+	source = https://bitcoinknots.org/files/29.x/29.5.1.knots20260508/bitcoin-29.5.1.knots20260508.tar.gz
+	validpgpkeys = 1A3E761F19D2CC7785C5502EA291A2C45D0C504A
+	sha256sums = e77ae84fd7c460102ad09f95fe3174a4d1ccbcde3f10885f36c02fc91ea8a45c
+
+pkgname = bitcoin-knots

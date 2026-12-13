@@ -1,0 +1,16 @@
+pkgbase = mingw-w64-opus
+	pkgdesc = Codec designed for interactive speech and audio transmission over the Internet (mingw-w64)
+	pkgver = 1.6.1
+	pkgrel = 1
+	url = https://www.opus-codec.org
+	arch = any
+	license = BSD-3-Clause
+	makedepends = mingw-w64-configure
+	depends = mingw-w64-crt
+	options = staticlibs
+	options = !strip
+	options = !buildflags
+	source = https://downloads.xiph.org/releases/opus/opus-1.6.1.tar.gz
+	b2sums = dda8fb4e30e5f22d2b37616902892dcc715a2886150ab54f67d61a90c60a03afee05fb7b56a0d88355db007bb4d72c8bd6de3d874a49767318a5bba115b1a613
+
+pkgname = mingw-w64-opus

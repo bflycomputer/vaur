@@ -1,0 +1,21 @@
+pkgbase = tatayoyoh-deezer-tui-bin
+	pkgdesc = Deezer music TUI with included background player
+	pkgver = 1.22.0
+	pkgrel = 1
+	url = https://github.com/Tatayoyoh/deezer-tui
+	arch = x86_64
+	arch = aarch64
+	license = WTFPL
+	depends = alsa-lib
+	depends = glibc
+	depends = libgcc
+	depends = openssl-3
+	provides = tatayoyoh-deezer-tui
+	conflicts = tatayoyoh-deezer-tui
+	options = !debug
+	source_x86_64 = tatayoyoh-deezer-tui-bin-1.22.0-x86_64::https://github.com/Tatayoyoh/deezer-tui/releases/download/v1.22.0/deezer-tui-linux-x86_64
+	sha256sums_x86_64 = 2b21f8828e9ab0440fc810aaf327d89dab91e91a4d5cc5a2ebbf0615469ac647
+	source_aarch64 = tatayoyoh-deezer-tui-bin-1.22.0-aarch64::https://github.com/Tatayoyoh/deezer-tui/releases/download/v1.22.0/deezer-tui-linux-aarch64
+	sha256sums_aarch64 = 91f9aef1e97f3036d9999bc7d9cd6d0c3302956f04aa58b612e388fb0ccd6db5
+
+pkgname = tatayoyoh-deezer-tui-bin

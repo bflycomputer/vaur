@@ -1,0 +1,23 @@
+pkgbase = astroimagej-bin
+	pkgdesc = A simple and powerful tool for astronomical image analysis and precise photometry.
+	pkgver = 6.0.8.00
+	pkgrel = 1
+	url = https://github.com/AstroImageJ/astroimagej
+	arch = x86_64
+	license = GPL
+	depends = alsa-lib
+	depends = glibc
+	depends = libx11
+	depends = libxext
+	depends = libxi
+	depends = libxrender
+	depends = libxtst
+	provides = astroimagej=6.0.8.00
+	conflicts = astroimagej
+	options = !strip
+	source = AstroImageJ-6.0.8.00-linux-x64.tgz::https://github.com/AstroImageJ/astroimagej/releases/download/6.0.8.00/AstroImageJ-6.0.8.00-linux-x64.tgz
+	source = astroimagej.desktop
+	sha256sums = af4a09d2d01d5a6a510200fdf971d251a782b14a5874d24298f747b74acb2869
+	sha256sums = af13f0eae5cd27d52dc2a8a2fb574840feafc0ca7d6c7c983bb0123485e0ca8b
+
+pkgname = astroimagej-bin

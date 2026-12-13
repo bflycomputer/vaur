@@ -1,0 +1,25 @@
+pkgbase = graphene-term-bin
+	pkgdesc = A modern, GPU-accelerated terminal emulator for Linux
+	pkgver = 0.7.0
+	pkgrel = 1
+	url = https://github.com/marmotz/graphene-term
+	arch = x86_64
+	license = MIT OR Apache-2.0
+	depends = glibc
+	depends = libgcc
+	depends = libglvnd
+	depends = libx11
+	depends = libxcursor
+	depends = libxi
+	depends = libxkbcommon
+	depends = libxkbcommon-x11
+	depends = wayland
+	optdepends = vulkan-icd-loader: Vulkan rendering backend
+	provides = graphene-term
+	conflicts = graphene-term
+	options = !debug
+	options = !strip
+	source = graphene-v0.7.0-x86_64-linux-gnu.tar.gz::https://github.com/marmotz/graphene-term/releases/download/v0.7.0/graphene-v0.7.0-x86_64-linux-gnu.tar.gz
+	sha256sums = a33549d04f418c4b331091b83d9f81cca077b3fcf039353dd7af9b2ab5058e2c
+
+pkgname = graphene-term-bin

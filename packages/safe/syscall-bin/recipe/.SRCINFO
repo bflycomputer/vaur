@@ -1,0 +1,17 @@
+pkgbase = syscall-bin
+	pkgdesc = Look up Linux syscalls from your terminal
+	pkgver = 0.2.2
+	pkgrel = 1
+	url = https://github.com/guitmz/syscall
+	arch = x86_64
+	arch = aarch64
+	license = MIT
+	provides = syscall
+	conflicts = syscall
+	options = !strip
+	source_x86_64 = syscall-x86_64-0.2.2.tgz::https://github.com/guitmz/syscall/releases/download/v0.2.2/syscall_v0.2.2_linux_amd64.tar.gz
+	sha256sums_x86_64 = 74b8f86337ca2111176287f8fcc7ca5c19b571f22904500ff59a335884514168
+	source_aarch64 = syscall-aarch64-0.2.2.tgz::https://github.com/guitmz/syscall/releases/download/v0.2.2/syscall_v0.2.2_linux_arm64.tar.gz
+	sha256sums_aarch64 = 2897c77c6b79fa3c24944e8fc28e530e1974372014ddc4c15632a157cda058f2
+
+pkgname = syscall-bin

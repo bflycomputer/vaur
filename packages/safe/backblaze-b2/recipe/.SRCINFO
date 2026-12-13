@@ -1,0 +1,27 @@
+pkgbase = backblaze-b2
+	pkgdesc = Backblaze B2 Command Line Client
+	pkgver = 5.0.4
+	pkgrel = 1
+	url = https://github.com/Backblaze/B2_Command_Line_Tool
+	arch = any
+	license = MIT
+	makedepends = python-build
+	makedepends = python-installer
+	makedepends = python-hatchling
+	makedepends = python-hatch-vcs
+	makedepends = python-wheel
+	depends = python
+	depends = python-argcomplete<4
+	depends = python-arrow
+	depends = python-b2sdk
+	depends = python-docutils
+	depends = python-class-registry
+	depends = python-rst2ansi
+	depends = python-tabulate
+	depends = python-tqdm
+	depends = python-platformdirs
+	depends = python-pydantic
+	source = https://github.com/Backblaze/B2_Command_Line_Tool/releases/download/v5.0.4/b2-5.0.4.tar.gz
+	sha256sums = cdb66732a0118ec7bcc0298211d387451cea14f6349544dbc7d6ec3d17e0bde9
+
+pkgname = backblaze-b2

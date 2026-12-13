@@ -1,0 +1,17 @@
+pkgbase = ruby-multi_xml
+	pkgdesc = Provides swappable XML backends utilizing LibXML, Nokogiri, Ox, or REXML.
+	pkgver = 0.8.1
+	pkgrel = 1
+	url = https://github.com/sferik/multi_xml
+	arch = any
+	license = MIT
+	checkdepends = ruby-rake
+	checkdepends = ruby-bundler
+	checkdepends = ruby-rdoc
+	checkdepends = ruby-rubocop
+	makedepends = git
+	depends = ruby
+	source = multi_xml-0.8.1::git+https://github.com/sferik/multi_xml#tag=v0.8.1
+	sha256sums = 2b5061a1119cbd4243bd1745bf3a3072a825c0e08e4e1d8622a33981589553f5
+
+pkgname = ruby-multi_xml

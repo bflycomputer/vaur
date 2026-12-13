@@ -1,0 +1,17 @@
+pkgbase = deletor
+	pkgdesc = Manage and delete files efficiently with an interactive TUI and scriptable CLI.
+	pkgver = 2.0.0
+	pkgrel = 1
+	url = https://github.com/pashkov256/deletor
+	arch = i686
+	arch = x86_64
+	arch = aarch64
+	license = MIT
+	makedepends = go
+	depends = glibc
+	options = strip
+	options = buildflags
+	source = https://github.com/pashkov256/deletor/archive/refs/tags/2.0.0.tar.gz
+	sha256sums = 6bd2c548fc85f0e7896bf2324ffd4b31248a6d78a2ae6d7405f3e229c4fb5f81
+
+pkgname = deletor

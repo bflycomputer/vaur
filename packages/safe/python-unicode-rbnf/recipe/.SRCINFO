@@ -1,0 +1,17 @@
+pkgbase = python-unicode-rbnf
+	pkgdesc = A pure Python implementation of ICU's rule-based number format engine
+	pkgver = 2.5.2
+	pkgrel = 1
+	url = https://github.com/rhasspy/unicode-rbnf
+	arch = any
+	license = MIT
+	makedepends = git
+	makedepends = python-pytest
+	makedepends = python-installer
+	makedepends = python-setuptools
+	makedepends = python-wheel
+	depends = python
+	source = python-unicode-rbnf-2.5.2::git+https://github.com/rhasspy/unicode-rbnf.git#tag=v2.5.2
+	sha256sums = 024a00dc9dd751d17423d9e91f8647702124ad802cd92b5cfc77a7ff8167ceec
+
+pkgname = python-unicode-rbnf

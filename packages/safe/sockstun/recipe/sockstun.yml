@@ -1,0 +1,21 @@
+tunnel:
+  name: tun0
+  mtu: 8500
+  multi-queue: true
+  ipv4: '198.18.0.1'
+  ipv6: 'fc00::1'
+
+socks5:
+  port: 1080
+  address: 127.0.0.1
+  udp: 'udp'
+# udp-address: ''
+# username: ''
+# password: ''
+
+#mapdns:
+# address: 198.18.0.2
+# port: 53
+# network: 100.64.0.0
+# netmask: 255.192.0.0
+# cache-size: 10000

@@ -1,0 +1,22 @@
+pkgbase = qtarcan-git
+	pkgdesc = Qt platform abstraction platform plugin for Arcan
+	pkgver = 0.1.r0.g0990848
+	pkgrel = 1
+	url = https://codeberg.org/vimpostor/qtarcan
+	install = qtarcan.install
+	arch = i686
+	arch = x86_64
+	license = LGPL3
+	license = GPL2
+	license = GPL3
+	makedepends = git
+	makedepends = cmake
+	makedepends = ninja
+	makedepends = pkgconf
+	depends = arcan
+	depends = qt5-base
+	depends = qt6-base
+	source = git+https://codeberg.org/vimpostor/qtarcan.git
+	md5sums = SKIP
+
+pkgname = qtarcan-git

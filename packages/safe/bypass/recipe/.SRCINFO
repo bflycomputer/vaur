@@ -1,0 +1,17 @@
+pkgbase = bypass
+	pkgdesc = Modern terminal secrets manager compatible with KeePass vaults
+	pkgver = 0.5.0
+	pkgrel = 1
+	url = https://github.com/yaroshevych/bypass
+	arch = x86_64
+	arch = aarch64
+	license = MIT
+	makedepends = make
+	makedepends = go
+	depends = keepassxc
+	provides = bypass
+	options = !strip
+	source = bypass-0.5.0.tgz::https://github.com/yaroshevych/bypass/archive/v0.5.0.tar.gz
+	sha256sums = 8db058e8f50201bdd28a370d75338d87840f79934639e78d736e8a773906e86e
+
+pkgname = bypass

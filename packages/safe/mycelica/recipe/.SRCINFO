@@ -1,0 +1,20 @@
+pkgbase = mycelica
+	pkgdesc = Visual knowledge graph for connected thinking
+	pkgver = 0.9.0
+	pkgrel = 1
+	url = https://github.com/Ekats/Mycelica
+	arch = x86_64
+	license = AGPL-3.0-or-later
+	makedepends = rust
+	makedepends = cargo
+	makedepends = npm
+	makedepends = nodejs
+	depends = webkit2gtk-4.1
+	depends = gtk3
+	depends = openssl
+	depends = sqlite
+	depends = zstd
+	source = mycelica-0.9.0.tar.gz::https://github.com/Ekats/Mycelica/archive/refs/tags/v0.9.0.tar.gz
+	sha256sums = SKIP
+
+pkgname = mycelica

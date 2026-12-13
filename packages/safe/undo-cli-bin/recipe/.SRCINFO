@@ -1,0 +1,20 @@
+pkgbase = undo-cli-bin
+	pkgdesc = Revert what the last shell command did to the filesystem
+	pkgver = 0.3.0
+	pkgrel = 1
+	url = https://undo.edaywalid.com
+	license = MIT
+	optdepends = zsh: shell hook
+	optdepends = bash: shell hook
+	optdepends = fish: shell hook
+	depends = glibc
+	conflicts = undo-cli
+	provides = undo-cli
+	arch = aarch64
+	source_aarch64 = https://github.com/edaywalid/undo/releases/download/v0.3.0/undo_0.3.0_linux_arm64.tar.gz
+	sha256sums_aarch64 = 902f345c86d38d3ec63d0b84fbb7ff191ddbcecdec08b48e4bcf0c14b197c62b
+	arch = x86_64
+	source_x86_64 = https://github.com/edaywalid/undo/releases/download/v0.3.0/undo_0.3.0_linux_amd64.tar.gz
+	sha256sums_x86_64 = 78e19c58a75241880eff38832dd3f0a63c346d10e6e7a9fdf4f82cdca585476d
+	
+pkgname = undo-cli-bin

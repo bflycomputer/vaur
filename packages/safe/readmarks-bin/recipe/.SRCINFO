@@ -1,0 +1,19 @@
+pkgbase = readmarks-bin
+	pkgdesc = TUI RSS Reader and Bookmarker
+	pkgver = 0.3.2
+	pkgrel = 1
+	url = https://github.com/adsellor/readmarks
+	arch = x86_64
+	arch = aarch64
+	license = Unlincense
+	provides = readmarks
+	conflicts = readmarks
+	options = !strip
+	source = README-0.3.2.md::https://raw.githubusercontent.com/adsellor/readmarks/v0.3.2/README.md
+	sha256sums = ded6537c1e401a8316ab891b179aaeec5e8579869a2ad2a0061ae51fd3904292
+	source_x86_64 = readmarks-x86_64-0.3.2::https://github.com/adsellor/readmarks/releases/download/v0.3.2/readmarks-linux-x86_64
+	sha256sums_x86_64 = 912dfaecf4b8df9773e6e908093e519fd6336af66c69c51a4fa4e03d13af1ba3
+	source_aarch64 = readmarks-aarch64-0.3.2::https://github.com/adsellor/readmarks/releases/download/v0.3.2/readmarks-linux-aarch64
+	sha256sums_aarch64 = 5f7767941f28b170e3ed4f892e47233570b50a4c5c0cbea29e2e7efff4d1406d
+
+pkgname = readmarks-bin

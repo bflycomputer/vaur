@@ -1,0 +1,14 @@
+pkgbase = gz-cmake5
+	pkgdesc = A set of CMake modules that are used by the C++-based Gazebo projects.
+	pkgver = 5.2.0
+	pkgrel = 1
+	url = https://github.com/gazebosim/gz-cmake
+	arch = any
+	license = Apache-2.0
+	makedepends = cmake
+	makedepends = doxygen
+	provides = gz-cmake=5
+	source = https://github.com/gazebosim/gz-cmake/archive/gz-cmake5_5.2.0.tar.gz
+	sha256sums = 7537f4a110eecee76883b357a47425173ce3f3b6c814cb97737f53ddbb948e9f
+
+pkgname = gz-cmake5

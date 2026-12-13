@@ -1,0 +1,24 @@
+pkgbase = r-annmap
+	pkgdesc = Genome annotation and visualisation package pertaining to Affymetrix arrays and NGS analysis.
+	pkgver = 1.56.0
+	pkgrel = 1
+	url = https://bioconductor.org/packages/annmap
+	arch = any
+	license = GPL
+	depends = r
+	depends = r-biobase
+	depends = r-biocgenerics
+	depends = r-dbi
+	depends = r-digest
+	depends = r-genefilter
+	depends = r-genomicranges
+	depends = r-iranges
+	depends = r-rmysql
+	depends = r-rsamtools
+	optdepends = r-gviz
+	optdepends = r-rjson
+	optdepends = r-runit
+	source = https://bioconductor.org/packages/release/bioc/src/contrib/annmap_1.56.0.tar.gz
+	sha256sums = 27ec5340938e7e1ddf01348b4cd762f5e02e53f33832fdcc9795104652520be7
+
+pkgname = r-annmap

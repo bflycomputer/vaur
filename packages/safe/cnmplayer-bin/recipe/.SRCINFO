@@ -1,0 +1,24 @@
+pkgbase = cnmplayer-bin
+	pkgdesc = A terminal-based Netease cloud music player with spectrum visualizer, lyrics support. (Prebuilt binary)
+	pkgver = 1.0.0
+	pkgrel = 1
+	url = https://github.com/professor-lee/CNMPlayer
+	arch = x86_64
+	arch = aarch64
+	license = AGPL-3.0-only
+	depends = alsa-lib
+	depends = chafa
+	depends = glib2
+	depends = openssl
+	depends = pipewire
+	optdepends = ttf-nerd-fonts-symbols: For icons and spectrum visualizer
+	optdepends = ttf-jetbrains-mono-nerd: Recommended monospace font
+	provides = cnmplayer=1.0.0
+	conflicts = cnmplayer
+	conflicts = cnmplayer-git
+	source_x86_64 = cnmplayer-bin-1.0.0-x86_64.tar.xz::https://github.com/professor-lee/CNMPlayer/releases/download/v1.0.0/CNMPlayer_v1.0.0_linux_amd64.tar.xz
+	sha256sums_x86_64 = 13c972649e0f0ff0e899879c341523a6dd1f3446cc9548eab0acb5c62438c8ae
+	source_aarch64 = cnmplayer-bin-1.0.0-aarch64.tar.xz::https://github.com/professor-lee/CNMPlayer/releases/download/v1.0.0/CNMPlayer_v1.0.0_linux_aarch64.tar.xz
+	sha256sums_aarch64 = 6957b61b8ea39c93e235243c2b731d4943045160d4f612a7808fc122cabd9736
+
+pkgname = cnmplayer-bin

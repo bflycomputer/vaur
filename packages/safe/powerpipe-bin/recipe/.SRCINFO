@@ -1,0 +1,14 @@
+pkgbase = powerpipe-bin
+	pkgdesc = Powerpipe
+	pkgver = 1.9.2
+	pkgrel = 1
+	url = https://github.com/turbot/powerpipe
+	arch = x86_64
+	license = AGPL-3.0-only
+	depends = gcc-libs
+	depends = glibc
+	provides = powerpipe
+	source = powerpipe-1.9.2-1.tgz::https://github.com/turbot/powerpipe/releases/download/v1.9.2/powerpipe.linux.amd64.tar.gz
+	sha256sums = 2817b01e06e88b9cf055177846cf841b8ee21633376ef10aae054498499b08ad
+
+pkgname = powerpipe-bin

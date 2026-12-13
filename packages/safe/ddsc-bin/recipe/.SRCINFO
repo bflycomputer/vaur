@@ -1,0 +1,25 @@
+pkgbase = ddsc-bin
+	pkgdesc = Dynamic Discord Rich Presence based on active COSMIC windows
+	pkgver = 1.7.0
+	pkgrel = 1
+	url = https://github.com/Veridian-Zenith/DDS
+	arch = x86_64
+	license = MIT
+	depends = glibc
+	provides = ddsc
+	conflicts = ddsc
+	conflicts = ddsc-git
+	source = https://github.com/Veridian-Zenith/DDS/releases/download/v1.7.0/ddsc
+	source = https://github.com/Veridian-Zenith/DDS/raw/v1.7.0/scripts/discord-monitor.sh
+	source = https://github.com/Veridian-Zenith/DDS/raw/v1.7.0/scripts/discord-monitor-cosmic.service
+	source = https://github.com/Veridian-Zenith/DDS/raw/v1.7.0/common/src/config/default-config-cosmic.json
+	source = https://github.com/Veridian-Zenith/DDS/raw/v1.7.0/cosmic/autostart/ddsc.desktop
+	source = https://github.com/Veridian-Zenith/DDS/raw/v1.7.0/LICENSE
+	sha256sums = 99e8fe794e3f50d43772927ee173b14e92f12d85db69ee033729a106aaa4fdc3
+	sha256sums = bd009eb28a8e0c26545fe2bf759a6c87e26fe723fd2405f8e20521b706c75a31
+	sha256sums = df1e9be7517b2b8fa4a6dbda394442aaeabfc4172cd6b8bd3ae3e849f2305ce1
+	sha256sums = d247615508c3775e0a7344fa59d9977e2ad13069258fad5060feafbf084f3cfc
+	sha256sums = 6bd7c10894f764c065147fb2ab60eeca5b66eb9978e5bf3297297757e21d4c1b
+	sha256sums = 8403fb944ff1dd22b77466e452b807393834371a9deada0b62d281d8db62ec81
+
+pkgname = ddsc-bin

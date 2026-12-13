@@ -1,0 +1,17 @@
+pkgbase = python-cplot
+	pkgdesc = Plot complex functions
+	pkgver = 0.10.1
+	pkgrel = 1
+	url = https://github.com/nschloe/cplot
+	arch = any
+	license = GPL3
+	checkdepends = python-pytest-codeblocks
+	checkdepends = python-networkx
+	makedepends = python-setuptools
+	depends = python-matplotx
+	depends = python-npx
+	optdepends = python-pyvista: for create an unstructured grid
+	source = cplot-0.10.1.tar.gz::https://github.com/nschloe/cplot/archive/v0.10.1.tar.gz
+	sha512sums = e2ff8a23102f6308bc1b2e4328b9e3421d97ef4dd86a3e10af1e7a6ea884b7c3e184e25afb082bbcd39db7867bae197b605aa765e97a2d9399c40b0080956395
+
+pkgname = python-cplot

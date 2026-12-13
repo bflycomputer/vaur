@@ -1,0 +1,23 @@
+pkgbase = monsoon-git
+	pkgdesc = bittorrent client (daemon + cli + tui) built on libtorrent-rasterbar
+	pkgver = r201.7c8bd8b
+	pkgrel = 1
+	url = https://gitlab.com/5unekku/monsoon
+	install = monsoon.install
+	arch = any
+	license = GPL-3.0-only
+	makedepends = git
+	makedepends = rust
+	makedepends = boost
+	makedepends = clang
+	depends = libtorrent-rasterbar
+	depends = gcc-libs
+	depends = glibc
+	depends = curl
+	optdepends = systemd: user service included — enable with: systemctl --user enable --now monsoon
+	provides = monsoon
+	options = !lto
+	source = monsoon-git::git+https://gitlab.com/5unekku/monsoon.git
+	sha256sums = SKIP
+
+pkgname = monsoon-git

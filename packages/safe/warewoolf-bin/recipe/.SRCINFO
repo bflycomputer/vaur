@@ -1,0 +1,20 @@
+pkgbase = warewoolf-bin
+	pkgdesc = A novel-writing system/rich text editor designed to be usable without a mouse.
+	pkgver = 3.1.1
+	pkgrel = 1
+	url = https://github.com/brsloan/warewoolf
+	arch = x86_64
+	license = MIT
+	depends = gtk3
+	depends = libnotify
+	depends = nss
+	depends = libxtst
+	depends = xdg-utils
+	depends = at-spi2-core
+	depends = libdrm
+	depends = libxcb
+	depends = trash-cli
+	source = https://github.com/brsloan/warewoolf/releases/download/v3.1.1/warewoolf_3.1.1_amd64.deb
+	sha256sums = e26891be8b654a137b71abb104de4efcfcf75af384d9e8a10d1de3cdbf000ee0
+
+pkgname = warewoolf-bin

@@ -1,0 +1,19 @@
+pkgbase = coreutils-arch
+	pkgdesc = GNU arch command (from coreutils)
+	pkgver = 9.9
+	pkgrel = 1
+	url = https://www.gnu.org/software/coreutils/coreutils.html
+	arch = x86_64
+	license = GPL-3.0-or-later
+	makedepends = gettext
+	makedepends = gperf
+	makedepends = gzip
+	makedepends = perl
+	makedepends = rsync
+	makedepends = tar
+	makedepends = texinfo
+	depends = coreutils
+	source = https://ftp.gnu.org/gnu/coreutils/coreutils-9.9.tar.xz
+	sha256sums = 19bcb6ca867183c57d77155eae946c5eced88183143b45ca51ad7d26c628ca75
+
+pkgname = coreutils-arch

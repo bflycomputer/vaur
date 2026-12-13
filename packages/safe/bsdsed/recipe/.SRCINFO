@@ -1,0 +1,17 @@
+pkgbase = bsdsed
+	pkgdesc = BSD variant of sed
+	pkgver = 15.2.0
+	pkgrel = 1
+	url = https://github.com/freebsd/freebsd-src/tree/main/usr.bin/sed
+	arch = x86_64
+	license = BSD-2-Clause-Views
+	makedepends = git
+	depends = glibc
+	source = Makefile
+	source = errc.c
+	source = linux_compat.h
+	sha256sums = 114e071da238fab0730ce2aea5ad9ad9473aa48a8cde36b1ff9b472e5b2f3513
+	sha256sums = ffa4df0805e86b6298758b0abd4857b189d2d8b4df0de510376efd064a3d5e64
+	sha256sums = 64c848535ea2af835c1cf3b24a0843408bc4ecd542ff660f023fe9413d6888c2
+
+pkgname = bsdsed

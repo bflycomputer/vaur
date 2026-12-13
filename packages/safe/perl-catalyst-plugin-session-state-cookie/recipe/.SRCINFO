@@ -1,0 +1,22 @@
+pkgbase = perl-catalyst-plugin-session-state-cookie
+	pkgdesc = Maintain session IDs using cookies.
+	pkgver = 0.18
+	pkgrel = 1
+	url = https://metacpan.org/release/HAARG/Catalyst-Plugin-Session-State-Cookie-0.18
+	arch = any
+	license = Artistic-1.0-Perl OR GPL-1.0-or-later
+	checkdepends = perl-catalyst-runtime
+	checkdepends = perl-http-cookies
+	checkdepends = perl-test-simple
+	makedepends = perl-extutils-makemaker
+	depends = perl
+	depends = perl-catalyst-plugin-session>=0.27
+	depends = perl-catalyst-runtime>=5.80005
+	depends = perl-moose
+	depends = perl-mro-compat
+	depends = perl-namespace-autoclean
+	options = !emptydirs
+	source = https://cpan.metacpan.org/authors/id/H/HA/HAARG/Catalyst-Plugin-Session-State-Cookie-0.18.tar.gz
+	sha256sums = e9b1c7b2b96c194f87a5f77e1449717077c70ffc67a4bfc29f026c9ee2e07bea
+
+pkgname = perl-catalyst-plugin-session-state-cookie

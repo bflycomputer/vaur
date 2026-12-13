@@ -1,0 +1,22 @@
+pkgbase = quillscribe
+	pkgdesc = Beautiful Voice-to-Text Transcription App with local and cloud speech-to-text support
+	pkgver = 0.3.26
+	pkgrel = 1
+	url = https://github.com/theguy000/QuillScribe
+	arch = x86_64
+	license = MIT
+	makedepends = rust
+	makedepends = cargo
+	makedepends = cmake
+	makedepends = clang
+	makedepends = patchelf
+	makedepends = librsvg
+	depends = hicolor-icon-theme
+	depends = alsa-lib
+	depends = libgl
+	depends = dbus
+	options = !lto
+	source = quillscribe-0.3.26.tar.gz::https://github.com/theguy000/QuillScribe/archive/refs/tags/v0.3.26.tar.gz
+	sha256sums = 5428b2cec487b4268fd8333a7a48b58c8b6cb10f0d6c7ce59391e57461ddbb6f
+
+pkgname = quillscribe

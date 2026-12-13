@@ -1,0 +1,18 @@
+pkgbase = perl-mojo-jwt
+	pkgdesc = JSON Web Token the Mojo way
+	pkgver = 1.02
+	pkgrel = 1
+	url = https://metacpan.org/release/Mojo-JWT
+	arch = any
+	license = PerlArtistic
+	license = GPL
+	makedepends = perl-module-build-tiny
+	depends = perl-cryptx>=0.029
+	depends = perl-mojolicious>=5.00
+	depends = perl>=5.010
+	options = !emptydirs
+	source = http://search.cpan.org/CPAN/authors/id/J/JB/JBERGER/Mojo-JWT-1.02.tar.gz
+	md5sums = f29d2bdc255c4f4f1bd16bf3a11a3446
+	sha512sums = 6120d9f990948893bfd00a418a6e92b4997e7b6829b19a4746e2bbe30408ca55621114be2e7cb4fed29cc438bd1d45030ec5aec8638fe42799c58705c35b63b9
+
+pkgname = perl-mojo-jwt

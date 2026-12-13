@@ -1,0 +1,17 @@
+pkgbase = python-re2
+	pkgdesc = RE2 Python bindings
+	pkgver = 1.1.20251105
+	pkgrel = 1
+	url = https://github.com/google/re2
+	arch = any
+	license = BSD
+	makedepends = python-setuptools
+	makedepends = python-wheel
+	makedepends = python-build
+	makedepends = pybind11
+	makedepends = python-installer
+	depends = re2>=1:20240501-1
+	source = https://files.pythonhosted.org/packages/source/g/google_re2/google_re2-1.1.20251105.tar.gz
+	sha256sums = 1db14a292ee8303b91e91e7c37e05ac17d3c467f29416c79ac70a78be3e65bda
+
+pkgname = python-re2

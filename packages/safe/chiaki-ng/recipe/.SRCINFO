@@ -1,0 +1,44 @@
+pkgbase = chiaki-ng
+	pkgdesc = Free and Open Source PlayStation Remote Play Client
+	pkgver = 1.10.1
+	pkgrel = 1
+	url = https://streetpea.github.io/chiaki-ng/
+	arch = i686
+	arch = x86_64
+	license = LicenseRef-AGPL-3.0-only-OpenSSL
+	makedepends = git
+	makedepends = cmake
+	makedepends = python-protobuf
+	makedepends = python-setuptools
+	makedepends = vulkan-headers
+	depends = curl
+	depends = ffmpeg
+	depends = fftw
+	depends = glibc
+	depends = hicolor-icon-theme
+	depends = hidapi
+	depends = json-c
+	depends = libevent
+	depends = libgcc
+	depends = libplacebo
+	depends = libstdc++
+	depends = miniupnpc
+	depends = openssl
+	depends = opus
+	depends = qt6-base
+	depends = qt6-declarative
+	depends = qt6-svg
+	depends = qt6-webengine
+	depends = sdl2
+	depends = speexdsp
+	optdepends = intel-media-driver: vaapi backend for Intel GPUs [>= Broadwell]
+	optdepends = libva-intel-driver: vaapi backend for Intel GPUs [<= Haswell]
+	optdepends = libva-vdpau-driver: vaapi backend for Nvidia and AMD GPUs
+	optdepends = libva-mesa-driver: alternative vaapi backend for AMD GPUs
+	provides = chiaki
+	conflicts = chiaki
+	source = git+https://github.com/streetpea/chiaki-ng.git?signed#commit=f30da0a
+	validpgpkeys = 609B7D18288DF6E62624B0694569A5F4961E8ED9
+	sha256sums = 99280fb53e88e313dda370d1590f5d10b20236572220e1d75069550a6c4dc46a
+
+pkgname = chiaki-ng

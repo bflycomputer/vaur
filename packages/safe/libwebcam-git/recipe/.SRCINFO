@@ -1,0 +1,18 @@
+pkgbase = libwebcam-git
+	pkgdesc = A library that is designed to simplify the development of webcam applications
+	pkgver = 0.2.5.r2.g0233106
+	pkgrel = 2
+	url = http://sourceforge.net/projects/libwebcam/
+	arch = i686
+	arch = x86_64
+	license = GPL3
+	makedepends = cmake
+	makedepends = linux-headers
+	makedepends = git
+	depends = libxml2
+	source = libwebcam-git::git+http://git.code.sf.net/p/libwebcam/code
+	source = fix_path.patch
+	sha512sums = SKIP
+	sha512sums = f2b24ceb3f552678284a291a5eb28ea345d905796588a1251dbaff681cfba7331f4d6a4591070483dfcc60e960a3e03891bfd2cf71a19c02ed82786592e3deb4
+
+pkgname = libwebcam-git

@@ -1,0 +1,20 @@
+pkgbase = restic-exporter
+	pkgdesc = Prometheus exporter for the Restic backup system
+	pkgver = 2.1.2
+	pkgrel = 1
+	url = https://github.com/ngosang/restic-exporter
+	arch = x86_64
+	arch = aarch64
+	license = MIT
+	makedepends = python-build
+	makedepends = python-installer
+	makedepends = python-setuptools
+	makedepends = python-mock
+	makedepends = python-pytest
+	depends = python-prometheus_client
+	depends = restic
+	backup = etc/prometheus/prometheus-restic-exporter.env
+	source = restic-exporter-2.1.2.tar.gz::https://codeload.github.com/ngosang/restic-exporter/tar.gz/refs/tags/2.1.2
+	sha256sums = cc1b1259d5e7c3fcff596aaf07e66ea707760107f2fe25685c1631687507bed7
+
+pkgname = prometheus-restic-exporter

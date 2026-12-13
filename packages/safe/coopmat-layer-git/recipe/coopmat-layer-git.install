@@ -1,0 +1,8 @@
+post_install() {
+  echo "ENABLE with: ENABLE_COOPMAT_LAYER=1"
+  echo "DISABLE with: DISABLE_COOPMAT_LAYER=1"
+}
+
+post_upgrade() {
+  post_install
+}

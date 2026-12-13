@@ -1,0 +1,22 @@
+pkgbase = cloudreve
+	pkgdesc = Self-hosted file management and sharing system, supports multiple storage providers
+	pkgver = 4.20.0
+	pkgrel = 1
+	url = https://github.com/cloudreve/Cloudreve
+	arch = x86_64
+	license = GPL-3.0-only
+	makedepends = go
+	makedepends = git
+	makedepends = goreleaser
+	makedepends = yarn
+	makedepends = zip
+	provides = cloudreve
+	backup = etc/cloudreve/config.ini
+	source = git+https://github.com/cloudreve/Cloudreve.git#tag=4.20.0
+	source = cloudreve.service
+	source = config.ini
+	sha256sums = 465e6f99d4cca1e36d2ae860c2fc5eb76b89bfa331a7427e9f3ca4d3410d850a
+	sha256sums = e188c3197d148ac54245ab1bad2eae4b4a560499abcf75d71dae172ff7e24751
+	sha256sums = 3145bf311d7ae94a1f00a8c78df08240fa95668d1a8eb3981ffd7fca3b70535a
+
+pkgname = cloudreve

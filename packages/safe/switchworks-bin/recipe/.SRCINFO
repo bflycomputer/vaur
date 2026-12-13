@@ -1,0 +1,21 @@
+pkgbase = switchworks-bin
+	pkgdesc = Control plane for coding agents across your machines (swk, tray icon, systemd units) (Pre-compiled Binary)
+	pkgver = 0.1.8
+	pkgrel = 1
+	url = https://github.com/jm2/switchworks
+	arch = x86_64
+	arch = aarch64
+	license = GPL-3.0-or-later
+	license = OFL-1.1
+	depends = hicolor-icon-theme
+	optdepends = gnome-shell-extension-appindicator: tray icon on GNOME
+	provides = switchworks=0.1.8
+	conflicts = switchworks
+	options = !strip
+	options = !debug
+	source_x86_64 = switchworks-0.1.8-amd64.deb::https://github.com/jm2/switchworks/releases/download/v0.1.8/switchworks-amd64.deb
+	sha256sums_x86_64 = d02634a665fd9aa093b67bbcb1e1cb66c5a2d533786a5fae7ff191afc4887a60
+	source_aarch64 = switchworks-0.1.8-arm64.deb::https://github.com/jm2/switchworks/releases/download/v0.1.8/switchworks-arm64.deb
+	sha256sums_aarch64 = bba92d68060d27c82a9121fb2b8f1e5980bdb3a651e1913d1316583051b4a128
+
+pkgname = switchworks-bin

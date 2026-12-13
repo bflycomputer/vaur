@@ -1,0 +1,15 @@
+pkgbase = kanesumi-runtime
+	pkgdesc = Kanesumi runtime resources: UI translations and version stamp (data only)
+	pkgver = 0.2.1
+	pkgrel = 1
+	url = https://github.com/ProjectArcturius/Kanesumi
+	arch = any
+	license = Apache-2.0
+	depends = noto-fonts
+	depends = noto-fonts-cjk
+	optdepends = xdg-desktop-portal: file chooser, open URI and appearance settings (portal frontend)
+	optdepends = xdg-desktop-portal-gtk: generic backend when the desktop does not ship one (portal backend)
+	source = kanesumi-runtime-0.2.1.tar.gz::https://github.com/ProjectArcturius/Kanesumi/archive/refs/tags/v0.2.1.tar.gz
+	sha256sums = 32b96be732e28dea1b53cc186155d50d6b2ad0192aeb3497c49401c86c2ef515
+
+pkgname = kanesumi-runtime

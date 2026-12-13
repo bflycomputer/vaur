@@ -1,0 +1,25 @@
+pkgbase = zyfun-bin
+	pkgdesc = Cross-platform desktop video resource player, free high value.(Prebuilt version.Use system-wide electron)跨平台桌面端视频资源播放器,免费高颜值
+	pkgver = 3.4.7
+	pkgrel = 1
+	url = https://github.com/Hiram-Wong/zyfun
+	arch = aarch
+	arch = x86_64
+	license = AGPL-3.0-only
+	depends = electron41
+	depends = python
+	depends = python-requests
+	depends = python-lxml
+	depends = python-pycryptodome
+	provides = zyfun-3.4.7
+	conflicts = zyfun
+	conflicts = zy-player
+	conflicts = zyplayer
+	source = zyfun.sh
+	sha256sums = a774c2f54fbbeeaac3cefc0f7250796d30c86d27f0fd40b7eaf9c0fdb021623d
+	source_aarch = zyfun-3.4.7-aarch.rpm::https://github.com/Hiram-Wong/zyfun/releases/download/v3.4.7/zyfun-linux-3.4.7-aarch64.rpm
+	sha256sums_aarch = d287503ca5edfffac7b6206c3cf1ce75c1ffedbcdc8e232a032204b2c99711de
+	source_x86_64 = zyfun-3.4.7-x86_64.rpm::https://github.com/Hiram-Wong/zyfun/releases/download/v3.4.7/zyfun-linux-3.4.7-x86_64.rpm
+	sha256sums_x86_64 = 9d171a0f7b65c2006c1a536b2fe2ef441c19284287cb0934ed2ce19c7f98065c
+
+pkgname = zyfun-bin

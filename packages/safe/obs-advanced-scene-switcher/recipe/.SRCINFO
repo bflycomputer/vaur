@@ -1,0 +1,50 @@
+pkgbase = obs-advanced-scene-switcher
+	pkgdesc = An automated scene switcher for OBS Studio
+	pkgver = 1.37.2
+	pkgrel = 1
+	url = https://obsproject.com/forum/resources/advanced-scene-switcher.395/
+	arch = x86_64
+	arch = aarch64
+	license = GPL-2.0-or-later
+	makedepends = cmake
+	makedepends = git
+	makedepends = asio
+	makedepends = curl
+	makedepends = libxss
+	makedepends = libxtst
+	makedepends = websocketpp
+	makedepends = nlohmann-json
+	makedepends = simde
+	makedepends = cpp-httplib>=0.63.0
+	makedepends = jsoncons>=1.10.0
+	makedepends = boost
+	makedepends = libpipewire
+	makedepends = readerwriterqueue
+	depends = obs-studio>=31.1.1
+	depends = glibc
+	depends = gcc-libs
+	depends = alsa-lib
+	depends = jack
+	depends = leptonica
+	depends = procps-ng
+	depends = libx11
+	depends = opencv
+	depends = qt6-base
+	depends = tesseract
+	depends = paho-mqtt-cpp
+	depends = paho-mqtt-c
+	depends = libusb
+	depends = openssl
+	depends = whisper-cpp>=1.9.5
+	optdepends = curl: remote file access
+	optdepends = libxss: X screensaver related features
+	optdepends = libxtst: X key press related features
+	optdepends = libpipewire: PipeWire MIDI backend
+	source = obs-advanced-scene-switcher::git+https://github.com/WarmUpTill/SceneSwitcher.git#commit=6b8e666d5826d3c0784d2bd16c1d309b296f1b7b
+	source = system-libraries.patch
+	source = libremidi::git+https://github.com/celtera/libremidi.git#commit=e9d3851b4e97ef6ef1d465d9a8983a96a290c6c7
+	sha256sums = SKIP
+	sha256sums = bfc5140adf59cbe403a7c28d9e5eec974ebebfd8032779d8e925b65a034bafa1
+	sha256sums = SKIP
+
+pkgname = obs-advanced-scene-switcher

@@ -1,0 +1,18 @@
+pkgbase = negpy-bin
+	pkgdesc = Tool for processing film negatives
+	pkgver = 0.71.1
+	pkgrel = 1
+	url = https://github.com/marcinz606/NegPy
+	arch = x86_64
+	license = GPL-3.0-only
+	depends = hicolor-icon-theme
+	optdepends = sane: film scanners with SANE support
+	optdepends = libgphoto2: tethered camera capture
+	optdepends = libusb: USB transport for scanners
+	provides = negpy
+	options = !strip
+	options = !debug
+	source = NegPy-0.71.1-x86_64.AppImage::https://github.com/marcinz606/NegPy/releases/download/0.71.1/NegPy-0.71.1-x86_64.AppImage
+	sha256sums = 4854c3b13aa9539ba2522aea63f04ef83619ed5f36f35d63d70256d997d83969
+
+pkgname = negpy-bin

@@ -1,0 +1,24 @@
+pkgbase = r-heatmaps
+	pkgdesc = Flexible Heatmaps for Functional Genomics and Sequence Features
+	pkgver = 1.37.0
+	pkgrel = 1
+	url = https://bioconductor.org/packages/heatmaps
+	arch = any
+	license = Artistic2.0
+	depends = r
+	depends = r-biocgenerics
+	depends = r-biostrings
+	depends = r-ebimage
+	depends = r-genomeinfodb
+	depends = r-genomicranges
+	depends = r-iranges
+	depends = r-plotrix
+	depends = r-rcolorbrewer
+	optdepends = r-bsgenome.drerio.ucsc.danrer7
+	optdepends = r-knitr
+	optdepends = r-rmarkdown
+	optdepends = r-testthat
+	source = https://bioconductor.org/packages/release/bioc/src/contrib/heatmaps_1.37.0.tar.gz
+	sha256sums = 9943e268695db30ec957e27d467f895d3256fc3edce5c61d98ff6799607f5c7d
+
+pkgname = r-heatmaps

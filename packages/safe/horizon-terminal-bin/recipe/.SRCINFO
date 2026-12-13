@@ -1,0 +1,26 @@
+pkgbase = horizon-terminal-bin
+	pkgdesc = GPU-accelerated terminal board that puts all your sessions on an infinite canvas
+	pkgver = 0.2.6
+	pkgrel = 1
+	url = https://github.com/peters/horizon
+	arch = x86_64
+	license = MIT
+	provides = horizon-terminal
+	conflicts = horizon-terminal
+	options = !strip
+	source = horizon-linux-x64.tar.gz::https://github.com/peters/horizon/releases/download/v0.2.6/horizon-linux-x64.tar.gz
+	source = horizon.desktop::https://github.com/peters/horizon/raw/refs/tags/v0.2.6/packaging/linux/horizon.desktop
+	source = horizon-64.png::https://github.com/peters/horizon/raw/refs/tags/v0.2.6/assets/icons/icon-64.png
+	source = horizon-128.png::https://github.com/peters/horizon/raw/refs/tags/v0.2.6/assets/icons/icon-128.png
+	source = horizon-256.png::https://github.com/peters/horizon/raw/refs/tags/v0.2.6/assets/icons/icon-256.png
+	source = horizon-512.png::https://github.com/peters/horizon/raw/refs/tags/v0.2.6/assets/icons/icon-512.png
+	source = horizon.svg::https://github.com/peters/horizon/raw/refs/tags/v0.2.6/assets/icons/logo.svg
+	sha256sums = 5002f78e4e1ef7583487fc5735d13e462e31a432f9f087a3948f0b641216a39b
+	sha256sums = cd243e063b827ac762feab1e234df11f6a691b0e416adc21ba51be7345e4e1d0
+	sha256sums = 44a0975cc255d3c3e53dbaa550ff5d17e4ae55838e1229355063f92e2692a6bf
+	sha256sums = ca979d75edf8da828d9b1a1d27d847ef7eea6e13dfd51289a094ef29d26d8ba8
+	sha256sums = 7096d5d3db3caa18cbc904dc5b36bce33c2ac2421852f7ed30ae48e096ec3946
+	sha256sums = 4f4e67c14c0e922e4d6414d8585245e1b995711d7c2d07b3e938867cdb5526c6
+	sha256sums = 3a1c63d497cc2ac70e9654e6cf9aa564cb8dd6d0a2670e35c25792ac0cf23c80
+
+pkgname = horizon-terminal-bin

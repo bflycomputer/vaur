@@ -1,0 +1,20 @@
+pkgbase = che-bin
+	pkgdesc = 💥 Blazing fast terminal file manager written in Rust, based on async I/O with true dual panel mode
+	pkgver = 26.12.09
+	pkgrel = 1
+	url = https://github.com/aroum/che
+	arch = x86_64
+	arch = aarch64
+	license = MIT
+	depends = glibc
+	depends = libgcc
+	provides = che
+	provides = ch
+	conflicts = che
+	options = !strip
+	source_x86_64 = che-x86_64-26.12.09.zip::https://github.com/aroum/che/releases/download/v26.12.09/che-v26.12.09-x86_64-unknown-linux-gnu.zip
+	sha256sums_x86_64 = 8e3019f74f02d52ef77062dd0f1ea2840821dd27768ddbbde3cdd374bb352fa6
+	source_aarch64 = che-aarch64-26.12.09.zip::https://github.com/aroum/che/releases/download/v26.12.09/che-v26.12.09-aarch64-unknown-linux-gnu.zip
+	sha256sums_aarch64 = 583458122f6fe94fd5e4ad9abbf8809de447556cc52729d962e18469dcbe0b7a
+
+pkgname = che-bin

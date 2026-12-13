@@ -1,0 +1,20 @@
+pkgbase = materialcraft
+	pkgdesc = vibe coded clean-room reimplementation of Adobe Substance Designer
+	pkgver = 0.3.0
+	pkgrel = 1
+	url = https://getartcraft.com/apps/materialcraft
+	arch = x86_64
+	license = MIT
+	license = Apache-2.0
+	makedepends = cargo
+	depends = glibc
+	depends = hicolor-icon-theme
+	depends = libgcc
+	source = https://github.com/storytold/materialcraft/archive/refs/tags/v0.3.0/materialcraft-0.3.0.tar.gz
+	sha256sums = 4a6775625d1933fb34297a8b3c89ff6451e92cea8dc6ee3e1afc021bf106438e
+
+pkgname = materialcraft
+	depends = glibc
+	depends = hicolor-icon-theme
+	depends = libgcc
+	depends = libgcc_s.so

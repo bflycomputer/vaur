@@ -1,0 +1,18 @@
+pkgbase = gpx-viewer
+	pkgdesc = Simple tool to visualize tracks and waypoints stored in a gpx file
+	pkgver = 0.5.0
+	pkgrel = 2
+	url = https://blog.sarine.nl/tag/gpxviewer/
+	arch = x86_64
+	license = GPL
+	makedepends = meson
+	makedepends = vala
+	makedepends = git
+	depends = gdl
+	depends = libchamplain
+	source = git+https://github.com/DaveDavenport/gpx-viewer#tag=0.5.0
+	source = format-security.patch
+	sha256sums = 9003e388db2884ac66fcccc97e4b7b259b3203d8dd240531710ff2206314c0e7
+	sha256sums = b50bdf5c28460a198a81bf9a836d78b5d1474dd9162c1ef5479454203a7beb87
+
+pkgname = gpx-viewer

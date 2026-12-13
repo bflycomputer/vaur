@@ -1,0 +1,21 @@
+pkgbase = hyprlayer-server-bin
+	pkgdesc = Hyprlayer runtime as a headless server, reached over a local socket or SSH
+	pkgver = 0.9.6
+	pkgrel = 1
+	url = https://brightblock.ai/hyprlayer
+	arch = x86_64
+	license = LicenseRef-proprietary
+	depends = git
+	optdepends = claude-code: run Claude Code agent sessions
+	optdepends = github-cli: PR status and publishing
+	optdepends = hyprlayer: thoughts and project management the runtime shells out to
+	provides = hyprlayer-server
+	conflicts = hyprlayer-server
+	options = !strip
+	options = !debug
+	source = hyprlayer-server-x86_64-unknown-linux-gnu-0.9.6::https://github.com/BrightBlock/hyprlayer-app/releases/download/server-v0.9.6/hyprlayer-server-x86_64-unknown-linux-gnu
+	source = hyprlayer-server.service
+	sha256sums = db5f12f06aec0d83762e074616bf5059ead046ee2e79289870aff70a6d02b880
+	sha256sums = e578119d5152948b1ba56576c36825d63bce9ad1266e1c8ac661365cd597adae
+
+pkgname = hyprlayer-server-bin

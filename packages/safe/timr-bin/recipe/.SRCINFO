@@ -1,0 +1,20 @@
+pkgbase = timr-bin
+	pkgdesc = A TUI to organize your time: Pomodoro, Countdown, Timer
+	pkgver = 1.12.0
+	pkgrel = 1
+	url = https://github.com/sectore/timr-tui
+	arch = x86_64
+	license = MIT
+	makedepends = help2man
+	provides = timr
+	conflicts = timr
+	source = LICENSE-1.12.0::https://raw.githubusercontent.com/sectore/timr-tui/v1.12.0/LICENSE
+	source = README-1.12.0::https://raw.githubusercontent.com/sectore/timr-tui/v1.12.0/README.md
+	source = CHANGELOG-1.12.0::https://raw.githubusercontent.com/sectore/timr-tui/v1.12.0/CHANGELOG.md
+	sha256sums = 5e7fe81a6c6ac0a3050262e875a98def21bd3ef20eaad1e760f22f7e41af6fb8
+	sha256sums = 09e49bf10c06a5191fb0ff21e44404fe0a026b241192580902a86c456ea1a9d7
+	sha256sums = 69a31b61f873ace980509ec7c067ac36bd73b68cb1b93cb3c6e187fef5046cc4
+	source_x86_64 = https://github.com/sectore/timr-tui/releases/download/v1.12.0/timr-tui-1.12.0-linux_x86_64.tar.gz
+	sha256sums_x86_64 = 8b4efce28e3427a407c9f05435438186b74ec21b26c2f3ddcb91efeaef55952b
+
+pkgname = timr-bin

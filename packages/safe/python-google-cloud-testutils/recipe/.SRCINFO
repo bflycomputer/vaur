@@ -1,0 +1,18 @@
+pkgbase = python-google-cloud-testutils
+	pkgdesc = Collection of testing tools used in Python client libraries for Google APIs
+	pkgver = 1.10.1
+	pkgrel = 1
+	url = https://github.com/googleapis/google-cloud-python/tree/main/packages/google-cloud-testutils
+	arch = any
+	license = Apache-2.0
+	makedepends = python-setuptools
+	makedepends = python-build
+	makedepends = python-installer
+	makedepends = python-wheel
+	depends = python-google-auth
+	depends = python-click
+	depends = python-packaging
+	source = python-google-cloud-testutils-1.10.1.tar.gz::https://files.pythonhosted.org/packages/source/g/google_cloud_testutils/google_cloud_testutils-1.10.1.tar.gz
+	sha256sums = 5888da360bbad1cd5ede2ba285db4d579931d09f7389b2bcc9917995dddb2806
+
+pkgname = python-google-cloud-testutils

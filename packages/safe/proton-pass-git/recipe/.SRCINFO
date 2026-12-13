@@ -1,0 +1,26 @@
+pkgbase = proton-pass-git
+	pkgdesc = Proton official password manager
+	pkgver = 1.36.1.r59198.g0fa8804
+	pkgrel = 1
+	url = https://proton.me/pass
+	arch = x86_64
+	license = GPL-3.0-or-later
+	makedepends = git
+	makedepends = jq
+	makedepends = nodejs-lts-jod
+	makedepends = npm
+	makedepends = rustup
+	makedepends = yarn
+	depends = bash
+	depends = electron39
+	depends = hicolor-icon-theme
+	provides = proton-pass
+	conflicts = proton-pass
+	source = ProtonWebClients::git+https://github.com/ProtonMail/WebClients.git
+	source = proton-pass.desktop
+	source = proton-pass.sh
+	b2sums = SKIP
+	b2sums = 8c98df9532c76667ee88211be72b14b233f9fb84e921bfb045ae6f9d74dc314489a9917452246018c1923e9d99fb5e195cf137f656e1f1d17bd8d22f9369c054
+	b2sums = 9d30272588cb239c81c8cf91385cbde044701cb8eccb884be2e51b3248a15a93f10e2eccdde732c041564a80a1feb8a23c91a90ea9651a3dd448e5540d4e2570
+
+pkgname = proton-pass-git

@@ -1,0 +1,26 @@
+pkgbase = imagine-git
+	pkgdesc = PNG/JPEG/WebP/AVIF optimization app
+	pkgver = 0.9.0.r3.gd2a062c
+	pkgrel = 1
+	url = https://github.com/xianfei/Imagine-plus
+	install = imagine.install
+	arch = x86_64
+	license = MIT
+	makedepends = nodejs
+	makedepends = npm
+	makedepends = imagemagick
+	makedepends = git
+	depends = electron
+	depends = libjpeg-turbo
+	provides = imagine
+	conflicts = imagine
+	source = git+https://github.com/xianfei/Imagine-plus.git#branch=master
+	source = imagine.sh
+	source = imagine.desktop
+	source = imagine.install
+	sha512sums = SKIP
+	sha512sums = 1b3f1a1fe486d5703ff99e8c45800e36b6fe9a1c4e2700953db76d26b00d5031f481c8351a9d16e1bc35f05a8e85eb91fc342e4f358c1391d9af16c42fa390be
+	sha512sums = 46632e6688d9b7f64357635d2b5e701193f6bd617ebeea3eda0e7fd84dd9074df2d8a48092f60178b75dcfac1a9e4e00e351d707b1876aa58b621193f5c0d025
+	sha512sums = 815bd0648c4b9403cce83bf6ff4480b1c072afc593cf2ee2eee076b1075bd5703f85308eee55c51a87642bd2a73353d50bbdc20cb13fc4417eade3ff3f380ffb
+
+pkgname = imagine-git

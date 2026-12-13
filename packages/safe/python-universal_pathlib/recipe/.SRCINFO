@@ -1,0 +1,17 @@
+pkgbase = python-universal_pathlib
+	pkgdesc = pathlib api extended to use fsspec backends
+	pkgver = 0.3.11
+	pkgrel = 1
+	url = https://github.com/fsspec/universal_pathlib
+	arch = any
+	license = MIT
+	makedepends = python-build
+	makedepends = python-installer
+	makedepends = python-wheel
+	makedepends = python-setuptools-scm
+	depends = python
+	depends = python-fsspec
+	source = https://files.pythonhosted.org/packages/source/u/universal_pathlib/universal_pathlib-0.3.11.tar.gz
+	sha256sums = 097c3542596a55e3dfef6f97c0c90a0665280c378c35c4eeed6f8917c8819eb7
+
+pkgname = python-universal_pathlib

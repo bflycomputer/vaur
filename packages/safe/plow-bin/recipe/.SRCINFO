@@ -1,0 +1,16 @@
+pkgbase = plow-bin
+	pkgdesc = A high-performance HTTP benchmarking tool that includes a real-time web UI and terminal display.(Prebuilt version)
+	pkgver = 1.4.0
+	pkgrel = 1
+	url = https://github.com/six-ddc/plow
+	arch = aarch64
+	arch = x86_64
+	license = Apache-2.0
+	provides = plow=1.4.0
+	conflicts = plow
+	source_aarch64 = plow-1.4.0-aarch64.rpm::https://github.com/six-ddc/plow/releases/download/v1.4.0/plow_1.4.0_linux_arm64.rpm
+	sha256sums_aarch64 = 56646a0403433b9fd3cefdcead868116929d69991074b39ee164171d0840863a
+	source_x86_64 = plow-1.4.0-x86_64.rpm::https://github.com/six-ddc/plow/releases/download/v1.4.0/plow_1.4.0_linux_amd64.rpm
+	sha256sums_x86_64 = da21041cae51be1e1f1c3eb49c19e4491e1483834724ae5f0373e5991fc08ce2
+
+pkgname = plow-bin

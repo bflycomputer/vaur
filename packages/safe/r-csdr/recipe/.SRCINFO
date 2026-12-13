@@ -1,0 +1,24 @@
+pkgbase = r-csdr
+	pkgdesc = Differential gene co-expression
+	pkgver = 1.20.0
+	pkgrel = 1
+	url = https://bioconductor.org/packages/csdR
+	arch = x86_64
+	license = GPL
+	depends = r
+	depends = r-glue
+	depends = r-matrixstats
+	depends = r-rcpp
+	depends = r-rhpcblasctl
+	depends = r-wgcna
+	optdepends = r-biocstyle
+	optdepends = r-dplyr
+	optdepends = r-igraph
+	optdepends = r-knitr
+	optdepends = r-magrittr
+	optdepends = r-rmarkdown
+	optdepends = r-testthat
+	source = https://bioconductor.org/packages/release/bioc/src/contrib/csdR_1.20.0.tar.gz
+	sha256sums = 66fa9c3d1e405afac142b0ce269123ceec6f6b038cd172b10f36fadc3d8454ee
+
+pkgname = r-csdr

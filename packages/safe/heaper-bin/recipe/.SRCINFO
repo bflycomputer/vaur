@@ -1,0 +1,18 @@
+pkgbase = heaper-bin
+	pkgdesc = Your files deserve their story
+	pkgver = 16.18.0
+	pkgrel = 1
+	url = https://heaper.de/
+	arch = x86_64
+	license = unknown
+	depends = fuse2
+	noextract = heaper-bin-16.18.0.AppImage
+	options = !strip
+	source = heaper-bin-16.18.0.AppImage::https://github.com/JanLunge/heaper-releases/releases/download/v16.18.0/Heaper-16.18.0-x86_64.AppImage
+	source = heaper.sh
+	source = heaper.desktop
+	sha256sums = b810a3a367f71b35600edcd40f8dda2b434b3cdc5821e2219d5db04d62ced38d
+	sha256sums = 882d4689f2e4f28857ad6d1ed39f69a87ae5e2e5b69f973094306291703fe9a5
+	sha256sums = 22a32e412696d5be061d27ba43f07bc925e9f2fa835e52e377b710826a7371fd
+
+pkgname = heaper-bin

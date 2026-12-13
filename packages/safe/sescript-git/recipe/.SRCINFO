@@ -1,0 +1,16 @@
+pkgbase = sescript-git
+	pkgdesc = compiles scheme-like s-expressions to ecmascript/javascript
+	pkgver = 94
+	pkgrel = 1
+	url = https://github.com/sph-mn/sescript.git
+	arch = any
+	license = GPL3
+	makedepends = git
+	depends = guile
+	depends = sph-lib
+	provides = sescript
+	conflicts = sescript
+	source = sescript::git+https://github.com/sph-mn/sescript.git
+	sha256sums = SKIP
+
+pkgname = sescript-git

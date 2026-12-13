@@ -1,0 +1,17 @@
+pkgbase = r-birewire
+	pkgdesc = High-performing routines for the randomization of a bipartite graph (or a binary event matrix), undirected and directed signed graph preserving degree distribution (or marginal totals)
+	pkgver = 3.41.0
+	pkgrel = 1
+	url = https://bioconductor.org/packages/BiRewire
+	arch = x86_64
+	license = GPL
+	depends = r
+	depends = r-igraph
+	depends = r-rtsne
+	depends = r-slam
+	optdepends = r-biocgenerics
+	optdepends = r-runit
+	source = https://bioconductor.org/packages/release/bioc/src/contrib/BiRewire_3.41.0.tar.gz
+	sha256sums = 9b2c310e945e3632726d9126cffe189115d348b3349a194a3c3f094d816d93a1
+
+pkgname = r-birewire

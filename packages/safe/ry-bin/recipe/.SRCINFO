@@ -1,0 +1,22 @@
+pkgbase = ry-bin
+	pkgdesc = A fast static checker for the R language, written in Rust
+	pkgver = 0.15.1
+	pkgrel = 1
+	url = https://github.com/sims1253/ry
+	arch = x86_64
+	arch = aarch64
+	license = MIT
+	depends = glibc
+	depends = libgcc
+	conflicts = ry
+	options = !debug
+	source = LICENSE-0.15.1::https://raw.githubusercontent.com/sims1253/ry/v0.15.1/LICENSE
+	sha256sums = 353fb9a55ca9189ff5f2b6a5a1484c38fa2e7dde5494a21de8361f6fe2cf9cbe
+	source_x86_64 = ry-bin-0.15.1-x86_64.tar.gz::https://github.com/sims1253/ry/releases/download/v0.15.1/ry-cli-x86_64-unknown-linux-gnu.tar.gz
+	provides_x86_64 = ry=0.15.1
+	sha256sums_x86_64 = 0acd4a2ce4ad1ff01879792b21e92eadbae27a93ee89a55a94c075d6dc70f076
+	source_aarch64 = ry-bin-0.15.1-aarch64.tar.gz::https://github.com/sims1253/ry/releases/download/v0.15.1/ry-cli-aarch64-unknown-linux-gnu.tar.gz
+	provides_aarch64 = ry=0.15.1
+	sha256sums_aarch64 = 4c8c175bf3ff55811fbecf18bb8a885b1e118a8eec3e0df4dd145bc38a19ebb0
+
+pkgname = ry-bin

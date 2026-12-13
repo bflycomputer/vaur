@@ -1,0 +1,32 @@
+pkgbase = eitri-bin
+	pkgdesc = A workspace for your own Neovim: coding agents, rendered Markdown and terminals, tiled in one window (prebuilt binaries; builds its own sidecar on install)
+	pkgver = 0.4.0
+	pkgrel = 1
+	url = https://github.com/HunterGrey-cyber/eitri
+	arch = x86_64
+	license = MIT
+	license = Apache-2.0
+	license = LGPL-3.0-only
+	license = MPL-2.0
+	license = LicenseRef-Anthropic-Claude-Agent-SDK
+	makedepends = curl
+	makedepends = tar
+	depends = gtk4
+	depends = webkitgtk-6.0
+	depends = glibc
+	depends = gcc-libs
+	optdepends = neovim: the editor (any nvim >= 0.11 on PATH)
+	optdepends = claude-code: the Claude Code CLI the panel drives
+	optdepends = noto-fonts: the ⏵⏵ mode glyph
+	optdepends = neovide: eitri split
+	provides = eitri
+	conflicts = eitri
+	options = !strip
+	source = eitri-0.4.0-x86_64-linux.tar.gz::https://github.com/HunterGrey-cyber/eitri/releases/download/v0.4.0/eitri-0.4.0-x86_64-linux.tar.gz
+	source = verdandi-0de7cbf-source.tar.gz::https://github.com/HunterGrey-cyber/eitri/releases/download/v0.4.0/verdandi-0de7cbf-source.tar.gz
+	source = node-v22.23.2-linux-x64.tar.xz::https://nodejs.org/dist/v22.23.2/node-v22.23.2-linux-x64.tar.xz
+	sha256sums = 4bdf060d506ca7af4b1b8031f1bb634e490e51bfd85435c5b9ff82715ee189b7
+	sha256sums = a15e9ee4c3d653a0f85d1cf1bd736694785d428d72e6610aea3411fe9eac9ed3
+	sha256sums = d60acfe00a2932254bb0ad20e01b0d74397a0875595de719654b214f4b03f307
+
+pkgname = eitri-bin

@@ -1,0 +1,23 @@
+pkgbase = mainline-arch
+	pkgdesc = Tool to install and manage mainline kernels from the Arch Linux Archive
+	pkgver = 1.7.0
+	pkgrel = 1
+	url = https://github.com/johnpetersa19/mainline_arch
+	arch = x86_64
+	license = GPL3
+	makedepends = meson
+	makedepends = ninja
+	makedepends = vala
+	depends = gtk4
+	depends = libadwaita
+	depends = vte3
+	depends = json-glib
+	depends = libgee
+	depends = aria2
+	depends = libsoup3
+	depends = libx11
+	conflicts = mainline
+	source = mainline-arch-1.7.0.tar.gz::https://github.com/johnpetersa19/mainline_arch/archive/refs/tags/1.7.0.tar.gz
+	sha256sums = 4d5c9fc87517f3203bbaee259806608bc8d5e72e84a1d2bca01fbe1b63e8a352
+
+pkgname = mainline-arch

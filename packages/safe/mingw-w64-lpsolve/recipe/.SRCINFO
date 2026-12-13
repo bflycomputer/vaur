@@ -1,0 +1,20 @@
+pkgbase = mingw-w64-lpsolve
+	pkgdesc = a Mixed Integer Linear Programming (MILP) solver (mingw-w64)
+	pkgver = 5.5.2.14
+	pkgrel = 1
+	url = https://lp-solve.github.io/
+	arch = any
+	license = LGPL-2.1-or-later
+	license = GPL-2.0-or-later WITH Bison-exception-2.2
+	license = BSD-3-Clause
+	makedepends = mingw-w64-cmake
+	depends = mingw-w64-crt
+	options = !strip
+	options = !buildflags
+	options = staticlibs
+	source = https://github.com/lp-solve/lp_solve/releases/download/5.5.2.14/lp_solve_5.5.2.14_source.tar.gz
+	source = lpsolve-CMakeLists.txt
+	sha256sums = a4bbdc881128bdbe920a38e134c9add5db47f9aa814a0a018ba940b0f3c278c3
+	sha256sums = SKIP
+
+pkgname = mingw-w64-lpsolve

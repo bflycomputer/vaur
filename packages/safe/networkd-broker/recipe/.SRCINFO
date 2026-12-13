@@ -1,0 +1,14 @@
+pkgbase = networkd-broker
+	pkgdesc = An event broker daemon for systemd-networkd
+	pkgver = 1.4.0
+	pkgrel = 1
+	url = https://github.com/bpetlert/networkd-broker
+	arch = x86_64
+	license = GPL-3.0-or-later
+	makedepends = cargo
+	depends = dbus
+	options = !lto
+	source = networkd-broker-1.4.0.tar.gz::https://github.com/bpetlert/networkd-broker/archive/1.4.0.tar.gz
+	b2sums = 461e589b951b989aadbfca4c49add78a661d00120b27c410b29003dc29d0fcfe178212867aa893c8615b32e864a59aaef9e5b6f01b854284b7125c703610de9e
+
+pkgname = networkd-broker

@@ -1,0 +1,41 @@
+pkgbase = gdk-pixbuf2-noglycin
+	pkgdesc = An image loading library, without glycin
+	pkgver = 2.44.8
+	pkgrel = 1
+	url = https://gitlab.gnome.org/GNOME/gdk-pixbuf
+	arch = x86_64
+	license = LGPL-2.0-or-later
+	makedepends = gi-docgen
+	makedepends = git
+	makedepends = glib2-devel
+	makedepends = gobject-introspection
+	makedepends = meson
+	makedepends = python-docutils
+	depends = glib2
+	depends = glibc
+	depends = libjpeg-turbo
+	depends = libpng
+	depends = libtiff
+	depends = shared-mime-info
+	source = git+https://gitlab.gnome.org/GNOME/gdk-pixbuf.git#tag=2.44.8
+	source = gdk-pixbuf-query-loaders.hook
+	b2sums = d553cb0654965cb153cd38385d39d6edafc5b9890661a7fce14713d40f53129057c4ba81970774bd449029a52aa3b06033a22dc9cfe5c263eb87f35095251340
+	b2sums = 4f355d2059b4ca21ea1c26d0ff8696206ee28cc06564bc5a3bbbff44b5146df2eb52bee91f02a1129b582db8e78bb5b6824ee4080d8df6a0aaf7b6db018caf31
+
+pkgname = gdk-pixbuf2-noglycin
+	install = gdk-pixbuf2-noglycin.install
+	optdepends = libheif: Load .avif, .heic and .heif
+	optdepends = libjxl: Load .jxl
+	optdepends = libopenraw: Load .arw, .cr2, .crw, .dng, .erf, .mrw, .nef, .orf, .pef and .raf
+	optdepends = librsvg: Load .svg, .svgz and .svg.gz
+	optdepends = libwmf: Load .apm and .wmf
+	optdepends = webp-pixbuf-loader: Load .webp
+	provides = libgdk_pixbuf-2.0.so
+	provides = gdk-pixbuf2
+	conflicts = gdk-pixbuf2
+
+pkgname = gdk-pixbuf2-noglycin-docs
+	pkgdesc = An image loading library, without glycin (documentation)
+	depends = 
+	provides = gdk-pixbuf2-docs
+	conflicts = gdk-pixbuf2-docs

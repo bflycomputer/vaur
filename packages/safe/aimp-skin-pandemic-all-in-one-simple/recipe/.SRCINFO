@@ -1,0 +1,17 @@
+pkgbase = aimp-skin-pandemic-all-in-one-simple
+	pkgdesc = AIMP skin: Pandemic All-In-One Simple v1.71 (by Tarik)
+	pkgver = 20261014
+	pkgrel = 1
+	url = https://github.com/badcast/aimpskins
+	arch = any
+	license = custom
+	groups = AIMP_Skins
+	makedepends = libarchive
+	depends = aimp
+	noextract = aimp-skin-pandemic-all-in-one-simple-187.archive
+	options = !strip
+	options = !debug
+	source = aimp-skin-pandemic-all-in-one-simple-187.archive::https://aimp.ru/?do=catalog.download&id=187
+	sha256sums = SKIP
+
+pkgname = aimp-skin-pandemic-all-in-one-simple

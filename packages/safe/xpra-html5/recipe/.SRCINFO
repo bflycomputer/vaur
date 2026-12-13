@@ -1,0 +1,17 @@
+pkgbase = xpra-html5
+	pkgdesc = HTML5 client for Xpra
+	pkgver = 20
+	pkgrel = 1
+	url = https://github.com/Xpra-org/xpra-html5
+	arch = x86_64
+	license = MPL-2.0
+	makedepends = git
+	makedepends = python
+	makedepends = brotli
+	makedepends = gzip
+	makedepends = uglify-js
+	conflicts = xpra-html5-git
+	source = xpra-html5-20.tar.gz::https://github.com/Xpra-org/xpra-html5/archive/refs/tags/v20.tar.gz
+	sha256sums = fe710c3df84c34a55fdde21f8eda82437ef9fe457fcc0bf1ff6f138ab6b4ab3d
+
+pkgname = xpra-html5

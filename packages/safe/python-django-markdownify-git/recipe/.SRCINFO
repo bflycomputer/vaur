@@ -1,0 +1,26 @@
+pkgbase = python-django-markdownify-git
+	pkgdesc = Markdown template filter for Django
+	pkgver = 0.9.7.r16.g7747acc
+	pkgrel = 1
+	url = https://github.com/django-markdownify/django-markdownify
+	arch = any
+	license = MIT
+	checkdepends = python-pytest
+	checkdepends = python-pytest-django
+	makedepends = git
+	makedepends = python-build
+	makedepends = python-installer
+	makedepends = python-wheel
+	makedepends = python-setuptools
+	makedepends = python-setuptools-scm
+	depends = python
+	depends = python-django
+	depends = python-markdown
+	depends = python-bleach
+	depends = python-tinycss2
+	provides = python-django-markdownify=0.9.7.r16.g7747acc
+	conflicts = python-django-markdownify
+	source = python-django-markdownify::git+https://github.com/django-markdownify/django-markdownify.git
+	sha256sums = SKIP
+
+pkgname = python-django-markdownify-git

@@ -1,0 +1,14 @@
+pkgbase = nimlangserver-git
+	pkgver = v1.12.0.r13.gaa4be4c
+	pkgrel = 1
+	url = https://github.com/nim-lang/langserver
+	arch = x86_64
+	license = MIT
+	makedepends = git
+	depends = nim>=2.0.0
+	provides = nimlangserver
+	conflicts = nimlangserver
+	source = nimlangserver::git+https://github.com/nim-lang/langserver.git
+	sha256sums = SKIP
+
+pkgname = nimlangserver-git

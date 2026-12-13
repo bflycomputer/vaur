@@ -1,0 +1,17 @@
+pkgbase = aimp-skin-matto
+	pkgdesc = AIMP skin: Matto v1.4 (by Helen &#34;Tayola&#34; Schwieger)
+	pkgver = 20261014
+	pkgrel = 1
+	url = https://github.com/badcast/aimpskins
+	arch = any
+	license = custom
+	groups = AIMP_Skins
+	makedepends = libarchive
+	depends = aimp
+	noextract = aimp-skin-matto-860.archive
+	options = !strip
+	options = !debug
+	source = aimp-skin-matto-860.archive::https://aimp.ru/?do=catalog.download&id=860
+	sha256sums = SKIP
+
+pkgname = aimp-skin-matto

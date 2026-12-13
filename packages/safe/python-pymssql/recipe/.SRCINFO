@@ -1,0 +1,25 @@
+pkgbase = python-pymssql
+	pkgdesc = DB-API (PEP-249) interface to Microsoft SQL Server
+	pkgver = 2.4.7
+	pkgrel = 1
+	url = https://github.com/pymssql/pymssql
+	arch = x86_64
+	license = LGPL-2.1-or-later
+	checkdepends = python-gevent
+	checkdepends = python-psutil
+	checkdepends = python-pytest
+	checkdepends = python-pytest-timeout
+	checkdepends = python-sqlalchemy
+	makedepends = cython
+	makedepends = python-build
+	makedepends = python-installer
+	makedepends = python-setuptools
+	makedepends = python-setuptools-scm
+	makedepends = python-tomli
+	makedepends = python-wheel
+	depends = freetds
+	depends = glibc
+	source = pymssql-2.4.7.tar.gz::https://files.pythonhosted.org/packages/source/p/pymssql/pymssql-2.4.7.tar.gz
+	sha512sums = af939df75cd4b4cf1293215311f419babb523c8b9ef150d2c2f1362a9622aea79f46ec69c946a53b46ede2f76f624197f0b9d90c306a3f66dc83bd36a8b4519d
+
+pkgname = python-pymssql

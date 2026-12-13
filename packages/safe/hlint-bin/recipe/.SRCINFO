@@ -1,0 +1,14 @@
+pkgbase = hlint-bin
+	pkgdesc = Haskell source code suggestions. Packaged from upstream binary release.
+	pkgver = 3.10
+	pkgrel = 1
+	url = https://github.com/ndmitchell/hlint
+	arch = x86_64
+	license = BSD
+	depends = gmp
+	provides = hlint
+	conflicts = hlint
+	source = https://github.com/ndmitchell/hlint/releases/download/v3.10/hlint-3.10-x86_64-linux.tar.gz
+	sha256sums = ccabc8802a58154699a3583b8dddc5ea2e6d65753a62c45c0e80088ebb16b42b
+
+pkgname = hlint-bin

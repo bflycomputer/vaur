@@ -1,0 +1,20 @@
+pkgbase = qt5-advanced-docking-system
+	pkgdesc = Qt advanced docking widgets
+	pkgver = 5.1.1
+	pkgrel = 1
+	url = https://github.com/githubuser0xFFFF/Qt-Advanced-Docking-System/
+	arch = x86_64
+	license = LGPL-2.1-only
+	makedepends = cmake
+	makedepends = ninja
+	makedepends = gcc
+	depends = qt5-base
+	depends = glibc
+	depends = libxcb
+	depends = libstdc++
+	depends = libgcc
+	options = !debug
+	source = qt5-advanced-docking-system-5.1.1.tar.gz::https://github.com/githubuser0xFFFF/Qt-Advanced-Docking-System/archive/refs/tags/v5.1.1.tar.gz
+	sha512sums = a2b4ad4887733b3126e4a5f3c9973e058e0a7f408f213dd24e3c55e90258b28ec448d6af0602d397e6c16cabe402f436ae33c96b93f5504db5fa7802359263f4
+
+pkgname = qt5-advanced-docking-system

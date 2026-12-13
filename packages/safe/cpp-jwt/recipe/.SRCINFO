@@ -1,0 +1,17 @@
+pkgbase = cpp-jwt
+	pkgdesc = JSON Web Token library for C++
+	pkgver = 1.5.1
+	pkgrel = 1
+	url = https://github.com/arun11299/cpp-jwt
+	arch = any
+	license = MIT
+	checkdepends = gtest
+	makedepends = cmake
+	depends = nlohmann-json
+	depends = openssl
+	provides = cpp-jwt=1.5.1
+	conflicts = cpp-jwt-git
+	source = https://github.com/arun11299/cpp-jwt/archive/refs/tags/v1.5.1.tar.gz
+	b2sums = 4755cf2f9bb9867851b60ac9dd6952191090391353ca6b37216b094e09eed22b96374509097991334ae9cf723c5a74929fc5207786dd936745e97630a4915575
+
+pkgname = cpp-jwt

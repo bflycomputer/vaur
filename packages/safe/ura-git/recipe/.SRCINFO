@@ -1,0 +1,26 @@
+pkgbase = ura-git
+	pkgdesc = A highly customizable Wayland compositor driven by Lua
+	pkgver = r338.083d904
+	pkgrel = 1
+	url = https://github.com/levinion/ura
+	arch = any
+	license = GPLv3
+	makedepends = cmake
+	makedepends = pkgconf
+	makedepends = make
+	makedepends = glaze
+	makedepends = cxxopts
+	makedepends = cargo
+	makedepends = wget
+	depends = luajit
+	depends = wlroots0.20
+	depends = spdlog
+	depends = libnotify
+	optdepends = xwayland-satellite
+	optdepends = foot
+	provides = ura
+	conflicts = ura
+	source = ura::git+https://github.com/levinion/ura.git
+	sha256sums = SKIP
+
+pkgname = ura-git

@@ -1,0 +1,23 @@
+pkgbase = plattenalbum-git
+	pkgdesc = Connect to your music
+	pkgver = 2.7.0.r26.g88490a1
+	pkgrel = 1
+	url = https://github.com/SoongNoonien/plattenalbum
+	arch = any
+	license = GPL-3.0-or-later
+	makedepends = git
+	makedepends = meson
+	makedepends = gettext
+	makedepends = glib2
+	depends = gtk4>=4.22.0
+	depends = python-gobject
+	depends = libadwaita>=1.8.0
+	provides = plattenalbum
+	provides = mpdevil
+	provides = mpdevil-git
+	conflicts = plattenalbum
+	conflicts = mpdevil-git
+	source = git+https://github.com/SoongNoonien/plattenalbum.git
+	md5sums = SKIP
+
+pkgname = plattenalbum-git

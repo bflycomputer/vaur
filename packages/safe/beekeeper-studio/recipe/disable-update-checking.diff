@@ -1,0 +1,21 @@
+diff --git a/apps/studio/src/common/menus/MenuBuilder.ts b/apps/studio/src/common/menus/MenuBuilder.ts
+index 6002cae17..d89d995bb 100644
+--- a/apps/studio/src/common/menus/MenuBuilder.ts
++++ b/apps/studio/src/common/menus/MenuBuilder.ts
+@@ -63,8 +63,6 @@ export default class extends DefaultMenu {
+         { type: 'separator' },
+         this.menuItems.addBeekeeper,
+         this.menuItems.devtools,
+-        // Moved to Beekeeper Studio menu for mac
+-        ...(!this.platformInfo.isMac ? [this.menuItems.checkForUpdate] : []),
+         this.menuItems.restart,
+         { type: 'separator' },
+         // Moved to Beekeeper Studio menu for mac
+@@ -88,7 +86,6 @@ export default class extends DefaultMenu {
+         role: "appMenu",
+         submenu: [
+           this.menuItems.about,
+-          this.menuItems.checkForUpdate,
+           { type: 'separator' },
+           { role: 'services' },
+           { type: 'separator' },

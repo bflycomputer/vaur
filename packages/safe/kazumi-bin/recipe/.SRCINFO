@@ -1,0 +1,17 @@
+pkgbase = kazumi-bin
+	pkgdesc = 基于自定义规则的番剧采集APP，支持流媒体在线观看，支持弹幕
+	pkgver = 2.4.9
+	pkgrel = 1
+	url = https://github.com/Predidit/Kazumi
+	arch = x86_64
+	license = GPL-3.0-or-later
+	depends = libayatana-appindicator
+	depends = libayatana-indicator
+	depends = xdg-user-dirs
+	depends = webkit2gtk-4.1
+	provides = kazumi
+	conflicts = kazumi
+	source = kazumi-2.4.9.deb::https://github.com/Predidit/Kazumi/releases/download/2.4.9/Kazumi_linux_2.4.9_amd64.deb
+	sha512sums = 1754e5084dc202bfcc62772514d6018dd90c4f9ed344bbf35e636d242187893c37be54ed4535d2641c86ac3ec344e2af17ea8786b117e1a70c98a8d1e34532bc
+
+pkgname = kazumi-bin

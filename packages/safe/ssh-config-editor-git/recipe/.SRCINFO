@@ -1,0 +1,23 @@
+pkgbase = ssh-config-editor-git
+	pkgdesc = An Electron App, Manage your .ssh/config.
+	pkgver = 1.0.6.r0.g09009e1
+	pkgrel = 1
+	url = https://github.com/anchel/ssh-config-editor
+	arch = any
+	license = LicenseRef-unknown
+	makedepends = gendesk
+	makedepends = npm
+	makedepends = nvm
+	makedepends = git
+	makedepends = jq
+	depends = electron33-bin
+	provides = ssh-config-editor=1.0.6
+	conflicts = ssh-config-editor
+	source = ssh-config-editor.git::git+https://github.com/anchel/ssh-config-editor
+	source = ssh-config-editor.js
+	source = ssh-config-editor.sh
+	sha256sums = SKIP
+	sha256sums = 4e629b50633624a4092c6d105aa2300bb0b1c7d979599a843b4468d903886f3b
+	sha256sums = 739eaf5396ac7f1373d907904f068e8a10a18ef91af7c35ca05adbff46322c97
+
+pkgname = ssh-config-editor-git

@@ -1,0 +1,20 @@
+pkgbase = luadot-nightly
+	pkgdesc = A dotfiles manager configured in Lua (nightly)
+	pkgver = 0.3.1.nightly.1
+	pkgrel = 1
+	url = https://github.com/ItzTas/luadot
+	arch = x86_64
+	arch = aarch64
+	license = MIT
+	makedepends = cargo
+	makedepends = cmake
+	depends = gcc-libs
+	depends = glibc
+	provides = luadot=0.3.1.nightly.1
+	conflicts = luadot
+	options = !lto
+	options = !debug
+	source = luadot-nightly-0.3.1.nightly.1.tar.gz::https://gitlab.digitalventura.com.br/api/v4/projects/luadot%2Fluadot/packages/generic/luadot/0.3.1-nightly.1/luadot-0.3.1.nightly.1-src.tar.gz
+	sha256sums = fdeb156fd6d711932b630c358d4e720a47bb7102fdc40710e71600c784a6299b
+
+pkgname = luadot-nightly

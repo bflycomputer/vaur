@@ -1,0 +1,16 @@
+pkgbase = mpv-plugin-xrandr
+	pkgdesc = Makes mpv automatically invoke the xrandr tool to set the best suitable parameters for the display output
+	pkgver = r25.4102487
+	pkgrel = 1
+	url = https://gitlab.com/lvml/mpv-plugin-xrandr.git
+	arch = x86_64
+	license = GPL
+	depends = mpv
+	depends = xorg-xrandr
+	depends = bash
+	source = git+https://gitlab.com/lvml/mpv-plugin-xrandr.git
+	source = mpv-xrandr.desktop
+	md5sums = SKIP
+	md5sums = SKIP
+
+pkgname = mpv-plugin-xrandr

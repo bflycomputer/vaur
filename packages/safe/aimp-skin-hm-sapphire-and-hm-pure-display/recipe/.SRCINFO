@@ -1,0 +1,17 @@
+pkgbase = aimp-skin-hm-sapphire-and-hm-pure-display
+	pkgdesc = AIMP skin: hm_Sapphire & hm_Pure_Display 2013-09-23 (by flon)
+	pkgver = 20261014
+	pkgrel = 1
+	url = https://github.com/badcast/aimpskins
+	arch = any
+	license = custom
+	groups = AIMP_Skins
+	makedepends = libarchive
+	depends = aimp
+	noextract = aimp-skin-hm-sapphire-and-hm-pure-display-381.archive
+	options = !strip
+	options = !debug
+	source = aimp-skin-hm-sapphire-and-hm-pure-display-381.archive::https://aimp.ru/?do=catalog.download&id=381
+	sha256sums = SKIP
+
+pkgname = aimp-skin-hm-sapphire-and-hm-pure-display

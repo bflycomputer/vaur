@@ -1,0 +1,20 @@
+pkgbase = python-nbsphinx
+	pkgdesc = Jupyter Notebook Tools for Sphinx
+	pkgver = 0.9.8
+	pkgrel = 1
+	url = http://nbsphinx.rtfd.org/
+	arch = any
+	license = MIT
+	makedepends = python-build
+	makedepends = python-installer
+	makedepends = python-wheel
+	makedepends = python-setuptools-scm
+	depends = python-docutils
+	depends = python-jinja
+	depends = jupyter-nbconvert
+	depends = jupyter-nbformat
+	depends = python-sphinx
+	source = python-nbsphinx-0.9.8.tar.gz::https://github.com/spatialaudio/nbsphinx/archive/0.9.8.tar.gz
+	b2sums = e6d66211c265bc219fdf500e8b74d897f683ab9a12560f90d93dda2640a0db94d9c99738d1abf88dbd3996aef6e35cb28a87d04ed4c72f12357846e08e50b1b4
+
+pkgname = python-nbsphinx

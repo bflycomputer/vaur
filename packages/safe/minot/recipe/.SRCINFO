@@ -1,0 +1,21 @@
+pkgbase = minot
+	pkgdesc = A versatile toolset for debugging and verifying stateful robot perception software.
+	pkgver = 0.17.1
+	pkgrel = 1
+	url = https://minot.steado.tech
+	arch = x86_64
+	arch = aarch64
+	license = MIT
+	license = Apache-2.0
+	makedepends = cargo
+	makedepends = git
+	depends = libgcc
+	depends = glibc
+	provides = librat
+	conflicts = librat
+	options = !lto
+	options = !debug
+	source = minot::git+https://codeberg.org/stelzo/minot.git#tag=v0.17.1
+	sha256sums = SKIP
+
+pkgname = minot

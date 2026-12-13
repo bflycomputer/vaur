@@ -1,0 +1,19 @@
+pkgbase = python-scrap_engine
+	pkgdesc = A 2D ascii game engine for the terminal
+	pkgver = 1.5.4
+	pkgrel = 1
+	url = https://pypi.org/project/scrap-engine
+	arch = any
+	license = GPL-3.0-or-later
+	makedepends = git
+	makedepends = python-build
+	makedepends = python-installer
+	makedepends = python-wheel
+	makedepends = python-setuptools
+	makedepends = python-setuptools-scm
+	depends = python
+	source = python-scrap_engine::git+https://github.com/lxgr-linux/scrap_engine.git#tag=1.5.4
+	sha256sums = 1444a819e7f820e92a9ec3730798362eb670ca1aaad269feb4a0bf2ab7b4b00a
+	b2sums = bcefc2d2d1490fbb9a4c3ddf584daf109a5bccb99795207674070d02133cd067e4e53b8a9ed5ffc52c19c109c91e2ca9c3ae2a2e166558bb4b3a4b962308c0f3
+
+pkgname = python-scrap_engine

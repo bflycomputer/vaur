@@ -1,0 +1,22 @@
+pkgbase = openasr-bin
+	pkgdesc = Local-first speech-to-text with no cloud or telemetry
+	pkgver = 0.2.1
+	pkgrel = 1
+	url = https://github.com/QuintinShaw/openasr
+	arch = x86_64
+	arch = aarch64
+	license = Apache-2.0
+	depends = alsa-lib
+	depends = glibc
+	depends = libgcc
+	depends = libgomp
+	depends = libstdc++
+	provides = openasr
+	conflicts = openasr
+	options = !debug
+	source_x86_64 = openasr-bin-0.2.1-x86_64.tar.gz::https://github.com/QuintinShaw/openasr/releases/download/v0.2.1/openasr-0.2.1-linux-x86_64.tar.gz
+	sha256sums_x86_64 = 120b293a16885612f0964931a7e45a26a8df343dd82025592ca740bb86e0bbdd
+	source_aarch64 = openasr-bin-0.2.1-aarch64.tar.gz::https://github.com/QuintinShaw/openasr/releases/download/v0.2.1/openasr-0.2.1-linux-arm64.tar.gz
+	sha256sums_aarch64 = af03750aa65d0fb312e9330bb38107bc73b8c32b9291d60ab217de7f3d9bff1f
+
+pkgname = openasr-bin

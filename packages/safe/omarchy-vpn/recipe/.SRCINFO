@@ -1,0 +1,19 @@
+pkgbase = omarchy-vpn
+	pkgdesc = WireGuard VPN manager TUI for Omarchy
+	pkgver = 0.4.9
+	pkgrel = 1
+	url = https://github.com/limehawk/omarchy-vpn
+	install = omarchy-vpn.install
+	arch = x86_64
+	license = MIT
+	makedepends = go
+	makedepends = git
+	depends = wireguard-tools
+	depends = systemd-resolvconf
+	optdepends = netbird: NetBird mesh VPN row
+	optdepends = cloudflare-warp-bin: Cloudflare WARP row
+	options = !debug
+	source = omarchy-vpn::git+https://github.com/limehawk/omarchy-vpn.git#tag=v0.4.9
+	sha256sums = SKIP
+
+pkgname = omarchy-vpn

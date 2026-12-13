@@ -1,0 +1,19 @@
+pkgbase = lib32-libdvdcss
+	pkgdesc = Portable abstraction library for DVD decryption (32 bit)
+	pkgver = 1.6.0
+	pkgrel = 1
+	url = https://www.videolan.org/developers/libdvdcss.html
+	arch = x86_64
+	license = GPL-2.0-or-later
+	makedepends = lib32-gcc-libs
+	makedepends = meson>=0.60
+	depends = libdvdcss>=1.6.0
+	depends = lib32-glibc
+	provides = libdvdcss.so
+	source = https://download.videolan.org/pub/libdvdcss/1.6.0/libdvdcss-1.6.0.tar.xz
+	source = https://download.videolan.org/pub/libdvdcss/1.6.0/libdvdcss-1.6.0.tar.xz.asc
+	validpgpkeys = 65F7C6B4206BD057A7EB73787180713BE58D1ADC
+	sha256sums = 7ea556c846b7bfc32d47b41cae56d1863a6b6d5f706bb162778d6f298490977c
+	sha256sums = SKIP
+
+pkgname = lib32-libdvdcss

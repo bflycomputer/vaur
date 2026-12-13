@@ -1,0 +1,20 @@
+pkgbase = llamaman-bin
+	pkgdesc = TUI manager for llama-server (llama.cpp). Pre-built binary release.
+	pkgver = 0.11.0
+	pkgrel = 1
+	url = https://github.com/cmoro-deusto/llamaman
+	license = MIT
+	optdepends = wl-clipboard: clipboard support on Wayland
+	optdepends = xclip: clipboard support on X11
+	optdepends = llama.cpp: provides the llama-server binary
+	optdepends = nvidia-utils: live NVIDIA GPU stats in the run-mode Hardware panel
+	conflicts = llamaman
+	provides = llamaman
+	arch = aarch64
+	source_aarch64 = https://github.com/cmoro-deusto/llamaman/releases/download/v0.11.0/llamaman_0.11.0_linux_arm64.tar.gz
+	sha256sums_aarch64 = d45cd8a3f3c745946160d3318343f9984d1d8f31abb27b22c7f072e006ee9cc3
+	arch = x86_64
+	source_x86_64 = https://github.com/cmoro-deusto/llamaman/releases/download/v0.11.0/llamaman_0.11.0_linux_amd64.tar.gz
+	sha256sums_x86_64 = cf68cdb1eaf97431e1b97f20c0ebb5172787144b2f3c16a66cbae94f4710248f
+	
+pkgname = llamaman-bin

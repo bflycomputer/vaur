@@ -1,0 +1,24 @@
+pkgbase = electron-fiddle
+	pkgdesc = The easiest way to get started with Electron
+	pkgver = 0.39.0
+	pkgrel = 1
+	url = https://github.com/electron/fiddle/
+	arch = x86_64
+	arch = aarch64
+	arch = armhf
+	license = MIT
+	makedepends = git
+	makedepends = npm
+	makedepends = nodejs-lts
+	makedepends = yarn
+	depends = bash
+	depends = electron
+	depends = hicolor-icon-theme
+	provides = electron-fiddle
+	provides = electron-fiddle
+	conflicts = electron-fiddle-bin
+	conflicts = electron-fiddle-git
+	source = fiddle-0.39.0.src.tar.gz::https://github.com/electron/fiddle/archive/v0.39.0.tar.gz
+	sha256sums = dd0671ac53e88a660950129b8843fdfae6646cc57432696072a2096c70e29f12
+
+pkgname = electron-fiddle

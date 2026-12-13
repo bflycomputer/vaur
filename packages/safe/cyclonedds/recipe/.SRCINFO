@@ -1,0 +1,14 @@
+pkgbase = cyclonedds
+	pkgdesc = Eclipse Cyclone DDS is a very performant and robust open-source implementation of Object Management Group Data-Distribution Service (OMG DDS).
+	pkgver = 0.10.5
+	pkgrel = 1
+	url = https://github.com/eclipse-cyclonedds/cyclonedds
+	arch = x86_64
+	license = Eclipse
+	makedepends = cmake
+	makedepends = maven
+	depends = jdk-openjdk
+	source = cyclonedds-0.10.5.tar.gz::https://github.com/eclipse-cyclonedds/cyclonedds/archive/refs/tags/0.10.5.tar.gz
+	sha256sums = ec3ec898c52b02f939a969cd1a276e219420e5e8419b21cea276db35b4821848
+
+pkgname = cyclonedds

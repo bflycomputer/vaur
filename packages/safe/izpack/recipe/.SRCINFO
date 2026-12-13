@@ -1,0 +1,24 @@
+pkgbase = izpack
+	pkgdesc = Tool for packaging applications on the Java platform as cross-platform installers
+	pkgver = 5.2.7
+	pkgrel = 1
+	url = http://izpack.org/
+	arch = any
+	license = Apache-2.0
+	checkdepends = gnome-themes-extra
+	checkdepends = gtk3
+	makedepends = git
+	makedepends = maven
+	depends = hicolor-icon-theme
+	depends = java-environment=11
+	depends = sh
+	optdepends = p7zip: for izpack2exe wrapper
+	optdepends = python: for wrapper utils
+	optdepends = python-setuptools: for wrapper utils
+	optdepends = upx: for izpack2exe wrapper
+	source = git+https://github.com/izpack/izpack.git#tag=izpack-5.2.7
+	source = 010-izpack-compile.patch
+	sha256sums = 2e858059ca7f635ef31d9116e852783ecb04eaa5289444468462ad1152bd63f8
+	sha256sums = a42578544bfba028a804f9fd9dfa7ad69bc3d7be72bedd47c95341c7719ab17c
+
+pkgname = izpack

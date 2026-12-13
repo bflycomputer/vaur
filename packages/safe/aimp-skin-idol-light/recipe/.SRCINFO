@@ -1,0 +1,17 @@
+pkgbase = aimp-skin-idol-light
+	pkgdesc = AIMP skin: Idol Light 2014-09-15 (by ZeoN7)
+	pkgver = 20261014
+	pkgrel = 1
+	url = https://github.com/badcast/aimpskins
+	arch = any
+	license = custom
+	groups = AIMP_Skins
+	makedepends = libarchive
+	depends = aimp
+	noextract = aimp-skin-idol-light-597.archive
+	options = !strip
+	options = !debug
+	source = aimp-skin-idol-light-597.archive::https://aimp.ru/?do=catalog.download&id=597
+	sha256sums = SKIP
+
+pkgname = aimp-skin-idol-light

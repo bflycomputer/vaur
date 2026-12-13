@@ -1,0 +1,19 @@
+pkgbase = python-rosdep
+	pkgdesc = rosdep package manager abstraction tool for ROS
+	pkgver = 0.27.0
+	pkgrel = 1
+	url = https://github.com/ros-infrastructure/rosdep
+	arch = any
+	license = BSD
+	makedepends = python-setuptools
+	depends = python
+	depends = python-catkin_pkg
+	depends = python-rosdistro
+	depends = python-rospkg
+	depends = python-setuptools
+	depends = python-yaml
+	conflicts = python2-rosdep
+	source = https://github.com/ros-infrastructure/rosdep/archive/0.27.0.tar.gz
+	sha256sums = 9ae84ccc0cbbbab76656b72d246da92ba679f550e4765c88987e568df69616e1
+
+pkgname = python-rosdep

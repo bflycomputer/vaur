@@ -1,0 +1,30 @@
+pkgbase = objection
+	pkgdesc = Runtime mobile exploration toolkit powered by Frida
+	pkgver = 1.12.5
+	pkgrel = 1
+	url = https://github.com/sensepost/objection
+	arch = any
+	license = GPLv3
+	makedepends = python-build
+	makedepends = python-installer
+	makedepends = uv
+	makedepends = npm
+	depends = python>=3.10
+	depends = python-click>=8.2.0
+	depends = python-delegator>=0.1.1
+	depends = python-flask>=3.0.0
+	depends = python-frida>=16.0.0
+	depends = python-frida-tools>=10.0.0
+	depends = litecli>=1.3.0
+	depends = python-packaging>=23.0
+	depends = python-prompt_toolkit>=3.0.30
+	depends = python-prompt_toolkit<4.0.0
+	depends = python-pygments>=2.0.0
+	depends = python-requests>=2.32.0
+	depends = python-semver>=2
+	depends = python-setuptools>=70.0.0
+	depends = python-tabulate>=0.9.0
+	source = objection-1.12.5.tar.gz::https://github.com/sensepost/objection/archive/1.12.5.tar.gz
+	sha256sums = bd0c7ec53fd8c8c8ae9b0e97b439a20c65031a43fa2a91354631bdf07f6871bd
+
+pkgname = objection

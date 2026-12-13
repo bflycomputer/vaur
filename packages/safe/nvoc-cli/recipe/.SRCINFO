@@ -1,0 +1,14 @@
+pkgbase = nvoc-cli
+	pkgdesc = NVIDIA Blackwell GPU overclocking utility for Linux
+	pkgver = 0.3.0
+	pkgrel = 1
+	url = https://github.com/martinstark/nvoc
+	arch = x86_64
+	license = MIT
+	makedepends = cargo
+	depends = gcc-libs
+	optdepends = nvidia-utils: required for GPU communication via NVML
+	source = nvoc-cli-0.3.0.tar.gz::https://github.com/martinstark/nvoc/archive/v0.3.0.tar.gz
+	sha256sums = eabffab8098825774b73a332a5f0efdfb43b2be3f8cb56675e6e1fe5eb8da9ed
+
+pkgname = nvoc-cli

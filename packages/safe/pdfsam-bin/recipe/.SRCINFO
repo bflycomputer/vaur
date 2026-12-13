@@ -1,0 +1,13 @@
+pkgbase = pdfsam-bin
+	pkgdesc = PDFsam Basic: Split, merge, extract pages, rotate and mix your PDF files(without Java dependency)
+	pkgver = 6.0.11
+	pkgrel = 1
+	url = https://pdfsam.org
+	arch = x86_64
+	license = AGPL-3.0-or-later
+	depends = gtk3
+	provides = pdfsam
+	source_x86_64 = https://github.com/torakiki/pdfsam/releases/download/v6.0.11/pdfsam-basic_6.0.11-1_amd64.deb
+	sha256sums_x86_64 = 31260d8bdf0812843386522d647e08e322cc59a5ff1ca0481e67f2c5ef0e1ce7
+
+pkgname = pdfsam-bin

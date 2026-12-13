@@ -1,0 +1,25 @@
+pkgbase = renode-bin
+	pkgdesc = A virtual development framework for multinode embedded networks
+	pkgver = 1.17.1
+	pkgrel = 1
+	url = https://www.renode.io
+	arch = x86_64
+	license = MIT
+	depends = dotnet-runtime
+	depends = gcc
+	depends = polkit
+	depends = python
+	depends = python-matplotlib
+	depends = python-pandas
+	depends = python-pexpect
+	depends = python-pip
+	depends = python-psutil
+	depends = python-pyelftools
+	depends = python-yaml
+	depends = screen
+	provides = renode
+	provides = libllvm-disas.so
+	source = renode-bin-1.17.1-1.tar.xz::https://github.com/renode/renode/releases/download/v1.17.1/renode-1.17.1-1-x86_64.pkg.tar.xz
+	sha256sums = 4ecac08793583c4d876c65912366a56e6a68c2eb39f655147d96dbf505934615
+
+pkgname = renode-bin

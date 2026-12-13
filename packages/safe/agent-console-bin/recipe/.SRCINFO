@@ -1,0 +1,23 @@
+pkgbase = agent-console-bin
+	pkgdesc = Direct coding agents in your repo, with a verifiable record of what they did
+	pkgver = 0.101.1
+	pkgrel = 1
+	url = https://github.com/cyl-castillo/agent-console
+	arch = x86_64
+	license = AGPL-3.0-only
+	depends = webkit2gtk-4.1
+	depends = gtk3
+	depends = libayatana-appindicator
+	depends = alsa-lib
+	depends = git
+	optdepends = nodejs: to run an agent CLI installed through npm (Codex, Claude Code)
+	optdepends = npm: to install one (npm i -g @anthropic-ai/claude-code, npm i -g @openai/codex)
+	provides = agent-console
+	conflicts = agent-console
+	options = !strip
+	source = https://github.com/cyl-castillo/agent-console/releases/download/v0.101.1/Agent.Console_0.101.1_amd64.deb
+	source = LICENSE-0.101.1::https://raw.githubusercontent.com/cyl-castillo/agent-console/v0.101.1/LICENSE
+	sha256sums = 7d801d8b4e80d5c2430280041209a54f508c974bc42e2bc037a9dc39738fab42
+	sha256sums = 0d96a4ff68ad6d4b6f1f30f713b18d5184912ba8dd389f86aa7710db079abcb0
+
+pkgname = agent-console-bin

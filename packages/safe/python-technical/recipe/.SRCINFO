@@ -1,0 +1,25 @@
+pkgbase = python-technical
+	pkgdesc = Various indicators developed or collected for the Freqtrade.
+	pkgver = 1.8.0
+	pkgrel = 1
+	url = https://github.com/freqtrade/technical
+	arch = any
+	license = GPL-3.0-or-later
+	checkdepends = python-mock
+	checkdepends = python-pip-audit
+	checkdepends = python-pytest
+	checkdepends = python-syrupy
+	makedepends = python-build
+	makedepends = python-installer
+	makedepends = python-setuptools
+	makedepends = python-wheel
+	depends = python
+	depends = python-matplotlib
+	depends = python-numpy
+	depends = python-pandas
+	depends = python-scipy
+	depends = python-ta-lib
+	source = python-technical-v1.8.0.tar.gz::https://github.com/freqtrade/technical/archive/refs/tags/1.8.0.tar.gz
+	sha512sums = 6eeceb7736b1c1fa0aa54906786f04c617bcf341b3d7b89581ebbccca721be0faa5415d27df7ec7b3f933f886e6faf7576fee329fc0e1eea291b045076f0ea7e
+
+pkgname = python-technical

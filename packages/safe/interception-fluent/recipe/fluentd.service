@@ -1,0 +1,10 @@
+[Unit]
+Description=Fluent daemon
+Before=udevmon.service
+
+[Service]
+ExecStart=/usr/bin/fluentd
+Restart=on-failure
+
+[Install]
+WantedBy=udevmon.service

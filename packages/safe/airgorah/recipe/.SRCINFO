@@ -1,0 +1,30 @@
+pkgbase = airgorah
+	pkgdesc = A WiFi security auditing software mainly based on aircrack-ng tools suite
+	pkgver = 0.8.1
+	pkgrel = 1
+	url = https://github.com/martin-olivier/airgorah
+	arch = any
+	license = MIT
+	makedepends = base-devel
+	makedepends = rust
+	makedepends = gtk4
+	makedepends = glib2
+	depends = bash
+	depends = dbus
+	depends = xterm
+	depends = polkit
+	depends = gtk4
+	depends = aircrack-ng
+	depends = iproute2
+	depends = iw
+	depends = macchanger
+	depends = wireshark-cli
+	depends = adwaita-icon-theme
+	optdepends = mdk4: alternative deauthentication method
+	optdepends = crunch: wordlist generation for handshake bruteforce
+	provides = airgorah=0.8.1
+	conflicts = airgorah
+	source = airgorah-0.8.1::https://github.com/martin-olivier/airgorah/archive/refs/tags/v0.8.1.tar.gz
+	sha256sums = e86aaf8c60615050beffedec8880842d7f9e3b86855f9b901210246d4dd8d079
+
+pkgname = airgorah

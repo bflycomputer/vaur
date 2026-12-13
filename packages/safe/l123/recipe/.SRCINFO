@@ -1,0 +1,20 @@
+pkgbase = l123
+	pkgdesc = A Lotus 1-2-3–style terminal spreadsheet with modern Excel compatibility
+	pkgver = 1.4.0
+	pkgrel = 1
+	url = https://github.com/duane1024/l123
+	arch = x86_64
+	arch = aarch64
+	license = MIT
+	makedepends = rust
+	makedepends = pkgconf
+	depends = glibc
+	depends = libgcc
+	depends = bzip2
+	depends = fontconfig
+	depends = freetype2
+	provides = l123
+	source = l123-1.4.0.tgz::https://github.com/duane1024/l123/archive/refs/tags/v1.4.0.tar.gz
+	sha256sums = f1cf77e3f0c5450a42f0f75dd363f37c7e51791c8880a653c4e0400767ca6305
+
+pkgname = l123

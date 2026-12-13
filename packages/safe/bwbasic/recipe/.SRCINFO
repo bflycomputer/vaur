@@ -1,0 +1,22 @@
+pkgbase = bwbasic
+	pkgdesc = Bywater BASIC
+	pkgver = 3.40
+	pkgrel = 1
+	url = https://sourceforge.net/projects/bwbasic
+	arch = aarch64
+	arch = arm
+	arch = armv6h
+	arch = armv7h
+	arch = i486
+	arch = i686
+	arch = pentium4
+	arch = x86_64
+	license = GPL-3.0-or-later
+	makedepends = dos2unix
+	depends = xdg-utils
+	depends = glibc
+	source = https://sourceforge.net/projects/bwbasic/files/bwbasic/version%203.40/bwbasic-3.40.zip
+	md5sums = 5af04a96067672cea4b59a6acb7ae840
+	sha256sums = b5689422a09d05aae1143497d22579e55c4e121ee2b806e738b483b8c000a20f
+
+pkgname = bwbasic

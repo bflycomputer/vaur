@@ -1,0 +1,19 @@
+pkgbase = rtl8821ce-dkms-git
+	pkgdesc = rtl8821CE Wi-Fi driver
+	pkgver = 1.0.5.r193.g884b755
+	pkgrel = 1
+	url = https://github.com/sewaustav/rtl8821ce
+	arch = i686
+	arch = x86_64
+	license = GPL2
+	makedepends = git
+	makedepends = bc
+	depends = dkms
+	depends = bc
+	conflicts = realtek-rtl8821ce-dkms-git
+	replaces = realtek-rtl8821ce-dkms-git
+	options = !debug
+	source = git+https://github.com/sewaustav/rtl8821ce
+	sha256sums = SKIP
+
+pkgname = rtl8821ce-dkms-git

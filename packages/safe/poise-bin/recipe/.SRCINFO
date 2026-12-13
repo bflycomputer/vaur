@@ -1,0 +1,16 @@
+pkgbase = poise-bin
+	pkgdesc = Real-time system audio denoiser and voice isolator with TUI (prebuilt binary)
+	pkgver = 1.5.0
+	pkgrel = 3
+	url = https://github.com/chabandou/Poise-Voice-Isolator
+	arch = x86_64
+	license = MIT
+	depends = glibc
+	depends = libpulse
+	provides = poise
+	conflicts = poise
+	options = !strip
+	source = poise-1.5.0-3::https://github.com/chabandou/Poise-Voice-Isolator/releases/download/v1.5.0/poise-1.5.0-3
+	sha256sums = 0302ab0182ebd26db71869fce6f7f1dc4dbcf85c80b3368c42e360d6542a974d
+
+pkgname = poise-bin

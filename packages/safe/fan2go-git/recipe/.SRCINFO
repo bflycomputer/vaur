@@ -1,0 +1,20 @@
+pkgbase = fan2go-git
+	pkgdesc = A simple daemon providing dynamic fan speed control based on temperature sensors
+	pkgver = 0.16.0.r332.g50c8216
+	pkgrel = 2
+	url = https://github.com/markusressel/fan2go
+	install = fan2go.install
+	arch = x86_64
+	license = AGPL3
+	makedepends = go
+	makedepends = git
+	depends = glibc
+	optdepends = lm_sensors: hwmon device detection with libsensors and /etc/sensors3.conf (loaded at runtime)
+	optdepends = libnotify: desktop notifications on errors
+	optdepends = nvidia-utils: NVIDIA GPU fan and temperature support
+	provides = fan2go
+	conflicts = fan2go
+	source = git+https://github.com/markusressel/fan2go
+	sha256sums = SKIP
+
+pkgname = fan2go-git

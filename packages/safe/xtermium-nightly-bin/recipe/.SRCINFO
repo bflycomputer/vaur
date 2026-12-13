@@ -1,0 +1,27 @@
+pkgbase = xtermium-nightly-bin
+	pkgdesc = Terminal and session manager for humans and agents (nightly build)
+	pkgver = 20261212.184446
+	pkgrel = 1
+	url = https://xtermium.com
+	arch = x86_64
+	license = Apache-2.0
+	depends = cairo
+	depends = dbus
+	depends = gdk-pixbuf2
+	depends = glib2
+	depends = glibc
+	depends = gtk3
+	depends = libgcc
+	depends = hicolor-icon-theme
+	depends = libayatana-appindicator
+	depends = libsoup3
+	depends = systemd-libs
+	depends = webkit2gtk-4.1
+	provides = xtermium
+	conflicts = xtermium
+	options = !strip
+	options = !debug
+	source = xtermium-20261212.184446.deb::https://github.com/xtermium/xtermium/releases/download/nightly/xtermium_nightly_amd64.deb
+	sha256sums = e4c8b94eefac9a08d65a7b4f54fe768cda0eb6adc10bec7e237e0718ec9873db
+
+pkgname = xtermium-nightly-bin

@@ -1,0 +1,21 @@
+pkgbase = android-armv7a-eabi-eigen
+	pkgdesc = Lightweight C++ template library for vector and matrix math, a.k.a. linear algebra (Android armv7a-eabi)
+	pkgver = 5.0.1
+	pkgrel = 1
+	url = https://eigen.tuxfamily.org
+	arch = any
+	license = MPL-2.0
+	license = Apache-2.0
+	license = BSD-3-Clause
+	license = Minpack
+	license = LGPL-2.1-only OR LGPL-2.1-or-later
+	makedepends = android-cmake
+	depends = android-ndk
+	options = !strip
+	options = !buildflags
+	options = staticlibs
+	options = !emptydirs
+	source = https://gitlab.com/libeigen/eigen/-/archive/5.0.1/eigen-5.0.1.tar.gz
+	md5sums = 294f188b9cd8ff95650ebce53b8d3f1d
+
+pkgname = android-armv7a-eabi-eigen

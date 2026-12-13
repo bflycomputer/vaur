@@ -1,0 +1,16 @@
+pkgbase = custom-songs-manager-bin
+	pkgdesc = Custom songs manager for Beat Saber
+	pkgver = 3.0.0
+	pkgrel = 1
+	url = https://codeberg.org/InnocentThief/custom-songs-manager
+	arch = x86_64
+	license = MIT
+	depends = webkit2gtk-4.1
+	depends = gtk3
+	depends = glib2
+	provides = custom-songs-manager
+	conflicts = custom-songs-manager
+	source = custom-songs-manager-3.0.0.deb::https://codeberg.org/InnocentThief/custom-songs-manager/releases/download/v3.0.0/Custom%20Songs%20Manager_3.0.0_amd64.deb
+	sha256sums = 3768d9208120893e5ef68dfea482237b0616f5432669d1cce9ebf7866fe10c59
+
+pkgname = custom-songs-manager-bin

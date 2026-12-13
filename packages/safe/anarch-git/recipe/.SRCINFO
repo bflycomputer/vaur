@@ -1,0 +1,16 @@
+pkgbase = anarch-git
+	pkgdesc = Anarch, the suckless FPS game
+	pkgver = 1.0.r127
+	pkgrel = 1
+	url = https://gitlab.com/drummyfish/anarch.git
+	arch = x86_64
+	arch = aarch64
+	license = CC0
+	makedepends = git
+	depends = sdl2
+	conflicts = anarch
+	conflicts = anarch-bin
+	source = git+https://gitlab.com/drummyfish/anarch.git
+	sha256sums = SKIP
+
+pkgname = anarch-git

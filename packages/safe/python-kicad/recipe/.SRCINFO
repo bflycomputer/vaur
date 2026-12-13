@@ -1,0 +1,35 @@
+pkgbase = python-kicad
+	pkgdesc = KiCad API Python Bindings
+	pkgver = 0.9.3
+	pkgrel = 1
+	url = https://gitlab.com/kicad/code/kicad-python
+	arch = any
+	license = MIT
+	checkdepends = python-pytest
+	makedepends = git
+	makedepends = python-poetry
+	makedepends = python-poetry-core
+	makedepends = python-poetry-plugin-export
+	makedepends = python-build
+	makedepends = python-installer
+	makedepends = python-setuptools
+	makedepends = python-wheel
+	makedepends = python-protoletariat
+	makedepends = python-mypy-protobuf
+	depends = python
+	depends = python-jsonschema
+	depends = python-protobuf
+	depends = python-typing_extensions
+	depends = python-zstandard
+	depends = python-pynng
+	optdepends = kicad
+	provides = python-kicad
+	provides = kicad-python
+	conflicts = python-kicad
+	conflicts = kicad-python
+	source = python-kicad::git+https://gitlab.com/kicad/code/kicad-python.git#tag=0.9.3
+	source = kicad::git+https://gitlab.com/kicad/code/kicad.git
+	sha256sums = 261af7ccb5a069532b035a1c739566a34b5e6a74f05ed31ad822f2da1501cc02
+	sha256sums = SKIP
+
+pkgname = python-kicad

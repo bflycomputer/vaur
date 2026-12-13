@@ -1,3 +1,0 @@
-# JSesh Bin AUR Package
-
-

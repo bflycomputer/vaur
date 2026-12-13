@@ -1,0 +1,13 @@
+pkgbase = librewolf-extension-kagisearch-bin
+	pkgdesc = Kagi Search browser extension for LibreWolf
+	pkgver = 0.7.8
+	pkgrel = 1
+	url = https://kagi.com/search
+	arch = any
+	license = custom
+	depends = librewolf
+	noextract = kagisearch-0.7.8.xpi
+	source = kagisearch-0.7.8.xpi::https://addons.mozilla.org/firefox/downloads/file/5244301/kagisearch-0.7.8.xpi
+	sha256sums = 8ef7beb36edecbac778cfb20cb630ce4fb28e67661db0367a06b6726759e9430
+
+pkgname = librewolf-extension-kagisearch-bin

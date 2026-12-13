@@ -1,0 +1,21 @@
+pkgbase = redmine-tui-bin
+	pkgdesc = Terminal UI for Redmine: kanban board, time logging, status updates
+	pkgver = 2.0.0
+	pkgrel = 1
+	url = https://github.com/omertahaoztop/redmine-tui
+	arch = x86_64
+	arch = aarch64
+	license = GPL-3.0-only
+	depends = glibc
+	provides = redmine-tui
+	conflicts = redmine-tui
+	source = LICENSE_2.0.0::https://raw.githubusercontent.com/omertahaoztop/redmine-tui/refs/tags/v2.0.0/LICENSE
+	source = README_2.0.0.md::https://raw.githubusercontent.com/omertahaoztop/redmine-tui/refs/tags/v2.0.0/README.md
+	sha256sums = fa6e367c84868f077317c6826b12a66e47ed688d5944666b5ff26b3a2f4ea3c3
+	sha256sums = c9e913c848baeb62c26b47e826a6724bcbc064b9de0aae4f7ba621a5d33dfe1a
+	source_x86_64 = redmine-tui-2.0.0-amd64::https://github.com/omertahaoztop/redmine-tui/releases/download/v2.0.0/redmine-tui-linux-amd64
+	sha256sums_x86_64 = 79dd3d4fcca6106c6b5daeaf1269906bcaace3813744701df2ae7f26187fa283
+	source_aarch64 = redmine-tui-2.0.0-arm64::https://github.com/omertahaoztop/redmine-tui/releases/download/v2.0.0/redmine-tui-linux-arm64
+	sha256sums_aarch64 = ade8d377ae26569e4a838897140a47c211bfc0aaa1fada4fbb3468b76bfac1ca
+
+pkgname = redmine-tui-bin

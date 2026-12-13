@@ -1,0 +1,21 @@
+pkgbase = ultimate-doom-builder-git
+	pkgdesc = A level editor for Doom-engine games
+	pkgver = 3.0.0.4298.ad1ddaf
+	pkgrel = 2
+	url = https://github.com/UltimateDoomBuilder/UltimateDoomBuilder
+	arch = x86_64
+	license = GPL-3.0-or-later
+	makedepends = git
+	makedepends = glibc-locales
+	makedepends = imagemagick
+	makedepends = libglvnd
+	makedepends = mono-msbuild
+	depends = libxfixes
+	depends = mono
+	optdepends = gtk2: use non-built-in color scheme
+	provides = ultimate-doom-builder
+	conflicts = ultimate-doom-builder
+	source = ultimate-doom-builder::git+https://github.com/UltimateDoomBuilder/UltimateDoomBuilder.git
+	sha256sums = SKIP
+
+pkgname = ultimate-doom-builder-git

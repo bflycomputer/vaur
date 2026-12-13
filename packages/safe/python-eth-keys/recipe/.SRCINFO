@@ -1,0 +1,18 @@
+pkgbase = python-eth-keys
+	pkgdesc = A common API for Ethereum key operations with pluggable backends
+	pkgver = 0.8.0
+	pkgrel = 1
+	url = https://github.com/ethereum/eth-keys
+	arch = any
+	license = MIT
+	makedepends = python-build
+	makedepends = python-installer
+	makedepends = python-setuptools
+	makedepends = python-wheel
+	depends = python-eth-utils
+	depends = python-eth-typing
+	optdepends = python-coincurve: for CoinCurveECCBackend support
+	source = https://pypi.org/packages/source/e/eth-keys/eth_keys-0.8.0.tar.gz
+	sha512sums = eaad3848b841b1a971efd6eaeb6356be74265d301996028d35f7b0d390e7417f9ba2eafaa916d1500203760469ca63baf5cfcc44a9e997f3ac2b1ee5b46132e8
+
+pkgname = python-eth-keys

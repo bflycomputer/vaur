@@ -1,0 +1,15 @@
+pkgbase = appinstall
+	pkgdesc = A modern GUI for installing and managing AppImages.
+	pkgver = 2.0.8
+	pkgrel = 1
+	url = https://github.com/LukasYTTT/appinstaller
+	arch = x86_64
+	license = MIT
+	makedepends = go
+	depends = webkit2gtk-4.1
+	depends = gtk3
+	depends = zenity
+	source = appinstall-2.0.8.tar.gz::https://github.com/LukasYTTT/appinstaller/archive/refs/tags/v2.0.8.tar.gz
+	sha256sums = SKIP
+
+pkgname = appinstall

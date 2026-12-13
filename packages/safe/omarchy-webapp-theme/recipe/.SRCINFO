@@ -1,0 +1,20 @@
+pkgbase = omarchy-webapp-theme
+	pkgdesc = Make Slack, Discord, GitHub, Linear, Outlook, WhatsApp, Notion and HEY follow your Omarchy theme
+	pkgver = 0.3.10
+	pkgrel = 1
+	url = https://github.com/scottjones/omarchy-webapp-theme
+	install = omarchy-webapp-theme.install
+	arch = any
+	license = MIT
+	depends = bash
+	optdepends = omarchy: Omarchy 4+ required -- provides the theme it reads and the theme-set hook
+	optdepends = chromium: supported browser
+	optdepends = brave-bin: supported browser
+	optdepends = google-chrome: supported browser
+	provides = omarchy-slack-theme
+	conflicts = omarchy-slack-theme
+	replaces = omarchy-slack-theme
+	source = omarchy-webapp-theme-0.3.10.tar.gz::https://github.com/scottjones/omarchy-webapp-theme/archive/refs/tags/v0.3.10.tar.gz
+	sha256sums = 79f95b5185d866f7bd5bdbd0aaa47ed37bcce1cb6f9926915b1d0b3ca4546e1d
+
+pkgname = omarchy-webapp-theme

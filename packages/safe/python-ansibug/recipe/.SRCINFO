@@ -1,0 +1,18 @@
+pkgbase = python-ansibug
+	pkgdesc = Debug Adapter Protocol for Ansible
+	pkgver = 0.4.0
+	pkgrel = 1
+	url = https://github.com/jborean93/ansibug
+	arch = any
+	license = MIT
+	makedepends = python-build
+	makedepends = python-installer
+	makedepends = python-wheel
+	depends = python3
+	depends = ansible-core
+	depends = python-debugpy
+	depends = python-argcomplete
+	source = https://files.pythonhosted.org/packages/source/a/ansibug/ansibug-0.4.0.tar.gz
+	sha256sums = 5b8cb4ca23dbcba2ae120bd6e9156d5e1109e589920f3f99a3fbd6a15deb1925
+
+pkgname = python-ansibug

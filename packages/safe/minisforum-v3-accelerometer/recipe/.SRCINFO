@@ -1,0 +1,14 @@
+pkgbase = minisforum-v3-accelerometer
+	pkgdesc = Set correct mount matrix for accelerometer using udev hwdb entry
+	pkgver = 1.0.1
+	pkgrel = 1
+	url = https://github.com/trijpstra-fourlights/minisforum-v3-accelerometer
+	arch = x86_64
+	license = MIT
+	depends = iio-sensor-proxy
+	depends = udev
+	optdepends = minisforum-v3-dsdt: Use patched DSDT to support Minisforum V3 accelerometer
+	source = 61-sensor-minisforum-v3.hwdb
+	sha256sums = c883e084683c7a07c8a342a23a0c0d51acfc9941a3832a4d0fe03d90641fd71b
+
+pkgname = minisforum-v3-accelerometer

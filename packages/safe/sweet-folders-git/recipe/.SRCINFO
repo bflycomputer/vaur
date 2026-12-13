@@ -1,0 +1,16 @@
+pkgbase = sweet-folders-git
+	pkgdesc = Folder icons from the Sweet GTK Theme for Linux desktop environments
+	pkgver = r37.23a572f
+	pkgrel = 1
+	url = https://github.com/Gigas002/Sweet-folders
+	arch = any
+	license = GPL-3.0-only
+	makedepends = git
+	provides = sweet-folders
+	conflicts = sweet-folders
+	conflicts = sweet-folders-icons-git
+	options = !strip
+	source = Sweet-folders::git+https://github.com/Gigas002/Sweet-folders.git
+	b2sums = SKIP
+
+pkgname = sweet-folders-git

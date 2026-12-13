@@ -1,0 +1,25 @@
+pkgbase = comfy-desktop
+	pkgdesc = The desktop app for ComfyUI
+	pkgver = 1.2.5
+	pkgrel = 1
+	url = https://github.com/Comfy-Org/Comfy-Desktop
+	arch = x86_64
+	arch = aarch64
+	license = AGPL-3.0-or-later
+	makedepends = gendesk
+	makedepends = nodejs
+	makedepends = pnpm
+	depends = bash
+	depends = electron45
+	depends = glibc
+	depends = hicolor-icon-theme
+	depends = libgcc
+	depends = libstdc++
+	depends = python
+	depends = python-pygit2
+	source = comfy-desktop-1.2.5.tar.gz::https://github.com/Comfy-Org/Comfy-Desktop/archive/v1.2.5.tar.gz
+	source = comfy-desktop.sh
+	sha256sums = d130342598e53e7ff813bf17378d8019fab8bc50e907d36173bdb6e3c98a5e30
+	sha256sums = 392aa4a63d71a463dcf7345271eac74fb3ca867d57ae99bc47a3a90117805fdd
+
+pkgname = comfy-desktop

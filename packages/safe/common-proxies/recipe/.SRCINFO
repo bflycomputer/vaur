@@ -1,0 +1,15 @@
+pkgbase = common-proxies
+	pkgdesc = Gateways and Rewrite Proxies for UnifiedPush written in Go
+	pkgver = 3.2.0
+	pkgrel = 1
+	url = https://codeberg.org/UnifiedPush/common-proxies.git
+	arch = x86_64
+	license = MIT
+	makedepends = go
+	makedepends = git
+	depends = glibc
+	provides = common-proxies
+	source = git+https://codeberg.org/UnifiedPush/common-proxies.git#tag=3.2.0
+	sha256sums = f3126b43df91ee691ef4d0c328bc03b9d428580fded31e72ceb7aade441b4df9
+
+pkgname = common-proxies

@@ -1,0 +1,23 @@
+pkgbase = python-k3net
+	pkgdesc = Network utilities for IP address detection and classification
+	pkgver = 0.1.9
+	pkgrel = 1
+	url = https://github.com/pykit3/k3net
+	arch = any
+	license = MIT
+	checkdepends = python-pytest
+	checkdepends = python-k3ut
+	makedepends = git
+	makedepends = python-build
+	makedepends = python-installer
+	makedepends = python-setuptools
+	makedepends = python-wheel
+	depends = python
+	depends = python-netifaces
+	depends = python-yaml
+	provides = python-k3net
+	conflicts = python-k3net
+	source = k3net::git+https://github.com/pykit3/k3net.git#tag=v0.1.9
+	sha256sums = 74a551be2a3824e1d03881690e7a880bb5772896486bd4e2f544298bf83d66cb
+
+pkgname = python-k3net

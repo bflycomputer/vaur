@@ -1,0 +1,21 @@
+pkgbase = cardo
+	pkgdesc = A graphical podcast client
+	pkgver = 1.12.0
+	pkgrel = 1
+	url = https://github.com/cardo-podcast/cardo/
+	arch = x86_64
+	license = GPL-3.0-or-later
+	makedepends = git
+	makedepends = cargo
+	makedepends = pnpm
+	makedepends = nodejs
+	depends = gtk3
+	depends = webkit2gtk
+	depends = sqlite
+	options = !lto
+	source = https://github.com/cardo-podcast/cardo/archive/refs/tags/1.12.0.tar.gz
+	source = cardo.desktop
+	sha256sums = 3062591d2ac6db79222eeff07663901e1a66456458d8ed829e8296b599fb8cfd
+	sha256sums = 9d9b2d1bb6643f5940085e9df3f7853203f4b70a3ac1a94972284f565849f62b
+
+pkgname = cardo

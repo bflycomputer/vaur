@@ -1,0 +1,24 @@
+pkgbase = vtracer-bin
+	pkgdesc = Raster to Vector Graphics Converter
+	pkgver = 1.0.0
+	pkgrel = 1
+	url = https://github.com/visioncortex/vtracer
+	arch = x86_64
+	arch = aarch64
+	license = MIT
+	makedepends = help2man
+	depends = glibc
+	provides = vtracer
+	conflicts = vtracer
+	source = LICENSE-1.0.0::https://raw.githubusercontent.com/visioncortex/vtracer/1.0.0/LICENSE
+	source = README-1.0.0.md::https://raw.githubusercontent.com/visioncortex/vtracer/1.0.0/README.md
+	source = CHANGELOG-1.0.0.md::https://raw.githubusercontent.com/visioncortex/vtracer/1.0.0/CHANGELOG.md
+	sha256sums = 81ee739f355765c110fc89feff14ffffce829901f96ba811fd0b65a41a8636c7
+	sha256sums = 8754a6819e3ee65948108711abe7e33b4abdc7cde24268de0e9c7039ec563562
+	sha256sums = 52cffea65e7d36fef7f2d07ab842b83b7947dc0f05e97a12b9a75321b5a4567d
+	source_x86_64 = https://github.com/visioncortex/vtracer/releases/download/1.0.0/vtracer-x86_64-unknown-linux-musl.tar.gz
+	sha256sums_x86_64 = 813381aa7daeb0423033145f8b8f95e730334fe3857bacdc338167e3af9cd4f8
+	source_aarch64 = https://github.com/visioncortex/vtracer/releases/download/1.0.0/vtracer-aarch64-unknown-linux-musl.tar.gz
+	sha256sums_aarch64 = ad8b52cec2f4b8da7538988d7d0ebea96d31ba2eda7c31c9b900d0b33d560c5e
+
+pkgname = vtracer-bin

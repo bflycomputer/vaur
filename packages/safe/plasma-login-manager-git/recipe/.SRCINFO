@@ -1,0 +1,37 @@
+pkgbase = plasma-login-manager-git
+	pkgdesc = Plasma Login provides a display manager for KDE Plasma, forked from SDDM and with an new frontend providing a greeter, wallpaper plugin integration and System Settings module (KCM).
+	pkgver = r1985.f11d215
+	pkgrel = 2
+	url = https://invent.kde.org/plasma/plasma-login-manager
+	install = plasmalogin.install
+	arch = x86_64
+	license = CC-BY-3.0 AND BSD-3-Clause AND CC0-1.0 AND GPL-2.0-only OR GPL-3.0-only AND GPL-2.0-or-later AND LGPL-2.0-or-later AND LGPL-2.1-or-later
+	makedepends = extra-cmake-modules
+	makedepends = git
+	makedepends = qt6-tools
+	depends = sh
+	depends = systemd-libs
+	depends = kpackage
+	depends = layer-shell-qt
+	depends = qt6-declarative
+	depends = libplasma
+	depends = kdbusaddons
+	depends = kio
+	depends = kconfig
+	depends = kwindowsystem
+	depends = kirigami
+	depends = plasma-workspace
+	depends = libplasma>=6.6.90
+	depends = kcoreaddons
+	depends = qt6-base
+	depends = kservice
+	depends = kauth
+	depends = kcmutils
+	depends = ki18n
+	depends = libxau
+	provides = display-manager
+	conflicts = plasma-login-manager
+	source = git+https://invent.kde.org/plasma/plasma-login-manager.git/
+	b2sums = SKIP
+
+pkgname = plasma-login-manager-git

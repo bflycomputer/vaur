@@ -1,0 +1,21 @@
+pkgbase = rocksdb-tools
+	pkgdesc = Core tools from the RocksDB storage
+	pkgver = 11.8.1
+	pkgrel = 1
+	url = http://rocksdb.org
+	arch = i686
+	arch = x86_64
+	license = Apache-2.0
+	makedepends = clang
+	makedepends = make
+	depends = bzip2
+	depends = lz4
+	depends = snappy
+	depends = zlib
+	depends = gflags
+	depends = zstd
+	provides = rocksdb-tools
+	source = https://github.com/facebook/rocksdb/archive/v11.8.1.tar.gz
+	sha256sums = 618d9726a7cb1cf4ce034f4cdca49de98aa64867dda06b91371a791ae8921aff
+
+pkgname = rocksdb-tools

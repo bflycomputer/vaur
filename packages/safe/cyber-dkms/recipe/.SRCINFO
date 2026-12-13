@@ -1,0 +1,17 @@
+pkgbase = cyber-dkms
+	pkgdesc = CYBER for your system (DKMS)
+	pkgver = 42.1815
+	pkgrel = 1
+	url = https://github.com/fmorgner/dev-cyber
+	arch = i686
+	arch = x86_64
+	license = GPL2
+	depends = dkms
+	source = https://github.com/fmorgner/dev-cyber/archive/v42.1815.tar.gz
+	source = dkms.conf
+	source = 10-cyber.conf
+	sha256sums = bbdcda5d30d972300b0bf6f4856e6e25120dce3b71642de8bd7b38a7c05ab18d
+	sha256sums = 44a852c8ce455d9345f927e4daa194b41de2e67c4cdaf6f2fe870c92a1739541
+	sha256sums = 99100ac04db2147ef246377b1ea4fc0c17106d37286e5d61cc02201301a85bbb
+
+pkgname = cyber-dkms

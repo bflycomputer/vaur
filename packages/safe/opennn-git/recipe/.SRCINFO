@@ -1,0 +1,24 @@
+pkgbase = opennn-git
+	pkgdesc = OpenNN neural network library with attention and deep learning support (Git Version)
+	pkgver = 26.0.1.r0.g828dd67d8
+	pkgrel = 3
+	url = https://www.opennn.net/
+	arch = x86_64
+	license = AGPL-3.0-only
+	makedepends = git
+	makedepends = cmake
+	makedepends = ninja
+	makedepends = tinyxml2
+	makedepends = python
+	makedepends = python-pandas
+	depends = gcc-libs
+	depends = libgomp
+	depends = eigen
+	optdepends = cuda: CUDA acceleration support
+	optdepends = cudnn: cuDNN acceleration support
+	provides = opennn
+	conflicts = opennn
+	source = opennn-git::git+https://github.com/Artelnics/opennn.git
+	sha256sums = SKIP
+
+pkgname = opennn-git

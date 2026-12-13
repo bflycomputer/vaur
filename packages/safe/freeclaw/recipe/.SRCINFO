@@ -1,0 +1,15 @@
+pkgbase = freeclaw
+	pkgdesc = Community fork of OpenClaw with local inference improvements
+	pkgver = 34
+	pkgrel = 1
+	url = https://codeberg.org/LuminaNAO/freeclaw
+	arch = x86_64
+	license = MIT
+	depends = nodejs
+	depends = npm
+	options = !strip
+	options = !debug
+	source = git+https://codeberg.org/LuminaNAO/freeclaw.git#tag=v34
+	sha256sums = SKIP
+
+pkgname = freeclaw

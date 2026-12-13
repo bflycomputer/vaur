@@ -1,0 +1,25 @@
+pkgbase = aurora-gui-bin
+	pkgdesc = Prebuilt Wayland-first GTK4 GUI for Arch Linux package management (pacman + AUR via yay/paru)
+	pkgver = 0.1.14
+	pkgrel = 1
+	url = https://github.com/ahmoodio/aurora
+	install = aurora.install
+	arch = x86_64
+	license = MIT
+	depends = gtk4
+	depends = libadwaita
+	depends = vulkan-icd-loader
+	depends = openssl
+	depends = zlib
+	depends = libssh2
+	optdepends = yay: AUR helper
+	optdepends = paru: AUR helper
+	optdepends = flatpak: optional Flatpak management
+	provides = aurora-gui
+	conflicts = aurora-gui
+	conflicts = aurora-gui-git
+	conflicts = aurora-pacman-gui-git
+	source = aurora-gui-bin-0.1.14.tar.gz::https://github.com/ahmoodio/aurora/releases/download/v0.1.14/aurora-linux-x86_64.tar.gz
+	sha256sums = b3466f0f84ff892d400c50a96d35167948ffbfb6aa139c74f7c6efb147a522c7
+
+pkgname = aurora-gui-bin

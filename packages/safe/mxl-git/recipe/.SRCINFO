@@ -1,0 +1,27 @@
+pkgbase = mxl-git
+	pkgdesc = Dynamic Media Facility: Media Exchange Layer
+	pkgver = 1.2.0_05b06b15
+	pkgrel = 1
+	url = https://github.com/dmf-mxl/mxl
+	arch = x86_64
+	arch = aarch64
+	license = Apache-2.0
+	checkdepends = catch2
+	makedepends = picojson-git
+	makedepends = stduuid
+	makedepends = pcapplusplus
+	makedepends = cli11
+	depends = util-linux-libs
+	depends = spdlog
+	depends = fmt
+	depends = gstreamer
+	depends = gst-plugins-base
+	provides = mxl
+	source = mxl-git::git+https://github.com/dmf-mxl/mxl.git
+	source = picojson-include-path.patch
+	source = use-std-span.patch
+	sha256sums = SKIP
+	sha256sums = 361ccfec49df6e5fc6ad2de313c01e6e86dfd2e12e7e674d5180e7e9b295a2d0
+	sha256sums = a3d72e58fe3f421a89a0ffc3ff59352b625d8e7a62628c1a79bdd835f2f546d5
+
+pkgname = mxl-git

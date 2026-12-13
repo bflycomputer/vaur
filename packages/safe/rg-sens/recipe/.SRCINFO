@@ -1,0 +1,27 @@
+pkgbase = rg-sens
+	pkgdesc = A fast, customizable system monitoring dashboard for Linux
+	pkgver = 0.9.23
+	pkgrel = 1
+	url = https://github.com/hilgardt-collab/rg-Sens
+	install = rg-sens.install
+	arch = x86_64
+	license = MIT
+	license = Apache-2.0
+	license = OFL-1.1
+	makedepends = rust
+	makedepends = cargo
+	makedepends = pkgconf
+	depends = gtk4
+	depends = cairo
+	depends = pango
+	depends = glib2
+	depends = hicolor-icon-theme
+	depends = webkitgtk-6.0
+	optdepends = nvidia-utils: NVIDIA GPU monitoring support
+	provides = rg-sens
+	conflicts = rg-sens-git
+	options = !lto
+	source = rg-sens-0.9.23.tar.gz::https://github.com/hilgardt-collab/rg-Sens/archive/v0.9.23.tar.gz
+	sha256sums = 802823f652aa062d0f728bb65950f2a00dbaa89af19bb6889092f1de4aa001b4
+
+pkgname = rg-sens

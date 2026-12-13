@@ -1,0 +1,14 @@
+pkgbase = leetcode-cli
+	pkgdesc = A command line tool to manage LeetCode challenges
+	pkgver = 0.5.5
+	pkgrel = 1
+	epoch = 1
+	url = https://github.com/clearloop/leetcode-cli
+	arch = any
+	license = MIT
+	makedepends = cargo
+	depends = gcc-libs
+	source = leetcode-cli-0.5.5.tar.gz::https://static.crates.io/crates/leetcode-cli/leetcode-cli-0.5.5.crate
+	sha512sums = c4a2905b39f56618c12327d0a56fa72cc0128ab25798a944c1353f45723fc1ad3e0143e9a02a02a72778e0402657542bb129833bd64dd10c46e81af0446e01d2
+
+pkgname = leetcode-cli

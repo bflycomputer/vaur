@@ -1,0 +1,15 @@
+pkgbase = zgit-bin
+	pkgdesc = A modern, fast Git & GitHub client — TUI binary
+	pkgver = 0.3.0
+	pkgrel = 1
+	url = https://github.com/zaidejjo/zgit
+	arch = x86_64
+	license = Apache
+	depends = git
+	depends = glibc
+	provides = zgit=0.3.0
+	conflicts = zgit
+	source = https://github.com/zaidejjo/zgit/releases/download/v0.3.0/zgit-v0.3.0-linux-amd64.tar.gz
+	sha256sums = 913b42818e07637c627944662211ebc49174a0848729e39a31bb19ce532682b6
+
+pkgname = zgit-bin

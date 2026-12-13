@@ -1,9 +1,0 @@
-post_install() {
-  echo "Manually install or upgrade, e.g., if you're using VS Code:"
-  echo "    code --install-extension /usr/share/roo-code/roo-cline-3.29.3.vsix"
-  echo "If the extension was previously installed from another source, you might need to add the '--force' switch."
-}
-
-post_upgrade() {
-  post_install
-}

@@ -1,0 +1,24 @@
+pkgbase = r-geofastq
+	pkgdesc = Downloads ENA Fastqs With GEO Accessions
+	pkgver = 1.22.0
+	pkgrel = 1
+	url = https://bioconductor.org/packages/GEOfastq
+	arch = any
+	license = MIT
+	depends = r
+	depends = r-doparallel
+	depends = r-foreach
+	depends = r-plyr
+	depends = r-rcurl
+	depends = r-rvest
+	depends = r-stringr
+	depends = r-xml2
+	optdepends = r-bioccheck
+	optdepends = r-knitr
+	optdepends = r-rmarkdown
+	optdepends = r-roxygen2
+	optdepends = r-testthat
+	source = https://bioconductor.org/packages/release/bioc/src/contrib/GEOfastq_1.22.0.tar.gz
+	sha256sums = 5c2b95369db88c4eb2af0612ba941e6a3ac2eac36e2cb2a50440025d90eb5721
+
+pkgname = r-geofastq

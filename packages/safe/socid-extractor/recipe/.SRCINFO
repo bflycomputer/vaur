@@ -1,0 +1,19 @@
+pkgbase = socid-extractor
+	pkgdesc = Extract account identifiers and metadata from personal pages
+	pkgver = 0.1.2
+	pkgrel = 1
+	url = https://github.com/soxoj/socid-extractor
+	arch = any
+	license = MIT
+	makedepends = python-build
+	makedepends = python-installer
+	makedepends = python-setuptools
+	makedepends = python-wheel
+	depends = python
+	depends = python-beautifulsoup4
+	depends = python-dateutil
+	depends = python-requests
+	source = socid-extractor-0.1.2.tar.gz::https://files.pythonhosted.org/packages/source/s/socid-extractor/socid_extractor-0.1.2.tar.gz
+	sha256sums = 584836cf6e04ada3f76c2e6b27b708a651479fcc044471d21d4f753fee9d1929
+
+pkgname = socid-extractor

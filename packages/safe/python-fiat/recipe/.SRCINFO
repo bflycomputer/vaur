@@ -1,0 +1,15 @@
+pkgbase = python-fiat
+	pkgdesc = FInite element Automatic Tabulator
+	pkgver = 2019.1.0
+	pkgrel = 2
+	url = https://github.com/FEniCS/fiat
+	arch = any
+	license = LGPL-3.0-or-later
+	makedepends = python-setuptools
+	depends = python-numpy
+	depends = python-sympy
+	options = !emptydirs
+	source = fiat-2019.1.0.tar.gz::https://github.com/FEniCS/fiat/archive/2019.1.0.tar.gz
+	sha512sums = 15de17b2a28ba5071c0dd9ecc05ec36eeae76de3aa9f068577d43b7526778116e2ded412fa8c26189e7c505881dd2b68b2c45704c8446d9ef9d9d3797c3592e6
+
+pkgname = python-fiat

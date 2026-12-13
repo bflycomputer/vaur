@@ -1,0 +1,27 @@
+pkgbase = quickshare-cli
+	pkgdesc = Cross-platform Quick Share CLI compatible with Android, Windows 11, and Linux
+	pkgver = 2.0.0
+	pkgrel = 1
+	url = https://github.com/amitpadhan525/quickshare-cli
+	arch = x86_64
+	arch = aarch64
+	license = Apache-2.0
+	makedepends = cargo
+	makedepends = protobuf
+	makedepends = pkgconf
+	depends = glibc
+	depends = dbus
+	depends = bluez
+	depends = networkmanager
+	depends = iw
+	depends = hostapd
+	depends = dnsmasq
+	depends = polkit
+	depends = python
+	optdepends = dnsmasq: Wi-Fi hotspot DHCP for off-LAN large file receive
+	provides = quickshare
+	conflicts = quickshare
+	source = quickshare-cli-2.0.0.tar.gz::https://github.com/amitpadhan525/quickshare-cli/archive/refs/tags/v2.0.0.tar.gz
+	sha256sums = fa6820447e143fd98bf247db0431d7515052c3345f73d7c7689c6a49c2fa325c
+
+pkgname = quickshare-cli

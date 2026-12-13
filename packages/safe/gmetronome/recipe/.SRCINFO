@@ -1,0 +1,15 @@
+pkgbase = gmetronome
+	pkgdesc = A GTK metronome featuring accents, tapping, training function and more
+	pkgver = 0.5.1
+	pkgrel = 1
+	url = https://gitlab.gnome.org/dqpb/gmetronome
+	arch = i686
+	arch = x86_64
+	license = GPL3
+	depends = gtkmm3
+	depends = libpulse
+	depends = alsa-lib
+	source = https://github.com/dqpb/gmetronome/releases/download/0.5.1/gmetronome-0.5.1.tar.bz2
+	sha256sums = 13ac65d21de16b01cfb17ef485351429d9546356238b9c063aaa9e7a68f3e3a8
+
+pkgname = gmetronome

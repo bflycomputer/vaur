@@ -1,0 +1,20 @@
+pkgbase = r-mclust
+	pkgdesc = Gaussian Mixture Modelling for Model-Based Clustering, Classification, and Density Estimation
+	pkgver = 6.1.4
+	pkgrel = 1
+	url = https://cran.r-project.org/package=mclust
+	arch = x86_64
+	license = GPL-2.0-or-later
+	makedepends = gcc-fortran
+	depends = blas
+	depends = lapack
+	depends = r
+	optdepends = r-geometry
+	optdepends = r-knitr
+	optdepends = r-mix
+	optdepends = r-rmarkdown
+	source = https://cran.r-project.org/src/contrib/mclust_6.1.4.tar.gz
+	md5sums = 02aaeaf4337a3c1f2e45e300db4434de
+	b2sums = 9b83697db6c8d9fc791cdbbd4a488141c5622ad9fedf99811f4130a09f75f91e015b10b84a181d32e92427cf6babada8fb3d565de4d5adf7d228a99cce6c90e6
+
+pkgname = r-mclust

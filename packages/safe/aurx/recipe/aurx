@@ -1,0 +1,1536 @@
+#!/bin/bash
+
+# The Archlinux User Repository eXplorer.
+# A simple bash script for easily managing AUR installs.
+
+# Copyright (C) 2026 the aurx contributors
+
+# This program is free software: you can redistribute it and/or modify
+# it under the terms of the GNU General Public License as published by
+# the Free Software Foundation, either version 3 of the License, or
+# (at your option) any later version.
+
+# This program is distributed in the hope that it will be useful,
+# but WITHOUT ANY WARRANTY; without even the implied warranty of
+# MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE. See the
+# GNU General Public License for more details.
+
+# You should have received a copy of the GNU General Public License
+# along with this program.  If not, see https://www.gnu.org/licenses.
+
+# Tier 0 functions.
+
+usage() {
+	cat <<- EOF
+		usage: ${EXECUTABLE_NAME} [OPERATION] [OPTION].. [PACKAGE].. 
+		
+		The Archlinux User Repository eXplorer.
+		
+		Operations:
+		  describe      print detailed information about a specific package.
+		  install       install any package from AUR or the source path.
+		  remove        remove packages from the system and internal list.
+		  update        force install any package from AUR and delete source after.
+		  search        query the AUR database via the HTTP RPC API.
+		  suggest       completion results via the AUR HTTP RPC API.
+		  history       show git history of specific package.
+		  completion    generate completion for the specified shell.
+		  list          search for all locally installed AUR packages.
+		
+		Options:
+		  general:
+		  -a --all                             add all installed packages to the operation.
+		  -c --config [JSON_STRING]            JSON configuration for aurx.
+		                                       same options as explicit, but capitalized and with
+		                                       underscores instead of hyphens, e.g. TMP_PATH.
+		                                       It has the highest priority and beautified JSON works too.
+		  -f --force                           forces the operation, where appliable.
+		  -h --help                            display this information and exit.
+		     --persistent-path [PATH]          path for persistent data. ("\${HOME}/.aurx/cfg")
+		     --source-path [PATH]              work directory for builds.("\${HOME}/.aurx/src")
+		  -t --tmp-path [PATH]                 temp filesystem for various operations. ("/tmp/aurx")
+		     --verbosity [LEVEL]               level of verbosity. (2)
+		                                       0 - none, 1 - stderr, 2 - all.
+		  -v --version                         display current version and exit.
+
+		  describe:
+		  -G --git-opts [OPTS]..               opts to give in to git operations. ("")
+		  -o --output [TYPE]                   how to output suggest results. ("formatted")
+		                                       "formatted", "json-lines".
+		
+		  install:
+		     --cleanup                         delete sources after successful installs.
+		     --clean-operation                 delete sources after unsucessful installs.
+		  -x --comparison-criteria [CRITERIA]  criteria to use when comparing packages. ("rpc")
+		                                       "rpc" - AUR HTTP RPC API, "pkgbuild" - source path PKGBUILD.
+		  -d --download-only                   download the source from AUR and stop.
+		     --git-connection                  how to connect to aur git. "https", "ssh". ("https")
+		     --git-revision                    resets git repo to specified commit before installing. ("HEAD")
+		  -G --git-opts [OPTS]..               opts to give in to git operations. ("")
+		  -M --makepkg-opts [OPTS]..           opts to give in to makepkg installs. ("-sirc")
+		     --overwrite-existing              overwrite eventually existing sources.
+		  -V --verify-versions                 compare target versions to installed ones.
+		     --wipe-existing                   wipe eventually existing sources.
+
+		  remove:
+		  -R --remove-opts [OPTS]..            opts to give in to pacman for removing package. ("-R")
+
+		  search:
+		  -C --curl-opts                       opts to give in to curl.
+		                                       timeouts can be overwritten with this.
+		     --no-mark-installed               don't show the '[installed]' mark.
+		     --no-mark-update                  do not check for updates while searching.
+		     --not-maintained                  include not maintained packages.
+		     --order-by [ORDER]                how to order search results. ("descending")
+		                                       "ascending", "descending".
+		     --out-of-date                     include out of date packages.
+		  -o --output [TYPE]                   how to output search results. ("formatted")
+		                                       "formatted", "json", "json-lines".
+		  -p --parallel [COUNT]                how many requests to do simultaneously. (50)
+		     --search-results [COUNT]          number of results to display from search queries. (20)
+		     --search-criteria [CRITERIA]      criteria to use in search queries. ("name")
+		                                       "name", "name-desc", "depends", "checkdepends",
+		                                       "optdepends", "makedepends", "maintainer",
+		                                       "submitter", "provides", "conflicts", "replaces",
+		                                       "keywords", "groups", "comaintainers".
+		     --sort-by [KEY]                   key to sort results by. ("popularity")
+		                                       "popularity", "firstsubmitted", "lastmodified", "votes".
+
+		  suggest:
+		  -C --curl-opts                       opts to give in to curl.
+		                                       timeouts can be overwritten with this.
+		     --order-by [ORDER]                how to order suggest results. ("descending")
+		                                       "ascending", "descending".
+		     --search-results [COUNT]          number of results to suggest, max 20. (20)
+		  -o --output [TYPE]                   how to output suggest results. ("formatted")
+		                                       "formatted", "json-lines".
+		
+		  update:
+		     --block-overwrite                 don't overwrite existing sources.
+		  -x --comparison-criteria [CRITERIA]  criteria to use when comparing packages. ("rpc")
+		                                       "rpc" - AUR HTTP RPC API, "pkgbuild" - source path PKGBUILD.
+		     --git-revision                    resets git repo to specified commit before installing. ("")
+		     --keep-sources                    don't cleanup after successful updates.
+		     --keep-failed-sources             don't cleanup after unsuccessful updates.
+		  -M --makepkg-opts [OPTS]             opts to give in to makepkg installs. ("-sirc")
+
+		  history:
+		     --commits                          how many commits to display. (10)
+		     --git-revision                     full diff string to give in.
+		                                        overwrites oldest/newest commit. ("HEAD")
+		     --oldest-commit                    which commit hash to start from. ("")
+		     --newest-commit                    which commit hash to end at. ("")
+
+		  list:
+		     --no-mark-installed               don't show the '[installed]' mark.
+		     --no-mark-update                  do not check for updates while searching.
+		  -p --parallel [COUNT]                how many requests to do simultaneously. (10)
+
+		  completion:
+		  -e --executable-name [NAME]          the name of the executable to be used for completion. ("aurx")
+		
+		Environment variables:
+		  Capitalized long option names with AURX_ prefix, for example: AURX_SEARCH_CRITERIA.
+		  The explicit options have the highest priority.
+	EOF
+}
+
+print_error() {
+	local GIVEN_ERROR="${1}"
+
+	case "${GIVEN_ERROR}" in
+		10 )
+			echo "[!] Could not remove files for target: \"${SELECTED_PACKAGE}\"." >&2
+			echo "[i] Check file permissions." >&2
+			;;
+		11 )
+			echo "[!] Could not pull repository: \"${SELECTED_PACKAGE}\"." >&2
+			;;
+		12 )
+			echo "[!] Could not clone git repository of \"${SELECTED_PACKAGE}\"." >&2
+			;;
+		13 )
+			echo "[!] Could not build \"${SELECTED_PACKAGE}\"." >&2
+			;;
+		14 )
+			echo "[!] Could not write \"${SELECTED_PACKAGE}\" to the package_list." >&2
+			;;
+		20 )
+			echo "[!] Could not remove \"${SELECTED_PACKAGE}\" from system." >&2
+			;;
+		21 )
+			echo "[!] Could not remove \"${SELECTED_PACKAGE}\" from the package_list." >&2
+			;;
+		30 )
+			echo "[!] Could not gather AUR HTTP data." >&2
+			;;
+		31 )
+			echo "[!] Could not filter AUR HTTP responses." >&2
+			;;
+		32 )
+			echo "[!] Could not print AUR HTTP data." >&2
+			;;
+		40 )
+			echo "[!] Could not get suggest results." >&2
+			;;
+		50|51 )
+			echo "[-] getopt not working properly." >&2
+			;;
+		52 )
+			echo "[-] Unknown search criteria: \"${SEARCH_CRITERIA}\"." >&2
+			echo "[i] Possible options are: ${SEARCH_CRITERIA_VALUES[*]}." >&2
+			;;
+		53 )
+			echo "[-] Unknown error while parsing options." >&2
+			;;
+		54 )
+			echo "[-] No operation selected. Possible options are: ${POSSIBLE_OPERATIONS[*]}." >&2
+			;;
+		55 )
+			echo "[-] Unknown operation: \"${CURRENT_OPERATION}\". Possible options are: ${POSSIBLE_OPERATIONS[*]}." >&2
+			;;
+		56 )
+			echo "[-] No parameters found and the current \"${CURRENT_OPERATION}\" operation requires at least one." >&2
+			;;
+		57 )
+			echo "[!] Can't install or update packages as root." >&2
+			;;
+		58 )
+			echo "[-] Unknown verbosity level \"${VERBOSITY}\"." >&2
+			echo "[i] Possible options are: 0 - nothing, 1 - stderr, 2 - all" >&2
+			;;
+		59 )
+			echo "[-] The following required packages are not installed: ${ABSENT_PACKAGES[*]}." >&2
+			;;
+		60 )
+			echo "[-] Shell type \"${SHELL_TYPE}\" is not supported." >&2
+			;;
+		61 )
+			echo "[-] Uknown error code ${ERROR_CODE} received." >&2
+			;;
+		62 )
+			echo "[-] Completion for \"${COMPLETION_TYPE}\" is not available." >&2
+			;;
+		63 )
+			echo "[-] pushd failed at \"${PWD}\"." >&2
+			;;
+		64 )
+			echo "[-] popd failed at \"${PWD}\"." >&2
+			;;
+		65 )
+			echo "[-] Unknown sort-by value: \"${SORT_BY}\"." >&2
+			echo "[i] Possible options are: ${SORT_BY_VALUES[*]}." >&2
+			;;
+		66 )
+			echo "[-] Unknown order-by value: \"${ORDER_BY}\"." >&2
+			echo "[i] Possible options are: ${ORDER_BY_VALUES[*]}." >&2
+			;;
+		67 )
+			echo "[-] Could not pull repository: \"${SELECTED_PACKAGE}\"." >&2
+			;;
+		68 )
+			echo "[-] Unknown comparison criteria: \"${COMPARISON_CRITERIA}\"." >&2
+			echo "[i] Possible options are: ${COMPARISON_CRITERIA_VALUES[*]}." >&2
+			;;
+		70 )
+			echo "[-] Could not find PKGBUILD for \"${SELECTED_PACKAGE}\" with comparison criteria \"pkgbuild\"." >&2
+			;;
+		71 )
+			echo "[-] Internal error during execution phase." >&2
+			;;
+		72 )
+			echo "[-] Could not create required directory \"${REQUIRED_DIRECTORY}\"." >&2
+			;;
+		73 )
+			echo "[-] Could not touch required file \"${REQUIRED_FILE}\"." >&2
+			;;
+		74 )
+			echo "[-] Could not establish a connection to the AUR RPC HTTP API." >&2
+			;;
+		75 )
+			echo "[-] Unknown output value: \"${OUTPUT}\"." >&2
+			echo "[i] Possible options are: ${OUTPUT_VALUES[*]}." >&2
+			;;
+		76 )
+			echo "[!] Could not find ${PACKAGES_NOT_FOUND[*]}." >&2
+			;;
+		77 )
+			echo "[!] Unknown suggest output value: \"${OUTPUT}\"." >&2
+			echo "[i] Possible options are: ${OUTPUT_SUGGEST_VALUES[*]}." >&2
+			;;
+		78 )
+			echo "[!] \"${CFG_VAR}\" config value has stacked values. Discarding." >&2
+			;;
+		79 )
+			echo "[!] \"${CFG_VAR}\" config key unknown. Discarding." >&2
+			;;
+		80 )
+			echo "[-] Your kernel has been upgraded recently. Please reboot." >&2
+			;;
+		81 )
+			echo "[-] Unknown git-connection value: \"${GIT_CONNECTION}\"." >&2
+			echo "[i] Possible options are: ${GIT_CONNECTION_VALUES[*]}" >&2
+			;;
+		82 )
+			echo "[!] Unknown describe output value: \"${OUTPUT}\"." >&2
+			echo "[i] Possible options are: ${OUTPUT_DESCRIBE_VALUES[*]}." >&2
+			;;
+		83 )
+			echo "[!] Unknown history output value: \"${OUTPUT}\"." >&2
+			echo "[i] Possible options are: ${OUTPUT_HISTORY_VALUES[*]}." >&2
+			;;
+		150 )
+			echo "[!] Could not fetch \"${SELECTED_PACKAGE}\" information."
+			;;
+		151 )
+			echo "[!] Could not print \"${SELECTED_PACKAGE}\" information."
+			;;
+		160 )
+			echo "[!] Could not grab \"${SELECTED_PACKAGE}\" git history."
+			;;
+		161 )
+			echo "[!] Could not print \"${SELECTED_PACKAGE}\" git history."
+			;;
+		* )
+			echo "[-] No error message found for error ${GIVEN_ERROR}." >&2
+			;;
+	esac
+}
+
+print_version() {
+	echo "${INTERNAL_VERSION}"
+}
+
+generate_config_json() {
+	cat <<- EOF | jq -cr
+		{
+		  "ALL": false,
+		  "GIT_CONNECTION": "https",
+		  "BLOCK_OVERWRITE": false,
+		  "CLEAN_OPERATION": false,
+		  "CLEANUP": false,
+		  "COMMITS": 10,
+		  "COMPARISON_CRITERIA": "rpc",
+		  "CURL_OPTS": [],
+		  "DOWNLOAD_ONLY": false,
+		  "EXECUTABLE_NAME": "aurx",
+		  "FORCE": false,
+		  "GIT_REVISION": "",
+		  "GIT_OPTS": [],
+		  "KEEP_FAILED_SOURCES": false,
+		  "KEEP_SOURCES": false,
+		  "NOT_MAINTAINED": false,
+		  "MAKEPKG_OPTS": ["-sirc"],
+		  "NEWEST_COMMIT": "",
+		  "NO_MARK_INSTALLED": false,
+		  "NO_MARK_UPDATE": false,
+		  "OLDEST_COMMIT": "",
+		  "OUT_OF_DATE": false,
+		  "ORDER_BY": "descending",
+		  "OUTPUT": "formatted",
+		  "OVERWRITE_EXISTING": false,
+		  "PARALLEL": 50,
+		  "PERSISTENT_PATH": "${HOME?HOME not defined.}/.aurx/cfg",
+		  "REMOVE_OPTS": ["-R"],
+		  "SEARCH_CRITERIA": "name",
+		  "SEARCH_RESULTS": 20,
+		  "SORT_BY": "popularity",
+		  "SOURCE_PATH": "${HOME?HOME not defined.}/.aurx/src",
+		  "TMP_PATH": "/tmp/aurx",
+		  "VERBOSITY": 2,
+		  "VERIFY_VERSIONS": false,
+		  "WIPE_EXISTING": false
+		}
+	EOF
+}
+
+aurx_completion() {
+	local SHELL_TYPE="${1}"
+	case "${SHELL_TYPE}" in
+		bash )
+			cat <<- EOS
+				_aurx_completion() {
+				        local CURRENT_WORD="\${COMP_WORDS[COMP_CWORD]}"
+				        local LAST_WORD="\${COMP_WORDS[COMP_CWORD-1]}"
+				        COMPREPLY=()
+				        local POSSIBLE_OPERATIONS="${POSSIBLE_OPERATIONS[*]}"
+				        local GENERAL_OPTIONS="${GENERAL_OPTIONS[*]}"
+				        local DESCRIBE_OPTIONS="${DESCRIBE_OPTIONS[*]}"
+				        local INSTALL_OPTIONS="${INSTALL_OPTIONS[*]}"
+				        local REMOVE_OPTIONS="${REMOVE_OPTIONS[*]}"
+				        local UPDATE_OPTIONS="${UPDATE_OPTIONS[*]}"
+				        local SEARCH_OPTIONS="${SEARCH_OPTIONS[*]}"
+				        local SUGGEST_OPTIONS="${SUGGEST_OPTIONS[*]}"
+				        local COMPLETION_OPTIONS="${COMPLETION_OPTIONS[*]}"
+				        local LIST_OPTIONS="${LIST_OPTIONS[*]}"
+				        local HISTORY_OPTIONS="${HISTORY_OPTIONS[*]}"
+				        local AVAILABLE_COMPLETIONS="${AVAILABLE_COMPLETIONS[*]}"
+				        local COMPARISON_CRITERIA_VALUES="${COMPARISON_CRITERIA_VALUES[*]}"
+				        local GIT_CONNECTION_VALUES="${GIT_CONNECTION_VALUES[*]}"
+				        local OUTPUT_VALUES="${OUTPUT_VALUES[*]}"
+				        local OUTPUT_SUGGEST_VALUES="${OUTPUT_SUGGEST_VALUES[*]}"
+				        local OUTPUT_DESCRIBE_VALUES="${OUTPUT_DESCRIBE_VALUES[*]}"
+				        local OUTPUT_HISTORY_VALUES="${OUTPUT_HISTORY_VALUES[*]}"
+				        local ORDER_BY_VALUES="${ORDER_BY_VALUES[*]}"
+				        local SEARCH_CRITERIA_VALUES="${SEARCH_CRITERIA_VALUES[*]}"
+				        local SORT_BY_VALUES="${SORT_BY_VALUES[*]}"
+				        
+				        if [[ \${CURRENT_WORD} == -* ]]; then
+				                COMPREPLY=( \$(compgen -W "\${GENERAL_OPTIONS}" -- "\${CURRENT_WORD}") )
+				                if printf '%s\n' "\${COMP_WORDS[@]}" | grep -qx "describe"; then
+				                        COMPREPLY+=( \$(compgen -W "\${DESCRIBE_OPTIONS}" -- "\${CURRENT_WORD}") )
+				                elif printf '%s\n' "\${COMP_WORDS[@]}" | grep -qx "install"; then
+				                        COMPREPLY+=( \$(compgen -W "\${INSTALL_OPTIONS}" -- "\${CURRENT_WORD}") )
+				                elif printf '%s\n' "\${COMP_WORDS[@]}" | grep -qx "remove"; then
+				                        COMPREPLY+=( \$(compgen -W "\${REMOVE_OPTIONS}" -- "\${CURRENT_WORD}") )
+				                elif printf '%s\n' "\${COMP_WORDS[@]}" | grep -qx "update"; then
+				                        COMPREPLY+=( \$(compgen -W "\${UPDATE_OPTIONS}" -- "\${CURRENT_WORD}") )
+				                elif printf '%s\n' "\${COMP_WORDS[@]}" | grep -qx "search"; then
+				                        COMPREPLY+=( \$(compgen -W "\${SEARCH_OPTIONS}" -- "\${CURRENT_WORD}") )
+				                elif printf '%s\n' "\${COMP_WORDS[@]}" | grep -qx "suggest"; then
+				                        COMPREPLY+=( \$(compgen -W "\${SUGGEST_OPTIONS}" -- "\${CURRENT_WORD}") )
+				                elif printf '%s\n' "\${COMP_WORDS[@]}" | grep -qx "completion"; then
+				                        COMPREPLY+=( \$(compgen -W "\${COMPLETION_OPTIONS}" -- "\${CURRENT_WORD}") )
+				                elif printf '%s\n' "\${COMP_WORDS[@]}" | grep -qx "list"; then
+				                        COMPREPLY+=( \$(compgen -W "\${LIST_OPTIONS}" -- "\${CURRENT_WORD}") )
+				                elif printf '%s\n' "\${COMP_WORDS[@]}" | grep -qx "history"; then
+				                        COMPREPLY+=( \$(compgen -W "\${HISTORY_OPTIONS}" -- "\${CURRENT_WORD}") )
+				                fi
+				        elif [[ \${LAST_WORD} == "--search-criteria" ]]; then
+				                COMPREPLY=( \$(compgen -W "\${SEARCH_CRITERIA_VALUES}" -- "\${CURRENT_WORD}") )
+				        elif [[ \${LAST_WORD} == "--comparison-criteria" ]] || [[ \${LAST_WORD} == "-x" ]]; then
+				                COMPREPLY=( \$(compgen -W "\${COMPARISON_CRITERIA_VALUES}" -- "\${CURRENT_WORD}") )
+				        elif [[ \${LAST_WORD} == "--git-connection" ]] || [[ \${LAST_WORD} == "-G" ]]; then
+				                COMPREPLY=( \$(compgen -W "\${GIT_CONNECTION_VALUES}" -- "\${CURRENT_WORD}") )
+				        elif [[ \${LAST_WORD} == "--output" ]] || [[ \${LAST_WORD} == "-o" ]] && printf '%s\n' "\${COMP_WORDS[@]}" | grep -qx "search"; then
+				                COMPREPLY=( \$(compgen -W "\${OUTPUT_VALUES}" -- "\${CURRENT_WORD}") )
+				        elif [[ \${LAST_WORD} == "--output" ]] || [[ \${LAST_WORD} == "-o" ]] && printf '%s\n' "\${COMP_WORDS[@]}" | grep -qx "describe"; then
+				                COMPREPLY=( \$(compgen -W "\${OUTPUT_DESCRIBE_VALUES}" -- "\${CURRENT_WORD}") )
+				        elif [[ \${LAST_WORD} == "--output" ]] || [[ \${LAST_WORD} == "-o" ]] && printf '%s\n' "\${COMP_WORDS[@]}" | grep -qx "suggest"; then
+				                COMPREPLY=( \$(compgen -W "\${OUTPUT_SUGGEST_VALUES}" -- "\${CURRENT_WORD}") )
+				        elif [[ \${LAST_WORD} == "--output" ]] || [[ \${LAST_WORD} == "-o" ]] && printf '%s\n' "\${COMP_WORDS[@]}" | grep -qx "history"; then
+				                COMPREPLY=( \$(compgen -W "\${OUTPUT_HISTORY_VALUES}" -- "\${CURRENT_WORD}") )
+				        elif [[ \${LAST_WORD} == "--order-by" ]]; then
+				                COMPREPLY=( \$(compgen -W "\${ORDER_BY_VALUES}" -- "\${CURRENT_WORD}") )
+				        elif [[ \${LAST_WORD} == "--sort-by" ]]; then
+				                COMPREPLY=( \$(compgen -W "\${SORT_BY_VALUES}" -- "\${CURRENT_WORD}") )
+				        elif [[ \${LAST_WORD} == "--source-path" ]] || [[ \${LAST_WORD} == "--persistent-path" ]] || [[ \${LAST_WORD} == "--tmp-path" ]]; then
+				                COMPREPLY=( \$(compgen -d -- "\${CURRENT_WORD}") )
+				        elif [[ -z \$(echo \${COMP_WORDS[*]} \${POSSIBLE_OPERATIONS[*]} | tr " " "\n" | sort | uniq -D) ]]; then
+				                COMPREPLY=( \$(compgen -W "\${POSSIBLE_OPERATIONS}" -- "\${CURRENT_WORD}") )
+				        elif [[ \${#CURRENT_WORD} -ge 3 ]] && [[ ! -z \$(echo \${COMP_WORDS[*]} " install search describe history " | tr " " "\n" | sort | uniq -D) ]]; then
+				                COMPREPLY=( \$(compgen -W "\$(${EXECUTABLE_NAME} suggest \${CURRENT_WORD} | tr '\n' ' ')" -- "\${CURRENT_WORD}") )
+				        elif [[ ! -z \$(echo \${COMP_WORDS[*]} " remove update " | tr " " "\n" | sort | uniq -D) ]]; then
+				                COMPREPLY=( \$(compgen -W "\$(cat ${PERSISTENT_PATH}/package_list | tr '\n' ' ')" -- "\${CURRENT_WORD}") )
+				        elif [[ ! -z \$(echo \${COMP_WORDS[*]} " completion " | tr " " "\n" | sort | uniq -D) ]]; then
+				                COMPREPLY=( \$(compgen -W "\${AVAILABLE_COMPLETIONS}" -- "\${CURRENT_WORD}") )
+				        fi
+
+				        for PLANNED_REPLY in \${COMPREPLY[*]}; do
+				                if [[ \${COMP_WORDS[*]} =~ " \${PLANNED_REPLY} " ]]; then
+				                        TEMP_COMPREPLY=\${COMPREPLY[*]}
+				                        COMPREPLY=( \${TEMP_COMPREPLY//"\${PLANNED_REPLY}"/} )
+				                fi
+				        done
+				        
+				        return 0
+				}
+				complete -F _aurx_completion ${EXECUTABLE_NAME}
+			EOS
+			;;
+	esac
+}
+
+launch_sanity_checks() {
+	# Check if installed kernel is the same version as the running one.
+	if [[ $(vercmp "$(pacman -Q linux | cut -d ' ' -f 2)" "$(uname -r)") -ne 0 ]] \
+		&& printf '%s\n' "install update remove" | grep -qx "${CURRENT_OPERATION}"; then
+		print_error 80
+		exit 80
+	fi
+
+	if ! printf '%s\n' "${POSSIBLE_OPERATIONS[@]}" | grep -qx "${CURRENT_OPERATION}"; then
+		print_error 55
+		exit 55
+	fi
+
+	# Root + install/update exception.
+	if [[ ${UID} -eq 0 ]] && printf '%s\n' "install update" | grep -qx "${CURRENT_OPERATION}"; then
+		print_error 57
+		exit 57
+	fi
+
+	case "${SORT_BY}" in
+		firstsubmitted )
+			SORT_BY="FirstSubmitted"
+			;;
+		lastmodified )
+			SORT_BY="LastModified"
+			;;
+		votes )
+			SORT_BY="NumVotes"
+			;;
+		popularity )
+			SORT_BY="Popularity"
+			;;
+		* )
+			print_error 65
+			exit 65
+			;;
+	esac
+
+	if ! printf '%s\n' "${COMPARISON_CRITERIA_VALUES[@]}" | grep -qx "${COMPARISON_CRITERIA}"; then
+		print_error 68
+		exit 68
+	fi
+
+	if ! printf '%s\n' "${GIT_CONNECTION_VALUES[@]}" | grep -qx "${GIT_CONNECTION}"; then
+		print_error 81
+		exit 81
+	fi
+
+	if ! printf '%s\n' "${ORDER_BY_VALUES[@]}" | grep -qx "${ORDER_BY}"; then
+		print_error 66
+		exit 66
+	fi
+
+	if ! printf '%s\n' "${SEARCH_CRITERIA_VALUES[@]}" | grep -qx "${SEARCH_CRITERIA}"; then
+		print_error 52
+		exit 52
+	fi
+
+	case "${CURRENT_OPERATION}" in
+		describe )
+			if ! printf '%s\n' "${OUTPUT_DESCRIBE_VALUES[@]}" | grep -qx "${OUTPUT}"; then
+				print_error 82
+				exit 82
+			fi
+			;;
+		search )
+			if ! printf '%s\n' "${OUTPUT_VALUES[@]}" | grep -qx "${OUTPUT}"; then
+				print_error 75
+				exit 75
+			fi
+			;;
+		suggest )
+			if ! printf '%s\n' "${OUTPUT_SUGGEST_VALUES[@]}" | grep -qx "${OUTPUT}"; then
+				print_error 77
+				exit 77
+			fi
+			;;
+		* )
+			;;
+	esac
+
+	case "${VERBOSITY}" in
+		0 )
+			STDOUT_DESTINATION=/dev/null
+			STDERR_DESTINATION=/dev/null
+			;;
+		1 )
+			STDOUT_DESTINATION=/dev/null
+			STDERR_DESTINATION=/dev/stderr
+			;;
+		2 )
+			STDOUT_DESTINATION=/dev/stdout
+			STDERR_DESTINATION=/dev/stderr
+			;;
+		* )
+			print_error 58
+			exit 58
+			;;
+	esac
+}
+
+launch_system_checks() {
+	case "${CURRENT_OPERATION}" in
+		install | update )
+			REQUIRED_PACKAGES=('curl' 'echo' 'git' 'grep' 'jq' 'pacman' 'sed' 'tee')
+			;;
+		remove )
+			REQUIRED_PACKAGES=('grep' 'pacman' 'sed')
+			;;
+		search | completion | list | suggest )
+			REQUIRED_PACKAGES=('curl' 'echo' 'jq')
+			;;
+		history )
+			REQUIRED_PACKAGES=('echo' 'jq' 'git')
+			;;
+		* )
+			;;
+	esac
+	ABSENT_PACKAGES=()
+	for REQUIRED_PACKAGE in "${REQUIRED_PACKAGES[@]}"; do
+		if [[ ! $(command -v "${REQUIRED_PACKAGE}") ]]; then
+			ABSENT_PACKAGES+=( "${REQUIRED_PACKAGE}" )
+		fi
+	done
+	if [[ -n "${ABSENT_PACKAGES[*]}" ]]; then
+		print_error 59
+		exit 59
+	fi
+
+	REQUIRED_DIRECTORIES=("${TMP_PATH?TMP_PATH not defined.}" \
+		"${SOURCE_PATH?SOURCE_PATH not defined.}" \
+		"${PERSISTENT_PATH?PERSISTENT_PATH not defined.}")
+	for REQUIRED_DIRECTORY in "${REQUIRED_DIRECTORIES[@]}"; do
+		if [[ ! -d "${REQUIRED_DIRECTORY}" ]]; then
+			if ! mkdir -p "${REQUIRED_DIRECTORY}"; then
+				print_error 72
+				exit 72
+			fi
+		fi
+	done
+
+	REQUIRED_FILES=("${PERSISTENT_PATH?PERSISTENT_PATH not defined.}/package_list")
+	for REQUIRED_FILE in "${REQUIRED_FILES[@]}"; do
+		if [[ ! -f "${REQUIRED_FILE}" ]]; then
+			if ! touch "${REQUIRED_FILE}"; then
+				print_error 73
+				exit 73
+			fi
+		fi
+	done
+}
+
+apply_all_opt() {
+	if ${ALL}; then
+		while IFS= read -r TARGET_PACKAGE; do
+			if [[ -n "${TARGET_PACKAGE}" ]]; then
+				TARGET_PACKAGES+=( "${TARGET_PACKAGE}" )
+			fi
+		done < "${PERSISTENT_PATH}"/package_list
+	fi
+}
+
+load_config() {
+	CONFIG_JSON_STRING="${*}"
+	for CFG_ENV_VAR in $(echo "${CONFIG_JSON_STRING}" | jq -cr 'to_entries | .[]'); do
+		CFG_VAR=$(echo "${CFG_ENV_VAR}" | jq -cr '.key')
+		CFG_VAR_VALUE=$(echo "${CFG_ENV_VAR}" | jq -cr '.value')
+		
+		if printf '%s\n' "${INTERNAL_VARIABLES[@]}" | grep -qx "${CFG_VAR}"; then
+			if [[ -n $(echo "${CFG_VAR_VALUE}" | jq 'path(..) | select(length > 0)' 2> /dev/null) ]]; then
+				print_error 78
+				continue
+			fi
+			local VARIABLE_EVALUATION
+			VARIABLE_EVALUATION="${CFG_VAR}=${CFG_VAR_VALUE}"
+			eval "${VARIABLE_EVALUATION}"
+		elif printf '%s\n' "${INTERNAL_ARRAYS[@]}" | grep -qx "${CFG_VAR}"; then
+			if [[ -n $(echo "${CFG_VAR_VALUE}" | jq 'path(..) | select(length > 1)' 2> /dev/null) ]]; then
+				print_error 78
+				continue
+			fi
+			for CFG_VAR_TMP_VALUE in $(echo "${CFG_VAR_VALUE}" | jq -cr '.[]'); do
+				local ARRAY_EVALUATION
+				ARRAY_EVALUATION="${CFG_VAR}+=(\"${CFG_VAR_TMP_VALUE}\")"
+				eval "${ARRAY_EVALUATION}"
+			done
+		else
+			print_error 79
+		fi
+	done
+}
+
+load_env_vars() {
+	for INTERNAL_VARIABLE in "${INTERNAL_VARIABLES[@]}"; do
+		TEST_EVALUATION=$(eval "echo \${AURX_${INTERNAL_VARIABLE}}")
+		if [[ -n "${TEST_EVALUATION}" ]]; then
+			eval "${INTERNAL_VARIABLE}=\${AURX_${INTERNAL_VARIABLE}}"
+		fi
+	done
+
+	for INTERNAL_ARRAY in "${INTERNAL_ARRAYS[@]}"; do
+		TEST_EVALUATION=$(eval "echo \${AURX_${INTERNAL_ARRAY}}")
+		if [[ -n "${TEST_EVALUATION}" ]]; then
+			eval "${INTERNAL_ARRAY}=()"
+			for ARRAY_ELEMENT in ${TEST_EVALUATION}; do
+				eval "${INTERNAL_ARRAY}+=(${ARRAY_ELEMENT})"
+			done
+		fi
+	done
+}
+
+load_explicit_opts() {
+	getopt --test 1> /dev/null && true
+	if [[ ${?} -ne 4 ]]; then
+		print_error 50
+		exit 50
+	fi
+
+	LONGOPTS=''
+	LONGOPTS+='all,block-overwrite,cleanup,clean-operation,download-only,force,help,keep-sources,keep-failed-sources,not-maintained,no-mark-installed,no-mark-update,out-of-date,overwrite-existing,verify-versions,version,wipe-existing'
+	LONGOPTS+=',comparison-criteria:,commits:,config:,curl-opts:,executable-name:,git-connection:,git-revision:,git-opts:,makepkg-opts:,newest-commit:,oldest-commit:,output:,order-by:,parallel:,persistent-path:,remove-opts:,search-criteria:,search-results:,sort-by:,source-path:,tmp-path:,verbosity:'
+	OPTIONS=''
+	OPTIONS+='adfhvV'
+	OPTIONS+='e:G:c:C:M:o:p:R:t:x:'
+	if ! PARSED_OPTIONS=$(getopt --options="${OPTIONS}" --longoptions="${LONGOPTS}" --name "${0}" -- "${@}"); then
+		print_error 51
+		exit 51
+	fi
+
+	eval set -- "${PARSED_OPTIONS}"
+
+	while true; do
+		case "${1}" in
+			-a|--all )
+				ALL=true
+				shift
+				;;
+			--block-overwrite )
+				BLOCK_OVERWRITE=true
+				shift
+				;;
+			--cleanup )
+				CLEANUP=true
+				shift
+				;;
+			--clean-operation )
+				CLEAN_OPERATION=true
+				shift
+				;;
+			-x|--comparison-criteria )
+				COMPARISON_CRITERIA="${2}"
+				shift 2
+				;;
+			--commits )
+				COMMITS=${2}
+				shift 2
+				;;
+			-c|--config )
+				CONFIG="${2}"
+				shift 2
+				;;
+			-C|--curl-opts )
+				CURL_OPTS=()
+				for OPT in ${2}; do
+					CURL_OPTS+=("${OPT}")
+				done
+				shift 2
+				;;
+			-d|--download-only )
+				DOWNLOAD_ONLY=true
+				shift
+				;;
+			-e|--executable-name )
+				EXECUTABLE_NAME="${2}"
+				shift 2
+				;;
+			-f|--force )
+				FORCE=true
+				shift
+				;;
+			--git-connection )
+				GIT_CONNECTION="${2}"
+				shift 2
+				;;
+			--git-revision )
+				GIT_REVISION="${2}"
+				shift 2
+				;;
+			-G|--git-opts )
+				GIT_OPTS=()
+				for OPT in ${2}; do
+					GIT_OPTS+=("${OPT}")
+				done
+				shift 2
+				;;
+			-h|--help )
+				usage
+				exit 0
+				;;
+			--keep-sources )
+				KEEP_SOURCES=true
+				shift
+				;;
+			--keep-failed-sources )
+				KEEP_FAILED_SOURCES=true
+				shift
+				;;
+			--not-maintained )
+				NOT_MAINTAINED=true
+				shift
+				;;
+			-M|--makepkg-opts )
+				MAKEPKG_OPTS=()
+				for OPT in ${2}; do
+					MAKEPKG_OPTS+=("${OPT}")
+				done
+				shift 2
+				;;
+			--newest-commit )
+				NEWEST_COMMIT="${2}"
+				shift 2
+				;;
+			--no-mark-update )
+				NO_MARK_UPDATE=true
+				shift
+				;;
+			--no-mark-installed )
+				NO_MARK_INSTALLED=true
+				shift
+				;;
+			--oldest-commit )
+				OLDEST_COMMIT="${2}"
+				shift 2
+				;;
+			--out-of-date )
+				OUT_OF_DATE=true
+				shift
+				;;
+			-o|--output )
+				OUTPUT="${2}"
+				shift 2
+				;;
+			--overwrite-existing )
+				OVERWRITE_EXISTING=true
+				shift
+				;;
+			--order-by )
+				ORDER_BY="${2}"
+				shift 2
+				;;
+			--persistent-path )
+				PERSISTENT_PATH="${2}"
+				shift 2
+				;;
+			-p|--parallel )
+				PARALLEL="${2}"
+				shift 2
+				;;
+			-R|--remove-opts )
+				REMOVE_OPTS=()
+				for OPT in ${2}; do
+					REMOVE_OPTS+=("${OPT}")
+				done
+				shift 2
+				;;
+			--search-results )
+				SEARCH_RESULTS="${2}"
+				shift 2
+				;;
+			--sort-by )
+				SORT_BY="${2}"
+				shift 2
+				;;
+			--source-path )
+				SOURCE_PATH="${2}"
+				shift 2
+				;;
+			--search-criteria )
+				SEARCH_CRITERIA="${2}"
+				shift 2
+				;;
+			-t|--tmp-path )
+				TMP_PATH="${2}"
+				shift 2
+				;;
+			--verbosity )
+				VERBOSITY="${2}"
+				shift 2
+				;;
+			-V|--verify-versions )
+				VERIFY_VERSIONS=true
+				shift
+				;;
+			-v|--version )
+				print_version
+				exit 0
+				;;
+			--wipe-existing )
+				WIPE_EXISTING=true
+				shift
+				;;
+			-- )
+				shift
+				break
+				;;
+			* )
+				print_error 53
+				exit 53
+				;;
+		esac
+	done
+
+	# Current operation parse.
+	if [[ ${#} -eq 0 ]]; then
+		print_error 54
+		exit 54
+	fi
+	CURRENT_OPERATION="${1}"
+	shift
+
+	# Take all packages.
+	TARGET_PACKAGES=("${@}")
+}
+
+load_piped_packages() {
+	if ! [[ -t 0 ]]; then
+		while read -r STDIN_OPT; do
+			TARGET_PACKAGES+=("${STDIN_OPT}")
+		done
+	fi
+}
+
+process_git_revision() {
+	if [[ -n "${GIT_REVISION}" ]]; then
+		return 0
+	elif [[ -n "${OLDEST_COMMIT}" ]]; then
+		if [[ -n "${NEWEST_COMMIT}" ]]; then
+			GIT_REVISION="${OLDEST_COMMIT}^..${NEWEST_COMMIT}"
+		else
+			GIT_REVISION="${OLDEST_COMMIT}^..HEAD"
+		fi
+	elif [[ -n "${NEWEST_COMMIT}" ]]; then
+		GIT_REVISION="${NEWEST_COMMIT}"
+	else
+		GIT_REVISION="HEAD"
+	fi
+}
+
+# Tier 1 functions.
+gather_aur_package_info() {
+	local PACKAGE_INFORMATION
+	local TARGET_PACKAGE="${1}"
+	if ! PACKAGE_INFORMATION=$(curl --connect-timeout 60 --max-time 180 "${CURL_OPTS[@]}" \
+		"https://aur.archlinux.org/rpc/v5/info?arg[]=${TARGET_PACKAGE}" 2> /dev/null); then
+		print_error 74
+		exit 74
+	fi
+	if [[ $(echo "${PACKAGE_INFORMATION}" | jq -cr '.resultcount') == 0 ]]; then
+		return 1
+	fi
+	PACKAGE_INFORMATION=$(echo "${PACKAGE_INFORMATION}" \
+		| jq -cr --arg PACKAGE_NAME "${TARGET_PACKAGE}" \
+			'.results.[0] + {AURWebURL: "https://aur.archlinux.org/packages/" + $PACKAGE_NAME}')
+	echo "${PACKAGE_INFORMATION}"
+}
+
+print_aur_package_info() {
+	local PACKAGE_INFORMATION="${1}"
+
+	case "${OUTPUT}" in
+		json-lines )
+			echo "${PACKAGE_INFORMATION}"
+			;;
+		formatted )
+			echo "---"
+			echo "${TARGET_PACKAGE}"
+			echo "---"
+			echo "${PACKAGE_INFORMATION}" \
+				| jq -cr '.FirstSubmitted = (.FirstSubmitted | strftime("%Y-%m-%dT%H:%M:%S"))
+					| .LastModified = (.LastModified | strftime("%Y-%m-%dT%H:%M:%S"))
+					| to_entries[] | [.key, (.value | tostring)] | @tsv' \
+				| column -t -s $'\t'
+			;;
+		* )
+			print_error 82
+			exit 82
+			;;
+	esac
+}
+
+compare_versions() {
+	local TARGET_PACKAGE="${1}"
+
+	local INSTALLED_VERSION
+	INSTALLED_VERSION=$(pacman -Qi "${TARGET_PACKAGE}" 2> /dev/null \
+		| grep -e "Version" | awk '{ print $3 }')
+
+	case "${COMPARISON_CRITERIA}" in
+		pkgbuild )
+			if [[ ! -f "${SOURCE_PATH}"/"${TARGET_PACKAGE}"/PKGBUILD ]]; then
+				print_error 70
+				exit 70
+			fi
+			local LATEST_VERSION
+			local PKGVER
+			local PKGREL
+			PKGVER=$(sed -n 's/pkgver=\(.*\)/\1/p' "${SOURCE_PATH:?SOURCE_PATH not defined.}"/"${TARGET_PACKAGE}/PKGBUILD")
+			PKGREL=$(sed -n 's/pkgrel=\(.*\)/\1/p' "${SOURCE_PATH:?SOURCE_PATH not defined.}"/"${TARGET_PACKAGE}/PKGBUILD")
+			LATEST_VERSION="${PKGVER}-${PKGREL}"
+			;;
+		rpc )
+			local LATEST_VERSION
+			if ! LATEST_VERSION=$(OUTPUT="json" gather_aur_package_info "${TARGET_PACKAGE}" \
+				| jq -cr '.Version'); then
+				print_error 74
+				exit 74
+			fi
+			;;
+		* )
+			print_error 68
+			exit 68
+			;;
+	esac
+
+	if [[ "${LATEST_VERSION}" == "${INSTALLED_VERSION}" ]] && ! ${FORCE}; then
+		return 1
+	fi
+
+	return 0
+}
+
+clone_git_repo() {
+	local GIT_URL
+	local TARGET_PACKAGE="${1}"
+	if ! pushd "${SOURCE_PATH}" 1> /dev/null; then
+		print_error 63
+		exit 63
+	fi
+	case "${GIT_CONNECTION}" in
+		https )
+			GIT_URL="https://aur.archlinux.org/${TARGET_PACKAGE}.git"
+			;;
+		ssh )
+			GIT_URL="ssh://aur@aur.archlinux.org/${TARGET_PACKAGE}.git"
+			;;
+		* )
+			print_error 81
+			exit 81
+			;;
+	esac
+	git "${GIT_OPTS[@]}" clone "${GIT_URL}"
+	if [[ -z $(ls "${SOURCE_PATH}"/"${TARGET_PACKAGE}") ]]; then
+		if ! popd 1> /dev/null; then
+			print_error 64
+			exit 64
+		fi
+		return 1
+	fi
+	if ! popd 1> /dev/null; then
+		print_error 64
+		exit 64
+	fi
+	return 0
+}
+
+pull_git_repo() {
+	local TARGET_PACKAGE="${1}"
+	if ! pushd "${SOURCE_PATH}"/"${TARGET_PACKAGE}" 1> /dev/null; then
+		print_error 63
+		exit 63
+	fi
+	if ! git "${GIT_OPTS[@]}" pull; then
+		if ! popd 1> /dev/null; then
+			print_error 64
+			exit 64
+		fi
+		return 1
+	fi
+	if ! popd 1> /dev/null; then
+		print_error 64
+		exit 64
+	fi
+	return 0
+}
+
+detach_git_head() {
+	local TARGET_PACKAGE="${1}"
+	local GIT_REVISION="${2}"
+	if ! pushd "${SOURCE_PATH}"/"${TARGET_PACKAGE}" 1> /dev/null; then
+		print_error 63
+		exit 63
+	fi
+	if ! git "${GIT_OPTS[@]}" switch --detach "${GIT_REVISION}"; then
+		if ! popd 1> /dev/null; then
+			print_error 64
+			exit 64
+		fi
+		return 1
+	fi
+	if ! popd 1> /dev/null; then
+		print_error 64
+		exit 64
+	fi
+}
+
+build_makepkg_package() {
+	local TARGET_PACKAGE="${1}"
+	if ! pushd "${SOURCE_PATH}"/"${TARGET_PACKAGE}" 1> /dev/null; then
+		print_error 63
+		exit 63
+	fi
+	if ! makepkg "${MAKEPKG_OPTS[@]}"; then
+		if ! popd 1> /dev/null; then
+			print_error 64
+			exit 64
+		fi
+		return 1
+	fi
+	if ! popd 1> /dev/null; then
+		print_error 64
+		exit 64
+	fi
+}
+
+remove_from_system() {
+	local TARGET_PACKAGE="${1}"
+	if [[ $(pacman -Qi "${TARGET_PACKAGE}" 2>/dev/null) ]]; then
+		sudo pacman "${REMOVE_OPTS[@]}" "${TARGET_PACKAGE}"
+	else
+		return 0
+	fi
+	if [[ $(pacman -Qi "${TARGET_PACKAGE}" 2> /dev/null) ]]; then
+		return 1
+	fi
+	return 0
+}
+
+remove_from_package_list() {
+	local TARGET_PACKAGE="${1}"
+	if grep -qe "^${TARGET_PACKAGE}$" "${PERSISTENT_PATH}"/package_list 2> /dev/null; then
+		sed -i "/^${TARGET_PACKAGE}$/d" "${PERSISTENT_PATH:?PERSISTENT_PATH not defined.}"/package_list
+	else
+		return 0
+	fi
+	if grep -qe "^${TARGET_PACKAGE}$" "${PERSISTENT_PATH}"/package_list; then
+		return 2
+	fi
+	return 0
+}
+
+write_package_list() {
+	local TARGET_PACKAGE="${1}"
+	if ! grep -qe "${TARGET_PACKAGE}" "${PERSISTENT_PATH}"/package_list 2> /dev/null; then
+		echo "${TARGET_PACKAGE}" | tee -a "${PERSISTENT_PATH:?PERSISTENT_PATH not defined.}"/package_list 1> /dev/null
+	fi
+	if ! grep -qe "${TARGET_PACKAGE}" "${PERSISTENT_PATH}"/package_list; then
+		return 1
+	fi
+	return 0
+}
+
+aur_rpc_suggest() {
+	local TARGET_KEYWORD="${1}"
+
+	if ! RESULTS=$(curl --connect-timeout 5 --max-time 10 "${CURL_OPTS[@]}" \
+		"https://aur.archlinux.org/rpc/v5/suggest/${TARGET_KEYWORD}" 2> /dev/null); then
+		print_error 74
+		exit 74
+	fi
+
+	if [[ "${ORDER_BY}" == "ascending" ]]; then
+		RESULTS=$(echo "${RESULTS}" | jq -cr 'reverse')
+	fi
+
+	case "${OUTPUT}" in
+		formatted )
+			echo "${RESULTS}" | jq -crM ".[:${SEARCH_RESULTS}] | .[]"
+			;;
+		json-lines )
+			echo "${RESULTS}" | jq -crM ".[:${SEARCH_RESULTS}]"
+			;;
+		json )
+			print_error 77
+			exit 77
+			;;
+		* )
+			print_error 75
+			exit 75
+			;;
+	esac
+}
+
+gather_aur_data() {
+	local TARGET_KEYWORDS="${*}"
+	local RESULTS
+	declare -a REQUESTS
+
+	# Avoid duplicate keywords as curl will overwrite them and the script will look for extra results.
+	TARGET_KEYWORDS=$(echo "${TARGET_KEYWORDS}" | tr ' ' '\n' | sort -u | tr '\n' ' ')
+
+	for TARGET_KEYWORD in ${TARGET_KEYWORDS}; do
+		REQUESTS+=( "https://aur.archlinux.org/rpc/v5/search/${TARGET_KEYWORD}?by=${SEARCH_CRITERIA}" )
+		REQUESTS+=( "-o${TMP_PATH?TMP_PATH not defined.}/temp_request_${TARGET_KEYWORD}" )
+	done
+
+	if ! curl --connect-timeout 60 --max-time 180 --parallel --parallel-immediate --parallel-max "${PARALLEL}" \
+		"${CURL_OPTS[@]}" "${REQUESTS[@]}" 2> /dev/null; then
+		print_error 74
+		exit 74
+	fi
+
+	RESULTS=$(
+		for TARGET_KEYWORD in ${TARGET_KEYWORDS}; do
+			RESULT=$(< "${TMP_PATH}/temp_request_${TARGET_KEYWORD}")
+			echo "${RESULT}" | jq -cr --arg SEARCHED_KEYWORD "${TARGET_KEYWORD}" '. + {"searchedkeyword": $SEARCHED_KEYWORD}'
+			rm -rf "${TMP_PATH?TMP_PATH not defined.}/temp_request_${TARGET_KEYWORD}"
+		done | jq -sc
+	)
+
+	echo "${RESULTS}"
+}
+
+filter_aur_data() {
+	local AUR_DATA="${*}"
+	local LOCAL_STATUS
+
+	# Break down every entry in the curl results.
+	local IFS=$'\n'
+	for ENTRY in $(echo "${AUR_DATA}" | jq -cr ".[]"); do
+		RESULTS=$(echo "${ENTRY}" | jq -cr '.results')
+		RESULT_COUNT=$(echo "${ENTRY}" | jq -cr '.resultcount')
+		if [[ ${RESULT_COUNT} -gt 0 ]] \
+			&& [[ ${RESULT_COUNT} -gt ${SEARCH_RESULTS} ]]; then
+			ENTRY=$(echo "${ENTRY}" \
+				| jq -cr --arg SEARCH_RESULTS "${SEARCH_RESULTS}" '.resultcount = $SEARCH_RESULTS')
+		fi
+
+		# Apply aurx filters on the results section of the entry.
+		RESULTS=$(echo "${RESULTS}" | jq -cr "sort_by(.${SORT_BY})")
+		if [[ "${ORDER_BY}" == "descending" ]]; then
+			RESULTS=$(echo "${RESULTS}" | jq -cr 'reverse')
+		fi
+		if ! ${OUT_OF_DATE}; then
+			RESULTS=$(echo "${RESULTS}" | jq -cr '[.[] | select(.OutOfDate == null)]')
+		fi
+		if ! ${NOT_MAINTAINED}; then
+			RESULTS=$(echo "${RESULTS}" | jq -cr '[.[] | select(.Maintainer != null)]')
+		fi
+		RESULTS=$(echo "${RESULTS}" | jq -cr ".[:${SEARCH_RESULTS}]")
+
+		# Break down every result in the results section of the entry.
+		RESULTS=$(
+			for RESULT in $(echo "${RESULTS}" | jq -cr '.[]'); do
+				# Apply installed and update marks.
+				LOCAL_STATUS=""
+				PACKAGE_NAME=$(echo "${RESULT}" | jq -cr '.Name')
+				if ! ${NO_MARK_INSTALLED} || ! ${NO_MARK_UPDATE}; then
+					INSTALLED_VERSION=$(pacman -Qi "${PACKAGE_NAME}" 2> /dev/null \
+						| grep -e "Version" | awk '{ print $3 }')
+
+					if [[ -n "${INSTALLED_VERSION}" ]]; then
+						if ! ${NO_MARK_INSTALLED}; then
+							LOCAL_STATUS="[installed]"
+						fi
+
+						if ! ${NO_MARK_UPDATE}; then
+							ONLINE_VERSION=$(echo "${RESULT}" | jq -r '.Version')
+							if [[ "${INSTALLED_VERSION}" != "${ONLINE_VERSION}" ]]; then
+								LOCAL_STATUS="[update]"
+							fi
+						fi
+					fi
+				fi
+				echo "${RESULT}" | jq -cr --arg LOCAL_STATUS "${LOCAL_STATUS}" '.LocalStatus = $LOCAL_STATUS'
+			done | jq -sc
+		)
+
+		# Print entry with modified results section.
+		echo "${ENTRY}" | jq -cr --argjson RESULTS "${RESULTS}" '.results = $RESULTS'
+	done | jq -sc
+}
+
+print_aur_data() {
+	local AUR_DATA="${*}"
+	declare -a PACKAGES_NOT_FOUND
+
+	case "${OUTPUT}" in
+		json )
+			echo "${AUR_DATA}"
+			;;
+		json-lines )
+			echo "${AUR_DATA}" | jq -crM ".[]"
+			;;
+		formatted )
+			local IFS=$'\n'
+			for ENTRY in $(echo "${AUR_DATA}" | jq -cr '.[]'); do
+				if [[ $(echo "${ENTRY}" | jq -cr '.resultcount') -eq 0 ]]; then
+					PACKAGES_NOT_FOUND+=( "$(echo "${ENTRY}" | jq -cr '.searchedkeyword')" )
+				fi
+			done
+
+			echo "${AUR_DATA}" \
+				| jq -crM ".[] | .results[] | \"\(.Maintainer)/\(.Name) \(.Version): \(.NumVotes) Votes, \(.Popularity) Popularity \(.LocalStatus) \n\t\(.Description)\""
+
+			local IFS=$' '
+			if [[ ${#PACKAGES_NOT_FOUND[@]} -gt 0 ]]; then
+				print_error 76
+			fi
+			;;
+		* )
+			print_error 75
+			exit 75
+			;;
+	esac
+}
+
+grab_git_history() {
+	local TARGET_PACKAGE="${1}"
+	local SOURCE_PATH="/tmp/aurx"
+
+	if ! [[ -d "${SOURCE_PATH}/${TARGET_PACKAGE}" ]]; then
+		clone_git_repo "${TARGET_PACKAGE}" &> /dev/null || return 1
+	else
+		pull_git_repo "${TARGET_PACKAGE}" &> /dev/null || return 2
+	fi
+	if ! pushd "${SOURCE_PATH}/${TARGET_PACKAGE}" 1> /dev/null; then
+		print_error 63
+		exit 63
+	fi
+
+	if ! RESULTS=$(git "${GIT_OPTS[@]}" log "${GIT_REVISION}" -${COMMITS} \
+		--pretty='format:%H---SEPARATOR---%an <%ae>---SEPARATOR---%at---SEPARATOR---%s---SEPARATOR---' \
+		| jq -scR '[split("\n") | map(split("---SEPARATOR---")) | .[] | {"commit": .[0],"author": .[1],"message": .[3],"timestamp": .[2]}]' \
+		); then
+		if ! popd 1> /dev/null; then
+			print_error 64
+			exit 64
+		fi
+		rm -rf "${SOURCE_PATH:?SOURCE_PATH not defined}/${TARGET_PACKAGE}"
+		return 3
+	fi
+	if ! popd 1> /dev/null; then
+		print_error 64
+		exit 64
+	fi
+	rm -rf "${SOURCE_PATH:?SOURCE_PATH not defined}/${TARGET_PACKAGE}"
+
+	echo "${RESULTS}"
+}
+
+print_git_history() {
+	local GIT_HISTORY="${*}"
+
+	case "${OUTPUT}" in
+		json-lines )
+			echo "${GIT_HISTORY}"
+			;;
+		formatted )
+			echo "--- ${TARGET_PACKAGE} ---"
+			echo "${GIT_HISTORY}" \
+				| jq -crM ".[] | .timestamp = (.timestamp | tonumber | todateiso8601) | \"- \(.commit) \(.timestamp) \(.author)\n\t\(.message)\""
+			;;
+		* )
+			print_error 83
+			exit 83
+			;;
+	esac
+}
+		
+# Tier 2 functions.
+
+describe_aur_package() {
+	local TARGET_PACKAGE="${1}"
+	AUR_PACKAGE_DESCRIPTION=$(gather_aur_package_info "${TARGET_PACKAGE}") || return 150
+	print_aur_package_info "${AUR_PACKAGE_DESCRIPTION}" || return 151
+}
+
+history_aur_package() {
+	local TARGET_PACKAGE="${1}"
+	local GIT_HISTORY
+	GIT_HISTORY=$(grab_git_history "${TARGET_PACKAGE}") || return 160
+	print_git_history "${GIT_HISTORY}" || return 161
+}
+
+install_aur_package() {
+	local TARGET_PACKAGE="${1}"
+
+	if ${VERIFY_VERSIONS}; then
+		compare_versions "${TARGET_PACKAGE}" || return 0
+	fi
+
+	if [[ -d "${SOURCE_PATH}"/"${TARGET_PACKAGE}" ]]; then
+		if ${WIPE_EXISTING}; then
+			rm -rf "${SOURCE_PATH:?SOURCE_PATH not defined.}"/"${TARGET_PACKAGE}" || return 10
+		elif ${OVERWRITE_EXISTING} && [[ "${COMPARISON_CRITERIA}" == "rpc" ]]; then
+			pull_git_repo "${TARGET_PACKAGE}" || return 11
+		fi
+	fi
+	if [[ ! -d "${SOURCE_PATH}"/"${TARGET_PACKAGE}" ]]; then
+		clone_git_repo "${TARGET_PACKAGE}" || return 12
+	fi
+
+	if ${DOWNLOAD_ONLY}; then
+		return 0
+	fi
+
+	if [[ -n "${GIT_REVISION}" ]]; then
+		detach_git_head "${TARGET_PACKAGE}" "${GIT_REVISION}" || return 13
+	fi
+
+	if build_makepkg_package "${TARGET_PACKAGE}"; then
+		if ${CLEANUP}; then
+			rm -rf "${SOURCE_PATH:?SOURCE_PATH not defined.}"/"${TARGET_PACKAGE}" || return 10
+		fi
+	else
+		if ${CLEAN_OPERATION}; then
+			rm -rf "${SOURCE_PATH:?SOURCE_PATH not defined.}"/"${TARGET_PACKAGE}" || return 10
+		fi
+		return 14
+	fi
+	
+	write_package_list "${TARGET_PACKAGE}" || return 15
+
+	return 0
+}
+
+remove_aur_package() {
+	local TARGET_PACKAGE="${1}"
+	remove_from_system "${TARGET_PACKAGE}" || return 20
+	remove_from_package_list "${TARGET_PACKAGE}" || return 21
+	return 0
+}
+
+search_aur_packages() {
+	local TARGET_KEYWORDS="${*}"
+	AUR_DATA=$(gather_aur_data "${TARGET_KEYWORDS}") || return 30
+	AUR_DATA=$(filter_aur_data "${AUR_DATA}") || return 31
+	print_aur_data "${AUR_DATA}" || return 32
+}
+
+suggest_aur_package() {
+	local TARGET_KEYWORD="${1}"
+	aur_rpc_suggest "${TARGET_KEYWORD}" || return 40
+}
+
+# Tier 3 functions.
+
+process_pseudofunctions() {
+	case "${CURRENT_OPERATION}" in
+		update )
+			SOURCE_PATH="${TMP_PATH?TMP_PATH not defined.}"
+			VERIFY_VERSIONS=true
+			if ! ${KEEP_SOURCES}; then
+				CLEANUP=true
+			fi
+			if ! ${KEEP_FAILED_SOURCES}; then
+				CLEAN_OPERATION=true
+			fi
+			if ! ${BLOCK_OVERWRITE}; then
+				OVERWRITE_EXISTING=true
+			fi
+			CURRENT_OPERATION="install"
+			;;
+		list )
+			ALL=true
+			SEARCH_RESULTS=1
+			CURRENT_OPERATION="search"
+			SEARCH_CRITERIA="provides"
+			;;
+		* )
+			;;
+	esac
+}
+
+launch_execution() {
+	case "${CURRENT_OPERATION}" in
+		describe|install|remove|suggest|history )
+			for SELECTED_PACKAGE in "${TARGET_PACKAGES[@]}"; do
+				"${CURRENT_OPERATION}"_aur_package "${SELECTED_PACKAGE}" 1> "${STDOUT_DESTINATION}" 2> "${STDERR_DESTINATION}"
+				ERROR_CODE=${?}
+				case ${ERROR_CODE} in
+					0 )
+						;;
+					10|11|12|13|14|20|21|40|150|151|160|161 )
+						print_error "${ERROR_CODE}"
+						;;
+					* )
+						print_error 61
+						exit "${ERROR_CODE}"
+						;;
+				esac
+			done
+			;;
+		search )
+			search_aur_packages "${TARGET_PACKAGES[@]}" 1> "${STDOUT_DESTINATION}" 2> "${STDERR_DESTINATION}"
+			ERROR_CODE=${?}
+			case ${ERROR_CODE} in
+				0 )
+					;;
+				30|31|32 )
+					print_error "${ERROR_CODE}"
+					exit "${ERROR_CODE}"
+					;;
+				* )
+					print_error 61
+					exit "${ERROR_CODE}"
+					;;
+			esac
+			;;
+		completion )
+			COMPLETION_TYPE="${TARGET_PACKAGES[0]}"
+			if printf '%s\n' "${AVAILABLE_COMPLETIONS[@]}" | grep -qx "${COMPLETION_TYPE}"; then
+				aurx_completion "${COMPLETION_TYPE}"
+				exit 0
+			else
+				print_error 62
+				exit 62
+			fi
+			;;
+		* )
+			print_error 71
+			exit 71
+			;;
+	esac
+}
+
+# Tier 4 functions.
+
+execute_script() {
+	load_config "$(generate_config_json)"
+	load_env_vars
+	load_explicit_opts "${@}"
+	load_piped_packages
+	process_git_revision
+	[[ -n "${CONFIG}" ]] && load_config "${CONFIG}"
+	launch_sanity_checks
+	launch_system_checks
+	process_pseudofunctions
+	apply_all_opt
+	[[ -z "${TARGET_PACKAGES[*]}" ]] && print_error 56 && exit 56
+	launch_execution
+}
+
+# Metadata.
+declare -a METADATA_VARIABLES
+declare -a METADATA_ARRAYS
+
+METADATA_VARIABLES=("INTERNAL_VERSION")
+METADATA_ARRAYS=("INTERNAL_VARIABLES" "INTERNAL_ARRAYS" "POSSIBLE_OPERATIONS" "GENERAL_OPTIONS" "DESCRIBE_OPTIONS" "INSTALL_OPTIONS" \
+	"REMOVE_OPTIONS" "UPDATE_OPTIONS" "SEARCH_OPTIONS" "SUGGEST_OPTIONS" "COMPLETION_OPTIONS" "LIST_OPTIONS" "HISTORY_OPTIONS" "AVAILABLE_COMPLETIONS" \
+	"COMPARISON_CRITERIA_VALUES" "OUTPUT_VALUES" "OUTPUT_DESCRIBE_VALUES" "OUTPUT_SUGGEST_VALUES" "OUTPUT_HISTORY_VALUES" "ORDER_BY_VALUES" \
+	"SEARCH_CRITERIA_VALUES" "SORT_BY_VALUES")
+
+declare "${METADATA_VARIABLES[@]}"
+declare -a "${METADATA_ARRAYS[@]}"
+
+INTERNAL_VERSION="1.0.9-3"
+INTERNAL_VARIABLES=("ALL" "BLOCK_OVERWRITE" "CLEAN_OPERATION" "CLEANUP" "COMPARISON_CRITERIA" "COMMITS" "CONFIG" \
+	"DOWNLOAD_ONLY" "EXECUTABLE_NAME" "FORCE" "GIT_CONNECTION" "GIT_REVISION" "KEEP_FAILED_SOURCES" "KEEP_SOURCES" "NEWEST_COMMIT" \
+	"NOT_MAINTAINED" "NO_MARK_INSTALLED" "NO_MARK_UPDATE" "OLDEST_COMMIT" "OUT_OF_DATE" "ORDER_BY" "OUTPUT" "OVERWRITE_EXISTING" \
+	"PARALLEL" "PERSISTENT_PATH" "SEARCH_CRITERIA" "SEARCH_RESULTS" "SORT_BY" "SOURCE_PATH" "TMP_PATH" \
+	"VERBOSITY" "VERIFY_VERSIONS" "WIPE_EXISTING")
+INTERNAL_ARRAYS=("CURL_OPTS" "GIT_OPTS" "MAKEPKG_OPTS" "REMOVE_OPTS")
+POSSIBLE_OPERATIONS=("describe" "install" "remove" "update" "search" "completion" "list" "suggest" "history")
+GENERAL_OPTIONS=("-a" "--all" "-c" "--config" "-f" "--force" "-h" "--help" "--persistent-path" "--source-path" "-t" "--tmp-path" "--verbosity" "-v" "--version")
+DESCRIBE_OPTIONS=("-C" "--curl-opts" "-o" "--output")
+INSTALL_OPTIONS=("--cleanup" "--clean-operation" "-x" "--comparison-criteria" "-d" "--download-only" "-G" "--git-revision" \
+	"--git-connection" "--git-opts" "-M" "--makepkg-opts" "--overwrite-existing" "-V" "--verify-versions" "--wipe-existing")
+REMOVE_OPTIONS=("-R" "--remove-opts")
+UPDATE_OPTIONS=("--block-overwrite" "-x" "--comparison-criteria" "-C" "--curl-opts" "--git-connection" "--git-revision" "--keep-sources" \
+	"--keep-failed-sources" "-M" "--makepkg-opts")
+SEARCH_OPTIONS=("-C" "--curl-opts" "--not-maintained" "--out-of-date" "--no-mark-installed" "--no-mark-update" \
+	"-p" "--parallel" "--search-results" "--search-criteria" "--sort-by" "--order-by" "-o" "--output")
+SUGGEST_OPTIONS=("-C" "--curl-opts" "--search-results" "--order-by" "-o" "--output")
+COMPLETION_OPTIONS=("-e" "--executable-name")
+LIST_OPTIONS=("--no-mark-update" "-p" "--parallel" "--no-mark-installed")
+HISTORY_OPTIONS=("--commits" "--git-revision" "--newest-commit" "--oldest-commit")
+AVAILABLE_COMPLETIONS=("bash")
+GIT_CONNECTION_VALUES=("https" "ssh")
+COMPARISON_CRITERIA_VALUES=("rpc" "pkgbuild")
+OUTPUT_VALUES=("formatted" "json" "json-lines")
+OUTPUT_DESCRIBE_VALUES=("formatted" "json-lines")
+OUTPUT_HISTORY_VALUES=("formatted" "json-lines")
+OUTPUT_SUGGEST_VALUES=("formatted" "json-lines")
+ORDER_BY_VALUES=("ascending" "descending")
+SEARCH_CRITERIA_VALUES=("name" "name-desc" "depends" "checkdepends" "optdepends" "makedepends" "maintainer" \
+	"submitter" "provides" "conflicts" "replaces" "keywords" "groups" "comaintainers")
+SORT_BY_VALUES=("firstsubmitted" "lastmodified" "votes" "popularity")
+
+declare "${INTERNAL_VARIABLES[@]}"
+declare -a "${INTERNAL_ARRAYS[@]}"
+
+execute_script "${@}"

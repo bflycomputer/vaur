@@ -1,0 +1,16 @@
+pkgbase = btrustbiss
+	pkgdesc = Browser independent signing service.
+	pkgver = 3.46
+	pkgrel = 1
+	url = https://www.b-trust.org
+	install = btrustbiss.install
+	arch = x86_64
+	license = GPL
+	depends = pcsclite
+	depends = xdg-utils
+	depends = zlib
+	options = !strip
+	source = https://www.b-trust.org/attachments/BtrustPrivateFile/24/docs/B-TrustBISS.tar
+	sha256sums = 29d109420b65abe3dda6dde5fa59892dc99d8152cf8f260c768ad550be4ecda0
+
+pkgname = btrustbiss

@@ -1,0 +1,20 @@
+pkgbase = python-pypuppetdb
+	pkgdesc = Library for working with the PuppetDB REST API
+	pkgver = 4.0.0
+	pkgrel = 1
+	url = https://github.com/voxpupuli/pypuppetdb
+	arch = any
+	license = Apache-2.0
+	checkdepends = python-pytest-cov
+	checkdepends = python-httpretty
+	makedepends = python-poetry-core
+	makedepends = python-sphinx_rtd_theme
+	makedepends = python-build
+	makedepends = python-installer
+	makedepends = python-wheel
+	depends = python
+	depends = python-requests
+	source = python-pypuppetdb-4.0.0.tar.gz::https://github.com/voxpupuli/pypuppetdb/archive/refs/tags/4.0.0.tar.gz
+	sha512sums = 5ad14b882824da2106204ec5f562f95655167dd172a4a0f060aecb3a1b5ecdc55e77dca4b9d18a16aaa8ac6ebc3d928579b0fa1fbc98a7d6f75a6a5d3f44316e
+
+pkgname = python-pypuppetdb

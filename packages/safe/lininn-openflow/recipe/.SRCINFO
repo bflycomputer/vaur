@@ -1,0 +1,16 @@
+pkgbase = lininn-openflow
+	pkgdesc = OpenSpec + Superpowers workflow orchestrator for agentic development
+	pkgver = 0.5.2
+	pkgrel = 1
+	url = https://github.com/lininn/openflow
+	arch = any
+	license = MIT
+	makedepends = npm
+	depends = nodejs>=18.0.0
+	optdepends = openspec: enable OpenSpec CLI integration
+	source = lininn-openflow-0.5.2.tgz::https://registry.npmjs.org/@lininn/openflow/-/openflow-0.5.2.tgz
+	source = lininn-openflow-0.5.2-package-lock.json::https://raw.githubusercontent.com/lininn/openflow/db5ef31085680287f1ab478a5eab995dcca25d51/package-lock.json
+	sha256sums = 2eb5fd1d48728166f7946eb0227857b2a8d3a3d4ea15a58dce188d729473b225
+	sha256sums = 28d70faf59669019f25b900269e3107e89e9df30b94182d6123eaa94991bf4be
+
+pkgname = lininn-openflow

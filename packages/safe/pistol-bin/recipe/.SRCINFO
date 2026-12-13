@@ -1,0 +1,26 @@
+pkgbase = pistol-bin
+	pkgdesc = General purpose file previewer
+	pkgver = 0.6.0
+	pkgrel = 1
+	url = https://github.com/doronbehar/pistol
+	arch = x86_64
+	arch = aarch64
+	arch = armv7l
+	license = MIT
+	optdepends = ranger: file browser to preview files in
+	optdepends = lf: file browser to preview files in
+	provides = pistol
+	conflicts = pistol
+	conflicts = pistol-git
+	source = https://github.com/doronbehar/pistol/raw/refs/tags/v0.6.0/README.adoc
+	source = https://github.com/doronbehar/pistol/releases/download/v0.6.0/pistol.1
+	sha256sums = 397e025e8ecc595d1dcf48307e17f885a747349826bf2c9c8bb5948dbe41713e
+	sha256sums = 83900c0e151dca866785ace057b7dff9e9431db83aa6aca252564775543211e4
+	source_x86_64 = https://github.com/doronbehar/pistol/releases/download/v0.6.0/pistol-static-linux-x86_64
+	sha256sums_x86_64 = 74bc6216ae1024cf10db9e32e53f84114be15a6cc2c5bff1a991a660937a9819
+	source_aarch64 = https://github.com/doronbehar/pistol/releases/download/v0.6.0/pistol-static-linux-aarch64
+	sha256sums_aarch64 = 5cacca489b40d0f34eb4f006a0ad0cd640414557fa8dc87d224ff56ef370686f
+	source_armv7l = https://github.com/doronbehar/pistol/releases/download/v0.6.0/pistol-static-linux-armv7l
+	sha256sums_armv7l = 578e59d86082157f3a759bc0cc12b86518d131bb24d1270dbd4304e9fe256c71
+
+pkgname = pistol-bin

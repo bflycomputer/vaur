@@ -1,0 +1,19 @@
+pkgbase = python-smithy-core
+	pkgdesc = Core components for implementing Smithy tooling in Python.
+	pkgver = 0.14.0
+	pkgrel = 1
+	url = https://github.com/smithy-lang/smithy-python/tree/develop/packages/smithy-core
+	arch = any
+	license = Apache-2.0
+	checkdepends = python-pytest
+	checkdepends = python-pytest-asyncio
+	checkdepends = python-freezegun
+	makedepends = python-hatchling
+	makedepends = python-build
+	makedepends = python-installer
+	depends = python
+	optdepends = python-typing_extensions: typing
+	source = smithy-core-0.14.0.tar.gz::https://github.com/smithy-lang/smithy-python/archive/refs/tags/smithy-core/v0.14.0.tar.gz
+	sha256sums = 7a098b4c8a61fa8b03923d924082d318f9e4e2f76446f49fd7560a0e653d2bfd
+
+pkgname = python-smithy-core

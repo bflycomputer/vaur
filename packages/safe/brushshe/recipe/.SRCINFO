@@ -1,0 +1,19 @@
+pkgbase = brushshe
+	pkgdesc = Simple and user-friendly raster graphics editor with add-on support
+	pkgver = r442.80893e0
+	pkgrel = 1
+	url = https://github.com/limafresh/Brushshe
+	arch = any
+	license = MPL-2.0
+	makedepends = git
+	depends = python
+	depends = python-pillow
+	depends = python-customtkinter
+	optdepends = xclip: clipboard support on X11
+	optdepends = wl-clipboard: clipboard support on Wayland
+	provides = brushshe
+	conflicts = brushshe
+	source = brushshe::git+https://github.com/limafresh/Brushshe.git
+	sha256sums = SKIP
+
+pkgname = brushshe

@@ -1,0 +1,16 @@
+pkgbase = random-pics-bin
+	pkgdesc = Fast desktop local image viewer for gesture drawing practice
+	pkgver = 1.1.0
+	pkgrel = 1
+	url = https://github.com/YukiYuziriha/random-pics
+	arch = x86_64
+	license = MIT
+	depends = glibc
+	depends = gtk3
+	depends = webkit2gtk-4.1
+	provides = random-pics
+	conflicts = random-pics
+	source = https://github.com/YukiYuziriha/random-pics/releases/download/v1.1.0/random-pics_1.1.0_amd64.deb
+	sha256sums = 22bf30653af75d1a4707c10aeac03c2fb55a32a1ea3b4040dbebe77771924169
+
+pkgname = random-pics-bin

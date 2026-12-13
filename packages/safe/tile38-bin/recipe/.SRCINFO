@@ -1,0 +1,21 @@
+pkgbase = tile38-bin
+	pkgdesc = An in-memory geolocation data store, spatial index, and realtime geofencing server
+	pkgver = 1.39.0
+	pkgrel = 1
+	url = https://tile38.com
+	arch = x86_64
+	arch = aarch64
+	arch = armv7h
+	license = MIT
+	depends = ca-certificates
+	provides = tile38
+	conflicts = tile38
+	options = !debug
+	source_x86_64 = tile38-x86_64-1.39.0::https://github.com/tidwall/tile38/releases/download/1.39.0/tile38-1.39.0-linux-amd64.tar.gz
+	sha256sums_x86_64 = d20619f396a4d0cabb2bb32709c6a9e627e3e01ffa96fb859e2e06b874731e61
+	source_aarch64 = tile38-aarch64-1.39.0::https://github.com/tidwall/tile38/releases/download/1.39.0/tile38-1.39.0-linux-arm64.tar.gz
+	sha256sums_aarch64 = 3f2016ab69349dadda6d3aa9ee235bf45e8e494822dee834320b5fd87552e515
+	source_armv7h = tile38-armv7h-1.39.0::https://github.com/tidwall/tile38/releases/download/1.39.0/tile38-1.39.0-linux-arm.tar.gz
+	sha256sums_armv7h = 324367a2a37afe77cb606d28a4586e14389e37e224bcdc31fd13ee40a30e2aa8
+
+pkgname = tile38-bin

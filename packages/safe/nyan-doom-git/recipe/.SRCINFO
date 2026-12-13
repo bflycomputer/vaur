@@ -1,0 +1,27 @@
+pkgbase = nyan-doom-git
+	pkgdesc = A cuddly fork of DSDA, with an emphasis on innovative and QoL features. (Git Version)
+	pkgver = r10575.2d3ef59b1
+	pkgrel = 2
+	url = https://github.com/andrikpowell/nyan-doom
+	arch = x86_64
+	license = GPL2
+	makedepends = cmake
+	makedepends = imagemagick
+	depends = glu
+	depends = libspng
+	depends = sdl3
+	depends = libebur128
+	depends = openal
+	depends = libzip
+	depends = libsndfile
+	depends = hicolor-icon-theme
+	optdepends = fluidsynth
+	optdepends = libmad
+	optdepends = libxmp
+	optdepends = dumb
+	optdepends = portmidi
+	optdepends = discord-rpc
+	source = git+https://github.com/andrikpowell/nyan-doom.git
+	sha256sums = SKIP
+
+pkgname = nyan-doom-git

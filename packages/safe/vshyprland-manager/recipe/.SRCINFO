@@ -1,0 +1,18 @@
+pkgbase = vshyprland-manager
+	pkgdesc = Visual configuration editor for Hyprland — edit window manager settings with live preview
+	pkgver = 1.2.0
+	pkgrel = 1
+	url = https://github.com/victorsosaMx/vsHyprland-Manager
+	arch = any
+	license = MIT
+	depends = python
+	depends = python-gobject
+	depends = python-cairo
+	depends = hyprland
+	optdepends = awww: wallpaper daemon (required for wallpaper management)
+	optdepends = hyprexpo: overview plugin configuration support
+	optdepends = hyprfocus: focus animation plugin configuration support
+	source = vshyprland-manager-1.2.0.tar.gz::https://github.com/victorsosaMx/vsHyprland-Manager/archive/refs/tags/v1.2.0.tar.gz
+	sha256sums = 83fdb020fd4fd1e79ea3034c8ceb31ca34adebe6e881185bdc98584bd9048cea
+
+pkgname = vshyprland-manager

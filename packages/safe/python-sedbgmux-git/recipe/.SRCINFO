@@ -1,0 +1,21 @@
+pkgbase = python-sedbgmux-git
+	pkgdesc = DebugMux client for [Sony] Ericsson phones and modems
+	pkgver = r289.9d1d6ae
+	pkgrel = 1
+	url = https://gitea.osmocom.org/fixeria/sedbgmux
+	arch = any
+	license = GPL-3.0-or-later
+	makedepends = git
+	makedepends = python-build
+	makedepends = python-installer
+	depends = python-construct
+	depends = python-cryptography
+	depends = python-pyserial
+	depends = python-cmd2
+	optdepends = python-pyshark: btpcap dump format support
+	optdepends = python-scapy: cdcpcap dump format support
+	conflicts = python-sedbgmux
+	source = git+https://gitea.osmocom.org/fixeria/sedbgmux.git
+	sha256sums = SKIP
+
+pkgname = python-sedbgmux-git

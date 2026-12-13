@@ -1,0 +1,22 @@
+pkgbase = ytconverter
+	pkgdesc = Terminal-based YouTube video/audio downloader using yt-dlp and ffmpeg
+	pkgver = 4.0.3.0
+	pkgrel = 1
+	url = https://github.com/kaifcodec/ytconverter
+	arch = any
+	license = MIT
+	makedepends = python-setuptools
+	makedepends = python-wheel
+	makedepends = python-build
+	makedepends = python-installer
+	depends = python
+	depends = python-httpx
+	depends = yt-dlp
+	depends = ffmpeg
+	provides = ytconverter
+	conflicts = python-ytconverter
+	replaces = python-ytconverter
+	source = https://files.pythonhosted.org/packages/source/y/ytconverter/ytconverter-4.0.3.0.tar.gz
+	sha256sums = 9f1d4d1bbc7ee91d17b95592298560df0a774c33db43e8b9f874f72c3f42c5ef
+
+pkgname = ytconverter

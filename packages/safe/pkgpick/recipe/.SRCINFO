@@ -1,0 +1,24 @@
+pkgbase = pkgpick
+	pkgdesc = Interactive fzf-based TUI package manager for pacman/AUR/Flatpak/npm/pip/cargo/go/pipx, with a Settings and Cleanup menu, EN/RU UI
+	pkgver = 3.0.2
+	pkgrel = 1
+	url = https://github.com/ItzDast/pkgpick
+	arch = any
+	license = GPL-3.0-or-later
+	makedepends = git
+	depends = bash
+	depends = fzf
+	depends = pacman
+	optdepends = yay: AUR search/install/update support
+	optdepends = paru: alternative AUR helper (used if yay is absent)
+	optdepends = flatpak: manage Flatpak apps and runtimes
+	optdepends = npm: manage global npm packages
+	optdepends = python-pip: manage pip packages
+	optdepends = cargo: manage cargo-installed binaries
+	optdepends = go: manage go-installed binaries
+	optdepends = python-pipx: manage pipx-installed packages
+	optdepends = libnotify: desktop notifications for install/remove/update/cleanup
+	source = pkgpick-3.0.2::git+https://github.com/ItzDast/pkgpick.git#tag=v3.0.2
+	sha256sums = SKIP
+
+pkgname = pkgpick

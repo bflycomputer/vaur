@@ -1,0 +1,18 @@
+pkgbase = texlive-awesome-cv-git
+	pkgdesc = LaTeX template for your outstanding job application.
+	pkgver = r273.12dd17c
+	pkgrel = 1
+	url = https://github.com/posquit0/Awesome-CV
+	arch = any
+	license = LPPL-1.3c
+	makedepends = git
+	depends = adobe-source-sans-fonts
+	depends = texlive-bin
+	depends = ttf-roboto
+	provides = texlive-awesome-cv
+	source = Awesome-CV::git+https://github.com/posquit0/Awesome-CV.git
+	source = 1.patch
+	sha512sums = SKIP
+	sha512sums = af0ef1925918de5f3db1032a2b7fb6d56a8ce415b717fc5ea0e66cc2a3ecc843598c2bf651a52d54615159d338df00e5e4d28f98852ec1d1bc3aed3e30bc279c
+
+pkgname = texlive-awesome-cv-git

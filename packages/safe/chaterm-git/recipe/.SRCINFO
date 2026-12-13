@@ -1,0 +1,26 @@
+pkgbase = chaterm-git
+	pkgdesc = A terminal tool with AI Agent, makes you no need to learn complicated regular expressions, Perl and Python, switches and Linux commands, SQL syntax can easily manage thousands of devices!
+	pkgver = 0.14.0.r0.gf5ca680
+	pkgrel = 1
+	url = https://chaterm.ai/
+	arch = any
+	license = GPL-3.0-only
+	makedepends = npm
+	makedepends = nvm
+	makedepends = git
+	makedepends = gendesk
+	makedepends = jq
+	makedepends = imagemagick
+	depends = electron45
+	depends = python
+	depends = nodejs
+	provides = chaterm=0.14.0
+	conflicts = chaterm
+	source = chaterm.git::git+https://github.com/chaterm/Chaterm.git
+	source = chaterm.js
+	source = chaterm.sh
+	sha256sums = SKIP
+	sha256sums = a110ef36cd7a1bedb46b8d137f3a5e273d11c78cc1d24ce78983319ae70fa218
+	sha256sums = 739eaf5396ac7f1373d907904f068e8a10a18ef91af7c35ca05adbff46322c97
+
+pkgname = chaterm-git

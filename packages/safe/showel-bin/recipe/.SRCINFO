@@ -1,0 +1,19 @@
+pkgbase = showel-bin
+	pkgdesc = Fast native desktop database client built with Rust and Dioxus
+	pkgver = 0.2.2.4
+	pkgrel = 1
+	url = https://github.com/Fynth/Showel
+	arch = x86_64
+	license = unknown
+	depends = gtk3
+	depends = webkit2gtk-4.1
+	depends = xdotool
+	provides = showel
+	conflicts = showel
+	conflicts = showel-git
+	options = !debug
+	options = !lto
+	source = showel-bin-0.2.2.4.tar.gz::https://github.com/Fynth/Showel/releases/download/v0.2.2.4/showel-linux-x86_64.tar.gz
+	sha256sums = a8e4dfd992e5c2337c960d3620e21e8858c19949f5a088bf63aecb9e5411e1c9
+
+pkgname = showel-bin

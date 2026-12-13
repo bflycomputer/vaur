@@ -1,0 +1,22 @@
+pkgbase = vkplay-gamecenter-bin
+	pkgdesc = VK Play - online gaming service for game lovers, developers and content creators. The platform combines streaming, esports, a place for communication with like-minded users, a catalog of games and cloud gaming.
+	pkgver = 1.21
+	pkgrel = 1
+	url = https://vkplay.ru/
+	install = vkplay-gamecenter-bin.install
+	arch = x86_64
+	license = ISC
+	depends = alsa-lib
+	depends = at-spi2-atk
+	depends = cups
+	depends = gtk3
+	depends = mesa
+	depends = nss
+	provides = vkplay
+	provides = GameCenterShowcase
+	options = !strip
+	options = !debug
+	source = vkplay-gamecenter-bin-1.21-1.deb::https://static.gc.vkplay.ru/gclinux/deb_repo/GameCenterShowcase_amd64.deb
+	sha256sums = ed921cd130ae83d78386ba6d53c19d2d0f02e4d04a6255b08d86a565c0ae7637
+
+pkgname = vkplay-gamecenter-bin

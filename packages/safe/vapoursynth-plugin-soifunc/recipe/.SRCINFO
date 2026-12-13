@@ -1,0 +1,23 @@
+pkgbase = vapoursynth-plugin-soifunc
+	pkgdesc = Plugin for Vapoursynth: soifunc
+	pkgver = 0.14.2
+	pkgrel = 1
+	url = https://gitlab.com/shssoichiro/soifunc
+	arch = any
+	license = MIT
+	makedepends = python-installer
+	depends = vapoursynth
+	depends = vapoursynth-plugin-neo_f3kdb-git
+	depends = vapoursynth-plugin-vsjetpack
+	depends = vapoursynth-plugin-vszip
+	depends = vapoursynth-plugin-znedi3
+	optdepends = vapoursynth-plugin-bm3dcuda: BM3D support, GPU version
+	optdepends = vapoursynth-plugin-bm3dcuda-cpu: BM3D support, CPU version
+	optdepends = vapoursynth-plugin-dfttest2: dfttest support, GPU version
+	optdepends = vapoursynth-plugin-dfttest2-cpu: dfttest support, CPU version
+	optdepends = vapoursynth-plugin-mlrt: frame interpolation functions
+	optdepends = vapoursynth-plugin-mlrt-ext-models-rife: frame interpolation functions
+	source = https://files.pythonhosted.org/packages/0a/c9/4621356b863ec06b87c457d5cacdbd0a43a9ba04b956ecc007356f31f459/soifunc-0.14.2-py3-none-any.whl
+	sha256sums = 5ea10f4241aaca7a5c1189c00142e49576f8f5893c579cb866665ca10cdd9963
+
+pkgname = vapoursynth-plugin-soifunc

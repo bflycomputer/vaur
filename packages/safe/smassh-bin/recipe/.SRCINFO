@@ -1,0 +1,14 @@
+pkgbase = smassh-bin
+	pkgdesc = TUI based typing test application inspired by MonkeyType
+	pkgver = 3.2.1
+	pkgrel = 1
+	url = https://github.com/kraanzu/smassh
+	arch = x86_64
+	license = GPL-3.0-only
+	depends = zlib
+	provides = smassh
+	conflicts = smassh
+	source = smassh-3.2.1::https://github.com/kraanzu/smassh/releases/download/v3.2.1/linux-smassh
+	sha256sums = 11e125df20e55e82c3d98948ab4d37feaea0267f2c26dc92fd11c549f0ee40e7
+
+pkgname = smassh-bin

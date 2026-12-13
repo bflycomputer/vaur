@@ -1,0 +1,15 @@
+pkgbase = appsignal-cli
+	pkgdesc = CLI for AppSignal error monitoring
+	pkgver = 0.2.0
+	pkgrel = 1
+	url = https://github.com/robzolkos/appsignal-cli
+	arch = x86_64
+	arch = aarch64
+	license = MIT
+	makedepends = go
+	depends = glibc
+	options = !debug
+	source = appsignal-cli-0.2.0.tar.gz::https://github.com/robzolkos/appsignal-cli/archive/v0.2.0.tar.gz
+	sha256sums = 382ff78558aaa5031e14940957c25bd9a4a1fb1efd56e97f3b6159e4c2531c32
+
+pkgname = appsignal-cli

@@ -1,0 +1,27 @@
+pkgbase = python-commitizen
+	pkgdesc = Create committing rules for projects, auto bump versions, and auto changelog generation
+	pkgver = 4.20.1
+	pkgrel = 1
+	url = https://github.com/commitizen-tools/commitizen
+	arch = any
+	license = MIT
+	makedepends = python-build
+	makedepends = python-installer
+	makedepends = python-wheel
+	makedepends = python-uv-build
+	depends = python-argcomplete
+	depends = python-colorama
+	depends = python-decli
+	depends = python-jinja
+	depends = python-packaging
+	depends = python-pyaml
+	depends = python-questionary
+	depends = python-termcolor
+	depends = python-tomlkit
+	depends = python-importlib-metadata
+	depends = python-deprecated
+	depends = python-charset-normalizer
+	source = python-commitizen-4.20.1.tar.gz::https://github.com/commitizen-tools/commitizen/archive/refs/tags/v4.20.1.tar.gz
+	sha256sums = 7dd22e1872735241a13662448c9d81d2ddb493019d15a683ca9b8fe6d0609a48
+
+pkgname = python-commitizen

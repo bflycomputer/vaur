@@ -1,0 +1,18 @@
+pkgbase = tangent-bin
+	pkgdesc = Open source markdown note-taking app with linked notes and visual map
+	pkgver = 0.12.10
+	pkgrel = 1
+	url = https://www.tangentnotes.com
+	arch = x86_64
+	license = Apache-2.0
+	depends = electron42
+	provides = tangent
+	conflicts = tangent
+	conflicts = tangent-dev-bin
+	noextract = tangent-0.12.10.AppImage
+	source = tangent-0.12.10.AppImage::https://suchnsuch-public.s3.us-east-2.amazonaws.com/Tangent/Releases/Tangent-0.12.10.AppImage
+	source = tangent.desktop
+	sha256sums = 29166e0bf0a97dd5b96653e81cc046b4c99a0ac0fd2e0f4a1b99f804f85b3165
+	sha256sums = 7bd7e95acdf937c38adaf0456b60e07d501f8235499d13c872f89238fde7bd72
+
+pkgname = tangent-bin

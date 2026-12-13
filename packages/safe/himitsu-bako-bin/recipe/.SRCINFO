@@ -1,0 +1,19 @@
+pkgbase = himitsu-bako-bin
+	pkgdesc = Encrypted clipboard-backed secret storage using age
+	pkgver = 1.1.0
+	pkgrel = 1
+	url = https://github.com/shichirouji21/himitsu-bako
+	arch = x86_64
+	license = BSD-2-Clause
+	depends = fzf
+	optdepends = wl-clipboard: Wayland clipboard support
+	optdepends = xclip: X11 clipboard support
+	optdepends = xsel: alternative X11 clipboard support
+	provides = himitsu-bako
+	conflicts = himitsu-bako
+	conflicts = himitsu-bako-git
+	noextract = himitsu-bako-bin-1.1.0
+	source = himitsu-bako-bin-1.1.0::https://github.com/shichirouji21/himitsu-bako/releases/download/v1.1.0/himitsu-bako
+	sha256sums = 6673caea265d5c8a463cd52ad9abbfb0f7b7928afce2c05fda3660d66319fb47
+
+pkgname = himitsu-bako-bin

@@ -1,0 +1,16 @@
+pkgbase = joyful
+	pkgdesc = Joystick remapper
+	pkgver = 0.3
+	pkgrel = 1
+	url = https://codeberg.org/annabunches/joyful
+	arch = x86_64
+	license = GPL-3.0-or-later
+	checkdepends = go>=1.24
+	makedepends = go>=1.24
+	depends = alsa-lib
+	depends = espeak-ng
+	options = !debug
+	source = https://codeberg.org/annabunches/joyful/archive/joyful-0.3.tar.gz
+	sha256sums = d891a26cf4470b389171f2b9a2f547d13f9e679aaf3c591cc83aff610e09a28c
+
+pkgname = joyful

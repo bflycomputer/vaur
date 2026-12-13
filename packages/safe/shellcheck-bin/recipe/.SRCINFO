@@ -1,0 +1,21 @@
+pkgbase = shellcheck-bin
+	pkgdesc = Shell script analysis tool (binary release, static)
+	pkgver = 0.12.0
+	pkgrel = 1
+	url = https://shellcheck.net
+	arch = x86_64
+	arch = armv6h
+	arch = aarch64
+	license = GPL-3.0-only
+	provides = shellcheck
+	conflicts = shellcheck
+	conflicts = shellcheck-git
+	conflicts = shellcheck-git-static
+	source_x86_64 = https://github.com/koalaman/shellcheck/releases/download/v0.12.0/shellcheck-v0.12.0.linux.x86_64.tar.xz
+	sha512sums_x86_64 = 2a6177d8b57b43292e8c281a2cff289c3fc2ec9f12ce36bba31679d13f53be380bcefa2f9e588fecc33a67fce0753718beae7434d374dd0a0c2744ec85ddc8fe
+	source_armv6h = https://github.com/koalaman/shellcheck/releases/download/v0.12.0/shellcheck-v0.12.0.linux.armv6hf.tar.xz
+	sha512sums_armv6h = 035eba538319e9833765ba18c69318b096ed8e0c46fd250e3d0ddcd3ba7eed9a58deda7fdf3a79914a69d117976c7f52e23eb8f976d2ef2f368de097e46a69f8
+	source_aarch64 = https://github.com/koalaman/shellcheck/releases/download/v0.12.0/shellcheck-v0.12.0.linux.aarch64.tar.xz
+	sha512sums_aarch64 = be78dc604171a969b651eaa21f53423155816d0ba25e31f03ec4ca67a444d2229cf9195073d7847ae5c15cbc31ef48f7967ea91b025b20f419da3832926e9589
+
+pkgname = shellcheck-bin

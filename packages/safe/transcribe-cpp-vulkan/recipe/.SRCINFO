@@ -1,0 +1,22 @@
+pkgbase = transcribe-cpp-vulkan
+	pkgdesc = C/C++ speech-to-text inference library and CLI based on ggml (Vulkan)
+	pkgver = 0.6.0
+	pkgrel = 1
+	url = https://github.com/handy-computer/transcribe.cpp
+	arch = x86_64
+	license = MIT
+	makedepends = cmake
+	makedepends = shaderc
+	makedepends = spirv-headers
+	makedepends = vulkan-headers
+	depends = gcc-libs
+	depends = ggml-vulkan
+	depends = glibc
+	depends = vulkan-icd-loader
+	optdepends = ffmpeg: convert audio to 16 kHz mono WAV
+	optdepends = sox: convert audio to 16 kHz mono WAV
+	conflicts = transcribe.cpp
+	source = https://github.com/handy-computer/transcribe.cpp/archive/refs/tags/v0.6.0.tar.gz
+	sha256sums = ae169b69f2406878d61401c2779f7ba33e7de9328b6703362add4aabfcb28253
+
+pkgname = transcribe-cpp-vulkan

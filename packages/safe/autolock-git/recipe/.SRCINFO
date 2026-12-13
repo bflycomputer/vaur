@@ -1,0 +1,25 @@
+pkgbase = autolock-git
+	pkgdesc = A minimal X11 autolocker
+	pkgver = 0.5.r3.g782664a
+	pkgrel = 1
+	url = https://codeberg.org/ayari/autolock
+	arch = x86_64
+	arch = aarch64
+	license = CC0-1.0
+	makedepends = gcc
+	makedepends = make
+	makedepends = patch
+	makedepends = git
+	depends = libx11
+	depends = libxss
+	depends = systemd-libs
+	optdepends = slock: the default lock screen
+	provides = autolock
+	conflicts = autolock
+	options = !debug
+	source = autolock-main::git+https://codeberg.org/ayari/autolock.git
+	source = systemd-libs.patch
+	sha256sums = SKIP
+	sha256sums = 66ae860a0f428979a551b3a95026e53897ee5ec68ab5e23ccdd86287e0883858
+
+pkgname = autolock-git

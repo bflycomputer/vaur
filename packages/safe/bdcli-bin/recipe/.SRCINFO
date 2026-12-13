@@ -1,0 +1,18 @@
+pkgbase = bdcli-bin
+	pkgdesc = CLI for installing and managing BetterDiscord
+	pkgver = 1.0.0
+	pkgrel = 1
+	url = https://github.com/BetterDiscord/cli
+	arch = x86_64
+	arch = aarch64
+	license = Apache-2.0
+	provides = bdcli
+	conflicts = bdcli
+	conflicts = bdcli-git
+	options = !strip
+	source_x86_64 = https://github.com/BetterDiscord/cli/releases/download/v1.0.0/bdcli_1.0.0_linux_amd64.tar.gz
+	sha256sums_x86_64 = df0a97f64be42abed3bb534c7770207ca78f79e5f82eaeb6027f2cbd46e0df44
+	source_aarch64 = https://github.com/BetterDiscord/cli/releases/download/v1.0.0/bdcli_1.0.0_linux_arm64.tar.gz
+	sha256sums_aarch64 = 317c607294fa95fda694d33796a693b49433f7496e10e3845120a6de432b3a5c
+
+pkgname = bdcli-bin

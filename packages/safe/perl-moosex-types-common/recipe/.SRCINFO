@@ -1,0 +1,26 @@
+pkgbase = perl-moosex-types-common
+	pkgdesc = A library of commonly used type constraints
+	pkgver = 0.001015
+	pkgrel = 1
+	url = https://metacpan.org/release/ETHER/MooseX-Types-Common-0.001015
+	arch = any
+	license = Artistic-1.0-Perl OR GPL-1.0-or-later
+	checkdepends = perl-module-metadata
+	checkdepends = perl-pathtools
+	checkdepends = perl-term-ansicolor
+	checkdepends = perl-test-deep
+	checkdepends = perl-test-simple
+	checkdepends = perl-test-warnings>=0.005
+	checkdepends = perl>=5.8.0
+	makedepends = perl-module-build-tiny>=0.034
+	depends = perl-carp
+	depends = perl-if
+	depends = perl-moose
+	depends = perl-moosex-types
+	depends = perl>=5.6.1
+	optdepends = perl-cpan-meta
+	options = !emptydirs
+	source = https://cpan.metacpan.org/authors/id/E/ET/ETHER/MooseX-Types-Common-0.001015.tar.gz
+	sha256sums = 2b30e20b325133bbafe907a62b4c87f77ca61bbaa117022ac56af94e2835a313
+
+pkgname = perl-moosex-types-common

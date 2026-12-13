@@ -1,0 +1,29 @@
+pkgbase = python-eth-tester
+	pkgdesc = Tool suite for testing ethereum applications.
+	pkgver = 0.14.0b1
+	pkgrel = 2
+	url = https://github.com/ethereum/eth-tester
+	arch = any
+	license = MIT
+	checkdepends = python-pytest
+	makedepends = git
+	makedepends = python-build
+	makedepends = python-installer
+	makedepends = python-setuptools
+	makedepends = python-setuptools-scm
+	makedepends = python-wheel
+	depends = python
+	depends = python-eth-abi
+	depends = python-eth-account
+	depends = python-eth-keys
+	depends = python-eth-typing
+	depends = python-eth-utils
+	depends = python-rlp
+	depends = python-semantic-version
+	depends = python-toolz
+	depends = python-hexbytes
+	depends = python-py-evm
+	source = git+https://github.com/ethereum/eth-tester.git#tag=v0.14.0-beta.1
+	sha512sums = 6b21d85f005dd445878e553ddd636bbc3ad8ec0fcf95f3eb5f49b27d972e08b9d593cf1f66b47e608ed2b0e703dae76bbd5853d0b94c7baa0c415bd0354da30d
+
+pkgname = python-eth-tester

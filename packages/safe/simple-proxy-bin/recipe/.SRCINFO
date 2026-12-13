@@ -1,0 +1,17 @@
+pkgbase = simple-proxy-bin
+	pkgdesc = Simple self-contained HTTP and HTTPS proxy
+	pkgver = 1.5.0
+	pkgrel = 1
+	url = https://github.com/jthomperoo/simple-proxy
+	arch = x86_64
+	arch = aarch64
+	license = MIT
+	provides = simple-proxy
+	conflicts = simple-proxy
+	options = !debug
+	source_x86_64 = simple-proxy-bin-1.5.0-x86_64.zip::https://github.com/jthomperoo/simple-proxy/releases/download/v1.5.0/simple-proxy_linux_amd64.zip
+	sha256sums_x86_64 = f7a9b6a61e190a4f0d53745a81bbe97b491ee7565e4d014a06beb527bf6de2e1
+	source_aarch64 = simple-proxy-bin-1.5.0-aarch64.zip::https://github.com/jthomperoo/simple-proxy/releases/download/v1.5.0/simple-proxy_linux_arm64.zip
+	sha256sums_aarch64 = 9010d932d8fc596f6b05e027e06793752bda3c4475891e577de6b629c2701615
+
+pkgname = simple-proxy-bin

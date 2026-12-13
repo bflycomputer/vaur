@@ -1,0 +1,22 @@
+pkgbase = flexibee-client-bin
+	pkgdesc = Accounting economic system for person and business usage. Client-only package.
+	pkgver = 2026.3.1
+	pkgrel = 1
+	url = http://www.flexibee.eu
+	install = flexibee.install
+	arch = i686
+	arch = x86_64
+	license = custom
+	depends = glibc
+	depends = java-environment=11
+	depends = fontconfig
+	depends = libxrender
+	depends = libxtst
+	depends = ttf-dejavu
+	depends = gtk3
+	depends = ttf-dejavu
+	depends = libxi
+	source = https://download.flexibee.eu/download/2026.3/2026.3.1/flexibee-client_2026.3.1_all.deb
+	sha256sums = be009b2f36f628b8575e9a3a2ea339374a4e063db09cf6cbec2de5b44b7bf959
+
+pkgname = flexibee-client-bin

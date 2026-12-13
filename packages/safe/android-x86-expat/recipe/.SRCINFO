@@ -1,0 +1,18 @@
+pkgbase = android-x86-expat
+	pkgdesc = An XML parser library (Android x86)
+	pkgver = 2.8.4
+	pkgrel = 1
+	url = https://libexpat.github.io/
+	arch = any
+	groups = android-expat
+	license = custom
+	makedepends = android-cmake
+	depends = android-ndk
+	options = !strip
+	options = !buildflags
+	options = staticlibs
+	options = !emptydirs
+	source = https://github.com/libexpat/libexpat/archive/R_2_8_4.tar.gz
+	md5sums = 4a939ad27225c2eeed2fb6fef79eed5c
+
+pkgname = android-x86-expat

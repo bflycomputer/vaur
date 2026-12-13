@@ -1,0 +1,20 @@
+pkgbase = nzb-monkey-go-git
+	pkgdesc = NZBLNK-URI handler supporting SABnzbd, NZBGet & Synology DS (Go-based)
+	pkgver = 0.3.0.r0.gf41f7ea
+	pkgrel = 1
+	url = https://github.com/Tensai75/nzb-monkey-go
+	arch = x86_64
+	license = MIT
+	makedepends = git
+	makedepends = go
+	depends = glibc
+	optdepends = xdg-utils: register nzblink handler
+	provides = nzb-monkey-go
+	conflicts = nzb-monkey-go-bin
+	conflicts = nzb-monkey-go
+	source = git+https://github.com/Tensai75/nzb-monkey-go.git#branch=main
+	source = com.github.tensai75.nzb-monkey-go.desktop
+	sha256sums = SKIP
+	sha256sums = dbf841f7241af6719283123df580f798f7bb27a8f26a28b3af1f64ed7e50a395
+
+pkgname = nzb-monkey-go-git

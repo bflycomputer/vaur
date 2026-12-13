@@ -1,0 +1,22 @@
+pkgbase = herdr-nvim-bin
+	pkgdesc = Neovim integration for the herdr workspace
+	pkgver = 1.4.0
+	pkgrel = 1
+	url = https://github.com/ChmaraX/herdr-nvim
+	arch = x86_64
+	arch = aarch64
+	license = MIT
+	depends = glibc
+	depends = libgcc
+	depends = zlib
+	provides = herdr-nvim
+	conflicts = herdr-nvim
+	options = !debug
+	source = herdr-nvim-bin-1.4.0-LICENSE::https://raw.githubusercontent.com/ChmaraX/herdr-nvim/v1.4.0/LICENSE
+	sha256sums = 536eeb3e3c1f269843db27bebd93b86fa8e3cd18c22616854ea0f31445734042
+	source_x86_64 = herdr-nvim-bin-1.4.0-x86_64.tar.gz::https://github.com/ChmaraX/herdr-nvim/releases/download/v1.4.0/herdr-nvim-app-x86_64-unknown-linux-gnu.tar.gz
+	sha256sums_x86_64 = d628125b72f8311485ba4165706df4e404f3119319b09163d488a090a9c8b839
+	source_aarch64 = herdr-nvim-bin-1.4.0-aarch64.tar.gz::https://github.com/ChmaraX/herdr-nvim/releases/download/v1.4.0/herdr-nvim-app-aarch64-unknown-linux-gnu.tar.gz
+	sha256sums_aarch64 = b978bfa76095c17014e5c4a80cf00b4ee3b4ba0f704ca5c9d25394daa6b3e31f
+
+pkgname = herdr-nvim-bin

@@ -1,0 +1,17 @@
+pkgbase = libtorch-cuda
+	pkgdesc = PyTorch C++ API
+	pkgver = 2.15.0
+	pkgrel = 1
+	url = https://pytorch.org/
+	arch = x86_64
+	license = BSD
+	provides = libtorch
+	conflicts = libtorch
+	options = !strip
+	options = libtool
+	options = staticlibs
+	options = !debug
+	source = libtorch_cu134-2.15.0.zip::https://download.pytorch.org/libtorch/cu134/libtorch-shared-with-deps-2.15.0%2Bcu134.zip
+	b2sums = ecc3c61656e5ab1e0bb41aa64c96c76fffc482fd5be69b5f24df68fd3b091e918fe0c36bc6b74f69b9c14c1496f666f0ae8f1dd842f38a3096662cd1a1bbade9
+
+pkgname = libtorch-cuda

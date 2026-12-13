@@ -1,0 +1,16 @@
+pkgbase = solitaire-rs
+	pkgdesc = Windows 95 style Klondike solitaire for Wayland
+	pkgver = 0.2.1
+	pkgrel = 1
+	url = https://github.com/adelmonte/solitaire-rs
+	arch = x86_64
+	arch = aarch64
+	license = GPL-3.0-or-later
+	makedepends = cargo
+	depends = glibc
+	depends = gcc-libs
+	options = !lto
+	source = solitaire-rs-0.2.1.tar.gz::https://github.com/adelmonte/solitaire-rs/archive/refs/tags/v0.2.1.tar.gz
+	sha256sums = 43d038ce0237379d40d88ce6fede7257e712910bc0903236ab08f30a20bebe66
+
+pkgname = solitaire-rs

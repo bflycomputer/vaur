@@ -1,6 +1,0 @@
-[servo-nightly-bin]
-source = "git"
-git = "https://github.com/servo/servo-nightly-builds.git"
-include_regex = "\\d{4}-\\d{2}-\\d{2}"
-from_pattern = "(\\d{4})-(\\d{2})-(\\d{2})"
-to_pattern = "\\1\\2\\3"

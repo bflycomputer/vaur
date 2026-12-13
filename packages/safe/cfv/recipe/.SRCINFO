@@ -1,0 +1,17 @@
+pkgbase = cfv
+	pkgdesc = An utility to both test and create checksum files
+	pkgver = 3.2.0
+	pkgrel = 1
+	url = https://github.com/cfv-project/cfv
+	arch = any
+	license = GPL-2.0-or-later
+	license = MIT
+	makedepends = python-build
+	makedepends = python-setuptools
+	makedepends = python-installer
+	makedepends = python-wheel
+	depends = python
+	source = cfv-3.2.0.tar.gz::https://files.pythonhosted.org/packages/source/c/cfv/cfv-3.2.0.tar.gz
+	sha256sums = 090d453fc9beeb9cf37ae8edf7ebae3d9686ac9382d4bea5df9191b429e6403c
+
+pkgname = cfv

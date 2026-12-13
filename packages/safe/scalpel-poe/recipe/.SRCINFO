@@ -1,0 +1,25 @@
+pkgbase = scalpel-poe
+	pkgdesc = Path of Exile's First Fourth-Party Tool
+	pkgver = 1.0.8
+	pkgrel = 1
+	url = https://github.com/scalpelpoe/scalpel
+	arch = x86_64
+	license = AGPL-3.0-only
+	makedepends = git
+	makedepends = nodejs-lts-jod
+	makedepends = npm
+	makedepends = python
+	makedepends = python-setuptools
+	depends = fuse2
+	provides = scalpel-poe
+	conflicts = scalpel-poe-bin
+	conflicts = scalpel-poe-git
+	options = !strip
+	source = scalpel-poe-1.0.8.tar.gz::https://github.com/scalpelpoe/scalpel/archive/refs/tags/v1.0.8.tar.gz
+	source = scalpel-poe.sh
+	source = scalpel-poe.desktop
+	sha256sums = 91a5f3dc28e9ed607a9cdbc59dc4601e3197b81592deb31cc6e04e26df06284e
+	sha256sums = aec6807cc11a1f0f172577d5d24744d457c2d52fd51c4b92d1e6b8bfbb943b1f
+	sha256sums = be4904493f9322e59649768c209eeeed71ebf8f4f92321614967f749807794dc
+
+pkgname = scalpel-poe

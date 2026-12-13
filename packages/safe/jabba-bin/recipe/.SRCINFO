@@ -1,0 +1,14 @@
+pkgbase = jabba-bin
+	pkgdesc = (cross-platform) Java Version Manager
+	pkgver = 0.15.0
+	pkgrel = 1
+	url = https://github.com/Jabba-Team/jabba
+	arch = x86_64
+	license = Apache-2.0
+	provides = java-environment
+	provides = jabba
+	conflicts = jabba
+	source = https://github.com/Jabba-Team/jabba/releases/download/0.15.0/jabba-0.15.0-linux-amd64
+	sha256sums = 86308126742eddeb7cca901212c9de56383944bc79fc44e0492c3fa85f5cdd62
+
+pkgname = jabba-bin

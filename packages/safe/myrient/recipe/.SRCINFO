@@ -1,0 +1,19 @@
+pkgbase = myrient
+	pkgdesc = Bulk downloader and extractor for ROM archive directories
+	pkgver = 1.1.6
+	pkgrel = 1
+	url = https://github.com/cruzisonfire/myrient
+	arch = x86_64
+	license = GPL3
+	makedepends = git
+	makedepends = qt6-tools
+	depends = qt6-base
+	depends = aria2
+	depends = wget
+	depends = unzip
+	depends = p7zip
+	optdepends = unrar: RAR archive extraction support
+	source = myrient-1.1.6.tar.gz::https://github.com/cruzisonfire/myrient/archive/refs/tags/v1.1.6.tar.gz
+	sha256sums = 9ceae43319afb4c5f900ebb450388cd1f8e5a3e55d4845022249601cc5eabfeb
+
+pkgname = myrient

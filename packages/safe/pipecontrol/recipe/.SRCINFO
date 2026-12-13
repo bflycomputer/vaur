@@ -1,0 +1,20 @@
+pkgbase = pipecontrol
+	pkgdesc = Pipewire control GUI program in Qt (Kirigami2)
+	pkgver = 0.3.1
+	pkgrel = 2
+	url = https://github.com/portaloffreedom/PipeControl
+	arch = i686
+	arch = x86_64
+	arch = aarch64
+	license = GPL3
+	makedepends = cmake
+	makedepends = extra-cmake-modules
+	makedepends = qt6-tools
+	depends = pipewire>=1.4.1
+	depends = kirigami
+	depends = kcoreaddons
+	depends = ki18n
+	source = PipeControl-0.3.1.tar.gz::https://codeberg.org/portaloffreedom/PipeControl/archive/v0.3.1.tar.gz
+	sha256sums = 4ad93ef90898883e20cdd5660ee0d241745a5100d22dcef3f7112ecd7c0d9ddf
+
+pkgname = pipecontrol

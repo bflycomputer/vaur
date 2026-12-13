@@ -1,0 +1,18 @@
+pkgbase = zen-browser-bitwarden
+	pkgdesc = Bitwarden browser extension for Firefox
+	pkgver = 2026.11.1
+	pkgrel = 1
+	url = https://github.com/bitwarden/clients
+	arch = any
+	groups = zen-browser-addons
+	license = GPL-3.0-or-later
+	makedepends = nodejs-lts-krypton
+	makedepends = npm
+	makedepends = unzip
+	makedepends = zip
+	makedepends = git
+	makedepends = corepack
+	source = zen-browser-bitwarden::git+https://github.com/bitwarden/clients.git#tag=browser-v2026.11.1
+	b2sums = b35695ca0f4a67ee7beb3be157326ad03b1bf2f86c331f6ea54bfb4af980ef0ac75dc67c5916f10468a2ed59b9b2a066f2f9e9e2b90c776e631831c61107cc6f
+
+pkgname = zen-browser-bitwarden

@@ -1,4 +1,0 @@
-post_remove() {
-    rm -f "$HOME/.intel/intel-sw-install-history.json" 2>/dev/null || true
-    rm -rf "$HOME/intel/installercache" 2>/dev/null || true
-}

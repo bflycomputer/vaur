@@ -1,0 +1,17 @@
+pkgbase = gsty
+	pkgdesc = Ghostty terminal theme browser with live preview TUI
+	pkgver = 0.1.21
+	pkgrel = 1
+	url = https://github.com/tappunk/gsty
+	arch = x86_64
+	license = MIT
+	makedepends = cargo
+	depends = glibc
+	depends = libgcc
+	depends = ghostty
+	provides = gsty
+	options = !lto
+	source = gsty-0.1.21.tgz::https://github.com/tappunk/gsty/archive/v0.1.21.tar.gz
+	sha256sums = b07c64762fff9620c62d6654709c962393e91f7dbd3c8194707a236de261fb61
+
+pkgname = gsty

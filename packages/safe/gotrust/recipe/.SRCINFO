@@ -1,0 +1,20 @@
+pkgbase = gotrust
+	pkgdesc = Tray app for Sangfor aTrust gateways with local SOCKS5 and HTTP proxies
+	pkgver = 0.6.0
+	pkgrel = 1
+	url = https://github.com/YangtseSu/goTrust
+	arch = x86_64
+	arch = aarch64
+	license = AGPL-3.0-or-later
+	makedepends = go
+	makedepends = gcc
+	depends = glibc
+	depends = gtk3
+	depends = libayatana-appindicator
+	depends = hicolor-icon-theme
+	conflicts = gotrust-git
+	options = !debug
+	source = gotrust-0.6.0.tar.gz::https://github.com/YangtseSu/goTrust/archive/v0.6.0.tar.gz
+	sha256sums = 712de8e90f119ef86e571b4aade9fe6b12bfe761c4caa5f1e607bf89d69b1dc0
+
+pkgname = gotrust

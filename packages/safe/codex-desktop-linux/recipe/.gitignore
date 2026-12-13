@@ -1,0 +1,11 @@
+# makepkg build artifacts
+pkg/
+src/
+*.pkg.tar.zst
+*.pkg.tar.xz
+
+# downloaded macOS app payload (pinned arm64 zip)
+Codex-*.zip
+
+# makepkg VCS source mirror (bare clone the git+ source caches next to PKGBUILD)
+/codex-desktop-linux/

@@ -1,0 +1,27 @@
+pkgbase = qtcurve
+	pkgdesc = A configurable set of widget styles for KDE and Gtk (Qt6 fork)
+	pkgver = 20261123
+	pkgrel = 1
+	url = https://invent.kde.org/system/qtcurve
+	arch = x86_64
+	groups = qtcurve
+	license = LGPL
+	makedepends = git
+	makedepends = cmake
+	makedepends = extra-cmake-modules
+	makedepends = kio
+	makedepends = kconfig
+	depends = qt6-base
+	depends = qt6-svg
+	depends = libxcb
+	depends = libx11
+	depends = gcc-libs
+	depends = frameworkintegration
+	conflicts = qtcurve-gtk2
+	conflicts = qtcurve-kde
+	conflicts = qtcurve-qt5
+	conflicts = qtcurve-utils
+	source = git+https://invent.kde.org/system/qtcurve.git#commit=3b9869fb240a4670ce9f9bf4c84c851b3b778a4e
+	md5sums = SKIP
+
+pkgname = qtcurve

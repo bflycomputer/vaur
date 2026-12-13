@@ -1,0 +1,24 @@
+pkgbase = netmusic-webplayer-bin
+	pkgdesc = 网易云音乐网页版的 Linux 桌面应用（Tauri/WebKitGTK 版）
+	pkgver = 0.1.0
+	pkgrel = 4
+	url = https://github.com/lxp731/NetCloudMusic-Webplayer
+	arch = x86_64
+	license = MIT
+	makedepends = libarchive
+	depends = webkit2gtk-4.1
+	depends = gtk3
+	depends = libayatana-appindicator
+	depends = gst-plugins-good
+	depends = gst-plugins-base-libs
+	depends = gst-libav
+	depends = gst-plugin-pipewire
+	depends = hicolor-icon-theme
+	depends = xdg-utils
+	provides = netmusic-webplayer
+	conflicts = netmusic-webplayer
+	conflicts = netcloud-music
+	source = netmusic-webplayer-0.1.0-amd64.deb::https://github.com/lxp731/netmusic-webplayer/releases/download/v0.1.0/netmusic-webplayer-0.1.0-amd64.deb
+	sha256sums = bd7a676c74c026504e519a850fb10ff43e315d3138fe4eb7679b3dc26bc5efd9
+
+pkgname = netmusic-webplayer-bin

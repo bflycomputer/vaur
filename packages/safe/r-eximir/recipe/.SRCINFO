@@ -1,0 +1,18 @@
+pkgbase = r-eximir
+	pkgdesc = R functions for the normalization of Exiqon miRNA array data
+	pkgver = 2.56.0
+	pkgrel = 1
+	url = https://bioconductor.org/packages/ExiMiR
+	arch = any
+	license = GPL
+	depends = r
+	depends = r-affy
+	depends = r-affyio
+	depends = r-biobase
+	depends = r-limma
+	depends = r-preprocesscore
+	optdepends = r-mirna10cdf
+	source = https://bioconductor.org/packages/release/bioc/src/contrib/ExiMiR_2.56.0.tar.gz
+	sha256sums = e76f598e35c41e7e73868c1295c42efe5be096a842aac9cb4beec65dea20140f
+
+pkgname = r-eximir

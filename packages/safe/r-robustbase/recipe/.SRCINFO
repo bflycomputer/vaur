@@ -1,0 +1,29 @@
+pkgbase = r-robustbase
+	pkgdesc = Basic Robust Statistics
+	pkgver = 0.99.7
+	pkgrel = 1
+	url = https://cran.r-project.org/package=robustbase
+	arch = x86_64
+	license = GPL-2.0-or-later
+	makedepends = gcc-fortran
+	depends = blas
+	depends = lapack
+	depends = r-deoptimr
+	optdepends = r-catdata
+	optdepends = r-doparallel
+	optdepends = r-fit.models
+	optdepends = r-foreach
+	optdepends = r-ggally
+	optdepends = r-ggplot2
+	optdepends = r-mpv
+	optdepends = r-rcolorbrewer
+	optdepends = r-reshape2
+	optdepends = r-robust
+	optdepends = r-sfsmisc
+	optdepends = r-skewt
+	optdepends = r-xtable
+	source = https://cran.r-project.org/src/contrib/robustbase_0.99-7.tar.gz
+	md5sums = 2d6619f5bdecce22c141d0118a25ece8
+	b2sums = 84687814e60cd57904fdbdebf35aa451952110969d51e2e3511b139dd644b087fd1085581ac059345dd42babbc65c0dcaf0a74c831c194c4a822ecd9a6384e25
+
+pkgname = r-robustbase

@@ -1,0 +1,30 @@
+pkgbase = layrics-git
+	pkgdesc = Desktop lyrics overlay for Wayland — auto-synced with MPRIS players, with ASS and shader karaoke via asslayer
+	pkgver = r129.fd078fa
+	pkgrel = 1
+	url = https://github.com/sitiyou/layrics
+	arch = x86_64
+	license = GPL-3.0-only
+	makedepends = git
+	makedepends = python-build
+	makedepends = python-installer
+	makedepends = python-hatchling
+	depends = python-asslayer>=0.2.0
+	depends = python-asslayer<0.3.0
+	depends = python-httpx
+	depends = python-brotli
+	depends = python-h2
+	depends = python-dbus
+	depends = python-gobject
+	depends = python-click
+	depends = python-diskcache
+	depends = python-pyaes
+	depends = python-appdirs
+	depends = python-kara-templater>=2.0.0
+	depends = python-kara-templater<3
+	provides = layrics
+	conflicts = layrics
+	source = layrics::git+https://github.com/sitiyou/layrics.git
+	sha256sums = SKIP
+
+pkgname = layrics-git

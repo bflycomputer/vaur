@@ -1,0 +1,18 @@
+pkgbase = tg-config
+	pkgdesc = Declarative Telegram Desktop configuration via TOML config files - perfect for dotfiles and ricing
+	pkgver = 1.0.1
+	pkgrel = 1
+	url = https://github.com/meowrch/tg-config
+	install = tg-config.install
+	arch = any
+	license = GPL-3.0
+	makedepends = python-build
+	makedepends = python-installer
+	makedepends = python-hatchling
+	depends = python
+	depends = python-cryptography
+	optdepends = telegram-desktop: Telegram messenger (will be automatically wrapped)
+	source = https://github.com/meowrch/tg-config/archive/refs/tags/v1.0.1.tar.gz
+	sha256sums = 8ed96fae488157222b65ed7ef4c6c921d5cf1b95bc0e20e0ac33e0990482f7e7
+
+pkgname = tg-config

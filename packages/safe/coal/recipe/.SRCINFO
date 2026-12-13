@@ -1,0 +1,29 @@
+pkgbase = coal
+	pkgdesc = Detection Library, previously known as hpp-fcl
+	pkgver = 3.0.4
+	pkgrel = 2
+	url = https://github.com/coal-library/coal
+	arch = i686
+	arch = x86_64
+	license = BSD-2-Clause
+	makedepends = cmake
+	makedepends = boost
+	depends = assimp
+	depends = eigen
+	depends = eigenpy
+	depends = octomap
+	depends = qhull
+	depends = python-numpy
+	depends = boost-libs
+	depends = python
+	depends = glibc
+	depends = gcc-libs
+	optdepends = doxygen
+	conflicts = hpp-fcl
+	replaces = hpp-fcl
+	source = coal-3.0.4.tar.gz::https://github.com/coal-library/coal/archive/refs/tags/v3.0.4.tar.gz
+	sha256sums = 0a4f58e55b88a3d9f873ce79979aecc08491d212ea0b9311df013df3b22bffac
+
+pkgname = coal
+
+pkgname = coal-docs

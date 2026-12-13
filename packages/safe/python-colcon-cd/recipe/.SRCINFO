@@ -1,0 +1,17 @@
+pkgbase = python-colcon-cd
+	pkgdesc = A shell function for colcon-core to change the current working directory.
+	pkgver = 0.2.1
+	pkgrel = 2
+	url = https://pypi.org/project/colcon-cd
+	arch = any
+	license = Apache
+	checkdepends = python-pytest
+	makedepends = python-build
+	makedepends = python-installer
+	makedepends = python-setuptools
+	makedepends = python-wheel
+	depends = python-colcon-core
+	source = https://github.com/colcon/colcon-cd/archive/refs/tags/0.2.1.tar.gz
+	sha256sums = 91f14108b6f9db780fc5a579b9c809e9a8c62b688e81f2267788fd0e12f178dc
+
+pkgname = python-colcon-cd

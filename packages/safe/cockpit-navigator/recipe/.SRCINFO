@@ -1,0 +1,15 @@
+pkgbase = cockpit-navigator
+	pkgdesc = A Featureful File Browser for Cockpit.
+	pkgver = 0.6.0
+	pkgrel = 1
+	url = https://github.com/45Drives/cockpit-navigator
+	arch = any
+	license = GPL-3.0
+	depends = cockpit
+	depends = python
+	depends = rsync
+	depends = zip
+	source = cockpit-navigator-0.6.0.tar.gz::https://github.com/45Drives/cockpit-navigator/archive/refs/tags/v0.6.0.tar.gz
+	b2sums = 52a0e2e6c0925b831669cc03e0b4e295795afb2ddbe242c6c30223890f2222800793aacec273a93dd526b45a08dec27275f8798554f1c8ef88c99ba2c8b7bf7c
+
+pkgname = cockpit-navigator

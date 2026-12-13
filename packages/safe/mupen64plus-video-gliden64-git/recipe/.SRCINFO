@@ -1,0 +1,24 @@
+pkgbase = mupen64plus-video-gliden64-git
+	pkgdesc = A new generation, open-source graphics plugin for N64 emulators (git version)
+	pkgver = 4.0.r770.ga04081ad
+	pkgrel = 1
+	url = https://github.com/gonetz/GLideN64/
+	arch = x86_64
+	license = GPL-2.0-only
+	makedepends = cmake
+	makedepends = git
+	makedepends = qt6-base
+	depends = freetype2
+	depends = glibc
+	depends = libgl
+	depends = libpng
+	depends = libstdc++
+	depends = mupen64plus
+	depends = zlib
+	depends = zstd
+	provides = mupenplus-video-gliden64
+	conflicts = mupenplus-video-gliden64
+	source = git+https://github.com/gonetz/GLideN64.git
+	sha256sums = SKIP
+
+pkgname = mupen64plus-video-gliden64-git

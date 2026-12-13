@@ -1,0 +1,21 @@
+pkgbase = python-cookietools
+	pkgdesc = Python cookietools.
+	pkgver = 0.1.5
+	pkgrel = 1
+	url = https://pypi.org/project/python-cookietools
+	arch = any
+	license = MIT
+	makedepends = python-poetry
+	makedepends = python-build
+	makedepends = python-installer
+	makedepends = python-wheel
+	makedepends = python-setuptools
+	depends = python
+	depends = python-dicttools
+	provides = python-cookietools
+	conflicts = python-cookietools
+	options = !strip
+	source = python_cookietools-0.1.5.tar.gz::https://files.pythonhosted.org/packages/source/p/python_cookietools/python_cookietools-0.1.5.tar.gz
+	sha256sums = 902418f8ce0917d66f752ba0d81f56486e1d7249ef8538ad7d6e4f3752a1c1c4
+
+pkgname = python-cookietools

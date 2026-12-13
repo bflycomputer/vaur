@@ -1,0 +1,27 @@
+pkgbase = bcu-git
+	pkgdesc = bcu (Board Control Utilities)
+	pkgver = 1.1.132+r2+g9c58a7b
+	pkgrel = 1
+	url = https://github.com/nxp-imx/bcu
+	arch = x86_64
+	license = BSD-3-Clause
+	makedepends = cmake
+	makedepends = git
+	makedepends = ninja
+	makedepends = bzip2
+	makedepends = confuse
+	makedepends = curl
+	makedepends = libzip
+	makedepends = openssl
+	makedepends = zlib
+	depends = libftdi
+	depends = libyaml
+	depends = libusb
+	optdepends = mfgtools-git: uuu (Universal Update Utility), mfgtools 3.0. Freescale/NXP I.MX Chip image deploy tools.
+	provides = bcu
+	conflicts = bcu
+	options = !strip
+	source = bcu::git+https://github.com/nxp-imx/bcu.git
+	sha256sums = SKIP
+
+pkgname = bcu-git

@@ -1,0 +1,26 @@
+pkgbase = viu-media-bin
+	pkgdesc = Viu, your browser anime experience, from the terminal.
+	pkgver = 3.5.0
+	pkgrel = 1
+	url = https://github.com/viu-media/viu
+	arch = x86_64
+	license = Unlicense
+	depends = glibc
+	depends = zlib
+	provides = viu
+	conflicts = viu
+	conflicts = viu-media
+	source = COMPLETIONS-3.5.0.bash::https://raw.githubusercontent.com/viu-media/viu/v3.5.0/completions/viu.bash
+	source = COMPLETIONS-3.5.0.fish::https://raw.githubusercontent.com/viu-media/viu/v3.5.0/completions/viu.fish
+	source = COMPLETIONS-3.5.0.zsh::https://raw.githubusercontent.com/viu-media/viu/v3.5.0/completions/viu.zsh
+	source = README-3.5.0.md::https://raw.githubusercontent.com/viu-media/viu/v3.5.0/README.md
+	source = LICENSE-3.5.0::https://raw.githubusercontent.com/viu-media/viu/v3.5.0/LICENSE
+	sha256sums = d51f35f349b21a35ea9da8d456ca7af6b43beae82f99dfbabff35ca6ba22a687
+	sha256sums = 55a6915ef017aad6704373e04e097ce7766b275fd3d4488e7bdd4b7fb5fc7a41
+	sha256sums = 8e3956955897b0cd9948b60447e40bea067b716db2fa64adb288e19ce1ca83b3
+	sha256sums = 2ee4c86a7a3c841f5f07731cea906d0e9db0aab6cb7fd72f4e9ae02d2eb18418
+	sha256sums = 6b0382b16279f26ff69014300541967a356a666eb0b91b422f6862f6b7dad17e
+	source_x86_64 = viu-x86_64-3.5.0::https://github.com/viu-media/viu/releases/download/v3.5.0/viu-linux-x86_64
+	sha256sums_x86_64 = 3e71c4daa1b3a1403f75e2163de5915544b7728452cdf14ea6addbf5cff0201f
+
+pkgname = viu-media-bin

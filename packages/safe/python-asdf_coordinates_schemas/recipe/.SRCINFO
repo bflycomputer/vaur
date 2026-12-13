@@ -1,0 +1,18 @@
+pkgbase = python-asdf_coordinates_schemas
+	pkgdesc = ASDF schemas for coordinates
+	pkgver = 0.5.1
+	pkgrel = 1
+	url = https://github.com/asdf-format/asdf-coordinates-schemas
+	arch = any
+	license = BSD-3-Clause
+	checkdepends = python-pytest-asdf-plugin
+	makedepends = python-setuptools-scm
+	makedepends = python-build
+	makedepends = python-installer
+	source = https://files.pythonhosted.org/packages/source/a/asdf_coordinates_schemas/asdf_coordinates_schemas-0.5.1.tar.gz
+	md5sums = d06064dfd717d663b87f3b268265d259
+
+pkgname = python-asdf_coordinates_schemas
+	depends = python>=3.10
+	depends = python-asdf>=2.12.1
+	depends = python-asdf-standard>=1.1.0

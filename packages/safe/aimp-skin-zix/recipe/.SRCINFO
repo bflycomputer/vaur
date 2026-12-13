@@ -1,0 +1,17 @@
+pkgbase = aimp-skin-zix
+	pkgdesc = AIMP skin: ZiX v3.6 (by Raider01)
+	pkgver = 20261014
+	pkgrel = 1
+	url = https://github.com/badcast/aimpskins
+	arch = any
+	license = custom
+	groups = AIMP_Skins
+	makedepends = libarchive
+	depends = aimp
+	noextract = aimp-skin-zix-233.archive
+	options = !strip
+	options = !debug
+	source = aimp-skin-zix-233.archive::https://aimp.ru/?do=catalog.download&id=233
+	sha256sums = SKIP
+
+pkgname = aimp-skin-zix

@@ -1,0 +1,20 @@
+pkgbase = ordo-bin
+	pkgdesc = Terminal-first, single-user project planning tool
+	pkgver = 0.17.1
+	pkgrel = 1
+	url = https://github.com/ilyasturki/ordo
+	arch = x86_64
+	arch = aarch64
+	license = MIT
+	depends = glibc
+	provides = ordo
+	conflicts = ordo
+	options = !strip
+	source = LICENSE-0.17.1::https://github.com/ilyasturki/ordo/raw/v0.17.1/LICENSE
+	sha256sums = SKIP
+	source_x86_64 = ordo-bin-0.17.1-x86_64::https://github.com/ilyasturki/ordo/releases/download/v0.17.1/ordo-linux-x64
+	sha256sums_x86_64 = efbc96c3c075afc97b597a524fa76440a557fa3691a93190c0dbb0576baec07a
+	source_aarch64 = ordo-bin-0.17.1-aarch64::https://github.com/ilyasturki/ordo/releases/download/v0.17.1/ordo-linux-arm64
+	sha256sums_aarch64 = 07dd3e33385cd2ce06e0ca0bbb9b7715f6b20523d290ec57190627349823d8ca
+
+pkgname = ordo-bin

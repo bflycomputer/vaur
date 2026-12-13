@@ -1,0 +1,17 @@
+pkgbase = openrgb-plugin-effects-next-git
+	pkgdesc = Effects plugin for OpenRGB (next branch)
+	pkgver = 0.9.115.gf9dc731
+	pkgrel = 1
+	url = https://gitlab.com/OpenRGBDevelopers/OpenRGBEffectsPlugin
+	arch = any
+	license = GPL-2.0-only
+	makedepends = git
+	depends = qt6-tools
+	depends = openrgb
+	depends = openal
+	provides = openrgb-plugin-effects
+	conflicts = openrgb-plugin-effects
+	source = git+https://gitlab.com/OpenRGBDevelopers/OpenRGBEffectsPlugin.git#branch=master
+	sha256sums = SKIP
+
+pkgname = openrgb-plugin-effects-next-git

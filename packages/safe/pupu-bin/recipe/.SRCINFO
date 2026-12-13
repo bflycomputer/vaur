@@ -1,0 +1,27 @@
+pkgbase = pupu-bin
+	pkgdesc = A lightweight, cross-platform desktop AI client that works with both local and cloud-hosted models.
+	pkgver = 0.2.0
+	pkgrel = 1
+	url = https://github.com/haoxiang-xu/PuPu
+	arch = x86_64
+	license = MIT
+	depends = electron43
+	depends = nodejs
+	depends = uv
+	depends = python312
+	depends = python-urllib3
+	depends = python-typing_extensions
+	depends = python-requests
+	provides = pupu=0.2.0
+	conflicts = pupu
+	options = !emptydirs
+	source = pupu-0.2.0.deb::https://github.com/haoxiang-xu/PuPu/releases/download/v0.2.0/PuPu-0.2.0-linux-x64.deb
+	source = LICENSE-0.2.0::https://raw.githubusercontent.com/haoxiang-xu/PuPu/v0.2.0/LICENSE
+	source = pupu.js
+	source = pupu.sh
+	sha256sums = 523ed202ea35b2ed8e261a1c3b9821c7987bd5b5e7a36dab93c1dd38cd8d6e8c
+	sha256sums = 2191d05c6ee7c145480916b745bd020484adb61653be943c43cff10bc22927a1
+	sha256sums = 4e629b50633624a4092c6d105aa2300bb0b1c7d979599a843b4468d903886f3b
+	sha256sums = 739eaf5396ac7f1373d907904f068e8a10a18ef91af7c35ca05adbff46322c97
+
+pkgname = pupu-bin

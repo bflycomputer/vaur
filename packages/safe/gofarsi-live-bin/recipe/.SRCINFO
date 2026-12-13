@@ -1,0 +1,19 @@
+pkgbase = gofarsi-live-bin
+	pkgdesc = Free Persian Go programming language book (Live version)
+	pkgver = 2026.02.22_071121_683c119a6
+	pkgrel = 1
+	url = https://github.com/GoFarsi/book
+	arch = x86_64
+	arch = aarch64
+	arch = i686
+	arch = pentium4
+	arch = armv6h
+	license = CC0-1.0
+	provides = gofarsi
+	provides = gofarsi-book
+	conflicts = gofarsi
+	conflicts = gofarsi-book
+	source = book_2026.02.22-071121-683c119a6_linux_amd64.deb::https://github.com/GoFarsi/book/releases/download/v2026.02.22-071121-683c119a6/book_2026.02.22-071121-683c119a6_linux_amd64.deb
+	sha256sums = SKIP
+
+pkgname = gofarsi-live-bin

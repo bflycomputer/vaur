@@ -1,0 +1,33 @@
+pkgbase = amoxide-bin
+	pkgdesc = Like direnv, but for aliases. Define aliases per project, per toolchain, or globally — and load the right ones automatically.
+	pkgver = 0.10.9
+	pkgrel = 1
+	url = https://github.com/sassman/amoxide-rs
+	arch = x86_64
+	arch = aarch64
+	license = GPL-3.0
+	depends = glibc
+	depends = libgcc
+	conflicts = amoxide
+	source = COMPLETIONS-0.10.9.bash::https://raw.githubusercontent.com/sassman/amoxide-rs/v0.10.9/completions/bash/am.bash
+	source = COMPLETIONS-0.10.9.fish::https://raw.githubusercontent.com/sassman/amoxide-rs/v0.10.9/completions/fish/am.fish
+	source = COMPLETIONS-0.10.9.zsh::https://raw.githubusercontent.com/sassman/amoxide-rs/v0.10.9/completions/zsh/_am
+	sha256sums = a62df4073466ac69511ac039f5bbc6f4e00a9aa1107f87da08ea8f4e4c1817cb
+	sha256sums = 65cb8f3d98b4f595e87b0d0a2aab4da8c90278e00d91ff0c03b5a9768da1cf6a
+	sha256sums = 3666c4af9d1843c78f59b20c3a5082f8d159ed114bb49b480547a82cd23fd4ed
+	source_x86_64 = amoxide-rs-x86_64-0.10.9.txz::https://github.com/sassman/amoxide-rs/releases/download/v0.10.9/amoxide-x86_64-unknown-linux-gnu.tar.xz
+	source_x86_64 = amoxide-rs-tui-x86_64-0.10.9.txz::https://github.com/sassman/amoxide-rs/releases/download/v0.10.9/amoxide-tui-x86_64-unknown-linux-gnu.tar.xz
+	sha256sums_x86_64 = 2dc3598bcc776c9634e1fb4d525dd08fc767e20e5aa47b5c253d1ce1a7bd8974
+	sha256sums_x86_64 = 4ef39fedbb2a942a8ec64000dbcb6def8e830a0740480a99eab8dc60c3503dfe
+	source_aarch64 = amoxide-rs-aarch64-0.10.9.txz::https://github.com/sassman/amoxide-rs/releases/download/v0.10.9/amoxide-aarch64-unknown-linux-gnu.tar.xz
+	source_aarch64 = amoxide-rs-tui-aarch64-0.10.9.txz::https://github.com/sassman/amoxide-rs/releases/download/v0.10.9/amoxide-tui-aarch64-unknown-linux-gnu.tar.xz
+	sha256sums_aarch64 = d322d4ef55879c1c3ed9b966aefc0783f69f332385f6be4d691e8330501a13fd
+	sha256sums_aarch64 = 9ebc6d4ba174576b7253757862c6ef2f059ca9933891b575da785fd882636ce3
+
+pkgname = amoxide-bin
+	optdepends = am-tui
+	provides = am
+
+pkgname = amoxide-tui-bin
+	depends = am
+	provides = am-tui

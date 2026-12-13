@@ -1,0 +1,17 @@
+pkgbase = aimp-skin-new-wave
+	pkgdesc = AIMP skin: New Wave 2011-12-12 (by cuzmich)
+	pkgver = 20261014
+	pkgrel = 1
+	url = https://github.com/badcast/aimpskins
+	arch = any
+	license = custom
+	groups = AIMP_Skins
+	makedepends = libarchive
+	depends = aimp
+	noextract = aimp-skin-new-wave-232.archive
+	options = !strip
+	options = !debug
+	source = aimp-skin-new-wave-232.archive::https://aimp.ru/?do=catalog.download&id=232
+	sha256sums = SKIP
+
+pkgname = aimp-skin-new-wave

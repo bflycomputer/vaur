@@ -1,0 +1,15 @@
+pkgbase = libnpy
+	pkgdesc = C++ library for reading and writing of numpy's .npy files
+	pkgver = 1.1.0
+	pkgrel = 2
+	url = https://github.com/llohse/libnpy
+	arch = any
+	license = MIT
+	checkdepends = meson
+	checkdepends = cmake
+	checkdepends = catch2-v2
+	checkdepends = python-numpy
+	source = libnpy-1.1.0.tar.gz::https://github.com/llohse/libnpy/archive/v1.1.0.tar.gz
+	sha512sums = e5560fbba4ea0c6daf8573d8b4f1b6bac93f621c664e46d36f3261d56e18f54a28747a2e5a1cb984b415d3fa7c24454fff353ffc97ff125e6a6c2dd914adbe20
+
+pkgname = libnpy

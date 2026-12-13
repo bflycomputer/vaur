@@ -1,0 +1,19 @@
+pkgbase = r-bbcanalyzer
+	pkgdesc = BBCAnalyzer: an R/Bioconductor package for visualizing base counts
+	pkgver = 1.44.0
+	pkgrel = 1
+	url = https://bioconductor.org/packages/BBCAnalyzer
+	arch = any
+	license = LGPL
+	depends = r
+	depends = r-biostrings
+	depends = r-genomicranges
+	depends = r-iranges
+	depends = r-rsamtools
+	depends = r-summarizedexperiment
+	depends = r-variantannotation
+	optdepends = r-bsgenome.hsapiens.ucsc.hg19
+	source = https://bioconductor.org/packages/release/bioc/src/contrib/BBCAnalyzer_1.44.0.tar.gz
+	sha256sums = f7d56ce51b02944f986f17963fe84f6cbf1ae938325116f301801812daac7843
+
+pkgname = r-bbcanalyzer

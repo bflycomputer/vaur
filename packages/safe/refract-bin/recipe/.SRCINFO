@@ -1,0 +1,16 @@
+pkgbase = refract-bin
+	pkgdesc = Guided AVIF/JPEG XL/WebP conversion for JPEG and PNG sources.
+	pkgver = 1.8.0
+	pkgrel = 1
+	url = https://github.com/Blobfolio/refract
+	install = refract-bin.install
+	arch = x86_64
+	license = WTFPL
+	makedepends = zstd
+	depends = xdg-desktop-portal
+	options = !strip
+	options = !emptydirs
+	source = https://github.com/Blobfolio/refract/releases/download/v1.8.0/refract_1.8.0-1_amd64.deb
+	sha512sums = cf46f7272b33e299b46bdb3851c379198b3c97b207936f29a67ec8c7b0bf08e549274eb6c34c057b5407eb91af25697716f68866fb1e7cb0032435f99a24c925
+
+pkgname = refract-bin

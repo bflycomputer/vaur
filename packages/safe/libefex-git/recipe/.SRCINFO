@@ -1,0 +1,22 @@
+pkgbase = libefex-git
+	pkgdesc = library and cli for embedded firmware exchange protocol, support fel and fes protocol
+	pkgver = r115.5c636ff
+	pkgrel = 1
+	url = https://github.com/YuzukiTsuru/libefex
+	arch = x86_64
+	license = MIT
+	makedepends = cmake
+	makedepends = git
+	makedepends = pkgconf
+	depends = libusb
+	depends = systemd-libs
+	optdepends = openixcard: Open Source Version of Allwinner PhoenixCard on Linux
+	optdepends = openiximg: A comprehensive toolset for handling Allwinner IMAGEWTY format firmware images
+	provides = libefex
+	conflicts = libefex
+	source = libefex-git::git+https://github.com/YuzukiTsuru/libefex.git
+	source = libusb-cmake::git+https://github.com/libusb/libusb-cmake.git
+	sha256sums = SKIP
+	sha256sums = SKIP
+
+pkgname = libefex-git

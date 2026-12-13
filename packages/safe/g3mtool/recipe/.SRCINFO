@@ -1,0 +1,18 @@
+pkgbase = g3mtool
+	pkgdesc = Command-line tool for modding GameMaker games
+	pkgver = 1.3.9
+	pkgrel = 1
+	url = https://github.com/y114git/G3MTool
+	arch = x86_64
+	license = GPL-3.0-only
+	makedepends = dotnet-sdk
+	depends = glibc
+	depends = libgcc
+	depends = libstdc++
+	depends = dotnet-runtime
+	options = !debug
+	options = !strip
+	source = G3MTool-2026.12.04.tar.gz::https://github.com/y114git/G3MTool/archive/refs/tags/2026.12.04.tar.gz
+	sha256sums = 114ac30b747e3ccaee7000ce39847f19e6929e99796cc0b7286c52ca77f3cf3d
+
+pkgname = g3mtool

@@ -1,0 +1,16 @@
+pkgbase = matcha-client-bin
+	pkgdesc = A powerful, feature-rich email client for your terminal
+	pkgver = 1.8.1
+	pkgrel = 1
+	url = https://github.com/floatpane/matcha
+	arch = x86_64
+	arch = aarch64
+	license = MIT
+	provides = matcha
+	conflicts = matcha
+	source_x86_64 = matcha-x86_64-1.8.1.tgz::https://github.com/floatpane/matcha/releases/download/v1.8.1/matcha_1.8.1_linux_amd64.tar.gz
+	sha256sums_x86_64 = 674a5624dcaea36f57ae45a2f4463e36e4adfe4f7aaddd746f707230cff8958d
+	source_aarch64 = matcha-aarch64-1.8.1.tgz::https://github.com/floatpane/matcha/releases/download/v1.8.1/matcha_1.8.1_linux_arm64.tar.gz
+	sha256sums_aarch64 = eeca626f140158ee6b96539576a48ef27184ca0cd898a3a8776eae6da5c0946d
+
+pkgname = matcha-client-bin

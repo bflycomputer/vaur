@@ -1,0 +1,16 @@
+pkgbase = ibgateway-stable
+	pkgdesc = InteractiveBrokers Gateway - Stable
+	pkgver = 10.50.1g
+	pkgrel = 1
+	url = https://www.interactivebrokers.com/en/trading/ibgateway-stable.php
+	arch = x86_64
+	license = custom:proprietary
+	depends = jdk-openjdk
+	provides = ibgateway
+	conflicts = ibgateway
+	options = !strip
+	options = !debug
+	source = https://download2.interactivebrokers.com/installers/ibgateway/stable-standalone/ibgateway-stable-standalone-linux-x64.sh
+	sha512sums = ee75969cba75dc0e4fefa6ebf1ce47609a42f626e8082d694606efe6a11cf10cb79e52c64942d2365005bde5cb8561969172d7cc1be2f118a136e62a0dd58a79
+
+pkgname = ibgateway-stable

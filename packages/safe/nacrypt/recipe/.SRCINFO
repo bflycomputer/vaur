@@ -1,0 +1,16 @@
+pkgbase = nacrypt
+	pkgdesc = A simple & secure file encryption utility
+	pkgver = 1.2.7
+	pkgrel = 1
+	url = https://github.com/basicallygit/nacrypt
+	arch = x86_64
+	license = Apache-2.0
+	makedepends = rust
+	makedepends = cargo
+	makedepends = pkg-config
+	depends = libsodium
+	source = nacrypt-1.2.7.tar.gz::https://github.com/basicallygit/nacrypt/archive/1.2.7.tar.gz
+	sha256sums = d9fc6866d27e7576d24f57e3a7d3fe1e6051f28e82801e4ad45900dd5e0846b3
+	b2sums = 3f452a1c26c616baa2a0e34ca30597b92d7b31b519f2beeb4b685e970a956c20edb708bed25698e4f4299e317423a4676c3e22e39ba8f707280db1a6586ca3f6
+
+pkgname = nacrypt

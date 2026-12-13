@@ -1,0 +1,18 @@
+pkgbase = scroll-rs-bin
+	pkgdesc = Terminal web browser written in Rust
+	pkgver = 0.3.15
+	pkgrel = 1
+	url = https://github.com/isene/scroll
+	arch = x86_64
+	license = Unlicense
+	depends = glibc
+	depends = libgcc
+	provides = scroll
+	conflicts = scroll-rs
+	options = !strip
+	source = README-0.3.15.md::https://raw.githubusercontent.com/isene/scroll/v0.3.15/README.md
+	sha256sums = 0760bf456d59a73d56c14d95a1d945c8eeddff0364a85477362d0c4c9c574e55
+	source_x86_64 = scroll-x86_64-0.3.15::https://github.com/isene/scroll/releases/download/v0.3.15/scroll-linux-x86_64
+	sha256sums_x86_64 = 5216f34d09c78cfb8aacc7b04b465170059ce5b74806e94af184bda0bfd3b69b
+
+pkgname = scroll-rs-bin

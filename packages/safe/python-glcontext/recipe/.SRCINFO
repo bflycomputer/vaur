@@ -1,0 +1,19 @@
+pkgbase = python-glcontext
+	pkgdesc = A library providing OpenGL implementation for ModernGL on multiple platforms.
+	pkgver = 3.2.0
+	pkgrel = 1
+	url = https://github.com/moderngl/glcontext
+	arch = any
+	license = MIT
+	makedepends = python-build
+	makedepends = python-installer
+	makedepends = python-setuptools
+	makedepends = python-wheel
+	depends = python
+	depends = libx11
+	depends = libglvnd
+	optdepends = egl-wayland: Run on Wayland session
+	source = https://github.com/moderngl/glcontext/archive/refs/tags/3.2.0.tar.gz
+	sha512sums = b3b91c466c3c4ce232ff5ecf36a1f4b84146cf5665b717ebc68bb99b751e4df0bd8c7cde64b172835e0b6cf27c396ed210f2914ba09283a524d00749d6e27e5c
+
+pkgname = python-glcontext

@@ -1,0 +1,26 @@
+pkgbase = astrlink-bin
+	pkgdesc = A local privacy gateway for AI agents
+	pkgver = 0.3.13
+	pkgrel = 1
+	url = https://astrlink.com
+	arch = x86_64
+	license = Apache-2.0
+	license = AGPL-3.0-only
+	depends = gcc-libs
+	depends = glibc
+	depends = gtk3
+	depends = libayatana-appindicator
+	depends = libsecret
+	depends = libsoup3
+	depends = libstdc++
+	depends = webkit2gtk-4.1
+	optdepends = gtk-layer-shell: for the window hints that some desktops use
+	provides = astrlink
+	conflicts = astrlink
+	noextract = astrlink_0.3.13_amd64.deb
+	options = !strip
+	options = !debug
+	source_x86_64 = astrlink_0.3.13_amd64.deb::https://github.com/Calcium-Ion/AstrLink/releases/download/v0.3.13/astrlink_0.3.13_amd64.deb
+	sha256sums_x86_64 = 6593e637d01769ba77c4062ba8f0620f727587ef02e0f79085f53963193c08da
+
+pkgname = astrlink-bin

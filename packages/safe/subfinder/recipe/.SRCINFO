@@ -1,0 +1,17 @@
+pkgbase = subfinder
+	pkgdesc = A subdomain discovery tool that discovers valid subdomains for websites
+	pkgver = 2.17.0
+	pkgrel = 1
+	url = https://github.com/projectdiscovery/subfinder
+	arch = i686
+	arch = x86_64
+	arch = armv6h
+	arch = armv7h
+	arch = aarch64
+	license = MIT
+	makedepends = go
+	depends = glibc
+	source = subfinder-2.17.0.tar.gz::https://github.com/projectdiscovery/subfinder/archive/v2.17.0.tar.gz
+	b2sums = 9422f22757ac4774b4c75a7d6c160ecd4d6d63bbaaa1ba9af93579aa2fbdc46c5992591bc271cb4586d36c0ad0a9688d7e50fdcdb90df0dc8f8eab6e40a313aa
+
+pkgname = subfinder

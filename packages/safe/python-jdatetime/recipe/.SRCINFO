@@ -1,0 +1,18 @@
+pkgbase = python-jdatetime
+	pkgdesc = Jalali implementation of Python's datetime module
+	pkgver = 6.1.1
+	pkgrel = 1
+	url = https://github.com/slashmili/python-jalali
+	arch = any
+	license = PSF-2.0
+	checkdepends = python-pytest
+	makedepends = python-build
+	makedepends = python-installer
+	makedepends = python-wheel
+	makedepends = python-setuptools
+	depends = python
+	depends = python-jalali-core
+	source = python-jdatetime-6.1.1.tar.gz::https://github.com/slashmili/python-jalali/archive/v6.1.1.tar.gz
+	sha256sums = 5aca363ab235b6f0efd8a1e3aae99d681be05bc30c4bf34e7c2f6d8d29054c11
+
+pkgname = python-jdatetime

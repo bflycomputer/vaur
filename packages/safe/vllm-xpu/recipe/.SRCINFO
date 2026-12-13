@@ -1,0 +1,24 @@
+pkgbase = vllm-xpu
+	pkgdesc = vLLM optimized for Intel Arc GPUs
+	pkgver = 0.35.0
+	pkgrel = 1
+	url = https://github.com/vllm-project/vllm
+	install = vllm-xpu.install
+	arch = x86_64
+	license = MIT
+	makedepends = python
+	makedepends = cmake
+	makedepends = ninja
+	makedepends = gcc
+	makedepends = curl
+	depends = python
+	depends = intel-compute-runtime
+	depends = level-zero-loader
+	depends = intel-gmmlib
+	depends = intel-deep-learning-essentials
+	provides = vllm
+	conflicts = vllm
+	source = vllm-0.35.0.tar.gz::https://github.com/vllm-project/vllm/archive/refs/tags/v0.35.0.tar.gz
+	sha256sums = 26a02ee58bf51eef107d7e96a1579b2fb5a38479b28555a45bfbf204e7367b0f
+
+pkgname = vllm-xpu

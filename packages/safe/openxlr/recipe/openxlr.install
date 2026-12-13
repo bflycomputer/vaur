@@ -1,0 +1,50 @@
+post_install() {
+  udevadm control --reload || true
+  cat <<'MSG'
+==> OpenXLR: replug your interface once so the udev rule applies.
+==> Start the daemon:  systemctl --user enable --now openxlr-daemon
+==> Start the mixer:   openxlr   (or from your application menu)
+==> Stream Deck via OpenDeck:
+==>   cp -r /usr/share/openxlr/com.emaspa.openxlr.sdPlugin ~/.config/opendeck/plugins/
+MSG
+}
+post_upgrade() {
+  udevadm control --reload || true
+  if (( $(vercmp "$2" 0.9.5) < 0 )); then
+    cat <<'MSG'
+==> OpenXLR: Windows plugins now run on OpenXLR's own Windows plugin host,
+==> which needs only Wine (pacman -S wine). Once the daemon restarts, every
+==> Windows plugin in your chains starts there with its settings, and
+==> yabridge is no longer needed:
+==>   systemctl --user restart openxlr-daemon
+==> Before you remove openxlr-yabridge, run "openxlr doctor". It prints the
+==> command that keeps Wine installed.
+MSG
+  fi
+  if (( $(vercmp "$2" 0.9.0) < 0 )); then
+    cat <<'MSG'
+==> OpenXLR: this version also raises PipeWire's own open-file limit, with a
+==> drop-in under /usr/lib/systemd/user/pipewire.service.d, so a WirePlumber
+==> restart no longer leaves every stream unlinked. It applies at your next
+==> login, or now (this restarts every audio service for a moment):
+==>   systemctl --user daemon-reload && systemctl --user restart pipewire
+MSG
+  fi
+  if (( $(vercmp "$2" 0.1.25) < 0 )); then
+    cat <<'MSG'
+==> OpenXLR: this version raises pipewire-pulse's open-file limit with a
+==> drop-in under /usr/lib/systemd/user/pipewire-pulse.service.d. It applies
+==> at your next login, or now (the daemon rebuilds its graph by itself):
+==>   systemctl --user daemon-reload && systemctl --user restart pipewire-pulse
+MSG
+  fi
+  if (( $(vercmp "$2" 0.1.9) < 0 )); then
+    cat <<'MSG'
+==> OpenXLR: before 0.1.9, "Start daemon at login" in Options wrote a broken
+==> ~/.config/systemd/user/openxlr-daemon.service that shadows the packaged
+==> unit and fails after a reboot. Opening the mixer once repairs it; or by hand:
+==>   rm ~/.config/systemd/user/openxlr-daemon.service
+==>   systemctl --user daemon-reload && systemctl --user enable --now openxlr-daemon
+MSG
+  fi
+}

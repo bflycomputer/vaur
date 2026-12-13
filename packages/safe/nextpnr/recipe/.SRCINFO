@@ -1,0 +1,37 @@
+pkgbase = nextpnr
+	pkgdesc = nextpnr portable FPGA place and route tool - ice40, ecp5, nexus, and generic
+	pkgver = 0.10
+	pkgrel = 1
+	url = https://github.com/YosysHQ/nextpnr
+	arch = x86_64
+	license = custom:ISC
+	makedepends = git
+	makedepends = gcc
+	makedepends = cmake
+	makedepends = ninja
+	makedepends = pkgconf
+	makedepends = gawk
+	makedepends = eigen
+	makedepends = boost
+	depends = python
+	depends = boost-libs
+	depends = qt5-base
+	depends = yosys
+	depends = prjtrellis
+	depends = prjtrellis-db-git
+	depends = icestorm-nightly
+	depends = prjoxide-nightly
+	provides = nextpnr-ecp5=0.10
+	provides = nextpnr-ice40=0.10
+	provides = nextpnr-nexus=0.10
+	provides = nextpnr-generic=0.10
+	conflicts = nextpnr-git
+	conflicts = nextpnr-ecp5-nightly
+	conflicts = nextpnr-ice40-nightly
+	conflicts = nextpnr-nexus-nightly
+	conflicts = nextpnr-generic-nightly
+	options = !strip
+	source = https://github.com/YosysHQ/nextpnr/archive/refs/tags/nextpnr-0.10.tar.gz
+	sha256sums = 374393094cdf7b2aae415cebf0994840b4a355bb95e89c683ef19f95f0b14dc2
+
+pkgname = nextpnr

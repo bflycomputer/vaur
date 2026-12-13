@@ -1,0 +1,17 @@
+pkgbase = fitui-bin
+	pkgdesc = Terminal-based personal finance tracker
+	pkgver = 1.0.1
+	pkgrel = 1
+	url = https://github.com/ayanchavand/FiTui
+	arch = x86_64
+	license = MIT
+	depends = glibc
+	depends = libgcc
+	provides = fitui
+	conflicts = fitui
+	source = README-v1.0.1.md::https://raw.githubusercontent.com/ayanchavand/FiTui/v1.0.1/README.md
+	sha256sums = a3544d85700b9c673413790c72aa3c456921cc9eb4b7c910c8b5929f8ff8ad47
+	source_x86_64 = FiTui-v1.0.1::https://github.com/ayanchavand/FiTui/releases/download/v1.0.1/fitui
+	sha256sums_x86_64 = a7f10d0dfea55423360b6a55ab0cf159c78f19b90a776cb7971b897ff6e7d71a
+
+pkgname = fitui-bin

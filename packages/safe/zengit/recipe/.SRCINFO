@@ -1,0 +1,15 @@
+pkgbase = zengit
+	pkgdesc = A minimalistic, simple, yet a feature rich Git TUI.
+	pkgver = 0.8.6
+	pkgrel = 1
+	url = https://github.com/rokybeast/zengit
+	arch = x86_64
+	arch = aarch64
+	license = MIT
+	makedepends = go
+	provides = zengit
+	conflicts = zengit-git
+	source = zengit-0.8.6.tar.gz::https://github.com/rokybeast/zengit/archive/v0.8.6.tar.gz
+	sha256sums = 423e7368d751e0d6f7fdd6aee9199c5318694f424ffd86fd7fe036ec0917eaeb
+
+pkgname = zengit

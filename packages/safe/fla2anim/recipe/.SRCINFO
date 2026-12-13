@@ -1,0 +1,17 @@
+pkgbase = fla2anim
+	pkgdesc = Convert XFL-based Flash projects to Pencil2D, Synfig, AniCraft, SWF and image sequences
+	pkgver = 0.1.2
+	pkgrel = 1
+	url = https://github.com/kuznix-code/fla2anim
+	arch = any
+	license = MIT
+	checkdepends = python-pytest
+	makedepends = python-build
+	makedepends = python-installer
+	makedepends = python-setuptools
+	depends = python
+	depends = python-pillow
+	source = fla2anim-0.1.2.tar.gz::https://github.com/kuznix-code/fla2anim/archive/refs/tags/v0.1.2.tar.gz
+	sha256sums = 1d02e6e3354c09b3d1b311fa9ec06838f11f08c9f98e7b6927cbf40832dd816c
+
+pkgname = fla2anim

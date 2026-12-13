@@ -1,0 +1,17 @@
+pkgbase = android-riscv64-opus
+	pkgdesc = Codec designed for interactive speech and audio transmission over the Internet (Android riscv64)
+	pkgver = 1.6.1
+	pkgrel = 1
+	url = http://www.opus-codec.org
+	arch = any
+	license = BSD
+	makedepends = android-configure
+	depends = android-ndk
+	options = !strip
+	options = !buildflags
+	options = staticlibs
+	options = !emptydirs
+	source = http://downloads.us.xiph.org/releases/opus/opus-1.6.1.tar.gz
+	md5sums = 67cafc438c430aa74eeb605eef670886
+
+pkgname = android-riscv64-opus

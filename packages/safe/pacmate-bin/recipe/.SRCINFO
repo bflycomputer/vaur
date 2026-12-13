@@ -1,0 +1,24 @@
+pkgbase = pacmate-bin
+	pkgdesc = Interactive terminal UI wrapper for pacman
+	pkgver = 1.3.0
+	pkgrel = 1
+	url = https://gitlab.com/nathanchere/pacmate
+	arch = x86_64
+	arch = i686
+	arch = aarch64
+	arch = armv7h
+	license = Apache-2.0
+	depends = pacman
+	optdepends = sudo: default privilege escalation helper
+	provides = pacmate
+	conflicts = pacmate
+	source_x86_64 = https://gitlab.com/api/v4/projects/76014792/packages/generic/pacmate/v1.3.0/pacmate_v1_3_0_amd64.tar.gz
+	sha256sums_x86_64 = 34d82b0a42a31a0c62efa8b9e8bf3c0de1ed825c4d38db51822b5455c51dd4ed
+	source_i686 = https://gitlab.com/api/v4/projects/76014792/packages/generic/pacmate/v1.3.0/pacmate_v1_3_0_386.tar.gz
+	sha256sums_i686 = 5e89376b7ec94d8345c18128a34ce7c6d780d5a33cbe03d1bec2bfa011371702
+	source_aarch64 = https://gitlab.com/api/v4/projects/76014792/packages/generic/pacmate/v1.3.0/pacmate_v1_3_0_arm64.tar.gz
+	sha256sums_aarch64 = 0be573182218f8e93a0cf38e5456644da42cb5bce487a6385fbf5216df9bfd93
+	source_armv7h = https://gitlab.com/api/v4/projects/76014792/packages/generic/pacmate/v1.3.0/pacmate_v1_3_0_arm.tar.gz
+	sha256sums_armv7h = 90a88795277b2b5c6cc1b73a8a1424d770fc109ab1794f7eaa01fee13892fe87
+
+pkgname = pacmate-bin

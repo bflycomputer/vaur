@@ -1,0 +1,18 @@
+pkgbase = tmux-resurrect-git
+	pkgdesc = Persist tmux environment across system restarts.
+	pkgver = r306.cff343c
+	pkgrel = 1
+	url = https://github.com/tmux-plugins/tmux-resurrect
+	install = tmux-resurrect.install
+	arch = any
+	license = MIT
+	makedepends = git
+	depends = tmux
+	depends = bash
+	optdepends = expect: restore.exp script that fully restores tmux environment
+	provides = tmux-resurrect
+	conflicts = tmux-resurrect
+	source = tmux-resurrect-git::git+https://github.com/tmux-plugins/tmux-resurrect.git
+	sha256sums = SKIP
+
+pkgname = tmux-resurrect-git

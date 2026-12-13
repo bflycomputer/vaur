@@ -1,7 +1,0 @@
-post_install() {
-  setcap cap_net_admin+ep /usr/bin/eruption-process-monitor
-}
-
-post_upgrade() {
-  setcap cap_net_admin+ep usr/bin/eruption-process-monitor
-}

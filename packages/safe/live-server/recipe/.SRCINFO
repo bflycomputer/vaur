@@ -1,0 +1,14 @@
+pkgbase = live-server
+	pkgdesc = Launch a local network server with live reload feature for static pages
+	pkgver = 0.11.1
+	pkgrel = 1
+	url = https://github.com/lomirus/live-server
+	arch = x86_64
+	arch = aarch64
+	license = MIT
+	checkdepends = chromium
+	makedepends = cargo
+	source = live-server-0.11.1.tar.gz::https://github.com/lomirus/live-server/archive/refs/tags/v0.11.1.tar.gz
+	sha256sums = 0501e8b5c2f3819033fd645b5011554b88a6ff96e5bd02ab17922dbee8c88bd1
+
+pkgname = live-server

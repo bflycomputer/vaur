@@ -1,0 +1,15 @@
+pkgbase = lib32-tcl
+	pkgdesc = The Tcl scripting language
+	pkgver = 8.6.16
+	pkgrel = 1
+	url = http://tcl.sourceforge.net/
+	arch = x86_64
+	license = custom
+	depends = lib32-glibc
+	depends = lib32-zlib
+	depends = tcl
+	options = staticlibs
+	source = https://downloads.sourceforge.net/sourceforge/tcl/tcl8.6.16-src.tar.gz
+	b2sums = 19e3b5e44855c32469a89a4e1860912b29df97d1fde595b678ca046a0e5de2d2ae0f1ef5d49470e6fc2b41365427b2bf3c06815653f7e836f4c1c09a4dedcee6
+
+pkgname = lib32-tcl

@@ -1,0 +1,20 @@
+pkgbase = aria-fm-bin
+	pkgdesc = Native Spotify desktop client — Go, a native UI, and librespot over FFI
+	pkgver = 0.9.1
+	pkgrel = 1
+	url = https://gitlab.com/cmdly/aria.fm
+	arch = x86_64
+	arch = aarch64
+	license = MIT
+	depends = gtk3
+	depends = alsa-lib
+	depends = hicolor-icon-theme
+	provides = aria.fm
+	conflicts = aria.fm
+	options = !strip
+	source_x86_64 = aria-fm-0.9.1-x86_64.tar.gz::https://gitlab.com/api/v4/projects/cmdly%2Faria.fm/packages/generic/aria-fm/v0.9.1/aria-fm-v0.9.1-linux-x86_64.tar.gz
+	sha256sums_x86_64 = 4c69033c12cfbb3040884a09569ca38a95891fab6687b10578607953e2fe2b13
+	source_aarch64 = aria-fm-0.9.1-aarch64.tar.gz::https://gitlab.com/api/v4/projects/cmdly%2Faria.fm/packages/generic/aria-fm/v0.9.1/aria-fm-v0.9.1-linux-aarch64.tar.gz
+	sha256sums_aarch64 = 050ce2da8acb7cee9c88c5630808b0b8f4264d8bff09e3dafbe745da9904704f
+
+pkgname = aria-fm-bin

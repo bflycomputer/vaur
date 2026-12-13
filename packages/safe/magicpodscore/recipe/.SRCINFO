@@ -1,0 +1,22 @@
+pkgbase = magicpodscore
+	pkgdesc = A command-line utility for managing AirPods, Beats, and Galaxy Buds.
+	pkgver = 2.0.12
+	pkgrel = 2
+	url = https://github.com/steam3d/MagicPodsCore
+	arch = x86_64
+	license = GPL-3.0-only
+	makedepends = cmake
+	makedepends = git
+	makedepends = ninja
+	depends = libpulse
+	depends = bluez-libs
+	depends = glibc
+	depends = systemd-libs
+	depends = zlib
+	depends = openssl
+	provides = magicpodscore
+	conflicts = magicpodscore-git
+	source = magicpodscore-2.0.12.tar.gz::https://github.com/steam3d/MagicPodsCore/archive/refs/tags/2.0.12.tar.gz
+	sha256sums = e070124a7acb8081d1d7b225f3c05c071061d5d7ce790d462d93a81c2fbe3c39
+
+pkgname = magicpodscore

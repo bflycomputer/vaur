@@ -1,0 +1,24 @@
+pkgbase = dpyproxy
+	pkgdesc = Python Proxy that implements DPI evasion mechanisms
+	pkgver = 3.0.2
+	pkgrel = 1
+	url = https://github.com/UPB-SysSec/DPYProxy
+	arch = any
+	license = Apache-2.0
+	makedepends = python-build
+	makedepends = python-installer
+	makedepends = python-hatchling
+	depends = python-aioquic
+	depends = python-anyio
+	depends = python-cryptography
+	depends = python-dnspython
+	depends = python-h2
+	depends = python-httpx
+	depends = python-service-identity
+	provides = python-dpyproxy
+	conflicts = python-dpyproxy
+	replaces = python-dpyproxy
+	source = dpyproxy-3.0.2.tar.gz::https://github.com/UPB-SysSec/DPYProxy/archive/v3.0.2.tar.gz
+	sha256sums = 8e6f1ac5c0faa85a0dead478e991e9ed59216ad04179f659a6435560a157b361
+
+pkgname = dpyproxy

@@ -1,0 +1,14 @@
+pkgbase = i386-elf-binutils
+	pkgdesc = GNU binutils for the i386- toolchain
+	pkgver = 2.47
+	pkgrel = 1
+	url = https://www.gnu.org/software/binutils
+	arch = x86_64
+	groups = i386-elf-toolchain
+	license = GPL
+	makedepends = gcc
+	depends = xz
+	source = http://ftpmirror.gnu.org/binutils/binutils-2.47.tar.xz
+	sha512sums = 3126a1064374d8da40d4d70630c204ed1e75d542c447d53fca9778c7ceff095c28e9b445e15a313fef9729082d7966471ee6b5b715d479aa6d568528743e1d98
+
+pkgname = i386-elf-binutils

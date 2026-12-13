@@ -1,0 +1,23 @@
+pkgbase = munipack
+	pkgdesc = A general astronomical image processing software
+	pkgver = 0.6.2
+	pkgrel = 1
+	url = https://munipack.physics.muni.cz
+	arch = x86_64
+	license = GPL-3.0-or-later
+	makedepends = gcc-fortran
+	depends = cfitsio
+	depends = gcc-libs
+	depends = glibc
+	depends = hicolor-icon-theme
+	depends = libminpack
+	depends = liboakleaf
+	depends = plplot
+	depends = wxwidgets-gtk3
+	depends = wxwidgets-common
+	source = https://integral.physics.muni.cz/ftp/munipack/munipack-0.6.2.tar.gz
+	source = https://integral.physics.muni.cz/ftp/munipack/munipack-0.6.2.tar.gz.asc
+	validpgpkeys = 50329FD7732E2AB08161435F1E625DF64972FF9A
+	md5sums = 3055f3f24a64589f777b91acbfa62fc6
+
+pkgname = munipack

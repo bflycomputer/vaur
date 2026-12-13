@@ -1,0 +1,16 @@
+pkgbase = revka
+	pkgdesc = Zero overhead. Zero compromise. 100% Rust. The fastest, smallest AI assistant.
+	pkgver = 2026.8.31
+	pkgrel = 1
+	url = https://github.com/KumihoIO/Revka
+	arch = x86_64
+	license = MIT
+	license = Apache-2.0
+	makedepends = cargo
+	makedepends = git
+	depends = gcc-libs
+	depends = openssl
+	source = revka-2026.8.31.tar.gz::https://github.com/KumihoIO/Revka/archive/refs/tags/v2026.8.31.tar.gz
+	sha256sums = 9bcc34a45234e5ca880523d2e5e7f50ce8a2748bfc769a6c032e6b3fe3a83143
+
+pkgname = revka

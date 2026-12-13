@@ -1,0 +1,18 @@
+pkgbase = lnd
+	pkgdesc = The Lightning Network Daemon, for secure off-chain bitcoin transactions.
+	pkgver = 0.21.4_beta
+	pkgrel = 1
+	url = https://github.com/lightningnetwork/lnd
+	arch = i686
+	arch = x86_64
+	arch = aarch64
+	license = MIT
+	makedepends = go
+	depends = glibc
+	provides = lnd
+	provides = lncli
+	conflicts = lnd-git
+	source = lnd-0.21.4_beta.tar.gz::https://github.com/lightningnetwork/lnd/archive/v0.21.4-beta.tar.gz
+	sha512sums = d45e0c3ada09c3a26156b0de5c10d3ca6e1903269b207c93b908d81fdaf81e234fbc73e637248e7fe1adeaf0706ee065cb27cc64ff67fe3e13661f47bdfbdf40
+
+pkgname = lnd

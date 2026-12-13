@@ -1,0 +1,25 @@
+pkgbase = android-aarch64-ocl-icd
+	pkgdesc = OpenCL ICD Bindings (Android aarch64)
+	pkgver = 2.3.4
+	pkgrel = 1
+	url = https://github.com/OCL-dev/ocl-icd
+	arch = any
+	groups = android-ocl-icd
+	license = BSD
+	makedepends = android-configure
+	makedepends = android-aarch64-opencl-headers>=2.1
+	makedepends = ruby
+	makedepends = xmlto
+	depends = android-ndk
+	optdepends = android-aarch64-opencl-driver: packaged opencl driver
+	provides = android-aarch64-opencl-icd-loader
+	conflicts = android-aarch64-libcl
+	replaces = android-aarch64-libcl
+	options = !strip
+	options = !buildflags
+	options = staticlibs
+	options = !emptydirs
+	source = https://github.com/OCL-dev/ocl-icd/archive/v2.3.4.tar.gz
+	md5sums = e488fdbd1a5058a763e03b0e885ffca6
+
+pkgname = android-aarch64-ocl-icd

@@ -1,0 +1,23 @@
+pkgbase = restic-box
+	pkgdesc = A simple GTK3 tray applet for restic backups over SSH, local, or rclone remotes
+	pkgver = 0.7.1
+	pkgrel = 1
+	url = https://github.com/Shikaku2/restic-box
+	arch = any
+	license = BSD-3-Clause
+	makedepends = python-build
+	makedepends = python-installer
+	makedepends = python-setuptools
+	depends = python
+	depends = restic
+	depends = libappindicator-gtk3
+	depends = libnotify
+	depends = hicolor-icon-theme
+	depends = python-gobject
+	depends = python-cairo
+	optdepends = fuse3: required for restic mount
+	optdepends = rclone: required for rclone backend
+	source = restic-box-0.7.1.tar.gz::https://github.com/Shikaku2/restic-box/archive/refs/tags/v0.7.1.tar.gz
+	sha256sums = 86e0198a1560f3a7f571aa597e34a5802d8755d64889e8bc8533a663853f36c5
+
+pkgname = restic-box

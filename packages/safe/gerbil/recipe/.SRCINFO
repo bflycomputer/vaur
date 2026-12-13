@@ -1,0 +1,23 @@
+pkgbase = gerbil
+	pkgdesc = Run Large Language Models locally
+	pkgver = 1.29.3
+	pkgrel = 1
+	url = https://github.com/lone-cloud/gerbil
+	arch = x86_64
+	license = AGPL-3.0-or-later
+	depends = gtk3
+	depends = nss
+	optdepends = nodejs: Required for SillyTavern integration
+	optdepends = uv: Required for OpenWebUI integration
+	provides = gerbil
+	conflicts = gerbil-git
+	source = gerbil-1.29.3.AppImage::https://github.com/lone-cloud/gerbil/releases/download/v1.29.3/Gerbil-1.29.3.AppImage
+	source = gerbil.desktop::https://raw.githubusercontent.com/lone-cloud/gerbil/v1.29.3/assets/gerbil.desktop
+	source = gerbil.metainfo.xml::https://raw.githubusercontent.com/lone-cloud/gerbil/v1.29.3/assets/gerbil.metainfo.xml
+	source = LICENSE::https://raw.githubusercontent.com/lone-cloud/gerbil/v1.29.3/LICENSE
+	sha256sums = 87936608e9671223916722186cb2ed1e045f08f55a001f733db71c673f7af799
+	sha256sums = fa1c8b5029edf44857b517c8a4da95a6900a48b6e2674d1511ee40e292ab6f42
+	sha256sums = 95cfa91e09f17a013503a182fb054be04b27f08f97c73fed6848ee0bc78307a5
+	sha256sums = 0d96a4ff68ad6d4b6f1f30f713b18d5184912ba8dd389f86aa7710db079abcb0
+
+pkgname = gerbil

@@ -1,0 +1,20 @@
+pkgbase = log4j-sniffer-bin
+	pkgdesc = Scan archives for vulnerable log4j versions
+	pkgver = 1.22.0
+	pkgrel = 1
+	url = https://github.com/palantir/log4j-sniffer
+	arch = x86_64
+	arch = aarch64
+	license = Apache-2.0
+	depends = glibc
+	provides = log4j-sniffer
+	conflicts = log4j-sniffer
+	options = !debug
+	source = log4j-sniffer-bin-1.22.0-LICENSE::https://raw.githubusercontent.com/palantir/log4j-sniffer/v1.22.0/LICENSE
+	sha256sums = 8e6a8acf6633d0d7b746d458b5fa94df14c71906abfdfd9485c606483946a636
+	source_x86_64 = log4j-sniffer-bin-1.22.0-x86_64.tgz::https://github.com/palantir/log4j-sniffer/releases/download/v1.22.0/log4j-sniffer-1.22.0-linux-amd64.tgz
+	sha256sums_x86_64 = c7443756d9e1b3990cb54c74b3d15e52834fb5df83089b8223be45468aba49b8
+	source_aarch64 = log4j-sniffer-bin-1.22.0-aarch64.tgz::https://github.com/palantir/log4j-sniffer/releases/download/v1.22.0/log4j-sniffer-1.22.0-linux-arm64.tgz
+	sha256sums_aarch64 = 4b3bee63fab327efb08175f1ba4ab01be46c1362b3603eb76d56c37a54914191
+
+pkgname = log4j-sniffer-bin

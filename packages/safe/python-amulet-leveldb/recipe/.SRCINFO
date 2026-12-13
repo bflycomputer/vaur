@@ -1,0 +1,30 @@
+pkgbase = python-amulet-leveldb
+	pkgdesc = A Cython wrapper for Mojang's modified LevelDB library.
+	pkgver = 1.1.1
+	pkgrel = 1
+	url = https://github.com/Amulet-Team/Amulet-LevelDB
+	arch = any
+	license = LicenseRef-Amulet-Team-License
+	makedepends = python-portalocker
+	makedepends = python-leveldb
+	makedepends = python-setuptools
+	makedepends = git
+	makedepends = python-versioneer
+	makedepends = cython
+	makedepends = gcc-libs
+	makedepends = glibc
+	makedepends = zlib
+	makedepends = cmake
+	depends = python
+	depends = python-portalocker
+	depends = python-leveldb
+	depends = cython
+	depends = gcc-libs
+	depends = glibc
+	depends = zlib
+	depends = pybind11
+	depends = python-amulet_pybind11_extensions
+	source = git+https://github.com/Amulet-Team/Amulet-LevelDB.git#tag=1.1.1
+	md5sums = 43ef3e071de1b7f31811457e6604a2f2
+
+pkgname = python-amulet-leveldb

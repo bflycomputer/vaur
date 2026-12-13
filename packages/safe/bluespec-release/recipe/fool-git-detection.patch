@@ -1,0 +1,13 @@
+diff --git a/src/Makefile b/src/Makefile
+index 7b186d5..1f79421 100644
+--- a/src/Makefile
++++ b/src/Makefile
+@@ -31,7 +31,7 @@ $(foreach pkg,$(GHC_PKGS),$(call checkghcpkg,$(pkg)))
+ 
+ # Check all submodules are initialized
+ submodexists=$(shell git submodule status $(1) 2> /dev/null )
+-in_git_repo:=$(foreach submod,$(SUBMODS),$(call submodexists,$(submod)))
++in_git_repo:= #$(foreach submod,$(SUBMODS),$(call submodexists,$(submod)))
+ ifneq ($(in_git_repo),)
+ define SUBMOD_MSG
+ Submodule $(1) missing. Initialize with

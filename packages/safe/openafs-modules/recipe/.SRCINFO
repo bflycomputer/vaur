@@ -1,0 +1,21 @@
+pkgbase = openafs-modules
+	pkgdesc = Kernel module for OpenAFS
+	pkgver = 1.8.17
+	pkgrel = 1
+	url = http://www.openafs.org
+	install = openafs-modules.install
+	arch = i686
+	arch = x86_64
+	arch = armv7h
+	license = IPL-1.0
+	makedepends = libelf
+	makedepends = linux-headers
+	makedepends = openafs>=1.8.12.1-2
+	depends = openafs
+	conflicts = openafs-features-libafs
+	conflicts = openafs<1.6.6-2
+	options = !emptydirs
+	source = http://openafs.org/dl/openafs/1.8.17/openafs-1.8.17-src.tar.bz2
+	sha256sums = 135e4064e84e35267217bb504d2d4e7055413348294c100c8fd72c8572920259
+
+pkgname = openafs-modules

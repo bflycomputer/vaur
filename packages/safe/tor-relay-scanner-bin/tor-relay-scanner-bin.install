@@ -1,8 +1,0 @@
-post_install() {
-    printf "\nEnable tor-relay-scanner.service to update Tor relays on boot\n"
-    printf "Append \"%%include /etc/tor/relays\" to the end of /etc/tor/torrc file to make Tor daemon use them\n\n"
-}
-
-post_remove() {
-    rm -f /etc/tor/relays
-}

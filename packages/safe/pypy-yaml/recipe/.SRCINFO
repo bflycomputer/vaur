@@ -1,0 +1,18 @@
+pkgbase = pypy-yaml
+	pkgdesc = YAML parser and emitter for Python
+	pkgver = 6.0.4
+	pkgrel = 1
+	url = https://github.com/yaml/pyyaml
+	install = pypy-yaml.install
+	arch = i686
+	arch = x86_64
+	license = MIT
+	makedepends = pypy3-setuptools
+	makedepends = pypy3-cython
+	source = pyyaml-6.0.4.tar.gz::https://github.com/yaml/pyyaml/archive/6.0.4.tar.gz
+	sha512sums = 201f0b4dc59293facd9563ae0d9ceed1d8c379c8b82eb5b2e6109376e5804d18dc0e4b98324b37b28c83959816f2e394f4bd17b73bea4f98f8ac26f056881b89
+
+pkgname = pypy3-yaml
+	pkgdesc = YAML parser and emitter for Python for Pypy 3
+	depends = pypy3
+	depends = libyaml

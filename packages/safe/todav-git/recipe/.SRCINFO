@@ -1,0 +1,28 @@
+pkgbase = todav-git
+	pkgdesc = Tasks and calendar kept in your Nextcloud
+	pkgver = 2.2.0.r1.g2119bb0
+	pkgrel = 1
+	url = https://github.com/AperteDev/todav
+	arch = x86_64
+	license = GPL-3.0-or-later
+	makedepends = git
+	makedepends = cargo
+	makedepends = blueprint-compiler
+	makedepends = gettext
+	depends = gtk4
+	depends = libadwaita>=1:1.8
+	depends = libsecret
+	depends = sqlite
+	depends = glib2
+	depends = libgcc
+	depends = glibc
+	optdepends = gnome-online-accounts: sign in with a GNOME Online Accounts account
+	optdepends = org.freedesktop.secrets: keep the passwords in the system keyring
+	optdepends = gnome-shell-extension-todav: tasks, month and agenda in the GNOME top bar
+	provides = todav
+	conflicts = todav
+	options = !lto
+	source = todav::git+https://github.com/AperteDev/todav.git
+	sha256sums = SKIP
+
+pkgname = todav-git

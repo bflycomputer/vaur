@@ -1,0 +1,18 @@
+pkgbase = python-kaldialign
+	pkgdesc = Python wrappers for Kaldi sequence alignment + edit-distance utilities
+	pkgver = 0.12.0
+	pkgrel = 2
+	url = https://github.com/pzelasko/kaldialign
+	arch = x86_64
+	license = Apache-2.0
+	makedepends = cmake
+	makedepends = pybind11
+	makedepends = python-build
+	makedepends = python-installer
+	makedepends = python-wheel
+	makedepends = python-setuptools
+	depends = python
+	source = kaldialign-0.12.0.tar.gz::https://github.com/pzelasko/kaldialign/archive/refs/tags/v0.12.0.tar.gz
+	sha256sums = 15491654690ce5fb3d938d0086771bda9ae382e29c6fcda5e76905d9cab09d2f
+
+pkgname = python-kaldialign

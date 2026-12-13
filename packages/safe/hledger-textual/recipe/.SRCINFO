@@ -1,0 +1,20 @@
+pkgbase = hledger-textual
+	pkgdesc = terminal user interface for managing hledger journal transactions
+	pkgver = 1.2.0
+	pkgrel = 1
+	url = https://github.com/thesmokinator/hledger-textual
+	arch = any
+	license = MIT
+	makedepends = python-build
+	makedepends = python-installer
+	makedepends = python-wheel
+	makedepends = python-uv-build
+	depends = hledger
+	depends = pricehist
+	depends = python
+	depends = python-textual
+	depends = python-textual-plotext
+	source = https://files.pythonhosted.org/packages/source/h/hledger-textual/hledger_textual-1.2.0.tar.gz
+	sha256sums = bb73f3a547ef91940d53cba1b68973676c45f1cc4e10c8c54f9e468758a490d1
+
+pkgname = hledger-textual

@@ -1,0 +1,17 @@
+pkgbase = resolve-aacfix-bin
+	pkgdesc = Transactional AAC decode support and automatic reapply for DaVinci Resolve Studio on Linux
+	pkgver = 0.2.1
+	pkgrel = 1
+	url = https://github.com/Irfrit/resolve-aacfix
+	arch = x86_64
+	license = MIT
+	depends = python
+	depends = polkit
+	depends = util-linux
+	optdepends = davinci-resolve-studio: DaVinci Resolve Studio installation to patch
+	conflicts = davinci-resolve-studio-aacfix
+	options = !strip
+	source = https://github.com/Irfrit/resolve-aacfix/releases/download/v0.2.1/resolve-aacfix-v0.2.1-linux-x86_64.tar.gz
+	sha256sums = fe26a5aa9b84b5a35eb1a65f413790c93bad830c54b15d5e9b847d31e97630c9
+
+pkgname = resolve-aacfix-bin

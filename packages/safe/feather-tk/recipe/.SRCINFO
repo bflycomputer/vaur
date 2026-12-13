@@ -1,0 +1,19 @@
+pkgbase = feather-tk
+	pkgdesc = A lightweight toolkit for building cross-platform applications
+	pkgver = 0.21.0
+	pkgrel = 1
+	url = https://github.com/grizzlypeak3d/feather-tk
+	arch = x86_64
+	license = BSD-3-Clause
+	makedepends = cmake
+	makedepends = make
+	depends = lunasvg
+	depends = nlohmann-json
+	depends = libpng
+	depends = freetype2
+	depends = libglvnd
+	depends = sdl2
+	source = feather-tk-0.21.0.tar.gz::https://github.com/grizzlypeak3d/feather-tk/archive/refs/tags/0.21.0.tar.gz
+	sha256sums = 63490f0994c384a97f24de11d639090c1b6ddd8a558ad569c7e861eb26ea8496
+
+pkgname = feather-tk

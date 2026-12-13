@@ -1,0 +1,21 @@
+pkgbase = cutechess-git
+	pkgdesc = Tools for working with chess engines
+	pkgver = 1.5.1.r2.ge471973
+	pkgrel = 1
+	url = https://github.com/cutechess/cutechess
+	arch = x86_64
+	license = GPL-3.0-or-later
+	makedepends = cmake
+	makedepends = doxygen
+	makedepends = git
+	makedepends = ninja
+	depends = hicolor-icon-theme
+	depends = qt6-5compat
+	depends = qt6-base
+	depends = qt6-svg
+	provides = cutechess
+	conflicts = cutechess
+	source = cutechess::git+https://github.com/cutechess/cutechess.git
+	sha256sums = SKIP
+
+pkgname = cutechess-git

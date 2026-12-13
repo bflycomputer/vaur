@@ -1,0 +1,22 @@
+pkgbase = dionysus-git
+	pkgdesc = Simple GTK4 application launcher for Wayland
+	pkgver = 24a04a1
+	pkgrel = 3
+	url = https://github.com/dzavadindev/dionysus
+	arch = x86_64
+	license = GPL-3.0-or-later
+	makedepends = cargo
+	makedepends = rust
+	makedepends = pkgconf
+	makedepends = git
+	makedepends = gtk4-layer-shell
+	depends = gtk4
+	depends = gtk4-layer-shell
+	depends = glib2
+	provides = dionysus
+	conflicts = dionysus
+	options = !debug
+	source = git+https://github.com/dzavadindev/dionysus.git
+	sha256sums = SKIP
+
+pkgname = dionysus-git

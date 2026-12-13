@@ -1,0 +1,22 @@
+pkgbase = easy-conflict-bin
+	pkgdesc = Terminal-native Git mergetool with 3-pane IntelliJ-like conflict resolver
+	pkgver = 0.4.4
+	pkgrel = 1
+	url = https://github.com/chojs23/ec
+	arch = x86_64
+	arch = aarch64
+	license = MIT
+	depends = git
+	provides = easy-conflict
+	provides = ec
+	conflicts = easy-conflict
+	source = LICENSE-0.4.4::https://raw.githubusercontent.com/chojs23/ec/v0.4.4/LICENSE
+	source = README-0.4.4::https://raw.githubusercontent.com/chojs23/ec/v0.4.4/README.md
+	sha256sums = 2b9594f469f8c9681fc312d9afeea94461ca929e5e109edc08f3b7e90bc34e98
+	sha256sums = 2d726743bacbd700d933b3c169dae95ac640bc7ff530b1a25983857a7e511ef5
+	source_x86_64 = ec-0.4.4::https://github.com/chojs23/ec/releases/download/v0.4.4/ec-linux-amd64
+	sha256sums_x86_64 = e14841885ab3ed5519243942993c344b504afa6708f326a885081d1fd53d6394
+	source_aarch64 = ec-0.4.4::https://github.com/chojs23/ec/releases/download/v0.4.4/ec-linux-arm64
+	sha256sums_aarch64 = e14841885ab3ed5519243942993c344b504afa6708f326a885081d1fd53d6394
+
+pkgname = easy-conflict-bin

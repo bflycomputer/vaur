@@ -1,0 +1,19 @@
+pkgbase = python-umap-learn
+	pkgdesc = Uniform Manifold Approximation and Projection
+	pkgver = 0.6.0
+	pkgrel = 1
+	url = https://github.com/lmcinnes/umap
+	arch = any
+	license = BSD-3-Clause
+	checkdepends = python-pytest
+	makedepends = python-build
+	makedepends = python-installer
+	makedepends = python-setuptools
+	makedepends = python-wheel
+	depends = python-pynndescent
+	depends = python-tqdm
+	depends = onetbb
+	source = umap-release-0.6.0.tar.gz::https://github.com/lmcinnes/umap/archive/release-0.6.0.tar.gz
+	sha512sums = 392cb029459b94cd3bdb29370632099c2d4d8cdf98111ac39b6e2c0cc7104a303d9fcd3b749b4a09b3d806be2ca6c1a37576e1800aae66d2fa62efe9d4336c97
+
+pkgname = python-umap-learn

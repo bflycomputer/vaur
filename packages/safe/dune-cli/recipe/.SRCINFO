@@ -1,0 +1,18 @@
+pkgbase = dune-cli
+	pkgdesc = Dune Analytics CLI
+	pkgver = 0.1.27
+	pkgrel = 1
+	url = https://github.com/duneanalytics/cli
+	arch = x86_64
+	arch = aarch64
+	license = MIT
+	makedepends = go
+	makedepends = glibc
+	provides = dune-cli
+	conflicts = dune-cli
+	conflicts = dune-cli-git
+	conflicts = dune-cli-bin
+	source = https://github.com/duneanalytics/cli/archive/refs/tags/v0.1.27.tar.gz
+	sha256sums = fa2d1dda6f242edcb4bfacded24a63d002ebd4c38f66db23bb13dfcafe9e42fd
+
+pkgname = dune-cli

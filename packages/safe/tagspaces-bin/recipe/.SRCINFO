@@ -1,0 +1,19 @@
+pkgbase = tagspaces-bin
+	pkgdesc = An offline, open source, document manager with tagging support
+	pkgver = 6.15.1
+	pkgrel = 1
+	url = https://www.tagspaces.org
+	arch = x86_64
+	license = AGPL-3.0-or-later
+	depends = alsa-lib
+	depends = gtk3
+	depends = libnotify
+	depends = libsecret
+	depends = nss
+	depends = xdg-utils
+	provides = tagspaces
+	conflicts = tagspaces
+	source = https://github.com/tagspaces/tagspaces/releases/download/v6.15.1/tagspaces-linux-amd64-6.15.1.deb
+	sha256sums = 62cc9533c2df9268d188894b8f77769e38552dd7bd7977c8337f4f073b6e0420
+
+pkgname = tagspaces-bin

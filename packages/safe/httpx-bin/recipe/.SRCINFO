@@ -1,0 +1,21 @@
+pkgbase = httpx-bin
+	pkgdesc = Fast and multi-purpose HTTP toolkit
+	pkgver = 1.10.0
+	pkgrel = 1
+	url = https://github.com/projectdiscovery/httpx
+	install = httpx-bin.install
+	arch = x86_64
+	arch = armv6h
+	arch = aarch64
+	license = MIT
+	provides = httpx
+	conflicts = httpx
+	options = !strip
+	source_x86_64 = httpx-1.10.0-x86_64.zip::https://github.com/projectdiscovery/httpx/releases/download/v1.10.0/httpx_1.10.0_linux_amd64.zip
+	sha256sums_x86_64 = 63eac4dcd6e5c9867c94765fdaaf66e7b4eeae3474a1f06e600e266a1c81a53e
+	source_armv6h = httpx-1.10.0-armv6.zip::https://github.com/projectdiscovery/httpx/releases/download/v1.10.0/httpx_1.10.0_linux_arm.zip
+	sha256sums_armv6h = fa8080e8b05a8cca44484d2112c9769c81f1c689dc78905a442128dad88821ec
+	source_aarch64 = httpx-1.10.0-aarch64.zip::https://github.com/projectdiscovery/httpx/releases/download/v1.10.0/httpx_1.10.0_linux_arm64.zip
+	sha256sums_aarch64 = 7f3eaf5a6839504f5e2ce29c3ce94aa2ddeeaa7619d9a497e017232c6dc49b1c
+
+pkgname = httpx-bin

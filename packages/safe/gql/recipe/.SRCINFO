@@ -1,0 +1,18 @@
+pkgbase = gql
+	pkgdesc = Git Query language (GQL) is an SQL like language to perform queries on .git files
+	pkgver = 0.42.0
+	pkgrel = 1
+	url = https://github.com/AmrDeveloper/GQL
+	arch = x86_64
+	license = MIT
+	makedepends = cargo
+	makedepends = cmake
+	depends = gcc-libs
+	depends = glibc
+	provides = gitql
+	conflicts = gitql
+	options = !lto
+	source = gql-0.42.0.tar.gz::https://github.com/AmrDeveloper/GQL/archive/0.42.0.tar.gz
+	sha512sums = ceb11473e875c98711708b3d9cb9466b711b14e87013e6320e5fccc016c30e731557b4249e68370d23ffe229a884ce5e0b0a3374f319398adf890fc150dd5173
+
+pkgname = gql

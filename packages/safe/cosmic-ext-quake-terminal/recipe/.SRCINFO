@@ -1,0 +1,21 @@
+pkgbase = cosmic-ext-quake-terminal
+	pkgdesc = Quake-style dropdown terminal for COSMIC Desktop
+	pkgver = 0.2.0
+	pkgrel = 1
+	url = https://github.com/m0rf30/cosmic-ext-quake-terminal
+	arch = aarch64
+	arch = x86_64
+	license = GPL-3.0-only
+	makedepends = cargo
+	makedepends = clang
+	makedepends = just
+	makedepends = lld
+	depends = cosmic-icon-theme
+	depends = gcc-libs
+	depends = glibc
+	depends = libxkbcommon
+	depends = wayland
+	source = cosmic-ext-quake-terminal-0.2.0.tar.gz::https://github.com/m0rf30/cosmic-ext-quake-terminal/archive/0.2.0.tar.gz
+	sha256sums = 3de0e6a42b1d127885bae2e3f54bbd51cf206dc220351d98ecc00221f1e04b02
+
+pkgname = cosmic-ext-quake-terminal

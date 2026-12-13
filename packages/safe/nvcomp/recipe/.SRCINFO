@@ -1,0 +1,14 @@
+pkgbase = nvcomp
+	pkgdesc = NVIDIA nvCOMP is a high-speed data compression and decompression library optimized for NVIDIA GPUs.
+	pkgver = 6.1.0.15
+	pkgrel = 1
+	url = https://developer.nvidia.com/nvcomp
+	arch = x86_64
+	license = custom
+	depends = libgcc
+	depends = libstdc++
+	depends = cuda
+	source = https://developer.download.nvidia.com/compute/nvcomp/redist/nvcomp/linux-x86_64/nvcomp-linux-x86_64-6.1.0.15_cuda13-archive.tar.xz
+	sha256sums = 6ae05e27ccab303fdb29009605a6ddf5abfc64be7fd95ae43c5e615bf69d3376
+
+pkgname = nvcomp

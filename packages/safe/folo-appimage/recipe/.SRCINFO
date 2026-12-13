@@ -1,0 +1,20 @@
+pkgbase = folo-appimage
+	pkgdesc = 🧡 Folo is the AI Reader
+	pkgver = 1.15.0
+	pkgrel = 1
+	url = https://github.com/RSSNext/Folo
+	arch = x86_64
+	license = GPL-3
+	depends = zlib
+	depends = hicolor-icon-theme
+	depends = fuse2
+	provides = follow
+	conflicts = follow-appimage
+	replaces = follow-appimage
+	noextract = Folo-1.15.0-linux-amd64.AppImage
+	options = !strip
+	options = !debug
+	source_x86_64 = Folo-1.15.0-linux-amd64.AppImage::https://github.com/RSSNext/Folo/releases/download/desktop%2Fv1.15.0/Folo-1.15.0-linux-x64.AppImage
+	sha256sums_x86_64 = 58ecc7b8bc2df47dbaae5fb4d2a03029d19dacf9f364b2d8d8f38e42ab5a0d31
+
+pkgname = folo-appimage

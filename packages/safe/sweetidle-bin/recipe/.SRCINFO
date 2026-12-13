@@ -1,0 +1,18 @@
+pkgbase = sweetidle-bin
+	pkgdesc = Lightweight idle management daemon for Wayland compositors
+	pkgver = 0.2.0
+	pkgrel = 1
+	url = https://github.com/sweetwm/sweetidle
+	arch = x86_64
+	license = GPL-3.0-or-later
+	depends = glibc
+	depends = libgcc
+	optdepends = systemd: logind sleep/lock hooks and the bundled user service
+	provides = sweetidle
+	conflicts = sweetidle
+	options = !debug
+	options = !strip
+	source = sweetidle-bin-0.2.0.tar.xz::https://github.com/sweetwm/sweetidle/releases/download/v0.2.0/sweetidle-0.2.0-x86_64-linux.tar.xz
+	sha256sums = 59332e40ece4e5b2bc4b845ba6f2c0f9db9e49e046470d90a7eb5aaee980c8f1
+
+pkgname = sweetidle-bin

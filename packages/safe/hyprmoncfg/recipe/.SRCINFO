@@ -1,0 +1,21 @@
+pkgbase = hyprmoncfg
+	pkgdesc = Terminal-first monitor configurator and auto-switching daemon for Hyprland
+	pkgver = 1.30.5
+	pkgrel = 1
+	url = https://github.com/crmne/hyprmoncfg
+	arch = x86_64
+	arch = aarch64
+	license = MIT
+	makedepends = go
+	depends = hyprland
+	depends = xdg-terminal-exec
+	optdepends = systemd: user service for automatic profile switching
+	conflicts = hyprmoncfg-bin
+	conflicts = hyprmoncfg-git
+	options = !debug
+	source = hyprmoncfg-1.30.5.tar.gz::https://github.com/crmne/hyprmoncfg/archive/refs/tags/v1.30.5.tar.gz
+	source = hyprmoncfg-1.30.5-deps.tar.xz::https://github.com/crmne/hyprmoncfg/releases/download/v1.30.5/hyprmoncfg-1.30.5-deps.tar.xz
+	sha256sums = 3cb55e893e46ed06fe3231f3637d79b3a0ef1498a89a72b031526576e9eb3635
+	sha256sums = 35f7d81af65c663fc830bd1952bb37667bea33afdd4c02a5e05da95c64059157
+
+pkgname = hyprmoncfg

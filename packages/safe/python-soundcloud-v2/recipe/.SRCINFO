@@ -1,0 +1,21 @@
+pkgbase = python-soundcloud-v2
+	pkgdesc = Python wrapper for the v2 SoundCloud API
+	pkgver = 1.7.0
+	pkgrel = 1
+	url = https://github.com/7x11x13/soundcloud.py
+	arch = any
+	license = MIT
+	makedepends = python-build
+	makedepends = python-installer
+	makedepends = python-wheel
+	makedepends = python-setuptools
+	depends = python
+	depends = python-dateutil
+	depends = python-dacite
+	depends = python-requests
+	provides = python-soundcloud
+	conflicts = python-soundcloud
+	source = https://files.pythonhosted.org/packages/f1/87/abf8b9f9075c908b4433ee31ca856f9be068dc4315a71e05e9a384ba3a1f/soundcloud_v2-1.7.0.tar.gz
+	sha512sums = 6d3e18be9a1b1773d2da7d12d9f481c65d76f368430f9dfe62c943a4bf51c28eea5ca6c8280f2c9a43c1aabf243d6716b02cc91541baf35ed61bb142a24592f4
+
+pkgname = python-soundcloud-v2

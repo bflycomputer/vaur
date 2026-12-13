@@ -1,0 +1,21 @@
+pkgbase = lbdb
+	pkgdesc = The little brother's database for the mutt mail reader
+	pkgver = 0.58
+	pkgrel = 1
+	url = http://www.spinnaker.de/lbdb/
+	arch = i686
+	arch = x86_64
+	license = GPL-2.0-only
+	depends = awk
+	depends = bash
+	depends = glibc
+	depends = perl
+	optdepends = libvformat: for reading vcard files [needed at compile time]
+	optdepends = inetutils: provides the hostname binary
+	optdepends = netkit-bsd-finger: finger module
+	backup = etc/lbdb.rc
+	backup = etc/lbdb_ldap.rc
+	source = https://github.com/RolandRosenfeld/lbdb/archive/refs/tags/v0.58.tar.gz
+	sha256sums = cdcdb9790c6a97a688d54c070857f8966c9ed0c904f45803c78a60c85d8b2150
+
+pkgname = lbdb

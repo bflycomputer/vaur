@@ -1,0 +1,17 @@
+pkgbase = cc-switchy-bin
+	pkgdesc = CLI/TUI for restoring CC Switch cloud snapshots from WebDAV or S3
+	pkgver = 0.5.1
+	pkgrel = 1
+	url = https://github.com/ca-x/cc-switchy
+	arch = x86_64
+	arch = aarch64
+	license = MIT
+	provides = cc-switchy
+	conflicts = cc-switchy
+	options = !debug
+	source_x86_64 = cc-switchy-bin-0.5.1-x86_64.tar.gz::https://github.com/ca-x/cc-switchy/releases/download/v0.5.1/cc-switchy-v0.5.1-x86_64-unknown-linux-musl.tar.gz
+	sha256sums_x86_64 = 83333b73772dbc36609a545f4ff686d0150b09b46e01d8398d6f2a0ff31c867c
+	source_aarch64 = cc-switchy-bin-0.5.1-aarch64.tar.gz::https://github.com/ca-x/cc-switchy/releases/download/v0.5.1/cc-switchy-v0.5.1-aarch64-unknown-linux-musl.tar.gz
+	sha256sums_aarch64 = ae3aec01d5f322993aa688e08ecbe551c42e42578cb28cdbb01103f735613463
+
+pkgname = cc-switchy-bin

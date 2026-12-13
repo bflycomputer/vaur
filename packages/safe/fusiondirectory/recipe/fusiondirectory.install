@@ -1,0 +1,10 @@
+post_install(){
+ # commands that must be run as root on the installation device
+ fusiondirectory-setup --update-cache --update-locales
+ fusiondirectory-setup --yes --check-directories
+}
+
+post_upgrade(){
+ post_install
+}
+

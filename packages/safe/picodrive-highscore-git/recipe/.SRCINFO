@@ -1,0 +1,23 @@
+pkgbase = picodrive-highscore-git
+	pkgdesc = Highscore port of PicoDrive
+	pkgver = r2175.4e8809c
+	pkgrel = 1
+	url = https://github.com/highscore-emu/picodrive
+	arch = x86_64
+	license = LicenseRef-custom
+	makedepends = git
+	makedepends = meson
+	depends = glib2
+	depends = libchdr
+	depends = libhighscore-git
+	depends = libvorbis
+	depends = zlib
+	provides = picodrive-highscore
+	conflicts = picodrive-highscore
+	options = !lto
+	source = git+https://github.com/highscore-emu/picodrive.git
+	source = git+https://github.com/digital-sound-antiques/emu2413.git
+	sha256sums = SKIP
+	sha256sums = SKIP
+
+pkgname = picodrive-highscore-git

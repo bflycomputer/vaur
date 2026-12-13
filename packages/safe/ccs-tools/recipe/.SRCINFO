@@ -1,0 +1,21 @@
+pkgbase = ccs-tools
+	pkgdesc = TOMOYO Linux 1.8.x userspace tools
+	pkgver = 1.8.14
+	pkgrel = 2
+	url = http://akari.osdn.jp/
+	install = ccs-tools.install
+	arch = any
+	license = GPL
+	depends = ncurses
+	conflicts = tomoyo-tools
+	source = https://sourceforge.net/projects/tomoyo/files/ccs-tools/1.8/ccs-tools-1.8.14-20250707.tar.gz
+	source = https://sourceforge.net/projects/tomoyo/files/ccs-tools/1.8/ccs-tools-1.8.14-20250707.tar.gz.asc
+	source = ccs-auditd.service
+	source = tomoyo.logrotate
+	validpgpkeys = 43C83369623D7AD3A96C2FC7425F128D0C64F52A
+	sha256sums = b62e344cc357a982310a08760f2a2cebf4cf48b1341ea9bd3990ae55f45bab03
+	sha256sums = SKIP
+	sha256sums = fa56f61721def18cf035c5f42fe079e98a87914d165043ca4f706655368df69b
+	sha256sums = d88cdc21bb68a7e2abf0512f10dc56e57db7ca172e179d0fb50998ccf3caf648
+
+pkgname = ccs-tools

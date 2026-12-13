@@ -1,0 +1,19 @@
+pkgbase = snapraid-daemon
+	pkgdesc = a background service for SnapRAID: always-on, health monitoring, power management, web ui, rest api, notifications
+	pkgver = 2.2
+	pkgrel = 1
+	url = http://www.snapraid.it/
+	arch = x86_64
+	arch = i686
+	license = GPL3
+	depends = libutil-linux
+	depends = glibc
+	depends = snapraid>=15.1
+	depends = zip
+	optdepends = zlib
+	optdepends = zstd
+	backup = etc/snapraidd.conf
+	source = https://github.com/amadvance/snapraid-daemon/releases/download/v2.2/snapraid-daemon-2.2.tar.gz
+	sha256sums = b14a7240b3e50527fa790f58c12e47387bbdb6574888ae4d757d75fc90b94cea
+
+pkgname = snapraid-daemon

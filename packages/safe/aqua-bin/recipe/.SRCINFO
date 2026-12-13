@@ -1,0 +1,27 @@
+pkgbase = aqua-bin
+	pkgdesc = Declarative CLI version manager
+	pkgver = 2.66.1
+	pkgrel = 1
+	url = https://aquaproj.github.io
+	install = aqua.install
+	arch = x86_64
+	arch = aarch64
+	license = MIT
+	makedepends = cosign
+	makedepends = slsa-verifier
+	makedepends = help2man
+	depends = bash
+	provides = aqua
+	conflicts = aqua
+	source = aqua-2.66.1-checksums.txt::https://github.com/aquaproj/aqua/releases/download/v2.66.1/aqua_2.66.1_checksums.txt
+	source = aqua-2.66.1-checksums.bundle::https://github.com/aquaproj/aqua/releases/download/v2.66.1/aqua_2.66.1_checksums.txt.sigstore.json
+	source = aqua-2.66.1-multiple.intoto.jsonl::https://github.com/aquaproj/aqua/releases/download/v2.66.1/multiple.intoto.jsonl
+	sha256sums = 5ca3f7583946d5120325676d06f4978b828e46351f5928b641bef5d8edea7d33
+	sha256sums = e51a5e97e45ddf239a7ade2e63db7da60ee8402c0f2f0bb0866d4c2524d776eb
+	sha256sums = 0aa537b4abf9323ea2d1adc928c088e206fbbdb773b2156938ef779d25473bc9
+	source_x86_64 = aqua-2.66.1-x86_64.tar.gz::https://github.com/aquaproj/aqua/releases/download/v2.66.1/aqua_linux_amd64.tar.gz
+	sha256sums_x86_64 = 1cd648c1835dcdfc60d935a169993f55551cfb948a0f5a442af5b51f2a28a8d1
+	source_aarch64 = aqua-2.66.1-aarch64.tar.gz::https://github.com/aquaproj/aqua/releases/download/v2.66.1/aqua_linux_arm64.tar.gz
+	sha256sums_aarch64 = 27e964a036e5dde6cd31ee1d9b8e3f4244a0834877e492efb80a0aca0a9ac055
+
+pkgname = aqua-bin

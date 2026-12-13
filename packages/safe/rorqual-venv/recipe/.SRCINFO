@@ -1,0 +1,19 @@
+pkgbase = rorqual-venv
+	pkgdesc = A TUI Subsonic client
+	pkgver = 12
+	pkgrel = 1
+	url = https://github.com/janbuchar/rorqual
+	arch = any
+	makedepends = git
+	makedepends = python-pip
+	depends = python
+	depends = mpv
+	options = !strip
+	source = rorqual-12.tar.gz::https://github.com/janbuchar/rorqual/archive/refs/tags/release-12.tar.gz
+	source = requirements.txt
+	source = rorqual
+	sha256sums = a00873b0a9615e77b0458ec0b11f5fea7bce782403ad3d3583449794428ca85a
+	sha256sums = 5250285c573a5b88300131ee3d955a426b5ca9b1617cab68fc3f592933aab046
+	sha256sums = dafe97dbf17b6c3c2a3ec54476971ea6d3f96230412279756b5d0185c34b37cd
+
+pkgname = rorqual-venv

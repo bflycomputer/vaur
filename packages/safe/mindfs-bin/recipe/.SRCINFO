@@ -1,0 +1,19 @@
+pkgbase = mindfs-bin
+	pkgdesc = Access your personal AI agents and workstation data anywhere, anytime through MindFS
+	pkgver = 0.6.0
+	pkgrel = 1
+	url = https://github.com/a9gent/mindfs
+	arch = x86_64
+	arch = aarch64
+	license = AGPL-3.0-only
+	provides = mindfs
+	conflicts = mindfs
+	options = !debug
+	source = mindfs-bin-0.6.0-LICENSE::https://raw.githubusercontent.com/a9gent/mindfs/v0.6.0/LICENSE
+	sha256sums = 0d96a4ff68ad6d4b6f1f30f713b18d5184912ba8dd389f86aa7710db079abcb0
+	source_x86_64 = mindfs-bin-0.6.0-x86_64.tar.gz::https://github.com/a9gent/mindfs/releases/download/v0.6.0/mindfs_v0.6.0_linux_amd64.tar.gz
+	sha256sums_x86_64 = 8badc937e45195cc7dbf1d2104c1743286a6b60d204fd9d31ac905408e1684e7
+	source_aarch64 = mindfs-bin-0.6.0-aarch64.tar.gz::https://github.com/a9gent/mindfs/releases/download/v0.6.0/mindfs_v0.6.0_linux_arm64.tar.gz
+	sha256sums_aarch64 = 512c32e4b47e5d65bc82733b0e83e4ab33001875699bd6298fac474fd14332c0
+
+pkgname = mindfs-bin

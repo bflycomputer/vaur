@@ -1,0 +1,15 @@
+pkgbase = trice
+	pkgdesc = 🟢 super fast 🚀 tiny 🐥 𝘾 printf-look-and-feel ✍ trace code, in ⚡ interrupts ⚡ too ‼️, and real-time PC 💻 logging 👀
+	pkgver = 2.0.0
+	pkgrel = 1
+	url = https://github.com/rokath/trice
+	arch = x86_64
+	arch = aarch64
+	license = MIT
+	makedepends = go
+	makedepends = git
+	depends = glibc
+	source = git+https://github.com/rokath/trice.git#commit=e72ef07e93f3b8ef49865813a7b8251f3872c1af
+	sha256sums = SKIP
+
+pkgname = trice

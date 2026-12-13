@@ -1,0 +1,27 @@
+pkgbase = mineradio-vision-git
+	pkgdesc = Learning-purpose fork of Mineradio with Kugou/Qishui/Spotify integration, LiquidGlass visuals and modular architecture.
+	pkgver = 3.4.0.r1.g488d2ed
+	pkgrel = 1
+	url = https://github.com/moli-lihuashi/Mineradio-Vision
+	arch = aarch64
+	arch = x86_64
+	license = GPL-3.0-or-later
+	makedepends = gendesk
+	makedepends = bun
+	makedepends = nvm
+	makedepends = git
+	makedepends = jq
+	makedepends = imagemagick
+	depends = electron44
+	provides = mineradio-vision=3.4.0
+	conflicts = mineradio-vision
+	options = !strip
+	options = !emptydirs
+	source = mineradio-vision.git::git+https://github.com/moli-lihuashi/Mineradio-Vision
+	source = mineradio-vision.js
+	source = mineradio-vision.sh
+	sha256sums = SKIP
+	sha256sums = 4e629b50633624a4092c6d105aa2300bb0b1c7d979599a843b4468d903886f3b
+	sha256sums = 739eaf5396ac7f1373d907904f068e8a10a18ef91af7c35ca05adbff46322c97
+
+pkgname = mineradio-vision-git

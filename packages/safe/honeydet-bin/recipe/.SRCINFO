@@ -1,0 +1,17 @@
+pkgbase = honeydet-bin
+	pkgdesc = Signature-based honeypot detector
+	pkgver = 1.9.0
+	pkgrel = 1
+	url = https://github.com/referefref/honeydet
+	arch = x86_64
+	arch = aarch64
+	license = GPL-3.0-only
+	provides = honeydet
+	conflicts = honeydet
+	options = !debug
+	source_x86_64 = honeydet-bin-1.9.0-x86_64.tar.gz::https://github.com/referefref/honeydet/releases/download/1.9.0/honeydet_1.9.0_linux_amd64.tar.gz
+	sha256sums_x86_64 = 9b760c45e207538d9c4b962cc5cf3ab04f2260e688cc6d8ffa2291526e8fb2f8
+	source_aarch64 = honeydet-bin-1.9.0-aarch64.tar.gz::https://github.com/referefref/honeydet/releases/download/1.9.0/honeydet_1.9.0_linux_arm64.tar.gz
+	sha256sums_aarch64 = 6931855dbdf673fa2989fbec97e1b0487e27f2751f825437086f85b88b3e5512
+
+pkgname = honeydet-bin

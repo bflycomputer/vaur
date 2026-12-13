@@ -1,0 +1,33 @@
+--- ./src/tmp/driver_src/usb_driver/spwusb_kernel.c.orig	2025-09-15 15:17:00.340334082 +0200
++++ ./src/tmp/driver_src/usb_driver/spwusb_kernel.c	2025-09-15 15:17:14.978524016 +0200
+@@ -40,7 +40,7 @@
+ #if LINUX_VERSION_CODE < KERNEL_VERSION(2,6,0) /* < 2.6 */
+     #error "This kernel is too old: not supported by this driver"
+ #endif
+-#if LINUX_VERSION_CODE > KERNEL_VERSION(6,17,7) /* > 6.17.7 */
++#if LINUX_VERSION_CODE > KERNEL_VERSION(7,20,0) /* > 6.20.0 */
+     #ifndef STAR_TRY_NEWER_KERNEL
+         #error "This kernel is too recent: not supported by this driver."
+         #pragma message ("LINUX_VERSION_CODE is defined as " __stringify(LINUX_VERSION_CODE))
+--- ./src/tmp/driver_src/ultra_pcie_driver/star_pcie_kernel.c.orig	2025-09-15 15:16:37.721845961 +0200
++++ ./src/tmp/driver_src/ultra_pcie_driver/star_pcie_kernel.c	2025-09-15 15:16:41.970933297 +0200
+@@ -28,7 +28,7 @@
+ #if LINUX_VERSION_CODE < KERNEL_VERSION(2,6,0) /* < 2.6 */
+     #error "This kernel is too old: not supported by this driver"
+ #endif
+-#if LINUX_VERSION_CODE > KERNEL_VERSION(6,17,7) /* > 6.17.7 */
++#if LINUX_VERSION_CODE > KERNEL_VERSION(7,20,0) /* > 6.20.0 */
+     #ifndef STAR_TRY_NEWER_KERNEL
+         #error "This kernel is too recent: not supported by this driver."
+         #pragma message ("LINUX_VERSION_CODE is defined as " __stringify(LINUX_VERSION_CODE))
+--- ./src/tmp/driver_src/pci_driver/pcimk2_kernel.c.orig	2025-09-15 15:22:50.628053923 +0200
++++ ./src/tmp/driver_src/pci_driver/pcimk2_kernel.c	2025-09-15 15:14:22.404912423 +0200
+@@ -40,7 +40,7 @@
+ #if LINUX_VERSION_CODE < KERNEL_VERSION(2,6,0) /* < 2.6 */
+     #error "This kernel is too old: not supported by this driver"
+ #endif
+-#if LINUX_VERSION_CODE > KERNEL_VERSION(6,17,7) /* > 6.17.7 */
++#if LINUX_VERSION_CODE > KERNEL_VERSION(7,20,0) /* > 6.20.0 */
+     #ifndef STAR_TRY_NEWER_KERNEL
+         #error "This kernel is too recent: not supported by this driver."
+         #pragma message ("LINUX_VERSION_CODE is defined as " __stringify(LINUX_VERSION_CODE))

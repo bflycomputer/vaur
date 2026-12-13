@@ -1,0 +1,16 @@
+pkgbase = fumofetch-git
+	pkgdesc = FumoFumo?
+	pkgver = 9.9.9
+	pkgrel = 9
+	url = https://github.com/System64fumo/fumofetch
+	arch = aarch64
+	arch = riscv64
+	arch = x86_64
+	license = GPL3
+	makedepends = git
+	makedepends = gcc
+	makedepends = make
+	source = git+https://github.com/System64fumo/fumofetch
+	sha256sums = SKIP
+
+pkgname = fumofetch-git

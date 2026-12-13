@@ -1,0 +1,21 @@
+pkgbase = tvrenamer-bin
+	pkgdesc = A Java GUI utility to rename TV episodes from TV listings
+	pkgver = 1.0
+	pkgrel = 1
+	url = https://tvrenamer.org
+	arch = x86_64
+	arch = aarch64
+	license = GPL-2.0-or-later
+	depends = java-runtime>=21
+	provides = tvrenamer
+	conflicts = tvrenamer
+	source = tvrenamer.desktop
+	source = tvrenamer.png
+	sha256sums = 8876483be682b55125c0a42f9129654319a3690df34182eaa5870c5a96c585da
+	sha256sums = b3a5d18a04c1b8af204488e753210e104e9591d6703e5830504fc334231efabd
+	source_x86_64 = https://github.com/tvrenamer/tvrenamer/releases/download/v1.0/TVRenamer-1.0-linux-x86_64.zip
+	sha256sums_x86_64 = 411ff76eae085a550f041b91a29bda7fd58d9b82a4994f58fc6f1a3c5043dfb3
+	source_aarch64 = https://github.com/tvrenamer/tvrenamer/releases/download/v1.0/TVRenamer-1.0-linux-aarch64.zip
+	sha256sums_aarch64 = 64b6de2b245b4361660d4ffed34cc2d585582f51cc1b3e92e04446e17ed9e5fc
+
+pkgname = tvrenamer-bin

@@ -1,0 +1,20 @@
+pkgbase = plink1.9
+	pkgdesc = whole-genome association analysis toolset, version 1.9
+	pkgver = 1.9.2
+	pkgrel = 1
+	url = https://www.cog-genomics.org/plink/1.9/
+	arch = x86_64
+	license = GPL-3.0-or-later
+	depends = glibc
+	depends = libgcc
+	depends = libstdc++
+	depends = zlib>=1.2.4
+	depends = blas
+	depends = cblas
+	depends = lapack
+	source = plink-ng-1.9.2.tar.gz::https://github.com/chrchang/plink-ng/archive/refs/tags/v1.9.2.tar.gz
+	source = bin-name.patch
+	sha256sums = 5db678dc0ccb1f2e23e099a29b8420706a7d39f71cc9a2f9d3609fb6f410a943
+	sha256sums = 24f570e751f51b6ab05c29f92cad4a57b0a54b7bb4a81dd067cf1cdc1c887327
+
+pkgname = plink1.9

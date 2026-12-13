@@ -1,0 +1,19 @@
+pkgbase = haiti
+	pkgdesc = Hash type identifier (CLI & lib)
+	pkgver = 4.0.0
+	pkgrel = 1
+	url = https://noraj.github.io/haiti/
+	arch = any
+	license = MIT
+	depends = ruby
+	depends = ruby-paint
+	depends = ruby-docopt
+	optdepends = fzf: for haiti-fzf, john-haiti, hashcat-haiti CLI commands
+	optdepends = john: for john-haiti CLI command
+	optdepends = hashcat: for hashcat-haiti CLI command
+	noextract = haiti-hash-4.0.0.gem
+	options = !emptydirs
+	source = https://rubygems.org/downloads/haiti-hash-4.0.0.gem
+	b2sums = 69de4fb0f9148df1aec12e1b71f793c389b61e37ce50d7ea64df35968dd25022c2e6c3157f01ed16dc3aefa6ce86da020f61c088849e6ac4d712aaffdb63128d
+
+pkgname = haiti

@@ -1,0 +1,27 @@
+pkgbase = rplayer-bin
+	pkgdesc = Pemutar musik audio native untuk Arch Linux dengan visualisasi spektrum dan grafik kurs IDR
+	pkgver = 1.1
+	pkgrel = 2
+	url = https://github.com/ramdanolii14/Rplayer
+	arch = x86_64
+	license = GPL-3.0-only
+	depends = python
+	depends = python-gobject
+	depends = gtk4
+	depends = gstreamer
+	depends = gst-python
+	depends = gst-plugins-base
+	depends = gst-plugins-good
+	depends = gst-plugins-bad
+	depends = gst-plugins-ugly
+	depends = gst-libav
+	depends = fuse2
+	options = !strip
+	source = IDR-Spectrum-Player-x86_64.AppImage::https://github.com/ramdanolii14/Rplayer/releases/download/v1.1/IDR-Spectrum-Player-x86_64.AppImage
+	source = id.ramdanolii.idrspectrum.svg::https://github.com/ramdanolii14/Rplayer/releases/download/v1.1/id.ramdanolii.idrspectrum.svg
+	source = id.ramdanolii.idrspectrum.desktop::https://github.com/ramdanolii14/Rplayer/releases/download/v1.1/id.ramdanolii.idrspectrum.desktop
+	sha256sums = 8b9d58159de3b864861e7a013277680c3f27657f11723b857658f59635ba6cab
+	sha256sums = 4572e3790c327dd1e1166f583e781950187b6caa7a2fac2fb12c9f38d4c61d7b
+	sha256sums = cb9675ef59e3866a8120a369c5b9148ca9190fcb1605d88226b5b58d81a6cae1
+
+pkgname = rplayer-bin

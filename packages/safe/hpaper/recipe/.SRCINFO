@@ -1,0 +1,15 @@
+pkgbase = hpaper
+	pkgdesc = Advanced Wallpaper Management for Wayland
+	pkgver = 0.7.2
+	pkgrel = 1
+	url = https://github.com/Hcode00/hpaper
+	arch = x86_64
+	license = GPL
+	makedepends = go
+	optdepends = swaybg: Wallpaper utility for Wayland compositors.
+	optdepends = hyprpaper: a blazing fast wayland wallpaper utility with IPC controls.
+	optdepends = python-pywal16: Generate and change color-schemes on the fly.
+	source = hpaper-0.7.2.tar.gz::https://github.com/Hcode00/hpaper/archive/v0.7.2.tar.gz
+	sha256sums = d3a54a1ae4473f9c1fc622ce661d5e629247505de9504fbfb652bb0384f46f10
+
+pkgname = hpaper

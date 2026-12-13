@@ -1,0 +1,15 @@
+pkgbase = xonimet
+	pkgdesc = Extractor universal de metadatos para fotos, audio, video y documentos. Genera reportes PDF.
+	pkgver = 2.1.0
+	pkgrel = 8
+	url = https://github.com/XONIDU/xonimet
+	arch = any
+	license = MIT
+	depends = python
+	depends = python-pip
+	depends = ffmpeg
+	optdepends = ffmpeg: necesario para extraer metadatos de videos
+	source = xonimet-2.1.0.tar.gz::https://github.com/XONIDU/xonimet/archive/v2.1.0.tar.gz
+	sha256sums = SKIP
+
+pkgname = xonimet

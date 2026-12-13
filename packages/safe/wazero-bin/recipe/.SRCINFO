@@ -1,0 +1,16 @@
+pkgbase = wazero-bin
+	pkgdesc = wazero: the zero dependency WebAssembly runtime for Go developers
+	pkgver = 1.12.0
+	pkgrel = 1
+	url = https://github.com/wazero/wazero
+	arch = x86_64
+	arch = aarch64
+	license = Apache-2.0
+	provides = wazero
+	conflicts = wazero
+	source_x86_64 = https://github.com/wazero/wazero/releases/download/v1.12.0/wazero_1.12.0_linux_amd64.tar.gz
+	sha256sums_x86_64 = 88019896950340e8839b94af0510b248c3400d8d8f4a9b335dcaad93ac0484ff
+	source_aarch64 = https://github.com/wazero/wazero/releases/download/v1.12.0/wazero_1.12.0_linux_arm64.tar.gz
+	sha256sums_aarch64 = b5e5105a8bc4817a117e52402713f0628ebe13ecec5c4e63d541c430ca9bf259
+
+pkgname = wazero-bin

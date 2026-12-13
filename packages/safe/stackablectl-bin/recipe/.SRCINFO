@@ -1,0 +1,17 @@
+pkgbase = stackablectl-bin
+	pkgdesc = Command line tool to interact with a Stackable Data Platform
+	pkgver = 1.5.3
+	pkgrel = 1
+	epoch = 1
+	url = https://github.com/stackabletech/stackablectl/
+	arch = x86_64
+	license = Apache-2.0
+	depends = gcc-libs
+	depends = glibc
+	provides = stackablectl
+	conflicts = stackablectl
+	conflicts = stackablectl-git
+	source = stackablectl-1.5.3::https://github.com/stackabletech/stackablectl/releases/download/stackablectl-1.5.3/stackablectl-x86_64-unknown-linux-gnu
+	b2sums = 35b5d11f4c5c96f04e0dd8ea177bc9a54dae14cb36179bbf53807868dea83a0904338f006799b273a8d8bc84ad1453bb336db4b79cd9a9e504d71f7a214bf63c
+
+pkgname = stackablectl-bin

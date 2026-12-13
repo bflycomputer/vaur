@@ -1,0 +1,17 @@
+pkgbase = roblox-blink
+	pkgdesc = An IDL compiler written in Luau for ROBLOX buffer networking
+	pkgver = 0.18.7
+	pkgrel = 1
+	url = https://github.com/1Axen/blink
+	arch = x86_64
+	arch = aarch64
+	license = MIT
+	makedepends = darklua
+	makedepends = lune
+	depends = glibc
+	depends = gcc-libs
+	options = !strip
+	source = roblox-blink-0.18.7.tar.gz::https://github.com/1Axen/blink/archive/refs/tags/v0.18.7.tar.gz
+	sha256sums = e15f18997a0f9b3aeb3004f7ddbda2a90ce59d85e14b6ec394a44249ae212699
+
+pkgname = roblox-blink

@@ -1,0 +1,19 @@
+pkgbase = openzl-git
+	pkgdesc = A novel data compression framework
+	pkgver = r859.800de320
+	pkgrel = 1
+	url = https://github.com/facebook/openzl
+	arch = aarch64
+	arch = x86_64
+	license = BSD
+	makedepends = clang
+	makedepends = cmake
+	makedepends = git
+	depends = glibc
+	provides = openzl
+	provides = libopenzl.so=0.2.0
+	conflicts = openzl
+	source = git+https://github.com/facebook/openzl.git
+	sha256sums = SKIP
+
+pkgname = openzl-git

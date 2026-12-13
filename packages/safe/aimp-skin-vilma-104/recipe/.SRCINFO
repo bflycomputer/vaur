@@ -1,0 +1,17 @@
+pkgbase = aimp-skin-vilma-104
+	pkgdesc = AIMP skin: Vilma 104 v1.37 (by McClaud)
+	pkgver = 20261014
+	pkgrel = 1
+	url = https://github.com/badcast/aimpskins
+	arch = any
+	license = custom
+	groups = AIMP_Skins
+	makedepends = libarchive
+	depends = aimp
+	noextract = aimp-skin-vilma-104-884.archive
+	options = !strip
+	options = !debug
+	source = aimp-skin-vilma-104-884.archive::https://aimp.ru/?do=catalog.download&id=884
+	sha256sums = SKIP
+
+pkgname = aimp-skin-vilma-104

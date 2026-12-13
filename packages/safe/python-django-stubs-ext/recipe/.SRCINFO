@@ -1,0 +1,17 @@
+pkgbase = python-django-stubs-ext
+	pkgdesc = Extensions and monkey-patching for django-stubs.
+	pkgver = 5.2.9
+	pkgrel = 1
+	url = https://github.com/typeddjango/django-stubs
+	arch = any
+	license = MIT
+	makedepends = python-build
+	makedepends = python-installer
+	makedepends = python-setuptools
+	makedepends = python-uv-build
+	makedepends = python-wheel
+	depends = python-django
+	source = https://github.com/typeddjango/django-stubs/archive/refs/tags/5.2.9.tar.gz
+	sha256sums = a246dea4fff8c8879ba51ce99c246696312d45bf749a8c4050322f6d6f886c59
+
+pkgname = python-django-stubs-ext

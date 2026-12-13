@@ -1,0 +1,26 @@
+pkgbase = python-linearmodels
+	pkgdesc = Linear models in Python.
+	pkgver = 7.0
+	pkgrel = 1
+	url = https://bashtage.github.io/linearmodels
+	arch = x86_64
+	license = custom:University of Illinois/NCSA Open Source License
+	checkdepends = python-mypy_extensions
+	checkdepends = python-pytest
+	checkdepends = python-xarray
+	makedepends = cython
+	makedepends = python-build
+	makedepends = python-installer
+	makedepends = python-setuptools
+	makedepends = python-wheel
+	depends = python-formulaic
+	depends = python-numpy
+	depends = python-pandas
+	depends = python-pyhdfe
+	depends = python-scipy
+	depends = python-statsmodels
+	optdepends = python-xarray
+	source = python-linearmodels-7.0.tar.gz::https://files.pythonhosted.org/packages/source/l/linearmodels/linearmodels-7.0.tar.gz
+	sha256sums = 15b50271068d8ad7ef58924fea6ca3fced055f8439f9e17d2ce62ba91c64ed24
+
+pkgname = python-linearmodels

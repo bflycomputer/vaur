@@ -1,0 +1,20 @@
+pkgbase = air-bin
+	pkgdesc = Live reload for Go apps
+	pkgver = 1.67.5
+	pkgrel = 1
+	url = https://github.com/air-verse/air
+	arch = x86_64
+	arch = i686
+	arch = aarch64
+	license = GPL-3.0-or-later
+	depends = go
+	provides = air
+	conflicts = air
+	source_x86_64 = air-1.67.5-x86_64.tar.gz::https://github.com/air-verse/air/releases/download/v1.67.5/air_1.67.5_linux_amd64.tar.gz
+	sha256sums_x86_64 = dff4e9803574ac4c2244ff813278e38479235878fdbcd67affa902f71ca747f9
+	source_i686 = air-1.67.5-i686.tar.gz::https://github.com/air-verse/air/releases/download/v1.67.5/air_1.67.5_linux_386.tar.gz
+	sha256sums_i686 = ae144b8dbf2c6275d31c82e63da1242c96c69cee42919333043d580c5cf23120
+	source_aarch64 = air-1.67.5-aarch64.tar.gz::https://github.com/air-verse/air/releases/download/v1.67.5/air_1.67.5_linux_arm64.tar.gz
+	sha256sums_aarch64 = e1fb2e773bd6730e61b3d0c195d078ac85f9c5e48aebe05a2f4427e4c57846a2
+
+pkgname = air-bin

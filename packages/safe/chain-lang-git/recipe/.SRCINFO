@@ -1,0 +1,24 @@
+pkgbase = chain-lang-git
+	pkgdesc = Chain programming language interpreter (latest git version)
+	pkgver = 0.7.0.beta.r0
+	pkgrel = 1
+	url = https://github.com/Nebania/chain-lang
+	arch = x86_64
+	arch = aarch64
+	license = MIT
+	makedepends = git
+	makedepends = gcc
+	makedepends = make
+	depends = gcc-libs
+	depends = raylib
+	provides = chain-lang
+	provides = link-lang
+	conflicts = chain-lang
+	conflicts = chain-lang-bin
+	conflicts = link-lang
+	conflicts = link-lang-git
+	conflicts = link-lang-bin
+	source = git+https://github.com/Nebania/chain-lang.git
+	sha256sums = SKIP
+
+pkgname = chain-lang-git

@@ -1,0 +1,27 @@
+pkgbase = r-beclear
+	pkgdesc = Correction of batch effects in DNA methylation data
+	pkgver = 2.30.0
+	pkgrel = 1
+	url = https://bioconductor.org/packages/BEclear
+	arch = x86_64
+	license = GPL
+	depends = gcc
+	depends = r
+	depends = r-abind
+	depends = r-biocparallel
+	depends = r-data.table
+	depends = r-dixontest
+	depends = r-ids
+	depends = r-logger
+	depends = r-rcpp
+	depends = r-rdpack
+	optdepends = r-biocstyle
+	optdepends = r-knitr
+	optdepends = r-pander
+	optdepends = r-rmarkdown
+	optdepends = r-seewave
+	optdepends = r-testthat
+	source = https://bioconductor.org/packages/release/bioc/src/contrib/BEclear_2.30.0.tar.gz
+	sha256sums = 214c1f48940b886c3b31dc7b296db46363c0373dc42ad2db3df448092609ad60
+
+pkgname = r-beclear

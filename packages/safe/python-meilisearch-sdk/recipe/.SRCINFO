@@ -1,0 +1,25 @@
+pkgbase = python-meilisearch-sdk
+	pkgdesc = An async and sync Python client for the Meilisearch API
+	pkgver = 8.0.1
+	pkgrel = 1
+	epoch = 1
+	url = https://github.com/sanders41/meilisearch-python-sdk
+	arch = any
+	license = MIT
+	checkdepends = python-pytest
+	checkdepends = python-pytest-ordering
+	makedepends = python-setuptools
+	makedepends = python-build
+	makedepends = python-hatchling
+	makedepends = python-installer
+	makedepends = python-wheel
+	depends = python
+	depends = python-aiofiles
+	depends = python-camel-converter
+	depends = python-httpx
+	depends = python-pydantic
+	depends = python-pyjwt
+	source = python-meilisearch-sdk-8.0.1.tar.gz::https://github.com/sanders41/meilisearch-python-sdk/archive/v8.0.1.tar.gz
+	sha512sums = 6034195db277b41edbefbf953024d42ea8e100338b0db50510e68e4f57ce66d05b8a0a1f883fa0c088ebe2a30d02141f32bed946ea603f65bed8f2ff1991844f
+
+pkgname = python-meilisearch-sdk

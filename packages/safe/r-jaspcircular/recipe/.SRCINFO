@@ -1,0 +1,18 @@
+pkgbase = r-jaspcircular
+	pkgdesc = CircularStatistics Module for JASP
+	pkgver = 0.96.0
+	pkgrel = 1
+	url = https://github.com/jasp-stats/jaspCircular
+	arch = any
+	groups = r-jasp
+	groups = r-jaspextra
+	license = GPL
+	depends = r
+	depends = r-jaspbase
+	depends = r-jaspgraphs
+	depends = r-circular
+	depends = r-ggplot2
+	source = jaspCircular_0.96.0.tar.gz::https://github.com/jasp-stats/jaspCircular/archive/refs/tags/v0.96.0.tar.gz
+	sha256sums = 1536b74a3749e32cda2cac6a1512f60f66a14a2fc890da6e9a03bd122760d695
+
+pkgname = r-jaspcircular

@@ -1,0 +1,22 @@
+pkgbase = roxterm
+	pkgdesc = Tabbed, VTE-based terminal emulator
+	pkgver = 3.18.2
+	pkgrel = 1
+	url = https://github.com/realh/roxterm
+	arch = x86_64
+	license = GPL-3.0-or-later
+	makedepends = docbook-xsl
+	makedepends = xmlto
+	makedepends = po4a
+	makedepends = cmake
+	makedepends = libsm
+	makedepends = imagemagick
+	makedepends = librsvg
+	makedepends = itstool
+	depends = dbus-glib
+	depends = vte3
+	depends = hicolor-icon-theme
+	source = roxterm-3.18.2.tar.gz::https://github.com/realh/roxterm/archive/3.18.2.tar.gz
+	sha512sums = 9483003aa87d9aefeaa80db4a37c3d50419a23ebcf3fe966700f4cbf3c63ae9543bebcc818874610aa52dd433425acfa6f03a5f17e9db0a4025fa6ea303213ef
+
+pkgname = roxterm

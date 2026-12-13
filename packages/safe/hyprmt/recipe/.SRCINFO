@@ -1,0 +1,16 @@
+pkgbase = hyprmt
+	pkgdesc = Hyprland monitor toggle utility inspired by the Windows + P display picker
+	pkgver = 3.0.2
+	pkgrel = 2
+	url = https://github.com/nathawatc/hyprmt
+	install = hyprmt.install
+	arch = x86_64
+	license = GPL-3.0-or-later
+	makedepends = cargo
+	depends = glibc
+	depends = hyprland>=0.55.0
+	optdepends = fuzzel: overlay picker support
+	source = hyprmt-3.0.2.tar.gz::https://github.com/nathawatc/hyprmt/archive/refs/tags/v3.0.2.tar.gz
+	b2sums = 4a8c5404d9ad4973f79f62f6c6b51503651f2d4e3dc3b267e34b13a7d6c94b61ddc3d14d2d8ca59cbc6dad8a3ede88b2620e3d7c5eb13c8d958ce0b99b5e2a6f
+
+pkgname = hyprmt

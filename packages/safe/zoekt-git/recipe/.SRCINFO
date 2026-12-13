@@ -1,0 +1,24 @@
+pkgbase = zoekt-git
+	pkgdesc = Fast trigram based code search
+	pkgver = r1881.c747a3b
+	pkgrel = 1
+	url = https://github.com/sourcegraph/zoekt
+	arch = i686
+	arch = x86_64
+	arch = armv6h
+	arch = armv7h
+	arch = aarch64
+	license = Apache-2.0
+	makedepends = go
+	makedepends = git
+	provides = zoekt
+	options = strip
+	options = docs
+	options = !libtool
+	options = !staticlibs
+	options = !lto
+	options = !debug
+	source = zoekt::git+https://github.com/sourcegraph/zoekt
+	sha256sums = SKIP
+
+pkgname = zoekt-git

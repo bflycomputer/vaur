@@ -1,0 +1,24 @@
+pkgbase = sdl3_mixer-git
+	pkgdesc = A simple multi-channel audio mixer (Version 3)
+	pkgver = r2252.a2d867c
+	pkgrel = 1
+	url = https://github.com/libsdl-org/SDL_mixer
+	arch = x86_64
+	arch = aarch64
+	license = zlib
+	makedepends = fluidsynth
+	makedepends = git
+	makedepends = cmake
+	depends = sdl3-git
+	depends = libvorbis
+	depends = libmodplug
+	depends = mpg123
+	depends = flac
+	depends = opusfile
+	optdepends = fluidsynth: MIDI software synth, replaces built-in timidity
+	provides = sdl3_mixer=r2252.a2d867c
+	conflicts = sdl3_mixer
+	source = git+https://github.com/libsdl-org/SDL_mixer
+	sha512sums = SKIP
+
+pkgname = sdl3_mixer-git

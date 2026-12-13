@@ -1,0 +1,27 @@
+pkgbase = mediaconch-gui
+	pkgdesc = Implementation checker and policy checker for video and audio files (GUI)
+	pkgver = 25.04
+	pkgrel = 1
+	url = http://mediaarea.net
+	arch = i686
+	arch = x86_64
+	license = GPL
+	makedepends = desktop-file-utils
+	makedepends = libxml2
+	makedepends = libxslt
+	makedepends = sqlite
+	makedepends = qt5-base
+	makedepends = libzen
+	makedepends = libmediainfo
+	makedepends = icu76
+	depends = libxml2
+	depends = libxslt
+	depends = sqlite
+	depends = jansson
+	depends = libevent
+	depends = qt5-base
+	depends = libzen
+	source = https://mediaarea.net/download/binary/mediaconch-gui/25.04/MediaConch_GUI_25.04_GNU_FromSource.tar.bz2
+	sha256sums = e48a2f1a098af5d9e07a34078b566c45f5177cf4e049325810bae9c81f68d496
+
+pkgname = mediaconch-gui

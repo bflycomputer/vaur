@@ -1,0 +1,15 @@
+pkgbase = relacy-git
+	pkgdesc = Meticulous synchronization algorithm verifier for relaxed memory models
+	pkgver = r53.2c87447
+	pkgrel = 1
+	url = https://github.com/dvyukov/relacy
+	arch = any
+	license = BSD-3-Clause
+	makedepends = cmake
+	makedepends = git
+	provides = relacy=r53.2c87447
+	conflicts = relacy
+	source = git+https://github.com/dvyukov/relacy.git
+	b2sums = SKIP
+
+pkgname = relacy-git

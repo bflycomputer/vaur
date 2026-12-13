@@ -1,0 +1,22 @@
+pkgbase = kodi-standalone-service
+	pkgdesc = Systemd services to run kodi in stand-alone mode without a DE
+	pkgver = 2.1
+	pkgrel = 1
+	url = https://github.com/graysky2/kodi-standalone-service
+	install = kodi-standalone-service.install
+	arch = x86_64
+	license = MIT
+	depends = polkit
+	depends = kodi
+	optdepends = cage: for kodi-wayland.service
+	optdepends = wayland: for kodi-wayland.service
+	optdepends = xorg-server: for kodi-x11.service
+	optdepends = xorg-xinit: for kodi-x11.service
+	replaces = kodi-standalone-x11-service
+	replaces = kodi-standalone-gbm-service
+	replaces = kodi-standalone-wayland-service
+	backup = etc/conf.d/kodi-standalone
+	source = kodi-standalone-service-v2.1.tar.gz::https://github.com/graysky2/kodi-standalone-service/archive/v2.1.tar.gz
+	b2sums = a1cbc6b85c7b601cbb8b0dd6782da35b5bb7124ad8a4610f2d5b54dc676d745ed725a5731a16213a51ba7ea59580206c5b4fc140093bc684b667259c73b537b2
+
+pkgname = kodi-standalone-service

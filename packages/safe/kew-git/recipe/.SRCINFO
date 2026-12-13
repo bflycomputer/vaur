@@ -1,0 +1,26 @@
+pkgbase = kew-git
+	pkgdesc = A command-line music player
+	pkgver = v4.4.1.e7b94ca0
+	pkgrel = 1
+	url = https://codeberg.org/ravachol/kew
+	arch = x86_64
+	license = GPL2
+	depends = fftw
+	depends = faad
+	depends = git
+	depends = chafa
+	depends = taglib
+	depends = libogg
+	depends = gcc
+	depends = make
+	depends = glib2
+	depends = opus
+	depends = opusfile
+	depends = libvorbis
+	depends = curl
+	conflicts = kew
+	replaces = cue-git
+	source = git+https://codeberg.org/ravachol/kew
+	sha256sums = SKIP
+
+pkgname = kew-git

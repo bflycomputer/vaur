@@ -1,0 +1,22 @@
+pkgbase = nautilus-compare
+	pkgdesc = Context menu file comparison extension for Nautilus
+	pkgver = 1.0.2
+	pkgrel = 1
+	url = https://launchpad.net/nautilus-compare/
+	install = nautilus-compare.install
+	arch = any
+	license = GPL3
+	depends = nautilus
+	depends = python-nautilus
+	depends = python-pyxdg
+	optdepends = meld
+	optdepends = kdiff3
+	optdepends = diffuse
+	optdepends = kompare
+	optdepends = fldiff
+	optdepends = tkdiff
+	optdepends = xxdiff
+	source = https://launchpad.net/nautilus-compare/trunk/1.0.2/+download/nautilus-compare-1.0.2.tar.xz
+	sha256sums = f42f156cc47c109720bbed0b1bc1bc4022ee33b8328323b8de279607c7f0647c
+
+pkgname = nautilus-compare

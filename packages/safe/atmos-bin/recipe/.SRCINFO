@@ -1,0 +1,16 @@
+pkgbase = atmos-bin
+	pkgdesc = Automated Terraform Management & Orchestration Software (ATMOS)
+	pkgver = 1.235.1
+	pkgrel = 1
+	url = https://github.com/cloudposse/atmos
+	arch = x86_64
+	arch = aarch64
+	license = Apache-2.0
+	optdepends = terraform
+	optdepends = opentofu
+	source_x86_64 = atmos_1.235.1_linux_amd64::https://github.com/cloudposse/atmos/releases/download/v1.235.1/atmos_1.235.1_linux_amd64
+	sha256sums_x86_64 = 6471a5d3e3d7e11871efa8cad19a7b61f384887cebfd4b8893b397be0d4de491
+	source_aarch64 = atmos_1.235.1_linux_arm64::https://github.com/cloudposse/atmos/releases/download/v1.235.1/atmos_1.235.1_linux_arm64
+	sha256sums_aarch64 = 964a507b0d99b55cfd0e211839c8b267cd9db4b66ee5d49b6b35dc79024d9f25
+
+pkgname = atmos-bin

@@ -1,0 +1,15 @@
+pkgbase = live-paper
+	pkgdesc = A Wayland video wallpaper engine
+	pkgver = 0.4.1
+	pkgrel = 1
+	url = https://github.com/sinder38/live-paper-rs
+	arch = x86_64
+	license = MIT
+	makedepends = cargo
+	depends = mpv
+	depends = wayland
+	depends = libglvnd
+	source = live-paper-0.4.1.tar.gz::https://github.com/sinder38/live-paper-rs/archive/refs/tags/v0.4.1.tar.gz
+	sha256sums = bf41c85522b2e3eb8f4349114c06e1f7429a6541e37bbc6df8c7da75057d0387
+
+pkgname = live-paper

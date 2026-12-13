@@ -1,0 +1,17 @@
+pkgbase = sipp
+	pkgdesc = A free open source test tool and traffic generator for the SIP protocol
+	pkgver = 3.7.7
+	pkgrel = 1
+	url = http://github.com/sipp
+	arch = i686
+	arch = x86_64
+	license = GPL2
+	makedepends = cmake
+	depends = openssl
+	depends = libpcap
+	depends = gsl
+	depends = lksctp-tools
+	source = https://github.com/SIPp/sipp/releases/download/v3.7.7/sipp-3.7.7.tar.gz
+	sha256sums = e55b15f567760e9febeef366a1ab51a5239d197a132ce931b78c826d22d31e69
+
+pkgname = sipp

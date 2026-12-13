@@ -1,0 +1,21 @@
+pkgbase = tock-rs-bin
+	pkgdesc = Terminal calendar app written in Rust
+	pkgver = 0.2.17
+	pkgrel = 1
+	url = https://github.com/isene/tock
+	arch = x86_64
+	arch = aarch64
+	license = Unlicense
+	depends = glibc
+	depends = libgcc
+	provides = tock
+	conflicts = tock-rs
+	options = !strip
+	source = README-0.2.17.md::https://raw.githubusercontent.com/isene/tock/v0.2.17/README.md
+	sha256sums = 83868b0ae52dedf4dbb2c94d7a3322744473a58e579e70943a1722549be2b083
+	source_x86_64 = tock-x86_64-0.2.17::https://github.com/isene/tock/releases/download/v0.2.17/tock-linux-x86_64
+	sha256sums_x86_64 = e95221ea7cab5fddae34f8926f88051c3300ac0d8f38f19059180b57ba52d006
+	source_aarch64 = tock-aarch64-0.2.17::https://github.com/isene/tock/releases/download/v0.2.17/tock-linux-aarch64
+	sha256sums_aarch64 = 6ede7e17e697c86c09ed15ddcdd1cf3a83528596d05c9fc4af76c58ea1f0bf5d
+
+pkgname = tock-rs-bin

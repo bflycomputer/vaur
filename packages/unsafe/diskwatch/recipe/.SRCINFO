@@ -1,0 +1,22 @@
+pkgbase = diskwatch
+	pkgdesc = Single-host, read-only disk diagnostics TUI - eight tabs across devices, volumes, filesystems, IO, SMART, hot files, and insights
+	pkgver = 0.7.3
+	pkgrel = 1
+	url = https://github.com/matthart1983/diskwatch
+	install = diskwatch.install
+	arch = x86_64
+	arch = aarch64
+	license = MIT
+	makedepends = rust
+	makedepends = cargo
+	makedepends = nasm
+	depends = glibc
+	depends = libgcc
+	depends = smartmontools
+	provides = diskwatch
+	options = !lto
+	options = !strip
+	source = diskwatch-0.7.3.crate::https://crates.io/api/v1/crates/diskwatch/0.7.3/download
+	sha256sums = 5697ad101cb565de260e7f39d483061a29e5d1756c136123062e28a21b3f67d1
+
+pkgname = diskwatch

@@ -1,0 +1,35 @@
+pkgbase = dabri
+	pkgdesc = Offline speech-to-text desktop application using Whisper and Parakeet
+	pkgver = 2.6.0
+	pkgrel = 1
+	url = https://github.com/AshBuk/dabri
+	arch = x86_64
+	arch = aarch64
+	license = MIT
+	makedepends = go>=1.21
+	makedepends = gcc
+	makedepends = cmake
+	makedepends = git
+	makedepends = vulkan-headers
+	makedepends = vulkan-icd-loader
+	makedepends = shaderc
+	makedepends = spirv-headers
+	depends = gtk3
+	depends = libayatana-appindicator
+	depends = dbus
+	depends = alsa-utils
+	depends = libnotify
+	depends = xsel
+	depends = wl-clipboard
+	depends = xdotool
+	depends = wtype
+	optdepends = ydotool: Alternative Wayland text input (better for GNOME)
+	optdepends = ffmpeg: Alternative audio recording
+	optdepends = vulkan-icd-loader: GPU acceleration via Vulkan (falls back to CPU if unavailable)
+	options = !lto
+	source = dabri-2.6.0.tar.gz::https://github.com/AshBuk/dabri/archive/refs/tags/v2.6.0.tar.gz
+	source = whisper-cpp-1.9.5.tar.gz::https://github.com/ggml-org/whisper.cpp/archive/refs/tags/v1.9.5.tar.gz
+	sha256sums = 50dc305033556b160d88b4a4dd07450bb854f6be483cb23eb7eb51e2b895f842
+	sha256sums = ff1a9053feb509ff9d7729703355541ae9690073a6b1c40eb692c962e0dc1720
+
+pkgname = dabri

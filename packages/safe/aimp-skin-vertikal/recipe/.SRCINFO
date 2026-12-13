@@ -1,0 +1,17 @@
+pkgbase = aimp-skin-vertikal
+	pkgdesc = AIMP skin: Вертикаль 2023-12-01 (by Marat_S)
+	pkgver = 20261014
+	pkgrel = 1
+	url = https://github.com/badcast/aimpskins
+	arch = any
+	license = custom
+	groups = AIMP_Skins
+	makedepends = libarchive
+	depends = aimp
+	noextract = aimp-skin-vertikal-924.archive
+	options = !strip
+	options = !debug
+	source = aimp-skin-vertikal-924.archive::https://aimp.ru/?do=catalog.download&id=924
+	sha256sums = SKIP
+
+pkgname = aimp-skin-vertikal

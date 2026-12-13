@@ -1,0 +1,26 @@
+pkgbase = gr-satellites
+	pkgdesc = satellite decoder blocks for GNURadio
+	pkgver = 5.9.0
+	pkgrel = 2
+	url = https://github.com/daniestevez/gr-satellites
+	arch = x86_64
+	arch = aarch64
+	license = GPL3
+	makedepends = cmake
+	makedepends = boost
+	makedepends = pybind11
+	depends = gnuradio
+	depends = boost-libs
+	depends = python-construct>=2.9
+	depends = python-requests
+	depends = fmt
+	depends = gnuradio-iqbal
+	depends = python-gnuradio
+	depends = python-websocket-client
+	optdepends = feh: For realtime image decoders
+	optdepends = doxygen: For document generation
+	conflicts = gr-satellites
+	source = gr-satellites-5.9.0.tar.gz::https://github.com/daniestevez/gr-satellites/archive/refs/tags/v5.9.0.tar.gz
+	sha256sums = c9a33e85599918a7e13adcd0636a77a580544886895a25eb303b15609a77a416
+
+pkgname = gr-satellites

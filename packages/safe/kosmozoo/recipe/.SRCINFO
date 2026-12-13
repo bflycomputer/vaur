@@ -1,0 +1,24 @@
+pkgbase = kosmozoo
+	pkgdesc = Local review and curation app for ComfyUI image output
+	pkgver = 0.5.1
+	pkgrel = 1
+	url = https://github.com/alexindigo/kosmozoo
+	install = kosmozoo.install
+	arch = x86_64
+	license = LGPL-3.0-only
+	makedepends = git
+	depends = deno
+	depends = sqlite
+	depends = hicolor-icon-theme
+	optdepends = chromium: app window
+	optdepends = google-chrome: app window
+	optdepends = brave-bin: app window
+	optdepends = firefox: app window
+	conflicts = kosmozoo-bin
+	conflicts = kosmozoo-git
+	source = kosmozoo-0.5.1.tar.gz::https://github.com/alexindigo/kosmozoo/archive/refs/tags/v0.5.1.tar.gz
+	source = kosmozoo.sh
+	sha256sums = 28b2990d79eac37d8d0faedb7c970909a8f077184977c456adfe381523e68a98
+	sha256sums = d830038ed0bd18cd38b59e2d753a7389aaa926135818f48151d700976ba8d42e
+
+pkgname = kosmozoo

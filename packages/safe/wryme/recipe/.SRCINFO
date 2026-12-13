@@ -1,0 +1,16 @@
+pkgbase = wryme
+	pkgdesc = That calm window where agents come to meet you, as a TUI and desktop app
+	pkgver = 1.12.0
+	pkgrel = 1
+	url = https://github.com/adiled/wryme
+	arch = x86_64
+	arch = aarch64
+	license = MIT
+	makedepends = cargo
+	depends = glibc
+	depends = libgcc
+	options = !lto
+	source = wryme-1.12.0.tar.gz::https://github.com/adiled/wryme/archive/refs/tags/v1.12.0.tar.gz
+	sha256sums = 497268fb9412a5203bccebdaa9a2ec93a68d47825db0178760bbe50471840878
+
+pkgname = wryme

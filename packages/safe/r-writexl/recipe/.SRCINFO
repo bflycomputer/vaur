@@ -1,0 +1,22 @@
+pkgbase = r-writexl
+	pkgdesc = Export Data Frames to Excel 'xlsx' Format
+	pkgver = 2.0.1
+	pkgrel = 1
+	url = https://cran.r-project.org/package=writexl
+	arch = x86_64
+	license = BSD-2-Clause
+	depends = r
+	depends = zlib
+	optdepends = r-bit64
+	optdepends = r-knitr
+	optdepends = r-nycflights13
+	optdepends = r-readxl
+	optdepends = r-rmarkdown
+	optdepends = r-spelling
+	optdepends = r-testthat
+	optdepends = r-xml2
+	source = https://cran.r-project.org/src/contrib/writexl_2.0.1.tar.gz
+	md5sums = c8934267d0a5e6cba083ac48dd1b45b8
+	b2sums = 72709fbab42629dd83ced081184b0538b76ab21b9f0343d99f05cc693ff859dbf39730430f01e562bfe449f0a6abd8c77c99ec5a00f213a5eb24db5e1a4e1c53
+
+pkgname = r-writexl

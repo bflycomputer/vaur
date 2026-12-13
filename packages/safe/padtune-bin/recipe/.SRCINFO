@@ -1,0 +1,23 @@
+pkgbase = padtune-bin
+	pkgdesc = Unofficial configurator for BIGBIG WON controllers (Rainbow 2 Pro and family): buttons, sticks, triggers, lights, macros, polling rate (prebuilt)
+	pkgver = 0.3.1
+	pkgrel = 1
+	url = https://github.com/deddroid/padtune
+	arch = x86_64
+	license = MIT
+	depends = gcc-libs
+	depends = glibc
+	depends = systemd-libs
+	depends = libglvnd
+	depends = libxkbcommon
+	optdepends = wayland: native Wayland window
+	optdepends = libx11: X11 window
+	provides = padtune
+	conflicts = padtune
+	options = !lto
+	options = !strip
+	options = !debug
+	source = https://github.com/deddroid/padtune/releases/download/v0.3.1/padtune-0.3.1-linux-x86_64.tar.gz
+	sha256sums = b6e0c79d79b1366f293713d15f4aa90e7695589f683907a9980941fbd4221890
+
+pkgname = padtune-bin

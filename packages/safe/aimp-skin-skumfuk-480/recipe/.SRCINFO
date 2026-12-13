@@ -1,0 +1,17 @@
+pkgbase = aimp-skin-skumfuk-480
+	pkgdesc = AIMP skin: Skumfuk v1.3 (by Arthur «d1sapp3ar» Habirov)
+	pkgver = 20261014
+	pkgrel = 1
+	url = https://github.com/badcast/aimpskins
+	arch = any
+	license = custom
+	groups = AIMP_Skins
+	makedepends = libarchive
+	depends = aimp
+	noextract = aimp-skin-skumfuk-480-480.archive
+	options = !strip
+	options = !debug
+	source = aimp-skin-skumfuk-480-480.archive::https://aimp.ru/?do=catalog.download&id=480
+	sha256sums = SKIP
+
+pkgname = aimp-skin-skumfuk-480

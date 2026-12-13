@@ -1,0 +1,27 @@
+pkgbase = r-cliquems
+	pkgdesc = Annotation of Isotopes, Adducts and Fragmentation Adducts for in-Source LC/MS Metabolomics Data
+	pkgver = 1.28.0
+	pkgrel = 1
+	url = https://bioconductor.org/packages/cliqueMS
+	arch = x86_64
+	license = GPL-2.0-or-later
+	checkdepends = r-testthat
+	makedepends = r-bh
+	makedepends = r-rcpparmadillo
+	depends = r-coop
+	depends = r-igraph
+	depends = r-matrixstats
+	depends = r-msnbase
+	depends = r-rcpp
+	depends = r-slam
+	depends = r-xcms
+	optdepends = r-biocparallel
+	optdepends = r-camera
+	optdepends = r-knitr
+	optdepends = r-rmarkdown
+	optdepends = r-testthat
+	source = https://bioconductor.org/packages/release/bioc/src/contrib/cliqueMS_1.28.0.tar.gz
+	md5sums = d84388cf9e615f3f33bfea0398e3ccc2
+	b2sums = aaede1b45e154f3443b6b088f0ccfb09b7affee603c2cd791d344c0ac98972e932dfdb97211ff288b11928f0ad22bb43247901917d4f93e3ad41d38ce6affc3c
+
+pkgname = r-cliquems

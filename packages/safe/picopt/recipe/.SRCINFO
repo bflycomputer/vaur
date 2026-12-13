@@ -1,0 +1,26 @@
+pkgbase = picopt
+	pkgdesc = A multi format lossless image optimizer that uses external tools
+	pkgver = 6.11.2
+	pkgrel = 1
+	url = https://github.com/ajslater/picopt
+	arch = any
+	license = GPL-3.0-only
+	makedepends = python-build
+	makedepends = python-installer
+	makedepends = python-poetry-core
+	makedepends = python-wheel
+	depends = python-confuse
+	depends = python-humanize
+	depends = python-piexif
+	depends = python-pyoxipng
+	depends = python-dateutil
+	depends = python-rarfile
+	depends = python-treestamps
+	depends = python-pillow
+	optdepends = gifsicle: for animated GIFs support
+	optdepends = pngout: for optimize PNG images
+	optdepends = mozjpeg: for optimize JPEG images
+	source = https://pypi.org/packages/source/p/picopt/picopt-6.11.2.tar.gz
+	sha512sums = 3ce33abb0babef4a0f3f97dc5a3eb285867317d6ae71ec90d2cb60b20c849e259241d445ee04d2423138174f6aa56a6690786daf0b3412a1a66a70b34aba8de3
+
+pkgname = picopt

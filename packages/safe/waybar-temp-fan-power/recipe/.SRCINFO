@@ -1,0 +1,45 @@
+pkgbase = waybar-temp-fan-power
+	pkgdesc = Highly customizable Wayland bar for Sway and Wlroots based compositors (with temperature module fan and power support)
+	pkgver = 0.15.0
+	pkgrel = 2
+	url = https://github.com/umtdg/Waybar
+	arch = x86_64
+	license = MIT
+	makedepends = catch2
+	makedepends = cmake
+	makedepends = git
+	makedepends = glib2-devel
+	makedepends = meson
+	makedepends = python-setuptools
+	makedepends = scdoc
+	makedepends = wayland-protocols
+	depends = fmt
+	depends = gtk-layer-shell
+	depends = gtkmm3
+	depends = jack
+	depends = jsoncpp
+	depends = libdbusmenu-gtk3
+	depends = libevdev
+	depends = libinput
+	depends = libmm-glib
+	depends = libmpdclient
+	depends = libnl
+	depends = libpulse
+	depends = libsigc++
+	depends = libwireplumber
+	depends = libxkbcommon
+	depends = playerctl
+	depends = sndio
+	depends = spdlog
+	depends = upower
+	depends = wayland
+	optdepends = otf-font-awesome: Icons in the default configuration
+	provides = waybar-temp-fan-power=0.15.0
+	conflicts = waybar
+	conflicts = waybar-git
+	backup = etc/xdg/waybar/config.jsonc
+	backup = etc/xdg/waybar/style.css
+	source = waybar-temp-fan-power::git+https://github.com/umtdg/Waybar#branch=temperature-fan-power
+	sha256sums = SKIP
+
+pkgname = waybar-temp-fan-power

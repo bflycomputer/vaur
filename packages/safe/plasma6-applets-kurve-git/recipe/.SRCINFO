@@ -1,0 +1,26 @@
+pkgbase = plasma6-applets-kurve-git
+	pkgdesc = Audio visualizer widget powered by CAVA for the KDE Plasma Desktop
+	pkgver = 1.1.0.r9.g6b832f2
+	pkgrel = 2
+	url = https://github.com/luisbocanegra/kurve
+	arch = x86_64
+	license = GPL-3.0-only
+	makedepends = cmake
+	makedepends = extra-cmake-modules
+	makedepends = git
+	depends = libplasma
+	depends = cava
+	depends = kcmutils
+	depends = plasma-workspace
+	depends = plasma5support
+	depends = python
+	depends = python-websockets
+	depends = qt6-websockets
+	provides = plasma6-applets-plasma-audio-visualizer
+	provides = plasma6-applets-kurve
+	conflicts = plasma6-applets-plasma-audio-visualizer
+	conflicts = plasma6-applets-kurve
+	source = kurve::git+https://github.com/luisbocanegra/kurve
+	sha256sums = SKIP
+
+pkgname = plasma6-applets-kurve-git

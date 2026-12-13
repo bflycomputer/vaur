@@ -1,0 +1,18 @@
+pkgbase = opencpn-plugin-draw
+	pkgdesc = Drawing Plugin to allow extra objects to be drawn and used within OCPN
+	pkgver = 1.10.0.0
+	pkgrel = 1
+	url = https://opencpn.org/OpenCPN/plugins/draw.html
+	arch = x86_64
+	arch = aarch64
+	license = GPL2
+	makedepends = cmake
+	depends = opencpn
+	source = opencpn-plugin-draw-1.10.0.0.tar.gz::https://github.com/jongough/ocpn_draw_pi/archive/refs/tags/v1.10.0.0.tar.gz
+	source = opencpn-plugin-draw-1.10.0.0-opencpnlibs.tar.gz::https://github.com/OpenCPN/opencpn-libs/archive/bb41d9a8246e17e5e156f4a12f1587e4cd69688c.tar.gz
+	source = stdint.patch
+	b2sums = f86ed51e441e7914a11bf27e84624a86e44f4435e6c9ef2b5258f594644ac97711a0cdf209b3ca5e59990651f8eb6e860f5b8772d2ba4d443f5bd76f1e857abe
+	b2sums = 805f44c800e42c9353d71c69503dd46b56bfde05d0a9a9b22a306dedc2736cc2c73bbf0f77345f2e57417c8ced3b19578d1e1cf80cf8452b13101bc1cf085e33
+	b2sums = 5e2554dc67a86bb530b5987ec4b311a2b561a035c6920d4db8e4036d0b99234553871e9a2dde194ce0274296fecb1d0738465f3419f73b887674a232c7ee2932
+
+pkgname = opencpn-plugin-draw

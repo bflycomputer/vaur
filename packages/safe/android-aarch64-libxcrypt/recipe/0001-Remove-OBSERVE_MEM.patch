@@ -1,0 +1,9 @@
+--- a/lib/util-xbzero.c
++++ b/lib/util-xbzero.c
+@@ -58,6 +58,5 @@
+ explicit_bzero (void *s, size_t len)
+ {
+   s = memset (s, 0, len);
+-  asm volatile ("" : : "g" (s) : "memory");
+ }
+ #endif

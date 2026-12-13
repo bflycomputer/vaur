@@ -1,3 +1,0 @@
-# JSesh Git AUR Package
-
-

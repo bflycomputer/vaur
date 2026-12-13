@@ -1,0 +1,22 @@
+pkgbase = openmeters
+	pkgdesc = Fast and professional audio metering/visualization for Linux.
+	pkgver = 1.20.0
+	pkgrel = 1
+	url = https://github.com/httpsworldview/openmeters
+	arch = x86_64
+	license = GPL-3.0-or-later
+	makedepends = git
+	makedepends = cargo
+	makedepends = pkgconf
+	makedepends = clang
+	depends = pipewire
+	depends = wayland
+	depends = libxkbcommon
+	depends = vulkan-icd-loader
+	provides = openmeters
+	conflicts = openmeters
+	options = !lto
+	source = git+https://github.com/httpsworldview/openmeters.git#tag=v1.20.0
+	sha256sums = 9ef0067b9da42f51e7e13dc98837fa34ba8eb7413999b77310b294b0c69d7792
+
+pkgname = openmeters

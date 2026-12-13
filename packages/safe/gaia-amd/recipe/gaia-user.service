@@ -1,0 +1,25 @@
+[Unit]
+Description=AMD Gaia Agent UI
+Documentation=https://github.com/amd/gaia
+After=network.target
+# Bounded restarts: at most 5 starts per 10 minutes. A service that keeps
+# crashing is then marked failed instead of crash-looping forever. Clear it
+# with `systemctl reset-failed gaia.service` (add --user for the user unit).
+StartLimitIntervalSec=10min
+StartLimitBurst=5
+
+[Service]
+Type=simple
+# No PYTHON_KEYRING_BACKEND override: since 0.27 GAIA keeps connector tokens
+# and cloud keys in a vault whose master key lives in your login keyring
+# (gnome-keyring, KWallet), and the startup keyring check that used to hang
+# the UI now runs off the startup path.
+# Basic security measure: the Agent UI listens on 127.0.0.1 only (`gaia --ui`
+# binds loopback). Keep it that way; to reach it from another machine use an
+# SSH tunnel or an authenticating reverse proxy rather than a wider bind.
+ExecStart=/usr/bin/gaia --ui
+Restart=on-failure
+RestartSec=5s
+
+[Install]
+WantedBy=default.target

@@ -1,0 +1,32 @@
+pkgbase = r-distributions3
+	pkgdesc = Probability Distributions as S3 Objects
+	pkgver = 0.3.1
+	pkgrel = 1
+	url = https://cran.r-project.org/package=distributions3
+	arch = x86_64
+	license = MIT
+	checkdepends = r-crch
+	checkdepends = r-ggplot2
+	checkdepends = r-poissonbinomial
+	checkdepends = r-revdbayes
+	checkdepends = r-scoringrules
+	checkdepends = r-testthat
+	depends = r-rlang
+	optdepends = r-cowplot
+	optdepends = r-ggplot2
+	optdepends = r-hypergeo
+	optdepends = r-knitr
+	optdepends = r-numderiv
+	optdepends = r-poissonbinomial
+	optdepends = r-pscl
+	optdepends = r-revdbayes
+	optdepends = r-rmarkdown
+	optdepends = r-scoringrules
+	optdepends = r-testthat
+	optdepends = r-tibble
+	optdepends = r-vctrs
+	source = https://cran.r-project.org/src/contrib/distributions3_0.3.1.tar.gz
+	md5sums = 960720cd7539e97303f4e3e9763b5389
+	b2sums = 8204970cc10570eae87db59c3da68ba01692504e51beb596aa4b2ba68642867858132796bc855fe3be4915a34c91749e3fa8efe31ae7312acda39352e944f989
+
+pkgname = r-distributions3

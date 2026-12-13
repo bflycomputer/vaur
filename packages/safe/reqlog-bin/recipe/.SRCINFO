@@ -1,0 +1,22 @@
+pkgbase = reqlog-bin
+	pkgdesc = Fast CLI for searching, tracing, and streaming logs across files, Docker containers, and remote hosts
+	pkgver = 0.11.0
+	pkgrel = 1
+	url = https://github.com/SagarMaheshwary/reqlog
+	arch = x86_64
+	arch = aarch64
+	license = MIT
+	depends = glibc
+	provides = reqlog
+	conflicts = reqlog
+	options = !strip
+	source = README-0.11.0.md::https://raw.githubusercontent.com/SagarMaheshwary/reqlog/v0.11.0/README.md
+	source = LICENSE-0.11.0::https://raw.githubusercontent.com/SagarMaheshwary/reqlog/v0.11.0/LICENSE
+	sha256sums = 477d80a62d0b20789aeeb2772450dac4cbdeb227e076c85060de068429b137b1
+	sha256sums = 9f88798985c010e225b1ec2a9336fd560317a5be0553e45e188d25287e514a58
+	source_x86_64 = reqlog-x86_64-0.11.0.tgz::https://github.com/SagarMaheshwary/reqlog/releases/download/v0.11.0/reqlog_0.11.0_linux_amd64.tar.gz
+	sha256sums_x86_64 = f861e9a5aa25a1faa6e92c04a4ce4c49a9674bc5e059c13ee501d67860a8633d
+	source_aarch64 = reqlog-aarch64-0.11.0.tgz::https://github.com/SagarMaheshwary/reqlog/releases/download/v0.11.0/reqlog_0.11.0_linux_arm64.tar.gz
+	sha256sums_aarch64 = aa81b35425a25f0dfcccd3de246ddc5508b5ca94c9e11f500cf69204598e74ee
+
+pkgname = reqlog-bin

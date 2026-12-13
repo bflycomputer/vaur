@@ -1,0 +1,18 @@
+pkgbase = hyphenbox-bin
+	pkgdesc = Free large model API radar + local unified routing. Includes 103 free APIs to measure which ones are still alive; your Key only exists on your own computer, and a local interface is connected to Cursor/Cline/OpenCode.
+	pkgver = 1.0.5
+	pkgrel = 1
+	url = https://github.com/HackerChi-Hub/hyphenbox-release
+	arch = x86_64
+	license = LicenseRef-custom
+	depends = gtk3
+	depends = gdk-pixbuf2
+	depends = webkit2gtk-4.1
+	provides = hyphenbox=1.0.5
+	conflicts = hyphenbox
+	source = hyphenbox-1.0.5.deb::https://github.com/HackerChi-Hub/hyphenbox-release/releases/download/v1.0.5/HyphenBox_1.0.5_amd64.deb
+	source = LICENSE-1.0.5.md::https://github.com/HackerChi-Hub/hyphenbox-release/blob/v1.0.5/LICENSE_PENDING.md
+	sha256sums = 20a085a8a756eac9218841d04ed54ccbc432a77ca00b5a747622d918e1a9dea7
+	sha256sums = 82b530250cbae59b5b835528bc3555561c546c2b8c2729772b9a5a4736d4b8d0
+
+pkgname = hyphenbox-bin

@@ -1,0 +1,19 @@
+pkgbase = yafst-bin
+	pkgdesc = Linux-first ranked stats tracker for THE FINALS
+	pkgver = 0.2.0beta.10
+	pkgrel = 1
+	url = https://forge.wolfhound.dev/wolfhound/yafst
+	arch = x86_64
+	arch = aarch64
+	license = MIT
+	depends = hicolor-icon-theme
+	optdepends = xdg-utils: open the dashboard in your browser on start
+	optdepends = chromium: dashboard in its own app window (any Chromium-based browser works)
+	provides = yafst
+	conflicts = yafst
+	source_x86_64 = yafst-v0.2.0-beta.10-linux-amd64.tar.gz::https://forge.wolfhound.dev/wolfhound/yafst/releases/download/v0.2.0-beta.10/yafst-v0.2.0-beta.10-linux-amd64.tar.gz
+	sha256sums_x86_64 = e746e7875c8592198baebdbd3ec41ffa76ec35613168bb613e93bbf25563c53e
+	source_aarch64 = yafst-v0.2.0-beta.10-linux-arm64.tar.gz::https://forge.wolfhound.dev/wolfhound/yafst/releases/download/v0.2.0-beta.10/yafst-v0.2.0-beta.10-linux-arm64.tar.gz
+	sha256sums_aarch64 = 7c3b386452cba590704ae3b2c4cb9d5c002b83386bcaa7683dd47c84f0e04ba4
+
+pkgname = yafst-bin

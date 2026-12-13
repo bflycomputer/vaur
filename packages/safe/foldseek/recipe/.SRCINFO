@@ -1,0 +1,16 @@
+pkgbase = foldseek
+	pkgdesc = Fast and sensitive comparison of large protein structure sets
+	pkgver = 11_b853a93
+	pkgrel = 1
+	url = https://github.com/steineggerlab/foldseek
+	arch = x86_64
+	license = GPL-3.0-or-later
+	makedepends = cmake
+	makedepends = rust
+	depends = zlib
+	depends = gcc-libs
+	conflicts = foldseek-bin
+	source = foldseek-11_b853a93.tar.gz::https://github.com/steineggerlab/foldseek/archive/11-b853a93.tar.gz
+	sha256sums = e60a0bbbf2821f55686d3606316856c77ee9e87d13e40c93b50dfc604e9528b4
+
+pkgname = foldseek

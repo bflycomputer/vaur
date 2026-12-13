@@ -1,0 +1,22 @@
+pkgbase = android-aarch64-libxmu
+	pkgdesc = X11 miscellaneous micro-utility library (Android aarch64)
+	pkgver = 1.3.1
+	pkgrel = 1
+	url = https://gitlab.freedesktop.org/xorg/lib/libxmu
+	arch = any
+	groups = android-libxmu
+	license = MIT-open-group AND SMLNJ AND X11 AND ISC
+	makedepends = android-configure
+	makedepends = android-aarch64-xorg-util-macros
+	depends = android-aarch64-libxext
+	depends = android-aarch64-libxt
+	depends = android-aarch64-libx11
+	depends = android-aarch64-xorgproto
+	options = !strip
+	options = !buildflags
+	options = staticlibs
+	options = !emptydirs
+	source = https://xorg.freedesktop.org//archive/individual/lib/libXmu-1.3.1.tar.xz
+	md5sums = 1ef8065f0284e76c2238770365012ab2
+
+pkgname = android-aarch64-libxmu

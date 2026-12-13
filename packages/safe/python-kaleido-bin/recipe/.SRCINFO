@@ -1,0 +1,17 @@
+pkgbase = python-kaleido-bin
+	pkgdesc = Static image export for web-based visualization libraries with zero dependencies
+	pkgver = 1.5.2
+	pkgrel = 1
+	url = https://github.com/plotly/Kaleido
+	arch = any
+	license = MIT
+	makedepends = python-installer
+	depends = python-plotly
+	depends = sqlite
+	provides = python-kaleido
+	conflicts = python-kaleido
+	options = !strip
+	source = https://github.com/plotly/Kaleido/releases/download/v1.5.2/kaleido-1.5.2-py3-none-any.whl
+	sha512sums = 4ed6cca0aa850987f2a9b9505cef9676fc52a42f1eefc90e8f07fd890dc891192c328b946d84298b9c90801a487c6aea83e2b1bd6147a7f7aae3d8e29bc53194
+
+pkgname = python-kaleido-bin

@@ -1,0 +1,19 @@
+pkgbase = cc-downloader-bin
+	pkgdesc = Polite downloader for Common Crawl data
+	pkgver = 1.1.2
+	pkgrel = 1
+	url = https://github.com/commoncrawl/cc-downloader
+	arch = x86_64
+	arch = aarch64
+	license = Apache-2.0
+	depends = glibc
+	depends = libgcc
+	provides = cc-downloader
+	conflicts = cc-downloader
+	options = !debug
+	source_x86_64 = cc-downloader-bin-1.1.2-x86_64.tar.gz::https://github.com/commoncrawl/cc-downloader/releases/download/v1.1.2/cc-downloader-v1.1.2-x86_64-unknown-linux-gnu.tar.gz
+	sha256sums_x86_64 = 80f584c54eb7a4d52f814f95e5b92727fa69eb8c0a435a519d1bfff51a1050a3
+	source_aarch64 = cc-downloader-bin-1.1.2-aarch64.tar.gz::https://github.com/commoncrawl/cc-downloader/releases/download/v1.1.2/cc-downloader-v1.1.2-aarch64-unknown-linux-gnu.tar.gz
+	sha256sums_aarch64 = 98031a6963172c45fee790078d383ae2a239cbb80824f6d5c6ace62f7e41418a
+
+pkgname = cc-downloader-bin

@@ -1,0 +1,34 @@
+pkgbase = liberica-jdk-8-full-bin
+	pkgdesc = BellSoft builds of OpenJDK are fully certified and 100% open source Java Development Kits (JDKs) for all Java development and production workloads. Full version includes OpenJFX.
+	pkgver = 8u514+5
+	pkgrel = 1
+	url = https://bell-sw.com/
+	install = liberica-jdk-8-full.install
+	arch = i686
+	arch = x86_64
+	license = custom
+	depends = java-environment-common=3
+	depends = java-runtime-common>=3
+	depends = ca-certificates-utils
+	optdepends = ffmpeg
+	optdepends = freetype2
+	optdepends = gtk2
+	optdepends = gtk3
+	optdepends = libnet
+	provides = java-environment=8
+	provides = java-environment-openjdk=8
+	provides = java-runtime-headless=8
+	provides = java-runtime-headless-openjdk=8
+	provides = java-runtime=8
+	provides = java-runtime-openjdk=8
+	provides = liberica-jdk-8-bin=8u514+5
+	provides = liberica-jdk-8-full-bin=8u514+5
+	provides = liberica-jdk-8-lite-bin=8u514+5
+	provides = liberica-jre-8-bin=8u514+5
+	provides = liberica-jre-8-full-bin=8u514+5
+	source_i686 = https://download.bell-sw.com/java/8u514+5/bellsoft-jdk8u514+5-linux-i586-full.tar.gz
+	sha1sums_i686 = 4e2bb7d37e715e5ebd7e037e87a1038dde9ecbdf
+	source_x86_64 = https://download.bell-sw.com/java/8u514+5/bellsoft-jdk8u514+5-linux-amd64-full.tar.gz
+	sha1sums_x86_64 = a611d052fc5dc3171e8c4d6e12fbe42af2b8c367
+
+pkgname = liberica-jdk-8-full-bin

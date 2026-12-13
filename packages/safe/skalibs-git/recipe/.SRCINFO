@@ -1,0 +1,15 @@
+pkgbase = skalibs-git
+	pkgdesc = A general-purpose low-level C library.
+	pkgver = 2.16.0.0.r2.g4fbc763
+	pkgrel = 1
+	url = http://www.skarnet.org/software/skalibs/
+	arch = i686
+	arch = x86_64
+	license = ISC
+	makedepends = git
+	provides = skalibs
+	conflicts = skalibs
+	source = skalibs-git::git+git://git.skarnet.org/skalibs
+	b2sums = SKIP
+
+pkgname = skalibs-git

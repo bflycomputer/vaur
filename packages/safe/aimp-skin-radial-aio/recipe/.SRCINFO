@@ -1,0 +1,17 @@
+pkgbase = aimp-skin-radial-aio
+	pkgdesc = AIMP skin: Radial AIO 2014-03-07 (by NikolavRj)
+	pkgver = 20261014
+	pkgrel = 1
+	url = https://github.com/badcast/aimpskins
+	arch = any
+	license = custom
+	groups = AIMP_Skins
+	makedepends = libarchive
+	depends = aimp
+	noextract = aimp-skin-radial-aio-554.archive
+	options = !strip
+	options = !debug
+	source = aimp-skin-radial-aio-554.archive::https://aimp.ru/?do=catalog.download&id=554
+	sha256sums = SKIP
+
+pkgname = aimp-skin-radial-aio

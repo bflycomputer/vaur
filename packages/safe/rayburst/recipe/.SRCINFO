@@ -1,0 +1,27 @@
+pkgbase = rayburst
+	pkgdesc = A full-featured download manager rebuilt with Tauri 2, Vue 3, and Rust
+	pkgver = 4.1.3
+	pkgrel = 1
+	url = https://github.com/AnInsomniacy/rayburst
+	install = rayburst.install
+	arch = x86_64
+	arch = aarch64
+	license = MIT
+	makedepends = cargo
+	makedepends = nodejs
+	makedepends = pnpm
+	makedepends = openssl
+	makedepends = appmenu-gtk-module
+	depends = cairo
+	depends = gdk-pixbuf2
+	depends = gtk3
+	depends = hicolor-icon-theme
+	depends = libappindicator-gtk3
+	depends = libsoup3
+	depends = webkit2gtk-4.1
+	replaces = motrix-next
+	options = !lto
+	source = rayburst-4.1.3.tar.gz::https://github.com/AnInsomniacy/rayburst/archive/v4.1.3.tar.gz
+	sha256sums = 30f64331f69eaae228e64c068c89b790b4514157abc0eaa7ed1cc6eb728eb64b
+
+pkgname = rayburst

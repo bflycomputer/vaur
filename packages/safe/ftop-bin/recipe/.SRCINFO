@@ -1,0 +1,23 @@
+pkgbase = ftop-bin
+	pkgdesc = Finformative top for finding fiery processes
+	pkgver = 0.0.27
+	pkgrel = 1
+	url = https://github.com/walles/ftop
+	arch = x86_64
+	arch = i686
+	arch = aarch64
+	license = MIT
+	provides = ftop
+	conflicts = ftop
+	source = LICENSE-0.0.27::https://raw.githubusercontent.com/walles/ftop/v0.0.27/LICENSE
+	source = README-0.0.27.md::https://raw.githubusercontent.com/walles/ftop/v0.0.27/README.md
+	sha256sums = ed6eec81442ed76d295d2aaadb26efad64c0132c9a793f16bbfa8952583b05c1
+	sha256sums = 2e1ab9140e5149d98da293596d1d664dab580bdb99bea2a4d64dfdde10c22c2d
+	source_x86_64 = ftop-x86_64-0.0.27::https://github.com/walles/ftop/releases/download/v0.0.27/ftop-v0.0.27-linux-386
+	sha256sums_x86_64 = 5dd2d107b2f723237717a745183889969ba937bbda1af1955bec9e9f25199a04
+	source_i686 = ftop-i686-0.0.27::https://github.com/walles/ftop/releases/download/v0.0.27/ftop-v0.0.27-linux-386
+	sha256sums_i686 = 5dd2d107b2f723237717a745183889969ba937bbda1af1955bec9e9f25199a04
+	source_aarch64 = ftop-aarch64-0.0.27::https://github.com/walles/ftop/releases/download/v0.0.27/ftop-v0.0.27-linux-arm
+	sha256sums_aarch64 = 280cc27173d05240a766a2aec19eeeb5cae2c8bc203bb677086e4dd8456546cb
+
+pkgname = ftop-bin

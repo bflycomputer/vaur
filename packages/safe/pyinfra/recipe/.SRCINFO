@@ -1,0 +1,26 @@
+pkgbase = pyinfra
+	pkgdesc = Automate infrastructure super fast at massive scale
+	pkgver = 3.11.3
+	pkgrel = 1
+	url = https://github.com/pyinfra-dev/pyinfra
+	arch = any
+	license = MIT
+	makedepends = python-build
+	makedepends = python-hatch
+	makedepends = python-installer
+	makedepends = python-wheel
+	depends = python
+	depends = python-click
+	depends = python-dateutil
+	depends = python-distro
+	depends = python-gevent
+	depends = python-jinja
+	depends = python-packaging
+	depends = python-paramiko
+	depends = python-pydantic
+	depends = python-typeguard
+	depends = python-typing_extensions
+	source = pyinfra-3.11.3.tar.gz::https://github.com/pyinfra-dev/pyinfra/archive/v3.11.3.tar.gz
+	sha256sums = 8c2b47e6d36e362b6136a3736cd5bc7aedd74cd4a7f3bc22a4288a2e93062172
+
+pkgname = pyinfra

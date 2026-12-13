@@ -1,0 +1,17 @@
+pkgbase = goat-cli-bin
+	pkgdesc = Go AT protocol CLI tool
+	pkgver = 0.2.10
+	pkgrel = 1
+	url = https://github.com/bluesky-social/goat
+	arch = x86_64
+	arch = aarch64
+	license = MIT
+	provides = goat-cli
+	conflicts = goat-cli
+	options = !debug
+	source_x86_64 = goat-cli-bin-0.2.10-x86_64.tar.gz::https://github.com/bluesky-social/goat/releases/download/v0.2.10/goat_Linux_x86_64.tar.gz
+	sha256sums_x86_64 = ad8f77d8a6df21ded5798adfcf41f34ce3b472cbafb1fe3f2e3fc5a3377218ac
+	source_aarch64 = goat-cli-bin-0.2.10-aarch64.tar.gz::https://github.com/bluesky-social/goat/releases/download/v0.2.10/goat_Linux_arm64.tar.gz
+	sha256sums_aarch64 = 8129fd598627a154b1a06e19e6398042f076b8739aa0ca3bc3f687cd80f202ba
+
+pkgname = goat-cli-bin

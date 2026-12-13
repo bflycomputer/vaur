@@ -1,0 +1,17 @@
+pkgbase = vfox
+	pkgdesc = A cross-platform and extendable version manager with support for Java, Node.js, Flutter, .Net & more.
+	pkgver = 1.1.0
+	pkgrel = 1
+	url = https://vfox.dev
+	arch = i686
+	arch = x86_64
+	arch = armv6h
+	arch = armv7h
+	arch = aarch64
+	license = Apache-2.0
+	makedepends = go
+	depends = glibc
+	source = vfox-1.1.0.tar.gz::https://github.com/version-fox/vfox/archive/v1.1.0.tar.gz
+	sha256sums = 0ebd9ebd3e2c49f286cde749664b67665849360e193b2f78633223ffe57e5f54
+
+pkgname = vfox

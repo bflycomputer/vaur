@@ -1,0 +1,15 @@
+pkgbase = pypy3-mpmath
+	pkgdesc = Python library for arbitrary-precision floating-point arithmetic
+	pkgver = 1.4.1
+	pkgrel = 1
+	url = https://github.com/mpmath/mpmath
+	arch = any
+	license = BSD-3-Clause
+	makedepends = pypy3-build
+	makedepends = pypy3-installer
+	makedepends = pypy3-setuptools
+	depends = pypy3-gmpy2
+	source = mpmath-1.4.1.tar.gz::https://github.com/mpmath/mpmath/archive/1.4.1.tar.gz
+	sha512sums = 16f431e98a33fa7764336c64794310901eb1a635468045ffe4a202a84a5e7a439cbae0f56bef47acf22f4181d8e0e73def4483728906d49edab709ce6663dc8d
+
+pkgname = pypy3-mpmath

@@ -1,0 +1,16 @@
+pkgbase = nemlai
+	pkgdesc = CLI and Python SDK for automated grocery replenishment on Nemlig.com (Denmark). Built for OpenClaw and other agents.
+	pkgver = 0.13.5
+	pkgrel = 1
+	url = https://nemlai.milops.org
+	arch = any
+	license = MIT
+	makedepends = python-build
+	makedepends = python-installer
+	makedepends = python-hatchling
+	depends = python
+	depends = python-httpx
+	source = https://files.pythonhosted.org/packages/source/n/nemlai/nemlai-0.13.5.tar.gz
+	sha256sums = 1fa3e41e190dbc2b252cdfbc5260d247ef1ef0f8ff1e4876379de0aa452c8752
+
+pkgname = nemlai

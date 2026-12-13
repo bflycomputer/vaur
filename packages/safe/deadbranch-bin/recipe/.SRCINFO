@@ -1,0 +1,18 @@
+pkgbase = deadbranch-bin
+	pkgdesc = Clean up stale git branches safely
+	pkgver = 0.4.0
+	pkgrel = 1
+	url = https://github.com/armgabrielyan/deadbranch
+	arch = x86_64
+	arch = aarch64
+	license = MIT
+	depends = glibc
+	depends = libgcc
+	provides = deadbranch
+	conflicts = deadbranch
+	source_x86_64 = deadbranch-x86_64-0.4.0.tgz::https://github.com/armgabrielyan/deadbranch/releases/download/v0.4.0/deadbranch-0.4.0-x86_64-unknown-linux-gnu.tar.gz
+	sha256sums_x86_64 = cea45cc8144dcc6e9ee9e2c6c94752366b77d6d3fe21181ff1dba014fc10d400
+	source_aarch64 = deadbranch-aarch64-0.4.0.tgz::https://github.com/armgabrielyan/deadbranch/releases/download/v0.4.0/deadbranch-0.4.0-aarch64-unknown-linux-gnu.tar.gz
+	sha256sums_aarch64 = c90b3c80aa7ee0306b6dd953806343334161a348e9c44a207545abc7c64780c2
+
+pkgname = deadbranch-bin

@@ -1,0 +1,25 @@
+pkgbase = hopsan
+	pkgdesc = Multi-domain system simulation platform for fluid power and mechatronic systems
+	pkgver = 2.23.1
+	pkgrel = 1
+	url = https://github.com/Hopsan/hopsan
+	arch = x86_64
+	license = Apache-2.0
+	license = GPL-3.0-or-later
+	makedepends = cmake
+	makedepends = cppzmq
+	makedepends = git
+	makedepends = patchelf
+	makedepends = python
+	makedepends = qt5-tools
+	depends = gcc-libs
+	depends = hicolor-icon-theme
+	depends = qt5-base
+	depends = qt5-svg
+	depends = zeromq
+	optdepends = python: scripting support and component generation
+	optdepends = qt5-webengine: embedded HTML help browser (dropped from Arch repos; build from AUR if desired)
+	source = git+https://github.com/Hopsan/hopsan.git#tag=v2.23.1
+	b2sums = SKIP
+
+pkgname = hopsan

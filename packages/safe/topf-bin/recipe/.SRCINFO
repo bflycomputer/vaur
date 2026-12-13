@@ -1,0 +1,15 @@
+pkgbase = topf-bin
+	pkgdesc = Talos orchestrator by PostFinance
+	pkgver = 0.6.2
+	pkgrel = 2
+	url = https://github.com/postfinance/topf
+	arch = x86_64
+	arch = aarch64
+	license = MIT
+	provides = topf
+	conflicts = topf
+	options = !strip
+	source = topf_linux_amd64-0.6.2.tar.gz::https://github.com/postfinance/topf/releases/download/v0.6.2/topf_linux_amd64.tar.gz
+	sha256sums = 793dc87c97a6545fd73db82c3558306644d9e6914010f2636d1470cf55272405
+
+pkgname = topf-bin

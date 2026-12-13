@@ -1,0 +1,15 @@
+pkgbase = files2clip
+	pkgdesc = A simple daemon that consumes files in a directory and pastes them to wl clipboard
+	pkgver = r7.beba06b
+	pkgrel = 1
+	url = https://github.com/alcubierre-drive/files2clip
+	arch = any
+	license = GPL
+	makedepends = gcc
+	makedepends = make
+	depends = wayland
+	depends = fuse3
+	source = git+http://github.com/alcubierre-drive/files2clip.git
+	md5sums = SKIP
+
+pkgname = files2clip

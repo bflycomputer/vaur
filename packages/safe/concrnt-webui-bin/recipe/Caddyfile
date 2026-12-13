@@ -1,0 +1,17 @@
+{
+	admin 127.0.0.1:28289
+
+	log {
+		output file /var/log/concrnt/webui/caddy.log
+	}
+}
+
+:28282 {
+	redir /web /web/
+	
+	handle_path /web/* {
+		root * /usr/share/webapps/concrnt
+		file_server
+		try_files {path} {path}/ index.html =404
+	}
+}

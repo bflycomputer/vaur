@@ -1,0 +1,20 @@
+pkgbase = kddockwidgets-git
+	pkgdesc = Dock Widgets Library by KDAB for Qt6
+	pkgver = 2.4.0.r41.ga467f98
+	pkgrel = 1
+	url = https://github.com/KDAB/KDDockWidgets
+	arch = x86_64
+	license = GPL-2.0-only
+	license = GPL-3.0-only
+	makedepends = cmake
+	makedepends = git
+	makedepends = ninja
+	makedepends = qt6-tools
+	depends = qt6-base
+	depends = qt6-declarative
+	provides = kddockwidgets
+	conflicts = kddockwidgets
+	source = kddockwidgets::git+https://github.com/KDAB/KDDockWidgets.git
+	sha256sums = SKIP
+
+pkgname = kddockwidgets-git

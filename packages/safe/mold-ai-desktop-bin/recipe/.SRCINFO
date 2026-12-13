@@ -1,0 +1,25 @@
+pkgbase = mold-ai-desktop-bin
+	pkgdesc = Mold desktop app for remote GPU hosts — gallery, model manager and job queue (prebuilt, GPU-free)
+	pkgver = 0.37.0
+	pkgrel = 1
+	url = https://github.com/utensils/mold
+	arch = x86_64
+	license = MIT
+	depends = webkit2gtk-4.1
+	depends = gtk3
+	depends = libsoup3
+	depends = hicolor-icon-theme
+	depends = gcc-libs
+	depends = glibc
+	optdepends = ffmpeg: video upscaling and mp4 mux fallback
+	optdepends = gst-plugins-good: in-app video playback
+	optdepends = gst-plugins-bad: in-app video playback
+	optdepends = gst-libav: H.264 in-app video playback
+	provides = mold-ai-desktop=0.37.0
+	conflicts = mold-ai-desktop
+	options = !strip
+	options = !debug
+	source_x86_64 = https://github.com/utensils/mold/releases/download/v0.37.0/mold-desktop-x86_64-unknown-linux-gnu-cpu.tar.gz
+	sha256sums_x86_64 = dfa1672cbc63ee841028bb4d0facfc2e8642bd43ea4daa729d577e27a28cb641
+
+pkgname = mold-ai-desktop-bin

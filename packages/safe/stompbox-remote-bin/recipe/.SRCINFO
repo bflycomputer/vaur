@@ -1,0 +1,23 @@
+pkgbase = stompbox-remote-bin
+	pkgdesc = Guitar amplification and effects (remote UI)
+	pkgver = 0.3.0
+	pkgrel = 1
+	url = https://github.com/mikeoliphant/Stompbox
+	arch = x86_64
+	groups = pro-audio
+	license = GPL-3.0-only
+	depends = glibc
+	depends = glib2
+	depends = gtk3
+	depends = libgcc
+	depends = libstdc++
+	optdepends = lttng-ust2.12: CoreCLR tracing
+	provides = stompbox-remote
+	conflicts = stompbox-remote
+	options = !strip
+	source = https://github.com/mikeoliphant/Stompbox/releases/download/v0.3.0/Stompbox-0.3.0-linux-x64.tar.gz
+	source = StompboxRemote.desktop
+	b2sums = e00ff6d0dac5d4839d0fb8cf9b8a42234e2082dc7d421b2e25a097e09b3e0c5ef53f8bba3a1bb8af54f42e07b38993fcd3d271ce81b60a4fa19877ddd461440c
+	b2sums = c3a4b848643ab8c157f74120c67200594f86eee82670f3df880eb475fb557e421a89d735c9648ab88a5449c8f3b0b8d49eb1ce08af9f97f42c3aa6d0a2b12459
+
+pkgname = stompbox-remote-bin

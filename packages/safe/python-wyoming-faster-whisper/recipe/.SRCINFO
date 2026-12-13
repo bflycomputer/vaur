@@ -1,0 +1,25 @@
+pkgbase = python-wyoming-faster-whisper
+	pkgdesc = Wyoming Server for Faster Whisper
+	pkgver = 3.1.0
+	pkgrel = 1
+	url = https://github.com/rhasspy/wyoming-faster-whisper
+	arch = any
+	license = MIT
+	makedepends = python-build
+	makedepends = python-installer
+	makedepends = python-wheel
+	makedepends = python-setuptools
+	depends = python
+	depends = python-wyoming>=1.8
+	depends = python-faster-whisper>=1.2.1
+	depends = python-huggingface-hub
+	depends = python-numpy
+	depends = python-pytorch
+	source = https://github.com/rhasspy/wyoming-faster-whisper/archive/refs/tags/v3.1.0.tar.gz
+	source = wyoming-faster-whisper.conf
+	source = wyoming-faster-whisper.service
+	sha256sums = f0b6ef1ae782c1108f7bc2307d223d11853af7576e835ee7a13785318f4cc7fe
+	sha256sums = 9b4a794ebcfbed17849adae53ce5a70ca354d8522693ca721a3938aad150a97d
+	sha256sums = e765dd8deb74decd04fe9f5a512f80007c4d49c83a066e69ca9c2adcf468bc82
+
+pkgname = python-wyoming-faster-whisper

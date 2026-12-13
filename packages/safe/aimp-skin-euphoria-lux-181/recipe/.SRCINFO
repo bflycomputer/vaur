@@ -1,0 +1,17 @@
+pkgbase = aimp-skin-euphoria-lux-181
+	pkgdesc = AIMP skin: Euphoria Lux 2011-10-17 (by GR-X)
+	pkgver = 20261014
+	pkgrel = 1
+	url = https://github.com/badcast/aimpskins
+	arch = any
+	license = custom
+	groups = AIMP_Skins
+	makedepends = libarchive
+	depends = aimp
+	noextract = aimp-skin-euphoria-lux-181-181.archive
+	options = !strip
+	options = !debug
+	source = aimp-skin-euphoria-lux-181-181.archive::https://aimp.ru/?do=catalog.download&id=181
+	sha256sums = SKIP
+
+pkgname = aimp-skin-euphoria-lux-181

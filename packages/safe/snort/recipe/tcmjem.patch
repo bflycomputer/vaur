@@ -1,0 +1,11 @@
+--- configure_cmake.sh	2025-05-08 23:56:14.000000000 +0530
++++ configure_cmake.sh	2025-05-12 09:44:37.405868752 +0530
+@@ -164,6 +164,8 @@
+ build_type=""
+ [ -z "$CFLAGS" ] && [ -z "$CXXFLAGS" ] && build_type="RelWithDebInfo"
+ 
++tcm=0
++jem=0
+ 
+ # parse arguments
+ while [ $# -ne 0 ]; do

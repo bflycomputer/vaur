@@ -1,0 +1,20 @@
+pkgbase = mz800emu
+	pkgdesc = Sharp MZ-800+ emulator suite
+	pkgver = 2.0.7
+	pkgrel = 1
+	url = https://github.com/michalhucik/mz800emu
+	arch = x86_64
+	license = GPL3
+	makedepends = cmake
+	makedepends = gcc
+	makedepends = ninja
+	depends = sdl3
+	depends = minizip-ng
+	depends = curl
+	conflicts = mz800emu-git
+	source = https://github.com/michalhucik/mz800emu/archive/refs/tags/v2.0.7.tar.gz
+	source = pifix.patch
+	sha256sums = 1d5f7c51147dc26482b7cef0c60d1d778d044abcab37eeec8f42a24fac80ef51
+	sha256sums = SKIP
+
+pkgname = mz800emu

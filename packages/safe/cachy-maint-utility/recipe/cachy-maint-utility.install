@@ -1,0 +1,13 @@
+post_install() {
+    cat << EOF
+
+[✔] Installation complete!
+You can now run the tool by typing: cachy-maint
+Or launch "System Maintenance" from your application menu.
+
+EOF
+}
+
+post_upgrade() {
+    post_install
+}

@@ -1,0 +1,15 @@
+pkgbase = qbittorrent-nightwalker
+	pkgdesc = A dark but not black qBittorrent WebUI
+	pkgver = 0.0.2
+	pkgrel = 1
+	url = https://github.com/CallMeBruce/nightwalker
+	install = qbittorrent-nightwalker.install
+	arch = any
+	license = MIT
+	optdepends = qbittorrent: for use with qbittorrent
+	optdepends = qbittorrent-nox: for use with qbittorrent-nox
+	options = !debug
+	source = https://github.com/CallMeBruce/nightwalker/archive/refs/tags/v0.0.2.tar.gz
+	sha256sums = ad00cbccc60d05f5a60841070770d969b7c8c594e24ff253ab81b447ca28866d
+
+pkgname = qbittorrent-nightwalker

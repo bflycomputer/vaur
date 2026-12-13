@@ -1,4 +1,0 @@
-http:
-    bind: "[::]:80"
-
-handler: !file { type: text/plain, content: "Hello World! Configure gnix in /etc/gnix.yaml" }

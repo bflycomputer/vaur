@@ -1,0 +1,11 @@
+--- a/tests/test_offload/conftest.py
++++ b/tests/test_offload/conftest.py
+@@ -188,7 +188,7 @@
+ 
+ @pytest.fixture()
+ def accel_device():
+-    accel_type = torch.accelerator.current_accelerator().type
++    accel_type = (torch.accelerator.current_accelerator() or torch.device("cpu")).type
+     return (
+         torch.device(accel_type)
+         if "TORCHELASTIC_RUN_ID" in os.environ

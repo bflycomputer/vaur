@@ -1,0 +1,15 @@
+pkgbase = obs-livesplit-one-bin
+	pkgdesc = A plugin for OBS Studio that allows adding LiveSplit One as a source.
+	pkgver = 0.5.3
+	pkgrel = 1
+	url = https://github.com/LiveSplit/obs-livesplit-one
+	arch = x86_64
+	groups = obs-plugins
+	license = MIT AND Apache-2.0
+	depends = obs-studio
+	provides = obs-livesplit-one
+	conflicts = obs-livesplit-one
+	source = https://github.com/LiveSplit/obs-livesplit-one/releases/download/v0.5.3/obs-livesplit-one-v0.5.3-x86_64-unknown-linux-gnu.tar.gz
+	sha256sums = 7b5c6ec1127a1830a5512d59ecf31dcd1b90242d17710360bbce439ee720690d
+
+pkgname = obs-livesplit-one-bin

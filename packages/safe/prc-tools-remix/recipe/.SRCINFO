@@ -1,0 +1,21 @@
+pkgbase = prc-tools-remix
+	pkgdesc = C/C++ toolchain for Palm OS
+	pkgver = 2.3.6
+	pkgrel = 1
+	url = https://github.com/jichu4n/prc-tools-remix
+	arch = i686
+	arch = pentium4
+	arch = x86_64
+	license = GPL
+	makedepends = texinfo
+	makedepends = gperf
+	depends = ncurses
+	optdepends = palm-os-sdk-git: Palm OS SDK files
+	optdepends = pilrc: Palm OS resource compiler
+	options = !makeflags
+	options = !buildflags
+	options = !strip
+	source = https://github.com/jichu4n/prc-tools-remix/archive/v2.3.6.tar.gz
+	sha256sums = 0d8da2c2a4458f24a371f6739922b0cd019ae968d205d291a5a9dfe5a9c78f09
+
+pkgname = prc-tools-remix

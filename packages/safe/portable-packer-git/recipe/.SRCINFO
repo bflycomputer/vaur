@@ -1,0 +1,21 @@
+pkgbase = portable-packer-git
+	pkgdesc = Packaging utility for Portable
+	pkgver = 1.0.3.r0.gff692abf
+	pkgrel = 2
+	url = https://github.com/Kimiblock/stashpak
+	arch = x86_64
+	license = GPL-3.0-or-later
+	checkdepends = portable
+	makedepends = rust
+	makedepends = git
+	depends = glibc
+	depends = coreutils
+	depends = desktop-file-utils
+	depends = git
+	provides = portable-packer
+	conflicts = portable<14.99
+	conflicts = portable-packer
+	source = source::git+https://github.com/Kimiblock/portable-packer.git
+	sha256sums = SKIP
+
+pkgname = portable-packer-git

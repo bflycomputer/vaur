@@ -1,0 +1,39 @@
+pkgbase = runnersh-bin
+	pkgdesc = Local desktop cockpit for CLI coding agents
+	pkgver = 0.21.3
+	pkgrel = 1
+	url = https://github.com/yicheng47/runner
+	arch = x86_64
+	arch = aarch64
+	license = MIT
+	license = Apache-2.0
+	depends = fontconfig
+	depends = freetype2
+	depends = glibc>=2.35
+	depends = hicolor-icon-theme
+	depends = libgcc
+	depends = libglvnd
+	depends = libxcb
+	depends = libxkbcommon
+	depends = libxkbcommon-x11
+	depends = vulkan-driver
+	depends = vulkan-icd-loader
+	depends = wayland
+	depends = xcb-util-cursor
+	depends = xdg-utils
+	optdepends = git: repository status, diffs and worktree support
+	optdepends = noto-fonts-cjk: Chinese, Japanese and Korean font coverage
+	optdepends = xdg-desktop-portal: desktop integration for file dialogs
+	provides = runnersh=0.21.3
+	conflicts = runnersh
+	conflicts = runner-bin
+	options = !strip
+	options = !debug
+	source = runner-0.21.3-LICENSE::https://raw.githubusercontent.com/yicheng47/runner/v0.21.3/LICENSE
+	sha256sums = 9cd05f17e4eb355ec72bcc88306c54e0e0d19a9d701fe38ddb02604f0ea68af7
+	source_x86_64 = https://github.com/yicheng47/runner/releases/download/v0.21.3/Runner_0.21.3_linux-x64.deb
+	sha256sums_x86_64 = 2a8fd651f55469429aa3dd80ff6724625f22b169444400885abc0e2bfe979e30
+	source_aarch64 = https://github.com/yicheng47/runner/releases/download/v0.21.3/Runner_0.21.3_linux-arm64.deb
+	sha256sums_aarch64 = 155c6b418a9d573fd699ed95018b479a20b3e4a7dcfc7a189e138a3276e51de8
+
+pkgname = runnersh-bin

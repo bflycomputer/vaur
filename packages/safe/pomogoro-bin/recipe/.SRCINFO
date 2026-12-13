@@ -1,0 +1,16 @@
+pkgbase = pomogoro-bin
+	pkgdesc = Simple Pomodoro timer
+	pkgver = 0.1.2
+	pkgrel = 1
+	url = https://github.com/bemoty/pomogoro
+	license = MIT
+	conflicts = pomogoro
+	provides = pomogoro
+	arch = aarch64
+	source_aarch64 = https://github.com/bemoty/pomogoro/releases/download/v0.1.2/pomogoro_0.1.2_linux_arm64.tar.gz
+	sha256sums_aarch64 = 01c7a81b8c019c09cc9f1f5a8176ddee3b9db8eb4f0fb57cd5692c4affdf186f
+	arch = x86_64
+	source_x86_64 = https://github.com/bemoty/pomogoro/releases/download/v0.1.2/pomogoro_0.1.2_linux_amd64.tar.gz
+	sha256sums_x86_64 = e96fbaca13d73ebccdf2b543c9abe13c346be63f0df9e28685253ecd44c0e75c
+	
+pkgname = pomogoro-bin

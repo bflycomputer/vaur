@@ -1,0 +1,16 @@
+pkgbase = wechat-callout-git
+	pkgdesc = 微信窗口快捷键唤出/隐藏（Wayland/KDE Plasma）
+	pkgver = r5.24cbaa4
+	pkgrel = 1
+	url = https://github.com/Keep-Silence/wechat-callout
+	install = wechat-callout-git.install
+	arch = any
+	license = MIT
+	makedepends = git
+	makedepends = gendesk
+	depends = python
+	depends = python-gobject
+	source = wechat-callout-git::git+https://github.com/Keep-Silence/wechat-callout
+	sha256sums = SKIP
+
+pkgname = wechat-callout-git

@@ -1,0 +1,23 @@
+pkgbase = eclipse-cpp-bin
+	pkgdesc = Highly extensible IDE (C/C++ version)
+	pkgver = 4.42
+	pkgrel = 1
+	epoch = 2
+	url = https://www.eclipse.org/
+	arch = x86_64
+	arch = aarch64
+	license = EPL
+	depends = java-runtime>=25
+	depends = webkit2gtk-4.1
+	depends = unzip
+	provides = eclipse=4.42-1
+	conflicts = eclipse
+	options = !strip
+	source = eclipse.desktop
+	sha512sums = 96a532509459056c470e18bc5fde639cd9725b831ff69864a444ed8282dd87aefe71b23be92280f22a480f2321794c4e3f7b8026925fb03625f0bb954a06e139
+	source_x86_64 = eclipse-cpp-2026-12-R-linux-gtk-x86_64.tar.gz::https://www.eclipse.org/downloads/download.php?file=/technology/epp/downloads/release/2026-12/R/eclipse-cpp-2026-12-R-linux-gtk-x86_64.tar.gz&r=1
+	sha512sums_x86_64 = 8bb6dcf103d1e7ff6e04eb3f3b6ea26e67665a9a07bd54270bc695519b1ed3f23ce27d7edca6349c2cf73c9805af63e6129527a407280d1de46b45010736fa53
+	source_aarch64 = eclipse-cpp-2026-12-R-linux-gtk-aarch64.tar.gz::https://www.eclipse.org/downloads/download.php?file=/technology/epp/downloads/release/2026-12/R/eclipse-cpp-2026-12-R-linux-gtk-aarch64.tar.gz&r=1
+	sha512sums_aarch64 = e744542d0ed88b1748f97c3a5192ad88c752ee1473de5c1ba142001bab3859bb3f6e267ce5a05248b8fc5bb3c327830db4dc8c107ef25bd1208b19b955f1a93c
+
+pkgname = eclipse-cpp-bin

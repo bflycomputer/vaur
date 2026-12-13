@@ -1,0 +1,17 @@
+pkgbase = arduino-flasher-cli-bin
+	pkgdesc = CLI tool to flash UNO Q boards with the latest Arduino Linux image
+	pkgver = 0.5.4
+	pkgrel = 1
+	url = https://github.com/arduino/arduino-flasher-cli
+	arch = aarch64
+	arch = x86_64
+	license = GPL-3.0-only
+	depends = glibc
+	provides = arduino-flasher-cli
+	conflicts = arduino-flasher-cli
+	source_aarch64 = https://github.com/arduino/arduino-flasher-cli/releases/download/v0.5.4/arduino-flasher-cli-0.5.4-linux-arm64.tar.gz
+	sha256sums_aarch64 = bb48d3c578a305fb42b8acc3e6f28f291b303468ad24432c5affc52ff3ecee38
+	source_x86_64 = https://github.com/arduino/arduino-flasher-cli/releases/download/v0.5.4/arduino-flasher-cli-0.5.4-linux-amd64.tar.gz
+	sha256sums_x86_64 = c174c5c800f4b95f3e267c3a9b37f8c2716ea87b7dfa491d810753bbba31b6b5
+
+pkgname = arduino-flasher-cli-bin

@@ -1,0 +1,19 @@
+pkgbase = nmsurf
+	pkgdesc = Fast NetworkManager frontend supports rofi, wofi, walker and fuzzel
+	pkgver = 1.0.3
+	pkgrel = 2
+	url = https://github.com/aayushkdev/nmsurf
+	arch = x86_64
+	license = MIT
+	depends = networkmanager
+	optdepends = wofi
+	optdepends = rofi
+	optdepends = walker
+	optdepends = fuzzel
+	provides = nmsurf
+	conflicts = nmsurf
+	options = !debug
+	source = nmsurf-1.0.3.tar.gz::https://github.com/aayushkdev/nmsurf/releases/download/v1.0.3/nmsurf-linux-amd64.tar.gz
+	sha256sums = SKIP
+
+pkgname = nmsurf

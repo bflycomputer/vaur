@@ -1,0 +1,18 @@
+pkgbase = git-clogs
+	pkgdesc = Generate a changelog from Git commits containing trailers
+	pkgver = 0.10.0
+	pkgrel = 1
+	url = https://github.com/yorickpeterse/clogs
+	arch = x86_64
+	license = MPL2
+	makedepends = inko
+	depends = git
+	provides = clogs
+	options = strip
+	options = !docs
+	options = !libtool
+	options = !staticlibs
+	source = https://github.com/yorickpeterse/clogs/archive/refs/tags/v0.10.0.tar.gz
+	sha256sums = ca720187d7c696a46b39208a94365d621f9a8820714ebfb966c019cd8eb9f344
+
+pkgname = git-clogs

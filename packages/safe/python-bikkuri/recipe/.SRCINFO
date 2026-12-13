@@ -1,0 +1,17 @@
+pkgbase = python-bikkuri
+	pkgdesc = Calculate the surprisal of words in texts.
+	pkgver = 0.3.0
+	pkgrel = 1
+	url = https://github.com/jnphilipp/bikkuri
+	arch = x86_64
+	arch = aarch64
+	license = GPL-3.0-or-later
+	makedepends = python-build
+	makedepends = python-installer
+	makedepends = python-setuptools
+	makedepends = python-setuptools-rust
+	depends = python
+	source = bikkuri-0.3.0.tar.gz::https://github.com/jnphilipp/bikkuri/archive/refs/tags/0.3.0.tar.gz
+	sha512sums = 9e1398ff3224438baa83267f721f8072a81061d627d71f16d2b60db8f1354dac6c2d689cb0545ec9dd0c16eeae68b1cf9894e6b693c49877cde0669fc8d706c4
+
+pkgname = python-bikkuri

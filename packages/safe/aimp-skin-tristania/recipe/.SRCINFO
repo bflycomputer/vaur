@@ -1,0 +1,17 @@
+pkgbase = aimp-skin-tristania
+	pkgdesc = AIMP skin: Tristania v1.5 (by Tarik)
+	pkgver = 20261014
+	pkgrel = 1
+	url = https://github.com/badcast/aimpskins
+	arch = any
+	license = custom
+	groups = AIMP_Skins
+	makedepends = libarchive
+	depends = aimp
+	noextract = aimp-skin-tristania-282.archive
+	options = !strip
+	options = !debug
+	source = aimp-skin-tristania-282.archive::https://aimp.ru/?do=catalog.download&id=282
+	sha256sums = SKIP
+
+pkgname = aimp-skin-tristania

@@ -1,0 +1,36 @@
+pkgbase = tagparser
+	pkgdesc = C++ library for reading and writing MP4/M4A/AAC (iTunes), ID3, Vorbis, Opus, FLAC and Matroska tags
+	pkgver = 12.5.4
+	pkgrel = 1
+	url = https://github.com/Martchus/tagparser
+	arch = x86_64
+	license = GPL-2.0-or-later
+	checkdepends = cppunit
+	checkdepends = openssl
+	makedepends = c++utilities
+	makedepends = cmake
+	makedepends = doxygen
+	makedepends = graphviz
+	makedepends = iso-codes
+	makedepends = ninja
+	depends = glibc
+	depends = libgcc
+	depends = libstdc++
+	depends = zlib
+	optdepends = tagparser-doc: API documentation
+	source = tagparser-12.5.4.tar.gz::https://github.com/Martchus/tagparser/archive/v12.5.4.tar.gz
+	sha256sums = ef1753fadc32a3d2b470621d52ad1e717b303cdabb0a36c78cbff8b567f1996f
+
+pkgname = tagparser
+	depends = glibc
+	depends = libgcc
+	depends = libstdc++
+	depends = zlib
+	depends = libc++utilities.so
+	depends = libz.so
+	optdepends = tagparser-doc: for API documentation
+	provides = libtagparser.so
+
+pkgname = tagparser-doc
+	pkgdesc = C++ library for reading and writing MP4/M4A/AAC (iTunes), ID3, Vorbis, Opus, FLAC and Matroska tags - API documentation
+	depends = 

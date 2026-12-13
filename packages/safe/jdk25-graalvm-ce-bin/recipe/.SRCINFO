@@ -1,0 +1,35 @@
+pkgbase = jdk25-graalvm-ce-bin
+	pkgdesc = Advanced JDK with ahead-of-time Native Image compilation (Community Edition)
+	pkgver = 25.6.5.1
+	pkgrel = 1
+	url = https://www.graalvm.org/
+	install = install_jdk25-graalvm-ce.sh
+	arch = x86_64
+	arch = aarch64
+	license = custom
+	depends = ca-certificates-java
+	depends = java-runtime-common
+	depends = java-environment-common
+	depends = freetype2
+	depends = glibc
+	depends = libgcc
+	depends = libstdc++
+	depends = libz.so
+	optdepends = alsa-lib: for basic sound support
+	optdepends = libx11: for AWT support
+	optdepends = libxext: for AWT support
+	optdepends = libxi: for AWT support
+	optdepends = libxrender: for AWT support
+	optdepends = libxtst: for AWT support
+	provides = java-runtime=25
+	provides = java-runtime-headless=25
+	provides = java-environment=25
+	options = staticlibs
+	options = !debug
+	options = !strip
+	source_x86_64 = https://github.com/graalvm/graalvm-ce-builds/releases/download/graal-25.6.5.1/graalvm-community-jdk-25i6-25.0.5.1_linux-x64_bin.tar.gz
+	sha256sums_x86_64 = d792848db26f1602f0a5cf2cd9279d9a652d32ab450d891ce616c9ca67e359d0
+	source_aarch64 = https://github.com/graalvm/graalvm-ce-builds/releases/download/graal-25.6.5.1/graalvm-community-jdk-25i6-25.0.5.1_linux-aarch64_bin.tar.gz
+	sha256sums_aarch64 = d8e6edf0009bb5d70c6a670eb030d36aa804795427306434c0f7f63c01435307
+
+pkgname = jdk25-graalvm-ce-bin

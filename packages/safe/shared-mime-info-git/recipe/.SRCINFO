@@ -1,0 +1,29 @@
+pkgbase = shared-mime-info-git
+	pkgdesc = Freedesktop.org Shared MIME Info
+	pkgver = 2.4.r165.g7069fec
+	pkgrel = 1
+	url = https://www.freedesktop.org/wiki/Specifications/shared-mime-info-spec/
+	install = shared-mime-info.install
+	arch = x86_64
+	license = GPL-2.0-or-later
+	makedepends = gettext
+	makedepends = xmlto
+	makedepends = docbook-xsl
+	makedepends = git
+	makedepends = meson
+	depends = libxml2
+	depends = glib2
+	depends = glibc
+	depends = libstdc++
+	depends = libgcc
+	provides = shared-mime-info=2.4.r165.g7069fec
+	conflicts = shared-mime-info
+	options = !makeflags
+	source = git+https://gitlab.freedesktop.org/xdg/shared-mime-info.git
+	source = git+https://gitlab.freedesktop.org/xdg/xdgmime.git
+	source = update-mime-database.hook
+	sha256sums = SKIP
+	sha256sums = SKIP
+	sha256sums = f08efbcbac9d2bd18a805b8dcf3ed06d7763b97eca5935aa64d65593774b6501
+
+pkgname = shared-mime-info-git

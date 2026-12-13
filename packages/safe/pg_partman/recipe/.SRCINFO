@@ -1,0 +1,15 @@
+pkgbase = pg_partman
+	pkgdesc = Partition management extention for PostgreSQL
+	pkgver = 5.5.1
+	pkgrel = 1
+	url = https://github.com/pgpartman/pg_partman
+	arch = x86_64
+	license = custom:PostgreSQL
+	makedepends = clang
+	makedepends = llvm
+	depends = python
+	depends = postgresql
+	source = https://github.com/pgpartman/pg_partman/archive/v5.5.1.tar.gz
+	sha256sums = 03671eb27a0dc0056a3eacf1435c0e2651dfb4d32d235fb3075e066106f68a9b
+
+pkgname = pg_partman

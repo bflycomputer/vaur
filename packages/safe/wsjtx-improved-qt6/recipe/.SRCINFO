@@ -1,0 +1,47 @@
+pkgbase = wsjtx-improved-qt6
+	pkgdesc = Software for Amateur Radio Weak-Signal Communication (JT9 and JT65) - WSJT-X Improved by DG2YCB
+	pkgver = 3.2.1+261010
+	pkgrel = 1
+	url = https://sourceforge.net/projects/wsjt-x-improved/
+	arch = x86_64
+	license = GPL-3.0-or-later
+	makedepends = asciidoc
+	makedepends = asciidoctor
+	makedepends = boost
+	makedepends = cmake
+	makedepends = gcc-fortran
+	makedepends = ninja
+	makedepends = patchelf
+	makedepends = qt6-tools
+	depends = fftw
+	depends = hamlib
+	depends = libboost_filesystem.so
+	depends = libboost_log.so
+	depends = libboost_log_setup.so
+	depends = libboost_thread.so
+	depends = libusb
+	depends = qt6-base
+	depends = qt6-multimedia
+	depends = qt6-serialport
+	depends = qt6-websockets
+	provides = wsjtx
+	conflicts = wsjtx
+	noextract = wsjtx-improved-qt6-3.2.1+261010.tar.gz
+	noextract = wsjtx-improved-al-qt6-3.2.1+261010.tar.gz
+	noextract = wsjtx-improved-widescreen-qt6-3.2.1+261010.tar.gz
+	options = !lto
+	source = wsjtx-improved-qt6-3.2.1+261010.tar.gz::https://downloads.sourceforge.net/project/wsjt-x-improved/WS_v3.2.1/Source%20code/Qt6/ws-3.2.1_261010_qt6.tgz
+	source = wsjtx-improved-al-qt6-3.2.1+261010.tar.gz::https://downloads.sourceforge.net/project/wsjt-x-improved/WS_v3.2.1/Source%20code/Qt6/ws-3.2.1_AL_261010_qt6.tgz
+	source = wsjtx-improved-widescreen-qt6-3.2.1+261010.tar.gz::https://downloads.sourceforge.net/project/wsjt-x-improved/WS_v3.2.1/Source%20code/Qt6/ws-3.2.1_widescreen_261010_qt6.tgz
+	sha256sums = 479bd6d9f5e196022f74882b3e3bbd9cf01d6a44fec4a340c689498958eccd9f
+	sha256sums = 93f2490a556ef90dfb9ce3a53fa0813b24b22da41cc7200297a678c29acd9531
+	sha256sums = 983264bda40811b8114288c9bcb2342d77a94945c304694cf9e919fbe397443e
+
+pkgname = wsjtx-improved-qt6
+	pkgdesc = Software for Amateur Radio Weak-Signal Communication (JT9 and JT65) - WSJT-X Improved by DG2YCB, Standard
+
+pkgname = wsjtx-improved-al-qt6
+	pkgdesc = Software for Amateur Radio Weak-Signal Communication (JT9 and JT65) - WSJT-X Improved by DG2YCB, Alternative
+
+pkgname = wsjtx-improved-widescreen-qt6
+	pkgdesc = Software for Amateur Radio Weak-Signal Communication (JT9 and JT65) - WSJT-X Improved by DG2YCB, Widescreen

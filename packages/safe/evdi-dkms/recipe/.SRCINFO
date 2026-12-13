@@ -1,0 +1,23 @@
+pkgbase = evdi-dkms
+	pkgdesc = Kernel module to enable management of multiple screens
+	pkgver = 1.15.1
+	pkgrel = 1
+	url = https://github.com/DisplayLink/evdi
+	arch = i686
+	arch = x86_64
+	arch = aarch64
+	license = GPL-2.0-only
+	license = LGPL-2.1-only
+	license = MIT
+	makedepends = libdrm
+	makedepends = pybind11
+	makedepends = python-setuptools
+	depends = dkms
+	optdepends = python: for pyevdi
+	provides = evdi=1.15.1
+	conflicts = evdi
+	conflicts = python-pyevdi
+	source = evdi-1.15.1.tar.gz::https://github.com/DisplayLink/evdi/archive/v1.15.1/evdi-1.15.1.tar.gz
+	sha256sums = b120df303d14be09062157aab17a8598746c0caf2e076ff3388b4091186cf2d9
+
+pkgname = evdi-dkms

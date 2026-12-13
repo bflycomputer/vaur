@@ -1,0 +1,16 @@
+pkgbase = castle-bin
+	pkgdesc = CLI for Castle project management
+	pkgver = 0.1.6
+	pkgrel = 1
+	url = https://castlehq.com
+	arch = x86_64
+	arch = aarch64
+	license = custom
+	provides = castle
+	conflicts = castle
+	source_x86_64 = castle-linux-x86_64-0.1.6::https://a.castlehq.com/dl/cli/0.1.6/castle-linux-x86_64
+	sha256sums_x86_64 = 1dec29253c67d7604a39a2c742cbf75534e2be559e915976eb5642ea9eebbc6e
+	source_aarch64 = castle-linux-aarch64-0.1.6::https://a.castlehq.com/dl/cli/0.1.6/castle-linux-aarch64
+	sha256sums_aarch64 = 1c9004faafed6faccbd8b820746af79a5ffcd0d8aa00e0e8a6c199e383df9b85
+
+pkgname = castle-bin

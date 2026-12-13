@@ -1,0 +1,14 @@
+pkgbase = rewise
+	pkgdesc = Extract files from Wise installers without executing them.
+	pkgver = 0.4.0
+	pkgrel = 2
+	url = https://codeberg.org/CYBERDEV/REWise
+	arch = x86_64
+	license = GPL-3.0-or-later
+	makedepends = autoconf-archive
+	depends = libbsd
+	depends = zlib
+	source = rewise-0.4.0-2.tar.gz::https://codeberg.org/CYBERDEV/REWise/archive/v0.4.0-2.tar.gz
+	sha512sums = 21f7c4e184eb150fb779dc9a795f3e2e1df3da18645640be58b44213cba25f67a477905fbe6c82fdf01538bd810693827bd87b47539f4e9f394226fd9261324e
+
+pkgname = rewise

@@ -1,0 +1,21 @@
+pkgbase = android-x86-cmocka
+	pkgdesc = Elegant unit testing framework for C with support for mock objects (Android x86)
+	pkgver = 2.0.2
+	pkgrel = 1
+	url = https://cmocka.org/
+	arch = any
+	groups = android-cmocka
+	license = Apache
+	makedepends = android-cmake
+	depends = android-ndk
+	options = !strip
+	options = !buildflags
+	options = staticlibs
+	options = !emptydirs
+	source = https://cmocka.org/files/2.0/cmocka-2.0.2.tar.xz
+	source = https://cmocka.org/files/2.0/cmocka-2.0.2.tar.xz.asc
+	validpgpkeys = 8DFF53E18F2ABC8D8F3C92237EE0FC4DCC014E3D
+	md5sums = 5f80f0aa5494ecf36bdedb3bc659dba9
+	md5sums = SKIP
+
+pkgname = android-x86-cmocka

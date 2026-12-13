@@ -1,0 +1,17 @@
+pkgbase = koreader-bin
+	pkgdesc = An ebook reader application supporting PDF, DjVu, EPUB, FB2 and many more formats, running on Cervantes, Kindle, Kobo, PocketBook and Android devices
+	pkgver = 2026.07.1
+	pkgrel = 2
+	url = https://github.com/koreader/koreader/
+	arch = x86_64
+	arch = aarch64
+	license = AGPL3
+	depends = sdl3
+	depends = noto-fonts
+	depends = ttf-droid
+	source_x86_64 = https://github.com/koreader/koreader/releases/download/v2026.07.1/koreader_2026.07.1-1_amd64.deb
+	sha256sums_x86_64 = 0969a77c2ec3cb89d57fb762c11bec3af135d96fe0904db6df9878f47ab47f89
+	source_aarch64 = https://github.com/koreader/koreader/releases/download/v2026.07.1/koreader_2026.07.1-1_arm64.deb
+	sha256sums_aarch64 = b30c0d726aae3239cedf5a453642996ea53c2b1ed1b70ab679b4f5d972bccaf4
+
+pkgname = koreader-bin

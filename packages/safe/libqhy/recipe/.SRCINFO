@@ -1,0 +1,18 @@
+pkgbase = libqhy
+	pkgdesc = libqhy used by INDI QHY drivers. Please note that for sake of simplicity package version follows libindi versionning.
+	pkgver = 2.2.6.1
+	pkgrel = 1
+	url = http://www.indilib.org/index.php?title=Main_Page
+	arch = i686
+	arch = x86_64
+	arch = aarch64
+	license = MIT
+	makedepends = cmake
+	depends = libusb
+	depends = gcc-libs
+	depends = glibc
+	conflicts = libqhy-git
+	source = https://github.com/indilib/indi-3rdparty/archive/v2.2.6.1.tar.gz
+	sha256sums = 3576a773f50dfc22ac1392d64ac4c3e70641eecbc9895784fd738a4b104291df
+
+pkgname = libqhy

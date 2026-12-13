@@ -1,0 +1,19 @@
+pkgbase = truehdd-bin
+	pkgdesc = Inspect and decode Dolby TrueHD bitstreams
+	pkgver = 0.8.0
+	pkgrel = 1
+	url = https://github.com/truehdd/truehdd
+	arch = x86_64
+	arch = aarch64
+	license = Apache-2.0
+	depends = glibc
+	depends = libgcc
+	provides = truehdd
+	conflicts = truehdd
+	options = !debug
+	source_x86_64 = truehdd-bin-0.8.0-x86_64.tar.gz::https://github.com/truehdd/truehdd/releases/download/0.8.0/truehdd-0.8.0-x86_64-unknown-linux-gnu.tar.gz
+	sha256sums_x86_64 = 8b8b22c576422dd18f6518002f6dcc1131a9b9874b97e7c3877f77079f9d5176
+	source_aarch64 = truehdd-bin-0.8.0-aarch64.tar.gz::https://github.com/truehdd/truehdd/releases/download/0.8.0/truehdd-0.8.0-aarch64-unknown-linux-gnu.tar.gz
+	sha256sums_aarch64 = e227a4c8bb43cf097cb011d6b4b2cd3d539ff7b78011f0fc5db62adf4baf8b53
+
+pkgname = truehdd-bin

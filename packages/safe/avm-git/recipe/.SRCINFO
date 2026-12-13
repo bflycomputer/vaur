@@ -1,0 +1,22 @@
+pkgbase = avm-git
+	pkgdesc = AVM (AOM Video Model) is the reference software for AV2 codec from Alliance for Open Media
+	pkgver = 1.0.0.r453.g0bafa3d252
+	pkgrel = 1
+	url = https://github.com/AOMediaCodec/avm
+	arch = i686
+	arch = x86_64
+	license = BSD-3-Clause
+	license = LicenseRef-avm
+	makedepends = git
+	makedepends = cmake
+	makedepends = nasm
+	depends = glibc
+	depends = libgcc
+	depends = libstdc++
+	provides = avm=1.0.0.r453.g0bafa3d252
+	conflicts = avm
+	options = staticlibs
+	source = git+https://github.com/AOMediaCodec/avm.git
+	sha256sums = SKIP
+
+pkgname = avm-git

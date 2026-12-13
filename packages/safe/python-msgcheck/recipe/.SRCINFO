@@ -1,0 +1,22 @@
+pkgbase = python-msgcheck
+	pkgdesc = Gettext file checker
+	pkgver = 4.2.0
+	pkgrel = 1
+	url = https://github.com/flashcode/msgcheck
+	arch = any
+	license = GPL-3.0-or-later
+	checkdepends = python-pytest
+	checkdepends = python-pyenchant
+	checkdepends = aspell-en
+	checkdepends = aspell-fr
+	checkdepends = libxml2
+	makedepends = python-build
+	makedepends = python-installer
+	makedepends = python-setuptools
+	makedepends = python-wheel
+	depends = python-pyenchant
+	optdepends = enchant: for check PO files
+	source = msgcheck-4.2.0.tar.gz::https://github.com/flashcode/msgcheck/archive/v4.2.0.tar.gz
+	sha512sums = ff2f80cee60780a6860dc7504039c96561e1113612d25e8ed453448b58426ad9560027ca0744fe2d3ae7775df6b2dec402fa5981fa06ff7d329581296a0ad007
+
+pkgname = python-msgcheck

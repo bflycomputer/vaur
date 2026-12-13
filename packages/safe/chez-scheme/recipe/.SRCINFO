@@ -1,0 +1,18 @@
+pkgbase = chez-scheme
+	pkgdesc = Compiler and run-time system for the language of the Revised^6 Report on Scheme (R6RS), with numerous extensions.
+	pkgver = 10.3.0
+	pkgrel = 1
+	url = https://github.com/cisco/ChezScheme
+	arch = i686
+	arch = x86_64
+	arch = aarch64
+	license = Apache-2.0
+	depends = ncurses
+	depends = libx11
+	depends = libutil-linux
+	conflicts = petite-chez-scheme
+	conflicts = chez-scheme-git
+	source = https://github.com/cisco/ChezScheme/releases/download/v10.3.0/csv10.3.0.tar.gz
+	sha256sums = d237d9874c6e8b0ccf7758daa8286a6e825528b13ce3b2bca56eb1f73cddbc2c
+
+pkgname = chez-scheme

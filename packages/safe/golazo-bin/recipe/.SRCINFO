@@ -1,0 +1,25 @@
+pkgbase = golazo-bin
+	pkgdesc = Terminal app for keeping up with live football/soccer. Check scores, match events, and stats from major leagues without leaving your terminal
+	pkgver = 0.33.0
+	pkgrel = 1
+	url = https://github.com/0xjuanma/golazo
+	arch = x86_64
+	arch = aarch64
+	license = MIT
+	depends = glibc
+	provides = golazo
+	conflicts = golazo
+	source = LICENSE-0.33.0::https://raw.githubusercontent.com/0xjuanma/golazo/v0.33.0/LICENSE
+	source = README-0.33.0.md::https://raw.githubusercontent.com/0xjuanma/golazo/v0.33.0/README.md
+	source = NOTIFICATIONS-0.33.0.md::https://raw.githubusercontent.com/0xjuanma/golazo/v0.33.0/docs/NOTIFICATIONS.md
+	source = SUPPORTED_LEAGUES-0.33.0.md::https://raw.githubusercontent.com/0xjuanma/golazo/v0.33.0/docs/SUPPORTED_LEAGUES.md
+	sha256sums = 4dc0a5daa325b37f64f50f726db4dd94342dcfec49bd0fe80266a0ef59953bfa
+	sha256sums = 8bcf8e6b79f798019407da1f35d46bd04b452271558c3ac2a2080ee9b21c9d70
+	sha256sums = e5f43b842f617dab500772337c78cbb95429d364a5bb8b70f6e7810f1786d67f
+	sha256sums = dab858f4b2d6e4b283524432d2b2a8834bb6e668a9c2333faacbc23e048b8c65
+	source_x86_64 = golazo-x86_64-0.33.0::https://github.com/0xjuanma/golazo/releases/download/v0.33.0/golazo-linux-amd64
+	sha256sums_x86_64 = 7da7303d5dc35c0bdd16a191cc914cb167dc669c4383766ba3f57a71c79c30a5
+	source_aarch64 = golazo-aarch64-0.33.0::https://github.com/0xjuanma/golazo/releases/download/v0.33.0/golazo-linux-arm64
+	sha256sums_aarch64 = cb9705cd644aeee692b1788bd727f8db70ee04baa30aa3d5d2b83d00b28e8c23
+
+pkgname = golazo-bin

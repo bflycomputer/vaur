@@ -1,0 +1,18 @@
+pkgbase = cevomapgen
+	pkgdesc = External Random Map Generator for C-evo
+	pkgver = 44
+	pkgrel = 1
+	url = https://sourceforge.net/projects/cevomapgen
+	arch = x86_64
+	arch = aarch64
+	license = GPL-3.0-or-later
+	makedepends = fpc
+	makedepends = lazarus-qt6
+	depends = qt6pas
+	depends = glibc
+	depends = libx11
+	depends = hicolor-icon-theme
+	source = https://sourceforge.net/projects/cevomapgen/files/Source/cevomapgen-44.tar.xz
+	sha256sums = d8940c0535a598b5fcd4ea1d005f21092644c3ed6da5b14b4b267ae93eaf82b5
+
+pkgname = cevomapgen

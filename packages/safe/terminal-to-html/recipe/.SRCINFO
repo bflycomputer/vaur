@@ -1,0 +1,16 @@
+pkgbase = terminal-to-html
+	pkgdesc = Converts arbitrary shell output (with ANSI) into beautifully rendered HTML
+	pkgver = 3.18.0
+	pkgrel = 1
+	url = https://github.com/buildkite/terminal-to-html
+	arch = x86_64
+	arch = i686
+	license = MIT
+	makedepends = go
+	depends = glibc
+	provides = terminal-to-html
+	conflicts = terminal-to-html
+	source = terminal-to-html-3.18.0.tar.gz::https://github.com/buildkite/terminal-to-html/archive/v3.18.0.tar.gz
+	b2sums = 386b283d6c046108a5026c8efb8e79e3be5b6ef9725bc7a44200ee5b0e1fe77a7cf60f02d73f7c06e29f438b25c115db18605e3c5cca8fd78ea1e77c39d40ada
+
+pkgname = terminal-to-html

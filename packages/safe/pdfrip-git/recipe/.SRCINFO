@@ -1,0 +1,23 @@
+pkgbase = pdfrip-git
+	pkgdesc = A multi-threaded PDF password recovering/ cracking utility.
+	pkgver = 3.0.0+2.r89.g633932b
+	pkgrel = 1
+	epoch = 1
+	url = https://github.com/mufeedvh/pdfrip
+	arch = i686
+	arch = x86_64
+	arch = armv7h
+	arch = aarch64
+	license = MIT
+	makedepends = base-devel
+	makedepends = git
+	makedepends = rust
+	makedepends = libgcc
+	depends = glibc
+	depends = libgcc_s.so
+	provides = pdfrip=3.0.0+2.r89.g633932b
+	conflicts = pdfrip
+	source = pdfrip::git+https://github.com/mufeedvh/pdfrip.git
+	sha256sums = SKIP
+
+pkgname = pdfrip-git

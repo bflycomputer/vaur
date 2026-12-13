@@ -1,0 +1,15 @@
+pkgbase = snowflake-odbc
+	pkgdesc = ODBC Driver for Snowflake database
+	pkgver = 3.22.0
+	pkgrel = 1
+	url = http://www.snowflake.net/
+	install = snowflake-odbc.install
+	arch = x86_64
+	license = custom: commercial
+	depends = nss
+	depends = gcc-libs
+	depends = unixodbc
+	source = https://sfc-repo.snowflakecomputing.com/odbc/linux/3.22.0/snowflake_linux_x8664_odbc-3.22.0.tgz
+	sha256sums = 4a59cbbf70f944200a92e30b4aeca3d50295b8aa5f3a756b906e6599b4b8ff4e
+
+pkgname = snowflake-odbc

@@ -1,0 +1,13 @@
+pkgbase = trdsql
+	pkgdesc = CLI tool that can execute SQL queries on CSV, LTSV, JSON and TBLN
+	pkgver = 1.2.3
+	pkgrel = 1
+	url = https://github.com/noborus/trdsql
+	arch = any
+	license = MIT
+	makedepends = go
+	depends = glibc
+	source = trdsql-1.2.3.tar.gz::https://github.com/noborus/trdsql/archive/refs/tags/v1.2.3.tar.gz
+	sha256sums = 23a80d1c7cf44f458440ad9b6ffc5dc9305e98f191fbce102f47bf6be2c4fb17
+
+pkgname = trdsql

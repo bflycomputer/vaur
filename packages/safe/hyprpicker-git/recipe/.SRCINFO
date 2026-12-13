@@ -1,0 +1,33 @@
+pkgbase = hyprpicker-git
+	pkgdesc = A wlroots-compatible Wayland color picker that does not suck
+	pkgver = 0.4.7.r8.gd7d3b5d
+	pkgrel = 1
+	url = https://github.com/hyprwm/hyprpicker
+	arch = x86_64
+	arch = aarch64
+	license = BSD-3-Clause
+	makedepends = cmake
+	makedepends = git
+	makedepends = hyprutils-git
+	makedepends = hyprwayland-scanner-git
+	makedepends = libgl
+	makedepends = libjpeg-turbo
+	makedepends = meson
+	makedepends = ninja
+	makedepends = pango
+	makedepends = wayland-protocols
+	makedepends = xorgproto
+	depends = cairo
+	depends = glibc
+	depends = hyprutils-git
+	depends = libgcc
+	depends = libstdc++
+	depends = libxkbcommon
+	depends = wayland
+	optdepends = wl-clipboard: --autocopy
+	provides = hyprpicker=0.4.7
+	conflicts = hyprpicker
+	source = hyprpicker::git+https://github.com/hyprwm/hyprpicker.git
+	sha256sums = SKIP
+
+pkgname = hyprpicker-git

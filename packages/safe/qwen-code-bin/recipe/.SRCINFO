@@ -1,0 +1,28 @@
+pkgbase = qwen-code-bin
+	pkgdesc = Open-source AI agent originally based on Gemini CLI by QwenLM
+	pkgver = 0.29.10
+	pkgrel = 1
+	url = https://github.com/QwenLM/qwen-code
+	arch = x86_64
+	arch = aarch64
+	license = Apache-2.0
+	depends = nodejs>=22.0.0
+	depends = ripgrep
+	optdepends = xdg-utils: open links and launch browser integration
+	optdepends = docker: run agent tools in a sandboxed container
+	optdepends = podman: run agent tools in a sandboxed container
+	optdepends = git: version control integrations
+	provides = qwen-code
+	provides = qwen
+	conflicts = qwen-code
+	conflicts = qwen
+	source_x86_64 = qwen-code-0.29.10-linux-x64.tar.gz::https://github.com/QwenLM/qwen-code/releases/download/v0.29.10/qwen-code-linux-x64.tar.gz
+	source_x86_64 = system-defaults.json
+	b2sums_x86_64 = 68d9622ff34fa0de0f953a75dc438ce10b2f0930e82344448c5e46b4b2e0164311a1b421b08d45963f7cadc2f3aa843d4893fa75b259e4f3d750db51f454124f
+	b2sums_x86_64 = 30c86151e58bd11bd1d39238646aae2dd8bc743ca2a03b64371a9dc36eae81c3acade6f39fe0235b0e7f8b059c7181d04ae5d134a3a316e0f9b3815b8f197bee
+	source_aarch64 = qwen-code-0.29.10-linux-arm64.tar.gz::https://github.com/QwenLM/qwen-code/releases/download/v0.29.10/qwen-code-linux-arm64.tar.gz
+	source_aarch64 = system-defaults.json
+	b2sums_aarch64 = 4a39d4889eac72f22f9e42c09fbc24f40e9f6fa0217daed3d4d2bd523bd9aef67d0f5bf2ee76ae5f206bc19d51dfd180056445732ecdcf9787ea2129721b352b
+	b2sums_aarch64 = 30c86151e58bd11bd1d39238646aae2dd8bc743ca2a03b64371a9dc36eae81c3acade6f39fe0235b0e7f8b059c7181d04ae5d134a3a316e0f9b3815b8f197bee
+
+pkgname = qwen-code-bin

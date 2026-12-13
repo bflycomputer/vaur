@@ -1,0 +1,7 @@
+# SPDX-FileCopyrightText: Arch Linux contributors
+# SPDX-License-Identifier: 0BSD
+[python-h3]
+source = "git"
+git = "https://github.com/uber/h3-py.git"
+include_regex = 'v((?:\d|\.)+)'
+prefix = "v"

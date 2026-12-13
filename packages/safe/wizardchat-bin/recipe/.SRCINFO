@@ -1,0 +1,23 @@
+pkgbase = wizardchat-bin
+	pkgdesc = Simple, secure, magical Matrix client
+	pkgver = 26.12.7
+	pkgrel = 1
+	url = https://wizardchat.org
+	arch = x86_64
+	license = AGPL-3.0-only
+	depends = gtk3
+	depends = libayatana-appindicator
+	depends = nss
+	depends = alsa-lib
+	depends = mesa
+	depends = libxkbcommon
+	depends = at-spi2-core
+	depends = cups
+	depends = libpipewire
+	provides = wizardchat
+	conflicts = wizardchat
+	options = !debug
+	source = https://gitlab.com/api/v4/projects/wizardchat%2Fwizardchat/packages/generic/wizardchat-desktop/v26.12.7/wizardchat-26.12.7-linux-x86_64.tar.gz
+	sha256sums = 699b18a542a5cc7213043d96689a1df318c277e8e4f39cc0e6958b58d3833622
+
+pkgname = wizardchat-bin

@@ -1,0 +1,19 @@
+pkgbase = yafu-git
+	pkgdesc = Automated integer factorization.
+	pkgver = r981.963dbe9
+	pkgrel = 1
+	url = https://github.com/bbuhrow/yafu
+	arch = x86_64
+	license = GPL-3.0-or-later
+	license = LGPL-3.0-or-later
+	license = MIT
+	makedepends = git
+	depends = gmp
+	depends = gmp-ecm
+	optdepends = ggnfs: NFS factorization for large numbers
+	provides = yafu
+	conflicts = yafu
+	source = git+https://github.com/bbuhrow/yafu.git
+	sha256sums = SKIP
+
+pkgname = yafu-git

@@ -1,0 +1,19 @@
+pkgbase = goawk-bin
+	pkgdesc = A POSIX-compliant AWK interpreter written in Go, with CSV support
+	pkgver = 1.33.0
+	pkgrel = 1
+	url = https://github.com/benhoyt/goawk
+	arch = x86_64
+	arch = i686
+	arch = aarch64
+	license = MIT
+	provides = goawk
+	conflicts = goawk
+	source_x86_64 = https://github.com/benhoyt/goawk/releases/download/v1.33.0/goawk_v1.33.0_linux_amd64.tar.gz
+	sha256sums_x86_64 = c45333fc9963aa8e954e459bc2ffd77d4efdbd4e60e037675727fc7ed5b53df8
+	source_i686 = https://github.com/benhoyt/goawk/releases/download/v1.33.0/goawk_v1.33.0_linux_386.tar.gz
+	sha256sums_i686 = d71b5594c390b33db63d35bd428ae615201634c71bef4460413ed1dcc889b485
+	source_aarch64 = https://github.com/benhoyt/goawk/releases/download/v1.33.0/goawk_v1.33.0_linux_arm64.tar.gz
+	sha256sums_aarch64 = 16e82ef66061650036dc41b2048d3fb4a3d767fd7f7bb64ec1d13e2bb0902abb
+
+pkgname = goawk-bin

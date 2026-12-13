@@ -1,0 +1,17 @@
+pkgbase = dexter-bin
+	pkgdesc = A fast, full-featured Elixir LSP optimized for large Elixir codebases
+	pkgver = 0.8.1
+	pkgrel = 1
+	url = https://github.com/remoteoss/dexter
+	arch = x86_64
+	arch = aarch64
+	license = MIT
+	depends = sqlite
+	provides = dexter
+	conflicts = dexter
+	source_x86_64 = dexter_Linux_x86_64-v0.8.1.tar.gz::https://github.com/remoteoss/dexter/releases/download/v0.8.1/dexter_Linux_x86_64.tar.gz
+	sha256sums_x86_64 = 74d9fee8b088a7681f6d5fadf420ab6f0ac106492cad0421e7b3528c9ee4211e
+	source_aarch64 = dexter_Linux_arm64-v0.8.1.tar.gz::https://github.com/remoteoss/dexter/releases/download/v0.8.1/dexter_Linux_arm64.tar.gz
+	sha256sums_aarch64 = 2ecfba814c65ec9122cb31dadc45e9711657d0f61837d2fb23cce387865367ef
+
+pkgname = dexter-bin

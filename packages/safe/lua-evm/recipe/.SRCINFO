@@ -1,0 +1,19 @@
+pkgbase = lua-evm
+	pkgdesc = Pure-Lua client for Ethereum and EVM-compatible blockchains
+	pkgver = 0.3.0
+	pkgrel = 1
+	url = https://gitlab.com/NathanTheTerrible/lua-evm
+	arch = any
+	license = MIT
+	makedepends = make
+	depends = lua
+	optdepends = luajit: required for transaction signing (v0.2+)
+	optdepends = libsecp256k1: required for transaction signing (v0.2+)
+	optdepends = gmp: required for transaction signing (v0.2+)
+	optdepends = curl: default HTTP transport (already on most systems)
+	optdepends = lua51-bitop: bitwise ops for stock Lua 5.1 users
+	provides = lua-evm=0.3.0
+	source = lua-evm-0.3.0.tar.gz::https://gitlab.com/NathanTheTerrible/lua-evm/-/archive/v0.3.0/lua-evm-v0.3.0.tar.gz
+	sha256sums = 700354c7cd9b811b305d17ca34d2bc69fbf89db0837f12a3b1330fe8cb148b78
+
+pkgname = lua-evm

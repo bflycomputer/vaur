@@ -1,0 +1,17 @@
+pkgbase = trapsh
+	pkgdesc = Record your shell session and replay it as a clean bash script
+	pkgver = 1.0.1
+	pkgrel = 1
+	url = https://github.com/OscarPastry/trapsh
+	arch = x86_64
+	arch = aarch64
+	license = Unlicense
+	makedepends = rust
+	makedepends = cargo
+	depends = glibc
+	depends = libgcc
+	provides = trapsh
+	source = trapsh-1.0.1.tgz::https://github.com/OscarPastry/trapsh/archive/refs/tags/v1.0.1.tar.gz
+	sha256sums = 14852bd7494c98fbc20a1b7ad45a727387cd41a5b3cf5b3597e22f1326fcda5f
+
+pkgname = trapsh

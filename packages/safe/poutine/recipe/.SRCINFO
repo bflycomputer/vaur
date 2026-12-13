@@ -1,0 +1,15 @@
+pkgbase = poutine
+	pkgdesc = boostsecurityio/poutine
+	pkgver = 1.1.6
+	pkgrel = 3
+	url = https://github.com/boostsecurityio/poutine
+	arch = x86_64
+	arch = aarch64
+	license = Apache-2.0
+	makedepends = go
+	makedepends = git
+	depends = glibc
+	source = git+https://github.com/boostsecurityio/poutine.git#commit=8918c66db19ecfd12b2f8379e445c3da4589e599
+	sha256sums = SKIP
+
+pkgname = poutine

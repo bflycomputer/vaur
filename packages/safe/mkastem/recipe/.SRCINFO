@@ -1,0 +1,15 @@
+pkgbase = mkastem
+	pkgdesc = Tool for manipulating stem files in Matroska format.
+	pkgver = 0.0.5
+	pkgrel = 1
+	url = https://codeberg.org/SamWhited/mkastem
+	arch = any
+	license = CC0-1.0
+	makedepends = go
+	depends = ffmpeg
+	depends = mkvtoolnix-cli
+	depends = mpv
+	source = mkastem-0.0.5.zip::https://codeberg.org/SamWhited/mkastem/archive/v0.0.5.zip
+	sha256sums = 14e3548c337067d460aa00197f09a7d94beb34334f149f2cbb50f6d59dad7a2d
+
+pkgname = mkastem

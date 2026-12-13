@@ -1,0 +1,15 @@
+pkgbase = elixir-ls
+	pkgdesc = A frontend-independent Language Server Protocol for Elixir
+	pkgver = 0.30.0
+	pkgrel = 1
+	url = https://github.com/elixir-lsp/elixir-ls
+	arch = any
+	license = Apache-2.0
+	makedepends = git
+	depends = elixir
+	depends = erlang-headless
+	source = elixir-ls-0.30.0.tar.gz::https://github.com/elixir-lsp/elixir-ls/archive/v0.30.0.tar.gz
+	sha256sums = d8e6c1b7ffc2a122c280ab9790de3cc22b2c12cf98caeabca66e222c8b6a8da1
+	b2sums = 5e66cee4515b1de4208d08435549bfe3664f2efcab42461d8fd4301255dfaf9119b82c20bdb63e454672a357333cee5439fbe0057c9c674869ac92da7701c928
+
+pkgname = elixir-ls

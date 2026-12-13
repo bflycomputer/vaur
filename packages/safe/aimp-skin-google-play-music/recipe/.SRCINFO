@@ -1,0 +1,17 @@
+pkgbase = aimp-skin-google-play-music
+	pkgdesc = AIMP skin: Google Play Music 2014-07-24 (by gbox)
+	pkgver = 20261014
+	pkgrel = 1
+	url = https://github.com/badcast/aimpskins
+	arch = any
+	license = custom
+	groups = AIMP_Skins
+	makedepends = libarchive
+	depends = aimp
+	noextract = aimp-skin-google-play-music-576.archive
+	options = !strip
+	options = !debug
+	source = aimp-skin-google-play-music-576.archive::https://aimp.ru/?do=catalog.download&id=576
+	sha256sums = SKIP
+
+pkgname = aimp-skin-google-play-music

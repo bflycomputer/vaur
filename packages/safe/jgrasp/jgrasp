@@ -1,3 +1,0 @@
-#!/bin/sh
-
-exec env _JAVA_OPTIONS="-Dawt.useSystemAAFontSettings=on -Dswing.aatext=true ${_JAVA_OPTIONS}" /usr/share/jgrasp/bin/jgrasp $@

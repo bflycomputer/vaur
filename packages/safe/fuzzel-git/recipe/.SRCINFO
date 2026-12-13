@@ -1,0 +1,25 @@
+pkgbase = fuzzel-git
+	pkgdesc = Application launcher for wlroots based Wayland compositors.
+	pkgver = 1.15.0.r9.g815d438
+	pkgrel = 2
+	url = https://codeberg.org/dnkl/fuzzel
+	arch = x86_64
+	license = MIT
+	makedepends = git
+	makedepends = meson
+	makedepends = ninja
+	makedepends = wayland-protocols
+	makedepends = scdoc
+	makedepends = tllist
+	depends = pixman
+	depends = wayland
+	depends = libxkbcommon
+	depends = libpng
+	depends = fcft
+	depends = resvg
+	provides = fuzzel
+	conflicts = fuzzel
+	source = git+https://codeberg.org/dnkl/fuzzel
+	sha256sums = SKIP
+
+pkgname = fuzzel-git

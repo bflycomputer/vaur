@@ -1,0 +1,17 @@
+pkgbase = dotty
+	pkgdesc = Dotfiles and config manager with profiles, written in C++
+	pkgver = 0.6.7
+	pkgrel = 8
+	url = https://github.com/Monjaris/dotty
+	arch = x86_64
+	license = GPL-3.0-or-later
+	makedepends = xmake
+	depends = cli11
+	depends = git
+	depends = github-cli
+	depends = readline
+	depends = bat
+	source = dotty-0.6.7.tar.gz::https://github.com/Monjaris/dotty/archive/refs/tags/v0.6.7.tar.gz
+	sha256sums = 2c3e58d55c7c7fcdc333ceeca64530699249ab3a2107fe831d93b15cc97fd391
+
+pkgname = dotty

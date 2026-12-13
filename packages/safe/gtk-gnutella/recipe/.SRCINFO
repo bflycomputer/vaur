@@ -1,0 +1,17 @@
+pkgbase = gtk-gnutella
+	pkgdesc = A Gnutella server/client
+	pkgver = 1.3.1
+	pkgrel = 1
+	url = https://github.com/gtk-gnutella/gtk-gnutella
+	arch = i686
+	arch = x86_64
+	license = GPL
+	makedepends = pkg-config
+	depends = gtk2
+	depends = glib2
+	depends = desktop-file-utils
+	options = !lto
+	source = https://github.com/gtk-gnutella/gtk-gnutella/archive/refs/tags/v1.3.1.tar.gz
+	sha512sums = 87891d1454fc363873be1b0dd9cac7eade0092293e00de0adb3c6c547abf233afe1ee07b6dac3e424ae9a0b9d5f7f313e67f794c3a1f6229501450c31c149232
+
+pkgname = gtk-gnutella

@@ -1,0 +1,20 @@
+pkgbase = python-avro
+	pkgdesc = Avro is a serialization and RPC framework.
+	pkgver = 1.12.1
+	pkgrel = 1
+	url = https://avro.apache.org/
+	arch = any
+	license = Apache-2.0
+	makedepends = python-build
+	makedepends = python-installer
+	makedepends = python-setuptools
+	makedepends = python-wheel
+	depends = python
+	depends = python-zstandard
+	depends = python-snappy
+	depends = python-typing_extensions
+	noextract = python-avro-1.12.1.tar.gz
+	source = python-avro-1.12.1.tar.gz::https://files.pythonhosted.org/packages/source/a/avro/avro-1.12.1.tar.gz
+	b2sums = 7dc2be339d3cb10e593f76e08f2b9bed761b133d4f759d58b6703f543996dae5ba80b3bee82e7ac8c4e7a3f7118d746e7ab3e65fb5e7da7d6d42a1ed25848c45
+
+pkgname = python-avro

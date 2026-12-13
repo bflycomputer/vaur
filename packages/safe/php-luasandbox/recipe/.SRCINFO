@@ -1,0 +1,14 @@
+pkgbase = php-luasandbox
+	pkgdesc = PHP extension that provides a sandboxed environment to run Lua scripts in
+	pkgver = 4.1.3
+	pkgrel = 1
+	url = https://www.mediawiki.org/wiki/LuaSandbox
+	arch = x86_64
+	license = MIT
+	depends = php
+	depends = lua51
+	backup = etc/php/conf.d/luasandbox.ini
+	source = php-luasandbox-4.1.3.tar.gz::https://github.com/wikimedia/mediawiki-php-luasandbox/archive/refs/tags/4.1.3.tar.gz
+	sha256sums = b373705508fa3fe5a6f09c05c223b7c281dd29069b34b4f0e57ca30301ab01d8
+
+pkgname = php-luasandbox

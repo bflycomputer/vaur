@@ -1,0 +1,17 @@
+pkgbase = retrom-bin
+	pkgdesc = Your own private cloud game-library service (prebuilt binary)
+	pkgver = 0.8.4
+	pkgrel = 1
+	url = https://github.com/JMBeresford/retrom
+	arch = x86_64
+	license = GPL-3.0-or-later
+	depends = webkit2gtk-4.1
+	depends = gtk3
+	provides = retrom
+	conflicts = retrom
+	conflicts = retrom-git
+	options = !strip
+	source = retrom-bin-0.8.4.deb::https://github.com/JMBeresford/retrom/releases/download/v0.8.4/Retrom_0.8.4_amd64.deb
+	sha256sums = b4c0b6d78bdea45b486be6b0f85d9bcbedf8be7fef246090ef65d4323e19fc64
+
+pkgname = retrom-bin

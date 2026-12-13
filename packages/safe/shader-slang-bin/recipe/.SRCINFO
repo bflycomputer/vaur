@@ -1,0 +1,17 @@
+pkgbase = shader-slang-bin
+	pkgdesc = Shading language that makes it easier to build and maintain large shader codebases in a modular and extensible fashion
+	pkgver = 2026.20
+	pkgrel = 1
+	url = https://github.com/shader-slang/slang
+	arch = x86_64
+	arch = aarch64
+	license = MIT
+	depends = glslang
+	provides = shader-slang
+	conflicts = shader-slang
+	conflicts = shader-slang-git
+	options = !debug
+	source = https://github.com/shader-slang/slang/releases/download/v2026.20/slang-2026.20-linux-x86_64.tar.gz
+	sha256sums = e863e568c204810d6e8bc31852f056aef6763c55ea9925db2db7affa060347c9
+
+pkgname = shader-slang-bin

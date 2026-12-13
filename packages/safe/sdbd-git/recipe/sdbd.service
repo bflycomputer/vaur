@@ -1,0 +1,14 @@
+[Unit]
+Description=Simple Debug Bridge Server
+
+[Service]
+Type=simple
+User=root
+Group=root
+ExecStart=/usr/bin/sdbd
+RemainAfterExit=yes
+Restart=always
+RestartSec=10
+
+[Install]
+WantedBy=multi-user.target

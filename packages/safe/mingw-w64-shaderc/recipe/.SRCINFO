@@ -1,0 +1,20 @@
+pkgbase = mingw-w64-shaderc
+	pkgdesc = Collection of tools, libraries and tests for shader compilation (mingw-w64)
+	pkgver = 2026.5
+	pkgrel = 1
+	url = https://github.com/google/shaderc
+	arch = any
+	license = Apache-2.0
+	makedepends = mingw-w64-cmake
+	makedepends = mingw-w64-spirv-headers
+	makedepends = mingw-w64-spirv-tools
+	makedepends = python
+	makedepends = ninja
+	depends = mingw-w64-glslang
+	options = !strip
+	options = !buildflags
+	options = staticlibs
+	source = shaderc-2026.5.tar.gz::https://github.com/google/shaderc/archive/v2026.5.tar.gz
+	sha256sums = 3fc77a44b18ab866009575675fb0cfd0c2953677d78d78e99b787f898c8b0d4b
+
+pkgname = mingw-w64-shaderc

@@ -1,0 +1,22 @@
+pkgbase = android-aarch64-xz
+	pkgdesc = Library and command line tools for XZ and LZMA compressed files (Android aarch64)
+	pkgver = 5.8.4
+	pkgrel = 1
+	url = https://tukaani.org/xz
+	arch = any
+	groups = android-xz
+	license = custom
+	license = GPL
+	license = LGPL
+	makedepends = android-configure
+	makedepends = android-sdk-build-tools
+	makedepends = po4a
+	depends = android-ndk
+	options = !strip
+	options = !buildflags
+	options = staticlibs
+	options = !emptydirs
+	source = https://github.com/tukaani-project/xz/archive/refs/tags/v5.8.4.tar.gz
+	md5sums = 07a474428e41aad067567005ccede2b7
+
+pkgname = android-aarch64-xz

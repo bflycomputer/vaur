@@ -1,0 +1,22 @@
+pkgbase = baml
+	pkgdesc = BAML wrapper - toolchain manager and launcher (built from source)
+	pkgver = 0.4.2
+	pkgrel = 1
+	url = https://github.com/BoundaryML/baml
+	arch = x86_64
+	arch = aarch64
+	license = Apache-2.0
+	options = !strip
+	options = !lto
+	options = !debug
+	makedepends = rust
+	makedepends = cargo
+	makedepends = cmake
+	makedepends = gcc
+	makedepends = python
+	source = baml-0.4.2.tar.gz::https://github.com/BoundaryML/baml/archive/refs/tags/baml-wrapper-0.4.2.tar.gz
+	sha256sums = d6b8dcf8202e2ce4d523f2680b26e30aae0b12cd8e4d0007675b9c9f44ce0dc9
+	provides = baml
+	conflicts = baml-bin
+
+pkgname = baml

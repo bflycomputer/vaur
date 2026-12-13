@@ -1,0 +1,19 @@
+pkgbase = pipemixer-git
+	pkgdesc = TUI volume control app for pipewire
+	pkgver = 0.4.2.r385.6819903
+	pkgrel = 1
+	url = https://github.com/heather7283/pipemixer
+	arch = x86_64
+	license = GPL-3.0-or-later
+	makedepends = git
+	makedepends = meson
+	depends = glibc
+	depends = libinih
+	depends = libpipewire
+	depends = ncurses
+	provides = pipemixer=0.4.2.r385.6819903
+	conflicts = pipemixer
+	source = git+https://github.com/heather7283/pipemixer.git
+	sha256sums = SKIP
+
+pkgname = pipemixer-git

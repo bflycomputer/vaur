@@ -1,0 +1,26 @@
+pkgbase = ely-tree-bin
+	pkgdesc = ElyTree, part of Ely Office - Git client (prebuilt upstream package)
+	pkgver = 0.1.16
+	pkgrel = 1
+	url = https://github.com/ELY-Open-Source/ElyOffice
+	arch = x86_64
+	license = MIT
+	depends = curl
+	depends = expat
+	depends = glibc
+	depends = libgcc
+	depends = libxcb
+	depends = openssl
+	depends = vulkan-icd-loader
+	depends = wayland
+	depends = zlib
+	provides = ely-tree
+	conflicts = ely-tree
+	options = !strip
+	options = !debug
+	source = LICENSE::https://github.com/ELY-Open-Source/ElyOffice/raw/v0.1.16/LICENSE
+	sha256sums = 6f90eb4b2f3d6354ac31cdf330a711d9e43d8c95b968dc046f49443db956b2c1
+	source_x86_64 = ely-tree-0.1.16-1-x86_64.pkg.tar.zst::https://github.com/ELY-Open-Source/ElyOffice/releases/download/v0.1.16/ely-tree-0.1.16-1-x86_64.pkg.tar.zst
+	sha256sums_x86_64 = a19d264a7d4808cbc70e08cba8b35bc34649775880ecf470ce7817965e56a515
+
+pkgname = ely-tree-bin

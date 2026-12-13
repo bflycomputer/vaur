@@ -1,0 +1,16 @@
+pkgbase = wiki-go
+	pkgdesc = A modern, feature-rich, databaseless flat-file wiki platform
+	pkgver = 1.8.11
+	pkgrel = 2
+	url = https://github.com/leomoon-studios/wiki-go
+	changelog = wiki-go.changelog
+	arch = aarch64
+	arch = x86_64
+	license = GPL-3.0-or-later
+	makedepends = go
+	depends = glibc
+	optdepends = python: needed to run the notion-to-wikigo script
+	source = wiki-go-1.8.11.tar.gz::https://github.com/leomoon-studios/wiki-go/archive/refs/tags/v1.8.11.tar.gz
+	sha256sums = 39fb86ea43fbe51624da33d673666eb148c574dc81c1025e9e9cf82ec9b581a7
+
+pkgname = wiki-go

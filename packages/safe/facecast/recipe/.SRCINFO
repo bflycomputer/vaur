@@ -1,0 +1,19 @@
+pkgbase = facecast
+	pkgdesc = Mirror your desktop to a phone in a Google Cardboard headset (SBS VR, lens correction, audio, wired mode)
+	pkgver = 0.1.1
+	pkgrel = 1
+	url = https://github.com/ieatfood314/facecast
+	arch = any
+	license = MIT
+	depends = python
+	depends = bash
+	depends = curl
+	depends = iproute2
+	depends = networkmanager
+	depends = xdg-utils
+	optdepends = android-tools: enable tethering and open the viewer on the phone automatically
+	optdepends = qrencode: show the viewer URL as a QR code
+	source = facecast-0.1.1.tar.gz::https://github.com/ieatfood314/facecast/archive/refs/tags/v0.1.1.tar.gz
+	sha256sums = 6a9bf9611a91a3e85195bed8f37ae2ff991fdf8ae7e34eecac79dc3168633715
+
+pkgname = facecast

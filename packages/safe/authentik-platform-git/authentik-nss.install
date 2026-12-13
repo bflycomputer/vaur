@@ -1,5 +1,0 @@
-post_install() {
-  cat << EOF
-  Edit etc/nsswitch.conf to include authentik for passwd, group and shadow.
-EOF
-}

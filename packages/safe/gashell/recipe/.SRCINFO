@@ -1,0 +1,18 @@
+pkgbase = gashell
+	pkgdesc = A bash script that generates and securely manages/stores Google Authenticator codes.
+	pkgver = 1.0
+	pkgrel = 1
+	url = https://github.com/DDoctorzeus/GAShell
+	arch = x86_64
+	arch = i686
+	license = GNU V3
+	depends = sed
+	depends = oath-toolkit
+	depends = openssl
+	depends = zbar
+	depends = curl
+	provides = gashell
+	source = https://github.com/DDoctorzeus/GAShell/archive/1.0.tar.gz
+	sha256sums = 1b1c389ffe7db6c82303f854f5127643de4aad818af3e84b0cb050b5c1498ae8
+
+pkgname = gashell

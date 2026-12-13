@@ -1,0 +1,17 @@
+pkgbase = mobsh
+	pkgdesc = Fast git handover for remote mob programming
+	pkgver = 5.4.4
+	pkgrel = 1
+	url = https://github.com/remotemobprogramming/mob
+	arch = x86_64
+	arch = i686
+	license = MIT
+	makedepends = go
+	depends = git
+	optdepends = espeak-ng-espeak: Multi-lingual software speech synthesizer
+	optdepends = mbrola-voices-us1: An American English female voice for the MBROLA synthesizer
+	conflicts = mob
+	source = mobsh-5.4.4.tar.gz::https://github.com/remotemobprogramming/mob/archive/5.4.4.tar.gz
+	sha256sums = 1a55de8b278885b57347e3cadcb498b5d24b83f6e8299d867782294586b6b91a
+
+pkgname = mobsh

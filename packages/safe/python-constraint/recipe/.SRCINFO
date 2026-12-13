@@ -1,0 +1,21 @@
+pkgbase = python-constraint
+	pkgdesc = Module to solve Constraint Solving Problems (CSP) over finite domain
+	pkgver = 2.9.0
+	pkgrel = 1
+	url = https://github.com/python-constraint/python-constraint
+	arch = x86_64
+	license = BSD-2-Clause
+	checkdepends = python-pytest
+	checkdepends = python-tomli
+	makedepends = git
+	makedepends = python-build
+	makedepends = python-installer
+	makedepends = python-poetry-core
+	makedepends = python-setuptools
+	makedepends = python-wheel
+	depends = cython
+	depends = python
+	source = python-constraint::git+https://github.com/python-constraint/python-constraint#tag=2.9.0
+	b2sums = c1b244e1eedba03db1b6de4e6d7f486f62dd7972e7fb070d1d4ecd76edd20de55d59cb644a87606c05588ca9d84682952e48d25823cb019c6e21178d599e475a
+
+pkgname = python-constraint

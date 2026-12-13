@@ -1,8 +1,0 @@
-# Upstream publishes a GitHub release only after the GitHub Actions pipeline has
-# built, signed and uploaded every asset (Jubbio.deb included), so a new
-# release here always has its .deb ready.
-["jubbio-bin"]
-source = "github"
-github = "jubbio/jubbio"
-use_latest_release = true
-prefix = "v"

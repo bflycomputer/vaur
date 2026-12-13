@@ -1,0 +1,20 @@
+pkgbase = fend-bin
+	pkgdesc = Arbitrary-precision unit-aware calculator
+	pkgver = 1.5.9
+	pkgrel = 1
+	url = https://github.com/printfn/fend
+	arch = x86_64
+	arch = aarch64
+	license = MIT
+	provides = fend
+	conflicts = fend
+	source = fend-bin-1.5.9-LICENSE::https://raw.githubusercontent.com/printfn/fend/v1.5.9/LICENSE.md
+	source = fend-bin-1.5.9-fend.1::https://github.com/printfn/fend/releases/download/v1.5.9/fend.1
+	sha256sums = d39a21ed70fb553856f6d7e74fee4332261069502ae32ab9ac13b49d147696f7
+	sha256sums = 913d927f91ba39dc415d8467c0a313a31dc9b0c278039eb7989abbe0956bc2e3
+	source_x86_64 = fend-bin-1.5.9-x86_64.tar.gz::https://github.com/printfn/fend/releases/download/v1.5.9/fend-1.5.9-linux-x86_64-gnu.zip
+	sha256sums_x86_64 = 6688224dc54dc8619742eef053e0764087194267714e78af7218c9a3682ad93a
+	source_aarch64 = fend-bin-1.5.9-aarch64.tar.gz::https://github.com/printfn/fend/releases/download/v1.5.9/fend-1.5.9-linux-aarch64-gnu.zip
+	sha256sums_aarch64 = 672ba294c8988698ffc7cc689e6f0a35a9b19a1b53aa166c8bde0c76242bac70
+
+pkgname = fend-bin

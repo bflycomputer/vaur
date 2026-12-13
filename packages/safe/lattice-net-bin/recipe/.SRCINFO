@@ -1,0 +1,19 @@
+pkgbase = lattice-net-bin
+	pkgdesc = Peer-to-peer web protocol CLI and daemon (prebuilt release)
+	pkgver = 0.1.15
+	pkgrel = 1
+	url = https://github.com/fordz0/lattice
+	install = lattice-net-bin.install
+	arch = x86_64
+	license = GPL3
+	depends = glibc
+	depends = gcc-libs
+	depends = systemd
+	provides = lattice-net
+	conflicts = lattice-net
+	conflicts = lattice-net-git
+	options = !debug
+	source = https://github.com/fordz0/lattice/releases/download/lattice-v0.1.15/lattice-linux-x86_64.tar.gz
+	sha256sums = 89251414ce5b0aa4fe43cccd13ab0993b562aff5fc610100474990d79a7891de
+
+pkgname = lattice-net-bin

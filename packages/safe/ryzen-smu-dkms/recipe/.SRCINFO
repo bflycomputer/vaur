@@ -1,0 +1,15 @@
+pkgbase = ryzen-smu-dkms
+	pkgdesc = Provisioning tools for the optional ryzen_smu DKMS module (RamSleuth live AMD subtimings)
+	pkgver = 1.0
+	pkgrel = 24
+	url = https://github.com/MadGoatHaz/RamSleuth
+	arch = x86_64
+	license = MIT
+	license = GPL-2.0-only
+	depends = dkms
+	conflicts = ramsleuth
+	conflicts = ramsleuth-bin
+	source = ramsleuth::git+https://github.com/MadGoatHaz/RamSleuth.git#commit=33857e63baa54e5d6400c74a1b50495434083805
+	sha256sums = 556a9c4c056903929328cfc4a19075f1b7ef07b2527adcadbf37a7fefbf70329
+
+pkgname = ryzen-smu-dkms

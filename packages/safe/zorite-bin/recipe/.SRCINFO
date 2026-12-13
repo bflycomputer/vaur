@@ -1,0 +1,26 @@
+pkgbase = zorite-bin
+	pkgdesc = A local-first outliner and daily-journal note app (Logseq-style).
+	pkgver = 0.15.0
+	pkgrel = 1
+	url = https://github.com/packetThrower/zorite
+	arch = x86_64
+	arch = aarch64
+	license = GPL-3.0-or-later
+	depends = libxkbcommon
+	depends = libxkbcommon-x11
+	depends = wayland
+	depends = libx11
+	depends = libxcb
+	depends = xcb-util-cursor
+	depends = fontconfig
+	depends = freetype2
+	provides = zorite
+	conflicts = zorite
+	options = !strip
+	options = !debug
+	source_x86_64 = https://github.com/packetThrower/zorite/releases/download/v0.15.0/zorite-0.15.0-1-x86_64.pkg.tar.zst
+	sha256sums_x86_64 = 0df54628e5709e5e00f1cdff849641e937f57fdb55dba2e7ebeb81d70aa19f8c
+	source_aarch64 = https://github.com/packetThrower/zorite/releases/download/v0.15.0/zorite-0.15.0-1-aarch64.pkg.tar.zst
+	sha256sums_aarch64 = b0d5a0e163f58f99d33f50cce464287b0eaeee8878e0751e21662952daa14525
+
+pkgname = zorite-bin

@@ -1,0 +1,7 @@
+post_install() {
+    bash yt-setup.sh
+}
+
+post_upgrade() {
+    post_install
+}

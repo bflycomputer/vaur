@@ -1,0 +1,26 @@
+pkgbase = mtkclient
+	pkgdesc = Unofficial MTK reverse engineering and flash tool
+	pkgver = 2.1.4.1
+	pkgrel = 2
+	url = https://github.com/bkerler/mtkclient
+	arch = any
+	license = GPL-3.0-only
+	makedepends = git
+	makedepends = python-build
+	makedepends = python-hatchling
+	makedepends = python-installer
+	makedepends = python-wheel
+	depends = pyside6
+	depends = python
+	depends = python-capstone
+	depends = python-colorama
+	depends = python-fusepy
+	depends = python-keystone
+	depends = python-pycryptodomex
+	depends = python-pyserial
+	depends = python-pyusb
+	optdepends = android-udev: ADB/Fastboot support
+	source = mtkclient::git+https://github.com/bkerler/mtkclient.git#commit=5a863eece86fcaa97cb8325cf747e0aae3c307e4
+	sha256sums = SKIP
+
+pkgname = mtkclient

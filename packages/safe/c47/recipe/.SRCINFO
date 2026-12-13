@@ -1,0 +1,39 @@
+pkgbase = c47
+	pkgdesc = Emulator for the C47 pocket calculator
+	pkgver = 00.109.05.00b2
+	pkgrel = 1
+	url = https://47calc.com
+	arch = x86_64
+	license = GPL-3.0-or-later
+	makedepends = meson
+	makedepends = python-sphinx
+	makedepends = doxygen
+	makedepends = python-breathe
+	makedepends = xlsxio
+	makedepends = gendesk
+	makedepends = icoutils
+	makedepends = git
+	depends = glibc
+	depends = gtk3
+	depends = hicolor-icon-theme
+	depends = bash
+	depends = python
+	depends = cairo
+	depends = libpulse
+	depends = glib2
+	depends = gmp
+	depends = python-fonttools
+	depends = libgcc
+	source = git+https://gitlab.com/rpncalculators/c43.git#tag=00.109.05.00b2
+	source = git+https://github.com/swissmicros/DMCP_SDK.git
+	source = git+https://github.com/swissmicros/DMCP5_SDK.git
+	source = git+https://github.com/msteveb/jimtcl.git
+	sha256sums = 15f00ec3176eb0877e9c4a8ec894fdbe132561f5c8a330b7f35a8108a0c29caa
+	sha256sums = SKIP
+	sha256sums = SKIP
+	sha256sums = SKIP
+
+pkgname = c47
+
+pkgname = r47
+	pkgdesc = Emulator for the R47 pocket calculator

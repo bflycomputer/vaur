@@ -1,7 +1,0 @@
-# Override this file with a modified version in /etc/tmpfiles.d/
-d /etc/recyclarr 0755 recyclarr media
-Z /etc/recyclarr - recyclarr media
-d /var/lib/recyclarr 0755 recyclarr media
-Z /var/lib/recyclarr - recyclarr media
-d /var/cache/recyclarr 0755 recyclarr media
-Z /var/cache/recyclarr - recyclarr media

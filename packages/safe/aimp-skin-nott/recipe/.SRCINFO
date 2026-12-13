@@ -1,0 +1,17 @@
+pkgbase = aimp-skin-nott
+	pkgdesc = AIMP skin: Nott v1.1 (by Zigar)
+	pkgver = 20261014
+	pkgrel = 1
+	url = https://github.com/badcast/aimpskins
+	arch = any
+	license = custom
+	groups = AIMP_Skins
+	makedepends = libarchive
+	depends = aimp
+	noextract = aimp-skin-nott-649.archive
+	options = !strip
+	options = !debug
+	source = aimp-skin-nott-649.archive::https://aimp.ru/?do=catalog.download&id=649
+	sha256sums = SKIP
+
+pkgname = aimp-skin-nott

@@ -1,0 +1,20 @@
+pkgbase = python-amazon.ion
+	pkgdesc = A Python implementation of Amazon Ion
+	pkgver = 0.16.1
+	pkgrel = 1
+	url = https://amzn.github.io/ion-docs/
+	arch = x86_64
+	license = Apache-2.0
+	makedepends = cmake
+	makedepends = git
+	makedepends = python-build
+	makedepends = python-installer
+	makedepends = python-wheel
+	makedepends = python-py-build-cmake
+	depends = python
+	source = git+https://github.com/amazon-ion/ion-python.git#tag=v0.16.1
+	source = git+https://github.com/amazon-ion/ion-c.git
+	b2sums = 91858e56767a5e873e37ca9a250038b35257f9d765f1092b550c2101d214e7e4dbf51a359feed5c8f8b6589baf9aedf79c95d3064124cabf8f6ffd6f64981179
+	b2sums = SKIP
+
+pkgname = python-amazon.ion

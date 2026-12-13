@@ -1,0 +1,18 @@
+pkgbase = sysc-clipboard
+	pkgdesc = Encrypted clipboard history daemon for sysc-shell
+	pkgver = 0.1.4
+	pkgrel = 1
+	url = https://github.com/Nomadcxx/sysc-clipboard
+	install = sysc-clipboard.install
+	arch = x86_64
+	arch = aarch64
+	license = BSD-3-Clause
+	makedepends = go>=1.26.4
+	depends = systemd
+	optdepends = gnome-keyring: Secret Service for encrypted persistence
+	optdepends = keepassxc: alternative Secret Service provider
+	optdepends = sysc-shell: clipboard history panel
+	source = sysc-clipboard-0.1.4.tar.gz::https://github.com/Nomadcxx/sysc-clipboard/archive/refs/tags/v0.1.4.tar.gz
+	sha256sums = 45f8bbf46715c5894c894dbeacdf2838fecc7db06cae8ca3a0e2ba03ad884c78
+
+pkgname = sysc-clipboard

@@ -1,0 +1,16 @@
+pkgbase = gpk-bin
+	pkgdesc = TUI dashboard that unifies 34 package managers into one searchable view
+	pkgver = 0.7.1
+	pkgrel = 1
+	url = https://github.com/neur0map/glazepkg
+	arch = x86_64
+	arch = aarch64
+	license = GPL-3.0-or-later
+	provides = gpk
+	conflicts = gpk
+	source_x86_64 = https://github.com/neur0map/glazepkg/releases/download/v0.7.1/gpk-linux-amd64
+	sha256sums_x86_64 = 437da45f4b2ce5621ae1b24cb53bb6ef74482b5ffe4580154af831c72012cf9a
+	source_aarch64 = https://github.com/neur0map/glazepkg/releases/download/v0.7.1/gpk-linux-arm64
+	sha256sums_aarch64 = 0522c791610fdab046fa6f8b142caaeccc9c6da72798941a7ba41d8c72a2a981
+
+pkgname = gpk-bin

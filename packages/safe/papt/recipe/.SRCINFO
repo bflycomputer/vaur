@@ -1,0 +1,16 @@
+pkgbase = papt
+	pkgdesc = A wrapper for pacman with apt-like syntax. Simple package management for Arch Linux.
+	pkgver = 0.9.6.1
+	pkgrel = 1
+	url = https://github.com/MarkGMX8X/papt
+	arch = any
+	license = GPL-3.0-only
+	depends = python
+	depends = pacman
+	provides = papt
+	conflicts = papt2
+	conflicts = papt3
+	source = papt-0.9.6.1.tar.gz::https://github.com/MarkGMX8X/papt/archive/refs/tags/0.9.6.1.tar.gz
+	sha256sums = a5bbf9ff02d2d7da102f165a610662e5f664293d90117fe677b04109c8cbca27
+
+pkgname = papt

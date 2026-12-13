@@ -1,0 +1,17 @@
+pkgbase = pipewire-web-remote
+	pkgdesc = A remote control web interface for PipeWire audio systems
+	pkgver = 0.2.1
+	pkgrel = 1
+	url = https://github.com/oudeis01/pipewire-web-remote
+	install = pipewire-web-remote.install
+	arch = x86_64
+	license = MIT
+	makedepends = cargo
+	makedepends = pkgconf
+	makedepends = clang
+	depends = pipewire
+	depends = wireplumber
+	source = pipewire-web-remote-0.2.1.tar.gz::https://github.com/oudeis01/pipewire-web-remote/archive/refs/tags/v0.2.1.tar.gz
+	sha256sums = 20bf5c086ac483cf9161be81ef47e1a1abcb1575ba88046710c134455feab94e
+
+pkgname = pipewire-web-remote

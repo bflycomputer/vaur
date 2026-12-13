@@ -1,0 +1,17 @@
+pkgbase = aimp-skin-mp3-remix-player
+	pkgdesc = AIMP skin: MP3 Remix Player v2.5 (by memo-se)
+	pkgver = 20261014
+	pkgrel = 1
+	url = https://github.com/badcast/aimpskins
+	arch = any
+	license = custom
+	groups = AIMP_Skins
+	makedepends = libarchive
+	depends = aimp
+	noextract = aimp-skin-mp3-remix-player-619.archive
+	options = !strip
+	options = !debug
+	source = aimp-skin-mp3-remix-player-619.archive::https://aimp.ru/?do=catalog.download&id=619
+	sha256sums = SKIP
+
+pkgname = aimp-skin-mp3-remix-player

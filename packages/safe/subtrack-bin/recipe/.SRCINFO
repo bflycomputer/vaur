@@ -1,0 +1,17 @@
+pkgbase = subtrack-bin
+	pkgdesc = Subscription tracking and reminder application.(Prebuilt version.Use system-wide electron)
+	pkgver = 1.1.1
+	pkgrel = 1
+	url = https://github.com/jin-taiyu/SubTrack
+	arch = x86_64
+	license = LicenseRef-unknown
+	makedepends = asar
+	depends = electron28
+	provides = subtrack=1.1.1
+	conflicts = subtrack
+	source = subtrack-1.1.1-x86_64.AppImage::https://github.com/jin-taiyu/SubTrack/releases/download/v1.1.1/SubTrack-1.1.1.AppImage
+	source = subtrack.sh
+	sha256sums = 0dd63f2f49bf9df2f60ead1e27cfe235ebd370887584849b9e22d371f5a096a1
+	sha256sums = 31ad33b633744f5361abd964be306cea53ae1050e760c787115f7eca60045ae6
+
+pkgname = subtrack-bin

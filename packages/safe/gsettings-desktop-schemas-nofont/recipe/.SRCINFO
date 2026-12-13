@@ -1,0 +1,21 @@
+pkgbase = gsettings-desktop-schemas-nofont
+	pkgdesc = Shared GSettings schemas for the desktop, patched to drop font dependencies
+	pkgver = 51.0
+	pkgrel = 1
+	url = https://gitlab.gnome.org/GNOME/gsettings-desktop-schemas
+	arch = any
+	license = LGPL-2.1-or-later
+	makedepends = git
+	makedepends = glib2-devel
+	makedepends = gobject-introspection
+	makedepends = meson
+	depends = dconf
+	depends = gsettings-system-schemas
+	provides = gsettings-desktop-schemas
+	conflicts = gsettings-desktop-schemas
+	source = gsettings-desktop-schemas-nofont::git+https://gitlab.gnome.org/GNOME/gsettings-desktop-schemas.git#tag=51.0
+	source = 0001-Revert-default-font.patch
+	sha256sums = cc85ec0b94215eee8481ca3cfeefbe57ab776d96ebad85911c98c6d22ac577bd
+	sha256sums = 25972f235f5e47c9e8208370bdbefeb3a53409a0ad33ffd3f27ac4d8766d2f1f
+
+pkgname = gsettings-desktop-schemas-nofont

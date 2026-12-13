@@ -1,0 +1,20 @@
+pkgbase = omnidotdev-terminal
+	pkgdesc = GPU-accelerated terminal emulator built to run everywhere
+	pkgver = 0.4.6
+	pkgrel = 1
+	url = https://terminal.omni.dev
+	arch = x86_64
+	license = Apache-2.0
+	makedepends = cargo
+	makedepends = cmake
+	makedepends = ncurses
+	makedepends = python
+	makedepends = wasm-bindgen-cli
+	depends = fontconfig
+	depends = freetype2
+	depends = libxkbcommon
+	depends = wayland
+	source = https://github.com/omnidotdev/terminal/archive/v0.4.6.tar.gz
+	sha256sums = 7ed47d30986f74ad88dd9e285eed905518b2dcdf4640d116f1b029614c1a15d2
+
+pkgname = omnidotdev-terminal

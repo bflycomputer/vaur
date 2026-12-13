@@ -1,0 +1,32 @@
+pkgbase = yacreader
+	pkgdesc = Comic reader for cross-platform reading and managing your digital comic collection.
+	pkgver = 10.5.1
+	pkgrel = 1
+	url = http://www.yacreader.com
+	install = yacreader.install
+	arch = i686
+	arch = x86_64
+	license = GPL-3.0-only
+	makedepends = qt6-tools
+	makedepends = cmake
+	makedepends = ninja
+	depends = qt6-base
+	depends = qt6-multimedia
+	depends = qt6-declarative
+	depends = qt6-svg
+	depends = qt6-imageformats
+	depends = qt6-speech
+	depends = qt6-5compat
+	depends = hicolor-icon-theme
+	depends = libpdfium-nojs
+	conflicts = yacreader-bin
+	conflicts = yacreaderlibraryserver-standalone
+	conflicts = yacreader-git
+	source = https://github.com/YACReader/yacreader/releases/download/10.5.1/yacreader-10.5.1-src.tar.xz
+	sha256sums = 21294e0020f3e8715f2ca9d27b1514688e6cdbb0e2b0a000a0a678bdb672dcc5
+
+pkgname = yacreader
+
+pkgname = yacreaderlibraryserver
+	pkgdesc = Headless YACReaderLibrary server for use with YACReader for iOS.
+	install = yacreaderlibraryserver.install

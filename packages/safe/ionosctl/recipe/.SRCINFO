@@ -1,0 +1,19 @@
+pkgbase = ionosctl
+	pkgdesc = IONOS Cloud CLI
+	pkgver = 6.10.5
+	pkgrel = 1
+	url = https://github.com/ionos-cloud/ionosctl
+	arch = x86_64
+	arch = i686
+	arch = aarch64
+	arch = arm
+	arch = armv6h
+	arch = armv7h
+	license = Apache-2.0
+	makedepends = go
+	makedepends = git
+	depends = glibc
+	source = https://github.com/ionos-cloud/ionosctl/archive/v6.10.5/ionosctl-6.10.5.tar.gz
+	sha256sums = a457cf161b1879b5a017fe23bb8be84c8e05067f74a84f7448d0c07dd0b1c3b6
+
+pkgname = ionosctl

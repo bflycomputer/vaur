@@ -1,0 +1,20 @@
+pkgbase = keystone-osk
+	pkgdesc = Practical on-screen keyboard for Linux desktops
+	pkgver = 0.10.0
+	pkgrel = 1
+	url = https://github.com/svan71/keystone-osk
+	arch = any
+	license = GPL-3.0-or-later
+	checkdepends = python-pytest
+	makedepends = python-build
+	makedepends = python-installer
+	makedepends = python-setuptools
+	makedepends = python-wheel
+	depends = python
+	depends = pyside6
+	depends = hicolor-icon-theme
+	optdepends = gnome-shell-extension-appindicator: top-bar tray icon on GNOME
+	source = keystone-osk-0.10.0.tar.gz::https://github.com/svan71/keystone-osk/archive/refs/tags/v0.10.0.tar.gz
+	sha256sums = 2e698b0fa862e22b4371d34a3426ea79e06202100870e4d8ce0dc13075f1195d
+
+pkgname = keystone-osk

@@ -1,0 +1,22 @@
+pkgbase = simplex-chat
+	pkgdesc = The first messaging network operating without user identifiers of any kind (CLI client)
+	pkgver = 7.1.5
+	pkgrel = 1
+	url = https://github.com/simplex-chat/simplex-chat
+	arch = x86_64
+	license = AGPL-3.0-only
+	makedepends = ghcup-hs-bin
+	makedepends = git
+	makedepends = pkgconf
+	depends = ca-certificates
+	depends = gmp
+	depends = openssl
+	depends = zlib
+	conflicts = simplex-chat-bin
+	conflicts = simplex-chat-git
+	options = !lto
+	options = !debug
+	source = simplex-chat-7.1.5.tar.gz::https://github.com/simplex-chat/simplex-chat/archive/refs/tags/v7.1.5.tar.gz
+	sha256sums = f75c8ad86d9e4be8332f2f81c462d5ca37a6bed6a88c1bc236e9cb0163fb7a0e
+
+pkgname = simplex-chat

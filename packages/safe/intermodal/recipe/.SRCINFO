@@ -1,0 +1,17 @@
+pkgbase = intermodal
+	pkgdesc = User-friendly and featureful CLI BitTorrent metainfo utility, written in Rust
+	pkgver = 0.1.16
+	pkgrel = 1
+	url = https://github.com/casey/intermodal
+	arch = x86_64
+	license = custom:CC0
+	makedepends = cargo
+	makedepends = help2man
+	makedepends = libgit2
+	makedepends = libssh2
+	conflicts = intermodal-bin
+	options = !lto
+	source = intermodal-0.1.16.tar.gz::https://github.com/casey/intermodal/archive/v0.1.16.tar.gz
+	sha256sums = 3a072929379ddba929d85a579888ac51cf22e44897b7dc84af7612f49d3874d7
+
+pkgname = intermodal

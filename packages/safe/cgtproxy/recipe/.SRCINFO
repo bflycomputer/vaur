@@ -1,0 +1,14 @@
+pkgbase = cgtproxy
+	pkgdesc = A transparent proxy RULE manager written in go inspired by cgproxy.
+	pkgver = 0.4.1
+	pkgrel = 1
+	url = https://github.com/black-desk/cgtproxy
+	arch = x86_64
+	license = GPL-3.0-or-later AND MIT
+	makedepends = go
+	makedepends = git
+	depends = glibc
+	source = git+https://github.com/black-desk/cgtproxy#tag=v0.4.1
+	sha256sums = fd5e624d8085fb8890fc39435324b181ee6ebdc261f3778016a0550eb27ed80f
+
+pkgname = cgtproxy

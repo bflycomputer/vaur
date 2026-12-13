@@ -1,0 +1,25 @@
+pkgbase = python-pg8000
+	pkgdesc = Pure-Python PostgreSQL database driver, DB-API compatible
+	pkgver = 1.31.8
+	pkgrel = 1
+	url = https://codeberg.org/tlocke/pg8000
+	arch = any
+	license = BSD-3-Clause
+	checkdepends = python-pytest
+	checkdepends = python-pytest-mock
+	checkdepends = python-pytest-benchmark
+	checkdepends = python-pytz
+	checkdepends = postgresql
+	makedepends = git
+	makedepends = python-build
+	makedepends = python-installer
+	makedepends = python-hatchling
+	makedepends = python-versioningit
+	depends = python
+	depends = python-scramp
+	depends = python-dateutil
+	source = git+https://codeberg.org/tlocke/pg8000.git?signed#commit=0431f50d497a2715c1d809998b1d940d25dc0ea8
+	validpgpkeys = D5681B7EC7292511C4CC1450892B00AB699851E8
+	sha256sums = 7cf0f87a2f72dd94186c8f9d21819aa7bfed47e2560ce5e04163eb8ab91f9454
+
+pkgname = python-pg8000

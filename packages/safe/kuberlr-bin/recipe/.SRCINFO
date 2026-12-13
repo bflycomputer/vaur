@@ -1,0 +1,13 @@
+pkgbase = kuberlr-bin
+	pkgdesc = A tool that simplifies the management of multiple versions of kubectl
+	pkgver = 0.9.0
+	pkgrel = 1
+	url = https://github.com/flavio/kuberlr
+	arch = x86_64
+	license = Apache
+	provides = kubectl
+	conflicts = kubectl
+	source = kuberlr-bin-0.9.0.tar.gz::https://github.com/flavio/kuberlr/releases/download/v0.9.0/kuberlr_0.9.0_linux_amd64.tar.gz
+	b2sums = e0ce206631ba9f394a895ae01a3ec4e9946f0527653fed8c88eafe65120fb21a521c8094b9071f594d55b516d989f9633e258c2208fd51c9b4a0a7d984ea8a24
+
+pkgname = kuberlr-bin

@@ -1,0 +1,21 @@
+pkgbase = suisave
+	pkgdesc = Simple, declarative backup tool
+	pkgver = 0.3.1
+	pkgrel = 1
+	url = https://github.com/leogabac/suisave
+	arch = any
+	license = MIT
+	makedepends = python-build
+	makedepends = python-installer
+	makedepends = python-wheel
+	depends = python
+	depends = python-psutil
+	depends = python-rich
+	depends = python-tomlkit
+	depends = python-questionary
+	depends = python-desktop-notifier
+	depends = rsync
+	source = https://files.pythonhosted.org/packages/8f/66/bcd30636644f446bcdd57da822e6d673f9670b65063cac60612896c7526c/suisave-0.3.1.tar.gz
+	sha256sums = SKIP
+
+pkgname = suisave

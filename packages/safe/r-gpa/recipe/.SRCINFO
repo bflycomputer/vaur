@@ -1,0 +1,22 @@
+pkgbase = r-gpa
+	pkgdesc = GPA (Genetic analysis incorporating Pleiotropy and Annotation)
+	pkgver = 1.26.0
+	pkgrel = 1
+	url = https://bioconductor.org/packages/GPA
+	arch = x86_64
+	license = GPL
+	depends = r
+	depends = r-dt
+	depends = r-ggplot2
+	depends = r-ggrepel
+	depends = r-plyr
+	depends = r-rcpp
+	depends = r-shiny
+	depends = r-shinybs
+	depends = r-vegan
+	depends = make
+	optdepends = r-gpaexample
+	source = https://bioconductor.org/packages/release/bioc/src/contrib/GPA_1.26.0.tar.gz
+	sha256sums = 918ee76343ef7c75929dc0e62ddd370f2c47cfad59797531cbf452ea51296c2b
+
+pkgname = r-gpa

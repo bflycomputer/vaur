@@ -1,0 +1,17 @@
+pkgbase = hyprwave
+	pkgdesc = A sleek music control bar for Wayland compositors with MPRIS integration, audio visualizer, and 14 themes
+	pkgver = 1.0
+	pkgrel = 1
+	url = https://github.com/shantanubaddar/hyprwave
+	arch = x86_64
+	license = GPL-3.0-only
+	makedepends = make
+	makedepends = gcc
+	depends = gtk4
+	depends = gtk4-layer-shell
+	depends = libpulse
+	depends = glib-networking
+	source = hyprwave-1.0.tar.gz::https://github.com/shantanubaddar/hyprwave/archive/refs/tags/v1.0.tar.gz
+	sha256sums = 4c19e60887a897de3474fa7d5f4f3396cc423ac6a91254e12c1b3e2df1707900
+
+pkgname = hyprwave

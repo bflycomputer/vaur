@@ -1,0 +1,22 @@
+pkgbase = freeimagere-git
+	pkgdesc = Fork of freeimage (library project for developers who would like to support popular graphics image formats)
+	pkgver = 4.2
+	pkgrel = 4
+	url = https://github.com/agruzdev/FreeImageRe
+	arch = x86_64
+	license = GPL-2.0-only
+	license = GPL-3.0-only
+	license = LicenseRef-FreeImage
+	makedepends = git
+	makedepends = cmake
+	makedepends = nasm
+	depends = libheif
+	depends = openexr
+	depends = libpng
+	depends = libwebp
+	depends = libraw
+	conflicts = freeimage
+	source = freeimagere-git::git+https://github.com/agruzdev/FreeImageRe.git
+	sha512sums = SKIP
+
+pkgname = freeimagere-git

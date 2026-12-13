@@ -1,0 +1,18 @@
+pkgbase = ytsub
+	pkgdesc = A subscriptions only TUI Youtube client
+	pkgver = 0.11.0
+	pkgrel = 1
+	url = https://github.com/sarowish/ytsub
+	arch = x86_64
+	license = GPL-3.0-only
+	makedepends = cargo
+	depends = sqlite
+	optdepends = mpv: for playing videos,
+	optdepends = yt-dlp: for playing videos
+	provides = ytsub
+	conflicts = ytsub
+	options = !lto
+	source = ytsub-0.11.0.tar.gz::https://github.com/sarowish/ytsub/archive/refs/tags/v0.11.0.tar.gz
+	sha256sums = b9042efebc9ceb648d290e89245bc4e786176e66edc988186fab10f69a61c967
+
+pkgname = ytsub

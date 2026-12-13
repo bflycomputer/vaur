@@ -1,0 +1,17 @@
+pkgbase = aimp-skin-black-lineage-3
+	pkgdesc = AIMP skin: Black Lineage 3 2011-12-09 (by San4o)
+	pkgver = 20261014
+	pkgrel = 1
+	url = https://github.com/badcast/aimpskins
+	arch = any
+	license = custom
+	groups = AIMP_Skins
+	makedepends = libarchive
+	depends = aimp
+	noextract = aimp-skin-black-lineage-3-231.archive
+	options = !strip
+	options = !debug
+	source = aimp-skin-black-lineage-3-231.archive::https://aimp.ru/?do=catalog.download&id=231
+	sha256sums = SKIP
+
+pkgname = aimp-skin-black-lineage-3

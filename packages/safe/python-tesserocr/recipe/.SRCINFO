@@ -1,0 +1,23 @@
+pkgbase = python-tesserocr
+	pkgdesc = A simple, Pillow-friendly, Python wrapper around tesseract-ocr API using Cython
+	pkgver = 2.12.0
+	pkgrel = 1
+	url = https://github.com/sirfz/tesserocr
+	arch = x86_64
+	license = MIT
+	checkdepends = python-pillow
+	checkdepends = tesseract-data-osd
+	makedepends = cython>=3.1.8
+	makedepends = python-build
+	makedepends = python-installer
+	makedepends = python-setuptools
+	makedepends = python-wheel
+	depends = leptonica
+	depends = python
+	depends = tesseract
+	depends = tesseract-data-eng
+	optdepends = python-pillow: support PIL.Image objects
+	source = tesserocr-2.12.0.tar.gz::https://github.com/sirfz/tesserocr/archive/refs/tags/v2.12.0.tar.gz
+	b2sums = af93a9e26a06726dfe9c427dc7c0c6c1c075cd703b1651f7ba02c3bd95ef68b52f029d827be83c7c3a61280ca323b33ae2280181fbca5f0b6d996e85cc4fdf80
+
+pkgname = python-tesserocr

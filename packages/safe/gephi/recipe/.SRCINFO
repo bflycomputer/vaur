@@ -1,0 +1,18 @@
+pkgbase = gephi
+	pkgdesc = An interactive graph visualization and exploration platform
+	pkgver = 0.11.4
+	pkgrel = 1
+	url = https://gephi.org
+	arch = x86_64
+	license = CDDL-1.0 AND GPL-3.0-only
+	makedepends = gendesk
+	depends = java-runtime=17
+	depends = java-environment=17
+	depends = libxxf86vm
+	depends = libnet
+	depends = freetype2
+	options = !strip
+	source = https://github.com/gephi/gephi/releases/download/v0.11.4/gephi-0.11.4-linux-x64.tar.gz
+	b2sums = 3d245188a2e324ed246faa4fc3aa2d1be736e8abc7533a4788ba2d5b7f6437251607a97fd57823ced8d86fae57359335224d516598c81ec90c889f6a61e33403
+
+pkgname = gephi

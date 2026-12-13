@@ -1,0 +1,15 @@
+pkgbase = amifuse
+	pkgdesc = Native AMIGA filesystems on Linux with FUSE
+	pkgver = 0.5.0
+	pkgrel = 0
+	url = https://github.com/reinauer/amifuse
+	arch = x86_64
+	makedepends = git
+	depends = fuse
+	depends = python
+	depends = python-virtualenv
+	provides = amifuse=0.5.0
+	source = git+https://github.com/reinauer/amifuse.git#commit=30b5429843ac23c61076c61f15597ed8bdd3042f
+	sha256sums = 13bf0b8e5aa8976fc3772402f6b35adfe70c42677329139b750221c5a7c76431
+
+pkgname = amifuse

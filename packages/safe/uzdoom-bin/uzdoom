@@ -1,7 +1,0 @@
-#!/bin/bash
-
-# Always use bundled libs
-export LD_LIBRARY_PATH="/usr/lib/uzdoom:$LD_LIBRARY_PATH"
-
-# Launch uzdoom binary
-exec "/usr/share/uzdoom/uzdoom" "$@"

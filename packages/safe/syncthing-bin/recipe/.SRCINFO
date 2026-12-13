@@ -1,0 +1,25 @@
+pkgbase = syncthing-bin
+	pkgdesc = Open Source Continuous Replication / Cluster Synchronization Thing: binary.
+	pkgver = 2.2.0
+	pkgrel = 1
+	url = https://syncthing.net/
+	install = syncthing.install
+	arch = x86_64
+	arch = aarch64
+	arch = armv7h
+	arch = i686
+	license = MPL2
+	provides = syncthing=${pkgver}
+	conflicts = syncthing
+	source = syncthing-2.2.0.tar.gz::https://github.com/syncthing/syncthing/archive/refs/tags/v2.2.0.tar.gz
+	sha256sums = 53366a604eb942cb2a5b327912a6b94d70f9e47503503fbc5b045de2b6d307cb
+	source_x86_64 = https://github.com/syncthing/syncthing/releases/download/v2.2.0/syncthing-linux-amd64-v2.2.0.tar.gz
+	sha256sums_x86_64 = 7482a95771c7ac7adf1b59dd1c471ca11ab54387c35557a209d09a7b363dcda4
+	source_aarch64 = https://github.com/syncthing/syncthing/releases/download/v2.2.0/syncthing-linux-arm64-v2.2.0.tar.gz
+	sha256sums_aarch64 = b318c3e4952685cc339587a5039a704e5f6c74fe39dd734b5623306f83ae4a36
+	source_armv7h = https://github.com/syncthing/syncthing/releases/download/v2.2.0/syncthing-linux-arm-v2.2.0.tar.gz
+	sha256sums_armv7h = 0a847131e3e4f7667c4b4850c92efd89956252173e6b10a8c214cd1fbf5a02aa
+	source_i686 = https://github.com/syncthing/syncthing/releases/download/v2.2.0/syncthing-linux-386-v2.2.0.tar.gz
+	sha256sums_i686 = 730db9d91715ffe7248b71f37edf2c7db500e20ca04c272e5a7359a44d1ef8ee
+
+pkgname = syncthing-bin

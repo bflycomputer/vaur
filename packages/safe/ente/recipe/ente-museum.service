@@ -1,0 +1,15 @@
+[Unit]
+Description=Ente musem
+After=network.target
+After=postgresql.service
+
+[Service]
+User=ente
+Group=ente
+WorkingDirectory=/etc/ente
+Environment=USER=ente ENTE_DB_USER=postgres
+ExecStart=/usr/bin/museum
+Restart=always
+
+[Install]
+WantedBy=multi-user.target

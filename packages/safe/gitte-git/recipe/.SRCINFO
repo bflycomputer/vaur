@@ -1,0 +1,22 @@
+pkgbase = gitte-git
+	pkgdesc = A GTK4/libadwaita Git client for the GNOME desktop
+	pkgver = r274.g023ab14
+	pkgrel = 2
+	url = https://codeberg.org/ckruse/Gitte
+	arch = x86_64
+	arch = aarch64
+	license = AGPL-3.0-or-later
+	makedepends = cargo
+	makedepends = meson
+	makedepends = ninja
+	depends = git
+	depends = libgit2
+	depends = gtk4
+	depends = libadwaita
+	depends = glib2
+	provides = gitte
+	conflicts = gitte
+	source = git+https://codeberg.org/ckruse/Gitte.git
+	sha256sums = SKIP
+
+pkgname = gitte-git

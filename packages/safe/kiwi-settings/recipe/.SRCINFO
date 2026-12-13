@@ -1,0 +1,19 @@
+pkgbase = kiwi-settings
+	pkgdesc = Settings application for Kiwi Shell
+	pkgver = 0.2.0
+	pkgrel = 1
+	url = https://github.com/selimbucher/kiwi-settings
+	arch = any
+	license = GPL-3.0-or-later
+	makedepends = gobject-introspection
+	depends = gtk4
+	depends = libadwaita
+	depends = python
+	depends = python-gobject
+	depends = python-cairo
+	depends = imagemagick
+	optdepends = kiwi-shell: companion shell environment
+	source = kiwi-settings-0.2.0.tar.gz::https://github.com/selimbucher/kiwi-settings/archive/refs/tags/v0.2.0.tar.gz
+	sha256sums = 69a3939ee333619dede5f022502c2e03eb335809a8eae5bb0efa06efb32d3af7
+
+pkgname = kiwi-settings

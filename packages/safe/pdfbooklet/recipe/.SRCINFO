@@ -1,0 +1,19 @@
+pkgbase = pdfbooklet
+	pkgdesc = Utility to convert a PDF into a booklet, reordering pages.
+	pkgver = 3.1.7
+	pkgrel = 1
+	url = https://pdfbooklet.sourceforge.io
+	arch = any
+	license = GPL-3.0-or-later
+	makedepends = python-setuptools
+	depends = python3
+	depends = python-cairo
+	depends = poppler-glib
+	depends = pango
+	depends = python-gobject
+	depends = gtk3
+	depends = gobject-introspection-runtime
+	source = pdfbooklet-3.1.7.tar.gz::https://github.com/TomasResquin/PdfBooklet/archive/v3.1.7.tar.gz
+	sha256sums = 078aa5848149e3b6f35d1af8489b3e34c5da656dea70a0bec9ad63945823dd64
+
+pkgname = pdfbooklet

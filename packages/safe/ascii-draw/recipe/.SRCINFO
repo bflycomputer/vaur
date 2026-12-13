@@ -1,0 +1,19 @@
+pkgbase = ascii-draw
+	pkgdesc = Draw diagrams and more using ASCII
+	pkgver = 1.3.0
+	pkgrel = 1
+	url = https://github.com/Nokse22/ascii-draw
+	arch = any
+	license = GPL-3.0-or-later
+	makedepends = appstream-glib
+	makedepends = meson
+	depends = gtk4
+	depends = libadwaita
+	depends = python-cairo
+	depends = python-emoji
+	depends = python-gobject
+	depends = python-pyfiglet
+	source = ascii-draw-1.3.0.tar.gz::https://github.com/Nokse22/ascii-draw/archive/v1.3.0.tar.gz
+	b2sums = 4821e797220a260adf3c2c2650c553b870e8f5db2bada98fdc95fc5707837981a2aef107e7ece9d723fc8b34a17b6f010edee520716cebe937f6ac95735e5a0d
+
+pkgname = ascii-draw

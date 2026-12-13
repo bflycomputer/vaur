@@ -1,0 +1,19 @@
+pkgbase = android-riscv64-libxfixes
+	pkgdesc = X11 miscellaneous 'fixes' extension library (Android riscv64)
+	pkgver = 6.0.2
+	pkgrel = 1
+	url = https://xorg.freedesktop.org/
+	arch = any
+	license = custom
+	makedepends = android-configure
+	makedepends = android-riscv64-xorg-util-macros
+	makedepends = android-riscv64-xorgproto
+	depends = android-riscv64-libx11
+	options = !strip
+	options = !buildflags
+	options = staticlibs
+	options = !emptydirs
+	source = https://xorg.freedesktop.org//releases/individual/lib/libXfixes-6.0.2.tar.xz
+	md5sums = baa39ada682dd524491a165bb0dfc708
+
+pkgname = android-riscv64-libxfixes

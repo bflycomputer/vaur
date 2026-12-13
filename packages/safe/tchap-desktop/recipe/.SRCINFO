@@ -1,0 +1,27 @@
+pkgbase = tchap-desktop
+	pkgdesc = Desktop app for Tchap.
+	pkgver = 4.23.1
+	pkgrel = 1
+	url = https://github.com/tchapgouv/tchap-desktop
+	install = tchap-desktop.install
+	arch = x86_64
+	license = MIT
+	depends = cairo
+	depends = desktop-file-utils
+	depends = gdk-pixbuf2
+	depends = glib2
+	depends = gtk3
+	depends = hicolor-icon-theme
+	depends = libsoup
+	depends = pango
+	depends = webkit2gtk-4.1
+	depends = gst-plugins-good
+	depends = libappindicator
+	depends = libayatana-appindicator
+	depends = sqlcipher
+	options = !strip
+	options = !debug
+	source_x86_64 = https://github.com/tchapgouv/tchap-desktop/releases/download/tchap-4.23.1/Tchap-prod_4.23.1_amd64.deb
+	sha256sums_x86_64 = 72ec9f00c52018a22daa14a05e9d0588b81c8a9cd7c681f04e397406fe54ad28
+
+pkgname = tchap-desktop

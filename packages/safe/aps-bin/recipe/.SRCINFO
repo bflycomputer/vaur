@@ -1,0 +1,16 @@
+pkgbase = aps-bin
+	pkgdesc = A fast and powerful patterns searcher for AUR packages sources (bin version)
+	pkgver = 1.3.7
+	pkgrel = 1
+	url = https://github.com/Antiz96/aps
+	arch = x86_64
+	license = GPL-3.0-or-later
+	provides = aps
+	conflicts = aps
+	options = !strip
+	source = README-1.3.7.md::https://raw.githubusercontent.com/Antiz96/aps/v1.3.7/README.md
+	sha256sums = 2d24dbd76361d212e251cd8cba6304cabf3743d407060cfef0f5da625b74d2f5
+	source_x86_64 = aps-1.3.7-x86_64::https://github.com/Antiz96/aps/releases/download/v1.3.7/aps-1.3.7-x86_64
+	sha256sums_x86_64 = a88384b37e2f19d4e21b29ec4212151490510113775a684d27110b0ff16988b4
+
+pkgname = aps-bin

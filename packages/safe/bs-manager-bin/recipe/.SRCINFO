@@ -1,0 +1,23 @@
+pkgbase = bs-manager-bin
+	pkgdesc = An all-in-one tool for managing Beat Saber versions, maps, mods, and more (binary release)
+	pkgver = 1.6.0
+	pkgrel = 1
+	url = https://github.com/Zagrios/bs-manager
+	arch = x86_64
+	license = GPL
+	depends = gtk3
+	depends = nss
+	depends = libxss
+	depends = libxtst
+	depends = libnotify
+	depends = xdg-utils
+	depends = at-spi2-core
+	depends = util-linux
+	provides = bs-manager
+	conflicts = bs-manager
+	conflicts = bs-manager-git
+	options = !debug
+	source = bs-manager-1.6.0.rpm::https://github.com/Zagrios/bs-manager/releases/download/v1.6.0/bs-manager-1.6.0.x86_64.rpm
+	sha256sums = f701450bca18084904cdee2aa4abc9d8f58787375272b8eab6d83040ac30d0b2
+
+pkgname = bs-manager-bin

@@ -1,0 +1,26 @@
+pkgbase = libkcompactdisc
+	pkgdesc = A library for interfacing with CDs
+	pkgver = 25.12.4
+	pkgrel = 1
+	url = https://www.kde.org/
+	arch = x86_64
+	license = GPL-2.0-or-later
+	license = LGPL-2.0-or-later
+	makedepends = extra-cmake-modules
+	depends = alsa-lib
+	depends = gcc-libs
+	depends = glibc
+	depends = ki18n
+	depends = phonon-qt6
+	depends = qt6-base
+	depends = solid
+	source = https://download.kde.org/stable/release-service/25.12.4/src/libkcompactdisc-25.12.4.tar.xz
+	source = https://download.kde.org/stable/release-service/25.12.4/src/libkcompactdisc-25.12.4.tar.xz.sig
+	validpgpkeys = CA262C6C83DE4D2FB28A332A3A6A4DB839EAA6D7
+	validpgpkeys = F23275E4BF10AFC1DF6914A6DBD2CE893E2D1C87
+	validpgpkeys = D81C0CB38EB725EF6691C385BB463350D6EF31EF
+	validpgpkeys = BB3BBC09300B996BB6410F0DA46B764DA84B2EE8
+	sha256sums = 8b175b39f777db988a3b6ee00cefa9c4c90d067e1065b658fa6125d8ad5206d2
+	sha256sums = SKIP
+
+pkgname = libkcompactdisc

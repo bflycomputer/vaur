@@ -1,0 +1,26 @@
+pkgbase = vitis-fs
+	pkgdesc = Semantic file system
+	pkgver = 0.34.0
+	pkgrel = 0
+	url = https://gitlab.com/os-18/vitis
+	arch = x86_64
+	license = BSL-1.0 or GPL-3+
+	makedepends = bash
+	makedepends = chrpath
+	makedepends = findutils
+	makedepends = glib2
+	makedepends = amalthea-ldc2
+	makedepends = oxfuse-ldc2
+	makedepends = fuse3
+	makedepends = ldc
+	depends = ufo
+	depends = pageguard
+	depends = mediafragmenter
+	depends = glib2
+	depends = amalthea-ldc2
+	depends = oxfuse-ldc2
+	depends = fuse3
+	source = vitis-0.34.0.tar.gz::https://gitlab.com/os-18/vitis/-/archive/v0.34.0/vitis-v0.34.0.tar.gz
+	sha256sums = c00b792cf508f71c2b4c9cf22fcfee31fa2b496b7c954d473a7782c0bbde18ac
+
+pkgname = vitis-fs

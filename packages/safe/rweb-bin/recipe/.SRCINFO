@@ -1,0 +1,19 @@
+pkgbase = rweb-bin
+	pkgdesc = Web client for Rex terminal sessions, reached through Tailscale Serve or SSH
+	pkgver = 0.6.0
+	pkgrel = 1
+	url = https://github.com/lexlapax/rweb
+	arch = x86_64
+	license = MIT
+	optdepends = tailscale: to reach it with rweb tailscale
+	optdepends = openssh: to check the release signature, and for rweb ssh
+	provides = rweb
+	conflicts = rweb
+	options = !strip
+	options = !debug
+	source = https://github.com/lexlapax/rweb/releases/download/v0.6.0/rweb-0.6.0-linux-x86_64.tar.gz
+	source = rweb.service
+	sha256sums = c37be9766a8c5dbadaa55a0540b028536a8a26406c3883db6386521dcdc69d6b
+	sha256sums = c3e1e5c05d6a55ad92a5fa597acafadb24de298a2bbf748f5a1a9875e5bbedf7
+
+pkgname = rweb-bin

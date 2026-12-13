@@ -1,0 +1,23 @@
+pkgbase = rasdaemon-git
+	pkgdesc = A RAS (Reliability, Availability and Serviceability) logging tool using the EDAC tracing events
+	pkgver = 0.9.92.r14.g78f462c
+	pkgrel = 1
+	url = https://github.com/mchehab/rasdaemon
+	arch = x86_64
+	arch = i686
+	arch = aarch64
+	license = GPL-2.0-only
+	makedepends = git
+	makedepends = meson
+	depends = pciutils
+	depends = perl-dbd-sqlite
+	depends = hwdata
+	depends = dmidecode
+	depends = libtraceevent
+	provides = rasdaemon
+	conflicts = rasdaemon
+	backup = etc/sysconfig/rasdaemon
+	source = git+https://github.com/mchehab/rasdaemon.git
+	sha256sums = SKIP
+
+pkgname = rasdaemon-git

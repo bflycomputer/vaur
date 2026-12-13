@@ -1,0 +1,20 @@
+pkgbase = lettuceai-bin
+	pkgdesc = LettuceAI desktop app (prebuilt binary, CPU variant)
+	pkgver = 1.6.0
+	pkgrel = 1
+	url = https://github.com/LettuceAI/app
+	arch = x86_64
+	license = AGPL-3.0-only
+	depends = gtk3
+	depends = webkit2gtk-4.1
+	depends = libayatana-appindicator
+	depends = librsvg
+	depends = speech-dispatcher
+	depends = openssl
+	provides = lettuceai
+	conflicts = lettuceai-vulkan-bin
+	conflicts = lettuceai-cuda-bin
+	source = lettuceai-linux-x86_64-cpu.tar.gz::https://github.com/LettuceAI/app/releases/download/desktop-release-1.6.0/lettuceai-linux-x86_64-cpu.tar.gz
+	sha256sums = 55c1a15d5ce3c23b01dc77ad50991c9d757693ee4c5dfc2ecfb41d44dd0144ae
+
+pkgname = lettuceai-bin

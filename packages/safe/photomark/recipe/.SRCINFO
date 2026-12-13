@@ -1,0 +1,23 @@
+pkgbase = photomark
+	pkgdesc = Photo EXIF watermark and frame studio
+	pkgver = 1.5.2
+	pkgrel = 1
+	url = https://github.com/vectorfruit/photomark
+	arch = x86_64
+	license = GPL-3.0-or-later
+	makedepends = nodejs>=18
+	makedepends = rust
+	makedepends = yarn
+	depends = cairo
+	depends = dbus
+	depends = gdk-pixbuf2
+	depends = glib2
+	depends = gtk3
+	depends = libsoup3
+	depends = openssl
+	depends = pango
+	depends = webkit2gtk-4.1
+	source = photomark-1.5.2-source.tar.gz::https://codeload.github.com/vectorfruit/photomark/tar.gz/refs/tags/v1.5.2
+	sha256sums = e3a964342189fa40f111b87da4e219189018f910f207ff325febe402445b3dd3
+
+pkgname = photomark

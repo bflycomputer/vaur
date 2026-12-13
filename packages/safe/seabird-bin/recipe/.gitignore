@@ -1,0 +1,15 @@
+# Build artifacts
+src/
+pkg/
+*.pkg.tar.zst
+*.pkg.tar.xz
+*.log
+
+# Downloaded sources (will be re-downloaded by makepkg)
+seabird-bin-*.tar.gz
+seabird_linux_amd64.tar.gz
+seabird.desktop
+seabird.svg
+
+# Files extracted from source tarball
+LICENSE

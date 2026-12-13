@@ -1,0 +1,18 @@
+pkgbase = way-displays
+	pkgdesc = way-displays: Auto Manage Your Wayland Displays
+	pkgver = 2.0.2
+	pkgrel = 1
+	url = https://github.com/alex-courtis/way-displays
+	install = way-displays.install
+	arch = x86_64
+	license = MIT
+	makedepends = git
+	makedepends = make
+	makedepends = gcc
+	depends = wayland
+	depends = libinput
+	depends = libyaml
+	source = https://github.com/alex-courtis/way-displays/archive/refs/tags/2.0.2.tar.gz
+	sha256sums = 3da82851e56dc575293e541fa51d06f298b97844c1bc93034d5553f625ba3102
+
+pkgname = way-displays

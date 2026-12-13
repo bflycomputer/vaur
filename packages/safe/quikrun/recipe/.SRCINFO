@@ -1,0 +1,17 @@
+pkgbase = quikrun
+	pkgdesc = Run your code without hassle
+	pkgver = 3.2.1
+	pkgrel = 1
+	url = https://github.com/soymadip/quikrun
+	arch = any
+	license = GPL-3.0-only
+	makedepends = python-installer
+	makedepends = python-tomli-w
+	depends = python
+	backup = etc/quikrun/config.toml
+	source = https://files.pythonhosted.org/packages/py3/q/quikrun/quikrun-3.2.1-py3-none-any.whl
+	source = https://raw.githubusercontent.com/soymadip/quikrun/refs/heads/main/src/scripts/gen_default_config.py
+	sha256sums = SKIP
+	sha256sums = SKIP
+
+pkgname = quikrun

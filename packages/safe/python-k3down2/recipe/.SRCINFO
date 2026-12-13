@@ -1,0 +1,29 @@
+pkgbase = python-k3down2
+	pkgdesc = Convert markdown segments into images and other transferable media
+	pkgver = 0.2.1
+	pkgrel = 3
+	url = https://github.com/pykit3/k3down2
+	arch = any
+	license = MIT
+	checkdepends = python-pytest
+	checkdepends = python-k3ut
+	checkdepends = python-scikit-image
+	checkdepends = python-numpy
+	checkdepends = pandoc
+	makedepends = git
+	makedepends = python-build
+	makedepends = python-installer
+	makedepends = python-setuptools
+	makedepends = python-wheel
+	depends = python
+	depends = python-k3proc
+	depends = python-playwright
+	depends = python-pillow
+	depends = python-pylatexenc
+	depends = python-pygments
+	provides = python-k3down2
+	conflicts = python-k3down2
+	source = k3down2::git+https://github.com/pykit3/k3down2.git#tag=v0.2.1
+	sha256sums = 872d0c621e927dbfbe5dd7211a9836715041e55a499d540e9fa0ef14e4c80366
+
+pkgname = python-k3down2

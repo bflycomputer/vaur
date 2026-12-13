@@ -1,0 +1,17 @@
+pkgbase = m913ctl
+	pkgdesc = Configure the Redragon M913 (Impact Elite) mouse: buttons, macros, DPI, lighting, polling rate
+	pkgver = 0.0.3
+	pkgrel = 1
+	url = https://github.com/valentin-baron/m913ctl
+	arch = x86_64
+	license = MIT
+	makedepends = cargo
+	depends = glibc
+	depends = libgcc
+	depends = systemd-libs
+	options = !lto
+	options = !debug
+	source = m913ctl-0.0.3.tar.gz::https://github.com/valentin-baron/m913ctl/archive/refs/tags/v0.0.3.tar.gz
+	sha256sums = 5f47d86efea8204f37eb8450053d514252b77ff35d73f5f8199226b0d93c0f4f
+
+pkgname = m913ctl

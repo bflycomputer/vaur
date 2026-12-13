@@ -1,0 +1,36 @@
+pkgbase = piaware-git
+	pkgdesc = Client-side package and programs for forwarding ADS-B data to FlightAware
+	pkgver = 11.1.r0.g8480286
+	pkgrel = 2
+	url = https://github.com/flightaware/piaware
+	install = piaware-git.install
+	arch = i686
+	arch = x86_64
+	arch = armv6h
+	arch = armv7h
+	arch = aarch64
+	license = BSD
+	makedepends = git
+	makedepends = autoconf
+	makedepends = tcl
+	makedepends = python
+	makedepends = tcllauncher
+	depends = dump1090-fa-git>=6.1
+	depends = tcl
+	depends = tcllib
+	depends = tclx
+	depends = tk
+	depends = tcltls>=1.7.12
+	depends = python
+	depends = tcllauncher
+	optdepends = mlat-client: M-LAT support
+	optdepends = net-tools
+	backup = etc/piaware.conf
+	source = piaware::git+https://github.com/flightaware/piaware
+	source = piaware.conf
+	source = rehash.patch
+	md5sums = SKIP
+	md5sums = 4c5dbdb485b85ed3fb12165d3ee4249d
+	md5sums = 0da90971dd0b5836bd416c18fcdb984f
+
+pkgname = piaware-git

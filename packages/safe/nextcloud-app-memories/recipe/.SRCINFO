@@ -1,0 +1,14 @@
+pkgbase = nextcloud-app-memories
+	pkgdesc = Fast, modern and advanced photo management suite for Nextcloud
+	pkgver = 10.1.0
+	pkgrel = 1
+	url = https://github.com/pulsejet/memories
+	arch = any
+	license = AGPL-3.0-or-later
+	makedepends = nextcloud
+	makedepends = yq
+	options = !strip
+	source = https://github.com/pulsejet/memories/releases/download/v10.1.0/memories.tar.gz
+	sha256sums = b5b476b6cd7d7d7a16f219141752c8a00e2d40ee9641626f3631bf827594970f
+
+pkgname = nextcloud-app-memories

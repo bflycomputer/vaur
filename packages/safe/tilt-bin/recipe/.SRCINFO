@@ -1,0 +1,21 @@
+pkgbase = tilt-bin
+	pkgdesc = Local Kubernetes development with no stress
+	pkgver = 0.38.0
+	pkgrel = 1
+	url = https://tilt.dev
+	arch = x86_64
+	arch = aarch64
+	arch = armv7h
+	license = Apache-2.0
+	depends = gcc-libs
+	depends = glibc
+	provides = tilt
+	conflicts = tilt
+	source_x86_64 = https://github.com/tilt-dev/tilt/releases/download/v0.38.0/tilt.0.38.0.linux.x86_64.tar.gz
+	sha256sums_x86_64 = 678bb3fbe9fe4ce6a62f67fd7c560cdc661b324a72e82cfd57e2e9b20ff03261
+	source_aarch64 = https://github.com/tilt-dev/tilt/releases/download/v0.38.0/tilt.0.38.0.linux.arm64.tar.gz
+	sha256sums_aarch64 = 73d77eb5f1a3e7677006c2e624c0373585840d306c4c0f84d5d054c174306952
+	source_armv7h = https://github.com/tilt-dev/tilt/releases/download/v0.38.0/tilt.0.38.0.linux.arm.tar.gz
+	sha256sums_armv7h = 3d01964c27f5fb34abdf8d28714a835a949a0d2aa84b32dc5d26f634c02b3423
+
+pkgname = tilt-bin

@@ -1,0 +1,24 @@
+pkgbase = ftb
+	pkgdesc = A file browser built with FTXUI
+	pkgver = 2.1.1
+	pkgrel = 1
+	url = https://github.com/Cyxuan0311/ftb
+	arch = x86_64
+	arch = aarch64
+	license = MIT
+	makedepends = gcc
+	makedepends = cmake
+	depends = glibc
+	depends = gcc-libs
+	depends = ftxui
+	depends = mysql
+	depends = libssh2
+	depends = yaml-cpp
+	depends = tbb
+	depends = ffmpeg
+	depends = libx11
+	provides = ftb
+	source = ftb-2.1.1.tgz::https://github.com/Cyxuan0311/ftb/archive/refs/tags/v2.1.1.tar.gz
+	sha256sums = 212d56fa48b1c4992161cf61ef54708819e713290396e1308a021b789f400d42
+
+pkgname = ftb

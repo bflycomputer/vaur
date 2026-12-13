@@ -1,0 +1,27 @@
+pkgbase = mingw-w64-gdk-pixbuf2
+	pkgdesc = An image loading library (mingw-w64)
+	pkgver = 2.44.7
+	pkgrel = 1
+	url = https://www.gtk.org
+	arch = any
+	license = LGPL
+	makedepends = mingw-w64-gcc
+	makedepends = mingw-w64-pkg-config
+	makedepends = mingw-w64-meson
+	makedepends = mingw-w64-wine
+	makedepends = glib2-devel
+	makedepends = python
+	depends = mingw-w64-crt
+	depends = mingw-w64-glib2>=2.56.0
+	depends = mingw-w64-libpng
+	depends = mingw-w64-libjpeg-turbo
+	depends = mingw-w64-libtiff
+	options = !strip
+	options = !buildflags
+	options = staticlibs
+	source = https://download.gnome.org/sources/gdk-pixbuf/2.44/gdk-pixbuf-2.44.7.tar.xz
+	source = gdk-pixbuf2-gen-thumbnailer-wine.patch
+	sha256sums = 172f80e3626ec31520a970400f1a3694e04718f6c2cd2885f75250fb5a6995a4
+	sha256sums = 69dd65e803a7a0d752536478864b19d77423affff2921aea5d076dd5916594f6
+
+pkgname = mingw-w64-gdk-pixbuf2

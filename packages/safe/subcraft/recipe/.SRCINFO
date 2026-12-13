@@ -1,0 +1,18 @@
+pkgbase = subcraft
+	pkgdesc = vibe coded clean-room reimplementation of Adobe Substance Painter
+	pkgver = 0.8.1
+	pkgrel = 1
+	url = https://aalzard.github.io/subcraft
+	arch = x86_64
+	license = MIT
+	license = Apache-2.0
+	makedepends = cargo
+	depends = glibc
+	depends = libgcc
+	source = https://github.com/Aalzard/subcraft/archive/refs/tags/v0.8.1/subcraft-0.8.1.tar.gz
+	sha256sums = 4a1bdd4df0432ae0b0653ba3de9a3daaf9d89a0c2e222bdf8e3e6d26cca03dd9
+
+pkgname = subcraft
+	depends = glibc
+	depends = libgcc
+	depends = libgcc_s.so

@@ -1,0 +1,17 @@
+pkgbase = fire-cli
+	pkgdesc = Terminal fire animation written in Rust
+	pkgver = 0.1.3
+	pkgrel = 1
+	url = https://github.com/horizonwiki/fire
+	arch = x86_64
+	arch = i686
+	arch = aarch64
+	arch = armv7h
+	license = Apache-2.0
+	makedepends = cargo
+	depends = gcc-libs
+	options = !debug
+	source = fire-cli-0.1.3.tar.gz::https://github.com/horizonwiki/fire/archive/refs/tags/0.1.3.tar.gz
+	sha256sums = a98318a02f5137452f1ec491271b093efc5b07073d92219c5d3c29dffb865b20
+
+pkgname = fire-cli

@@ -1,0 +1,14 @@
+pkgbase = archculars
+	pkgdesc = A modern and fast AUR seeker
+	pkgver = 0.1.2
+	pkgrel = 1
+	url = https://github.com/alpwrk/archculars
+	arch = x86_64
+	license = MIT
+	makedepends = rust
+	makedepends = cargo
+	options = !lto
+	source = archculars-0.1.2.tar.gz::https://github.com/alpwrk/archculars/archive/v0.1.2.tar.gz
+	sha256sums = 82f896c5c9f41d84a9ed5b68a87fa757abb5a2b9f045ea3360a089bb6cfd5a74
+
+pkgname = archculars

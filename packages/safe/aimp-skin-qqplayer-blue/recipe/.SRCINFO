@@ -1,0 +1,17 @@
+pkgbase = aimp-skin-qqplayer-blue
+	pkgdesc = AIMP skin: QQPlayer blue 2013-11-01 (by Nim Swen)
+	pkgver = 20261014
+	pkgrel = 1
+	url = https://github.com/badcast/aimpskins
+	arch = any
+	license = custom
+	groups = AIMP_Skins
+	makedepends = libarchive
+	depends = aimp
+	noextract = aimp-skin-qqplayer-blue-430.archive
+	options = !strip
+	options = !debug
+	source = aimp-skin-qqplayer-blue-430.archive::https://aimp.ru/?do=catalog.download&id=430
+	sha256sums = SKIP
+
+pkgname = aimp-skin-qqplayer-blue

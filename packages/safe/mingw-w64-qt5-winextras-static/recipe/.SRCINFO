@@ -1,0 +1,25 @@
+pkgbase = mingw-w64-qt5-winextras-static
+	pkgdesc = Classes and functions that enable you to use Windows-specific functions (mingw-w64)
+	pkgver = 5.15.19+kde+r0
+	pkgrel = 1
+	url = https://www.qt.io/
+	arch = any
+	groups = mingw-w64-qt5
+	license = GPL3
+	license = LGPL3
+	license = LGPL2.1
+	license = FDL
+	license = custom
+	makedepends = mingw-w64-gcc
+	makedepends = mingw-w64-pkg-config
+	makedepends = git
+	depends = mingw-w64-qt5-base-static
+	depends = mingw-w64-qt5-declarative-static
+	depends = mingw-w64-qt5-winextras
+	options = !strip
+	options = !buildflags
+	options = staticlibs
+	source = git+https://invent.kde.org/qt/qt/qtwinextras#commit=0704d01ff1218c2f32a194e38005e625c579222c
+	sha256sums = 2381b7a5171db754c7f50cc94f0ce95b22fdaea92b93401b53b937c3f0086739
+
+pkgname = mingw-w64-qt5-winextras-static

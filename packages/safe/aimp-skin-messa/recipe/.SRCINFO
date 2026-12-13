@@ -1,0 +1,17 @@
+pkgbase = aimp-skin-messa
+	pkgdesc = AIMP skin: Messa v2.4 (by Chivo)
+	pkgver = 20261014
+	pkgrel = 1
+	url = https://github.com/badcast/aimpskins
+	arch = any
+	license = custom
+	groups = AIMP_Skins
+	makedepends = libarchive
+	depends = aimp
+	noextract = aimp-skin-messa-1205.archive
+	options = !strip
+	options = !debug
+	source = aimp-skin-messa-1205.archive::https://aimp.ru/?do=catalog.download&id=1205
+	sha256sums = SKIP
+
+pkgname = aimp-skin-messa

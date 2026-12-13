@@ -1,0 +1,34 @@
+pkgbase = r-dockerfiler
+	pkgdesc = Easy Dockerfile Creation from R
+	pkgver = 1.0.3
+	pkgrel = 1
+	url = https://cran.r-project.org/package=dockerfiler
+	arch = any
+	license = MIT
+	checkdepends = r-testthat
+	depends = r-attempt
+	depends = r-cli
+	depends = r-desc
+	depends = r-fs
+	depends = r-glue
+	depends = r-jsonlite
+	depends = r-memoise
+	depends = r-pak
+	depends = r-pkgbuild
+	depends = r-purrr
+	depends = r-r6
+	depends = r-remotes
+	depends = r-usethis
+	optdepends = r-knitr
+	optdepends = r-renv
+	optdepends = r-rmarkdown
+	optdepends = r-testthat
+	optdepends = r-withr
+	source = https://cran.r-project.org/src/contrib/dockerfiler_1.0.3.tar.gz
+	source = fix-tests.patch
+	md5sums = 1317e96cf8d64fa2db0d3196e1060524
+	md5sums = ef9a524e620f31b990f6d05fa2050e0c
+	b2sums = 7d38b3296d0c4ff1ece3f62d4ff8248453532ac447e9f63b25196dc55c1912ba72c1dd284754a700b1e7a2b8c99215237ee8b805e4affea591eb8a35182a6d2e
+	b2sums = 0ca7924504a7f0e809afc72d09fae390710ec233078354b710dfb2ed1c1db849bcb19b496ad26182200bfd7b7659e6531ad4bcdf4c1660459ab7cb2425e3eb51
+
+pkgname = r-dockerfiler

@@ -1,0 +1,17 @@
+pkgbase = net-merge-bin
+	pkgdesc = Use all your internet connections at once on Windows, macOS, Linux and Android: per-connection load balancing over Wi-Fi, Ethernet, mobile data and phone tethers
+	pkgver = 0.4.5
+	pkgrel = 1
+	url = https://github.com/net-merge/net-merge
+	arch = x86_64
+	arch = aarch64
+	license = MIT
+	provides = net-merge
+	conflicts = net-merge
+	options = !debug
+	source_x86_64 = net-merge-bin-0.4.5-x86_64.tar.gz::https://github.com/net-merge/net-merge/releases/download/v0.4.5/net-merge-linux-x86_64.tar.gz
+	sha256sums_x86_64 = d54ce3f7634e64860fab558ecf75344eab7f4c052f99be5197f8b0dc95fb50f1
+	source_aarch64 = net-merge-bin-0.4.5-aarch64.tar.gz::https://github.com/net-merge/net-merge/releases/download/v0.4.5/net-merge-linux-aarch64.tar.gz
+	sha256sums_aarch64 = b612f5c2c4b242d4ee75952bf42fcba4c49f95126e3ba5037ccf6b3c358582d6
+
+pkgname = net-merge-bin

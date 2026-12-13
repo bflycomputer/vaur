@@ -1,0 +1,15 @@
+pkgbase = komac
+	pkgdesc = The Community Manifest Creator for WinGet
+	pkgver = 2.17.2
+	pkgrel = 1
+	url = https://github.com/russellbanks/Komac
+	arch = x86_64
+	license = GPL-3.0-or-later
+	makedepends = cargo
+	depends = bzip2
+	depends = gcc-libs
+	depends = zlib
+	source = komac-2.17.2.tar.gz::https://github.com/russellbanks/Komac/archive/refs/tags/v2.17.2.tar.gz
+	sha256sums = 389603a10151eceb5a424aea8339e39911111bcf385f90b140fea56275d47297
+
+pkgname = komac

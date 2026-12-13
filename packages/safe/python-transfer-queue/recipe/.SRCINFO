@@ -1,0 +1,53 @@
+pkgbase = python-transfer-queue
+	pkgdesc = Asynchronous streaming tensor data management for distributed training
+	pkgver = 0.2.0
+	pkgrel = 1
+	url = https://github.com/Ascend/TransferQueue
+	arch = x86_64
+	license = Apache-2.0
+	checkdepends = python-pytest>=7
+	checkdepends = python-pytest-asyncio>=0.20
+	checkdepends = python-pytest-mock
+	makedepends = python-pkg-resources
+	makedepends = python-pip
+	makedepends = python-build
+	makedepends = python-installer
+	makedepends = python-setuptools>=62.4
+	makedepends = python-setuptools-rust>=1.10
+	makedepends = python-wheel
+	makedepends = cargo
+	depends = gcc-libs
+	depends = glibc
+	depends = python
+	depends = python-cloudpickle
+	depends = python-hydra-core
+	depends = python-msgspec
+	depends = python-numpy
+	depends = python-omegaconf
+	depends = python-prometheus_client>=0.20.0
+	depends = python-packaging
+	depends = python-psutil
+	depends = python-pytorch
+	depends = python-pyzmq
+	depends = python-ray
+	depends = python-tensordict>=0.10.0
+	depends = python-aiohttp
+	depends = python-aiohttp-cors
+	depends = python-colorful
+	depends = python-grpcio
+	depends = python-opencensus
+	depends = python-opentelemetry-sdk
+	depends = python-opentelemetry-exporter-prometheus
+	depends = python-smart-open
+	depends = python-virtualenv
+	depends = py-spy
+	depends = libunwind
+	optdepends = python-netifaces: network interface discovery for Yuanrong storage
+	options = !lto
+	options = !strip
+	source = python-transfer-queue-0.2.0.tar.gz::https://github.com/Ascend/TransferQueue/archive/refs/tags/v0.2.0.tar.gz
+	source = msgpack-container-cycle.patch
+	sha256sums = 49aeadd82b80152e0b35909f22aa82716c729d06fd6c9336d269876e2ddb0206
+	sha256sums = 56b92aa73b4bf66182e206695a20348a9cb0988996b49d83e02d8184991c6bdd
+
+pkgname = python-transfer-queue

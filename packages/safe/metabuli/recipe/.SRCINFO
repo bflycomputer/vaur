@@ -1,0 +1,15 @@
+pkgbase = metabuli
+	pkgdesc = Specific and sensitive metagenomic classification via joint amino acid and DNA k-mer analysis
+	pkgver = 1.2.0
+	pkgrel = 3
+	url = https://github.com/steineggerlab/Metabuli
+	arch = x86_64
+	license = GPL-3.0-or-later
+	makedepends = cmake
+	makedepends = git
+	depends = gcc-libs
+	conflicts = metabuli-bin
+	source = git+https://github.com/steineggerlab/Metabuli.git#tag=ce1098ce99b0237f6fa4e26d57a81c80060c9af6
+	sha256sums = SKIP
+
+pkgname = metabuli

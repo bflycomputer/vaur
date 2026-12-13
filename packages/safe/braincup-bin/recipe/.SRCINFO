@@ -1,0 +1,18 @@
+pkgbase = braincup-bin
+	pkgdesc = Train your math skills, memory and focus
+	pkgver = 3.9.0
+	pkgrel = 1
+	url = https://github.com/SimonSchubert/Braincup
+	arch = x86_64
+	arch = aarch64
+	license = Apache-2.0
+	depends = hicolor-icon-theme
+	provides = braincup
+	conflicts = braincup
+	options = !strip
+	source_x86_64 = Braincup-3.9.0-linux-x86_64.tar.gz::https://github.com/SimonSchubert/Braincup/releases/download/v3.9.0/Braincup-3.9.0-linux-x86_64.tar.gz
+	sha256sums_x86_64 = 543500155d365db5af591f6c551b95065ba84f49ac41b29c42967c7f17be6393
+	source_aarch64 = Braincup-3.9.0-linux-aarch64.tar.gz::https://github.com/SimonSchubert/Braincup/releases/download/v3.9.0/Braincup-3.9.0-linux-aarch64.tar.gz
+	sha256sums_aarch64 = 8c6c96dc201b086d383a24c7ef35bfded628bb085a8235b4b0c0445a6625dbd0
+
+pkgname = braincup-bin

@@ -1,0 +1,25 @@
+pkgbase = libvirt-iso-alpine-virt-bin
+	pkgdesc = Official Alpine Linux virtualization ISO for libvirt
+	pkgver = 3.25.0
+	pkgrel = 1
+	url = https://www.alpinelinux.org/downloads/
+	arch = x86_64
+	license = LicenseRef-Various
+	checkdepends = libarchive
+	makedepends = gnupg
+	noextract = alpine-virt-3.25.0-x86_64.iso
+	source = alpine-virt-3.25.0-x86_64.iso::https://dl-cdn.alpinelinux.org/alpine/v3.25/releases/x86_64/alpine-virt-3.25.0-x86_64.iso
+	source = alpine-virt-3.25.0-x86_64.iso.signature::https://dl-cdn.alpinelinux.org/alpine/v3.25/releases/x86_64/alpine-virt-3.25.0-x86_64.iso.asc
+	source = alpine-release-key.pubkey::https://www.alpinelinux.org/keys/ncopa.asc
+	source = DISTRIBUTION-LICENSE
+	validpgpkeys = 0482D84022F52DF1C4E7CD43293ACD0907D9495A
+	sha512sums = f2b7f1a697f83560996b7fdd44436e1c63dd4a300c0291f64394200f6cecafd0419174fab67602547ac8b8dc5a42f4c08ecfeec2b143251e3abc8b9ae82e5925
+	sha512sums = SKIP
+	sha512sums = SKIP
+	sha512sums = SKIP
+	b2sums = SKIP
+	b2sums = SKIP
+	b2sums = SKIP
+	b2sums = 6ca732810a034a28e8297a022a7bbcef378ce5534c21d772bed0fe1668046df0594e2c6c66638efd23a894eb59990c6ed34c10e4f7653ceb25f2b9843365b8b7
+
+pkgname = libvirt-iso-alpine-virt-bin

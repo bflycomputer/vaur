@@ -1,0 +1,8 @@
+post_install() {
+  cat <<EOF
+If DDC/CI is not working over DisplayPort/HDMI with the NVIDIA proprietary
+driver, copy the shipped Xorg snippet to enable software I2C and restart X:
+  >>  sudo cp /usr/share/ddccontrol/90-nvidia-i2c.conf /etc/X11/xorg.conf.d/
+EOF
+}
+post_install

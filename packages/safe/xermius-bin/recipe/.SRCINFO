@@ -1,0 +1,26 @@
+pkgbase = xermius-bin
+	pkgdesc = Xermius - Easy SSH Client
+	pkgver = 1.2.4
+	pkgrel = 1
+	url = https://xermius.com
+	arch = x86_64
+	license = unknown
+	depends = gtk3
+	depends = libnotify
+	depends = nss
+	depends = libxss
+	depends = libxtst
+	depends = xdg-utils
+	depends = at-spi2-core
+	depends = util-linux-libs
+	depends = libsecret
+	depends = hicolor-icon-theme
+	depends = desktop-file-utils
+	optdepends = libappindicator-gtk3: for system tray icon support
+	provides = xermius
+	conflicts = xermius
+	options = !strip
+	source_x86_64 = xermius-1.2.4.deb::https://app.xermius.com/storage/downloads/xermius_1.2.4_amd64.deb
+	sha512sums_x86_64 = f99186dc96f5fb08e7b0fbd84491587a8232cc66cb2c3b841befb8b2e600b6c0c569c8b9e29196b8992f9e63c03ab0638e1ce678b050a5a07c6b32d52d04dbc3
+
+pkgname = xermius-bin

@@ -1,0 +1,24 @@
+pkgbase = inventory-md
+	pkgdesc = A flexible markdown-based inventory management system
+	pkgver = 0.4.0
+	pkgrel = 1
+	url = https://github.com/tobixen/inventory-md
+	arch = any
+	license = GPL-3.0-or-later
+	makedepends = python-build
+	makedepends = python-installer
+	makedepends = python-wheel
+	makedepends = python-hatchling
+	makedepends = python-hatch-vcs
+	depends = python
+	depends = python-pillow
+	optdepends = python-fastapi: API server and chat functionality
+	optdepends = python-uvicorn: API server
+	optdepends = python-anthropic: Claude AI chat integration
+	optdepends = python-pyzbar: Barcode scanning
+	optdepends = python-easyocr: OCR text extraction
+	backup = etc/inventory-system/example.conf
+	source = inventory-md-0.4.0.tar.gz::https://github.com/tobixen/inventory-md/archive/refs/tags/v0.4.0.tar.gz
+	sha256sums = 07fce006b1c690f6b8dd0bc014296a2eb7fa109c6f930001ae8c975b66d8a5d0
+
+pkgname = inventory-md

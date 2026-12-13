@@ -1,0 +1,28 @@
+pkgbase = entropy-shield
+	pkgdesc = Modern Linux desktop privacy stack — Tor, DNSCrypt, I2P, Onion Server
+	pkgver = 4.1.1
+	pkgrel = 1
+	url = https://github.com/berk-kucuk/entropy-shield
+	install = entropy-shield.install
+	arch = any
+	license = MIT
+	depends = python>=3.10
+	depends = python-pyqt6
+	depends = tor
+	depends = dnscrypt-proxy
+	depends = i2pd
+	depends = nftables
+	depends = iptables-nft
+	depends = iproute2
+	depends = conntrack-tools
+	depends = curl
+	optdepends = redsocks: transparent proxy support for I2P routing
+	optdepends = obfs4proxy: Tor bridge pluggable transport (obfs4/meek-azure)
+	optdepends = snowflake-tor: Tor Snowflake bridge pluggable transport
+	optdepends = bind: dig command for DNS leak tests
+	optdepends = firefox: isolated browser integration
+	optdepends = chromium: isolated browser integration
+	source = entropy-shield-4.1.1.tar.gz::https://github.com/berk-kucuk/entropy-shield/archive/refs/tags/v4.1.1.tar.gz
+	sha256sums = 46107f266980a4a57d08285fe9aaa27b87a57ba2e35d3889622e784f7729c500
+
+pkgname = entropy-shield

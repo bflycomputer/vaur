@@ -1,0 +1,17 @@
+pkgbase = pg_uuidv7
+	pkgdesc = A tiny Postgres extension to create valid version 7 UUIDs in Postgres.
+	pkgver = 1.7.0
+	pkgrel = 0
+	url = https://github.com/fboulnois/pg_uuidv7
+	install = package.install
+	arch = x86_64
+	arch = aarch64
+	license = MPL2
+	makedepends = postgresql-libs
+	makedepends = llvm
+	makedepends = clang
+	depends = postgresql
+	source = https://github.com/fboulnois/pg_uuidv7/archive/refs/tags/v1.7.0.tar.gz
+	sha256sums = ef1b332980ff1dfcf1962bf9b9e688254abf72f909de03cabed00a385c75148d
+
+pkgname = pg_uuidv7

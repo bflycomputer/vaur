@@ -1,0 +1,36 @@
+pkgbase = python-eth-account
+	pkgdesc = Account abstraction library for web3.py
+	pkgver = 0.14.0
+	pkgrel = 2
+	url = https://github.com/ethereum/eth-account
+	arch = any
+	license = MIT
+	checkdepends = python-pytest
+	checkdepends = python-hypothesis
+	checkdepends = nodejs
+	checkdepends = npm
+	makedepends = git
+	makedepends = python-build
+	makedepends = python-installer
+	makedepends = python-setuptools
+	makedepends = python-setuptools-scm
+	makedepends = python-wheel
+	makedepends = python-sphinx
+	makedepends = python-sphinx_rtd_theme
+	depends = python
+	depends = python-bitarray
+	depends = python-eth-abi
+	depends = python-eth-keyfile
+	depends = python-eth-keys
+	depends = python-eth-rlp
+	depends = python-eth-typing
+	depends = python-eth-utils
+	depends = python-hexbytes
+	depends = python-rlp
+	depends = python-ckzg
+	depends = python-pydantic
+	depends = python-toolz
+	source = git+https://github.com/ethereum/eth-account.git#tag=v0.14.0
+	sha512sums = e929646680fcd4487d9d15b0c76016fda45717d3d246c17b15195e022e27d005726f8ae209e5fe0fd7431dc05de94b5536c6d448341150b129e5c71d22a3ff80
+
+pkgname = python-eth-account

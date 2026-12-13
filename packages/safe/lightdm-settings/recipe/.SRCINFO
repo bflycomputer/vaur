@@ -1,0 +1,18 @@
+pkgbase = lightdm-settings
+	pkgdesc = A configuration tool for the LightDM display manager
+	pkgver = 2.1.4
+	pkgrel = 1
+	url = https://github.com/linuxmint/lightdm-settings
+	arch = any
+	license = GPL3
+	depends = hicolor-icon-theme
+	depends = lightdm-slick-greeter
+	depends = polkit
+	depends = python-gobject
+	depends = python-setproctitle
+	depends = python-xapp
+	optdepends = lightdm-guest: Enable guest session options
+	source = lightdm-settings-2.1.4.tar.gz::https://github.com/linuxmint/lightdm-settings/archive/2.1.4.tar.gz
+	sha256sums = a108568a89c7e9161a61161d872690b72518c5807eae00e1d1d157e9a5fc8136
+
+pkgname = lightdm-settings

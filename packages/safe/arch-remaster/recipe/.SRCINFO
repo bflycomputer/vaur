@@ -1,0 +1,17 @@
+pkgbase = arch-remaster
+	pkgdesc = Tools for remastering Arch Linux live systems and updating live USB GRUB configs
+	pkgver = 26.02.1
+	pkgrel = 1
+	url = https://github.com/AdrianTM/arch-remaster
+	arch = any
+	license = GPL
+	depends = bash
+	depends = coreutils
+	depends = util-linux
+	depends = grep
+	depends = sed
+	optdepends = squashfs-tools: for live-remaster
+	source = https://github.com/AdrianTM/arch-remaster/archive/refs/tags/26.02.1.tar.gz
+	sha256sums = 5e1e729b48332b694f432888847a55ed4ade76bbb54fab3ea7ceaee777c0b587
+
+pkgname = arch-remaster

@@ -1,0 +1,17 @@
+pkgbase = aodv
+	pkgdesc = Userspace AODV control-plane implementation based on RFC 3561
+	pkgver = 0.2.2
+	pkgrel = 1
+	url = https://github.com/Fierthraix/aodv-rs
+	arch = x86_64
+	arch = aarch64
+	license = MIT OR Apache-2.0
+	makedepends = cargo
+	depends = gcc-libs
+	depends = glibc
+	conflicts = aodv-bin
+	conflicts = aodv-git
+	source = aodv-0.2.2.crate::https://static.crates.io/crates/aodv/aodv-0.2.2.crate
+	sha256sums = 63e13ff80fa47673aec419fd242e08cc6a3f9e176bada65025be45647748954d
+
+pkgname = aodv

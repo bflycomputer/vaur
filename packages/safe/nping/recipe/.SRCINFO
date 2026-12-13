@@ -1,0 +1,20 @@
+pkgbase = nping
+	pkgdesc = 🏎 Nping mean NB Ping, A Ping Tool in Rust with Real-Time Data and Visualizations
+	pkgver = 0.7.1
+	pkgrel = 2
+	url = https://github.com/hanshuaikang/Nping
+	arch = x86_64
+	license = MIT
+	makedepends = git
+	makedepends = rust
+	provides = nping
+	provides = nbping
+	conflicts = nping
+	conflicts = nbping
+	options = !debug
+	options = !strip
+	options = !lto
+	source = nping::git+https://github.com/hanshuaikang/Nping.git#tag=v0.7.1
+	sha256sums = ae7b59a0b82efb5b32c4e45cfcd8fc97f2576b69508f18bad505719d9f6e96ac
+
+pkgname = nping

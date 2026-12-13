@@ -1,0 +1,24 @@
+pkgbase = r-stanheaders
+	pkgdesc = C++ Header Files for Stan
+	pkgver = 2.39.2
+	pkgrel = 1
+	url = https://cran.r-project.org/package=StanHeaders
+	arch = x86_64
+	license = BSD-3-Clause
+	makedepends = gcc-fortran
+	makedepends = r-rcppeigen
+	depends = r-rcppparallel
+	optdepends = r-bh
+	optdepends = r-knitr
+	optdepends = r-rcpp
+	optdepends = r-rmarkdown
+	optdepends = r-rstan
+	optdepends = r-withr
+	source = https://cran.r-project.org/src/contrib/StanHeaders_2.39.2.tar.gz
+	source = fix-flags.patch
+	md5sums = d44913e14b2d791d47d9ea208e1560c9
+	md5sums = fe22ab5369c21c8018635c2d61308830
+	b2sums = 903604aa504b88ffee67831e414a2720cec9c2ce4e95dc42fbd544501eea72cc4926e841c5431240be7ff640bf8e5480b366ede35011c8f5777f1201fff5f2bb
+	b2sums = 67c49e39f6445bb8335684d92c115d2295d46af8404abe344ef5a5dd027c007520cf69603392f5984a8d2bf25fa611462849260b4540d83f1b83fe8187204b4a
+
+pkgname = r-stanheaders

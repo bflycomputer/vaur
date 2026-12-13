@@ -1,0 +1,24 @@
+pkgbase = python-pyfastani
+	pkgdesc = Cython bindings and Python interface to FastANI, a method for fast whole-genome similarity estimation
+	pkgver = 0.6.2
+	pkgrel = 1
+	url = https://github.com/althonos/pyfastani
+	arch = i686
+	arch = pentium4
+	arch = x86_64
+	arch = arm
+	arch = armv6h
+	arch = armv7h
+	arch = aarch64
+	license = MIT
+	makedepends = cython
+	makedepends = python-build
+	makedepends = python-installer
+	makedepends = cmake
+	makedepends = ninja
+	makedepends = python-scikit-build-core
+	depends = python
+	source = https://files.pythonhosted.org/packages/source/p/pyfastani/pyfastani-0.6.2.tar.gz
+	sha256sums = 5a90e6252fcd8b4d9b60151279d533c45c5aeb323fe4d99d431b2847f1415535
+
+pkgname = python-pyfastani

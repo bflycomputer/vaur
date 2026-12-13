@@ -1,7 +1,0 @@
-post_install() {
-sudo useradd --system --home /run/rtpmidid --no-create-home  rtpmidid -G audio
-}
-
-post_remove() {
-userdel rtpmidid
-}

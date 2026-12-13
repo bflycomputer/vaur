@@ -1,0 +1,18 @@
+pkgbase = autoanimedownloader-git
+	pkgdesc = An app that automatically downloads your anime from Anilist
+	pkgver = 2.4.0.r0.g59aa5d4
+	pkgrel = 1
+	url = https://github.com/icarosuper/AutoAnimeDownloader
+	arch = x86_64
+	arch = aarch64
+	license = GPL3
+	makedepends = git
+	makedepends = go
+	makedepends = npm
+	makedepends = pkg-config
+	provides = autoanimedownloader
+	conflicts = autoanimedownloader-bin
+	source = autoanimedownloader-git::git+https://github.com/icarosuper/AutoAnimeDownloader.git
+	sha256sums = SKIP
+
+pkgname = autoanimedownloader-git

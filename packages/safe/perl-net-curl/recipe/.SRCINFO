@@ -1,0 +1,19 @@
+pkgbase = perl-net-curl
+	pkgdesc = Perl interface for libcurl
+	pkgver = 0.60
+	pkgrel = 1
+	url = https://metacpan.org/dist/Net-Curl
+	arch = x86_64
+	license = MIT
+	makedepends = perl-extutils-makemaker
+	depends = curl>=7.15.5
+	depends = perl-carp
+	depends = perl-exporter
+	depends = perl>=5.8.1
+	optdepends = perl-extutils-pkgconfig
+	optdepends = perl-xsloader
+	options = !emptydirs
+	source = https://cpan.metacpan.org/authors/id/S/SY/SYP/Net-Curl-0.60.tar.gz
+	sha256sums = f1a84e8ef4fde7759c8913b87c8b6582b795345d7012cae52392a8e1500433f8
+
+pkgname = perl-net-curl

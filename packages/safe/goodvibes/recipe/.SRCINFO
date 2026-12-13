@@ -1,0 +1,20 @@
+pkgbase = goodvibes
+	pkgdesc = Lightweight internet radio player
+	pkgver = 0.8.4
+	pkgrel = 1
+	url = https://gitlab.com/goodvibes/goodvibes
+	arch = i686
+	arch = x86_64
+	license = GPL
+	makedepends = meson
+	makedepends = glib2-devel
+	depends = libkeybinder3
+	depends = libsoup3
+	depends = gst-plugins-base
+	depends = gst-plugins-bad
+	depends = gst-plugins-good
+	depends = gst-plugins-ugly
+	source = https://gitlab.com/goodvibes/goodvibes/-/archive/v0.8.4/goodvibes-v0.8.4.tar.gz
+	sha256sums = 8c84acc1e401fba5f2b4cf5e340aebb39423fbefc77db83f5f9fe0615450a813
+
+pkgname = goodvibes

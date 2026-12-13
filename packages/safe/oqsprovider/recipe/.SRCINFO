@@ -1,0 +1,18 @@
+pkgbase = oqsprovider
+	pkgdesc = OpenSSL 3 provider containing post-quantum algorithms
+	pkgver = 0.12.0
+	pkgrel = 1
+	epoch = 1
+	url = https://openquantumsafe.org/applications/tls.html#oqs-openssl-provider
+	install = oqsprovider.install
+	arch = x86_64
+	license = MIT
+	makedepends = cmake
+	makedepends = git
+	depends = liboqs
+	depends = openssl
+	provides = oqsprovider.so
+	source = oqsprovider::git+https://github.com/open-quantum-safe/oqs-provider.git#tag=refs/tags/0.12.0
+	b2sums = 96b5959d64da8c406ff59c5ee48b7d992221dcdda26a3f83482bb654fb967c696f08e5143ec20efd18f23b2c3de01403ec0feb78dbfb2bbc66b6c5d3d08a3af1
+
+pkgname = oqsprovider

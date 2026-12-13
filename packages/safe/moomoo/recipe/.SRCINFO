@@ -1,0 +1,15 @@
+pkgbase = moomoo
+	pkgdesc = This package provides Moomoo desktop client
+	pkgver = 16.23.16808
+	pkgrel = 1
+	url = https://www.moomoo.com/
+	arch = x86_64
+	license = HTML Tidy
+	depends = libglvnd
+	provides = moomoo
+	options = !debug
+	options = !strip
+	source = moomoo-16.23.16808.deb::https://softwaredownload.futustatic.com/moomoo_desktop_16.23.16808_amd64.deb
+	sha256sums = d476b71b33dae94f25eb0b631568718834cba1cf50b2753aadf5dc1159883c96
+
+pkgname = moomoo

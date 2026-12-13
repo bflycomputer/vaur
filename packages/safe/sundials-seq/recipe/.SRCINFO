@@ -1,0 +1,20 @@
+pkgbase = sundials-seq
+	pkgdesc = Suite of nonlinear differential/algebraic equation solvers (sequential version)
+	pkgver = 7.9.0
+	pkgrel = 1
+	url = https://computing.llnl.gov/projects/sundials
+	arch = x86_64
+	license = BSD-3-Clause
+	makedepends = cmake
+	makedepends = gcc-fortran
+	makedepends = python
+	depends = libgomp
+	depends = glibc
+	depends = suitesparse
+	depends = superlu_mt
+	provides = sundials
+	conflicts = sundials
+	source = https://github.com/LLNL/sundials/archive/v7.9.0/sundials-7.9.0.tar.gz
+	sha256sums = 01fe0742edac64f0d2976436be74ddd3ac6bcdde0e6638ba56b5942aefea42aa
+
+pkgname = sundials-seq

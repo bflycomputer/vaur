@@ -1,0 +1,18 @@
+pkgbase = musicott
+	pkgdesc = A JavaFX desktop music player
+	pkgver = 1.0.0
+	pkgrel = 3
+	url = https://github.com/octaviospain/Musicott
+	arch = x86_64
+	license = GPL3
+	makedepends = liberica-jdk-25-full-bin
+	depends = java-runtime>=24
+	depends = gstreamer
+	depends = gst-plugins-base
+	depends = gst-plugins-good
+	depends = gst-plugins-bad
+	depends = gst-libav
+	source = https://github.com/octaviospain/Musicott/archive/v1.0.0.tar.gz
+	sha256sums = 7ce7152f3ae8f9aa67b92cddf5b2667424f82fe5c18a35ba314053932c3ce985
+
+pkgname = musicott

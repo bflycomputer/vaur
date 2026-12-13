@@ -1,0 +1,17 @@
+pkgbase = phalcon-devtools
+	pkgdesc = This tools provide you useful scripts to generate code helping to develop faster and easy applications that use with Phalcon framework.
+	pkgver = 5.0.0
+	pkgrel = 1
+	url = https://github.com/phalcon/phalcon-devtools
+	install = .INSTALL
+	arch = x86_64
+	arch = i686
+	license = BSD
+	makedepends = composer
+	depends = php
+	depends = php-phalcon>=5.0.0
+	provides = phalcon-devtools
+	source = https://github.com/phalcon/phalcon-devtools/archive/5.0.x.tar.gz
+	sha256sums = SKIP
+
+pkgname = phalcon-devtools

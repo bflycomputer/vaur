@@ -1,0 +1,18 @@
+pkgbase = logi-mx-bin
+	pkgdesc = Logitech MX Master 3S configuration tool and daemon with system tray (binary package)
+	pkgver = 0.7.1
+	pkgrel = 1
+	url = https://github.com/RAprogramm/logi-mx
+	arch = x86_64
+	license = MIT
+	depends = hidapi
+	depends = systemd
+	depends = gtk4
+	depends = libadwaita
+	depends = dbus
+	provides = logi-mx
+	conflicts = logi-mx
+	source = logi-mx-bin-0.7.1.tar.gz::https://github.com/RAprogramm/logi-mx/releases/download/v0.7.1/logi-mx-0.7.1-x86_64-linux-gnu.tar.gz
+	sha256sums = d54916ef41c9699848b2a59b0cc1af1599288bf43c01cf7fbe3c5bb9a6fbd1f5
+
+pkgname = logi-mx-bin

@@ -1,0 +1,28 @@
+pkgbase = plasma-lyrics-bin
+	pkgdesc = Native synchronized desktop lyrics widget for Plasma 6 (prebuilt)
+	pkgver = 0.4.5
+	pkgrel = 1
+	url = https://github.com/swim233/plasma-lyrics
+	arch = x86_64
+	license = GPL-2.0-only
+	depends = plasma-workspace
+	depends = libplasma
+	depends = kirigami
+	depends = ksvg
+	depends = ki18n
+	depends = kdeclarative
+	depends = qt6-base
+	depends = qt6-declarative
+	depends = zlib
+	depends = fontconfig
+	depends = glibc
+	depends = libgcc
+	depends = libstdc++
+	provides = plasma-lyrics=0.4.5
+	conflicts = plasma-lyrics
+	options = !strip
+	options = !debug
+	source = plasma-lyrics-bin-0.4.5.tar.gz::https://github.com/swim233/plasma-lyrics/releases/download/v0.4.5/plasma-lyrics-0.4.5-x86_64-bin.tar.gz
+	sha256sums = 998542eb6e62a7aa1b405faf224ee4f1d5467fc85c92b6859826a5e1ec84654a
+
+pkgname = plasma-lyrics-bin

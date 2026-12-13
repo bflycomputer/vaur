@@ -1,0 +1,21 @@
+pkgbase = python-trame-client
+	pkgdesc = Internal client of trame
+	pkgver = 4.1.5
+	pkgrel = 1
+	url = https://github.com/Kitware/trame-client
+	arch = any
+	license = MIT
+	checkdepends = python-pytest-xprocess
+	checkdepends = python-pillow
+	checkdepends = python-pixelmatch
+	checkdepends = python-playwright
+	makedepends = python-build
+	makedepends = python-installer
+	makedepends = python-hatchling
+	makedepends = nodejs
+	makedepends = npm
+	depends = python-trame-common
+	source = trame-client-4.1.5.tar.gz::https://github.com/Kitware/trame-client/archive/v4.1.5.tar.gz
+	sha512sums = 993863deffcbfcbbf05c0e6b128084dc52fb592a40afda3d6fff8b9cfa4745fce4c5d5f527e6d52913be97f94e975eabd95312af75253fa4eb74985c79d4a9c2
+
+pkgname = python-trame-client

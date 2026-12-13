@@ -1,0 +1,17 @@
+pkgbase = riptide
+	pkgdesc = A terminal UI music player for Tidal, built with Rust
+	pkgver = 2.1.0
+	pkgrel = 1
+	url = https://github.com/fezzik-the-giant/riptide
+	arch = x86_64
+	license = GPL-3.0-only
+	makedepends = rust
+	makedepends = cargo
+	makedepends = pkg-config
+	depends = mpv
+	depends = openssl
+	depends = chafa
+	source = riptide-2.1.0.tar.gz::https://github.com/fezzik-the-giant/riptide/archive/refs/tags/v2.1.0.tar.gz
+	sha256sums = 5fe7f3ea804d60ccade1d4b8fe832a366406d9753dc77bc4e8e771934f4db256
+
+pkgname = riptide

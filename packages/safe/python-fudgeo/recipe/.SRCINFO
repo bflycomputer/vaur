@@ -1,0 +1,20 @@
+pkgbase = python-fudgeo
+	pkgdesc = OGC GeoPackage support via Python and SQLite
+	pkgver = 1.6.0
+	pkgrel = 1
+	url = https://github.com/realiii/fudgeo
+	arch = any
+	license = MIT
+	checkdepends = python-pytest
+	checkdepends = python-shapely
+	makedepends = git
+	makedepends = python-build
+	makedepends = python-installer
+	makedepends = python-setuptools
+	makedepends = python-wheel
+	depends = python-bottleneck
+	depends = python-numpy
+	source = git+https://github.com/realiii/fudgeo.git#tag=v1.6.0
+	sha256sums = f1473fcbc33d9454679ee157544141e5fcb7b6863b6cb1619a97f0d9f3b1d698
+
+pkgname = python-fudgeo

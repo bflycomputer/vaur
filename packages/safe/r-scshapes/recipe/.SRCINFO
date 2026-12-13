@@ -1,0 +1,21 @@
+pkgbase = r-scshapes
+	pkgdesc = A Statistical Framework for Modeling and Identifying Differential Distributions in Single-cell RNA-sequencing Data
+	pkgver = 1.20.0
+	pkgrel = 1
+	url = https://bioconductor.org/packages/scShapes
+	arch = x86_64
+	license = GPL
+	depends = r
+	depends = r-biocparallel
+	depends = r-dgof
+	depends = r-emdbook
+	depends = r-magrittr
+	depends = r-pscl
+	depends = r-vgam
+	optdepends = r-knitr
+	optdepends = r-rmarkdown
+	optdepends = r-testthat
+	source = https://bioconductor.org/packages/release/bioc/src/contrib/scShapes_1.20.0.tar.gz
+	sha256sums = ef80077bd693104286a0d4f8a7bf95e0853cbf5f72d871b8164aacccc68c298d
+
+pkgname = r-scshapes

@@ -1,0 +1,23 @@
+pkgbase = kraft
+	pkgdesc = Handle documents like quotes and invoices in your small business.
+	pkgver = 2.0.0
+	pkgrel = 1
+	url = http://www.volle-kraft-voraus.de/
+	arch = x86_64
+	license = GPL-2.0-only
+	makedepends = cmake
+	makedepends = extra-cmake-modules
+	makedepends = asciidoctor
+	makedepends = po4a
+	depends = qt6-base
+	depends = qt6-svg
+	depends = kcontacts
+	depends = ki18n
+	depends = ktexttemplate
+	depends = akonadi-contacts
+	optdepends = python-weasyprint: default PDF generator
+	optdepends = python-pypdf: alternative PDF generator
+	source = kraft-v2.0.0.tar.gz::https://github.com/dragotin/kraft/archive/v2.0.0.tar.gz
+	sha256sums = 8da453c62a54ad67c711a295a4d562cf856a95253eade1701e0945a83da28571
+
+pkgname = kraft

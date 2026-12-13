@@ -1,0 +1,21 @@
+pkgbase = hyprwallhaven-bin
+	pkgdesc = A CLI tool for managing Wallhaven wallpapers on Hyprland with fuzzel integration (Binary)
+	pkgver = 0.2.2
+	pkgrel = 1
+	url = https://github.com/AnatolyRugalev/hyprwallhaven
+	arch = x86_64
+	arch = aarch64
+	license = MIT
+	depends = fuzzel
+	depends = hyprpaper
+	provides = hyprwallhaven
+	conflicts = hyprwallhaven
+	conflicts = hyprwallhaven-git
+	source = https://github.com/AnatolyRugalev/hyprwallhaven/archive/refs/tags/v0.2.2.tar.gz
+	sha256sums = 817fc34ce4973a30090a0810a132923eb65ad00eb54c1c83d13e583aa42aa8ef
+	source_x86_64 = hyprwallhaven-linux-amd64-v0.2.2::https://github.com/AnatolyRugalev/hyprwallhaven/releases/download/v0.2.2/hyprwallhaven-linux-amd64
+	sha256sums_x86_64 = e40c19db4f04144d14f66a7a645826abfdf211f53708216cc2c64dd617e32a06
+	source_aarch64 = hyprwallhaven-linux-aarch64-v0.2.2::https://github.com/AnatolyRugalev/hyprwallhaven/releases/download/v0.2.2/hyprwallhaven-linux-aarch64
+	sha256sums_aarch64 = c7611f57a00c2b61c0521ecd06b2efc6c2f3fb5d27a98c11aa2f0e1e440f993b
+
+pkgname = hyprwallhaven-bin

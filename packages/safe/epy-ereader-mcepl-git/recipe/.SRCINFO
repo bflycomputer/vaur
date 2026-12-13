@@ -1,0 +1,23 @@
+pkgbase = epy-ereader-mcepl-git
+	pkgdesc = fork of wustho/epy with continued development
+	pkgver = 2025.5.27.r5.g18f3f46
+	pkgrel = 1
+	url = https://codefloe.com/mcepl/epy
+	arch = x86_64
+	license = GPL-3.0-only
+	makedepends = git
+	makedepends = python-build
+	makedepends = python-installer
+	makedepends = python-poetry
+	makedepends = python-wheel
+	makedepends = python-setuptools
+	depends = python
+	depends = python-imghdr
+	provides = epy
+	conflicts = epy-ereader
+	conflicts = epy-ereader-git
+	conflicts = epy-ereader-mcepl
+	source = git+https://codefloe.com/mcepl/epy
+	sha256sums = SKIP
+
+pkgname = epy-ereader-mcepl-git

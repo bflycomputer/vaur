@@ -1,0 +1,21 @@
+pkgbase = qi3pc
+	pkgdesc = Qt bindings for i3wm's IPC interface
+	pkgver = 1.0.0
+	pkgrel = 1
+	url = https://qi3pc.hantz.sh
+	arch = x86_64
+	license = AGPL-3.0-or-later
+	checkdepends = xorg-server-xvfb
+	makedepends = cmake
+	makedepends = doxygen
+	depends = gcc-libs
+	depends = glibc
+	depends = qt6-base
+	depends = i3-wm>=4.24
+	source = qi3pc-1.0.0.tar.gz::https://git.sr.ht/~hantz/qi3pc/archive/1.0.0.tar.gz
+	source = qi3pc-1.0.0.tar.gz.sig::https://git.sr.ht/~hantz/qi3pc/refs/download/1.0.0/qi3pc-1.0.0.tar.gz.sig
+	validpgpkeys = 4E6BD8F6E1635AA9ED2E74695010C6B8DB833CF4
+	sha256sums = 29fb6159d66c37da64c7c3ce973384f1b2bec50f8aafcb66b485005308638ae9
+	sha256sums = a1694d6054552610ea8c9db2080fa7b8d65ca615ff7afb94078da43b9162157d
+
+pkgname = qi3pc

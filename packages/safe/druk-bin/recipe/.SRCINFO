@@ -1,0 +1,18 @@
+pkgbase = druk-bin
+	pkgdesc = A terminal code editor with a file tree, tabs, search, git integration, and syntax highlighting
+	pkgver = 1.40.1
+	pkgrel = 1
+	url = https://github.com/letstri/druk
+	arch = x86_64
+	arch = aarch64
+	license = MIT
+	depends = glibc
+	provides = druk
+	conflicts = druk
+	options = !debug
+	source_x86_64 = druk-1.40.1-linux-x86_64.tar.gz::https://github.com/letstri/druk/releases/download/v1.40.1/druk-linux-x64.tar.gz
+	sha256sums_x86_64 = cbccfcbdbfda2cca08475fa109cba5204a53210b722891b986cbb1caa4254b03
+	source_aarch64 = druk-1.40.1-linux-aarch64.tar.gz::https://github.com/letstri/druk/releases/download/v1.40.1/druk-linux-arm64.tar.gz
+	sha256sums_aarch64 = 3630b652a07fa315a1245a7161ecfa0f1dcb664486d32f4a32237b50f542c20c
+
+pkgname = druk-bin

@@ -1,0 +1,22 @@
+pkgbase = spice-crypt
+	pkgdesc = Tool to decrypt encrypted LTSpice models
+	pkgver = 3.0.1
+	pkgrel = 1
+	url = https://github.com/jtsylve/spice-crypt
+	arch = x86_64
+	license = AGPL-3.0-or-later
+	license = CC-BY-4.0
+	checkdepends = python-pytest
+	makedepends = git
+	makedepends = python-build
+	makedepends = python-installer
+	makedepends = python-maturin
+	depends = glibc
+	depends = libgcc
+	depends = python
+	depends = python-cryptography
+	source = spice-crypt::git+https://github.com/jtsylve/spice-crypt#tag=v3.0.1
+	sha512sums = cb5e4056d0ebbb5d65ac71e9eb431372ee4cd56b47f839389f6304f7f9783a75e81754ec4642350ab610e8238eacf6a8e1239d5cd1063758a952e163f4e6e868
+	b2sums = 75f14a98a7e37ea4b114d0e19ed40ed96fb65ab905f1dff9c49af97e30787944797af60c062a72d4114e07bfbb1cd80238e2b4e126a6f9e8ed4b702f88bdda2f
+
+pkgname = spice-crypt

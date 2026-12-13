@@ -1,0 +1,18 @@
+pkgbase = saur-git
+	pkgdesc = A safer AUR helper with Claude security review baked in
+	pkgver = 1.4.0
+	pkgrel = 1
+	url = https://git.josf.dev/josefandersson/saur
+	arch = x86_64
+	arch = aarch64
+	license = MIT
+	makedepends = bun
+	makedepends = git
+	depends = claude-code
+	provides = saur
+	conflicts = saur
+	options = !strip
+	source = saur::git+https://git.josf.dev/josefandersson/saur.git
+	sha256sums = SKIP
+
+pkgname = saur-git

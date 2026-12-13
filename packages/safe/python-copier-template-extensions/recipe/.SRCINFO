@@ -1,0 +1,23 @@
+pkgbase = python-copier-template-extensions
+	pkgdesc = Jinja2 extension for Copier to use relative file paths
+	pkgver = 0.3.4
+	pkgrel = 1
+	url = https://github.com/copier-org/copier-template-extensions
+	arch = any
+	license = ISC
+	checkdepends = mkdocstrings
+	checkdepends = python-griffe
+	checkdepends = python-pytest
+	makedepends = git
+	makedepends = python-build
+	makedepends = python-installer
+	makedepends = python-pdm-backend
+	depends = python-copier
+	depends = python-jinja
+	provides = python-copier-templates-extensions=0.3.4
+	conflicts = python-copier-templates-extensions
+	replaces = python-copier-templates-extensions
+	source = git+https://github.com/copier-org/copier-template-extensions.git#tag=0.3.4
+	sha256sums = 2cb7529fc39f5d3d27b88c39cba9c46b23ed13df13f483b5f524d7c2647f5ac5
+
+pkgname = python-copier-template-extensions

@@ -1,0 +1,53 @@
+# Maintainer: n0yd <deehark87 at gmail dot com>
+
+
+pkgname=gt3-revisited-git
+pkgver=0.9.4.r7.gd4489cf
+pkgrel=1
+pkgdesc="Open reimplementation of the Gran Turismo 3 A-Spec engine (latest Git version)"
+arch=('x86_64')
+url="https://github.com/matt-pulsipher/GT3-revisited"
+license=('MIT')
+depends=('glibc' 'gcc-libs' 'sdl3' 'zlib')
+makedepends=('git' 'cmake' 'ninja')
+optdepends=(
+  'vulkan-icd-loader: Vulkan renderer support'
+  'mesa: Mesa graphics drivers'
+)
+provides=('gt3-revisited')
+conflicts=('gt3-revisited' 'gt3-revisited-bin')
+
+source=(
+  'git+https://github.com/matt-pulsipher/GT3-revisited.git'
+)
+
+sha256sums=(
+  'SKIP'
+)
+
+pkgver() {
+  cd "$srcdir/GT3-revisited"
+  git describe --long --tags --match 'v[0-9]*' --abbrev=7 | sed 's/^v//;s/-/.r/;s/-g/.g/'
+}
+
+build() {
+  cd "$srcdir/GT3-revisited"
+
+  cmake -S . -B build -G Ninja \
+    -DCMAKE_BUILD_TYPE=Release \
+    -DCMAKE_INSTALL_PREFIX=/usr \
+    -DGT3R_BUILD_TESTS=OFF \
+    -DGT3R_BUILD_TOOLS=ON \
+    -DGT3R_FETCH_SDL=OFF
+
+  cmake --build build --parallel
+}
+
+package() {
+  cd "$srcdir/GT3-revisited"
+
+  DESTDIR="$pkgdir" cmake --install build
+
+  install -Dm644 LICENSE \
+    "$pkgdir/usr/share/licenses/$pkgname/LICENSE"
+}

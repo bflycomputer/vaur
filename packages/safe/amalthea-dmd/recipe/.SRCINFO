@@ -1,0 +1,20 @@
+pkgbase = amalthea-dmd
+	pkgdesc = Small general-purpose library for the D programming language
+	pkgver = 1.23.1
+	pkgrel = 1
+	url = https://gitlab.com/os-18/amalthea
+	arch = x86_64
+	license = BSL-1.0 or LGPL-3+
+	makedepends = bash
+	makedepends = chrpath
+	makedepends = findutils
+	makedepends = glib2
+	makedepends = dmd
+	depends = dialog
+	depends = pkg-config
+	depends = glib2
+	depends = dmd
+	source = amalthea-dmd-1.23.1.tar.gz::https://gitlab.com/os-18/amalthea/-/archive/v1.23.1/amalthea-v1.23.1.tar.gz
+	sha256sums = 465361bc9ef3d002a4b91b8a599a8e97b455e65ba28de03e9943b4db23c0d6b3
+
+pkgname = amalthea-dmd

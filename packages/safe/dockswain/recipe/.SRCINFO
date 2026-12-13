@@ -1,0 +1,22 @@
+pkgbase = dockswain
+	pkgdesc = KDE Plasma 6 fleet health and Docker management widget over SSH
+	pkgver = 0.8.10
+	pkgrel = 1
+	url = https://github.com/Conqrex/Conqrex.Dockswain
+	arch = any
+	license = MIT
+	depends = plasma-workspace
+	depends = prison
+	depends = jq
+	depends = openssh
+	depends = libnotify
+	optdepends = sshpass: password (non-key) SSH authentication
+	optdepends = libsecret: keep passwords in the keyring (secret-tool)
+	optdepends = rsync: faster file transfers with live progress
+	optdepends = python3: import servers from FileZilla
+	optdepends = konsole: open shells and exec into containers
+	optdepends = kate: edit remote files (nginx, compose) over SSH
+	source = dockswain-0.8.10.tar.gz::https://github.com/Conqrex/Conqrex.Dockswain/archive/refs/tags/v0.8.10.tar.gz
+	sha256sums = c876b36563d5c433f331ddd8f41a6329d24e70476ac2563a5428b59c1e5c5191
+
+pkgname = dockswain

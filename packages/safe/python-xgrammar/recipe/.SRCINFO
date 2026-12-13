@@ -1,0 +1,19 @@
+pkgbase = python-xgrammar
+	pkgdesc = Efficient, Flexible and Portable Structured Generation
+	pkgver = 0.2.7
+	pkgrel = 1
+	url = https://xgrammar.mlc.ai/
+	arch = x86_64
+	license = Apache-2.0
+	makedepends = python-installer
+	depends = python>=3.10
+	depends = python-pytorch
+	depends = python-transformers
+	depends = python-pydantic
+	depends = python-numpy
+	noextract = xgrammar-0.2.7-cp314-cp314-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl
+	options = !strip
+	source = xgrammar-0.2.7-cp314-cp314-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl::https://files.pythonhosted.org/packages/aa/d1/8f50654de9b7e84dde654353f603e18477622997911e823598b1b528e499/xgrammar-0.2.7-cp314-cp314-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl
+	sha256sums = ebb521bcce85dc832b0e5d21fe0acfea0641fdd66baa2c3295600ea22780582d
+
+pkgname = python-xgrammar

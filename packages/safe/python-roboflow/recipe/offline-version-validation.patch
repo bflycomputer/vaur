@@ -1,0 +1,12 @@
+--- a/tests/test_version.py
++++ b/tests/test_version.py
+@@ -215,7 +215,8 @@
+ 
+ class TestValidateAgainstProjectType(unittest.TestCase):
+     def _version(self, project_type):
+-        return get_version(type=project_type)
++        with patch.object(rfapi, "get_version", side_effect=rfapi.RoboflowError("offline test")):
++            return get_version(type=project_type)
+ 
+     def test_detection_project_accepts_plain_yolo(self):
+         self._version(TYPE_OBJECT_DETECTION)._validate_against_project_type("yolov11")

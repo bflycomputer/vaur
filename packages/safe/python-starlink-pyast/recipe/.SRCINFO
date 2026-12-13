@@ -1,0 +1,22 @@
+pkgbase = python-starlink-pyast
+	pkgdesc = Python interface to the Starlink AST library
+	pkgver = 4.2.0
+	pkgrel = 1
+	url = http://starlink.eao.hawaii.edu/starlink/AST
+	arch = i686
+	arch = x86_64
+	license = LGPL-3.0-or-later
+	checkdepends = python-scipy
+	makedepends = python-setuptools-scm>=8.0
+	makedepends = python-build
+	makedepends = python-installer
+	makedepends = python-numpy
+	makedepends = libyaml
+	source = https://files.pythonhosted.org/packages/source/s/starlink_pyast/starlink_pyast-4.2.0.tar.gz
+	md5sums = 0c029f10ad8cc8d8cbb6483b667e544c
+
+pkgname = python-starlink-pyast
+	depends = python-numpy
+	depends = libyaml
+	optdepends = python-astropy: Support for starlink.Atl
+	optdepends = python-matplotlib: Support for starlink.Atl and starlink.Grf

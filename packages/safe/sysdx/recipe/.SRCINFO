@@ -1,0 +1,14 @@
+pkgbase = sysdx
+	pkgdesc = A systemd unit manager TUI with vim keybinds and theme support
+	pkgver = 0.2.0
+	pkgrel = 1
+	url = https://github.com/moxer-mmh/sysdx
+	arch = x86_64
+	arch = aarch64
+	license = MIT
+	makedepends = cargo
+	depends = systemd
+	source = sysdx-0.2.0.tar.gz::https://github.com/moxer-mmh/sysdx/archive/v0.2.0.tar.gz
+	sha256sums = 8bff38a3acd90b221493c4352d14a1143b7b5ff3d8dd9bb26a3c41a94f8e7df2
+
+pkgname = sysdx

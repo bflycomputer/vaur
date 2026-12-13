@@ -1,0 +1,19 @@
+pkgbase = sound-of-sorting-git
+	pkgdesc = Visualization and "Audibilization" of Sorting Algorithms
+	pkgver = 0.6.5.r28.5cfcaf7
+	pkgrel = 2
+	url = https://panthema.net/2013/sound-of-sorting/
+	arch = i686
+	arch = x86_64
+	license = GPL-3.0-or-later
+	makedepends = git
+	depends = gcc-libs
+	depends = wxwidgets-common
+	depends = wxwidgets-gtk3
+	depends = sdl2
+	provides = sound-of-sorting
+	conflicts = sound-of-sorting
+	source = sound-of-sorting::git+https://github.com/bingmann/sound-of-sorting.git
+	sha256sums = SKIP
+
+pkgname = sound-of-sorting-git

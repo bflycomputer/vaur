@@ -1,0 +1,23 @@
+pkgbase = dp100-studio
+	pkgdesc = Control and monitor the ALIENTEK DP100 USB-C bench power supply
+	pkgver = 0.2.1
+	pkgrel = 1
+	url = https://github.com/slastra/dp100-studio
+	install = dp100-studio.install
+	arch = x86_64
+	arch = aarch64
+	license = GPL-3.0-or-later
+	license = MIT OR Apache-2.0
+	makedepends = cargo
+	depends = gtk4
+	depends = libadwaita
+	depends = glib2
+	depends = pango
+	depends = graphene
+	depends = libgcc
+	depends = glibc
+	depends = hicolor-icon-theme
+	source = dp100-studio-0.2.1.tar.gz::https://github.com/slastra/dp100-studio/archive/refs/tags/v0.2.1.tar.gz
+	sha256sums = 59287e8029bacec4d9e237c6720d07ecc032ce6b6be87abaf9157c55f04e3c87
+
+pkgname = dp100-studio

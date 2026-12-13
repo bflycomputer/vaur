@@ -1,0 +1,17 @@
+pkgbase = magiskboot-git
+	pkgdesc = Official magiskboot form Magisk (topjohnwu) source code, use GitHub Actions to build everyday.
+	pkgver = r170.56c02e4
+	pkgrel = 1
+	url = https://github.com/Uevo001/magiskboot-linux
+	arch = x86_64
+	license = GPL-3.0-or-later
+	makedepends = git
+	optdepends = android-tools: Android platform tools
+	provides = magiskboot
+	conflicts = magiskboot
+	options = !debug
+	options = !strip
+	source = magiskboot-git::git+https://github.com/Uevo001/magiskboot-linux.git
+	sha256sums = SKIP
+
+pkgname = magiskboot-git

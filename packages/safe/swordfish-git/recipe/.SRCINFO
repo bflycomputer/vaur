@@ -1,0 +1,18 @@
+pkgbase = swordfish-git
+	pkgdesc = A pkill-like CLI tool with more control over process management.
+	pkgver = r81.82279fb
+	pkgrel = 2
+	url = https://github.com/Foox-dev/swordfish
+	arch = x86_64
+	license = GLP2
+	makedepends = git
+	makedepends = gcc
+	makedepends = make
+	depends = ncurses
+	provides = swordfish
+	conflicts = swordfish
+	options = !debug
+	source = git+https://github.com/Foox-dev/swordfish
+	md5sums = SKIP
+
+pkgname = swordfish-git

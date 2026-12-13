@@ -1,0 +1,28 @@
+pkgbase = r-clock
+	pkgdesc = Date-Time Types and Tools
+	pkgver = 0.7.4
+	pkgrel = 1
+	url = https://cran.r-project.org/package=clock
+	arch = x86_64
+	license = MIT
+	checkdepends = r-slider
+	checkdepends = r-testthat
+	makedepends = r-cpp11
+	depends = r-cli
+	depends = r-lifecycle
+	depends = r-rlang
+	depends = r-tzdb
+	depends = r-vctrs
+	optdepends = r-covr
+	optdepends = r-knitr
+	optdepends = r-magrittr
+	optdepends = r-pillar
+	optdepends = r-rmarkdown
+	optdepends = r-slider
+	optdepends = r-testthat
+	optdepends = r-withr
+	source = https://cran.r-project.org/src/contrib/clock_0.7.4.tar.gz
+	md5sums = ebf75c3093bd8f58f6d258dfee7e89ad
+	b2sums = b1aff3b88c5b818583f10a019a14aaba43f459cf8a0afe7e7c7376c486496a37cd365224e985c82bded8cdd771bcaccd4bfd64b65adf19c0f9e34a3c7bf34d89
+
+pkgname = r-clock

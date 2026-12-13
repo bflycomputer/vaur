@@ -1,0 +1,16 @@
+pkgbase = pushin-cli-bin
+	pkgdesc = CLI for the pushin.eu API (pun), mirroring the gh GitHub CLI's noun-verb shape
+	pkgver = 0.3.1
+	pkgrel = 1
+	url = https://pushin.eu/pjullrich/pushin-cli
+	arch = x86_64
+	arch = aarch64
+	license = MIT
+	provides = pun
+	provides = pushin-cli
+	conflicts = pushin-cli
+	options = !strip
+	source = pushin-cli-0.3.1.tar.gz::https://pushin.eu/pjullrich/pushin-cli/archive/v0.3.1.tar.gz
+	sha256sums = f4a854693e57be9fd870e537b1ab30a219c7f27e954abc73253b02ef1a428c34
+
+pkgname = pushin-cli-bin

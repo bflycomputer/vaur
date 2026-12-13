@@ -1,0 +1,24 @@
+pkgbase = ringboard
+	pkgdesc = Fast, efficient, and composable clipboard manager for Linux
+	pkgver = 0.17.0
+	pkgrel = 1
+	url = https://github.com/SUPERCILEX/clipboard-history
+	install = ringboard.install
+	arch = x86_64
+	arch = aarch64
+	arch = riscv64
+	license = Apache-2.0
+	license = AGPL-3.0-only
+	makedepends = cargo
+	depends = libglvnd
+	depends = libx11
+	depends = libxcursor
+	depends = libxi
+	depends = libxkbcommon
+	depends = libxkbcommon-x11
+	depends = libxrender
+	depends = wayland
+	source = ringboard-0.17.0.tar.gz::https://github.com/SUPERCILEX/clipboard-history/archive/refs/tags/0.17.0.tar.gz
+	sha256sums = 16fcb76a4600e5d1f1b200be9d440f3614783286a6a9ef248149eeeb6b884d27
+
+pkgname = ringboard

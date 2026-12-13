@@ -1,0 +1,27 @@
+pkgbase = python-foamlib
+	pkgdesc = A Python interface for interacting with OpenFOAM
+	pkgver = 1.10.7
+	pkgrel = 1
+	url = https://github.com/gerlero/foamlib
+	arch = any
+	license = GPL-3.0-or-later
+	checkdepends = python-pytest
+	makedepends = python-build
+	makedepends = python-installer
+	makedepends = python-uv-build
+	depends = python-aioshutil
+	depends = python-multicollections
+	depends = python-numpy
+	depends = python-pyparsing
+	depends = python-rich
+	optdepends = openfoam-com: required to run simulations (openfoam.com distribution)
+	optdepends = openfoam-org: required to run simulations (openfoam.org distribution)
+	optdepends = python-pandas: preprocessing, postprocessing, and examples
+	optdepends = python-pydantic: preprocessing and examples
+	optdepends = python-defusedxml: postprocessing and examples
+	optdepends = python-plotly: examples
+	optdepends = python-scipy: examples
+	source = foamlib-1.10.7.tar.gz::https://github.com/gerlero/foamlib/archive/v1.10.7.tar.gz
+	sha512sums = 089d8492cbaf0275c2e293a2283d484d96201f9f55de22c4aeb67517ad88481865a6aa70ddfa23fa16b37886e62de6f831f7134f94876c30cc999895c1c9d0b6
+
+pkgname = python-foamlib

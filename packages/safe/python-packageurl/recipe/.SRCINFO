@@ -1,0 +1,24 @@
+pkgbase = python-packageurl
+	pkgdesc = A purl aka. Package URL parser and builder
+	pkgver = 0.17.6
+	pkgrel = 2
+	url = https://github.com/package-url/packageurl-python
+	arch = any
+	license = MIT
+	checkdepends = python-pytest
+	makedepends = python-build
+	makedepends = python-installer
+	makedepends = python-setuptools
+	makedepends = python-wheel
+	depends = python
+	optdepends = python-django-filter: for included contrib scripts
+	optdepends = python-sqlalchemy: for included contrib scripts
+	conflicts = python-packageurl-git
+	options = !debug
+	options = !strip
+	source = packageurl-python-0.17.6.tar.gz::https://github.com/package-url/packageurl-python/archive/v0.17.6.tar.gz
+	source = purl-spec-c398646bb2d642ccdd43bfbf5923cf650d69dc6a.tar.gz::https://github.com/package-url/purl-spec/archive/c398646bb2d642ccdd43bfbf5923cf650d69dc6a.tar.gz
+	sha512sums = 78027b3a6b9eeeb5e1f1bb222cf1b3d94c7edd1b84c96181823f70a6b660eeef73cdfc69a08f7379bd02665bacaee2b875b3c82fd23dee49e525d6256531cd14
+	sha512sums = 7b136a62149eb6f08a5581b5c315dff4aee4f84635c58c61a66530ba6918a46ec529c87f06266249ffec0932ad50eee2aaad871bc91a91f54f8870a94fc60161
+
+pkgname = python-packageurl

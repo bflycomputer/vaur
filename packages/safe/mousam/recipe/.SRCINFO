@@ -1,0 +1,19 @@
+pkgbase = mousam
+	pkgdesc = Weather at a Glance
+	pkgver = 3.1.0
+	pkgrel = 1
+	url = https://github.com/amit9838/mousam
+	arch = x86_64
+	arch = aarch64
+	license = GPL-3.0-or-later
+	checkdepends = appstream-glib
+	makedepends = git
+	makedepends = meson
+	depends = python-gobject
+	depends = libadwaita
+	depends = python-cairo
+	depends = python-requests
+	source = https://github.com/amit9838/mousam/archive/refs/tags/v3.1.0.tar.gz
+	sha256sums = bc9f337c3a5c246c59eaf8472d6af0dc59c7f73971e0fc04dc10ddf346d88d12
+
+pkgname = mousam

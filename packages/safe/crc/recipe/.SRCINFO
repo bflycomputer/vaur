@@ -1,0 +1,20 @@
+pkgbase = crc
+	pkgdesc = CRC is a tool to help you run containers. It manages local VMs to run a OpenShift 4.x cluster, Microshift or Podman optimized for testing and development purposes
+	pkgver = 2.62.0
+	pkgrel = 1
+	url = https://github.com/crc-org/crc
+	arch = x86_64
+	license = Apache-2.0
+	makedepends = git
+	makedepends = go
+	depends = glibc
+	depends = gpgme
+	depends = firewalld
+	depends = libvirt
+	depends = networkmanager
+	depends = qemu-base
+	depends = podman
+	source = crc::git+https://github.com/crc-org/crc.git#tag=v2.62.0
+	b2sums = 3a94fa517ace6927acfa45f3f0ec85c0511c7d91df9227eb3c20e86132b5d04389684ae64043a65e8dd7ee8a6ed588072a412a59a3bd63e2371a7010c72dde31
+
+pkgname = crc

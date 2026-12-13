@@ -1,7 +1,0 @@
-post_install() {
-  echo ":: Run 'cloudcli' to start the server, then open http://localhost:3001"
-}
-
-post_upgrade() {
-  post_install
-}

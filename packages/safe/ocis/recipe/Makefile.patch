@@ -1,0 +1,8 @@
+@@ -34,7 +34,6 @@
+ build-assets:
+ 	cd $(WEB_DIR) && pnpm install && pnpm check:types && pnpm build
+ 	cp $(WEB_DIR)/config/config.json.dist $(WEB_DIR)/dist/
+-	git clean -xfd assets
+ 	cp -r $(WEB_DIR)/dist/. assets/core/
+ 
+ ############ licenses ############

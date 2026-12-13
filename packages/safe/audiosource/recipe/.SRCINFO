@@ -1,0 +1,16 @@
+pkgbase = audiosource
+	pkgdesc = Use an Android device as a USB microphone
+	pkgver = 1.5
+	pkgrel = 1
+	url = https://github.com/gdzx/audiosource
+	arch = any
+	license = GPL2
+	depends = android-tools
+	depends = bash
+	depends = libpulse
+	depends = python
+	options = !strip
+	source = audiosource-1.5::https://github.com/gdzx/audiosource/releases/download/v1.5/audiosource
+	b2sums = b03bb02fed416f268c47c359536f05b9d5764233f1c9818990d17b8c5f52fae8e51e3cc6288101fd4de59a875f9fa1252986107986b7acabaf8906c54d805532
+
+pkgname = audiosource

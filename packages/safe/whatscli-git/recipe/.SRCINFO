@@ -1,0 +1,16 @@
+pkgbase = whatscli-git
+	pkgdesc = A command line interface for WhatsApp, based on go-whatsmeow and tview
+	pkgver = 20260808.2dad103
+	pkgrel = 1
+	url = https://github.com/normen/whatscli
+	arch = i686
+	arch = x86_64
+	arch = armv7h
+	makedepends = git
+	makedepends = go
+	provides = whatscli
+	conflicts = whatscli
+	source = git+https://github.com/normen/whatscli.git
+	sha256sums = SKIP
+
+pkgname = whatscli-git

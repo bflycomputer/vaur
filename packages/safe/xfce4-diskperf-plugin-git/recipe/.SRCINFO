@@ -1,0 +1,22 @@
+pkgbase = xfce4-diskperf-plugin-git
+	pkgdesc = Plugin for the Xfce4 panel displaying instant disk/partition performance
+	pkgver = 2.8.0.r206.g03efc4d
+	pkgrel = 1
+	url = http://goodies.xfce.org/projects/panel-plugins/xfce4-diskperf-plugin
+	install = xfce4-diskperf-plugin.install
+	arch = i686
+	arch = x86_64
+	groups = xfce4-goodies
+	license = GPL
+	makedepends = xfce4-dev-tools
+	makedepends = intltool
+	makedepends = git
+	makedepends = meson
+	depends = xfce4-panel
+	provides = xfce4-diskperf-plugin
+	conflicts = xfce4-diskperf-plugin
+	options = !libtool
+	source = git+https://gitlab.xfce.org/panel-plugins/xfce4-diskperf-plugin
+	sha256sums = SKIP
+
+pkgname = xfce4-diskperf-plugin-git

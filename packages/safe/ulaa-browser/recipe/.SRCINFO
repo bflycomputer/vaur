@@ -1,0 +1,14 @@
+pkgbase = ulaa-browser
+	pkgdesc = The web browser from Zoho. Ulaa combines minimal design with sophisticated technology to make the web faster, safer, and easier.
+	pkgver = 2.53.2
+	pkgrel = 1
+	url = https://ulaa.com
+	changelog = Changelog
+	arch = x86_64
+	provides = ulaa-browser-stable
+	conflicts = ulaa-browser-stable
+	options = !debug
+	source_x86_64 = Ulaa-Browser-v2.53.2-1.deb::https://downloads.zohocdn.com/ulaa-browser/release/linux/stable/Ulaa-Browser-v2.53.2-amd64.deb
+	sha256sums_x86_64 = 9823c7638a86dddff9cd87f60db4bbd830d6d0522cdbe710e3dbffc6abd5aa05
+
+pkgname = ulaa-browser

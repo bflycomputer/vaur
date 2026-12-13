@@ -1,0 +1,25 @@
+pkgbase = flix-cli
+	pkgdesc = Watch movies and series from your commandline
+	pkgver = 1.8.1.17
+	pkgrel = 2
+	url = https://codeberg.org/s-warn/flix-cli
+	arch = any
+	license = GPL3
+	makedepends = python-installer
+	depends = mpv
+	depends = ffmpeg
+	depends = fzf
+	depends = yt-dlp
+	depends = catt
+	depends = python
+	depends = python-httpx
+	depends = python-regex
+	depends = python-beautifulsoup4
+	depends = python-krfzf
+	depends = python-typer
+	depends = python-platformdirs
+	noextract = flix_cli-1.8.1.17-py3-none-any.whl
+	source = https://files.pythonhosted.org/packages/6d/22/ece19a46793d5d3741acb68983b5be1f009b08a88fc8d82d3f64968f6943/flix_cli-1.8.1.17-py3-none-any.whl
+	sha256sums = b22c9fe25844b48f862e019858496ba89d5f907ab4c28e83c5e85ddfb733ed05
+
+pkgname = flix-cli

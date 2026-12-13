@@ -1,0 +1,29 @@
+pkgbase = libfronius
+	pkgver = 1.4.2
+	pkgrel = 1
+	url = https://github.com/ahpohl/libfronius
+	arch = x86_64
+	arch = aarch64
+	license = MIT
+	makedepends = cmake
+	makedepends = git
+	makedepends = doxygen
+	makedepends = pkgconf
+	makedepends = libmodbus
+	source = libfronius-1.4.2::git+https://github.com/ahpohl/libfronius.git#tag=v1.4.2
+	sha256sums = ae0e59188f11524360b9da8dcb77859a823f0599ea9d39d0ee70cc4165f84998
+
+pkgname = libfronius
+	pkgdesc = Library to access Fronius inverters and meters
+	depends = libmodbus
+	optdepends = libfronius-docs: HTML documentation
+	options = strip
+	options = debug
+	options = staticlibs
+
+pkgname = libfronius-docs
+	pkgdesc = HTML documentation for libfronius
+	arch = any
+	optdepends = graphviz: diagrams for docs
+	options = !strip
+	options = !debug

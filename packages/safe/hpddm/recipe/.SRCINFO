@@ -1,0 +1,26 @@
+pkgbase = hpddm
+	pkgdesc = High-performance unified framework for domain decomposition methods
+	pkgver = 2.4.2
+	pkgrel = 1
+	url = https://github.com/hpddm/hpddm
+	arch = x86_64
+	license = LGPL-3.0-or-later
+	checkdepends = python-numpy
+	checkdepends = python-scipy
+	checkdepends = python-mpi4py
+	makedepends = gcc-fortran
+	makedepends = python
+	depends = glibc
+	depends = libgcc
+	depends = libgfortran
+	depends = libstdc++
+	depends = openmpi
+	depends = blas
+	depends = lapack
+	depends = arpack
+	depends = mumps
+	depends = scalapack
+	source = hpddm-2.4.2.tar.gz::https://github.com/hpddm/hpddm/archive/refs/tags/v2.4.2.tar.gz
+	sha256sums = 3334fde18be949eb22636f8dcc601da2c6c44c25d332f93eef94a1c93fd5c700
+
+pkgname = hpddm

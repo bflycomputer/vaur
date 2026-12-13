@@ -1,0 +1,31 @@
+pkgbase = shader-desk-git
+	pkgdesc = Interactive Wayland wallpaper engine using OpenGL GLESv2 shaders
+	pkgver = r73.941ab03
+	pkgrel = 1
+	url = https://github.com/KMartianov/shader-desk
+	arch = x86_64
+	arch = aarch64
+	license = MPL2
+	license = custom:CC-BY-NC-SA
+	makedepends = git
+	makedepends = cmake
+	makedepends = ninja
+	makedepends = wayland-protocols
+	depends = wayland
+	depends = libglvnd
+	depends = luajit
+	depends = nlohmann-json
+	depends = glm
+	depends = libpulse
+	depends = fftw
+	depends = libevdev
+	depends = mpv
+	depends = python
+	provides = shader-desk
+	conflicts = shader-desk
+	source = shader-desk::git+https://github.com/KMartianov/shader-desk.git
+	source = sol2::git+https://github.com/ThePhD/sol2.git#branch=main
+	sha256sums = SKIP
+	sha256sums = SKIP
+
+pkgname = shader-desk-git

@@ -1,0 +1,15 @@
+pkgbase = skeptical-updater
+	pkgdesc = A manual, conscious update cycle for apt, dnf/yum, pacman/pman and zypper
+	pkgver = 0.6.0
+	pkgrel = 1
+	url = https://git.bjphoster.com/source/skeptical-updater
+	arch = any
+	license = GPL-2.0-or-later
+	depends = bash
+	depends = pacman
+	optdepends = sudo: re-exec as root when run unprivileged
+	optdepends = pman-helper: shows the pman label
+	source = https://git.bjphoster.com/source/skeptical-updater/archive/0.6.0.tar.gz
+	sha256sums = ce1a8ca9eb682761273135ec20258250d8cf76bf1557214791d9a540202e0996
+
+pkgname = skeptical-updater

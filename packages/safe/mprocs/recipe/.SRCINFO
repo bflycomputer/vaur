@@ -1,0 +1,17 @@
+pkgbase = mprocs
+	pkgdesc = Run multiple commands in parallel (now dekit; installs both dekit and mprocs)
+	pkgver = 0.11.0
+	pkgrel = 1
+	url = https://github.com/pvolok/dekit
+	arch = x86_64
+	arch = aarch64
+	license = MIT
+	makedepends = rust
+	provides = mprocs
+	provides = dekit
+	conflicts = dekit
+	conflicts = dekit-bin
+	source = mprocs-0.11.0.tar.gz::https://github.com/pvolok/dekit/archive/refs/tags/v0.11.0.tar.gz
+	sha256sums = 43f61dbc58ae923395f4b1d832a60e68a7118b03b7b524190a89c5159d5ded84
+
+pkgname = mprocs

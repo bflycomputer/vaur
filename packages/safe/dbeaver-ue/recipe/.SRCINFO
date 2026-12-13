@@ -1,0 +1,31 @@
+pkgbase = dbeaver-ue
+	pkgdesc = A universal database tool for developers and database administrators. Multifunctional database tool with native AWS, Azure, and Google Cloud support.
+	pkgver = 25.2.0
+	pkgrel = 1
+	url = http://dbeaver.com/
+	arch = x86_64
+	arch = aarch64
+	license = Commercial
+	makedepends = tar
+	depends = java-runtime>=17
+	depends = gtk3
+	depends = gtk-update-icon-cache
+	depends = libsecret
+	provides = dbeaver
+	provides = dbeaver-ue
+	provides = dbeaver-ue-bin
+	conflicts = dbeaver-plugin-sshj-lib
+	conflicts = dbeaver
+	conflicts = dbeaver-ce
+	conflicts = dbeaver-le
+	conflicts = dbeaver-ue
+	conflicts = dbeaver-ee
+	options = !strip
+	source = dbeaver.sh
+	sha256sums = 31b14de25fbaa1e5acc9063d9cddb3c78c44d02d415438126cd513c67df227a0
+	source_x86_64 = dbeaver-ue-25.2.0-x86_64.tar.gz::https://dbeaver.com/files/25.2.0/dbeaver-ue-25.2.0-linux.gtk.x86_64-nojdk.tar.gz
+	sha256sums_x86_64 = ab314ec876b2e6ddc6032779630765a50de1b106dc7988a0e343528903d0a4ca
+	source_aarch64 = dbeaver-ue-25.2.0-aarch64.tar.gz::https://dbeaver.com/files/25.2.0/dbeaver-ue-25.2.0-linux.gtk.aarch64-nojdk.tar.gz
+	sha256sums_aarch64 = 8a9fc4a091d8f26943bf7e3c274a370b096a728017b69533312532ba36c3b70d
+
+pkgname = dbeaver-ue

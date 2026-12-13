@@ -1,0 +1,36 @@
+pkgbase = somewm-git
+	pkgdesc = AwesomeWM configs on a Wayland compositor
+	pkgver = 2.1.2.r9.g90d046a
+	pkgrel = 1
+	url = https://github.com/trip-zip/somewm
+	arch = x86_64
+	license = GPL-3.0-or-later
+	makedepends = git
+	makedepends = meson
+	makedepends = ninja
+	makedepends = wayland-protocols
+	makedepends = xorg-xwayland
+	depends = cairo
+	depends = dbus
+	depends = gdk-pixbuf2
+	depends = glib2
+	depends = libffi
+	depends = libinput
+	depends = librsvg
+	depends = libxcb
+	depends = libxkbcommon
+	depends = luajit
+	depends = lua51-lgi
+	depends = mesa
+	depends = pam
+	depends = pango
+	depends = wayland
+	depends = wlroots0.20>=0.20.2
+	depends = xcb-util-wm
+	optdepends = xorg-xwayland: X11 application support
+	provides = somewm
+	conflicts = somewm
+	source = somewm-git::git+https://github.com/trip-zip/somewm.git
+	sha256sums = SKIP
+
+pkgname = somewm-git

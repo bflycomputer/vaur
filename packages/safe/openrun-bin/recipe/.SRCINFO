@@ -1,0 +1,17 @@
+pkgbase = openrun-bin
+	pkgdesc = Deployment platform for internal tools
+	pkgver = 1.2612.90
+	pkgrel = 1
+	url = https://github.com/openrundev/openrun
+	arch = x86_64
+	arch = aarch64
+	license = Apache-2.0
+	provides = openrun
+	conflicts = openrun
+	options = !debug
+	source_x86_64 = openrun-bin-1.2612.90-x86_64.zip::https://github.com/openrundev/openrun/releases/download/v1.2612.90/openrun-v1.2612.90-linux-amd64.zip
+	sha256sums_x86_64 = b34ac3df70325780591666e10260e46ed0d06e024a20d3b4f5a5d1c96351b6e3
+	source_aarch64 = openrun-bin-1.2612.90-aarch64.zip::https://github.com/openrundev/openrun/releases/download/v1.2612.90/openrun-v1.2612.90-linux-arm64.zip
+	sha256sums_aarch64 = 6c7d9e3acce3d3be840214908bedad6b7e83eab80ec3a8682d67c9dc289a1a97
+
+pkgname = openrun-bin

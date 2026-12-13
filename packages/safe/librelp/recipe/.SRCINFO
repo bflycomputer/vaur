@@ -1,0 +1,16 @@
+pkgbase = librelp
+	pkgdesc = The Reliable Event Logging Protocol
+	pkgver = 2.0.0
+	pkgrel = 1
+	url = https://www.rsyslog.com/librelp/
+	arch = x86_64
+	arch = i686
+	arch = aarch64
+	arch = armv7h
+	license = GPL-3.0-only
+	makedepends = autoconf
+	depends = gnutls
+	source = librelp-2.0.0.tar.gz::https://github.com/rsyslog/librelp/archive/refs/tags/v2.0.0.tar.gz
+	sha256sums = cc241eff4f104bd554d454c7152060859a975291cbed7eef57c30140d9f0c6d7
+
+pkgname = librelp

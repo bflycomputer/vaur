@@ -1,0 +1,23 @@
+pkgbase = untitled-open
+	pkgdesc = Cross-platform C/C++ library for opening links and file pickers natively
+	pkgver = 3.0.0.0
+	pkgrel = 1
+	url = https://github.com/MadLadSquad/UntitledOpen
+	arch = x86_64
+	arch = aarch64
+	license = MIT
+	makedepends = cmake
+	makedepends = make
+	makedepends = pkgconf
+	makedepends = dbus
+	makedepends = xdg-desktop-portal
+	depends = gcc-libs
+	depends = glibc
+	depends = pkgconf
+	depends = dbus
+	depends = xdg-desktop-portal
+	provides = libUntitledOpen.so
+	source = https://github.com/MadLadSquad/UntitledOpen/releases/download/v3.0.0.0/untitled-open-3.0.0.0.tar.xz
+	sha256sums = 659967ae05ab3d95e43ab0eba32aa7f1807a7fabc51e5ea185313743754d4681
+
+pkgname = untitled-open

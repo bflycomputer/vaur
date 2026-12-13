@@ -1,0 +1,26 @@
+pkgbase = libceed
+	pkgdesc = Code for Efficient Extensible Discretizations
+	pkgver = 1.1.2
+	pkgrel = 1
+	url = https://github.com/ceed/libceed
+	arch = x86_64
+	license = BSD-2-Clause
+	makedepends = gcc-fortran
+	makedepends = python-cffi
+	makedepends = python-build
+	makedepends = python-installer
+	makedepends = python-setuptools
+	makedepends = python-wheel
+	makedepends = git
+	source = libceed::git+https://github.com/ceed/libceed#tag=v1.1.2?signed
+	validpgpkeys = BA543CE09D732BE604D53F6FCA6D4A3B32D335A0
+	sha512sums = ec9c5786a52ebab60caf6e2a172ca8a2cc7dc6dc808442d568fbf13ef9e0d85099bf7025cb3ad27a5add081ad70a877b971984f8b311be1f55d8164830cdb5cd
+
+pkgname = libceed
+	depends = glibc
+	provides = libceed.so
+
+pkgname = python-ceed
+	depends = libceed
+	depends = python-cffi
+	depends = python-numpy

@@ -1,0 +1,15 @@
+pkgbase = kmcp
+	pkgdesc = CLI and Kubernetes controller to build, test and deploy MCP servers
+	pkgver = 0.4.0
+	pkgrel = 1
+	url = https://github.com/kagent-dev/kmcp
+	arch = x86_64
+	arch = aarch64
+	license = Apache-2.0
+	makedepends = go
+	depends = glibc
+	conflicts = kmcp-bin
+	source = kmcp-0.4.0.tar.gz::https://github.com/kagent-dev/kmcp/archive/v0.4.0.tar.gz
+	sha256sums = 9dd6657d42fde6d671ce666e0f6d8849d3e48a292d2c77b8177390b95b653b29
+
+pkgname = kmcp

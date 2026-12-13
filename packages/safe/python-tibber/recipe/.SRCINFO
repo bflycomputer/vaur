@@ -1,0 +1,17 @@
+pkgbase = python-tibber
+	pkgdesc = Python3 library for Tibber
+	pkgver = 0.39.1
+	pkgrel = 1
+	url = https://github.com/Danielhiversen/pyTibber
+	arch = any
+	license = GPL-3.0-only
+	makedepends = python-build
+	makedepends = python-installer
+	makedepends = python-setuptools
+	depends = python-aiohttp
+	depends = python-gql
+	depends = python-websockets
+	source = python-tibber-0.39.1.tar.gz::https://github.com/Danielhiversen/pyTibber/archive/refs/tags/0.39.1.tar.gz
+	sha256sums = 951c080a23cc0ce0be2fc28d5fe8395c5f1f97c1111f12c5aa6f4b18ec68fcaa
+
+pkgname = python-tibber

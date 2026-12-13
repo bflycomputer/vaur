@@ -1,0 +1,22 @@
+pkgbase = deadbeef-plugins-kode54-git
+	pkgdesc = A set of plugins for DeaDBeeF (Git version)
+	pkgver = r106.05df3da
+	pkgrel = 1
+	url = https://bitbucket.org/losnoco/deadbeef_plugins
+	arch = x86_64
+	license = GPL-2.0-only
+	license = LGPL-2.1-only
+	license = ISC
+	makedepends = cmake
+	makedepends = git
+	depends = deadbeef
+	depends = zlib
+	depends = libspessasynth
+	depends = libopenmpt
+	depends = vgmstream-git
+	depends = libmgba
+	optdepends = soundfont-generaluserxg: Suggested default MIDI sound banks
+	source = git+https://bitbucket.org/losnoco/deadbeef_plugins.git
+	md5sums = SKIP
+
+pkgname = deadbeef-plugins-kode54-git

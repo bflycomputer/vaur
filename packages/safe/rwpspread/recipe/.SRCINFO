@@ -1,0 +1,21 @@
+pkgbase = rwpspread
+	pkgdesc = Multi-Monitor Wallpaper Utility
+	pkgver = 0.5.1
+	pkgrel = 1
+	url = https://github.com/0xk1f0/rwpspread
+	arch = x86_64
+	arch = aarch64
+	license = GPL-3.0-only
+	makedepends = cargo
+	makedepends = git
+	makedepends = gzip
+	optdepends = wpaperd: wallpaper setter backend
+	optdepends = swaybg: wallpaper setter backend
+	optdepends = hyprpaper: wallpaper setter backend
+	provides = rwpspread
+	conflicts = rwpspread-git
+	options = !debug
+	source = rwpspread-0.5.1::git+https://github.com/0xk1f0/rwpspread.git#tag=v0.5.1
+	sha256sums = 890c493d49f66763fd38076875d8f4e830136611bfc57cf33221f99606dec444
+
+pkgname = rwpspread

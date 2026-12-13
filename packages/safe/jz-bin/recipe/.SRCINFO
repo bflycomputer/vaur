@@ -1,0 +1,17 @@
+pkgbase = jz-bin
+	pkgdesc = The Jitzu programming language interpreter and shell
+	pkgver = 0.1.56
+	pkgrel = 1
+	url = https://github.com/jitzulang/jitzu
+	arch = x86_64
+	license = MIT
+	depends = glibc
+	provides = jz
+	conflicts = jz
+	options = !strip
+	source = https://github.com/jitzulang/jitzu/releases/download/v0.1.56/jitzu-0.1.56-linux-x64.zip
+	source = LICENSE::https://raw.githubusercontent.com/jitzulang/jitzu/v0.1.56/LICENSE
+	sha256sums = de5f218c8f9df65041a112cd9ec4a9ec2fcca47ba3d2e2d8d77cc8f853eabfd0
+	sha256sums = eb417ae2fb3f0ee56c65eb338b940c2fdaf96aabbcd16ff9cb123db84287ca87
+
+pkgname = jz-bin

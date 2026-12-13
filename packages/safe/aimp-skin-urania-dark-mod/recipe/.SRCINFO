@@ -1,0 +1,17 @@
+pkgbase = aimp-skin-urania-dark-mod
+	pkgdesc = AIMP skin: Urania Dark Mod 2017-06-16 (by nayamabite)
+	pkgver = 20261014
+	pkgrel = 1
+	url = https://github.com/badcast/aimpskins
+	arch = any
+	license = custom
+	groups = AIMP_Skins
+	makedepends = libarchive
+	depends = aimp
+	noextract = aimp-skin-urania-dark-mod-898.archive
+	options = !strip
+	options = !debug
+	source = aimp-skin-urania-dark-mod-898.archive::https://aimp.ru/?do=catalog.download&id=898
+	sha256sums = SKIP
+
+pkgname = aimp-skin-urania-dark-mod

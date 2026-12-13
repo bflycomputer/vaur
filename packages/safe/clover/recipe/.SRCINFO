@@ -1,0 +1,14 @@
+pkgbase = clover
+	pkgdesc = Clover is a lightweight, fast, leech-only torrent client written in Go
+	pkgver = 1.1
+	pkgrel = 2
+	url = https://github.com/JoelVCrasta/clover-torrent
+	arch = x86_64
+	arch = aarch64
+	license = MIT
+	makedepends = go
+	depends = glibc
+	source = clover-1.1.tar.gz::https://github.com/JoelVCrasta/clover-torrent/archive/refs/tags/v1.1.tar.gz
+	sha256sums = 0d0659d3aebfcc2e79166df7c343fa255fa295768dff020f7be6a6bdb440f598
+
+pkgname = clover

@@ -1,0 +1,62 @@
+# https://docs.crowdsec.net/docs/user_guides/building#binary-installation
+
+post_install() {
+    cscli machines add --force "$(</etc/machine-id)" --auto
+    cscli capi register --error
+
+    cscli hub update
+    cscli hub upgrade
+    cscli collections install crowdsecurity/linux crowdsecurity/whitelist-good-actors
+
+    echo -e "\t** Creating acquisition configuration **\n"
+    cscli setup unattended
+
+    systemctl daemon-reload
+    systemctl enable --now crowdsec >/dev/null 2>&1 || true
+    systemctl enable --now crowdsec-hubupdate.timer >/dev/null 2>&1 || true
+    systemctl reload crowdsec || true
+
+    echo -e "\t** You can always run the configuration again interactively by using 'cscli setup' **\n"
+}
+
+pre_upgrade() {
+    # dashboard deprecated in version 1.7.0
+    # see https://docs.crowdsec.net/blog/cscli_dashboard_deprecation/
+    if (( $(vercmp "$2" '1.7.0') < 0 )); then
+        cscli dashboard stop --error
+    fi
+}
+
+post_upgrade() {
+    cscli hub update
+    cscli hub upgrade
+    cscli collections upgrade --error --all
+
+    if (( $(vercmp "$2" '1.7.0') < 0 )); then
+        if systemctl is-active -q crowdsec; then
+            systemctl stop crowdsec
+        fi
+        echo -e '\t** Please use the pacdiff command to merge the new configuration files **\n'
+        echo -e '\t** before restarting crowdsec. **\n'
+    fi
+
+    systemctl daemon-reload
+
+    if (( $(vercmp "$2" '1.7.3-3') < 0 )); then
+    	systemctl enable --now crowdsec-hubupdate.timer
+    fi
+
+    if systemctl is-active -q crowdsec; then
+        systemctl reload crowdsec
+    fi
+}
+
+pre_remove() {
+    systemctl stop crowdsec crowdsec-hubupdate.timer
+    systemctl disable crowdsec crowdsec-hubupdate.timer
+}
+
+post_remove() {
+    rm -f /var/log/crowdsec*.log
+    systemctl daemon-reload
+}

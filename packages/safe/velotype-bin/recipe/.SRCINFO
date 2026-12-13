@@ -1,0 +1,21 @@
+pkgbase = velotype-bin
+	pkgdesc = Write at the speed of thought - high-performance native Markdown editor built with Rust and GPUI
+	pkgver = 0.7.8
+	pkgrel = 1
+	url = https://github.com/manyougz/velotype
+	arch = x86_64
+	arch = aarch64
+	license = Apache-2.0
+	depends = glibc
+	depends = gcc-libs
+	depends = libxcb
+	depends = libxkbcommon
+	depends = libxkbcommon-x11
+	provides = velotype
+	conflicts = velotype
+	source_x86_64 = velotype-v0.7.8-linux-x86_64.tar.gz::https://github.com/manyougz/velotype/releases/download/v0.7.8/velotype-v0.7.8-linux-x86_64.tar.gz
+	sha256sums_x86_64 = d829d560f270bd9088fa4db24100373241841f02742b954309e47d3e85f65378
+	source_aarch64 = velotype-v0.7.8-linux-aarch64.tar.gz::https://github.com/manyougz/velotype/releases/download/v0.7.8/velotype-v0.7.8-linux-aarch64.tar.gz
+	sha256sums_aarch64 = 528128d97c10d3a65b6e99698547cadc2c3c3adf5c1ba65af3a7ae93229272c2
+
+pkgname = velotype-bin

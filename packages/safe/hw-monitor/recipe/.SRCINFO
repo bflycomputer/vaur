@@ -1,0 +1,27 @@
+pkgbase = hw-monitor
+	pkgdesc = A lightweight hardware monitor built with Tauri
+	pkgver = 0.6.2
+	pkgrel = 1
+	url = https://github.com/husseinhareb/hw-monitor
+	arch = x86_64
+	license = MIT
+	depends = webkit2gtk-4.1
+	depends = gtk3
+	depends = libayatana-appindicator
+	depends = libsoup3
+	depends = gdk-pixbuf2
+	depends = cairo
+	depends = glib2
+	depends = dbus
+	depends = gcc-libs
+	depends = glibc
+	depends = hicolor-icon-theme
+	depends = polkit
+	optdepends = nvidia-utils: NVIDIA GPU monitoring
+	conflicts = hw-monitor-git
+	options = !strip
+	options = !debug
+	source = hw-monitor-0.6.2.deb::https://github.com/husseinhareb/hw-monitor/releases/download/v0.6.2/hw-monitor_0.6.2_amd64.deb
+	sha256sums = SKIP
+
+pkgname = hw-monitor

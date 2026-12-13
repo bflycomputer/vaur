@@ -1,0 +1,17 @@
+[Unit]
+Description=Decentralized peer-to-peer file sharing - bootstrap node
+Documentation=https://github.com/ogarcia/rucio/blob/master/README.md
+Wants=network-online.target
+After=network-online.target
+
+[Service]
+Type=simple
+DynamicUser=yes
+StateDirectory=rucio-bootstrap
+Environment=RUCIO_BOOTSTRAP_API_LISTEN=127.0.0.1:3003
+Environment=RUCIO_BOOTSTRAP_IDENTITY=/var/lib/rucio-bootstrap/identity.key
+Environment=RUCIO_BOOTSTRAP_DB=/var/lib/rucio-bootstrap/bootstrap.db
+ExecStart=/usr/bin/rucio-bootstrap
+
+[Install]
+WantedBy=multi-user.target

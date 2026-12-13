@@ -1,0 +1,17 @@
+pkgbase = python-cobble
+	pkgdesc = Python library for easy creation of data objects
+	pkgver = 0.1.4
+	pkgrel = 3
+	url = https://github.com/mwilliamson/python-cobble
+	arch = any
+	license = BSD-2-Clause
+	checkdepends = python-pytest
+	makedepends = git
+	makedepends = python-build
+	makedepends = python-installer
+	makedepends = python-setuptools
+	depends = python
+	source = cobble::git+https://github.com/mwilliamson/python-cobble.git#tag=0.1.4
+	sha256sums = f5f2fdcb44db24a3f4036d8c0d99d6eff1e7e5501632faad43c2eabaeb2cb966
+
+pkgname = python-cobble

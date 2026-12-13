@@ -1,0 +1,19 @@
+pkgbase = heidisql-qt6-bin
+	pkgdesc = A lightweight GUI for managing MySQL, PostgreSQL, Microsoft SQL and SQLite databases. (Qt6)
+	pkgver = 12.23
+	pkgrel = 1
+	url = https://github.com/HeidiSQL/HeidiSQL
+	arch = x86_64
+	license = GPL-2.0-or-later
+	depends = qt6pas
+	depends = mariadb-clients
+	depends = postgresql-libs
+	depends = sqlite
+	depends = freetds
+	provides = heidisql
+	conflicts = heidisql
+	conflicts = heidisql-client
+	source = heidisql_12.23_x86_64.deb::https://github.com/HeidiSQL/HeidiSQL/releases/download/v12.23/heidisql_12.23_amd64.deb
+	sha256sums = c1937edbe96d1e82d1eb51569e1e1dd05b2a9deb505bdc5fe80bb9fd46fc2c87
+
+pkgname = heidisql-qt6-bin

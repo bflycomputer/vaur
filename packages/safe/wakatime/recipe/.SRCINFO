@@ -1,0 +1,15 @@
+pkgbase = wakatime
+	pkgdesc = Command line interface used by all WakaTime text editor plugins
+	pkgver = 2.28.4
+	pkgrel = 1
+	url = https://github.com/wakatime/wakatime-cli
+	arch = x86_64
+	license = BSD-3-Clause
+	makedepends = go
+	depends = glibc
+	options = !lto
+	source = wakatime-cli-2.28.4.tar.gz::https://github.com/wakatime/wakatime-cli/archive/refs/tags/v2.28.4.tar.gz
+	sha512sums = d0b385bb755d1489df9c4b7c29d84a6e9e0e596d592a2de43b2ecb9ff12a472b9a72bbb5927bb3e984a8f828c31c1c030e0a040bcc6fbc7940f6841f7ab57278
+	b2sums = ca803c010156221aec43321912b43f923dbce97d696965e1ec068290d921e3f6dd17ae422c5fb7d78a2564101eed294eeddf01b5357eb142b5bd4556dfa42593
+
+pkgname = wakatime

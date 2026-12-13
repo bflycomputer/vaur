@@ -1,0 +1,27 @@
+pkgbase = nip4
+	pkgdesc = image processing spreadsheet
+	pkgver = 9.2.3
+	pkgrel = 1
+	url = https://github.com/libvips/nip4
+	arch = x86_64
+	license = MIT
+	makedepends = meson
+	makedepends = cmake
+	makedepends = glib2-devel
+	depends = cairo
+	depends = dconf
+	depends = gcc-libs
+	depends = gdk-pixbuf2
+	depends = glib2
+	depends = glibc
+	depends = graphene
+	depends = gsl
+	depends = gtk4
+	depends = hicolor-icon-theme
+	depends = libvips
+	depends = libxml2
+	depends = pango
+	source = nip4-9.2.3.tar.xz::https://github.com/libvips/nip4/releases/download/v9.2.3/nip4-9.2.3.tar.xz
+	sha256sums = 31fab6ef584e8c273a5983e42c4902014f4d9fa45fb3f704e9d6839bbdad008a
+
+pkgname = nip4

@@ -1,0 +1,10 @@
+[Trigger]
+Operation = Install
+Operation = Upgrade
+Type = Package
+Target = *
+
+[Action]
+Description = checking archive mirrorlist
+When = PreTransaction
+Exec = /usr/bin/update-mirrorlist-archive

@@ -1,0 +1,18 @@
+pkgbase = fuzzel-pass
+	pkgdesc = A password-store frontend for auto-typing passwords
+	pkgver = 0.1.2
+	pkgrel = 1
+	url = https://codeberg.org/stupeflo/fuzzel-pass
+	arch = i686
+	arch = x86_64
+	arch = armv6h
+	arch = armv7h
+	license = istsl
+	makedepends = cargo
+	depends = fuzzel
+	depends = wtype
+	depends = pass
+	source = fuzzel-pass-0.1.2.tar.gz::https://static.crates.io/crates/fuzzel-pass/fuzzel-pass-0.1.2.crate
+	b2sums = 0023e6b4be3d1e82be56c6e243d382546da60c862c7267525e919cecd801e907ff1b12fd11a62865933fa24fb689fc1de529f08e8ca6387971f2520c89594b9b
+
+pkgname = fuzzel-pass

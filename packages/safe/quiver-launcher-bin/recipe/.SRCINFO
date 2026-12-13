@@ -1,0 +1,21 @@
+pkgbase = quiver-launcher-bin
+	pkgdesc = Launcher for downloading, installing, and running apps from GitHub and GitLab releases (prebuilt AppImage)
+	pkgver = 4.0.0
+	pkgrel = 1
+	url = https://github.com/tgeorgiadis/quiver-launcher
+	arch = x86_64
+	license = BUSL-1.1
+	depends = fuse2
+	optdepends = flatpak: install and manage direct Flatpak release bundles
+	optdepends = wine: run Windows applications managed by Quiver
+	optdepends = steam: Steam/Proton integration and shortcuts
+	provides = quiver-launcher
+	conflicts = quiver-launcher
+	options = !strip
+	options = !debug
+	source = quiver-launcher-bin-4.0.0.AppImage::https://github.com/tgeorgiadis/quiver-launcher/releases/download/v4.0.0/QuiverLauncher_4.0.0_amd64.AppImage
+	source = LICENSE-4.0.0::https://raw.githubusercontent.com/tgeorgiadis/quiver-launcher/v4.0.0/LICENSE
+	sha256sums = fc312a069742fd615545f684b773e8bcb7dbe017474c813f59a9587fef89ae88
+	sha256sums = ee5e4a96b0458b3f9402bd2e967d54b36135211795c24ee606951422a7dde09a
+
+pkgname = quiver-launcher-bin

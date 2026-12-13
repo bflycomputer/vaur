@@ -1,0 +1,22 @@
+pkgbase = arnis
+	pkgdesc = Generate any location from the real world in Minecraft
+	pkgver = 3.5.0
+	pkgrel = 1
+	url = https://github.com/louis-e/arnis
+	arch = x86_64
+	license = Apache-2.0
+	makedepends = cargo
+	depends = cairo
+	depends = gdk-pixbuf2
+	depends = glib2
+	depends = gtk3
+	depends = hicolor-icon-theme
+	depends = libsoup3
+	depends = wayland
+	depends = webkit2gtk-4.1
+	conflicts = arnis-bin
+	conflicts = arnis-git
+	source = arnis-3.5.0.tar.gz::https://github.com/louis-e/arnis/archive/refs/tags/v3.5.0.tar.gz
+	sha256sums = 94f5c562c858af9799ac749b70e1ae239a23e05454e2b4fa4d1a9c8791077238
+
+pkgname = arnis

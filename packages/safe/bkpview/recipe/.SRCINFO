@@ -1,0 +1,20 @@
+pkgbase = bkpview
+	pkgdesc = Fast Vulkan-based 3D model viewer for GLTF, OBJ, PLY and STL files. Replaces Microsoft 3D Viewer.
+	pkgver = 0.6.3
+	pkgrel = 1
+	url = https://github.com/wypifu/bkpview
+	install = bkpview.install
+	arch = x86_64
+	license = MIT
+	makedepends = cmake
+	makedepends = ninja
+	makedepends = shaderc
+	depends = vulkan-icd-loader
+	depends = glfw
+	depends = blukpast>=1.0.5
+	source = bkpview-0.6.3.tar.gz::https://github.com/wypifu/bkpview/archive/refs/tags/v0.6.3.tar.gz
+	source = imgui::git+https://github.com/ocornut/imgui.git
+	sha256sums = 2aac93210e6391fb674a87e8924aa7534f7a7f4fc1a349cdaeec2c71097ad745
+	sha256sums = SKIP
+
+pkgname = bkpview

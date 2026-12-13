@@ -1,0 +1,16 @@
+pkgbase = pypy3-tqdm
+	pkgdesc = Fast, Extensible Progress Meter
+	pkgver = 4.70.1
+	pkgrel = 1
+	url = https://github.com/tqdm/tqdm
+	arch = any
+	license = MPL-2.0
+	license = MIT
+	makedepends = pypy3-build
+	makedepends = pypy3-installer
+	makedepends = pypy3-setuptools
+	depends = pypy3
+	source = tqdm-4.70.1.tar.gz::https://github.com/tqdm/tqdm/archive/v4.70.1.tar.gz
+	sha512sums = 34e90860dcaad5608f6d20c9229a9774141e27ca51fc11ebd25e2c24e68526d736995428bbd9b55692a81b77bca82b6ab0c379a24399840aee6cada3328e06be
+
+pkgname = pypy3-tqdm

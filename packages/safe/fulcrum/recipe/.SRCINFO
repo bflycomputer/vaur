@@ -1,0 +1,21 @@
+pkgbase = fulcrum
+	pkgdesc = A fast & nimble SPV server for BCH, BTC, and LTC
+	pkgver = 2.1.4
+	pkgrel = 1
+	url = https://fulcrumserver.org
+	install = fulcrum.install
+	arch = x86_64
+	license = GPL3
+	depends = qt6-base
+	depends = rocksdb
+	depends = python
+	depends = miniupnpc
+	optdepends = jemalloc: reduce memory fragmentation
+	provides = fulcrum
+	backup = etc/fulcrum.conf
+	source = https://github.com/cculianu/Fulcrum/releases/download/v2.1.4/Fulcrum-2.1.4-src.tar.gz
+	source = fulcrum.conf
+	sha256sums = 923c8dfa25c005c129dc17436f11f0754cf41318c0c5487948d346fb98bb3803
+	sha256sums = 39c732e08ffa4d5b566b49f1e3a6929c8d0a12590e1616ccad1d6d4d8987e3a6
+
+pkgname = fulcrum

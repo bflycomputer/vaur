@@ -1,0 +1,18 @@
+pkgbase = gatelet-bin
+	pkgdesc = Small ngrok-style HTTP tunnel with a public relay daemon and local client
+	pkgver = 0.6.2
+	pkgrel = 1
+	url = https://github.com/alex-oleshkevich/gatelet
+	arch = x86_64
+	license = custom:unknown
+	depends = ca-certificates
+	optdepends = wl-clipboard: copy URLs and curl commands from the TUI on Wayland
+	optdepends = xclip: clipboard fallback on X11
+	provides = gatelet
+	provides = gateletd
+	conflicts = gatelet
+	conflicts = gateletd
+	source_x86_64 = gatelet-0.6.2-linux-amd64.tar.gz::https://github.com/alex-oleshkevich/gatelet/releases/download/v0.6.2/gatelet_linux_amd64.tar.gz
+	sha256sums_x86_64 = 1c755f6acd3937c512515f7678e5f8b8840faf56ebbdcf86486f003cfc379cd5
+
+pkgname = gatelet-bin

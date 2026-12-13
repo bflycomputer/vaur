@@ -1,0 +1,26 @@
+pkgbase = rime-sbxlm
+	pkgdesc = 声笔系列码配置
+	pkgver = 20261116
+	pkgrel = 1
+	url = https://github.com/sbsrf/sbsrf
+	install = rime-sbxlm.install
+	arch = any
+	groups = sbxlm
+	license = BSD-3-Clause
+	makedepends = unzip
+	optdepends = librime
+	optdepends = fcitx5-rime
+	replaces = rime-sbxlm-sbfm
+	replaces = rime-sbxlm-sbkm
+	replaces = rime-sbxlm-sbzr
+	replaces = rime-sbxlm-sbxh
+	noextract = rime-sbxlm-20261116.zip
+	noextract = rime-sbxlm-20261116-src.zip
+	source = sbxlm-init
+	source = rime-sbxlm-20261116.zip::https://github.com/sbsrf/sbsrf/releases/download/20261116/sbsrf.zip
+	source = LICENSE::https://raw.githubusercontent.com/sbsrf/sbsrf/refs/heads/main/LICENSE
+	sha256sums = ddd93d18c5ecd40df142666df06d8588d4c345d662c38e31ea22402c3308549f
+	sha256sums = aa11975b8b5c056584c82878eea38eef2b3bcf30d67ad71fcdab968ed4456a9a
+	sha256sums = e8bba20f18930bbae7c6635befa38b75a86d92da72a8afe3712de5966ef57fee
+
+pkgname = rime-sbxlm

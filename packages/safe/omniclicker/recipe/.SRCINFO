@@ -1,0 +1,21 @@
+pkgbase = omniclicker
+	pkgdesc = Native Linux autoclicker for X11 and Wayland-aware sessions
+	pkgver = 1.2.3
+	pkgrel = 1
+	url = https://github.com/limonyx/omniclicker
+	install = omniclicker.install
+	arch = x86_64
+	license = GPL-3.0-or-later
+	makedepends = cmake
+	makedepends = layer-shell-qt
+	makedepends = ninja
+	depends = hicolor-icon-theme
+	depends = kglobalaccel
+	depends = layer-shell-qt
+	depends = libx11
+	depends = libxtst
+	depends = qt6-base
+	source = omniclicker-1.2.3.tar.gz::https://github.com/limonyx/omniclicker/archive/refs/tags/v1.2.3.tar.gz
+	sha256sums = 8814b6a9f1a54bff4057a91bae3ff6f4cc65bcc005fb985168b7ee84ac02c465
+
+pkgname = omniclicker

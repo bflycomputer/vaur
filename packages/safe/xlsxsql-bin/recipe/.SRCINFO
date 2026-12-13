@@ -1,0 +1,20 @@
+pkgbase = xlsxsql-bin
+	pkgdesc = A CLI tool that executes SQL queries on various files including xlsx files and outputs the results to various files
+	pkgver = 0.5.3
+	pkgrel = 1
+	url = https://github.com/noborus/xlsxsql
+	arch = x86_64
+	arch = i686
+	arch = aarch64
+	license = MIT
+	provides = xlsxsql
+	conflicts = xlsxsql
+	conflicts = xlsxsql-git
+	source_x86_64 = xlsxsql-x86_64-0.5.3.zip::https://github.com/noborus/xlsxsql/releases/download/v0.5.3/xlsxsql_0.5.3_Linux_x86_64.tar.gz
+	sha256sums_x86_64 = b8449eebd9b9ee5b225f95b70416f5bc6b65f78f65e5e7fd7eda532fdc641446
+	source_i686 = xlsxsql-i686-0.5.3.tar.gz::https://github.com/noborus/xlsxsql/releases/download/v0.5.3/xlsxsql_0.5.3_Linux_i386.tar.gz
+	sha256sums_i686 = 63ea63217a1aaa4025aa13a1f8063840470dd8fdde64dbe8ea8d9a22a30c1ed9
+	source_aarch64 = xlsxsql-aarch64-0.5.3.tar.gz::https://github.com/noborus/xlsxsql/releases/download/v0.5.3/xlsxsql_0.5.3_Linux_arm64.tar.gz
+	sha256sums_aarch64 = 3af083d2c81e40846fa9fab7bc889acb3cfac402e940c275cdc9dc5f1da02c2f
+
+pkgname = xlsxsql-bin

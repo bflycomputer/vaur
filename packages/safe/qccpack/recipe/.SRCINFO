@@ -1,0 +1,14 @@
+pkgbase = qccpack
+	pkgver = 0.63
+	pkgrel = 1
+	url = http://qccpack.sourceforge.net/
+	arch = i686
+	arch = x86_64
+	license = LGPL2
+	depends = bash
+	depends = gcc-libs
+	options = !emptydirs
+	source = https://master.dl.sourceforge.net/project/qccpack/0.63/QccPack-0.63-1.tar.gz
+	sha512sums = 8518a240cc71903e125e2d6282cbb1ca4218d4115241570822a30e1aa777b602993ce24fe77b9d77a25c92092f70b0536b0f37b729b172412d24f25a4cd54267
+
+pkgname = qccpack

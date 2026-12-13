@@ -1,0 +1,22 @@
+pkgbase = relic-catppuccin-gtk-theme
+	pkgdesc = Catppuccin GTK theme by Fausto-Korpsvart (archived upstream), with the relic GTK 3/4 geometry fixes
+	pkgver = 2026.06.25.r34.5060d58
+	pkgrel = 1
+	epoch = 1
+	url = https://github.com/gaou-piou/Catppuccin-GTK-Theme
+	arch = any
+	license = GPL-3.0-only
+	makedepends = git
+	makedepends = sassc
+	depends = gnome-themes-extra
+	optdepends = gtk-engine-murrine: GTK 2 support
+	conflicts = catppuccin-gtk-theme-git
+	options = !strip
+	options = !debug
+	options = !emptydirs
+	source = Catppuccin-GTK-Theme-a0f69cc33299dc97267c3507fe8a001aecc46b0f.tar.gz::https://github.com/gaou-piou/Catppuccin-GTK-Theme/archive/a0f69cc33299dc97267c3507fe8a001aecc46b0f.tar.gz
+	source = gtk-theme-fixes::git+https://github.com/gaou-piou/gtk-theme-fixes.git
+	sha256sums = 2d478e2e8c7540eba92fe668fbef0136d4b448410d41789483faf413befe687c
+	sha256sums = SKIP
+
+pkgname = relic-catppuccin-gtk-theme

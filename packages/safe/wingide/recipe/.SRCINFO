@@ -1,0 +1,16 @@
+pkgbase = wingide
+	pkgdesc = Wing IDE Professional is a full-featured Python IDE for professional programmers.
+	pkgver = 11.1.0.0
+	pkgrel = 2
+	url = https://wingware.com
+	arch = x86_64
+	license = custom
+	depends = hicolor-icon-theme
+	depends = xdg-utils
+	depends = python
+	options = !strip
+	options = !emptydirs
+	source = https://wingware.com/pub/wingpro/11.1.0.0/wingpro-11.1.0.0-linux-x64.tar.bz2
+	sha256sums = b92734dc55dae77f265c101342b94be265850dea2711c2b4d14fd98dc0ceb33b
+
+pkgname = wingide

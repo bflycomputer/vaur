@@ -1,0 +1,25 @@
+pkgbase = regina-normal
+	pkgdesc = Software for low-dimensional topology
+	pkgver = 7.4.1
+	pkgrel = 3
+	url = https://regina-normal.github.io
+	arch = x86_64
+	license = GPL-2.0-or-later
+	makedepends = cmake
+	depends = gmp
+	depends = graphviz
+	depends = jansson
+	depends = libxml2
+	depends = lmdb
+	depends = popt
+	depends = python3
+	depends = qt6-base
+	depends = qt6-svg
+	depends = zlib
+	optdepends = doxygen: Generate C++/Python API docs
+	optdepends = cppunit: Build full test suite
+	optdepends = libxslt: Generate the user handbook
+	source = https://github.com/regina-normal/regina/archive/regina-7.4.1.tar.gz
+	sha256sums = fc5db92a1c92f19dbbc9ca58ba37881b5cfbe9bc38736dad05ee767d98957803
+
+pkgname = regina-normal

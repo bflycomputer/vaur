@@ -1,0 +1,27 @@
+pkgbase = python-docling
+	pkgdesc = Python SDK for parsing documents into a unified representation
+	pkgver = 2.129.0
+	pkgrel = 1
+	url = https://github.com/docling-project/docling
+	arch = any
+	license = MIT
+	checkdepends = python-pytest
+	makedepends = python-build
+	makedepends = python-installer
+	makedepends = python-hatchling
+	makedepends = python-wheel
+	depends = python>=3.10
+	depends = python-pydantic>=2.0.0
+	depends = python-docling-core>=2.96.0
+	depends = python-pydantic-settings>=2.3.0
+	depends = python-filetype>=1.2.0
+	depends = python-requests>=2.32.2
+	depends = python-certifi>=2024.7.4
+	depends = python-pluggy>=1.0.0
+	depends = python-tqdm>=4.65.0
+	depends = python-langcodes>=3.5.0
+	optdepends = docling: command-line interface
+	source = docling-2.129.0.tar.gz::https://github.com/docling-project/docling/archive/refs/tags/v2.129.0.tar.gz
+	b2sums = edf1d1cf73b67849777fd77fa4cf56155d0a8b20011293829480e1812d15dcdd10cb69abd7d26d4950ef0093df91a9b759e5bd2aa28b110dcc5cfd795a2978f0
+
+pkgname = python-docling

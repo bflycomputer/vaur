@@ -1,0 +1,25 @@
+pkgbase = nvm-desktop-bin
+	pkgdesc = Node Version Manager Desktop - A desktop application to manage multiple active node.js versions.
+	pkgver = 4.5.2
+	pkgrel = 1
+	url = https://github.com/1111mp/nvm-desktop
+	arch = aarch64
+	arch = armv7h
+	arch = x86_64
+	license = MIT
+	depends = webkit2gtk-4.1
+	depends = gtk3
+	depends = libayatana-indicator
+	depends = libappindicator
+	provides = nvm-desktop=4.5.2
+	conflicts = nvm-desktop
+	source = LICENSE-4.5.2::https://raw.githubusercontent.com/1111mp/nvm-desktop/v4.5.2/LICENSE
+	sha256sums = 29798e23122ddb11554d17646d9f90e205bdb51adc096136e0d1ee89a6279221
+	source_aarch64 = nvm-desktop-4.5.2-aarch64.rpm::https://github.com/1111mp/nvm-desktop/releases/download/v4.5.2/NVM.Desktop-4.5.2-1.aarch64.rpm
+	sha256sums_aarch64 = 05fa6cfef99dd1656da135ae0591dd0bb98bf74adfa8d9b1d9b2c366957bd9e6
+	source_armv7h = nvm-desktop-4.5.2-armv7h.rpm::https://github.com/1111mp/nvm-desktop/releases/download/v4.5.2/NVM.Desktop-4.5.2-1.armhfp.rpm
+	sha256sums_armv7h = 06b7d007755229eb6b0a9e9464b397758dcca1921477c6fd8716d5c87d2850df
+	source_x86_64 = nvm-desktop-4.5.2-x86_64.rpm::https://github.com/1111mp/nvm-desktop/releases/download/v4.5.2/NVM.Desktop-4.5.2-1.x86_64.rpm
+	sha256sums_x86_64 = e47de33c89507cf9eb7957e289d45a14e86bb3b788c8e003adf8c2fa0b9f073a
+
+pkgname = nvm-desktop-bin

@@ -1,0 +1,17 @@
+pkgbase = r-rcppde
+	pkgdesc = Global Optimization by Differential Evolution in C++
+	pkgver = 0.1.9
+	pkgrel = 1
+	url = https://cran.r-project.org/package=RcppDE
+	arch = x86_64
+	license = GPL
+	depends = r
+	depends = r-rcpp
+	depends = r-rcpparmadillo
+	optdepends = r-deoptim
+	optdepends = r-inline
+	optdepends = r-lattice
+	source = https://cran.r-project.org/src/contrib/RcppDE_0.1.9.tar.gz
+	sha256sums = f48aeea87e379beb1a408aef11d65c3f2b8ce09e97c2add6f42f9446ea92fe3b
+
+pkgname = r-rcppde

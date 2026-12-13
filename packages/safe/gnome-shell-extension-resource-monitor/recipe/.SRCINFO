@@ -1,0 +1,14 @@
+pkgbase = gnome-shell-extension-resource-monitor
+	pkgdesc = Monitor the use of system resources like cpu, ram, disk, network and display them in gnome shell top bar
+	pkgver = 30
+	pkgrel = 2
+	url = https://github.com/0ry0n/Resource_Monitor/
+	arch = any
+	license = GPL-3.0-or-later
+	makedepends = zip
+	makedepends = unzip
+	source = gnome-shell-extension-resource-monitor-30.tar.gz::https://github.com/0ry0n/Resource_Monitor//archive/30.tar.gz
+	sha512sums = dd2099695104d2090203fa728fcb8ee8106181cf3df7cb45a8682ed9e7c4068828b4cbe403d2f153b4a5103250de7e6ab6df1c432613087a0ec2b4cf1477606a
+
+pkgname = gnome-shell-extension-resource-monitor
+	depends = gnome-shell

@@ -1,0 +1,19 @@
+pkgbase = tmog-appimage
+	pkgdesc = TMOG brings the depth of a serious systems console to a native, focused task manager for macOS, Windows, and Linux..
+	pkgver = 1.1.1
+	pkgrel = 1
+	url = https://www.tmog.org/
+	arch = x86_64
+	license = LicenseRef-Proprietary
+	makedepends = desktop-file-utils
+	depends = fuse2
+	depends = fuse3
+	provides = tmog-task-manager
+	conflicts = tmog-bin
+	options = !strip
+	source = https://www.tmog.org/downloads/TaskManagerOG-1.1.1-x86_64.AppImage
+	source = tmog-task-manager.svg
+	sha256sums = 12a1f2ed60c28b0749a13eeaec4696f241a425fb6715d9e7747807ce62d3b139
+	sha256sums = 2ddcddba5bf94f076676b42ec6e576cb93c9aa6676e1b1e487b2d4531fc52941
+
+pkgname = tmog-appimage

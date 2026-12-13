@@ -1,0 +1,27 @@
+pkgbase = ompl
+	pkgdesc = The Open Motion Planning Library (OMPL) consists of many state-of-the-art sampling-based motion planning algorithms
+	pkgver = 2.0.3
+	pkgrel = 1
+	url = http://ompl.kavrakilab.org/
+	arch = i686
+	arch = x86_64
+	license = BSD
+	makedepends = boost
+	makedepends = cmake
+	makedepends = ninja
+	makedepends = pkgconf
+	makedepends = eigen
+	depends = boost-libs
+	depends = eigen
+	optdepends = ode: Plan using the Open Dynamics Engine
+	optdepends = spot: Used for constructing finite automata from LTL formulae
+	optdepends = morse-simulator-git: MORSE simulation engine OMPL plugin
+	optdepends = triangle: Used to create triangular decompositions of polygonal 2D environments
+	optdepends = flann: Additional nearest-neighbor query backend
+	optdepends = r: Running Planner Arena locally
+	conflicts = ompl-git
+	replaces = ompl-git
+	source = https://github.com/ompl/ompl/archive/2.0.3.tar.gz
+	sha512sums = 93f1e07fbbb6cb9279060492ef1e03079db40ae2cedf76fe5860c129793337fb1b2b17c872eb579eedacb898daa506838f59bc318b1a673269a076f3dfa32595
+
+pkgname = ompl

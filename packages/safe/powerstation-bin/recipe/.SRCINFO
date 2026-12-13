@@ -1,0 +1,15 @@
+pkgbase = powerstation-bin
+	pkgdesc = Open source performance daemon with DBus interface
+	pkgver = v0.7.0
+	pkgrel = 1
+	url = https://github.com/ShadowBlip/PowerStation
+	arch = x86_64
+	license = GPL
+	depends = dbus
+	depends = pciutils
+	provides = powerstation
+	conflicts = powerstation-git
+	source = powerstation-v0.7.0-x86_64.tar.gz::https://github.com/ShadowBlip/PowerStation/releases/download/v0.7.0/powerstation-x86_64.tar.gz
+	sha256sums = dec7ac765f915f579a785d53b64422ac9859776c0ebc3a830125ca7c103c3d9d
+
+pkgname = powerstation-bin

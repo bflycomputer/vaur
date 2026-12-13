@@ -1,0 +1,16 @@
+pkgbase = procsnap
+	pkgdesc = A lightweight Linux process profiler written in C
+	pkgver = 1.0.9
+	pkgrel = 1
+	url = https://github.com/DankDown10256/procsnap
+	arch = x86_64
+	arch = aarch64
+	license = GPL-2.0
+	makedepends = make
+	makedepends = gcc
+	depends = glibc
+	provides = procsnap
+	source = procsnap-1.0.9.tgz::https://github.com/DankDown10256/procsnap/archive/v1.0.9.tar.gz
+	sha256sums = 4d6eb16618178fbd79c0eeceed31606c512d9528f852ff39b16e03eea1d2561b
+
+pkgname = procsnap

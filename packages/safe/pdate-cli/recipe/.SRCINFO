@@ -1,0 +1,23 @@
+pkgbase = pdate-cli
+	pkgdesc = 🔮 Human-readable dates and times
+	pkgver = 0.3.1
+	pkgrel = 1
+	url = https://github.com/hcgatewood/pdate
+	arch = any
+	license = MIT
+	makedepends = python-setuptools
+	makedepends = python-wheel
+	makedepends = python-build
+	makedepends = python-installer
+	depends = python
+	depends = python-click
+	depends = python-dateutil
+	depends = python-dateparser
+	depends = python-humanize
+	provides = pdate
+	source = https://files.pythonhosted.org/packages/source/p/pdate_cli/pdate_cli-0.3.1.tar.gz
+	source = fix_warning.patch
+	sha256sums = 852a530a683b6d324abbd713fc91e737055e1a8417a1e12901950c9cd03063ec
+	sha256sums = 153ff393a47300a285f7f79c29cdd63039c9bbdce43f6651f3a92ec5625a03a5
+
+pkgname = pdate-cli

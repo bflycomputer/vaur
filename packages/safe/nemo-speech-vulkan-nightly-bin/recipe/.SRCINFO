@@ -1,0 +1,31 @@
+pkgbase = nemo-speech-vulkan-nightly-bin
+	pkgdesc = Native speech recognition, synthesis, and translation with Vulkan support (nightly)
+	pkgver = 20261212.132523
+	pkgrel = 1
+	url = https://github.com/NVIDIA/NeMo-Speech.cpp
+	arch = x86_64
+	arch = aarch64
+	license = Apache-2.0
+	license = BSD-3-Clause
+	license = MIT
+	license = MIT-0
+	license = GPL-3.0-or-later WITH GCC-exception-3.1
+	depends = glibc
+	depends = libgcc
+	depends = libstdc++
+	depends = vulkan-icd-loader
+	depends = vulkan-driver
+	optdepends = curl: model downloads
+	optdepends = alsa-lib: microphone capture through ALSA
+	optdepends = libpulse: microphone capture through PulseAudio
+	optdepends = jack: microphone capture through JACK
+	provides = nemo-speech=20261212.132523
+	conflicts = nemo-speech
+	options = !strip
+	options = !debug
+	source_x86_64 = nemo-speech-20261212.132523-linux-x86_64-vulkan.tar.gz::https://github.com/NVIDIA/NeMo-Speech.cpp/releases/download/nightly/nemo-speech-nightly-linux-x86_64-vulkan.tar.gz
+	sha256sums_x86_64 = d014785f52d78d4188ee340cc3667af7e0610d6a5b974adbe3a1b5a235496bf3
+	source_aarch64 = nemo-speech-20261212.132523-linux-aarch64-vulkan.tar.gz::https://github.com/NVIDIA/NeMo-Speech.cpp/releases/download/nightly/nemo-speech-nightly-linux-aarch64-vulkan.tar.gz
+	sha256sums_aarch64 = 86e2cdc75206e481df647297d0680e9a22a8dd3700597ad15791cbe8a665323b
+
+pkgname = nemo-speech-vulkan-nightly-bin

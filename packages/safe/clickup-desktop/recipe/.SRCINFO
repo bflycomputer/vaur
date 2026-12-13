@@ -1,0 +1,23 @@
+pkgbase = clickup-desktop
+	pkgdesc = Desktop app for clickup.com
+	pkgver = 3.5.230
+	pkgrel = 1
+	url = https://clickup.com
+	arch = x86_64
+	license = CustomLicense
+	makedepends = sed
+	depends = alsa-lib
+	depends = dbus-glib
+	depends = gtk3
+	depends = libdbusmenu-gtk3
+	depends = libindicator-gtk3
+	depends = libsecret
+	depends = libxkbfile
+	depends = nss
+	provides = clickup
+	conflicts = clickup
+	options = !strip
+	source = clickup-desktop.AppImage::https://desktop.clickup.com/linux
+	sha256sums = SKIP
+
+pkgname = clickup-desktop

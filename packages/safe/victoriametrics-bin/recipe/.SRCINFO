@@ -1,0 +1,22 @@
+pkgbase = victoriametrics-bin
+	pkgdesc = Fast, cost-effective and scalable time series database
+	pkgver = 1.149.0
+	pkgrel = 1
+	url = https://victoriametrics.github.io
+	install = victoriametrics.install
+	arch = x86_64
+	arch = aarch64
+	license = Apache-2.0
+	provides = victoriametrics
+	conflicts = victoriametrics
+	backup = etc/default/victoriametrics
+	source = victoriametrics.service
+	source = victoriametrics.default
+	sha256sums = 6622e315f00bb78e21b5d9c3d6fe5bc447c7cedb1ab2de7a3a1d4c7e951270a7
+	sha256sums = 02ab7aa9ffca4962d35db5f02d93ebad318328e3ebca11a48e1ededfd59772b0
+	source_x86_64 = https://github.com/VictoriaMetrics/VictoriaMetrics/releases/download/v1.149.0/victoria-metrics-linux-amd64-v1.149.0.tar.gz
+	sha256sums_x86_64 = 6695fbee54bca58b78162ddf785c387b24641e57dfe4f3f743fb241f41dc3697
+	source_aarch64 = https://github.com/VictoriaMetrics/VictoriaMetrics/releases/download/v1.149.0/victoria-metrics-linux-arm64-v1.149.0.tar.gz
+	sha256sums_aarch64 = 4364b2dffe8f532c28bd427307d1609248696f25d837678bf86410059f5b9b85
+
+pkgname = victoriametrics-bin

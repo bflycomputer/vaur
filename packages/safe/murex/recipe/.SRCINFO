@@ -1,0 +1,16 @@
+pkgbase = murex
+	pkgdesc = A smarter shell and scripting environment with advanced features designed for usability, safety and productivity (eg smarter DevOps tooling)
+	pkgver = 7.4.2002
+	pkgrel = 52
+	url = https://github.com/lmorg/murex
+	arch = i686
+	arch = x86_64
+	license = GPL2
+	makedepends = go
+	optdepends = aspell: inline spell checking
+	optdepends = git: package management
+	replaces = murex-git
+	source = https://github.com/lmorg/murex/archive/refs/tags/v7.4.2002.tar.gz
+	sha256sums = b3b1b79d89e2ab74bd15f3632a1878a4c958e2a0db272852834095e57f8644e4
+
+pkgname = murex

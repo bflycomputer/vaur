@@ -1,0 +1,17 @@
+pkgbase = aimp-skin-simplicity
+	pkgdesc = AIMP skin: Simplicity 2011-05-19 (by Gudkoff)
+	pkgver = 20261014
+	pkgrel = 1
+	url = https://github.com/badcast/aimpskins
+	arch = any
+	license = custom
+	groups = AIMP_Skins
+	makedepends = libarchive
+	depends = aimp
+	noextract = aimp-skin-simplicity-117.archive
+	options = !strip
+	options = !debug
+	source = aimp-skin-simplicity-117.archive::https://aimp.ru/?do=catalog.download&id=117
+	sha256sums = SKIP
+
+pkgname = aimp-skin-simplicity

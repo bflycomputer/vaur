@@ -1,0 +1,24 @@
+pkgbase = rmpd-git
+	pkgdesc = A flexible, powerful, server-side application for playing music
+	pkgver = r249.dc9a30b
+	pkgrel = 1
+	url = https://github.com/M0Rf30/rmpd
+	arch = x86_64
+	arch = aarch64
+	license = MIT
+	license = Apache-2.0
+	makedepends = rust
+	makedepends = cargo
+	makedepends = git
+	depends = gcc-libs
+	depends = alsa-lib
+	depends = sqlite
+	optdepends = pulseaudio: PulseAudio output support
+	optdepends = pipewire: PipeWire output support
+	optdepends = snapcast: Multi-room audio synchronization
+	provides = rmpd
+	conflicts = rmpd
+	source = rmpd-git::git+https://github.com/M0Rf30/rmpd.git
+	sha256sums = SKIP
+
+pkgname = rmpd-git

@@ -1,0 +1,25 @@
+pkgbase = python-sphinx-asdf
+	pkgdesc = Sphinx plugin for generating documentation from ASDF schemas
+	pkgver = 0.5.0
+	pkgrel = 1
+	url = https://github.com/asdf-format/sphinx-asdf
+	arch = any
+	license = BSD-3-Clause
+	checkdepends = python-pytest
+	checkdepends = python-sphinx
+	checkdepends = python-yaml
+	checkdepends = python-mistune>=3
+	makedepends = python-setuptools-scm
+	makedepends = python-build
+	makedepends = python-installer
+	source = https://files.pythonhosted.org/packages/source/s/sphinx_asdf/sphinx_asdf-0.5.0.tar.gz
+	sha256sums = 64c86d990dd586512737afeb9003f578c3eb447504c44f0984449ef5b78a4b64
+
+pkgname = python-sphinx-asdf
+	depends = python-asdf
+	depends = python-mistune>=3
+	depends = python-packaging
+	depends = python-numpydoc
+	depends = python-sphinx-automodapi
+	depends = python-sphinxcontrib-jquery
+	depends = python-toml

@@ -1,0 +1,17 @@
+pkgbase = clever-tools-bin
+	pkgdesc = Command Line Interface for Clever Cloud. (standalone binary)
+	pkgver = 5.6.0
+	pkgrel = 1
+	url = https://github.com/CleverCloud/clever-tools
+	arch = x86_64
+	license = Apache-2.0
+	depends = glibc
+	depends = gcc-libs
+	provides = clever-tools
+	conflicts = clever-tools
+	options = !strip
+	options = !debug
+	source = clever-tools-5.6.0_linux.tar.gz::https://clever-tools.clever-cloud.com/releases/5.6.0/clever-tools-5.6.0_linux.tar.gz
+	sha256sums = 0690c4448cd732f60cb29cdbff19deff361ef8108df45e9d9017572fdc71ae39
+
+pkgname = clever-tools-bin

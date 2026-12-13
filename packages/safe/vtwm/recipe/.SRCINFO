@@ -1,0 +1,21 @@
+pkgbase = vtwm
+	pkgdesc = A lightweight, customizable window manager with a virtual desktop
+	pkgver = 5.5.0
+	pkgrel = 1
+	url = http://www.vtwm.org
+	arch = i686
+	arch = x86_64
+	license = MIT
+	depends = libxpm
+	depends = libxmu
+	depends = libxft
+	depends = libxinerama
+	depends = libxrandr
+	depends = m4
+	depends = xorg-fonts-misc
+	source = http://sourceforge.net/projects/vtwm/files/vtwm-5.5.0.tar.gz
+	source = vtwm.desktop
+	md5sums = 703cfddc08012230bbe4edb1edd1f141
+	md5sums = 7b4fcabdd4cf2b3a03683c37cb0fa82b
+
+pkgname = vtwm

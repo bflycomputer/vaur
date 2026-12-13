@@ -1,0 +1,27 @@
+pkgbase = memoria
+	pkgdesc = Clipboard manager with daemon and Qt UI
+	pkgver = 1.1.0
+	pkgrel = 5
+	url = https://github.com/Bumblebee-3/memoria
+	arch = x86_64
+	license = MIT
+	makedepends = cargo
+	makedepends = cmake
+	makedepends = ninja
+	makedepends = wl-clipboard
+	source = memoria-1.1.0.tar.gz::https://github.com/Bumblebee-3/memoria/archive/v1.1.0.tar.gz
+	sha256sums = bf2aabe3e9390551321be3ddf19552407caab185dcf61cff99af8d7ad81c1bc3
+
+pkgname = memoria-daemon
+	pkgdesc = Memoria clipboard daemon (systemd user service)
+	depends = gcc-libs
+	depends = sqlite
+	depends = wl-clipboard
+
+pkgname = memoria-ui
+	pkgdesc = Memoria Qt6 user interface
+	depends = gcc-libs
+	depends = qt6-base
+	depends = qt6-declarative
+	depends = wl-clipboard
+	depends = memoria-daemon

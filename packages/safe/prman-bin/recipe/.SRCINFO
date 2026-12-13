@@ -1,0 +1,18 @@
+pkgbase = prman-bin
+	pkgdesc = Terminal project repository manager. (prebuilt binary release)
+	pkgver = 1.1.0
+	pkgrel = 1
+	url = https://github.com/bencetotht/prm
+	arch = x86_64
+	license = MIT
+	license = Apache-2.0
+	depends = git
+	optdepends = lazygit: open lazygit with the g shortcut
+	optdepends = tmux: popup and terminal-window integrations
+	provides = prman
+	conflicts = prman
+	conflicts = prm
+	source = prman-bin-1.1.0-x86_64.tar.gz::https://github.com/bencetotht/prm/releases/download/v1.1.0/prm-v1.1.0-linux-x86_64.tar.gz
+	sha256sums = SKIP
+
+pkgname = prman-bin

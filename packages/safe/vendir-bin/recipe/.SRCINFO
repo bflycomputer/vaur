@@ -1,0 +1,16 @@
+pkgbase = vendir-bin
+	pkgdesc = Easy way to vendor portions of git repos, github releases, helm charts, docker image contents, etc. declaratively
+	pkgver = 0.47.0
+	pkgrel = 1
+	url = https://carvel.dev/vendir
+	arch = x86_64
+	arch = aarch64
+	license = apache-2.0
+	provides = vendir
+	conflicts = vendir
+	source_x86_64 = vendir-v0.47.0::https://github.com/carvel-dev/vendir/releases/download/v0.47.0/vendir-linux-amd64
+	sha256sums_x86_64 = 9d1099f48f04882a716934178bb9ba8f2373c96b0bea536540106757bc4081e3
+	source_aarch64 = vendir-v0.47.0::https://github.com/carvel-dev/vendir/releases/download/v0.47.0/vendir-linux-arm64
+	sha256sums_aarch64 = 60b5331f0f68e374df3e283744ca7b28b69015d388c432a4dbd14d3202ec6fce
+
+pkgname = vendir-bin

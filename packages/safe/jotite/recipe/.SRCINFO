@@ -1,0 +1,16 @@
+pkgbase = jotite
+	pkgdesc = A lightweight, fun, distraction-free markdown note-taking app with live markdown rendering
+	pkgver = 2.6.2
+	pkgrel = 1
+	url = https://github.com/maxberggren/jotite
+	install = jotite.install
+	arch = any
+	license = MIT
+	depends = gjs
+	depends = gtk4
+	depends = libadwaita
+	depends = fontconfig
+	source = jotite-2.6.2.tar.gz::https://github.com/maxberggren/jotite/archive/v2.6.2.tar.gz
+	sha256sums = c73583db3dd0689ded30809c9f7b6c7108877641270ed7f55bb5ebb7324954b9
+
+pkgname = jotite

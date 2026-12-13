@@ -1,0 +1,17 @@
+pkgbase = skill-up-bin
+	pkgdesc = Evaluate AI agent skills and environments
+	pkgver = 0.17.0
+	pkgrel = 1
+	url = https://github.com/alibaba/skill-up
+	arch = x86_64
+	arch = aarch64
+	license = Apache-2.0
+	provides = skill-up
+	conflicts = skill-up
+	options = !debug
+	source_x86_64 = skill-up-bin-0.17.0-x86_64.tar.gz::https://github.com/alibaba/skill-up/releases/download/v0.17.0/skill-up_0.17.0_linux_amd64.tar.gz
+	sha256sums_x86_64 = efcf794f31fef31acfd28ed1ad7d5e9b93f0b55365860de20f2b17507aaf5e95
+	source_aarch64 = skill-up-bin-0.17.0-aarch64.tar.gz::https://github.com/alibaba/skill-up/releases/download/v0.17.0/skill-up_0.17.0_linux_arm64.tar.gz
+	sha256sums_aarch64 = c5f00df9c53bf744b77bb4801f8ce0e10b6c8ba21fc8c91f008c5d5c850fde5b
+
+pkgname = skill-up-bin

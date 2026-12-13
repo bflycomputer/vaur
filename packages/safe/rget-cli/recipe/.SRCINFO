@@ -1,0 +1,17 @@
+pkgbase = rget-cli
+	pkgdesc = High-performance resumable download manager
+	pkgver = 0.3.3
+	pkgrel = 1
+	url = https://github.com/cesarferreira/rget
+	arch = x86_64
+	arch = aarch64
+	license = MIT
+	makedepends = rust
+	depends = glibc
+	depends = gcc-libs
+	provides = rget
+	conflicts = rget
+	source = rget-0.3.3.crate::https://crates.io/api/v1/crates/rget-cli/0.3.3/download
+	sha256sums = 2575f7503704c099b0855ec85f259df1ee2ea1954a365fc9f3addebe1ef8cfdf
+
+pkgname = rget-cli

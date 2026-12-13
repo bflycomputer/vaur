@@ -1,0 +1,17 @@
+pkgbase = savilerow-bin
+	pkgdesc = A modelling assistant for Constraint Programming
+	pkgver = 1.11.1
+	pkgrel = 2
+	url = https://www-users.york.ac.uk/peter.nightingale/savilerow
+	arch = x86_64
+	license = GPL-3.0-or-later AND MIT AND GPL-2.0-or-later
+	depends = java-runtime
+	depends = bash
+	optdepends = python: for running examples
+	provides = savilerow
+	source = savilerow-bin-1.11.1.tar.gz::https://www-users.york.ac.uk/peter.nightingale/savilerow/savilerow-1.11.1-linux.tgz
+	source = savilerow.sh
+	sha256sums = 7b9653bb9ffa8fd71b29f3d5c2de41011cdc136ed2241f82b39f86aa9b3489c6
+	sha256sums = fac0443361d1aac54d72f7773707854fe598da654077ff36096cb6d8fc951cb1
+
+pkgname = savilerow-bin

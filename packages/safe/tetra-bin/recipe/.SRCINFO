@@ -1,0 +1,13 @@
+pkgbase = tetra-bin
+	pkgdesc = eBPF-based Security Observability and Runtime Enforcement - CLI
+	pkgver = 1.8.0
+	pkgrel = 1
+	url = https://github.com/cilium/tetragon
+	arch = x86_64
+	license = Apache-2.0
+	conflicts = tetra
+	conflicts = tetra-git
+	source = tetra-1.8.0.tar.gz::https://github.com/cilium/tetragon/releases/download/v1.8.0/tetra-linux-amd64.tar.gz
+	sha512sums = 3db3560e02376d59c49a3a6393103a0801d53f743f376a8698723f6e7ac9888e66da1800e23b88f6fb6102ecee06e5e3e8aa9d4e9a0bf74bc16620c0cd35a82e
+
+pkgname = tetra-bin

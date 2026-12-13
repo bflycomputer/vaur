@@ -1,0 +1,44 @@
+# Maintainer: 4censord <mail+aur@4censord.de>
+# Maintainer: Konstantin Mikhailov <jtraub.devel@gmail.com>
+
+pkgname=fselect-bin
+_pkgname="${pkgname%-bin}"
+pkgver=0.10.5
+pkgrel=3
+pkgdesc='Find files with SQL-like queries'
+url="https://github.com/jhspetersson/${_pkgname}"
+license=('MIT OR Apache-2.0')
+provides=("$_pkgname")
+conflicts=("$_pkgname")
+arch=('x86_64')
+
+source_x86_64=(
+    "${_pkgname}-${pkgver}-x86_64-linux-musl.gz::${url}/releases/download/${pkgver}/${_pkgname}-x86_64-linux-musl.gz"
+    # man page
+    "${_pkgname}-${pkgver}.1::https://raw.githubusercontent.com/jhspetersson/${_pkgname}/${pkgver}/docs/${_pkgname}.1"
+    # more detailed document on usage
+    "${_pkgname}-${pkgver}-usage.md::https://raw.githubusercontent.com/jhspetersson/${_pkgname}/${pkgver}/docs/usage.md"
+    # bash completions
+    "${_pkgname}-${pkgver}-fselect-completion.bash::https://raw.githubusercontent.com/jhspetersson/${_pkgname}/${pkgver}/fselect-completion.bash"
+    # MIT license file
+    "${_pkgname}-${pkgver}-license-mit::https://raw.githubusercontent.com/jhspetersson/${_pkgname}/${pkgver}/LICENSE-MIT"
+)
+
+
+sha256sums_x86_64=('e3cd32dc0318b510be46f02fe4e59738292325b14c2dfe04396439cf36e6ccd0'
+                   '8b478cdabeaa19a52b5c32271c6e46a0ca13279223067252dca9b0b269f826ae'
+                   '449119f614f85d5ab558ab7052027eb2bf7f0f0c5c3129d1a2e4de88f60f2ec0'
+                   '4a7c7912e986d4102ed42ee47901e497d3645830976a724c8a8b71e76cca543a'
+                   '23f18e03dc49df91622fe2a76176497404e46ced8a715d9d2b67a7446571cca3')
+
+
+package() {
+    install -Dm 755 "$srcdir/${_pkgname}-${pkgver}-x86_64-linux-musl" "$pkgdir/usr/bin/${_pkgname}"
+
+    install -Dm 644 "$srcdir/${_pkgname}-${pkgver}.1" "$pkgdir/usr/share/man/man1/${_pkgname}.1"
+    install -Dm 644 "$srcdir/${_pkgname}-${pkgver}-usage.md" "$pkgdir/usr/share/doc/${_pkgname}/usage.md"
+
+    install -Dm 644 "$srcdir/${_pkgname}-${pkgver}-license-mit" "$pkgdir/usr/share/licenses/${_pkgname}/LICENSE-MIT"
+
+    install -Dm 644 "$srcdir/${_pkgname}-${pkgver}-fselect-completion.bash" "$pkgdir/usr/share/bash-completion/completions/fselect-completion.bash"
+}

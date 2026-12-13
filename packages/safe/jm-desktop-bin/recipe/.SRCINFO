@@ -1,0 +1,18 @@
+pkgbase = jm-desktop-bin
+	pkgdesc = A jm comic desktop app by react + electron.(Prebuilt version).一个禁漫的第三方客户端
+	pkgver = 2.2.1
+	pkgrel = 1
+	url = https://github.com/Dedicatus546/jm-desktop
+	arch = x86_64
+	license = GPL-3.0-only
+	makedepends = gendesk
+	makedepends = asar
+	depends = electron42
+	provides = jm-desktop=2.2.1
+	conflicts = jm-desktop
+	source = jm-desktop-2.2.1.zip::https://github.com/Dedicatus546/jm-desktop/releases/download/v2.2.1/jm-desktop-Linux-x64-2.2.1.zip
+	source = jm-desktop.sh
+	sha256sums = d7071514332b98395df08c5792345981a45d8e146c7e2dd5eba378ffbe13b347
+	sha256sums = a774c2f54fbbeeaac3cefc0f7250796d30c86d27f0fd40b7eaf9c0fdb021623d
+
+pkgname = jm-desktop-bin

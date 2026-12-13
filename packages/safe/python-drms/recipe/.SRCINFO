@@ -1,0 +1,19 @@
+pkgbase = python-drms
+	pkgdesc = The drms module provides an easy-to-use interface for accessing HMI, AIA and MDI data with Python.
+	pkgver = 0.9.1
+	pkgrel = 1
+	url = https://github.com/sunpy/drms
+	arch = any
+	license = BSD-2-Clause
+	makedepends = python-build
+	makedepends = python-installer
+	makedepends = python-wheel
+	makedepends = python-setuptools-scm
+	depends = python-six
+	depends = python-pandas
+	source = drms-0.9.1.tar.gz::https://github.com/sunpy/drms/archive/refs/tags/v0.9.1.tar.gz
+	source = setuptools_version_string.patch
+	sha256sums = 186ca411f34beae1224d968679cd632e482529fd31c0c8cacf66b4110f115189
+	sha256sums = SKIP
+
+pkgname = python-drms

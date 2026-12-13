@@ -1,0 +1,27 @@
+pkgbase = qvtfpp-git
+	pkgdesc = A Qt6 QImageIO plugin to load VTF textures.
+	pkgver = 1.0.0.r0.g008c84b
+	pkgrel = 1
+	url = https://github.com/craftablescience/qvtfpp
+	arch = x86_64
+	license = LGPL-2.1-only
+	makedepends = cmake
+	makedepends = git
+	makedepends = ninja
+	makedepends = extra-cmake-modules
+	makedepends = vulkan-headers
+	depends = qt6-base
+	depends = glibc
+	depends = gcc-libs
+	provides = qvtfpp
+	provides = qvtf
+	conflicts = qvtfpp
+	conflicts = qvtf
+	source = git+https://github.com/craftablescience/qvtfpp.git
+	source = git+https://github.com/craftablescience/sourcepp.git
+	source = git+https://github.com/craftablescience/cmake-helpers.git
+	sha256sums = SKIP
+	sha256sums = SKIP
+	sha256sums = SKIP
+
+pkgname = qvtfpp-git

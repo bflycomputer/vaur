@@ -1,0 +1,19 @@
+pkgbase = florence
+	pkgdesc = A configurable on-screen virtual keyboard
+	pkgver = 0.6.3
+	pkgrel = 4
+	url = http://sourceforge.net/projects/florence/
+	arch = i686
+	arch = x86_64
+	license = GPL-2.0-or-later
+	makedepends = intltool>=0.23
+	depends = gtk3
+	depends = libxml2
+	depends = librsvg
+	depends = libxtst
+	depends = gettext
+	depends = gstreamer>=1.0
+	source = http://sourceforge.net/projects/florence/files/florence/0.6.3/florence-0.6.3.tar.bz2
+	sha512sums = c527e8c40c9a594106420a6187945d79dfa7ddb4f628805cd188c8a37f79f42cbc1f74b80e21186f104a79c4d5e90c7a9d93cbe35bf1c6ebfe874db047fbef3c
+
+pkgname = florence

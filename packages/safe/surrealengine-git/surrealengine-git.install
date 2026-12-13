@@ -1,9 +1,0 @@
-post_install() {
-	cat <<- EOF
-		:: You need the legitimate copies of UE1 games you want to play installed.
-	EOF
-}
-
-post_upgrade() {
-	post_install $1
-}

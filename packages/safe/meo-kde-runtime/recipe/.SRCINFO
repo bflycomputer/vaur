@@ -1,0 +1,29 @@
+pkgbase = meo-kde-runtime
+	pkgdesc = Minimal Meo KDE runtime bridge for Meo applications
+	pkgver = 0.4.0beta3
+	pkgrel = 9
+	url = https://github.com/QwQdoge/meo-kde
+	arch = x86_64
+	license = GPL-3.0-or-later
+	license = GPL-2.0-or-later
+	license = MIT
+	license = Apache-2.0
+	makedepends = cmake
+	makedepends = ninja
+	makedepends = extra-cmake-modules
+	depends = meoui-qml>=1.0.4beta1
+	depends = qt6-declarative
+	depends = kirigami
+	depends = networkmanager-qt
+	depends = bluez-qt
+	depends = solid
+	depends = pulseaudio-qt
+	depends = libxcursor
+	depends = kguiaddons
+	depends = libplasma>=6.8
+	depends = kconfig
+	depends = plasma-workspace>=6.8
+	source = meo-kde-1c1c0017f8812faf363bf934790382d651388a30.tar.gz::https://codeload.github.com/QwQdoge/meo-kde/tar.gz/1c1c0017f8812faf363bf934790382d651388a30
+	sha256sums = 0d7b04057541d7565b63b7dd368198161d47daa9727fa52779e56e71eb5f8f3d
+
+pkgname = meo-kde-runtime

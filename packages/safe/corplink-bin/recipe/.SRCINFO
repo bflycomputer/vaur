@@ -1,0 +1,21 @@
+pkgbase = corplink-bin
+	pkgdesc = Linux client of Feilian (veCorpLink) from Bytedance.
+	pkgver = 3.4.11
+	pkgrel = 1
+	url = https://www.volcengine.com/product/feilian
+	install = corplink-bin.install
+	arch = x86_64
+	license = unknown
+	depends = gtk3
+	depends = libxss
+	depends = nss
+	depends = dnsmasq
+	depends = iw
+	depends = iproute2
+	optdepends = networkmanager: NetworkManager integration
+	options = !strip
+	options = !emptydirs
+	source = https://cdn.isealsuite.com/linux/FeiLian_Linux_amd64_v3.4.11_r10193_400556.deb
+	sha512sums = 3e88d7b15dc26f7e738584dd6bf753fd1ed04ad204325f705519dbde32d0297b543f4f4656a1d59a0b288a4c24c3417cabd4547aa215925ef86626dad507dacc
+
+pkgname = corplink-bin

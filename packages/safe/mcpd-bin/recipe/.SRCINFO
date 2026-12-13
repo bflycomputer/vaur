@@ -1,0 +1,17 @@
+pkgbase = mcpd-bin
+	pkgdesc = Declaratively define and run MCP tools across environments
+	pkgver = 0.9.0
+	pkgrel = 1
+	url = https://github.com/mozilla-ai/mcpd
+	arch = x86_64
+	arch = aarch64
+	license = Apache-2.0
+	provides = mcpd
+	conflicts = mcpd
+	options = !debug
+	source_x86_64 = mcpd-bin-0.9.0-x86_64.tar.gz::https://github.com/mozilla-ai/mcpd/releases/download/v0.9.0/mcpd_Linux_x86_64.tar.gz
+	sha256sums_x86_64 = f35bd517ebec4d1c3d4f41f5228dd7a99d6265a6d0b834b7998bc0e85d9681b3
+	source_aarch64 = mcpd-bin-0.9.0-aarch64.tar.gz::https://github.com/mozilla-ai/mcpd/releases/download/v0.9.0/mcpd_Linux_arm64.tar.gz
+	sha256sums_aarch64 = a6d9c96868159d85481866b99cc884c3c54e796d37098923768332ed7796d83f
+
+pkgname = mcpd-bin

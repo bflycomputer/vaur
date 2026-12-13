@@ -1,0 +1,17 @@
+post_install() {
+  echo ":: Synca has been installed."
+  echo ":: To start the synchronization daemon automatically on login, run:"
+  echo "   systemctl --user enable --now synca.service"
+  echo ""
+  echo ":: You can then launch the GUI from your application menu."
+  echo ""
+  echo ":: NOTE: this source build does not include the official Google OAuth"
+  echo ":: client secret. For the ready-to-login prebuilt package, install"
+  echo ":: synca-bin instead (conflicts with this package). Source builds can"
+  echo ":: use their own GOOGLE_CLIENT_ID and GOOGLE_CLIENT_SECRET."
+}
+
+post_upgrade() {
+  echo ":: Remember to restart the Synca service if you encountered issues:"
+  echo "   systemctl --user restart synca.service"
+}

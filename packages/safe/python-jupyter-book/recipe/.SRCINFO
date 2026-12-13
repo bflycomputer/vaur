@@ -1,0 +1,23 @@
+pkgbase = python-jupyter-book
+	pkgdesc = Build a book with Jupyter Notebooks and Sphinx
+	pkgver = 2.2.0
+	pkgrel = 1
+	url = https://jupyterbook.org
+	arch = any
+	license = BSD-3-Clause
+	makedepends = python-build
+	makedepends = python-installer
+	makedepends = python-hatch-nodejs-version
+	makedepends = python-hatch-deps-selector
+	makedepends = python-hatch-jupyter-builder
+	makedepends = npm
+	depends = python-jupyter-core
+	depends = jupyter-server
+	depends = python-ipykernel
+	depends = python-platformdirs
+	depends = python-nodeenv
+	depends = nodejs
+	source = jupyter-book-2.2.0.tar.gz::https://github.com/jupyter-book/jupyter-book/archive/v2.2.0.tar.gz
+	sha512sums = ea8d1c1b79a37cfb325ef5f26398a8134f4405c393afb7492e59fee8efcffbf648ce419fcc82920c364d866fd396ccf4f161a14cf7b4467e6764d3931eafa8ff
+
+pkgname = python-jupyter-book

@@ -1,0 +1,21 @@
+pkgbase = python-textparser
+	pkgdesc = A text parser library for python
+	pkgver = 0.26.2
+	pkgrel = 2
+	url = https://github.com/cantools/textparser
+	arch = any
+	license = MIT
+	makedepends = git
+	makedepends = python-build
+	makedepends = python-installer
+	makedepends = python-setuptools
+	makedepends = python-setuptools-scm
+	makedepends = python-wheel
+	depends = python
+	optdepends = python-cantools: Python CAN bus tools in Python 3
+	provides = python-textparser
+	conflicts = python-textparser
+	source = textparser::git+https://github.com/cantools/textparser.git#tag=0.26.2
+	sha256sums = d6763012587e7c41698990bbc44ca39444b6826226e6110a5c889ccf12ca679f
+
+pkgname = python-textparser

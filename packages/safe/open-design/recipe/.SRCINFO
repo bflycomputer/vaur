@@ -1,0 +1,26 @@
+pkgbase = open-design
+	pkgdesc = Local-first design product: design skills and design systems with your code-agent CLI; daemon and static web UI (CLI: open-design).
+	pkgver = 0.27.4
+	pkgrel = 1
+	url = https://github.com/nexu-io/open-design
+	arch = x86_64
+	arch = aarch64
+	license = Apache-2.0
+	makedepends = npm
+	depends = nodejs
+	depends = node-gyp
+	depends = python
+	depends = make
+	depends = gcc
+	options = !strip
+	options = !debug
+	source = https://github.com/nexu-io/open-design/archive/refs/tags/open-design-v0.27.4.tar.gz
+	source = open-design
+	source = open-design-rebuild-native
+	source = open-design-nodejs.hook
+	sha256sums = 8ee4911740631ff7851a340b731c8dbc8810b24627eb79c8edd218096028b5cb
+	sha256sums = 6d0dbacec1ef6e27725d04aee28221cb7ba4f1b39ed15c10efdf499540157bd5
+	sha256sums = b5b254f77ed0f8a8b89909f561088298d34d7f4ee57c5dc18ef3901bb43c5ee7
+	sha256sums = aba727989d9c776fea7c8ac3888d1129bab5b8d6d861dbefb31fb703e30cef04
+
+pkgname = open-design

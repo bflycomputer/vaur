@@ -1,0 +1,18 @@
+pkgbase = flerp
+	pkgdesc = A terminal UI for exploring and analyzing text files, PDFs, and images
+	pkgver = 0.7.0
+	pkgrel = 1
+	url = https://github.com/Huseynteymurzade28/flerp
+	arch = x86_64
+	arch = aarch64
+	arch = riscv64
+	arch = armv7
+	license = MIT
+	makedepends = cargo
+	provides = flerp
+	conflicts = flerp-git
+	options = !debug
+	source = flerp-0.7.0.tar.gz::https://static.crates.io/crates/flerp/flerp-0.7.0.crate
+	sha256sums = 6500378f0af29681827c15c8a52c719f954a84e779c873611cd1f831a142bac1
+
+pkgname = flerp

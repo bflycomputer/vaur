@@ -1,0 +1,18 @@
+pkgbase = alliedvision-vimba-x
+	pkgdesc = Allied Vision Vimba X SDK
+	pkgver = 2026.2.0
+	pkgrel = 1
+	url = https://www.alliedvision.com/en/products/software/vimba-x-sdk
+	arch = x86_64
+	arch = aarch64
+	license = custom
+	makedepends = cmake
+	makedepends = gcc
+	depends = glibc
+	depends = gcc-libs
+	source_x86_64 = https://www.alliedvision.com/downloads/software/Vimba_X/VimbaX_Setup-2026-2-Linux64.tar.gz
+	sha256sums_x86_64 = 45eb34db03e7311ad3cf309c89fc13ddba8b3fd860082a4698198731963faa44
+	source_aarch64 = https://www.alliedvision.com/downloads/software/Vimba_X/VimbaX_Setup-2026-2-Linux_ARM64.tar.gz
+	sha256sums_aarch64 = bc223962fc393878c71a6efce8215ce231cc3089bb1a85fffc6fb6eeee43c091
+
+pkgname = alliedvision-vimba-x

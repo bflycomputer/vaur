@@ -1,0 +1,20 @@
+pkgbase = llama.cpp-vulkan-bin
+	pkgdesc = llama.cpp upstream prebuilt binaries with the Vulkan backend
+	pkgver = b13146
+	pkgrel = 1
+	url = https://github.com/ggml-org/llama.cpp
+	arch = x86_64
+	license = MIT
+	depends = glibc
+	depends = gcc-libs
+	depends = openssl-3
+	depends = vulkan-icd-loader
+	provides = llama.cpp
+	conflicts = llama.cpp
+	conflicts = llama-cpp
+	options = !strip
+	options = !debug
+	source = https://github.com/ggml-org/llama.cpp/releases/download/b13146/llama-b13146-bin-ubuntu-vulkan-x64.tar.gz
+	sha256sums = fddf8052d740f6c072e2deff3a9e8d8194a7f6a51ef57330d97eb7f51c3db331
+
+pkgname = llama.cpp-vulkan-bin

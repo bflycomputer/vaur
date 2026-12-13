@@ -1,0 +1,22 @@
+pkgbase = python-google-cloud-core
+	pkgdesc = Google Cloud API client core library
+	pkgver = 2.8.0
+	pkgrel = 1
+	url = https://github.com/googleapis/google-cloud-python/tree/google-cloud-core-v2.8.0/packages/google-cloud-core
+	arch = any
+	license = Apache-2.0
+	makedepends = python-build
+	makedepends = python-cryptography
+	makedepends = python-installer
+	makedepends = python-recommonmark
+	makedepends = python-setuptools
+	makedepends = python-sphinx
+	makedepends = python-wheel
+	depends = python
+	depends = python-google-api-core
+	depends = python-google-auth
+	optdepends = python-grpcio: for grpc support
+	source = python-google-cloud-core-2.8.0.tar.gz::https://github.com/googleapis/google-cloud-python/archive/google-cloud-core-v2.8.0.tar.gz
+	b2sums = da9924b89bb2f3977b9f7bb109c6f59a0b4c75fb80d5815faebb72968ec20d0c9e93da9d78adc9b7e8e448c098983218a855251d19efa265a830231707866636
+
+pkgname = python-google-cloud-core

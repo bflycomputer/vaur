@@ -1,9 +1,0 @@
-post_install() {
-        local b="\e[1m"
-        local c="\e[0m"
-	printf "You must run the following command to allow ds4drv access to uinput:\n"
-        printf "${b}udevadm control --reload-rules; rmmod uinput; modprobe uinput${c}\n"
-        printf "if you can't use ${b}rmmod${c}, run this instead: ${b}udevadm trigger${c}\n"
-        printf "Also, on some systems it may be necessary for you to force the uinput module to load at boot, as follows:\n"
-        printf "echo \"uinput\" > /etc/modules-load.d/uinput.conf\n"
-}

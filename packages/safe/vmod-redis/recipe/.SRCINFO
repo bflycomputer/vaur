@@ -1,0 +1,20 @@
+pkgbase = vmod-redis
+	pkgdesc = VMOD using hiredis to access Redis servers from VCL
+	pkgver = 9.1.0
+	pkgrel = 2
+	url = https://github.com/carlosabalde/libvmod-redis
+	arch = x86_64
+	license = BSD-2-Clause
+	makedepends = autoconf
+	makedepends = automake
+	makedepends = libtool
+	makedepends = autoconf-archive
+	makedepends = pkg-config
+	makedepends = python-docutils
+	depends = varnish=9.1.0-2
+	depends = hiredis
+	depends = libev
+	source = vmod-redis-9.1-24.0.tar.gz::https://github.com/carlosabalde/libvmod-redis/archive/refs/tags/9.1-24.0.tar.gz
+	sha512sums = a3bdba2d5e835a64b3cca680ceaab01dc1aa3cf07c2dffb5ba898c2c034917b23af9252ee9d8028eed16626567647b3a8496ac0565d69ea790d083f4f536bf4a
+
+pkgname = vmod-redis

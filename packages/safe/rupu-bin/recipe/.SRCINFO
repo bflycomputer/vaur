@@ -1,0 +1,20 @@
+pkgbase = rupu-bin
+	pkgdesc = Agentic code-development CLI (prebuilt binary)
+	pkgver = 0.88.0
+	pkgrel = 1
+	url = https://github.com/Section9Labs/rupu
+	arch = x86_64
+	arch = aarch64
+	license = Apache-2.0
+	depends = ripgrep
+	optdepends = git: repository operations
+	optdepends = ast-grep: structural search tool
+	provides = rupu
+	conflicts = rupu
+	options = !strip
+	source_x86_64 = rupu-0.88.0-x86_64::https://github.com/Section9Labs/rupu/releases/download/v0.88.0/rupu-linux-x64
+	sha256sums_x86_64 = dda32364525cf096056279899fc1eebd72c88fb92edbcf21725dcada2dc6e63b
+	source_aarch64 = rupu-0.88.0-aarch64::https://github.com/Section9Labs/rupu/releases/download/v0.88.0/rupu-linux-arm64
+	sha256sums_aarch64 = a2daa88f9be1132c2e380689ed15bb9ab5de1ff7fa89469ed54c5db9edab9900
+
+pkgname = rupu-bin

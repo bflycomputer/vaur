@@ -1,0 +1,26 @@
+pkgbase = python-databricks-agent
+	pkgdesc = Mosaic AI Agent Framework SDK
+	pkgver = 1.8.2
+	pkgrel = 1
+	url = https://pypi.org/project/databricks-agents/
+	arch = any
+	license = custom:Databricks Proprietary License
+	makedepends = python-installer
+	depends = python>=3.10
+	depends = python-boto3>=1
+	depends = python-botocore
+	depends = python-dataclasses-json
+	depends = python-httpx
+	depends = python-jinja>=3.0.0
+	depends = python-langchain-openai
+	depends = python-openai
+	depends = python-pydantic>=2
+	depends = python-tenacity>=8.5
+	depends = python-tiktoken>=0.8.0
+	depends = python-tqdm
+	depends = python-urllib3>=2.0
+	noextract = databricks_agents-1.8.2-py3-none-any.whl
+	source = https://files.pythonhosted.org/packages/78/24/fc27ab4d378a3f94d4065de551202a8ef4660620e870ae086444c4a1e9a3/databricks_agents-1.8.2-py3-none-any.whl
+	sha256sums = 4957833dcd71622475a6ac9291929fd795131fda3aaebd37c9af873cf1db02dc
+
+pkgname = python-databricks-agent

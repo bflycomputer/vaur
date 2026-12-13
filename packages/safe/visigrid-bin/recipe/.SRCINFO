@@ -1,0 +1,19 @@
+pkgbase = visigrid-bin
+	pkgdesc = Fast, native spreadsheet with GPU-accelerated rendering
+	pkgver = 0.58.0
+	pkgrel = 1
+	url = https://visigrid.app
+	arch = x86_64
+	license = AGPL-3.0-only
+	depends = gtk3
+	depends = libxcb
+	depends = libxkbcommon
+	depends = libxkbcommon-x11
+	depends = wayland
+	provides = visigrid
+	conflicts = visigrid
+	conflicts = visigrid-git
+	source = VisiGrid-0.58.0-linux-x86_64.tar.gz::https://github.com/VisiGrid/VisiGrid/releases/download/v0.58.0/VisiGrid-linux-x86_64.tar.gz
+	sha256sums = c6a75807e68ed04f52c3fa57ce30db4c5bdbdbfe920cb56857c2f8b800ae20cd
+
+pkgname = visigrid-bin

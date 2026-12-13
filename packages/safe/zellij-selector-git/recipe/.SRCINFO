@@ -1,0 +1,24 @@
+pkgbase = zellij-selector-git
+	pkgdesc = Select zellij session
+	pkgver = 3.0.0.r1.gb52aa24
+	pkgrel = 1
+	url = https://gitlab.com/stefanwimmer128/zellij-selector
+	arch = any
+	license = MPL2
+	checkdepends = shellcheck
+	makedepends = git
+	makedepends = getoptions-ng
+	depends = sh
+	depends = libnewt
+	depends = zellij
+	depends = jq.sh
+	depends = yq
+	optdepends = fish: Option to open fish shell
+	optdepends = zsh: Option to open zsh shell
+	optdepends = bash: Option to open bash shell
+	provides = zellij-selector
+	conflicts = zellij-selector
+	source = zellij-selector::git+https://gitlab.com/stefanwimmer128/zellij-selector.git
+	sha256sums = SKIP
+
+pkgname = zellij-selector-git

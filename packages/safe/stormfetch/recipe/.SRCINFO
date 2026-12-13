@@ -1,0 +1,34 @@
+pkgbase = stormfetch
+	pkgdesc = A linux fetch program written in go
+	pkgver = 8.0
+	pkgrel = 2
+	url = https://github.com/EnumeratedDev/stormfetch
+	install = stormfetch.install
+	arch = any
+	license = MIT
+	makedepends = bash
+	makedepends = git
+	makedepends = go
+	makedepends = libx11
+	makedepends = libxcursor
+	makedepends = libxrandr
+	makedepends = libxinerama
+	makedepends = libxi
+	makedepends = libglvnd
+	makedepends = make
+	backup = etc/stormfetch/config.yml
+	source = git+https://github.com/EnumeratedDev/stormfetch.git#tag=8.0
+	sha256sums = SKIP
+
+pkgname = stormfetch
+	depends = bash
+	optdepends = stormfetch-monitor-detection: Detect monitor resolution and refresh rate
+
+pkgname = stormfetch-monitor-detection
+	pkgdesc = Monitor detection utility for stormfetch
+	depends = stormfetch
+	depends = libxcursor
+	depends = libxrandr
+	depends = libxinerama
+	depends = libxi
+	depends = libglvnd

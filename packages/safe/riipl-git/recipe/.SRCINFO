@@ -1,0 +1,20 @@
+pkgbase = riipl-git
+	pkgdesc = Lightning-fast, all-in-one desktop translator
+	pkgver = 0.0.r0.g0000000
+	pkgrel = 1
+	url = https://github.com/KFERMercer/RiipL
+	arch = x86_64
+	arch = aarch64
+	license = GPL-3.0-only
+	makedepends = git
+	makedepends = cmake
+	makedepends = qt6-tools
+	depends = hicolor-icon-theme
+	depends = qt6-base
+	depends = qt6-svg
+	provides = riipl
+	conflicts = riipl
+	source = riipl-git::git+https://github.com/KFERMercer/RiipL.git
+	sha256sums = SKIP
+
+pkgname = riipl-git

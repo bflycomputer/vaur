@@ -1,0 +1,21 @@
+pkgbase = obs-wayland-hotkeys
+	pkgdesc = OBS Studio plugin that implements the global shortcuts portal
+	pkgver = 1.1.1
+	pkgrel = 2
+	url = https://github.com/leia-uwu/obs-wayland-hotkeys
+	arch = x86_64
+	license = GPL-2.0-or-later
+	makedepends = cmake
+	makedepends = ninja
+	makedepends = wayland
+	makedepends = libxkbcommon
+	makedepends = simde
+	depends = obs-studio
+	depends = glibc
+	depends = libstdc++
+	depends = qt6-base
+	depends = libgcc
+	source = https://github.com/leia-uwu/obs-wayland-hotkeys/archive/refs/tags/v1.1.1.tar.gz
+	sha256sums = fb9a40fd7c80c55f83d157ae1c4aa6dc2a328f77079581c4d4b6d6d1aa8087ec
+
+pkgname = obs-wayland-hotkeys

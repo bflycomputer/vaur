@@ -1,0 +1,25 @@
+pkgbase = dspoh
+	pkgdesc = Linux tray app that shows DeepSeek peak/off-peak pricing and time until the next change
+	pkgver = 1.0.1
+	pkgrel = 2
+	url = https://github.com/bokic/dspoh
+	arch = x86_64
+	arch = i686
+	arch = pentium4
+	arch = armv7h
+	arch = aarch64
+	license = MIT
+	makedepends = cmake
+	makedepends = gcc
+	makedepends = pkgconf
+	depends = glibc
+	depends = glib2
+	depends = cairo
+	depends = pango
+	depends = sdl3
+	depends = hicolor-icon-theme
+	options = !debug
+	source = dspoh-1.0.1.tar.gz::https://github.com/bokic/dspoh/archive/refs/tags/1.0.1.tar.gz
+	sha512sums = 132ec45edb5ba524ee9e066b425e587ecd1126af618795fcba077cd2a9d7f5856cb848566aceb313c93369d46af2867dd89e190c430c1633e23dc5ffe77adbcf
+
+pkgname = dspoh

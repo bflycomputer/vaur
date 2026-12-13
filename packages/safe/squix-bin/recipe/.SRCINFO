@@ -1,0 +1,23 @@
+pkgbase = squix-bin
+	pkgdesc = A minimal CLI tool for managing and executing SQL queries across multiple databases
+	pkgver = 0.6.0
+	pkgrel = 1
+	url = https://github.com/eduardofuncao/squix
+	arch = x86_64
+	arch = aarch64
+	license = MIT
+	depends = glibc
+	provides = squix
+	conflicts = squix
+	conflicts = pam-bin
+	replaces = pam-bin
+	source = LICENSE-0.6.0::https://raw.githubusercontent.com/eduardofuncao/squix/v0.6.0-beta/LICENSE
+	source = README-0.6.0.md::https://raw.githubusercontent.com/eduardofuncao/squix/v0.6.0-beta/README.md
+	sha256sums = f87660b383928d6c66256ff89cc4c441e041b16fc786760822bd49567e33fcde
+	sha256sums = b990ccf3bbb00885981fc555d6db50db11aa67b04b9b2bceabdd986d3f338f7c
+	source_x86_64 = squix-x86_64-0.6.0::https://github.com/eduardofuncao/squix/releases/download/v0.6.0-beta/squix-linux-amd64
+	sha256sums_x86_64 = 380a44b780eb5267b34db3343fc08037caf3cfbea752238400a1bc83dae40246
+	source_aarch64 = squix-aarch64-0.6.0::https://github.com/eduardofuncao/squix/releases/download/v0.6.0-beta/squix-linux-arm64
+	sha256sums_aarch64 = 7925ac4238796ad4eba13bf8bfa628934e1cf96b879bf668ac1f0697dd8c932c
+
+pkgname = squix-bin

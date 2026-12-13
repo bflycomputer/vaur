@@ -1,0 +1,21 @@
+--- a/src/gallium/drivers/nouveau/nvc0/nvc0_screen.c	2026-12-03 18:59:05.107579873 +0200
++++ b/src/gallium/drivers/nouveau/nvc0/nvc0_screen.c	2026-12-03 18:31:46.103259782 +0200
+@@ -99,6 +99,18 @@
+       }
+    }
+ 
++   /* Restrict 10-bit and 16-bit/float display/scanout targets on pre-Kepler
++    * (Fermi) so EGL/Wayland clients cleanly match 8-bit visuals instead of
++    * hitting EGL_BAD_MATCH or scanout failures.
++    */
++   if ((bindings & (PIPE_BIND_DISPLAY_TARGET | PIPE_BIND_SCANOUT)) &&
++       nouveau_screen(pscreen)->class_3d < NVE4_3D_CLASS &&
++       !util_format_is_depth_or_stencil(format) &&
++       desc->colorspace == UTIL_FORMAT_COLORSPACE_RGB &&
++       (desc->channel[0].size > 8 || desc->channel[1].size > 8 ||
++        desc->channel[2].size > 8))
++      return false;
++
+    if (bindings & PIPE_BIND_INDEX_BUFFER) {
+       if (format != PIPE_FORMAT_R8_UINT &&
+           format != PIPE_FORMAT_R16_UINT &&

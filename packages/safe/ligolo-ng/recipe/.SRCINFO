@@ -1,0 +1,19 @@
+pkgbase = ligolo-ng
+	pkgdesc = An advanced, yet simple, tunneling/pivoting tool that uses a TUN interface.
+	pkgver = 0.9.3
+	pkgrel = 1
+	url = https://github.com/nicocha30/ligolo-ng
+	install = ligolo-ng.install
+	arch = x86_64
+	arch = armv7h
+	arch = aarch64
+	license = GPL3
+	makedepends = go
+	provides = ligolo-ng
+	conflicts = ligolo-ng
+	conflicts = ligolo
+	conflicts = ligolo-ng-git
+	source = ligolo-ng-0.9.3.tar.gz::https://github.com/nicocha30/ligolo-ng/archive/refs/tags/v0.9.3.tar.gz
+	sha256sums = e7a1be50c005ea3a1fdd81280e94c78cf18753c7f4eb628c411f8bd970f1bfd9
+
+pkgname = ligolo-ng

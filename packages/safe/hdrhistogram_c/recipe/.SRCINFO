@@ -1,0 +1,17 @@
+pkgbase = hdrhistogram_c
+	pkgdesc = C port of the HdrHistogram
+	pkgver = 0.12.1
+	pkgrel = 1
+	url = https://hdrhistogram.github.io/HdrHistogram/
+	arch = i686
+	arch = x86_64
+	license = BSD-2-Clause
+	license = CC0-1.0
+	makedepends = cmake
+	depends = glibc
+	depends = zlib
+	options = staticlibs
+	source = hdrhistogram_c-0.12.1-src.tar.gz::https://github.com/HdrHistogram/HdrHistogram_c/archive/refs/tags/0.12.1.tar.gz
+	sha256sums = b2cff564b49f900e7f951c95428100a4aed36561703237ffc5e41b4843d804ce
+
+pkgname = hdrhistogram_c

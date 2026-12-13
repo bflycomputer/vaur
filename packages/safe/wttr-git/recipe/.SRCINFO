@@ -1,0 +1,15 @@
+pkgbase = wttr-git
+	pkgdesc = a simple script that checks the weather condition via http://wttr.in
+	pkgver = 1.55
+	pkgrel = 1
+	url = https://github.com/cblte/bash-script-wttr
+	arch = any
+	license = MIT
+	makedepends = git
+	depends = curl
+	provides = wttr=1.55
+	conflicts = wttr
+	source = wttr::git+https://github.com/cblte/bash-script-wttr
+	sha256sums = SKIP
+
+pkgname = wttr-git

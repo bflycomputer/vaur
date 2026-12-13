@@ -1,0 +1,18 @@
+pkgbase = picori-bin
+	pkgdesc = Decompilation of The Legend of Zelda: The Minish Cap (USA/JP/EU)
+	pkgver = v0.9.5
+	pkgrel = 1
+	url = https://github.com/999sian/tmc
+	arch = x86_64
+	arch = aarch64
+	license = GPL
+	depends = sdl3
+	depends = git
+	source = https://gitlab.com/linuxbombay/picori/-/archive/1.1/picori-1.1.tar.bz2
+	sha256sums = 90556adf2106cea8021333973c115e036d9539d1a86721a41ffaf46737143b1c
+	source_x86_64 = https://github.com/999sian/tmc/releases/download/v0.9.5/tmc-multi-linux-x86_64-v0.9.5.tar.gz
+	sha256sums_x86_64 = 64dbc289c2450357394bf6c7a991ff1c3dfd23b4dc188739106c88c26b4dee81
+	source_aarch64 = https://github.com/999sian/tmc/releases/download/v0.9.5/tmc-multi-linux-arm64-v0.9.5.tar.gz
+	sha256sums_aarch64 = c298d7ce616c742d23a3f8131a63c82412613efb57af0851c7abdda301ece9fd
+
+pkgname = picori-bin

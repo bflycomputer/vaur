@@ -1,0 +1,16 @@
+pkgbase = bibata-cursor-gruvbox-git
+	pkgdesc = Gruvbox Bibata Cursor Themes, including hyprcursor and Xcursor
+	pkgver = 1.0.0.r0.f4ccfe8
+	pkgrel = 1
+	url = https://github.com/NiciTheNici/bibata_cursor_gruvbox
+	arch = any
+	license = GPL-3.0-or-later
+	makedepends = git
+	makedepends = librsvg
+	makedepends = python
+	makedepends = xorg-xcursorgen
+	options = !strip
+	source = git+https://github.com/NiciTheNici/bibata_cursor_gruvbox.git
+	b2sums = SKIP
+
+pkgname = bibata-cursor-gruvbox-git

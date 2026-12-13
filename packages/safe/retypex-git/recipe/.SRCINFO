@@ -1,0 +1,17 @@
+pkgbase = retypex-git
+	pkgdesc = Switch keyboard layout of the last typed word or selected text on Wayland/Hyprland
+	pkgver = r1.unknown
+	pkgrel = 2
+	url = https://github.com/Lyssten/retypex
+	arch = x86_64
+	license = MIT
+	makedepends = gcc
+	makedepends = git
+	depends = wl-clipboard
+	optdepends = wtype: for selection mode output (types text natively on Wayland)
+	provides = retypex
+	conflicts = retypex
+	source = retypex-git::git+https://github.com/Lyssten/retypex.git
+	sha256sums = SKIP
+
+pkgname = retypex-git

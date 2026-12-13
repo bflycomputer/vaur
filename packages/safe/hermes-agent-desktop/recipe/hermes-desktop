@@ -1,0 +1,32 @@
+#!/bin/bash
+
+flags_file="${XDG_CONFIG_HOME:-${HOME}/.config}/hermes-desktop-flags.conf"
+declare -a flags=()
+
+if [[ -r "${flags_file}" ]]; then
+  while IFS= read -r flag || [[ -n "${flag}" ]]; do
+    flag="${flag#"${flag%%[![:space:]]*}"}"
+    flag="${flag%"${flag##*[![:space:]]}"}"
+    [[ -z "${flag}" || "${flag}" == \#* ]] && continue
+    flags+=("${flag}")
+  done < "${flags_file}"
+fi
+
+export HERMES_DESKTOP_IS_PACKAGED=1
+export HERMES_DESKTOP_PACKAGE_MANAGED_RUNTIME=1
+
+# The app runs /usr/bin/hermes of the hermes-agent package.
+# HERMES_DESKTOP_HERMES_ROOT stays unset: /opt/hermes-agent is read-only, not a
+# checkout.
+if [[ -z "${HERMES_DESKTOP_HERMES:-}" ]]; then
+  export HERMES_DESKTOP_HERMES=/usr/bin/hermes
+fi
+if [[ ! -x "${HERMES_DESKTOP_HERMES}" ]]; then
+  printf '%s\n' "hermes-desktop: ${HERMES_DESKTOP_HERMES} is missing or not executable. Install hermes-agent (or hermes-agent-bin); this app will not bootstrap a private agent tree." >&2
+fi
+
+# No AGENT_BROWSER_EXECUTABLE_PATH export: Hermes would write it into the
+# user's config.yaml.
+
+exec /usr/bin/electron44 "${flags[@]}" \
+  /usr/lib/hermes-agent-desktop/app.asar "$@"

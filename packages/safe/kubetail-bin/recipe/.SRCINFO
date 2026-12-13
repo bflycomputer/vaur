@@ -1,0 +1,16 @@
+pkgbase = kubetail-bin
+	pkgdesc = Real-time logging dashboard for Kubernetes
+	pkgver = 0.18.3
+	pkgrel = 1
+	url = https://github.com/kubetail-org/kubetail
+	arch = x86_64
+	arch = aarch64
+	license = apache
+	provides = kubetail
+	conflicts = kubetail
+	source_x86_64 = https://github.com/kubetail-org/kubetail/releases/download/cli%2Fv0.18.3/kubetail-linux-amd64
+	sha256sums_x86_64 = 45ea5da98fb16468a94e9c82ca42a34f88cba760ab6263acdee8f654f0a12c41
+	source_aarch64 = https://github.com/kubetail-org/kubetail/releases/download/cli%2Fv0.18.3/kubetail-linux-arm64
+	sha256sums_aarch64 = c2601d38c85a28f6806466918b8965ab202c13d29b02c8b891ac11b9538d6611
+
+pkgname = kubetail-bin

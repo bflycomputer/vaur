@@ -1,0 +1,26 @@
+pkgbase = shardx-launcher-bin
+	pkgdesc = ShardX anti-detect browser launcher
+	pkgver = 2.1.6
+	pkgrel = 1
+	url = https://github.com/ProxyShard/ShardBrowser
+	arch = x86_64
+	license = MIT
+	depends = hicolor-icon-theme
+	depends = mesa
+	depends = harfbuzz
+	depends = graphite
+	depends = libgpg-error
+	depends = e2fsprogs
+	depends = libx11
+	depends = bzip2
+	depends = fontconfig
+	depends = freetype2
+	depends = fribidi
+	depends = wayland
+	options = !strip
+	source = shardx-launcher.AppImage::https://github.com/ProxyShard/ShardBrowser/releases/download/v2.1.6/ShardBrowser.Launcher_2.1.6_amd64.AppImage
+	source = shardx-launcher.desktop
+	sha256sums = 9eec98fc3addc261c73a767675dc86f971972ec516ac41e207c6fa6bfd60737c
+	sha256sums = 3617af983c16d6d999f45bac141ff218656ad05ffc20146ad8a2b3a597150f5e
+
+pkgname = shardx-launcher-bin

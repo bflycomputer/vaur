@@ -1,0 +1,21 @@
+pkgbase = fselect-bin
+	pkgdesc = Find files with SQL-like queries
+	pkgver = 0.10.5
+	pkgrel = 3
+	url = https://github.com/jhspetersson/fselect
+	arch = x86_64
+	license = MIT OR Apache-2.0
+	provides = fselect
+	conflicts = fselect
+	source_x86_64 = fselect-0.10.5-x86_64-linux-musl.gz::https://github.com/jhspetersson/fselect/releases/download/0.10.5/fselect-x86_64-linux-musl.gz
+	source_x86_64 = fselect-0.10.5.1::https://raw.githubusercontent.com/jhspetersson/fselect/0.10.5/docs/fselect.1
+	source_x86_64 = fselect-0.10.5-usage.md::https://raw.githubusercontent.com/jhspetersson/fselect/0.10.5/docs/usage.md
+	source_x86_64 = fselect-0.10.5-fselect-completion.bash::https://raw.githubusercontent.com/jhspetersson/fselect/0.10.5/fselect-completion.bash
+	source_x86_64 = fselect-0.10.5-license-mit::https://raw.githubusercontent.com/jhspetersson/fselect/0.10.5/LICENSE-MIT
+	sha256sums_x86_64 = 769f961c300fb790259fa8b6e54a09f2b4d661c7c4d8af1e1528bdaab6da45c1
+	sha256sums_x86_64 = 0ca10b70215997c58f7fdb6218055e109b40787f2236cb997fe1dfc21acf9086
+	sha256sums_x86_64 = d8effb6f0505c0ed2f2977d66ddbc06f714bec94738bc2e3eb9d9c65f74e2034
+	sha256sums_x86_64 = 4a7c7912e986d4102ed42ee47901e497d3645830976a724c8a8b71e76cca543a
+	sha256sums_x86_64 = 23f18e03dc49df91622fe2a76176497404e46ced8a715d9d2b67a7446571cca3
+
+pkgname = fselect-bin

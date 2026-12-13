@@ -1,0 +1,20 @@
+pkgbase = screenshot-plain
+	pkgdesc = Lightweight wlroots Wayland screenshot tool — plain variant (normal screenshots, supports Niri/Hyprland/Sway/Wayfire/River) (prebuilt; x86_64 auto-selects v3/generic)
+	pkgver = 0.2.2
+	pkgrel = 1
+	url = https://github.com/xander-lin/screenshot-niri
+	arch = x86_64
+	arch = aarch64
+	license = MIT
+	conflicts = screenshot-niri
+	noextract = screenshot-plain-0.2.2-x86_64.tar.gz
+	noextract = screenshot-plain-0.2.2-x86_64-generic.tar.gz
+	noextract = screenshot-plain-0.2.2-aarch64.tar.gz
+	source_x86_64 = screenshot-plain-0.2.2-x86_64.tar.gz::https://github.com/xander-lin/screenshot-niri/releases/download/v0.2.2-plain/screenshot-plain-0.2.2-x86_64.tar.gz
+	source_x86_64 = screenshot-plain-0.2.2-x86_64-generic.tar.gz::https://github.com/xander-lin/screenshot-niri/releases/download/v0.2.2-plain/screenshot-plain-0.2.2-x86_64-generic.tar.gz
+	sha256sums_x86_64 = e8aac694c2505a558cc239dc8b4c1663d5521895e02dec028611c1cfd746f743
+	sha256sums_x86_64 = 89266097753ccce23254c44f92c8709ccbcdb57b16532cfb291fcfe13fe91688
+	source_aarch64 = screenshot-plain-0.2.2-aarch64.tar.gz::https://github.com/xander-lin/screenshot-niri/releases/download/v0.2.2-plain/screenshot-plain-0.2.2-aarch64.tar.gz
+	sha256sums_aarch64 = 96264b1141eb115df902b7729fd11291de72c6f39358869e84b6f6cb87d318d3
+
+pkgname = screenshot-plain

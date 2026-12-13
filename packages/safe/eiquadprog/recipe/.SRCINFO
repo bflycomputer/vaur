@@ -1,0 +1,19 @@
+pkgbase = eiquadprog
+	pkgdesc = Quadratic Programing solver with eigen
+	pkgver = 1.3.2
+	pkgrel = 1
+	url = https://github.com/stack-of-tasks/eiquadprog
+	arch = any
+	license = LGPL
+	makedepends = cmake
+	makedepends = boost
+	makedepends = boost-libs
+	makedepends = eigen
+	makedepends = jrl-cmakemodules
+	optdepends = doxygen
+	source = https://github.com/stack-of-tasks/eiquadprog/archive/refs/tags/v1.3.2.tar.gz
+	sha256sums = e659462ec435d6a9979378de5c5af04972b35588698ab4ae7cc5d27a32e7e409
+
+pkgname = eiquadprog
+
+pkgname = eiquadprog-docs

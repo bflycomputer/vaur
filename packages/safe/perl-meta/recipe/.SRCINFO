@@ -1,0 +1,17 @@
+pkgbase = perl-meta
+	pkgdesc = perl meta-programming API
+	pkgver = 0.015
+	pkgrel = 1
+	url = https://metacpan.org/release/meta
+	arch = i686
+	arch = x86_64
+	license = GPL
+	license = PerlArtistic
+	makedepends = perl-module-build
+	depends = perl
+	options = !emptydirs
+	options = purge
+	source = https://cpan.metacpan.org/authors/id/P/PE/PEVANS/meta-0.015.tar.gz
+	md5sums = 6fa3c7c1a51b3da9610cbf99ea4df3e4
+
+pkgname = perl-meta

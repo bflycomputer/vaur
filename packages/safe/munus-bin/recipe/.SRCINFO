@@ -1,0 +1,21 @@
+pkgbase = munus-bin
+	pkgdesc = A terminal task manager for people who live in the shell
+	pkgver = 4.0.0
+	pkgrel = 1
+	url = https://github.com/jabbott-iii/Munus
+	arch = x86_64
+	arch = aarch64
+	license = Apache-2.0
+	provides = munus
+	conflicts = munus
+	options = !strip
+	source = README-4.0.0.md::https://raw.githubusercontent.com/jabbott-iii/Munus/v4.0.0/README.md
+	source = LICENSE-4.0.0::https://raw.githubusercontent.com/jabbott-iii/Munus/v4.0.0/LICENSE
+	sha256sums = e6f5a7a017ec8cf6aa01be4d1c54b353e4da161ee3879d25e711b215126c732f
+	sha256sums = 569fbda2ba6c629a5afac7f2ae5af3b5e8579c395e226c4ab144838d61f13557
+	source_x86_64 = munus-x86_64-4.0.0.tgz::https://github.com/jabbott-iii/Munus/releases/download/v4.0.0/munus_linux_amd64.tar.gz
+	sha256sums_x86_64 = a5482b4c749daa00e86ba4ee4e426ea24b64a3205b4f920234b33ba64925ebbf
+	source_aarch64 = munus-aarch64-4.0.0.tgz::https://github.com/jabbott-iii/Munus/releases/download/v4.0.0/munus_linux_arm64.tar.gz
+	sha256sums_aarch64 = 22284f02d4e7687810fb732848da8417c537aaaf7861b9edd70c09c53633d5fc
+
+pkgname = munus-bin

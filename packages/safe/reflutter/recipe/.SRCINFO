@@ -1,0 +1,16 @@
+pkgbase = reflutter
+	pkgdesc = Flutter Reverse Engineering Framework — repacks apps with a patched Flutter library for traffic interception and dynamic analysis
+	pkgver = 0.9.8
+	pkgrel = 1
+	url = https://github.com/Impact-I/reFlutter
+	arch = any
+	license = GPL-3.0-or-later
+	makedepends = python-build
+	makedepends = python-installer
+	makedepends = python-setuptools
+	makedepends = python-wheel
+	depends = python
+	source = reflutter-0.9.8.tar.gz::https://files.pythonhosted.org/packages/source/r/reflutter/reflutter-0.9.8.tar.gz
+	sha256sums = fec99019ce91a95ed9f4c860436e82240c39acd4f8d21a5b67a01f26bf326598
+
+pkgname = reflutter

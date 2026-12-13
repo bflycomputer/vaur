@@ -1,0 +1,18 @@
+pkgbase = kaval-bin
+	pkgdesc = A developer-focused port and process manager TUI
+	pkgver = 0.2.0
+	pkgrel = 1
+	url = https://github.com/AppachiTech/kaval
+	arch = x86_64
+	license = MIT
+	depends = glibc
+	depends = libgcc
+	provides = kaval
+	provides = kav
+	conflicts = kaval
+	source = README-0.2.0.md::https://raw.githubusercontent.com/AppachiTech/kaval/v0.2.0/README.md
+	sha256sums = a32541f58e98e973bd15cceee208d60feca495557ab16f61f703b0e09e3ec669
+	source_x86_64 = kaval-x86_64-0.2.0.tgz::https://github.com/AppachiTech/kaval/releases/download/v0.2.0/kav-linux-v0.2.0.tar.gz
+	sha256sums_x86_64 = ac1c34529e2cbb7de1ed4f6017fd6f28256225a53b78870f3f606acf4e232d15
+
+pkgname = kaval-bin

@@ -1,0 +1,16 @@
+pkgbase = r-rcppgsl
+	pkgdesc = 'Rcpp' Integration for 'GNU GSL' Vectors and Matrices
+	pkgver = 0.3.14
+	pkgrel = 1
+	url = https://cran.r-project.org/package=RcppGSL
+	arch = x86_64
+	license = GPL-2.0-or-later
+	checkdepends = r-tinytest
+	depends = gsl
+	depends = r-rcpp
+	optdepends = r-tinytest
+	source = https://cran.r-project.org/src/contrib/RcppGSL_0.3.14.tar.gz
+	md5sums = 6bf482ea28f800a859739d751e0890d1
+	b2sums = 23249428afd77af1f8d7e89f3c2886adeee06354d275f55c80272286977f8baa57403f831b08aa6810185408be36fca295dbb9611ec750ce71474706752d4480
+
+pkgname = r-rcppgsl

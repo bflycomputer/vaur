@@ -1,0 +1,24 @@
+pkgbase = siltide-bin
+	pkgdesc = Terminal monitor for GPUs, NPUs and other AI accelerators
+	pkgver = 0.1.5
+	pkgrel = 1
+	url = https://github.com/moezdil/siltide
+	arch = x86_64
+	arch = aarch64
+	license = Apache-2.0
+	depends = glibc
+	depends = libgcc
+	provides = siltide
+	conflicts = siltide
+	options = !strip
+	options = !debug
+	source = README-0.1.5.md::https://raw.githubusercontent.com/moezdil/siltide/v0.1.5/README.md
+	source = LICENSE-0.1.5::https://raw.githubusercontent.com/moezdil/siltide/v0.1.5/LICENSE
+	sha256sums = a7e4af3391c23be030b05bdf95c29a2495e5c3e1f1c8918eef02fe041fb98d6f
+	sha256sums = cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30
+	source_x86_64 = siltide-x86_64-0.1.5::https://github.com/moezdil/siltide/releases/download/v0.1.5/siltide-linux-amd64
+	sha256sums_x86_64 = 9528ebbe30f370e878f5116ad4de63d37a2abefa6c88f02d96046f4e318c638f
+	source_aarch64 = siltide-aarch64-0.1.5::https://github.com/moezdil/siltide/releases/download/v0.1.5/siltide-linux-arm64
+	sha256sums_aarch64 = e3bfca6438157cddaf5e177374e98126bec6f434ba90e0483808677fa351367b
+
+pkgname = siltide-bin

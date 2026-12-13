@@ -1,0 +1,20 @@
+pkgbase = linkerd-edge-bin
+	pkgdesc = Ultralight, security-first service mesh for Kubernetes
+	pkgver = 26.12.3
+	pkgrel = 2
+	url = https://linkerd.io/
+	arch = x86_64
+	arch = aarch64
+	license = Apache-2.0
+	depends = glibc
+	provides = linkerd
+	conflicts = linkerd-bin
+	conflicts = linkerd-edge-recommended-bin
+	options = !debug
+	options = !strip
+	source_x86_64 = linkerd-26.12.3-x86_64::https://github.com/linkerd/linkerd2/releases/download/edge-26.12.3/linkerd2-cli-edge-26.12.3-linux-amd64
+	sha256sums_x86_64 = 0a391e35f71e55a0138334c95465a90ee7aa9ae3afa694d86ca7819030d8f7e1
+	source_aarch64 = linkerd-26.12.3-aarch64::https://github.com/linkerd/linkerd2/releases/download/edge-26.12.3/linkerd2-cli-edge-26.12.3-linux-arm64
+	sha256sums_aarch64 = 0510f9820cab8b2ecad33f7ff1863751a5cb86662c85982ce531ddb1f1d64eaa
+
+pkgname = linkerd-edge-bin

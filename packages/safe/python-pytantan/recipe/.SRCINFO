@@ -1,0 +1,25 @@
+pkgbase = python-pytantan
+	pkgdesc = Cython bindings and Python interface to Tantan, a fast method for identifying repeats in DNA and protein sequences.
+	pkgver = 0.1.4
+	pkgrel = 1
+	url = https://github.com/althonos/pytantan
+	arch = i686
+	arch = pentium4
+	arch = x86_64
+	arch = arm
+	arch = armv6h
+	arch = armv7h
+	arch = aarch64
+	license = GPL-3.0-or-later
+	makedepends = cython
+	makedepends = python-build
+	makedepends = python-installer
+	makedepends = cmake
+	makedepends = ninja
+	makedepends = python-scikit-build-core
+	depends = python
+	depends = python-scoring-matrices
+	source = https://files.pythonhosted.org/packages/source/p/pytantan/pytantan-0.1.4.tar.gz
+	sha256sums = 323410fdb42f2f7c4722a2a3c3633b273b6f75cf43b62c5d5f49dac7a77af5d1
+
+pkgname = python-pytantan

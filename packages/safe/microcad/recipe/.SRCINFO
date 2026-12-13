@@ -1,0 +1,19 @@
+pkgbase = microcad
+	pkgdesc = a description language for modeling parameterizable geometric objects
+	pkgver = 0.5.1
+	pkgrel = 1
+	url = https://codeberg.org/microcad/microcad
+	arch = x86_64
+	license = AGPL-3.0-or-later
+	makedepends = cargo
+	makedepends = cmake
+	makedepends = git
+	makedepends = ninja
+	depends = gcc-libs
+	depends = glibc
+	depends = manifold
+	options = !lto
+	source = microcad-0.5.1.tar.gz::https://codeberg.org/microcad/microcad/archive/v0.5.1.tar.gz
+	sha256sums = 4086e15234856fadb5f60c929bc451b2c1ae1b1115ad77bea401efc115c8249d
+
+pkgname = microcad

@@ -1,0 +1,18 @@
+pkgbase = dbine-bin
+	pkgdesc = DBine - desktop manager for 130+ SQL and NoSQL databases with notebooks, schema compare and AI assistant
+	pkgver = 1.8.0
+	pkgrel = 1
+	url = https://dbine.com
+	arch = x86_64
+	license = MIT
+	depends = webkit2gtk-4.1
+	depends = gtk3
+	depends = openssl
+	provides = dbine
+	conflicts = dbine
+	options = !strip
+	options = !debug
+	source_x86_64 = DBine_1.8.0_amd64.deb::https://github.com/addlayer-io/dbine/releases/download/v1.8.0/DBine_1.8.0_amd64.deb
+	sha256sums_x86_64 = 0a40f3c333b20d2840899254241234ba188897c033b74c4fcd8f9408600becb3
+
+pkgname = dbine-bin

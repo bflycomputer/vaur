@@ -1,0 +1,43 @@
+pkgbase = perl-app-cpan2arch
+	pkgdesc = generate PKGBUILD from CPAN metadata
+	pkgver = v1.1.2
+	pkgrel = 1
+	url = https://metacpan.org/dist/App-cpan2arch
+	arch = any
+	license = MIT-0
+	checkdepends = perl-capture-tiny>=0.50
+	checkdepends = perl-devel-checkbin>=0.04
+	checkdepends = perl-path-tiny>=0.150
+	checkdepends = perl-test-simple>=1.302217
+	checkdepends = perl-text-diff>=1.45
+	makedepends = perl-extutils-makemaker
+	depends = pacman
+	depends = perl-archive-tar
+	depends = perl-capture-tiny>=0.50
+	depends = perl-devel-checkbin>=0.04
+	depends = perl-io-socket-ssl>=2.098
+	depends = perl-list-compare>=0.55
+	depends = perl-module-corelist
+	depends = perl-mojolicious
+	depends = perl-object-pad>=0.825
+	depends = perl-path-tiny>=0.150
+	depends = perl-pathtools
+	depends = perl-pod-usage
+	depends = perl-scalar-list-utils
+	depends = perl-software-license>=0.104007
+	depends = perl-term-table
+	depends = perl-time-piece
+	depends = perl-version
+	depends = perl>=5.42.0
+	optdepends = licenses: use system licenses from /usr/share/licenses/spdx
+	optdepends = perl-chi>=0.61: caching support
+	optdepends = perl-cpanel-json-xs>=4.40: faster JSON serialization
+	optdepends = perl-data-printer>=1.002001: debug support
+	optdepends = perl-getopt-long-more>=0.007: Bash completion support
+	optdepends = perl-mojo-useragent-cached>=1.25: caching support
+	optdepends = perl-term-readkey>=2.38: set comparison table size based on TTY (--update)
+	options = !emptydirs
+	source = https://cpan.metacpan.org/authors/id/R/RY/RYOSKZYPU/App-cpan2arch-v1.1.2.tar.gz
+	sha256sums = 40d03bc493451cb6ac5cf17beb2262b4254c9e874aea7285b2bd0289ffd59049
+
+pkgname = perl-app-cpan2arch

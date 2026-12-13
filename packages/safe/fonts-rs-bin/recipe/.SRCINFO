@@ -1,0 +1,21 @@
+pkgbase = fonts-rs-bin
+	pkgdesc = TUI font picker with live previews written in Rust
+	pkgver = 0.1.1
+	pkgrel = 1
+	url = https://github.com/isene/fonts
+	arch = x86_64
+	arch = aarch64
+	license = Unlicense
+	depends = glibc
+	depends = libgcc
+	provides = fonts
+	conflicts = fonts-rs
+	options = !strip
+	source = README-0.1.1.md::https://raw.githubusercontent.com/isene/fonts/v0.1.1/README.md
+	sha256sums = 07b475e91c2a0f95b65b919be70f018c9aa4b99e5665e8e6490a61509b300914
+	source_x86_64 = fonts-x86_64-0.1.1::https://github.com/isene/fonts/releases/download/v0.1.1/fonts-linux-x86_64
+	sha256sums_x86_64 = c78dd60695f811a6d2933feb294cba6cb0ab3c9ab265dc1e20f62c8e9e1a0301
+	source_aarch64 = fonts-aarch64-0.1.1::https://github.com/isene/fonts/releases/download/v0.1.1/fonts-linux-aarch64
+	sha256sums_aarch64 = 3b68e871a5d757a5bae9bd870d2be90065cf834159ddfcf81f3516fe3478e228
+
+pkgname = fonts-rs-bin

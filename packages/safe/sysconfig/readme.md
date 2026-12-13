@@ -1,2 +1,0 @@
-# TI SysConfig AUR Package
-

@@ -1,0 +1,18 @@
+pkgbase = lssh-bin
+	pkgdesc = A list-based SSH/SCP/SFTP client supporting single and parallel connections, local bashrc usage on remote machines, and advanced proxying
+	pkgver = 0.10.0
+	pkgrel = 1
+	url = https://github.com/blacknon/lssh
+	arch = x86_64
+	license = MIT
+	depends = glibc
+	provides = lssh
+	provides = lscp
+	provides = lsftp
+	provides = lsmon
+	provides = lsshell
+	conflicts = lssh
+	source_x86_64 = https://github.com/blacknon/lssh/releases/download/v0.10.0/lssh_0.10.0_linux_amd64.tar.gz
+	sha256sums_x86_64 = 4a45e5165393374edb71f875a1bd781dc552e65dff516c3c12797e3fd179b096
+
+pkgname = lssh-bin

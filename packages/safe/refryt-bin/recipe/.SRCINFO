@@ -1,0 +1,20 @@
+pkgbase = refryt-bin
+	pkgdesc = A fast, native YouTube Music client (prebuilt upstream AppImage)
+	pkgver = 0.2.2
+	pkgrel = 1
+	url = https://github.com/gridoe/refryt
+	arch = x86_64
+	license = GPL-3.0-or-later
+	depends = gcc-libs
+	depends = glibc
+	depends = hicolor-icon-theme
+	depends = webkit2gtk-4.1
+	depends = yt-dlp
+	provides = refryt
+	conflicts = refryt
+	source = refryt-0.2.2-x86_64.AppImage::https://github.com/gridoe/refryt/releases/download/v0.2.2/refryt-0.2.2-x86_64.AppImage
+	source = LICENSE-0.2.2::https://raw.githubusercontent.com/gridoe/refryt/v0.2.2/LICENSE
+	sha256sums = d33561da526085940f3e2376df78e941be859cb10fb7a8b1e64ff53f61602a83
+	sha256sums = 3972dc9744f6499f0f9b2dbf76696f2ae7ad8af9b23dde66d6af86c9dfb36986
+
+pkgname = refryt-bin

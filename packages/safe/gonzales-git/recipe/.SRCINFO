@@ -1,0 +1,21 @@
+pkgbase = gonzales-git
+	pkgdesc = High-performance Swift path tracer
+	pkgver = v0.2.r70.gd25c8e9
+	pkgrel = 1
+	url = https://github.com/gonsolo/gonzales
+	arch = x86_64
+	license = GPL3
+	makedepends = git
+	makedepends = make
+	makedepends = pkg-config
+	depends = swift-bin
+	depends = embree
+	depends = openimageio
+	depends = ptex
+	depends = zlib
+	provides = gonzales
+	conflicts = gonzales
+	source = git+https://github.com/gonsolo/gonzales.git
+	md5sums = SKIP
+
+pkgname = gonzales-git

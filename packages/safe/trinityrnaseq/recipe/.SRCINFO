@@ -1,0 +1,33 @@
+pkgbase = trinityrnaseq
+	pkgdesc = Transcriptome assembler for RNA-seq reads https://doi.org/10.1038%2Fnbt.1883
+	pkgver = 2.16.5
+	pkgrel = 1
+	url = https://github.com/Trinotate/Trinotate/wiki
+	arch = x86_64
+	license = BSD-3-Clause
+	makedepends = git
+	makedepends = cmake
+	makedepends = make
+	makedepends = python
+	makedepends = rsync
+	source = git+https://github.com/trinityrnaseq/trinityrnaseq.git#tag=Trinity-v2.16.5
+	sha256sums = f037f00898da53625af116d1b80aecf8aa34ddeabfb78c352438249b602fb726
+
+pkgname = trinityrnaseq
+	depends = perl
+	depends = bash
+	depends = glibc
+	depends = java-runtime
+	depends = python
+	depends = zlib
+	depends = parafly
+	depends = samtools
+	depends = jellyfish
+	depends = bowtie2
+	depends = salmon
+
+pkgname = trinityrnaseq-doc
+
+pkgname = trinityrnaseq-extra
+	depends = bash
+	depends = perl

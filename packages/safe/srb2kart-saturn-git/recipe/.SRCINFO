@@ -1,0 +1,31 @@
+pkgbase = srb2kart-saturn-git
+	pkgdesc = A SRB2Kart-Galaxy like Build for people that are missing some of its features.
+	pkgver = r14715.7f4804f98
+	pkgrel = 1
+	url = https://github.com/Indev450/SRB2Kart-Saturn
+	arch = i686
+	arch = x86_64
+	arch = aarch64
+	license = GPL2
+	makedepends = mesa
+	makedepends = git
+	depends = sdl2
+	depends = sdl2_mixer
+	depends = libpng
+	depends = libgme
+	depends = srb2kart-data>=1.6
+	depends = curl
+	depends = libbacktrace
+	depends = discord-rpc-git
+	provides = srb2kart-saturn
+	conflicts = srb2kart-saturn
+	options = !buildflags
+	options = !strip
+	source = git+https://github.com/Indev450/SRB2Kart-Saturn.git
+	source = srb2kart-saturn.desktop
+	source = https://github.com/Indev450/SRB2Kart-Saturn/releases/download/v9.2/Saturn-Extra-Files-v9.zip
+	b2sums = SKIP
+	b2sums = 3faa48479e69064df03c260e8deecb0bd68eade36f20ea16d32688ea62dadf2c465a9c2fdd365e8a237855ebe8a32a349d908dc79b36822994e2128077b7ddd8
+	b2sums = 1afdf6e97890384a65182ee147fadeb166df067d6e2693a6db0d014be3fb33c817fc0c95b5bc2aebea83997ec155902ce3fffd42063de21999b9327dce7ca1bd
+
+pkgname = srb2kart-saturn-git

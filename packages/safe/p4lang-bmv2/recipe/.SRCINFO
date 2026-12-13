@@ -1,0 +1,20 @@
+pkgbase = p4lang-bmv2
+	pkgdesc = P4 reference software switch
+	pkgver = 1.15.9
+	pkgrel = 1
+	url = https://github.com/p4lang/behavioral-model
+	arch = any
+	license = Apache
+	makedepends = boost
+	depends = boost-libs
+	depends = gmp
+	depends = libevent
+	depends = libpcap
+	depends = nanomsg
+	depends = python
+	depends = python-thrift
+	depends = thrift
+	source = p4lang-bmv2-1.15.9::https://github.com/p4lang/behavioral-model/archive/refs/tags/1.15.9.tar.gz
+	sha512sums = ae8154efc8107bb971317f9e418eb39ee266602931ad39f5da47f6aeccb0272865feb4e2518e3548c26563431cc5a9c56769bc10d54f800c87682e001616d06e
+
+pkgname = p4lang-bmv2

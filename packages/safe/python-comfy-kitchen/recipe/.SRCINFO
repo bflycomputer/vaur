@@ -1,0 +1,19 @@
+pkgbase = python-comfy-kitchen
+	pkgdesc = Fast Kernel Library for ComfyUI with multiple compute backends
+	pkgver = 0.2.41
+	pkgrel = 2
+	url = https://github.com/Comfy-Org/comfy-kitchen
+	arch = any
+	license = MIT
+	makedepends = python-build
+	makedepends = python-installer
+	makedepends = python-wheel
+	makedepends = python-setuptools
+	depends = python
+	depends = python-pytorch
+	conflicts = python-comfy-kitchen-cuda
+	noextract = comfy_kitchen-0.2.41-py3-none-any.whl
+	source = https://files.pythonhosted.org/packages/py3/c/comfy-kitchen/comfy_kitchen-0.2.41-py3-none-any.whl
+	sha512sums = 04f689525bdd41ea72685fa1a199e531ff82984302a35064c5948b8022146ee6043ef39982caf22a6f81169451b556229167ee71c782923f3aee6936bc277628
+
+pkgname = python-comfy-kitchen

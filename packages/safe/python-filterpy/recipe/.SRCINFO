@@ -1,0 +1,20 @@
+pkgbase = python-filterpy
+	pkgdesc = Kalman filtering and optimal estimation library
+	pkgver = 2.0.0
+	pkgrel = 1
+	url = https://github.com/rlabbe/filterpy
+	arch = any
+	license = MIT
+	checkdepends = python-pytest
+	makedepends = python-build
+	makedepends = python-installer
+	makedepends = python-setuptools
+	makedepends = python-wheel
+	depends = python
+	depends = python-matplotlib
+	depends = python-numpy
+	depends = python-scipy
+	source = filterpy-2.0.0.tar.gz::https://github.com/rlabbe/filterpy/archive/refs/tags/v2.0.0.tar.gz
+	sha256sums = 4ee9dc1f231663d6c8fd68cb0893cd17af44e4a75db9fc3be4371070bd992ce3
+
+pkgname = python-filterpy

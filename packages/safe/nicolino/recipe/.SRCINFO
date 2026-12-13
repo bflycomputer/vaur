@@ -1,0 +1,20 @@
+pkgbase = nicolino
+	pkgdesc = A fast, modular static site generator written in Crystal
+	pkgver = 0.29.0
+	pkgrel = 1
+	url = https://github.com/ralsina/nicolino
+	arch = x86_64
+	arch = aarch64
+	license = MIT
+	makedepends = shards
+	makedepends = git
+	depends = crystal>=1.21.0
+	depends = pandoc
+	depends = libvips
+	depends = libyaml
+	depends = lua54
+	options = !lto
+	source = nicolino-0.29.0::git+https://github.com/ralsina/nicolino.git#tag=v0.29.0
+	sha256sums = 5937c69f5234180a01c33781c5c5b214831063735eafedf06f2db46ea508f4fe
+
+pkgname = nicolino

@@ -1,0 +1,16 @@
+pkgbase = termframe
+	pkgdesc = Convert terminal output into an SVG file
+	pkgver = 0.8.8
+	pkgrel = 1
+	url = https://github.com/pamburus/termframe
+	arch = x86_64
+	license = MIT
+	makedepends = cargo
+	depends = glibc
+	depends = gcc-libs
+	depends = zlib
+	options = !lto
+	source = termframe-0.8.8.tar.gz::https://github.com/pamburus/termframe/archive/refs/tags/v0.8.8.tar.gz
+	sha256sums = da1ead7aec5b35f28325f64b4f521f1660b361e5e1386d2964ab216bcd6ccb03
+
+pkgname = termframe

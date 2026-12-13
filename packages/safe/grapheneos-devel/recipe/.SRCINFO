@@ -1,0 +1,21 @@
+pkgbase = grapheneos-devel
+	pkgdesc = metapackage of all the dependencies for building GrapheneOS
+	pkgver = 1.3
+	pkgrel = 1
+	url = https://grapheneos.org/build
+	arch = x86_64
+	license = None
+	depends = aosp-devel
+	depends = diffutils
+	depends = freetype2
+	depends = fontconfig
+	depends = ttf-dejavu
+	depends = openssl
+	depends = nodejs-lts-krypton
+	depends = yarn
+	depends = gperf
+	depends = lib32-glibc
+	depends = lib32-gcc-libs
+	depends = openssh
+
+pkgname = grapheneos-devel

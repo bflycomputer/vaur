@@ -1,0 +1,16 @@
+pkgbase = pgxcli-bin
+	pkgdesc = An interactive PostgreSQL CLI written in Go
+	pkgver = 0.4.0
+	pkgrel = 1
+	url = https://github.com/balajz/pgxcli
+	license = MIT
+	conflicts = pgxcli
+	provides = pgxcli
+	arch = aarch64
+	source_aarch64 = https://github.com/balajz/pgxcli/releases/download/v${pkgver}/pgxcli_${pkgver}_linux_arm64.tar.gz
+	sha256sums_aarch64 = 9ac32205ad5ced589a933a1d50a5fc00692dd64328eedce5cf410004cc8c4d94
+	arch = x86_64
+	source_x86_64 = https://github.com/balajz/pgxcli/releases/download/v${pkgver}/pgxcli_${pkgver}_linux_amd64.tar.gz
+	sha256sums_x86_64 = 978b84c8f39a1a5c5e0ff6afee54613035dde55f865d68cdfb6c58d89a131795
+	
+pkgname = pgxcli-bin

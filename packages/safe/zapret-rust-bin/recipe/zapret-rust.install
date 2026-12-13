@@ -1,0 +1,5 @@
+post_remove() {
+    printf '%s\n' \
+        "zapret-rust: persistent data remains in /var/lib/zapret-rust" \
+        "Remove it manually if it is no longer needed."
+}

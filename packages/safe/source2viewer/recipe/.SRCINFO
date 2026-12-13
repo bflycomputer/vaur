@@ -1,0 +1,28 @@
+pkgbase = source2viewer
+	pkgdesc = Valve's Source 2 resource file format parser, decompiler, and exporter.
+	pkgver = 21.2
+	pkgrel = 1
+	url = https://github.com/ValveResourceFormat/ValveResourceFormat
+	arch = x86_64
+	license = MIT
+	license = CC-BY-2.5
+	makedepends = dotnet-sdk-bin
+	makedepends = gendesk
+	conflicts = valveresourceformat
+	replaces = valveresourcefromat
+	options = !strip
+	options = !debug
+	source = https://github.com/ValveResourceFormat/ValveResourceFormat/archive/refs/tags/21.2.tar.gz
+	sha256sums = 4b8a63d852d8d669b5714f24075995df25b33cf3434d06c6c1bf60e87c906e5d
+
+pkgname = source2viewer
+	install = source2viewer.install
+	depends = bash
+	depends = hicolor-icon-theme
+	depends = wine
+
+pkgname = source2viewer-cli
+	depends = glibc
+	depends = libgcc
+	depends = libstdc++
+	depends = dotnet-runtime>=10

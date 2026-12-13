@@ -1,0 +1,16 @@
+pkgbase = bestfetch
+	pkgdesc = a customizable, beautiful, and blazing fast system fetch, powered by nim
+	pkgver = 1.8.2
+	pkgrel = 1
+	url = https://gitlab.com/Maxb0tbeep/bestfetch
+	arch = x86_64
+	arch = aarch64
+	license = GPLv3
+	makedepends = nim
+	makedepends = git
+	provides = bestfetch
+	conflicts = bestfetch-git
+	source = https://gitlab.com/Maxb0tbeep/bestfetch/-/archive/1.8.2/bestfetch-1.8.2.tar.gz
+	md5sums = SKIP
+
+pkgname = bestfetch

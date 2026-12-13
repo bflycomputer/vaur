@@ -1,0 +1,15 @@
+pkgbase = n-m3u8dl-re
+	pkgdesc = Cross-Platform, modern and powerful stream downloader for MPD/M3U8/ISM
+	pkgver = 0.6.0beta
+	pkgrel = 1
+	url = https://github.com/nilaoda/N_m3u8DL-RE
+	arch = x86_64
+	license = MIT
+	makedepends = dotnet-sdk
+	makedepends = git
+	depends = glibc
+	options = !debug
+	source = n-m3u8dl-re-0.6.0beta::git+https://github.com/nilaoda/N_m3u8DL-RE.git#tag=v0.6.0-beta
+	sha256sums = 762f6c417084c5b9e5c184c54e83f92ac3c230893ef8858c32d2f50e56540673
+
+pkgname = n-m3u8dl-re

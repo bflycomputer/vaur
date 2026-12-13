@@ -1,0 +1,17 @@
+pkgbase = python-daltonlens
+	pkgdesc = R&D companion package for the desktop application DaltonLens
+	pkgver = 0.1.5
+	pkgrel = 4
+	url = https://github.com/DaltonLens/DaltonLens-Python
+	arch = any
+	license = MIT
+	makedepends = python-build
+	makedepends = python-installer
+	makedepends = python-setuptools-git
+	makedepends = python-wheel
+	depends = python-numpy
+	depends = python-pillow
+	source = daltonlens-0.1.5.tar.gz::https://github.com/DaltonLens/DaltonLens-Python/archive/refs/tags/v0.1.5.tar.gz
+	sha256sums = 4f01f41c4d865ce2e39ea98e8f5d173d63ea13b9761bb753394678b9b8c0647c
+
+pkgname = python-daltonlens

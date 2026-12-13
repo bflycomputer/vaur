@@ -1,0 +1,19 @@
+pkgbase = python-django-htmx
+	pkgdesc = Extensions for using Django with htmx
+	pkgver = 1.29.0
+	pkgrel = 1
+	url = https://github.com/adamchainz/django-htmx
+	arch = any
+	license = MIT
+	checkdepends = python-pytest
+	makedepends = python-build
+	makedepends = python-installer
+	makedepends = python-wheel
+	makedepends = python-uv-build
+	depends = python
+	depends = python-asgiref
+	depends = python-django
+	source = https://github.com/adamchainz/django-htmx/archive/1.29.0/django-htmx-1.29.0.tar.gz
+	sha256sums = 4f0e96ebccfe6e9b8c94dd4dfbb8348a7db881130dd0b9bcf38b5aa8379d4912
+
+pkgname = python-django-htmx

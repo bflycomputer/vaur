@@ -1,9 +1,0 @@
-#!/bin/bash
-
-# Load system-wide settings and per-user overrides
-. /etc/ib-gw.conf
-[[ -f $HOME/.config/ib-gw.conf ]] && . $HOME/.config/ib-gw.conf
-
-# jvm.args holds the module and system flags taken from IB's own launcher at build time
-cd /usr/share/ib-tws/jars
-exec /usr/share/ib-tws/jre/bin/java -cp \* @/usr/share/ib-tws/jvm.args $JAVA_FLAGS ibgateway.GWClient "$IB_CONFIG_DIR"

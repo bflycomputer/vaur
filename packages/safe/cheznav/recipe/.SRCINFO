@@ -1,0 +1,18 @@
+pkgbase = cheznav
+	pkgdesc = TUI for chezmoi
+	pkgver = 0.4.0
+	pkgrel = 1
+	url = https://github.com/djetelina/cheznav
+	arch = any
+	license = MIT
+	makedepends = python-build
+	makedepends = python-installer
+	makedepends = python-uv-build
+	makedepends = python-wheel
+	depends = python>=3.14
+	depends = python-textual
+	depends = chezmoi
+	source = cheznav-0.4.0.tar.gz::https://github.com/djetelina/cheznav/archive/refs/tags/v0.4.0.tar.gz
+	sha256sums = afb59f1fd4ccabbd74777c07fba3ffec7d6518875591abbe3e5aea59ba33e24f
+
+pkgname = cheznav

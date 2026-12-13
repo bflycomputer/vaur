@@ -1,0 +1,16 @@
+pkgbase = thunderbird-extension-import-export-tools-ng
+	pkgdesc = Thunderbird extension that adds import and export functions for messages, folders and profiles.
+	pkgver = 15.0.3
+	pkgrel = 1
+	url = https://addons.thunderbird.net/addon/importexporttools-ng/
+	arch = any
+	license = GPL-3.0-or-later
+	makedepends = p7zip
+	makedepends = jq
+	makedepends = git
+	source = import-export-tools-ng-15.0.3.tar.gz::https://github.com/thunderbird/import-export-tools-ng/archive/refs/tags/v15.0.3.tar.gz
+	sha256sums = cd70bb4a0959af430fe4a197ca6b036a05870643cd7d5472bf340193b4a2f5ab
+
+pkgname = thunderbird-extension-import-export-tools-ng
+	depends = thunderbird>=140.0
+	depends = thunderbird<157

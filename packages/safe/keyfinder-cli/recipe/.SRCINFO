@@ -1,0 +1,17 @@
+pkgbase = keyfinder-cli
+	pkgdesc = Estimate the musical key of many different audio file formats
+	pkgver = 1.2.0
+	pkgrel = 1
+	url = https://github.com/evanpurkhiser/keyfinder-cli
+	arch = x86_64
+	arch = aarch64
+	arch = armv7h
+	license = GPL-3.0-only
+	makedepends = cmake
+	depends = ffmpeg
+	depends = libkeyfinder
+	depends = fftw
+	source = https://github.com/evanpurkhiser/keyfinder-cli/archive/refs/tags/v1.2.0.tar.gz
+	sha256sums = aa69e7fd8991e92898aa660768a448e47995ef25bcca6600474d768cd174d0a9
+
+pkgname = keyfinder-cli

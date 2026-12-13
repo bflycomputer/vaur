@@ -1,0 +1,18 @@
+pkgbase = blahaj-d
+	pkgdesc = Gay sharks at your local terminal - ported to D! lolcat-like CLI tool
+	pkgver = 1.0.3
+	pkgrel = 5
+	url = https://codeberg.org/sashaa/BLAHAJ-d
+	arch = x86_64
+	arch = i686
+	arch = aarch64
+	license = MIT
+	makedepends = d-compiler
+	makedepends = dub
+	conflicts = blahaj
+	conflicts = blahaj-rs-git
+	conflicts = blahaj-rs
+	source = git+https://codeberg.org/sashaa/BLAHAJ-d.git#tag=v1.0.3
+	sha256sums = 5fd216c2b440c1a68bd7f7eb25309026695edc389caad39bd2daebc07050189a
+
+pkgname = blahaj-d

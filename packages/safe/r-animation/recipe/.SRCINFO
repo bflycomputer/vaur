@@ -1,0 +1,22 @@
+pkgbase = r-animation
+	pkgdesc = A Gallery of Animations in Statistics and Utilities to Create Animations
+	pkgver = 2.8
+	pkgrel = 1
+	url = https://cran.r-project.org/package=animation
+	arch = any
+	license = GPL-2.0-or-later
+	checkdepends = r-testit
+	depends = r-magick
+	optdepends = ffmpeg: saveVideo()
+	optdepends = swftools: saveSWF()
+	optdepends = texlive-bin: saveLatex()
+	optdepends = r-cairo
+	optdepends = r-fimport
+	optdepends = r-rgl
+	optdepends = r-testit
+	optdepends = r-zoo
+	source = https://cran.r-project.org/src/contrib/animation_2.8.tar.gz
+	md5sums = cc97a3b06e57a12fa0415fa8cbc68fc5
+	b2sums = 55a9ad6a9940c376df97f46b51e07c652b94e6d510cbfe58434905abc0cb03a58c7561463e9df4a9d835beb92fedd13b0b20b59038002dd0a1eb3d1f756ce528
+
+pkgname = r-animation

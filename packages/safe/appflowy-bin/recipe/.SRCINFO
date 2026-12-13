@@ -1,0 +1,23 @@
+pkgbase = appflowy-bin
+	pkgdesc = AppFlowy is the open-source alternative to Notion. You are in charge of your data and customizations.
+	pkgver = 0.15.3
+	pkgrel = 1
+	url = https://appflowy.com
+	arch = x86_64
+	license = AGPL-3.0-or-later
+	depends = glib2>=2.80
+	depends = gst-plugins-base-libs
+	depends = gtk3
+	depends = hicolor-icon-theme
+	depends = libkeybinder3
+	depends = libnotify
+	optdepends = kdialog: For file picker on KDE plasma
+	optdepends = zenity: bash dialog boxes for file picker
+	provides = appflowy
+	conflicts = appflowy
+	source = https://github.com/AppFlowy-IO/AppFlowy/raw/0.15.3/LICENSE
+	source = https://github.com/AppFlowy-IO/AppFlowy/releases/download/0.15.3/AppFlowy-0.15.3-linux-x86_64.deb
+	b2sums = 6fa2a6adf165a614637f4aae5b323c427b99c2d13f9ab55eefae012dc3dbeebe5957cd2e2497e4c38426088a41dac89f6ac6284af6cf6a4a67a6780f409e8237
+	b2sums = 0cb78b0172ecfe82eae27f3719e24ec9fef9972e752c3e773822a2460ed0f5ee45169fb45a150d0859f97b34dfdd756ccd3fa8f6464aebc1501e678ebac7e253
+
+pkgname = appflowy-bin

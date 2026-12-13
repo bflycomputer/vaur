@@ -1,0 +1,9 @@
+# Track only the package sources; makepkg's downloads, src/, pkg/ and
+# built packages stay out.
+*
+!.gitignore
+!.SRCINFO
+!LICENSE
+!PKGBUILD
+!kahawai-isolate.patch
+!matroska-resync-cluster.patch

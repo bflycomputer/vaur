@@ -1,6 +1,0 @@
-type            = process
-command         = /usr/lib/dinit/nordvpnd
-smooth-recovery = true
-logfile         = /var/log/dinit/nordvpnd.log
-depends-on      = network.target
-before          = login.target

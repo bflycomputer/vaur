@@ -1,0 +1,34 @@
+pkgbase = gitcraft-bin
+	pkgdesc = A graphical Git client (prebuilt release)
+	pkgver = 0.1.71
+	pkgrel = 1
+	url = https://github.com/ThyMystifiedSky/GitCraft
+	arch = x86_64
+	arch = aarch64
+	license = GPL-3.0-only
+	depends = gcc-libs
+	depends = git>=2.38
+	depends = glibc
+	depends = hicolor-icon-theme
+	depends = libglvnd
+	depends = libx11
+	depends = libxcursor
+	depends = libxi
+	depends = libxkbcommon
+	depends = libxkbcommon-x11
+	depends = wayland
+	optdepends = git-lfs: Git Large File Storage support
+	optdepends = openssh: Git access over SSH
+	optdepends = vulkan-icd-loader: Vulkan rendering (requires a compatible Vulkan driver)
+	optdepends = xdg-desktop-portal: desktop integration and native file dialogs
+	optdepends = xdg-utils: open links in the default browser
+	provides = gitcraft=0.1.71
+	conflicts = gitcraft
+	options = !strip
+	options = !debug
+	source_x86_64 = https://github.com/ThyMystifiedSky/GitCraft/releases/download/v0.1.71/git-craft-0.1.71-1.x86_64.rpm
+	sha256sums_x86_64 = adf1ed495ea47ec2cd85c3bc3dc9eab407574363b8e1cc1af42ba98963c9ef88
+	source_aarch64 = https://github.com/ThyMystifiedSky/GitCraft/releases/download/v0.1.71/git-craft-0.1.71-1.aarch64.rpm
+	sha256sums_aarch64 = 70f34b5d98210abd0384a999cca003a23d12ce051cd7bb75332a3aaa48d4bde8
+
+pkgname = gitcraft-bin

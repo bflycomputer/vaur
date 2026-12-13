@@ -1,0 +1,17 @@
+pkgbase = flatbat
+	pkgdesc = Minimalist GTK layer-shell system monitor overlay (CPU, RAM, battery, and clock)
+	pkgver = 1.8
+	pkgrel = 1
+	url = https://github.com/tomasmckenna/flatbat
+	arch = any
+	license = MIT
+	depends = python
+	depends = python-psutil
+	depends = python-gobject
+	depends = python-yaml
+	depends = gtk-layer-shell
+	depends = python-cairo
+	source = flatbat-1.8.tar.gz::https://github.com/tomasmckenna/flatbat/archive/refs/tags/v1.8.tar.gz
+	sha256sums = a38544400eb0eb77278c2ca93267484bd393007571278c26bf85b6f3df0e5c2e
+
+pkgname = flatbat

@@ -1,0 +1,16 @@
+pkgbase = nml
+	pkgdesc = OpenTTD NewGRF Meta Language Tools
+	pkgver = 0.9.0
+	pkgrel = 1
+	url = https://github.com/OpenTTD/nml
+	arch = any
+	license = GPL
+	depends = python-ply
+	depends = python-pillow
+	depends = python-setuptools
+	source = nml-0.9.0.tar.gz::https://github.com/OpenTTD/nml/archive/0.9.0.tar.gz
+	source = nml-0.9.0-set-version.patch
+	sha256sums = c60232f48b05b5bf15918e597a15e97192634b1d4b84bcf0a1f829f167a8d7d8
+	sha256sums = d36d8bed287b95bb8e8b3acf6dd187f1dd17ab27a1ade08d583af8dbe7799a9d
+
+pkgname = nml

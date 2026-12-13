@@ -1,0 +1,86 @@
+diff --git a/packages/desktop/src/daemon/package-paths.ts b/packages/desktop/src/daemon/package-paths.ts
+--- a/packages/desktop/src/daemon/package-paths.ts
++++ b/packages/desktop/src/daemon/package-paths.ts
+@@ -47,5 +47,5 @@
+ }
+ 
+ export function resolvePackagedAsarPath(): string {
+-  return path.join(process.resourcesPath, "app.asar");
++  return "/usr/lib/paseo";
+ }
+diff --git a/packages/desktop/src/daemon/runtime-paths.ts b/packages/desktop/src/daemon/runtime-paths.ts
+--- a/packages/desktop/src/daemon/runtime-paths.ts
++++ b/packages/desktop/src/daemon/runtime-paths.ts
+@@ -28,13 +28,7 @@
+ }
+ 
+ export function resolvePackagedNodeEntrypointRunnerPath(): string {
+-  return path.join(
+-    process.resourcesPath,
+-    "app.asar.unpacked",
+-    "dist",
+-    "daemon",
+-    "node-entrypoint-runner.js",
+-  );
++  return "/usr/lib/paseo/packages/desktop/dist/daemon/node-entrypoint-runner.js";
+ }
+ 
+ export function resolveDaemonRunnerEntrypoint(): NodeEntrypointSpec {
+diff --git a/packages/desktop/src/features/auto-updater.ts b/packages/desktop/src/features/auto-updater.ts
+--- a/packages/desktop/src/features/auto-updater.ts
++++ b/packages/desktop/src/features/auto-updater.ts
+@@ -392,7 +392,8 @@
+ 
+ const appUpdateService = createAppUpdateService({
+   runtime: new ElectronAppUpdateRuntime(),
+-  isPackaged: () => app.isPackaged,
++  // Distro package: updates come from pacman, not electron-updater.
++  isPackaged: () => false,
+   now: () => Date.now(),
+   bucket: async (version) => rolloutBucket(await getStagingUserId(), version),
+   pacing: appUpdatePacing,
+diff --git a/packages/desktop/src/features/editor-targets/runtime.ts b/packages/desktop/src/features/editor-targets/runtime.ts
+--- a/packages/desktop/src/features/editor-targets/runtime.ts
++++ b/packages/desktop/src/features/editor-targets/runtime.ts
+@@ -139,7 +139,7 @@
+ 
+ function iconPath(fileName: string): string {
+   if (app.isPackaged) {
+-    return path.join(process.resourcesPath, "editor-target-icons", fileName);
++    return "/usr/lib/paseo/packages/desktop/assets/editor-targets/" + fileName;
+   }
+   return path.resolve(__dirname, "../../../assets/editor-targets", fileName);
+ }
+diff --git a/packages/desktop/src/integrations/cli-install/paths.ts b/packages/desktop/src/integrations/cli-install/paths.ts
+--- a/packages/desktop/src/integrations/cli-install/paths.ts
++++ b/packages/desktop/src/integrations/cli-install/paths.ts
+@@ -14,6 +14,8 @@
+ }
+ 
+ export function getBundledCliShimPath(): string {
++  // Distro package: the launcher in PATH, not an electron-builder shim.
++  if (process.platform === "linux") return "/usr/bin/paseo";
+   return resolveCliShimPath({
+     platform: process.platform,
+     isPackaged: app.isPackaged,
+diff --git a/packages/desktop/src/main.ts b/packages/desktop/src/main.ts
+--- a/packages/desktop/src/main.ts
++++ b/packages/desktop/src/main.ts
+@@ -589,7 +589,7 @@
+ 
+ function getAppDistDir(): string {
+   if (app.isPackaged) {
+-    return path.join(process.resourcesPath, "app-dist");
++    return "/usr/lib/paseo/packages/app/dist";
+   }
+ 
+   return path.resolve(__dirname, "../../app/dist");
+@@ -603,7 +603,7 @@
+         path.join(process.resourcesPath, "icon.png"),
+       ];
+     }
+-    return [path.join(process.resourcesPath, "icon.png")];
++    return ["/usr/lib/paseo/packages/desktop/assets/icon.png"];
+   }
+   if (process.platform === "win32") {
+     return [

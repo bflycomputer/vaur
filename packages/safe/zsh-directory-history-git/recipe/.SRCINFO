@@ -1,0 +1,17 @@
+pkgbase = zsh-directory-history-git
+	pkgdesc = Per directory history plugin for zsh
+	pkgver = r83.e6c8f30
+	pkgrel = 1
+	url = https://github.com/karto/zsh-directory-history
+	install = zsh-directory-history-git.install
+	arch = any
+	license = BSD
+	makedepends = git
+	depends = zsh
+	depends = python
+	provides = zsh-directory-history
+	conflicts = zsh-directory-history
+	source = zsh-directory-history-git::git+https://github.com/karto/zsh-directory-history
+	sha256sums = SKIP
+
+pkgname = zsh-directory-history-git

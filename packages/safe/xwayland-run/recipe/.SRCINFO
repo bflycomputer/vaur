@@ -1,0 +1,26 @@
+pkgbase = xwayland-run
+	pkgdesc = Set of small utilities revolving around running Xwayland
+	pkgver = 0.0.6
+	pkgrel = 1
+	url = https://gitlab.freedesktop.org/ofourdan/xwayland-run
+	arch = any
+	license = GPL-2.0-or-later
+	makedepends = meson
+	depends = python
+	depends = xorg-xauth
+	optdepends = cage: Wayland compositor (no headless)
+	optdepends = gnome-kiosk: Wayland compositor
+	optdepends = kwin: Wayland compositor
+	optdepends = mutter: Wayland compositor
+	optdepends = weston: Wayland compositor
+	optdepends = xorg-xwayland: X11 server
+	provides = wlheadless-run
+	provides = xwfb-run
+	conflicts = wlheadless-run
+	conflicts = xwfb-run
+	options = !debug
+	source = xwayland-run-0.0.6.tar.gz::https://gitlab.freedesktop.org/ofourdan/xwayland-run/-/archive/0.0.6/xwayland-run-0.0.6.tar.gz
+	sha512sums = 9ca28131fca26a1eea685eb6a2cdf864882ba8beb04c0f48725e76902166800a7925501951c7c0c14fc634c673228dab7c1b19be6ef557ec2a308e51d070ba79
+	b2sums = 6a39a797573975b75128282b7e7a15a1fcc4d663a90debff90fdf7b5c1e3162cf623b7d569a7a698bbfb67e34492e57f40a8dec763f772a95e37f2187f7810cd
+
+pkgname = xwayland-run

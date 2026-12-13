@@ -1,0 +1,19 @@
+pkgbase = percolator-git
+	pkgdesc = Percolator and qvality, two post processors for shotgun proteomics data
+	pkgver = 4.00.r7.g6f91cf6
+	pkgrel = 1
+	url = https://github.com/percolator/percolator
+	arch = x86_64
+	license = Apache-2.0
+	makedepends = git
+	makedepends = cmake
+	depends = gcc-libs
+	depends = libgomp
+	provides = percolator
+	conflicts = percolator
+	conflicts = percolator-converters
+	conflicts = percolator-converters-git
+	source = percolator-git::git+https://github.com/percolator/percolator#branch=master
+	sha256sums = SKIP
+
+pkgname = percolator-git

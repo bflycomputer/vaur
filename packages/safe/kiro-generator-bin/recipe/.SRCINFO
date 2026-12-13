@@ -1,0 +1,19 @@
+pkgbase = kiro-generator-bin
+	pkgdesc = Kiro agent configuration generator
+	pkgver = 0.3.0
+	pkgrel = 3
+	url = https://github.com/kiro-generator/kiro-generator
+	install = kiro-generator.install
+	arch = x86_64
+	license = MIT
+	provides = kiro-generator
+	conflicts = kiro-generator
+	conflicts = kiro-generator-git
+	options = !lto
+	options = !debug
+	backup = etc/kg/global.env
+	backup = etc/kg/home.env
+	source = https://github.com/kiro-generator/kiro-generator/releases/download/v0.3.0/kg-amd64-linux.tar.gz
+	sha256sums = ee45e356ca070d7480a58a050ec7497bc31784eeb99dfe55fddf64ef983d68e4
+
+pkgname = kiro-generator-bin

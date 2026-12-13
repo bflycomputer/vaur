@@ -1,0 +1,21 @@
+pkgbase = vinyl-player
+	pkgdesc = Elegant music player
+	pkgver = 1.7.0
+	pkgrel = 1
+	url = https://codeberg.org/M23Snezhok/Vinyl
+	arch = x86_64
+	license = GPL-3.0-or-later
+	checkdepends = appstream
+	checkdepends = desktop-file-utils
+	makedepends = cargo
+	makedepends = git
+	depends = gst-plugins-base-libs
+	depends = gst-plugins-bad-libs
+	depends = gstreamer
+	depends = gtk4
+	depends = libadwaita
+	optdepends = gst-plugins-bad
+	source = git+https://codeberg.org/M23Snezhok/Vinyl.git#tag=v1.7.0
+	sha256sums = 2c2b931ec36fb80ebcf5be32ed1b718ab0477dffb70e5a49a5515025c6854a9d
+
+pkgname = vinyl-player

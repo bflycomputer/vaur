@@ -1,0 +1,18 @@
+pkgbase = ferret
+	pkgdesc = A web scraping system aiming to simplify data extraction from the web
+	pkgver = 1.0.0
+	pkgrel = 1
+	url = https://ferretlang.org
+	arch = i686
+	arch = x86_64
+	arch = armv6h
+	arch = armv7h
+	arch = aarch64
+	license = Apache-2.0
+	makedepends = git
+	makedepends = go
+	optdepends = chromium: to handle dynamically rendered web pages
+	source = ferret-1.0.0::git+https://github.com/MontFerret/ferret.git#tag=v1.0.0
+	b2sums = 88b06ad254b025ca2129fdd5f725d3dae2433d4d1301c50398c609ebb8e6e1f66ad31cd8d7a227cedf0e8dfb01ee4f0a4e0978eaa3fa160fc9702658842f6fd0
+
+pkgname = ferret

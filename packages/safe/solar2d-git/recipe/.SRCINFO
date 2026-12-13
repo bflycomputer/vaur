@@ -1,0 +1,37 @@
+pkgbase = solar2d-git
+	pkgdesc = Solar2D (formerly Corona SDK) cross-platform game engine
+	pkgver = 3733.r0.c324d463
+	pkgrel = 1
+	url = https://github.com/coronalabs/corona
+	install = solar2d-git.install
+	arch = x86_64
+	license = MIT
+	makedepends = git
+	makedepends = cmake
+	depends = lua
+	depends = libgcc
+	depends = bash
+	depends = libglvnd
+	depends = glibc
+	depends = openssl
+	depends = libstdc++
+	depends = zlib
+	depends = openal
+	depends = freetype2
+	depends = libpng
+	depends = libjpeg.so
+	depends = libjpeg-turbo
+	depends = curl
+	depends = sdl2
+	depends = java-runtime
+	depends = hicolor-icon-theme
+	provides = solar2d
+	conflicts = solar2d
+	options = !lto
+	options = !buildflags
+	source = git+https://github.com/coronalabs/corona.git#branch=master
+	source = Solar2D.desktop
+	sha256sums = SKIP
+	sha256sums = 6f482f05a09b2372901c6d5ff6e8e1a0c9b8a39dc8b49ea0acc1c10e3ed338e4
+
+pkgname = solar2d-git

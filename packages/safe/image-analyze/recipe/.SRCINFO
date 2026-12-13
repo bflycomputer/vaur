@@ -1,0 +1,17 @@
+pkgbase = image-analyze
+	pkgdesc = Lightweight image viewer for wayland
+	pkgver = 3.3.1
+	pkgrel = 1
+	url = https://github.com/prismaticbridge/image-analyze
+	arch = any
+	makedepends = base-devel
+	makedepends = cmake
+	makedepends = pkgconf
+	depends = glfw
+	depends = libspng
+	depends = libjpeg-turbo
+	optdepends = libheif: HEIF/HEIC image support
+	source = https://github.com/prismaticbridge/image-analyze/archive/refs/tags/v3.3.1.tar.gz
+	sha256sums = 154e240dc2c708c7943332dea815729ceb58bc28254b9412ee6c7925bd47c32a
+
+pkgname = image-analyze

@@ -1,0 +1,27 @@
+pkgbase = python-numbers-parser
+	pkgdesc = Read and write Apple Numbers spreadsheets
+	pkgver = 4.23.2
+	pkgrel = 1
+	url = https://github.com/masaccio/numbers-parser
+	arch = any
+	license = MIT
+	makedepends = git
+	makedepends = python-build
+	makedepends = python-installer
+	makedepends = python-setuptools
+	makedepends = python-wheel
+	depends = python
+	depends = python-cryptography
+	depends = python-compact-json
+	depends = python-enum-tools
+	depends = python-sigfig
+	depends = python-dateutil
+	depends = python-importlib-resources
+	depends = python-protobuf
+	depends = python-snappy
+	provides = python-numbers-parser
+	conflicts = python-numbers-parser
+	source = numbers-parser::git+https://github.com/masaccio/numbers-parser.git#tag=v4.23.2
+	sha256sums = f7646ee547582f1055e7ba913e4bec42ae196802a59a885babacaa89f64976fe
+
+pkgname = python-numbers-parser

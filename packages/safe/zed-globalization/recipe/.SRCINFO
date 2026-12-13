@@ -1,0 +1,21 @@
+pkgbase = zed-globalization
+	pkgdesc = Zed editor with globalization support (pre-built binary)
+	pkgver = 1.32.0
+	pkgrel = 1
+	url = https://github.com/WenYin-Community/ZedG
+	arch = x86_64
+	arch = aarch64
+	license = AGPL-3.0-or-later
+	license = Apache-2.0
+	license = GPL-3.0-or-later
+	provides = zedg
+	conflicts = zedg
+	conflicts = zed
+	options = !strip
+	options = !debug
+	source_x86_64 = https://github.com/WenYin-Community/ZedG/releases/download/v1.32.0/zedg-zh-cn-linux-x86_64-v1.32.0.tar.gz
+	sha256sums_x86_64 = 6b572e84d35a8b05ec01147063a003fc06c00ec3df06d367a395ff6c22931bfe
+	source_aarch64 = https://github.com/WenYin-Community/ZedG/releases/download/v1.32.0/zedg-zh-cn-linux-aarch64-v1.32.0.tar.gz
+	sha256sums_aarch64 = eaf18a592eef738fab0b7842ab6b4d339903c31b10eb039fd11188534b5f725a
+
+pkgname = zed-globalization

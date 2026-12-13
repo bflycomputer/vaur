@@ -1,0 +1,15 @@
+[Unit]
+Description=Deadlock API Ingest Service
+Documentation=https://github.com/deadlock-api/deadlock-api-ingest
+After=network.target
+
+[Service]
+ExecStart=/usr/bin/deadlock-api-ingest
+Restart=on-failure
+RestartSec=10
+StandardOutput=journal
+StandardError=journal
+SyslogIdentifier=deadlock-api-ingest
+
+[Install]
+WantedBy=default.target

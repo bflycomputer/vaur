@@ -1,0 +1,25 @@
+pkgbase = r-jaspsummarystatistics
+	pkgdesc = Summary Statistics Module for JASP
+	pkgver = 0.96.0
+	pkgrel = 1
+	url = https://github.com/jasp-stats/jaspSummaryStatistics
+	arch = any
+	groups = r-jasp
+	groups = r-jaspextra
+	license = GPL
+	depends = r
+	depends = r-bayesfactor
+	depends = r-bstats
+	depends = r-jaspbase
+	depends = r-jaspfrequencies
+	depends = r-jaspgraphs
+	depends = r-jaspregression
+	depends = r-jaspttests
+	depends = r-jaspanova
+	depends = r-jaspdescriptives
+	depends = r-suppdists
+	depends = r-bayesplay
+	source = jaspSummaryStatistics_0.96.0.tar.gz::https://github.com/jasp-stats/jaspSummaryStatistics/archive/refs/tags/v0.96.0.tar.gz
+	sha256sums = 01cfd67aac1bf6c83d717648a7c2b75fca7c9efd7b5aa059e453d66581a583c8
+
+pkgname = r-jaspsummarystatistics

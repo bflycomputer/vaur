@@ -1,0 +1,17 @@
+pkgbase = python-connectorx
+	pkgdesc = Load data from databases into Python
+	pkgver = 0.4.5
+	pkgrel = 1
+	url = https://github.com/sfu-db/connector-x
+	arch = x86_64
+	license = MIT
+	makedepends = python-installer
+	makedepends = maturin
+	makedepends = patchelf
+	makedepends = rust
+	depends = python
+	options = !lto
+	source = connector-x-0.4.5.tar.gz::https://github.com/sfu-db/connector-x/archive/refs/tags/v0.4.5.tar.gz
+	sha256sums = 619e8ff23f75a60604681a80cef94ed8d2458e4c235c7ad0d041a202ade2bd56
+
+pkgname = python-connectorx

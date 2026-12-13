@@ -1,0 +1,16 @@
+pkgbase = xr-hardware
+	pkgdesc = Udev rules for accessing XR (VR and AR) hardware devices
+	pkgver = 1.1.2
+	pkgrel = 1
+	url = https://gitlab.freedesktop.org/monado/utilities/xr-hardware/
+	arch = any
+	license = BSL-1.0
+	makedepends = python
+	provides = oculus-udev
+	provides = osvr-udev
+	provides = psvr-udev
+	provides = vive-udev
+	source = https://gitlab.freedesktop.org/monado/utilities/xr-hardware/-/archive/1.1.2/xr-hardware-1.1.2.tar.bz2
+	sha256sums = a34ac31bf73c1c3265f0c94f1b9b4854450dcefd51f6ca662f1b52286e4900bb
+
+pkgname = xr-hardware

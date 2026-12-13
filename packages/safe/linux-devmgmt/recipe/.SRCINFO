@@ -1,0 +1,15 @@
+pkgbase = linux-devmgmt
+	pkgdesc = A faithful recreation of the Windows Device Manager
+	pkgver = 2.1.1
+	pkgrel = 1
+	url = https://github.com/actuallyaridan/linux-devmgmt
+	arch = x86_64
+	arch = aarch64
+	license = MIT
+	makedepends = cmake
+	makedepends = ninja
+	depends = qt6-base
+	source = linux-devmgmt-2.1.1.tar.gz::https://github.com/actuallyaridan/linux-devmgmt/archive/refs/tags/v2.1.1.tar.gz
+	sha256sums = 217d95c60978fb650b9a422f12bb269c74c77e22d106efd758a3525d00b029e5
+
+pkgname = linux-devmgmt

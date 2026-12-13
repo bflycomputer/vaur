@@ -1,0 +1,16 @@
+pkgbase = madgit
+	pkgdesc = Mass run git distributed across multiple repositories
+	pkgver = 0.5.0
+	pkgrel = 1
+	url = https://gitlab.com/wykwit/madgit
+	arch = x86_64
+	arch = i686
+	license = MIT
+	makedepends = cargo
+	makedepends = rust
+	depends = git
+	options = !lto
+	source = madgit-0.5.0.tar.gz::https://gitlab.com/wykwit/madgit/-/archive/v0.5.0/madgit-v0.5.0.tar.gz
+	sha256sums = 7b6e99484c518e2b0ac43f269d33691db3b4a131070bc21f389a47938dc03e5f
+
+pkgname = madgit

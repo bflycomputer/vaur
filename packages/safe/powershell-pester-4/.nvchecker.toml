@@ -1,6 +1,0 @@
-# The latest stable 4.x release, like build.psm1 of PowerShell gets (Save-Module skips prereleases)
-[powershell-pester-4]
-source = "github"
-github = "pester/Pester"
-use_max_tag = true
-include_regex = '4\.\d+\.\d+'

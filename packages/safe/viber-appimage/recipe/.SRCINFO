@@ -1,0 +1,19 @@
+pkgbase = viber-appimage
+	pkgdesc = Cross-platform VoIP and instant messaging application (official AppImage)
+	pkgver = 29.7.0.15
+	pkgrel = 3
+	url = https://www.viber.com/
+	arch = x86_64
+	license = LicenseRef-proprietary
+	depends = fuse2
+	depends = glibc
+	depends = hicolor-icon-theme
+	provides = viber
+	conflicts = viber
+	noextract = viber-29.7.0.15.AppImage
+	options = !strip
+	options = !debug
+	source = viber-29.7.0.15.AppImage::https://download.cdn.viber.com/desktop/Linux/viber.AppImage
+	sha256sums = a82bc7d8bc818918c20b5a4dc6d9d94433c8d75a2f0fa4637665e02b38462a48
+
+pkgname = viber-appimage

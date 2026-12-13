@@ -1,0 +1,17 @@
+pkgbase = niripwmenu-reborn
+	pkgdesc = Power menu widget for niri (Wayland)
+	pkgver = 0.1
+	pkgrel = 4
+	url = https://github.com/cmachsocket/niripwmenu-reborn
+	arch = any
+	license = MIT
+	makedepends = cmake
+	makedepends = ninja
+	makedepends = pkgconf
+	depends = qt6-base
+	depends = qt6-declarative
+	optdepends = niri: for logoff command
+	source = https://github.com/cmachsocket/niripwmenu-reborn/archive/refs/tags/v0.1.tar.gz
+	sha256sums = a01671d51a538d9310f9ee0454aaa825349057f073566792049c65da76d86afd
+
+pkgname = niripwmenu-reborn

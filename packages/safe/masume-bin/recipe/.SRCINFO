@@ -1,0 +1,17 @@
+pkgbase = masume-bin
+	pkgdesc = A database client for the terminal
+	pkgver = 0.0.18
+	pkgrel = 1
+	url = https://github.com/turanmahmudov/masume
+	arch = x86_64
+	arch = aarch64
+	license = Apache-2.0
+	provides = masume
+	conflicts = masume
+	options = !strip
+	source_x86_64 = masume-x86_64-0.0.18.tgz::https://github.com/turanmahmudov/masume/releases/download/v0.0.18/masume_0.0.18_linux_amd64.tar.gz
+	sha256sums_x86_64 = f8e7b8974664f9acfb612dd8f0fbcba561c10820ad2fd175314ede49b7e0c318
+	source_aarch64 = masume-aarch64-0.0.18.tgz::https://github.com/turanmahmudov/masume/releases/download/v0.0.18/masume_0.0.18_linux_amd64.tar.gz
+	sha256sums_aarch64 = f8e7b8974664f9acfb612dd8f0fbcba561c10820ad2fd175314ede49b7e0c318
+
+pkgname = masume-bin

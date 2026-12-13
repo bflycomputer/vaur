@@ -1,0 +1,22 @@
+pkgbase = nachrichten-bin
+	pkgdesc = Stay informed without leaving your command line
+	pkgver = 0.2.4
+	pkgrel = 1
+	url = https://github.com/zMoooooritz/nachrichten
+	arch = x86_64
+	arch = i686
+	arch = armv7h
+	arch = aarch64
+	license = MIT
+	provides = nachrichten
+	conflicts = nachrichten
+	source_x86_64 = https://github.com/zMoooooritz/nachrichten/releases/download/v0.2.4/nachrichten_0.2.4_linux_amd64.tar.gz
+	sha256sums_x86_64 = 977dae24fdf84d6e2c91b6e7d66970228231d178969effb164688ced12d90748
+	source_i686 = https://github.com/zMoooooritz/nachrichten/releases/download/v0.2.4/nachrichten_0.2.4_linux_386.tar.gz
+	sha256sums_i686 = 33e25f9a3e0ff0f7555f764cfa8cae9287909232cbfe1f202b658bcf4b5fb05b
+	source_armv7h = https://github.com/zMoooooritz/nachrichten/releases/download/v0.2.4/nachrichten_0.2.4_linux_armv7.tar.gz
+	sha256sums_armv7h = 50678023c14d0822b1a04a03f40c9d5b958ba6367be2d597196419d9d14d2965
+	source_aarch64 = https://github.com/zMoooooritz/nachrichten/releases/download/v0.2.4/nachrichten_0.2.4_linux_arm64.tar.gz
+	sha256sums_aarch64 = d53aa1549004d728f903f7d744a3d08f3089bcfca234887bcc269635953a3a50
+
+pkgname = nachrichten-bin

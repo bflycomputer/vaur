@@ -1,0 +1,21 @@
+pkgbase = jbig2enc-git
+	pkgdesc = A JBIG2 image encoder
+	pkgver = 0.32.8.geb30816
+	pkgrel = 1
+	url = https://github.com/agl/jbig2enc
+	arch = i686
+	arch = x86_64
+	license = Apache
+	makedepends = git
+	depends = gcc-libs
+	depends = leptonica>=1.74
+	depends = libpng
+	depends = libjpeg-turbo
+	depends = libtiff
+	optdepends = python: for jbig2topdf.py
+	provides = jbig2enc
+	conflicts = jbig2enc
+	source = git+https://github.com/agl/jbig2enc.git
+	md5sums = SKIP
+
+pkgname = jbig2enc-git

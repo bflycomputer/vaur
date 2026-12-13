@@ -1,0 +1,32 @@
+pkgbase = stoat-for-web
+	pkgdesc = Official Stoat web client for self-hosted instances (static assets)
+	pkgver = 0.18.3
+	pkgrel = 1
+	url = https://github.com/stoatchat/for-web
+	arch = any
+	license = AGPL-3.0-or-later
+	makedepends = git
+	makedepends = corepack
+	makedepends = nodejs>=24
+	makedepends = python
+	makedepends = make
+	makedepends = gcc
+	depends = python
+	optdepends = nginx: serve the generated web assets with Nginx
+	backup = etc/webapps/stoat-web/config
+	source = for-web::git+https://github.com/stoatchat/for-web.git#tag=stoat-for-web-v0.18.3
+	source = solid-livekit-components::git+https://github.com/revoltchat/solid-livekit-components.git#commit=a67176da7f0580ea9fdad22e58a963668f047fca
+	source = stoat-for-web.conf
+	source = stoat-for-web-render
+	source = 90-stoat-for-web.hook
+	source = nginx-stoat-for-web.conf
+	source = README.arch.md
+	sha256sums = SKIP
+	sha256sums = SKIP
+	sha256sums = 9417cf0e9aef2833fd92686315dd324c51e3adcd2bce3244eb2679c1719f82bf
+	sha256sums = 917bece4562d0e76390902079fb0250da8f56f143d784ac47b39735a0c348f52
+	sha256sums = c98047cb3ff48eec00da21788aaf6210ced7731ece3338f97ab84c0bfd31ccab
+	sha256sums = f48a5c1e6e5d9f9bc926bfd86ba194d23984bdae48616e7feca9967f86f9f05c
+	sha256sums = 64ea37cb385a118f913bc0adbfaaf1dd30fcb198d18b3128c3a818cefec5147d
+
+pkgname = stoat-for-web

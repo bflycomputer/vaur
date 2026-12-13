@@ -1,0 +1,14 @@
+pkgbase = cargo-shear-git
+	pkgdesc = Remove unused dependencies in a Rust project
+	pkgver = 1.14.0.r10.gc33ee7b
+	pkgrel = 1
+	url = https://github.com/Boshen/cargo-shear
+	arch = x86_64
+	license = MIT
+	depends = cargo
+	provides = cargo-shear
+	conflicts = cargo-shear
+	source = git+https://github.com/Boshen/cargo-shear
+	b2sums = SKIP
+
+pkgname = cargo-shear-git

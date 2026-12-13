@@ -1,0 +1,26 @@
+pkgbase = uswsusp-git
+	pkgdesc = Userspace software suspend - git checkout
+	pkgver = 1.0.libgcrypt.1.6.3+r522+g84d75e60b
+	pkgrel = 2
+	url = http://suspend.sourceforge.net/
+	install = uswsusp.install
+	arch = i686
+	arch = x86_64
+	license = GPL-3.0-or-later
+	makedepends = git
+	depends = libx86
+	depends = lzo
+	depends = pciutils
+	depends = perl-switch
+	depends = libgcrypt
+	provides = uswsusp
+	conflicts = uswsusp
+	backup = etc/suspend.conf
+	source = git+https://github.com/bircoph/suspend.git
+	source = uresume-hook
+	source = uresume-install
+	b2sums = SKIP
+	b2sums = e90fe3f8f9b37696ed8640ff3a3c7862082d5a2e681ff9b350bc1619092ae9397bdf6f805c39f646c400f2a5353793a2ecbffff7e0215fa6f7ec31a36c85cd7f
+	b2sums = 02a68df72407fe2d48b90b14339564bdf635aae329aafd072edc640990b34bce13bdfd4c4b2f0a481d70e75e1cc5646be7d7ceee8f13bacabda79fcf34ffec01
+
+pkgname = uswsusp-git

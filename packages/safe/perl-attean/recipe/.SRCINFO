@@ -1,0 +1,53 @@
+pkgbase = perl-attean
+	pkgdesc = A Semantic Web Framework
+	pkgver = 0.041
+	pkgrel = 1
+	url = https://metacpan.org/dist/Attean
+	arch = any
+	license = Artistic-1.0-Perl OR GPL-1.0-or-later
+	makedepends = perl-extutils-makemaker>=6.59
+	makedepends = perl-http-message
+	makedepends = perl-module-install
+	makedepends = perl-plack
+	makedepends = perl-regexp-common
+	makedepends = perl-test-exception
+	makedepends = perl-test-lwp-useragent
+	makedepends = perl-test-requires
+	makedepends = perl-test-simple
+	makedepends = perl-xml-simple
+	depends = perl-algorithm-combinatorics
+	depends = perl-datetime-format-w3cdtf
+	depends = perl-devel-stderr-indent
+	depends = perl-exporter-tiny>=1
+	depends = perl-file-slurp
+	depends = perl-http-negotiate
+	depends = perl-iri>=0.015
+	depends = perl-json
+	depends = perl-libwww
+	depends = perl-math-cartesian-product>=1.008
+	depends = perl-module-pluggable
+	depends = perl-moo>=2.005005
+	depends = perl-moose
+	depends = perl-moox-log-any
+	depends = perl-namespace-clean
+	depends = perl-perlio-layers
+	depends = perl-role-tiny>=2.000003
+	depends = perl-scalar-list-utils>=1.4
+	depends = perl-set-scalar
+	depends = perl-sub-install
+	depends = perl-test-modern>=0.012
+	depends = perl-test-roo
+	depends = perl-text-csv
+	depends = perl-text-table
+	depends = perl-try-tiny
+	depends = perl-type-tiny
+	depends = perl-uri-namespacemap>=0.12
+	depends = perl-uri>=1.36
+	depends = perl-uuid-tiny
+	depends = perl-xml-sax
+	depends = perl>=5.14.0
+	options = !emptydirs
+	source = https://cpan.metacpan.org/authors/id/G/GW/GWILLIAMS/Attean-0.041.tar.gz
+	sha256sums = 32af614296e8c24899394eaa2d1fcac1a07847942124f950300c45a88dc46847
+
+pkgname = perl-attean

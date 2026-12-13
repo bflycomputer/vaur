@@ -1,0 +1,19 @@
+pkgbase = muzaiten-features-clap
+	pkgdesc = Optional CLAP semantic-analysis provider for muzaiten (ONNX Runtime)
+	pkgver = 2026.9.11
+	pkgrel = 1
+	url = https://github.com/11xx/muzaiten
+	arch = any
+	license = Unlicense
+	makedepends = python-build
+	makedepends = python-installer
+	makedepends = python-uv-build
+	depends = python
+	depends = python-numpy
+	depends = python-onnxruntime
+	depends = python-tokenizers
+	depends = ffmpeg
+	source = https://files.pythonhosted.org/packages/source/m/muzaiten-features-clap/muzaiten_features_clap-2026.9.11.tar.gz
+	sha256sums = 5b0680787e4303fe8c04a7ba1078ae38fa5218bf841b40824d9d91e298017c78
+
+pkgname = muzaiten-features-clap

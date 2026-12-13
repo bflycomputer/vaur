@@ -1,9 +1,0 @@
-[Unit]
-Description=DigitalOcean Synchronization
-DefaultDependencies=no
-Before=systemd-networkd.service sshdgenkeys.service
-After=systemd-udevd.service
-
-[Service]
-Type=oneshot
-ExecStart=/usr/sbin/digitalocean-synchronize

@@ -1,0 +1,39 @@
+pkgbase = linphone-desktop-call-edition
+	pkgdesc = A lighter version of Linphone Desktop based dedicated exclusively to simple voice/video calls
+	pkgver = 6.0.1
+	pkgrel = 2
+	url = http://linphone.org
+	arch = x86_64
+	license = GPL-3.0-only
+	makedepends = coreutils
+	makedepends = git
+	makedepends = gendesk
+	makedepends = cmake
+	makedepends = meson
+	makedepends = ninja
+	makedepends = yasm
+	makedepends = nasm
+	makedepends = doxygen
+	makedepends = perl
+	makedepends = python-pystache
+	makedepends = python-six
+	depends = qt6-base
+	depends = qt6-declarative
+	depends = qt6-svg
+	depends = qt6-multimedia
+	depends = qt6-networkauth
+	depends = qt6-speech
+	depends = qt6-tools
+	depends = libpulse
+	depends = libxcrypt-compat
+	depends = v4l-utils
+	depends = glew
+	provides = linphone=6.0.1
+	source = git+https://gitlab.linphone.org/BC/public/linphone-desktop.git#tag=6.0.1-CallEdition
+	source = linphone.png::https://gitlab.linphone.org/BC/public/linphone-desktop/-/raw/8dfd384e3df08b200c8eb382b740da6839961bf0/linphone-app/assets/icons/hicolor/128x128/apps/icon.png
+	source = linphone_package-cmake.patch
+	sha256sums = d111c476f24624c7c91f34269bc92ecf13b10881e846f3c849524e2ff6ef409d
+	sha256sums = 5e73b34c0bb09c77c40ffe1673a67de58aafcec6ef75d4ba2dea6151bca33832
+	sha256sums = ebb4b36eeab5387a71b45e7de29d478f8197771015fb3a0afb5c0b0bf1c62e09
+
+pkgname = linphone-desktop-call-edition

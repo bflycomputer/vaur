@@ -1,0 +1,23 @@
+pkgbase = python-spsdk-lauterbach
+	pkgdesc = Lauterbach debug probe plugin for SPSDK
+	pkgver = 0.5.10
+	pkgrel = 1
+	url = https://pypi.org/project/spsdk-lauterbach
+	arch = any
+	groups = spsdk-plugins
+	license = BSD-3-Clause
+	makedepends = python-build
+	makedepends = python-installer
+	makedepends = python-setuptools
+	makedepends = python-wheel
+	depends = python
+	depends = python-lauterbach-trace32-rcl
+	depends = python-spsdk
+	depends = pyinstaller
+	provides = spsdk-lauterbach
+	conflicts = spsdk-lauterbach
+	replaces = spsdk-lauterbach
+	source = spsdk_lauterbach-0.5.10.tar.gz::https://files.pythonhosted.org/packages/source/s/spsdk_lauterbach/spsdk_lauterbach-0.5.10.tar.gz
+	sha512sums = b6487766ce75dfcea8c28cabca89debc5742330779aaf20acecd8817afafe2bfc8b59417249a88feeb0ccf36897b3f6512aa5a37d83e3eeaef30356624dca526
+
+pkgname = python-spsdk-lauterbach

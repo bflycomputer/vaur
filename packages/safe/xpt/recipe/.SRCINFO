@@ -1,0 +1,18 @@
+pkgbase = xpt
+	pkgdesc = a package-management suite for .xpt packages
+	pkgver = 0.14.1
+	pkgrel = 1
+	url = https://sr.ht/~juanvel400/xpt
+	arch = x86_64
+	license = BSD-3-Clause
+	makedepends = pkg-config
+	makedepends = meson
+	makedepends = ninja
+	depends = openssl
+	depends = libarchive
+	depends = zstd
+	depends = sqlite3
+	source = https://dl.juanvel400.com/xpt/xpt-0.14.1.tar.xz
+	sha256sums = 2decdd7077bdc7838487cb9d730ee10713d93821fd697fd60cc69635cb584783
+
+pkgname = xpt

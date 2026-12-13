@@ -1,0 +1,26 @@
+pkgbase = python-appdaemon
+	pkgdesc = Python Apps for Home Automation
+	pkgver = 4.5.15
+	pkgrel = 1
+	url = https://github.com/AppDaemon/appdaemon
+	arch = any
+	license = Apache-2.0
+	makedepends = python-build
+	makedepends = python-installer
+	makedepends = python-setuptools
+	depends = python
+	depends = python-aiohttp
+	depends = python-bcrypt
+	depends = python-dateutil
+	depends = python-feedparser
+	depends = python-jinja
+	depends = python-pydantic
+	depends = python-pytz
+	depends = python-requests
+	depends = python-tomli
+	depends = python-tomli-w
+	depends = python-yaml
+	source = python-appdaemon-4.5.15.tar.gz::https://github.com/AppDaemon/appdaemon/archive/4.5.15.tar.gz
+	sha256sums = 194ec97393d39398722bceb2883bf51061388ce0b6853e350bf20a0e5ed1ddab
+
+pkgname = python-appdaemon

@@ -1,0 +1,19 @@
+pkgbase = litra
+	pkgdesc = CLI and library to control Logitech Litra Glow, Beam and Beam LX lights
+	pkgver = 3.3.0
+	pkgrel = 1
+	url = https://github.com/timrogers/litra-rs
+	install = litra.install
+	arch = x86_64
+	arch = aarch64
+	license = MIT
+	makedepends = cargo
+	depends = glibc
+	depends = gcc-libs
+	depends = systemd-libs
+	depends = hidapi
+	options = !lto
+	source = litra-3.3.0.tar.gz::https://static.crates.io/crates/litra/litra-3.3.0.crate
+	sha256sums = 849dec7670c99bc903edc120a1c64508b8af5cb38e683d8bc42dc99ae649d413
+
+pkgname = litra

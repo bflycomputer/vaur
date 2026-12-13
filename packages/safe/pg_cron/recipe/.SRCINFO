@@ -1,0 +1,19 @@
+pkgbase = pg_cron
+	pkgdesc = Run periodic jobs in PostgreSQL
+	pkgver = 1.6.7
+	pkgrel = 1
+	url = https://github.com/citusdata/pg_cron/
+	arch = x86_64
+	arch = armv5h
+	arch = armv6h
+	arch = armv7h
+	arch = aarch64
+	license = MIT
+	makedepends = postgresql
+	makedepends = clang
+	makedepends = llvm
+	depends = postgresql-libs
+	source = pg_cron-1.6.7.tar.gz::https://github.com/citusdata/pg_cron/archive/v1.6.7.tar.gz
+	sha512sums = e3274d7223f7b5c297595397273bd3a9152c43b773b8006feb22b0be74b25b8248d6ea39cebebf2fe4bf7db63dbd74269f86d8422ecf2b4b38d815b222562d1a
+
+pkgname = pg_cron

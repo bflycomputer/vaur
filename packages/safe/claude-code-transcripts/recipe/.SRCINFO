@@ -1,0 +1,15 @@
+pkgbase = claude-code-transcripts
+	pkgdesc = Convert Claude Code session files to HTML transcripts
+	pkgver = 0.6
+	pkgrel = 1
+	url = https://github.com/simonw/claude-code-transcripts
+	arch = any
+	license = Apache-2.0
+	depends = uv
+	depends = python
+	optdepends = github-cli: for publishing to GitHub Gists
+	options = !debug
+	source = claude-code-transcripts-0.6.tar.gz::https://github.com/simonw/claude-code-transcripts/archive/refs/tags/0.6.tar.gz
+	b2sums = 95167c666e4d34837b7492fd2a0490d5d9d460fdbbac68a41dfb1873a5ada36da6818093cc6932092a4055383daff3c0497340fcd40f1c78746f1a713a7c3f78
+
+pkgname = claude-code-transcripts

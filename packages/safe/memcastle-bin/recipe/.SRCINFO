@@ -1,0 +1,28 @@
+pkgbase = memcastle-bin
+	pkgdesc = Local-first, always-on memory server for AI coding agents over MCP/HTTP (prebuilt binary)
+	pkgver = 0.5.2
+	pkgrel = 1
+	url = https://github.com/memcastle/memcastle
+	arch = x86_64
+	arch = aarch64
+	license = MIT
+	depends = glibc
+	depends = gcc-libs
+	provides = memcastle=0.5.2
+	conflicts = memcastle
+	options = !strip
+	options = !debug
+	source = LICENSE-0.5.2::https://github.com/memcastle/memcastle/raw/0.5.2/LICENSE
+	source = memcastle-0.5.2.service::https://github.com/memcastle/memcastle/raw/0.5.2/packaging/systemd/memcastle.service
+	source = memcastle-skills-0.5.2.tar.gz::https://github.com/memcastle/memcastle/releases/download/0.5.2/memcastle_0.5.2_skills.tar.gz
+	source = memcastle-web-0.5.2.tar.gz::https://github.com/memcastle/memcastle/releases/download/0.5.2/memcastle_0.5.2_web.tar.gz
+	sha256sums = 579ef5ffa922ce743ad6dd7ec4538389c7f66a2b945b7d6284e5b3ec04da156e
+	sha256sums = f97fe1b55d4357513a21820bb2b6b50c0ac6c70304bcece919e8ba8bec97fa2b
+	sha256sums = 64dd20d9530e04166768317f9f24c1752d6c0f6714bda73bb7f891e917b880bc
+	sha256sums = 82d13599193ed2d1a404f1ac946d5d09c9956965e1c39d8c4206f820ca66af64
+	source_x86_64 = memcastle-0.5.2-x86_64::https://github.com/memcastle/memcastle/releases/download/0.5.2/memcastle_0.5.2_linux-amd64
+	sha256sums_x86_64 = 91cec09246e5c11e75d81bbe84663d46b4156b1fa16f96049df6980e7ce21a27
+	source_aarch64 = memcastle-0.5.2-aarch64::https://github.com/memcastle/memcastle/releases/download/0.5.2/memcastle_0.5.2_linux-arm64
+	sha256sums_aarch64 = c01f5dc8c6aef627e37a5600338ad9aa8a7c0d959f793262aa1a829dcf8214ac
+
+pkgname = memcastle-bin

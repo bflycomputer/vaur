@@ -1,2 +1,0 @@
-#!/bin/sh
-exec %ELECTRON_BINARY% %APP_PATH% --no-sandbox --ozone-platform-hint=auto --enable-features=WaylandWindowDecorations --enable-wayland-ime=true "$@"

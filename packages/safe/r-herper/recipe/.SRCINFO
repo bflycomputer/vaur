@@ -1,0 +1,20 @@
+pkgbase = r-herper
+	pkgdesc = The Herper package is a simple toolset to install and manage conda packages and environments from R
+	pkgver = 1.24.0
+	pkgrel = 1
+	url = https://bioconductor.org/packages/Herper
+	arch = any
+	license = GPL-3.0-only
+	checkdepends = r-testthat
+	depends = r-reticulate
+	depends = r-rjson
+	depends = r-withr
+	optdepends = r-biocstyle
+	optdepends = r-knitr
+	optdepends = r-rmarkdown
+	optdepends = r-testthat
+	source = https://bioconductor.org/packages/release/bioc/src/contrib/Herper_1.24.0.tar.gz
+	md5sums = 0ed6af1fb16b49fd3aa4794b6ebf03f3
+	b2sums = 842445f3a1edf55dc72b288ea26e11c3f619c085debf6bf44bd497f17ea6cc04fe2a1d4ebb6a04e37a34eb50d1e8b54799e012a10dcec5628735b0e9b1f2e0aa
+
+pkgname = r-herper

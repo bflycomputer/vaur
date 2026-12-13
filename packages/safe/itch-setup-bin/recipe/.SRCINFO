@@ -1,0 +1,31 @@
+pkgbase = itch-setup-bin
+	pkgdesc = Installer for the itch.io desktop app
+	pkgver = 1.31.0
+	pkgrel = 1
+	url = https://itch.io/
+	arch = x86_64
+	license = MIT
+	depends = cairo
+	depends = fontconfig
+	depends = gdk-pixbuf2
+	depends = glib2
+	depends = glibc
+	depends = gtk3
+	depends = hicolor-icon-theme
+	depends = pango
+	depends = sh
+	provides = itch-setup
+	conflicts = itch-setup
+	conflicts = itch
+	source = itch-26.13.0.tar.gz::https://github.com/itchio/itch/archive/refs/tags/v26.13.0.tar.gz
+	source = itch-setup-LICENSE::https://raw.githubusercontent.com/itchio/itch-setup/master/LICENSE
+	source = itch.desktop
+	source = itch.sh
+	sha256sums = 94843e035f4d41a0888e872da2cd100cea04cccd8a409c4e46a8a082fb92ec5b
+	sha256sums = d50905ab2e78d6ed3773959d6fb3c1c2fee724cf497f1c441cacb3765eac30ff
+	sha256sums = 57e1c8ad285b89f3380cd028aa51e8083a8e4327cc5763d396caf607e905efcf
+	sha256sums = 985cf842686598dd7e4e153f6fd7c9ee901fd200403893235e2974b108653bcf
+	source_x86_64 = itch-setup-2026-10-11-12-amd64::https://itch.io/app/download?platform=linux
+	sha256sums_x86_64 = c4fc366af936d99913b1136da290e5710d4e20163da40446eb22a83db2fb423b
+
+pkgname = itch-setup-bin

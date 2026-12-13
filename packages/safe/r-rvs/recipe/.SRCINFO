@@ -1,0 +1,22 @@
+pkgbase = r-rvs
+	pkgdesc = Computes estimates of the probability of related individuals sharing a rare variant
+	pkgver = 1.36.0
+	pkgrel = 1
+	url = https://bioconductor.org/packages/RVS
+	arch = any
+	license = GPL-2.0-only
+	depends = r-genlib
+	depends = r-grain
+	depends = r-kinship2
+	depends = r-r.utils
+	depends = r-snpstats
+	optdepends = r-biocstyle
+	optdepends = r-knitr
+	optdepends = r-rmarkdown
+	optdepends = r-testthat
+	optdepends = r-variantannotation
+	source = https://bioconductor.org/packages/release/bioc/src/contrib/RVS_1.36.0.tar.gz
+	md5sums = bf0926814d42170ed5501444cdc61ab2
+	b2sums = b42acf7c996d075567ec4da9c4db88dcad42d5f127d19d3c7997e501798dd1cb7c536108fcba772aecbacf4dacd14d3321b2fb3d80809adea2e82b0df06ce880
+
+pkgname = r-rvs

@@ -1,0 +1,17 @@
+pkgbase = tunet-bash
+	pkgdesc = Tsinghua University network authentication utility.
+	pkgver = 1.4.3
+	pkgrel = 1
+	url = https://github.com/adamanteye/tunet-bash
+	arch = any
+	license = MIT
+	makedepends = scdoc
+	depends = bash
+	depends = curl
+	depends = openssl
+	depends = jq
+	optdepends = pass: for password storing
+	source = tunet-bash-1.4.3.tar.gz::https://github.com/adamanteye/tunet-bash/archive/refs/tags/1.4.3.tar.gz
+	sha256sums = 838ec9d3033ac56e239afad9ae09122819d773029c8f4cef8c1ac61953ad223b
+
+pkgname = tunet-bash

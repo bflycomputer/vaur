@@ -1,0 +1,16 @@
+pkgbase = digimend-kernel-drivers-dkms-git
+	pkgdesc = Linux kernel modules (DKMS) for non-Wacom USB graphics tablets. Git version.
+	pkgver = 13.p1.r0.g011686d
+	pkgrel = 1
+	url = https://digimend.github.io
+	arch = any
+	license = GPL2
+	makedepends = git
+	depends = dkms
+	provides = digimend-kernel-drivers-dkms
+	conflicts = digimend-kernel-drivers
+	conflicts = digimend-kernel-drivers-dkms
+	source = git+https://github.com/arkadesOrg/digimend-kernel-drivers.git#branch=hotfix
+	md5sums = SKIP
+
+pkgname = digimend-kernel-drivers-dkms-git

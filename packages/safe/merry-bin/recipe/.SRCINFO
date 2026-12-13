@@ -1,0 +1,17 @@
+pkgbase = merry-bin
+	pkgdesc = Lightweight terminal coding agent with a CLI and TUI
+	pkgver = 0.1.5
+	pkgrel = 1
+	url = https://github.com/locez/merry
+	arch = x86_64
+	arch = aarch64
+	license = MIT OR Apache-2.0
+	provides = merry
+	conflicts = merry
+	options = !debug
+	source_x86_64 = merry-bin-0.1.5-x86_64.tar.gz::https://github.com/locez/merry/releases/download/v0.1.5/merry-v0.1.5-x86_64-unknown-linux-musl.tar.gz
+	sha256sums_x86_64 = ef6ca87a340ec78e8c0f39da34a818a7da5828ab7922fd9c47491ea06c5c9689
+	source_aarch64 = merry-bin-0.1.5-aarch64.tar.gz::https://github.com/locez/merry/releases/download/v0.1.5/merry-v0.1.5-aarch64-unknown-linux-musl.tar.gz
+	sha256sums_aarch64 = 6cac61e875030bb1e685c528048d8e8bea8ef106092b417140ceb579f38c7a96
+
+pkgname = merry-bin

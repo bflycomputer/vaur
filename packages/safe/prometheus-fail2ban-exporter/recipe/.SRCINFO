@@ -1,0 +1,22 @@
+pkgbase = prometheus-fail2ban-exporter
+	pkgdesc = Fail2Ban exporter for Fail2Ban metrics
+	pkgver = 0.10.3
+	pkgrel = 1
+	url = https://gitlab.com/hctrdev/fail2ban-prometheus-exporter
+	arch = armv7h
+	arch = aarch64
+	arch = x86_64
+	license = MIT
+	makedepends = go
+	optdepends = fail2ban: for monitoring a local fail2ban daemon
+	source = https://gitlab.com/hctrdev/fail2ban-prometheus-exporter/-/archive/v0.10.3/fail2ban-prometheus-exporter-v0.10.3.tar.gz
+	source = prometheus-fail2ban-exporter
+	source = systemd.service
+	sha512sums = 1258f917430815c82661a25ad17dc428b989e4a312c4fc313e80982d5ddf98014765de8ca2cff4db9811adb2dbfc99c70a22393330ea0c672a6fe5865106c7a0
+	sha512sums = 681a744d7a7d7825d857b5d14ea19fefe0302de2d98fa76a2442335ecc7cf4cf2dfd03aa8fe9b3356544ef29b0823279a3810c78eabbf8be6c88a0a71f509967
+	sha512sums = f9f85bdd72d6f8bcb17732bb954c2ff0c19dfcfcdce6751713f0905f6405eb34cf211b974311217ca60dabb6fa274ec26799f43432c2ad63284a2894dda12092
+	b2sums = 4156605955d2345520b2ffc5ef39c749b0fad350fa5c8cbf3139817335ed1c1d165fa97ffbdf4a2e31609f93140c716b84b824f382618c3c58e35f94098d5e58
+	b2sums = 3d6adfad59d88ff99b1e4f924651746e62e562fefa0360f02fe1091e920b0bb74e4f54930ff1f863b9004a490e90c78dc92d16ca234b5b536315b7fd45cbf4e4
+	b2sums = 0334daf62d9980a8165f8701041af27889e5501cba3d5790fdae03a812d6fd3a48b6d9dcf67bd25fb56ac762d9332f27c7e4ea08c56b0f5e657268caf7018ee8
+
+pkgname = prometheus-fail2ban-exporter

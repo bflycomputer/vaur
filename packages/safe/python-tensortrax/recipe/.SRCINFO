@@ -1,0 +1,19 @@
+pkgbase = python-tensortrax
+	pkgdesc = Math on (Hyper-Dual) Tensors with Trailing Axes
+	pkgver = 0.30.0
+	pkgrel = 1
+	url = https://github.com/adtzlr/tensortrax
+	arch = any
+	license = GPL-3.0-or-later
+	checkdepends = python-pytest
+	checkdepends = python-scipy
+	makedepends = python-build
+	makedepends = python-installer
+	makedepends = python-setuptools
+	makedepends = python-wheel
+	depends = python-numpy
+	depends = python-joblib
+	source = tensortrax-0.30.0.tar.gz::https://github.com/adtzlr/tensortrax/archive/v0.30.0.tar.gz
+	sha512sums = de74e704f186f777935214e1adc919fde168923dbbf917c2b239e8dfc976354efbb7fda1b864dd001c58776fad3538c25ac23e0c4207afda161b57b36e164c4d
+
+pkgname = python-tensortrax

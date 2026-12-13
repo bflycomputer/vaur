@@ -1,0 +1,27 @@
+pkgbase = epson-inkjet-printer-l8050
+	pkgdesc = Epson ESC/P-R2 printer driver (L8050/L8058/L6160 etc.), from UOS signed DEB
+	pkgver = 1.1.12
+	pkgrel = 1
+	url = https://www.epson.com.cn/services/supportproduct.html?p=53ce92f1e56342f8b89981ee9b461572&tab=1
+	install = epson-inkjet-printer-l8050.install
+	arch = x86_64
+	arch = aarch64
+	license = GPL-2.0-or-later
+	license = LGPL-2.1-or-later
+	license = custom:Epson
+	depends = cups
+	depends = glibc
+	depends = libcups
+	optdepends = colord: color profile support
+	provides = epson-inkjet-printer-escpr2
+	conflicts = epson-inkjet-printer-escpr2
+	noextract = signed_epson-inkjet-printer-escpr2_1_1_12_UOS_21_amd64.deb
+	noextract = signed_epson-inkjet-printer-escpr2_1_1_12_UOS_21_arm64.deb
+	options = !debug
+	options = !strip
+	source_x86_64 = signed_epson-inkjet-printer-escpr2_1_1_12_UOS_21_amd64.deb::https://eposs.epson.com.cn/EPSON/assets/resource/Download/Service/driver/Inkjet/L8058/signed_epson-inkjet-printer-escpr2_1_1_12_UOS_21_amd64.deb
+	sha256sums_x86_64 = b28f668b8a6248ce2dc950af6904ec5b4ec138d99b87a61bb3de5241d5021a3c
+	source_aarch64 = signed_epson-inkjet-printer-escpr2_1_1_12_UOS_21_arm64.deb::https://eposs.epson.com.cn/EPSON/assets/resource/Download/Service/driver/Inkjet/L8058/signed_epson-inkjet-printer-escpr2_1_1_12_UOS_21_arm64.deb
+	sha256sums_aarch64 = b5262ea984320a1404561c479895c43ac4bc0f07ffda9e0216e7404a800bcfca
+
+pkgname = epson-inkjet-printer-l8050

@@ -1,0 +1,24 @@
+pkgbase = r-pathview
+	pkgdesc = a tool set for pathway based data integration and visualization
+	pkgver = 1.54.0
+	pkgrel = 1
+	url = https://bioconductor.org/packages/pathview
+	arch = any
+	license = GPL
+	depends = r
+	depends = r-annotationdbi
+	depends = r-graph
+	depends = r-kegggraph
+	depends = r-keggrest
+	depends = r-org.hs.eg.db
+	depends = r-png
+	depends = r-rgraphviz
+	depends = r-xml
+	optdepends = r-biocgenerics
+	optdepends = r-gage
+	optdepends = r-org.mm.eg.db
+	optdepends = r-runit
+	source = https://bioconductor.org/packages/release/bioc/src/contrib/pathview_1.54.0.tar.gz
+	sha256sums = aa77cdaa4cbe2f2347d2be21e13969f5db70da80e7217813040d226fb838e16e
+
+pkgname = r-pathview

@@ -1,0 +1,66 @@
+pkgbase = universe-bin
+	pkgdesc = Gamepad-first game launcher: a Rust core, a PySide6 UI, games inside gamescope (prebuilt release)
+	pkgver = 0.0.19
+	pkgrel = 1
+	url = https://github.com/ilyasturki/universe
+	arch = x86_64
+	license = MIT
+	makedepends = python-installer
+	options = !debug
+	options = !strip
+	source = universe-bin-0.0.19.tar.gz::https://github.com/ilyasturki/universe/releases/download/v0.0.19/universe-x86_64-linux.tar.gz
+	source = metadata-0.0.19.json::https://github.com/ilyasturki/universe/raw/v0.0.19/extension/metadata.json
+	source = extension-0.0.19.js::https://github.com/ilyasturki/universe/raw/v0.0.19/extension/extension.js
+	sha256sums = 7b3fffc20b155d19b33070bf520eb7165e42278e4e66d85f32fa67d06170b3d6
+	sha256sums = 9553a252999bd38451c6d7a3601eec64ea295c5f1761426106fc92d3add7fcb1
+	sha256sums = bd002bbb46df0ce972907934d2f96dbb57d132fce86743dde00c2ce0aec11808
+
+pkgname = universe-bin
+	depends = libgcc
+	depends = glibc
+	depends = hicolor-icon-theme
+	depends = python
+	depends = pyside6>=6.11
+	depends = python-qrcode
+	depends = python-xkbcommon
+	depends = qt6-5compat
+	depends = qt6-declarative
+	depends = qt6-imageformats
+	depends = qt6-multimedia
+	depends = qt6-svg
+	depends = qt6-wayland
+	depends = sdl3
+	depends = systemd
+	optdepends = gamescope: games run inside it
+	optdepends = mangohud: the frame rate limit and the in-game HUD
+	optdepends = lib32-mangohud: the HUD in 32-bit games, Proton's included
+	optdepends = umu-launcher: Proton launches; fetched on first use when missing
+	optdepends = heroic-gogdl: the GOG source; fetched on first use when missing
+	optdepends = legendary: the Epic Games source; fetched on first use when missing
+	optdepends = ludusavi: save backups; fetched on first use when missing
+	optdepends = butler: the itch.io source; fetched on first use when missing
+	optdepends = steam: the Steam source
+	optdepends = gpu-screen-recorder: the capture module's recordings
+	optdepends = ffmpeg: the capture module's thumbnails and cuts
+	optdepends = trash-cli: recordings deleted to the trash
+	optdepends = game-devices-udev: udev rules that make pads readable by your session
+	optdepends = grim: screenshots on sway, hyprland and niri
+	optdepends = spectacle: screenshots on KDE Plasma
+	optdepends = universe-desktop-bin: the library in a GTK app for mouse and keyboard
+	provides = universe=0.0.19
+	conflicts = universe
+
+pkgname = universe-desktop-bin
+	pkgdesc = The Universe game library for mouse and keyboard: a GTK 4 and libadwaita app (prebuilt release)
+	depends = libgcc
+	depends = glibc
+	depends = gst-plugins-base
+	depends = gst-plugins-good
+	depends = gtk4>=1:4.22
+	depends = hicolor-icon-theme
+	depends = libadwaita>=1:1.9
+	depends = universe=0.0.19
+	optdepends = gst-libav: recordings played in the app (H.264, HEVC)
+	optdepends = gst-plugins-bad: recordings played in the app (AV1, VA-API)
+	provides = universe-desktop=0.0.19
+	conflicts = universe-desktop

@@ -1,0 +1,20 @@
+pkgbase = libriscv
+	pkgdesc = RISC-V userspace emulator library
+	pkgver = 1.21
+	pkgrel = 1
+	url = https://libriscv.no/
+	arch = i686
+	arch = x86_64
+	arch = armv7h
+	arch = aarch64
+	arch = riscv32
+	arch = riscv64
+	license = BSD-3-Clause
+	makedepends = cmake
+	optdepends = riscv64-linux-gnu-gcc: compiling softwares for risc-v architecture
+	optdepends = clang: compiling softwares for various architectures including risc-v
+	optdepends = riscv64-linux-gnu-gdb: gnu debugger risc-v version
+	source = libriscv-1.21.tar.gz::https://github.com/libriscv/libriscv/archive/refs/tags/v1.21.tar.gz
+	sha256sums = 9d011df483a5a78190d667e59ee4f321669f88c93d31968ef4ef9e90d4b05895
+
+pkgname = libriscv

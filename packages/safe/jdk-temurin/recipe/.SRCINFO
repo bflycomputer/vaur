@@ -1,0 +1,52 @@
+pkgbase = jdk-temurin
+	pkgdesc = Temurin (OpenJDK 27 Java binaries by Adoptium, formerly AdoptOpenJDK)
+	pkgver = 27.0.1.1.u4
+	pkgrel = 1
+	url = https://adoptium.net/
+	install = install_jdk-temurin.sh
+	arch = x86_64
+	license = custom
+	depends = java-runtime-common>=3
+	depends = java-environment-common
+	depends = ca-certificates-utils
+	depends = desktop-file-utils
+	depends = libxrender
+	depends = libxtst
+	depends = alsa-lib
+	optdepends = gtk2: for the Gtk+ 2 look and feel
+	optdepends = gtk3: for the Gtk+ 3 look and feel
+	provides = java-runtime-headless=27
+	provides = java-runtime-headless-openjdk=27
+	provides = java-runtime=27
+	provides = java-runtime-openjdk=27
+	provides = java-environment=27
+	provides = java-environment-openjdk=27
+	provides = jdk27-openjdk=27.0.1.1.u4
+	provides = jdk-openjdk=27.0.1.1.u4
+	provides = openjdk27-src=27.0.1.1.u4
+	provides = openjdk-src=27.0.1.1.u4
+	replaces = jdk-adoptopenjdk
+	options = !strip
+	backup = etc/java-temurin/logging.properties
+	backup = etc/java-temurin/management/jmxremote.access
+	backup = etc/java-temurin/management/jmxremote.password.template
+	backup = etc/java-temurin/management/management.properties
+	backup = etc/java-temurin/net.properties
+	backup = etc/java-temurin/security/java.security
+	backup = etc/java-temurin/security/policy/limited/default_local.policy
+	backup = etc/java-temurin/security/policy/limited/default_US_export.policy
+	backup = etc/java-temurin/security/policy/limited/exempt_local.policy
+	backup = etc/java-temurin/security/policy/README.txt
+	backup = etc/java-temurin/security/policy/unlimited/default_local.policy
+	backup = etc/java-temurin/security/policy/unlimited/default_US_export.policy
+	backup = etc/java-temurin/sound.properties
+	source = https://github.com/adoptium/temurin27-binaries/releases/download/jdk-27.0.1.1%2B4/OpenJDK27U-jdk_x64_linux_hotspot_27.0.1.1_4.tar.gz
+	source = freedesktop-java.desktop
+	source = freedesktop-jconsole.desktop
+	source = freedesktop-jshell.desktop
+	sha256sums = 005e57ee860978acfeeff1be2b30f770664fe2b941e9b803c61c76992086d107
+	sha256sums = 18f0afce940156a66435d822faaf4cce7ca9cb702b09203598358b040ee48707
+	sha256sums = 95d1ca7e2313cdf6a7ef8ea3a7a963297523e10a3f73a64ff48b043a79b7e7cd
+	sha256sums = fb1d5497a09c7233331ca289c25f3d675dcd9269fe9b4b7c5a41ba711904c585
+
+pkgname = jdk-temurin

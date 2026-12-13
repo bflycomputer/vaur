@@ -1,0 +1,17 @@
+pkgbase = unmined-gui
+	pkgdesc = An easy to use and fast Minecraft world viewer and mapper tool
+	pkgver = 0.20.11.20261204
+	pkgrel = 1
+	url = https://unmined.net/
+	arch = x86_64
+	license = LicenseRef-unmined
+	makedepends = zstd
+	depends = fontconfig
+	depends = gcc-libs
+	depends = glibc
+	options = !strip
+	options = !debug
+	source = unmined-gui-dev_amd64.deb::https://unmined.net/download/unmined-gui-linuxdeb-x64-dev/
+	sha256sums = 147e7b0da7dcda2e66a579ca1b42e29991353955a06dcf544eba9ec245355eb8
+
+pkgname = unmined-gui

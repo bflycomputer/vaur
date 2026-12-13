@@ -1,0 +1,23 @@
+pkgbase = r-ipo
+	pkgdesc = Automated Optimization of XCMS Data Processing parameters
+	pkgver = 1.40.0
+	pkgrel = 1
+	url = https://bioconductor.org/packages/IPO
+	arch = any
+	license = GPL
+	depends = r
+	depends = r-biocparallel
+	depends = r-camera
+	depends = r-rsm
+	depends = r-xcms
+	optdepends = r-biocgenerics
+	optdepends = r-faahko
+	optdepends = r-knitr
+	optdepends = r-msdata
+	optdepends = r-mtbls2
+	optdepends = r-parallel
+	optdepends = r-runit
+	source = https://bioconductor.org/packages/release/bioc/src/contrib/IPO_1.40.0.tar.gz
+	sha256sums = 58a5e51b735264847d8724a830719eba861270370a318652206ba3ca068268af
+
+pkgname = r-ipo

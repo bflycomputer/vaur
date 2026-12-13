@@ -1,0 +1,17 @@
+pkgbase = python-ansimarkup
+	pkgdesc = Produce colored terminal text with an xml-like markup
+	pkgver = 2.2.0
+	pkgrel = 1
+	url = https://github.com/gvalkov/python-ansimarkup
+	arch = any
+	license = BSD-3-Clause
+	makedepends = python-uv-build
+	makedepends = python-build
+	makedepends = python-installer
+	source = https://files.pythonhosted.org/packages/source/a/ansimarkup/ansimarkup-2.2.0.tar.gz
+	source = 2.2.0-conftest.py::https://raw.githubusercontent.com/gvalkov/python-ansimarkup/refs/tags/v2.2.0/tests/conftest.py
+	sha256sums = 69ce2b9521bcea28b2a487e02abe3ce524578dc5f84235ffc15b53462c2e1188
+	sha256sums = 944a40e46b66fd3c2e10354a6c9c472b2e57f6a83ba6f2c26663e29533de9784
+
+pkgname = python-ansimarkup
+	depends = python-colorama

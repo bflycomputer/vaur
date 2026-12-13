@@ -1,0 +1,26 @@
+pkgbase = s3man-bin
+	pkgdesc = Cross-platform S3 desktop manager
+	pkgver = 0.1.1
+	pkgrel = 1
+	url = https://github.com/sarrietav-dev/s3man
+	install = s3man.install
+	arch = x86_64
+	arch = aarch64
+	license = MIT
+	depends = cairo
+	depends = desktop-file-utils
+	depends = gdk-pixbuf2
+	depends = glib2
+	depends = gtk3
+	depends = hicolor-icon-theme
+	depends = libsoup
+	depends = pango
+	depends = webkit2gtk-4.1
+	options = !strip
+	options = !emptydirs
+	source_x86_64 = https://github.com/sarrietav-dev/s3man/releases/download/v0.1.1/s3man_0.1.1_amd64.deb
+	sha256sums_x86_64 = 2dd335fad5401e593e053d520deb405f56064efb17442aaa9009839802bcdb61
+	source_aarch64 = https://github.com/sarrietav-dev/s3man/releases/download/v0.1.1/s3man_0.1.1_arm64.deb
+	sha256sums_aarch64 = REPLACE_WITH_ARM64_SHA256
+
+pkgname = s3man-bin

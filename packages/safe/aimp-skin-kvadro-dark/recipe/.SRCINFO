@@ -1,0 +1,17 @@
+pkgbase = aimp-skin-kvadro-dark
+	pkgdesc = AIMP skin: Kvadro Dark 2015-01-08 (by AAOOOMM)
+	pkgver = 20261014
+	pkgrel = 1
+	url = https://github.com/badcast/aimpskins
+	arch = any
+	license = custom
+	groups = AIMP_Skins
+	makedepends = libarchive
+	depends = aimp
+	noextract = aimp-skin-kvadro-dark-629.archive
+	options = !strip
+	options = !debug
+	source = aimp-skin-kvadro-dark-629.archive::https://aimp.ru/?do=catalog.download&id=629
+	sha256sums = SKIP
+
+pkgname = aimp-skin-kvadro-dark

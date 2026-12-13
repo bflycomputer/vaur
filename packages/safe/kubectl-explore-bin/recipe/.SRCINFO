@@ -1,0 +1,14 @@
+pkgbase = kubectl-explore-bin
+	pkgdesc = A kubectl plugin to interactively explore API resources through a TUI
+	pkgver = 0.14.1
+	pkgrel = 1
+	url = https://github.com/keisku/kubectl-explore
+	arch = x86_64
+	license = MIT
+	provides = kubectl-explore
+	conflicts = kubectl-explore
+	conflicts = kubectl-explore-git
+	source = kubectl-explore-0.14.1.tar.gz::https://github.com/keisku/kubectl-explore/releases/download/v0.14.1/kubectl-explore_v0.14.1_linux_amd64.tar.gz
+	sha256sums = 1969932b72b447c71e74346805caee0d0f3cbe59e964c5da008226b1bd12a1bf
+
+pkgname = kubectl-explore-bin

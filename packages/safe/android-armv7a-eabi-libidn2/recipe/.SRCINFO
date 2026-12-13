@@ -1,0 +1,18 @@
+pkgbase = android-armv7a-eabi-libidn2
+	pkgdesc = A free software implementation of IDNA2008 (Android armv7a-eabi)
+	pkgver = 2.3.8
+	pkgrel = 1
+	url = http://www.gnu.org/software/libidn
+	arch = any
+	groups = android-libidn2
+	license = GPL3, LGPL3
+	makedepends = android-configure
+	depends = android-armv7a-eabi-libunistring
+	options = !strip
+	options = !buildflags
+	options = staticlibs
+	options = !emptydirs
+	source = https://ftp.gnu.org/pub/gnu/libidn/libidn2-2.3.8.tar.gz
+	md5sums = a8e113e040d57a523684e141970eea7a
+
+pkgname = android-armv7a-eabi-libidn2

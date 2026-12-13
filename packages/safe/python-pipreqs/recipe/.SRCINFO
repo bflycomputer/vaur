@@ -1,0 +1,22 @@
+pkgbase = python-pipreqs
+	pkgdesc = Pip requirements.txt generator based on imports in project
+	pkgver = 0.6.0
+	pkgrel = 1
+	url = https://github.com/bndr/pipreqs
+	arch = any
+	license = Apache-2.0
+	checkdepends = jupyter-nbconvert
+	makedepends = python-setuptools
+	makedepends = python-build
+	makedepends = python-installer
+	makedepends = python-wheel
+	makedepends = python-poetry-core
+	depends = python
+	depends = python-docopt
+	depends = python-yarg
+	depends = python-requests
+	optdepends = jupyter-nbconvert: for scanning jupyter notebooks
+	source = python-pipreqs-0.6.0.tar.gz::https://github.com/bndr/pipreqs/archive/v0.6.0.tar.gz
+	sha512sums = 36ecc64c878151064fc3502e57c42a7f765edd5b1db75927d49ff4a2c30e141191dbb6da0d0dcc17363b0f35de85bf83aa9953314f52820d62d0027000290cd2
+
+pkgname = python-pipreqs

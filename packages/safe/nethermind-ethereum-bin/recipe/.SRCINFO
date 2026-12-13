@@ -1,0 +1,24 @@
+pkgbase = nethermind-ethereum-bin
+	pkgdesc = A robust execution client for Ethereum node operators
+	pkgver = 2.3.0
+	pkgrel = 1
+	url = https://downloads.nethermind.io/
+	arch = x86_64
+	arch = aarch64
+	license = LGPL-3.0-only
+	depends = bash
+	depends = zlib
+	provides = nethermind
+	provides = Nethermind.Runner
+	conflicts = nethermind
+	conflicts = Nethermind.Runner
+	options = !strip
+	backup = etc/nethermind/NLog.config
+	source = https://github.com/NethermindEth/nethermind/raw/8b187c8c/LICENSE-LGPL
+	sha256sums = e3a994d82e644b03a792a930f574002658412f62407f5fee083f2555c5f23118
+	source_x86_64 = https://github.com/NethermindEth/nethermind/releases/download/2.3.0/nethermind-2.3.0-8b187c8c-linux-x64.zip
+	sha256sums_x86_64 = be8eb5b61df7f2fa9d8768ce8f412de9c12afb24f3484a44ff824ed9d3c4bfe1
+	source_aarch64 = https://github.com/NethermindEth/nethermind/releases/download/2.3.0/nethermind-2.3.0-8b187c8c-linux-arm64.zip
+	sha256sums_aarch64 = 5cfa46422d9cb351a1c07663fda9993998e20d7b2bd5c07eecef5088775f5ea0
+
+pkgname = nethermind-ethereum-bin

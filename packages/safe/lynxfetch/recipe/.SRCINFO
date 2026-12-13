@@ -1,0 +1,15 @@
+pkgbase = lynxfetch
+	pkgdesc = Super fast, versatile, and customizable command-line fetcher.
+	pkgver = 1.1.4
+	pkgrel = 1
+	arch = x86_64
+	makedepends = cargo
+	depends = glibc
+	depends = gcc-libs
+	depends = pkg-config
+	depends = libdrm
+	depends = dbus
+	source = https://gitlab.com/lynxfetch/lynxfetch/-/archive/1.1.4/lynxfetch-1.1.4.tar.gz
+	sha512sums = cdbf28238faa58248ba09dc67530b169af6f2d0edb01e7db3fe9470d8feb380c4345f98a9ccacfa1fa773d0e936cdb6a2730bb31c37de0b1dccb00c482d90923
+
+pkgname = lynxfetch

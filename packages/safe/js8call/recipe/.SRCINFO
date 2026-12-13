@@ -1,0 +1,24 @@
+pkgbase = js8call
+	pkgdesc = Software for ragchewing and message-passing based on WSJT-X
+	pkgver = 2.3.1
+	pkgrel = 1
+	url = https://github.com/js8call/js8call
+	arch = i686
+	arch = x86_64
+	license = GPL-3.0-only
+	makedepends = cmake
+	makedepends = asciidoc
+	makedepends = asciidoctor
+	depends = fftw
+	depends = glibc
+	depends = hamlib
+	depends = libgcc
+	depends = libstdc++
+	depends = readline
+	depends = qt6-base
+	depends = qt6-multimedia
+	depends = qt6-serialport
+	source = js8call-2.3.1.tar.gz::https://github.com/js8call/js8call/archive/refs/tags/v2.3.1.tar.gz
+	sha1sums = 75b7b331360773dba328fa4319c5227777e93302
+
+pkgname = js8call

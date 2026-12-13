@@ -1,0 +1,22 @@
+pkgbase = surrealdb-studio-bin
+	pkgdesc = SurrealDB Studio, the new official app of SurrealDB
+	pkgver = 1.15.0
+	pkgrel = 1
+	url = https://studio.surrealdb.com
+	arch = x86_64
+	arch = aarch64
+	license = custom:Unknown-Proprietary
+	depends = bash
+	depends = glibc
+	depends = gcc-libs
+	depends = libsecret
+	depends = glib2
+	depends = hicolor-icon-theme
+	optdepends = surrealdb: non-sandboxed SurrealDB instance
+	provides = surrealdb-studio
+	source_x86_64 = https://download.surrealdb.com/studio/v1.15.0/surrealdb-studio_1.15.0_amd64.deb
+	sha256sums_x86_64 = e35d4c55bd0daf9c1beabea04e3b5c496d8eb1e9f5264a062949a0e44841391c
+	source_aarch64 = https://download.surrealdb.com/studio/v1.15.0/surrealdb-studio_1.15.0_arm64.deb
+	sha256sums_aarch64 = e67a898a37f91bc8fc9e7e15fd0a876feeba5bca5f4e33f9f5c898737b7b6921
+
+pkgname = surrealdb-studio-bin

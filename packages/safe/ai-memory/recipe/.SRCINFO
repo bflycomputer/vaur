@@ -1,0 +1,23 @@
+pkgbase = ai-memory
+	pkgdesc = Local-first long-term memory MCP server for AI coding agents
+	pkgver = 3.7.5
+	pkgrel = 1
+	url = https://aimemory.sh
+	install = ai-memory.install
+	arch = x86_64
+	arch = aarch64
+	license = MIT
+	makedepends = cargo
+	depends = ca-certificates
+	depends = gcc-libs
+	depends = glibc
+	optdepends = systemd: run ai-memory as a system or user service
+	conflicts = ai-memory-bin
+	options = !debug
+	options = !lto
+	backup = etc/ai-memory/config.toml
+	backup = etc/ai-memory/env
+	source = ai-memory-3.7.5.tar.gz::https://github.com/akitaonrails/ai-memory/archive/refs/tags/v3.7.5.tar.gz
+	sha256sums = b9b53a8deac75e12f418bbf70c9aa38aba97951b41c222d8be58616d2a9a5d83
+
+pkgname = ai-memory

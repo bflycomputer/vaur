@@ -1,0 +1,15 @@
+pkgbase = debounce
+	pkgdesc = A utility for debouncing lines from stdin
+	pkgver = 0.3.0
+	pkgrel = 1
+	url = https://codeberg.org/coralpink/debounce
+	arch = x86_64
+	arch = aarch64
+	license = GPL-3.0-or-later
+	source = debounce.tar.gz::https://codeberg.org/coralpink/debounce/releases/download/0.3.0/debounce-0.3.0.tar.gz
+	source = debounce.tar.gz.sig::https://codeberg.org/coralpink/debounce/releases/download/0.3.0/debounce-0.3.0.tar.gz.sig
+	validpgpkeys = 88CF318EE94748D582940E86CC5693B9689DB487
+	b2sums = 81201aab534ecb4d6f20d4e750e8d2386c2013ab0486d386d19a0e297e34a726d0e59ca9cade4b10f444dac5232dd3f76f215dfe311801a457366f1a757bf119
+	b2sums = 01e5ee561acf9baa1980c1bcf0506f7129f13e3001c470cf13b5e42aab35ca349a9668fbdb1323edc4931163be04fc0b516c1de258792a6554608a89f40e56d3
+
+pkgname = debounce

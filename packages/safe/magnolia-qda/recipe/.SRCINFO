@@ -1,0 +1,26 @@
+pkgbase = magnolia-qda
+	pkgdesc = Free and open-source qualitative data analysis software.
+	pkgver = 2.4.0
+	pkgrel = 1
+	url = https://github.com/caledavis/Magnolia
+	arch = x86_64
+	license = EUPL-1.2
+	makedepends = npm
+	makedepends = cargo-tauri
+	depends = cairo
+	depends = dbus
+	depends = gdk-pixbuf2
+	depends = glib2
+	depends = glibc
+	depends = gtk3
+	depends = libgcc
+	depends = libsoup3
+	depends = webkit2gtk-4.1
+	depends = xdg-utils
+	options = !lto
+	source = magnolia-qda-2.4.0.zip::https://github.com/caledavis/Magnolia/archive/refs/tags/v2.4.0.zip
+	source = magnolia-qda.desktop
+	sha256sums = 0bae550dc76a1d06afe292dd06eba2575b13051bbddcecf419aa439d50b8f958
+	sha256sums = ae872917b09c435709d674cf1b66deff859cad2b8401240acdc1af2218917137
+
+pkgname = magnolia-qda

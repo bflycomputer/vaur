@@ -1,0 +1,23 @@
+pkgbase = agentsview-bin
+	pkgdesc = A local-first desktop and web application for browsing, searching, and analyzing AI agent coding sessions. Supports Claude Code, Codex, Gemini, OpenCode, Copilot and many other agents.
+	pkgver = 0.51.0
+	pkgrel = 1
+	url = https://github.com/kenn-io/agentsview
+	arch = x86_64
+	arch = aarch64
+	license = MIT
+	depends = glibc
+	depends = libgcc
+	depends = libstdc++
+	provides = agentsview
+	conflicts = agentsview
+	source = README-0.51.0.md::https://raw.githubusercontent.com/kenn-io/agentsview/v0.51.0/README.md
+	source = LICENSE-0.51.0::https://raw.githubusercontent.com/kenn-io/agentsview/v0.51.0/LICENSE
+	sha256sums = 503d7a8c3b8ad8a03dd34c3389bea26eafe7864440e4f57274e1b9fd89eec28a
+	sha256sums = ffb1006bf3c32ec8da3ad6c5f693d8516eecb355df848a694332fa13174a77d4
+	source_x86_64 = agentsview-x86_64-0.51.0.tgz::https://github.com/kenn-io/agentsview/releases/download/v0.51.0/agentsview_0.51.0_linux_amd64.tar.gz
+	sha256sums_x86_64 = da370af547cf244d7365ffb59625f9d28a0c7b85ba66b3fc58fae5f7c409283a
+	source_aarch64 = agentsview-aarch64-0.51.0.tgz::https://github.com/kenn-io/agentsview/releases/download/v0.51.0/agentsview_0.51.0_linux_arm64.tar.gz
+	sha256sums_aarch64 = 51986982082b1258f4f309ac4857910bec169033783e336bc43f943e982d1818
+
+pkgname = agentsview-bin

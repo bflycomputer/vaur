@@ -1,0 +1,15 @@
+pkgbase = nullfsvfs-dkms
+	pkgdesc = Virtual black hole file system that behaves like /dev/null
+	pkgver = 0.28
+	pkgrel = 1
+	url = https://github.com/abbbi/nullfsvfs
+	changelog = nullfsvfs.changelog
+	arch = any
+	license = GPL-3.0-or-later
+	depends = dkms
+	depends = make
+	options = !strip
+	source = nullfsvfs-0.28.tar.gz::https://github.com/abbbi/nullfsvfs/archive/refs/tags/v0.28.tar.gz
+	sha256sums = bbafe9a6eec51240d3e46ad55e0af95838f34eb85f6741cbc9f2ebdfa9d81d02
+
+pkgname = nullfsvfs-dkms

@@ -1,0 +1,16 @@
+pkgbase = pando-bin
+	pkgdesc = Pando — end-to-end encrypted chat over self-hosted relays
+	pkgver = 0.31.1
+	pkgrel = 1
+	url = https://github.com/elpdev/pando
+	license = MIT
+	conflicts = pando
+	provides = pando
+	arch = aarch64
+	source_aarch64 = https://github.com/elpdev/pando/releases/download/v0.31.1/pando_0.31.1_linux_arm64.tar.gz
+	sha256sums_aarch64 = 28d732867f90d82e423ff4cf5509581748543bf504f0c7effc660422da6e8ef9
+	arch = x86_64
+	source_x86_64 = https://github.com/elpdev/pando/releases/download/v0.31.1/pando_0.31.1_linux_amd64.tar.gz
+	sha256sums_x86_64 = f4637260cacb441abe5f51ad696b2b67a79ce1f86118b08b18a485df8586ab22
+	
+pkgname = pando-bin

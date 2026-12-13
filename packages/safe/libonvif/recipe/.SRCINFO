@@ -1,0 +1,23 @@
+pkgbase = libonvif
+	pkgver = 3.2.8
+	pkgrel = 1
+	url = https://github.com/sr99622/libonvif
+	arch = i686
+	arch = x86_64
+	license = LGPL-2.1-or-later
+	makedepends = cmake
+	makedepends = git
+	makedepends = libxml2
+	makedepends = python-build
+	makedepends = python-installer
+	makedepends = python-setuptools
+	makedepends = python-wheel
+	source = git+https://github.com/sr99622/libonvif.git#commit=60372b0c15fc1843bc3f3030a1952355e5cb5cab
+	source = git+https://github.com/pybind/pybind11.git
+	sha256sums = 42eb59cfd1d5df2a302126b8cc4fac02c23d9816c469c40f77213bc82339ab9e
+	sha256sums = SKIP
+
+pkgname = python-libonvif
+	pkgdesc = A client side implementation of the ONVIF specification - python library
+	depends = libxml2
+	depends = python

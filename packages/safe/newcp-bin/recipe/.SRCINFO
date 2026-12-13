@@ -1,0 +1,24 @@
+pkgbase = newcp-bin
+pkgdesc = New Club Penguin Electron app
+pkgver = 1.6.3
+pkgrel = 1
+url = https://github.com/New-Club-Penguin/NewCP-App-Build/
+arch = x86_64
+license = MIT
+depends = gtk3
+depends = libnotify
+depends = nss
+depends = libxtst
+depends = xdg-utils
+depends = at-spi2-core
+depends = libdrm
+depends = mesa
+depends = libxcb
+depends = glib2
+provides = newcp
+options = !strip
+options = staticlibs
+source = https://github.com/New-Club-Penguin/NewCP-App-Build/releases/download/v1.6.3/newcp_1.6.3_amd64.deb
+sha256sums = a8cac8bb1691595804d7e694ca198a32f0ab76e835a512931662d1937e6804a0
+
+pkgname = newcp-bin

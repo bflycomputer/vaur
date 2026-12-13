@@ -1,0 +1,42 @@
+pkgbase = niri-dinit
+	pkgdesc = A scrollable-tiling Wayland compositor (with dinit dependency instead of systemd)
+	pkgver = 26.04
+	pkgrel = 1
+	url = https://github.com/YaLTeR/niri
+	arch = x86_64
+	license = GPL-3.0-or-later
+	makedepends = git
+	makedepends = cargo
+	makedepends = clang
+	depends = libpipewire
+	depends = pango
+	depends = glib2
+	depends = cairo
+	depends = libdisplay-info
+	depends = mesa
+	depends = libseat.so
+	depends = libudev.so
+	depends = libinput
+	depends = pixman
+	depends = libxkbcommon
+	depends = gcc-libs
+	depends = glibc
+	depends = dbus-dinit-user
+	optdepends = alacritty: suggested cross-platform OpenGL terminal emulator
+	optdepends = fuzzel: suggested Wayland application launcher
+	optdepends = gnome-keyring: org.freedesktop.secrets portal implementation
+	optdepends = mako: suggested Wayland notification daemon
+	optdepends = swaybg: suggested Wayland wallpaper tool
+	optdepends = swaylock: suggested Wayland screen locking utility
+	optdepends = swayidle: suggested Wayland idle management daemon
+	optdepends = waybar: suggested Wayland highly customizable desktop bar
+	optdepends = xdg-desktop-portal-gtk: XDG desktop portal that implements most functionality
+	optdepends = xdg-desktop-portal-gnome: XDG desktop portal that supports screencasting
+	optdepends = xwayland-satellite: Rootless Xwayland integration to run X11 apps
+	provides = niri=26.04
+	conflicts = niri
+	options = !lto
+	source = git+https://github.com/YaLTeR/niri.git#tag=8ed0da44d974c32c6877d2f4630c314da0717ecb
+	sha256sums = 0a1f3e11002f2e57ee83da4a8f5dd86ae820adde111c809cf0fc65021fadf971
+
+pkgname = niri-dinit

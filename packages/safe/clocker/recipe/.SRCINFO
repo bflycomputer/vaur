@@ -1,0 +1,15 @@
+pkgbase = clocker
+	pkgdesc = Tracks project hours
+	pkgver = 2.0.1
+	pkgrel = 1
+	url = https://github.com/substack/clocker
+	arch = any
+	license = MIT
+	makedepends = npm
+	makedepends = python
+	depends = nodejs
+	noextract = clocker-2.0.1.tgz
+	source = clocker-2.0.1.tgz::https://registry.npmjs.org/clocker/-/clocker-2.0.1.tgz
+	sha512sums = 0ba2eb226d39ca4b81d6ff417ffee8b52ca2c3c970fdf289a310afa25e93f3708a9c2ab49ac6b4d3762b7c3578d1a75419e91070fea7d583106c74f1ec87bebd
+
+pkgname = clocker

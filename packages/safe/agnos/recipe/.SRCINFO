@@ -1,0 +1,16 @@
+pkgbase = agnos
+	pkgdesc = Obtain (wildcard) certificates from let\'s encrypt using dns-01 without the need for API access to your DNS provider.
+	pkgver = 0.1.2
+	pkgrel = 1
+	url = https://github.com/krtab/agnos
+	install = INSTALL
+	arch = x86_64
+	license = MIT
+	makedepends = cargo
+	depends = openssl
+	depends = gcc-libs
+	depends = glibc
+	source = agnos-0.1.2.tar.gz::https://static.crates.io/crates/agnos/agnos-0.1.2.crate
+	sha256sums = 29359886364d1dc731c014cd0f8af93816c9bfe7ae04f4d41fd39d3866eb1ad8
+
+pkgname = agnos

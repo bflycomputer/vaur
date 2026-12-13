@@ -1,0 +1,19 @@
+pkgbase = cups-browsed-git
+	pkgdesc = A helper daemon to browse the network for remote CUPS queues and IPP network printers
+	pkgver = 2.1.1.r19.g04b26c8b
+	pkgrel = 1
+	url = https://github.com/OpenPrinting/cups-browsed
+	arch = x86_64
+	arch = aarch64
+	license = Apache-2.0 WITH LLVM-exception
+	makedepends = git
+	makedepends = glib2-devel
+	depends = libcups
+	depends = libppd
+	provides = cups-browsed
+	conflicts = cups-browsed
+	backup = etc/cups/cups-browsed.conf
+	source = git+https://github.com/OpenPrinting/cups-browsed.git
+	sha256sums = SKIP
+
+pkgname = cups-browsed-git

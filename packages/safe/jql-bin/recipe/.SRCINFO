@@ -1,0 +1,25 @@
+pkgbase = jql-bin
+	pkgdesc = A JSON Query Language CLI tool
+	pkgver = 9.0.6
+	pkgrel = 1
+	url = https://github.com/yamafaktory/jql
+	arch = x86_64
+	arch = aarch64
+	license = MIT
+	license = Apache-2.0
+	provides = jql
+	conflicts = jql
+	source = PERFORMANCE-9.0.6.md::https://raw.githubusercontent.com/yamafaktory/jql/jql-v9.0.6/PERFORMANCE.md
+	source = README-9.0.6.md::https://raw.githubusercontent.com/yamafaktory/jql/jql-v9.0.6/README.md
+	source = LICENSE-APACHE-9.0.6::https://raw.githubusercontent.com/yamafaktory/jql/jql-v9.0.6/LICENSE-APACHE
+	source = LICENSE-MIT-9.0.6::https://raw.githubusercontent.com/yamafaktory/jql/jql-v9.0.6/LICENSE-MIT
+	sha256sums = bf85a573ad9d27000bbbed982b6026b17c18c24f0437b7944b409fdf6966d589
+	sha256sums = 9c838d764df73a54555ceca5d5b4ee92be4e3ed846af876b0d992dd1f1694ada
+	sha256sums = a2d0e76cc3e9053d72ab5372728ae01c3c323848db4d3c40d713f9de62be30cc
+	sha256sums = 2282729282450a05a4908270ed7685dfc6aa0c3e86f2352cf4daa252c4cf6bf8
+	source_x86_64 = jql-x86_64-9.0.6.tgz::https://github.com/yamafaktory/jql/releases/download/jql-v9.0.6/jql-v9.0.6-x86_64-unknown-linux-musl.tar.gz
+	sha256sums_x86_64 = 1db7b9411afaade0a3233f13779ad547e2336639913af9092a84a2c67691beb1
+	source_aarch64 = jql-aarch64-9.0.6.tgz::https://github.com/yamafaktory/jql/releases/download/jql-v9.0.6/jql-v9.0.6-aarch64-unknown-linux-musl.tar.gz
+	sha256sums_aarch64 = 879a659300f549aa6c7f5c1a82970b4ac0ac0e133dc44dbc07108c968eb4a89a
+
+pkgname = jql-bin

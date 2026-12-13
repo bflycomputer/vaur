@@ -1,0 +1,13 @@
+pkgbase = firefox-userchromejs
+	pkgdesc = Patching Firefox to enable JS injection (userchrome-js)
+	pkgver = 155
+	pkgrel = 2
+	url = https://github.com/Izheil/Quantum-Nox-Firefox-Customizations
+	install = firefox-userchromejs.install
+	arch = any
+	license = MPL2
+	depends = firefox
+	source = https://github.com/Izheil/Quantum-Nox-Firefox-Customizations/archive/refs/tags/FF155.zip
+	sha256sums = 92b367f601f0bf506776657c8b3fcbe5ba79617676faaebcdf10a69f1f56add3
+
+pkgname = firefox-userchromejs

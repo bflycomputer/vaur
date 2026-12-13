@@ -1,0 +1,23 @@
+pkgbase = python-k3fmt
+	pkgdesc = Several string operation functions for formatting and manipulation
+	pkgver = 0.1.8
+	pkgrel = 1
+	url = https://github.com/pykit3/k3fmt
+	arch = any
+	license = MIT
+	checkdepends = python-pytest
+	checkdepends = python-k3ut
+	checkdepends = python-k3proc
+	makedepends = git
+	makedepends = python-build
+	makedepends = python-installer
+	makedepends = python-setuptools
+	makedepends = python-wheel
+	depends = python
+	depends = python-k3color
+	provides = python-k3fmt
+	conflicts = python-k3fmt
+	source = k3fmt::git+https://github.com/pykit3/k3fmt.git#tag=v0.1.8
+	sha256sums = 6a3fd52506203f1126e6655fc569954f371efb31988386c03688745f3228e78e
+
+pkgname = python-k3fmt

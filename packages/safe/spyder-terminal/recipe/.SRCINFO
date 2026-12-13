@@ -1,0 +1,25 @@
+pkgbase = spyder-terminal
+	pkgdesc = Spyder Plugin for displaying a virtual terminal (OS independent) inside the main Spyder window
+	pkgver = 1.3.1
+	pkgrel = 1
+	url = https://docs.spyder-ide.org/current/plugins/terminal.html
+	arch = any
+	license = MIT
+	makedepends = python-setuptools
+	makedepends = python-wheel
+	makedepends = python-build
+	makedepends = python-installer
+	depends = python
+	depends = spyder
+	depends = python-terminado
+	depends = python-qstylizer
+	depends = python-qtpy
+	depends = python-tornado
+	depends = python-requests
+	depends = python-coloredlogs
+	depends = python-pexpect
+	depends = nodejs
+	source = https://files.pythonhosted.org/packages/source/s/spyder_terminal/spyder_terminal-1.3.1.tar.gz
+	sha256sums = 04f7d93c1b7c4c1f6a328cd8bb63ff7af2fac4d973b513c0f8ca3c3553411127
+
+pkgname = spyder-terminal

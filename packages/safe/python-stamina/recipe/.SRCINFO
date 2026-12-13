@@ -1,0 +1,27 @@
+pkgbase = python-stamina
+	pkgdesc = Production-grade retries for Python
+	pkgver = 26.2.0
+	pkgrel = 1
+	url = https://github.com/hynek/stamina
+	changelog = CHANGELOG.md
+	arch = any
+	license = MIT
+	checkdepends = python-pytest
+	checkdepends = python-anyio
+	checkdepends = python-dirty-equals
+	makedepends = git
+	makedepends = openssh
+	makedepends = python-build
+	makedepends = python-hatchling
+	makedepends = python-hatch-fancy-pypi-readme
+	makedepends = python-hatch-vcs
+	makedepends = python-installer
+	makedepends = python-wheel
+	depends = python
+	depends = python-tenacity
+	source = python-stamina::git+https://github.com/hynek/stamina#tag=26.2.0
+	source = hynek.keys
+	sha256sums = 3aaf2fd9f5e61a841ea55986929a9e339d15bb2221aa42870221f81b6a5b6832
+	sha256sums = f846ad74efb3f65ae1619540b598f8a9fbe00da43509281b4b0756a885263da8
+
+pkgname = python-stamina

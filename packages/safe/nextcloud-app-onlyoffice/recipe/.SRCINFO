@@ -1,0 +1,17 @@
+pkgbase = nextcloud-app-onlyoffice
+	pkgdesc = Integrate ONLYOFFICE documentserver into NextCloud
+	pkgver = 10.2.1
+	pkgrel = 1
+	url = https://github.com/ONLYOFFICE/onlyoffice-nextcloud
+	arch = any
+	license = AGPL3
+	makedepends = nextcloud
+	makedepends = php
+	makedepends = ripgrep
+	makedepends = yq
+	depends = nextcloud
+	options = !strip
+	source = nextcloud-app-onlyoffice-10.2.1.tar.gz::https://github.com/ONLYOFFICE/onlyoffice-nextcloud/releases/download/v10.2.1/onlyoffice.tar.gz
+	sha512sums = ae155b317db4675e1079ed0392956150cd1b089a78c027ed00acba1a74cf76a1fe1477cf5beedfbb9fbcb68fbb4c1c6cc8035e838160c112efaba8ca422132e6
+
+pkgname = nextcloud-app-onlyoffice

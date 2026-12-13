@@ -1,0 +1,18 @@
+pkgbase = python-legacy-api-wrap
+	pkgdesc = Legacy API wrapper.
+	pkgver = 1.5
+	pkgrel = 1
+	url = https://github.com/flying-sheep/legacy-api-wrap
+	arch = any
+	license = GPL-3.0-or-later
+	makedepends = python-hatch-vcs
+	makedepends = python-hatch-docstring-description
+	makedepends = python-build
+	makedepends = python-installer
+	makedepends = python-wheel
+	depends = python
+	optdepends = pytest: testing.legacy_api_wrap.pytest package
+	source = https://files.pythonhosted.org/packages/source/l/legacy-api-wrap/legacy_api_wrap-1.5.tar.gz
+	sha256sums = b41ba6532f3ebfe3a897a35a7f97dec3be04b92a450f6c2bcf89f1b91c9cadf2
+
+pkgname = python-legacy-api-wrap

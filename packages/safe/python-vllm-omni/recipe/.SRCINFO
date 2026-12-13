@@ -1,0 +1,29 @@
+pkgbase = python-vllm-omni
+	pkgdesc = A framework for efficient model inference with omni-modality models
+	pkgver = 0.34.0
+	pkgrel = 1
+	url = https://github.com/vllm-project/vllm-omni
+	arch = any
+	license = Apache-2.0
+	makedepends = git
+	makedepends = python-setuptools
+	makedepends = python-setuptools-scm
+	makedepends = python-build
+	makedepends = python-installer
+	depends = python-aenum
+	depends = python-diffusers
+	depends = python-janus
+	depends = python-omegaconf
+	depends = python-pydub
+	depends = python-python-multipart
+	depends = python-torchaudio
+	depends = python-vllm
+	depends = python-x-transformers
+	optdepends = python-vllm-rocm: For ROCm
+	optdepends = onnxruntime-rocm: For ROCm
+	optdepends = python-torchaudio-rocm: For ROCm
+	optdepends = python-cache_dit
+	source = git+https://github.com/vllm-project/vllm-omni.git#tag=v0.34.0
+	sha256sums = 758a74ace112b3a4d072dc22179408270f15c80ac7b40043e821faf006258ab9
+
+pkgname = python-vllm-omni

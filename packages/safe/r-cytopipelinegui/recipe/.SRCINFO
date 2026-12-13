@@ -1,0 +1,26 @@
+pkgbase = r-cytopipelinegui
+	pkgdesc = GUI's for visualization of flow cytometry data analysis pipelines
+	pkgver = 1.12.0
+	pkgrel = 1
+	url = https://bioconductor.org/packages/CytoPipelineGUI
+	arch = any
+	license = GPL-3.0-only
+	checkdepends = r-testthat
+	checkdepends = r-vdiffr
+	depends = r-cytopipeline
+	depends = r-flowcore
+	depends = r-ggplot2
+	depends = r-plotly
+	depends = r-shiny
+	optdepends = r-biocstyle
+	optdepends = r-diffviewer
+	optdepends = r-knitr
+	optdepends = r-patchwork
+	optdepends = r-rmarkdown
+	optdepends = r-testthat
+	optdepends = r-vdiffr
+	source = https://bioconductor.org/packages/release/bioc/src/contrib/CytoPipelineGUI_1.12.0.tar.gz
+	md5sums = 2d98c5206fdd948ff61078b0331d3a62
+	b2sums = 2c9816b43d068e48951ecaf49f0177e7714f9c02cdf55562613361133a8cf2982077b581f2b1202e6cb3f8abb47dd8d24a7ecaf34ff3bab84525b0d19007443d
+
+pkgname = r-cytopipelinegui

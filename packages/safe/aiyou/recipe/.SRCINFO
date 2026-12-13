@@ -1,0 +1,16 @@
+pkgbase = aiyou
+	pkgdesc = Teach every AI agent who you are: extract your personality and working style from your chats into a me skill, kept current with your approval
+	pkgver = 0.3.0
+	pkgrel = 1
+	url = https://github.com/geniusrise/you
+	arch = x86_64
+	arch = aarch64
+	license = MIT
+	makedepends = cargo
+	depends = gcc-libs
+	depends = git
+	options = !lto
+	source = aiyou-0.3.0.tar.gz::https://github.com/geniusrise/you/archive/refs/tags/v0.3.0.tar.gz
+	sha256sums = e67edc18eef30ae625033c7e08001bf01855155dd03422f8f5223b7ca21edf45
+
+pkgname = aiyou

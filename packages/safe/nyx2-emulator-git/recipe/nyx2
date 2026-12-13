@@ -1,0 +1,8 @@
+#!/bin/sh
+# NYx 2 Emulator launcher
+#
+# The application resolves its data directory (games.json, assets/covers) to the
+# user's XDG data directory at import time, so there is nothing to set up here.
+set -eu
+
+exec python3 /usr/share/nyx2-emulator/main.py "$@"

@@ -1,0 +1,15 @@
+pkgbase = cqfd-bin
+	pkgdesc = Run commands with the same user and directory inside a docker container
+	pkgver = 5.10.2
+	pkgrel = 1
+	url = https://github.com/savoirfairelinux/cqfd
+	arch = any
+	license = GPL-3.0
+	depends = bash
+	provides = cqfd
+	conflicts = cqfd
+	noextract = cqfd-5.10.2.tzst
+	source = cqfd-5.10.2.tzst::https://github.com/savoirfairelinux/cqfd/releases/download/v5.10.2/cqfd-5.10.2-1-any.pkg.tar.zst
+	sha256sums = 8b3c80dc992a7a2f5aca1de5265bdd8a52d46de410c86785c9ea29f69b0e947f
+
+pkgname = cqfd-bin

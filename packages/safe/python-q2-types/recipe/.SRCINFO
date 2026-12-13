@@ -1,0 +1,32 @@
+pkgbase = python-q2-types
+	pkgdesc = Common QIIME 2 semantic types and data formats
+	pkgver = 2026.10.0
+	pkgrel = 1
+	url = https://github.com/qiime2/q2-types
+	arch = any
+	license = BSD-3-Clause
+	checkdepends = python-pytest
+	makedepends = python-build
+	makedepends = python-installer
+	makedepends = python-setuptools
+	makedepends = python-versioningit
+	makedepends = python-wheel
+	depends = python
+	depends = python-qiime2>=2026.10.0
+	depends = python-biom-format
+	depends = python-scikit-bio
+	depends = python-h5py
+	depends = python-pandas
+	depends = python-ijson
+	depends = python-numpy
+	depends = python-scipy
+	depends = python-yaml
+	depends = python-pyhmmer
+	depends = python-frictionless
+	depends = samtools
+	source = python-q2-types-2026.10.0.tar.gz::https://github.com/qiime2/q2-types/archive/34e88d9334a5d9c9a51908e5ae9d21d66cf8959f.tar.gz
+	source = scikit-bio-0.6.patch
+	sha256sums = 02659e650a5b235b940dc0bd38b014d470ca5df9c6bb6cba33b296b8dca2e4be
+	sha256sums = 80a605a6c1ce64c764cc6a84673c47e15689bac97868255d8570edb292d8a8c0
+
+pkgname = python-q2-types

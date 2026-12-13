@@ -1,0 +1,13 @@
+[Unit]
+Description=Plexamp
+After=pipewire.socket
+Requires=pipewire.socket
+
+[Service]
+Type=simple
+ExecStart=/usr/bin/plexamp-headless
+Restart=on-failure
+
+[Install]
+Also=pipewire.socket
+WantedBy=default.target

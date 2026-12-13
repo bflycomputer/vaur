@@ -1,0 +1,18 @@
+pkgbase = wyrwood-bin
+	pkgdesc = Filtered SSH-agent endpoints for containers
+	pkgver = 0.7.1
+	pkgrel = 1
+	url = https://github.com/wyrd-company/wyrwood
+	install = wyrwood-bin.install
+	arch = x86_64
+	arch = aarch64
+	license = Apache-2.0
+	provides = wyrwood
+	conflicts = wyrwood
+	options = !strip
+	source_x86_64 = wyrwood-bin-0.7.1-x86_64.tar.gz::https://repo.wyrd.foo/artifacts/wyrwood/0.7.1/wyrwood_0.7.1_linux_x86_64.tar.gz
+	sha256sums_x86_64 = 9b2d7f7c883f93eeeaf03ad7d2905e51d599df38f6571b77f6b556e9ab5ea735
+	source_aarch64 = wyrwood-bin-0.7.1-aarch64.tar.gz::https://repo.wyrd.foo/artifacts/wyrwood/0.7.1/wyrwood_0.7.1_linux_aarch64.tar.gz
+	sha256sums_aarch64 = 4d9360d24215221d57967bc57bc0756d610c75ddbedb070b67e10d5776655e91
+
+pkgname = wyrwood-bin

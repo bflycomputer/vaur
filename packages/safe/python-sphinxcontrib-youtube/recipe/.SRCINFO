@@ -1,0 +1,19 @@
+pkgbase = python-sphinxcontrib-youtube
+	pkgdesc = Sphinx extension to embed videos from YouTube
+	pkgver = 1.5.0
+	pkgrel = 1
+	url = https://github.com/sphinx-contrib/youtube
+	arch = any
+	license = BSD-3-Clause
+	checkdepends = python-pytest-regressions
+	checkdepends = python-beautifulsoup4
+	makedepends = python-build
+	makedepends = python-installer
+	makedepends = python-flit-core
+	makedepends = python-wheel
+	depends = python-sphinx
+	depends = python-requests
+	source = youtube-1.5.0.tar.gz::https://github.com/sphinx-contrib/youtube/archive/v1.5.0.tar.gz
+	sha512sums = d7aa53429261e2e8d76a1f1d22badb11431f5c568b9d224a729a155eb84498e20f77dda91d34438dc1563286495e20afd7680da8f0822091b031d0d076a15380
+
+pkgname = python-sphinxcontrib-youtube

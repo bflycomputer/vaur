@@ -1,0 +1,23 @@
+pkgbase = r-peco
+	pkgdesc = A Supervised Approach for **P**r**e**dicting **c**ell Cycle Pr**o**gression using scRNA-seq data
+	pkgver = 1.26.0
+	pkgrel = 1
+	url = https://bioconductor.org/packages/peco
+	arch = any
+	license = GPL
+	depends = r
+	depends = r-assertthat
+	depends = r-circular
+	depends = r-conicfit
+	depends = r-doparallel
+	depends = r-foreach
+	depends = r-genlasso
+	depends = r-scater
+	depends = r-singlecellexperiment
+	depends = r-summarizedexperiment
+	optdepends = r-knitr
+	optdepends = r-rmarkdown
+	source = https://bioconductor.org/packages/release/bioc/src/contrib/peco_1.26.0.tar.gz
+	sha256sums = 53d6b75f05403ac7c1e66f5e71ed2116b199daba9a6a4fc0f14e9b4560f9d353
+
+pkgname = r-peco

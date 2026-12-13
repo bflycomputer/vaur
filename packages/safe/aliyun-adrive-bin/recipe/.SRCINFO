@@ -1,0 +1,20 @@
+pkgbase = aliyun-adrive-bin
+	pkgdesc = Aliyun aDrive.(Ported from Windows version.Prebuilt version.Use system-wide electron).阿里云盘
+	pkgver = 4.11.0
+	pkgrel = 8
+	url = https://www.aliyundrive.com
+	arch = x86_64
+	license = LicenseRef-custom
+	depends = electron41
+	provides = aliyun-adrive=4.11.0
+	conflicts = aliyun-adrive
+	conflicts = deepin-wine-adrive
+	conflicts = adrive
+	source = aliyun-adrive-4.11.0.deb::https://github.com/zxp19821005/My_AUR_Files/releases/download/aliyun-adrive/com.aliyun.pan_4.11.0-4_amd64.deb
+	source = LICENSE.html
+	source = aliyun-adrive.sh
+	sha256sums = e7dae0d062c94b8cd339d284b9451e47d3462e7a58186a115ee3b1e7f6e3513b
+	sha256sums = ee4bf71493d9425c0270f59a72778d52b53a9bdcb981f462d1e699d347e9246e
+	sha256sums = 31ad33b633744f5361abd964be306cea53ae1050e760c787115f7eca60045ae6
+
+pkgname = aliyun-adrive-bin

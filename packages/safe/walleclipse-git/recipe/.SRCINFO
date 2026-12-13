@@ -1,0 +1,22 @@
+pkgbase = walleclipse-git
+	pkgdesc = Preloaded layer-shell wallpaper daemon for Hyprland (hyprpaper replacement)
+	pkgver = 0.1.0.r32.g130319e
+	pkgrel = 1
+	url = https://github.com/AymanLyesri/WallEclipse
+	arch = x86_64
+	license = GPL-3.0-only
+	makedepends = git
+	makedepends = rust
+	makedepends = wayland-protocols
+	depends = wayland
+	depends = hyprland
+	depends = jq
+	optdepends = mpvpaper: animated (gif/mp4/webm) wallpapers
+	optdepends = ffmpegthumbnailer: fast video poster extraction
+	optdepends = ffmpeg: fallback video poster extraction
+	provides = walleclipse
+	conflicts = walleclipse
+	source = git+https://github.com/AymanLyesri/WallEclipse.git
+	sha256sums = SKIP
+
+pkgname = walleclipse-git

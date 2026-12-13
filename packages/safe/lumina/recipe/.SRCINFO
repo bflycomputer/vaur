@@ -1,0 +1,22 @@
+pkgbase = lumina
+	pkgdesc = Lumina — select a screen region and ask AI (OpenAI, Gemini, DeepSeek, Ollama)
+	pkgver = 0.1.2
+	pkgrel = 1
+	url = https://github.com/razenfh/lumina
+	arch = x86_64
+	license = MIT
+	makedepends = git
+	makedepends = rust
+	makedepends = cargo
+	makedepends = cargo-tauri
+	makedepends = nodejs
+	makedepends = npm
+	depends = gtk3
+	depends = webkit2gtk-4.1
+	depends = libsoup3
+	optdepends = spectacle: region capture on KDE (Linux)
+	optdepends = ollama: local models provider
+	source = git+https://github.com/razenfh/lumina.git#tag=v0.1.2
+	sha256sums = SKIP
+
+pkgname = lumina

@@ -1,0 +1,24 @@
+pkgbase = vite-plus-git
+	pkgdesc = The Unified Toolchain for the Web (git)
+	pkgver = 0.2.9.r7.97d7b62675
+	pkgrel = 1
+	url = https://github.com/voidzero-dev/vite-plus
+	arch = x86_64
+	arch = aarch64
+	license = MIT
+	makedepends = cargo
+	makedepends = rustup
+	makedepends = git
+	makedepends = npm
+	depends = glibc
+	depends = gcc-libs
+	depends = nodejs
+	provides = vite-plus
+	conflicts = vite-plus-bin
+	conflicts = vite-plus
+	options = !debug
+	options = !lto
+	source = git+https://github.com/voidzero-dev/vite-plus.git
+	sha256sums = SKIP
+
+pkgname = vite-plus-git

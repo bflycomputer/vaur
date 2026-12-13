@@ -1,0 +1,21 @@
+pkgbase = controlcenter
+	pkgdesc = ControlCenter: self-hosted control panel for Linux servers and KVM hosts
+	pkgver = 3.5.8
+	pkgrel = 1
+	url = https://code.weexnes.dev/ControlCenter
+	install = controlcenter.install
+	arch = any
+	license = GPL3
+	makedepends = npm
+	depends = nodejs>=22.13
+	depends = openssl
+	optdepends = controlcenter-daemon: manage this server itself (VMs, services, storage); joins the panel automatically
+	provides = controlcenter
+	conflicts = controlcenter-git
+	options = !strip
+	source = controlcenter-3.5.8.tar.gz::https://code.weexnes.dev/~downloads/projects/73/archives?revision=3.5.8&format=tgz
+	source = controlcenter.service
+	sha256sums = SKIP
+	sha256sums = SKIP
+
+pkgname = controlcenter

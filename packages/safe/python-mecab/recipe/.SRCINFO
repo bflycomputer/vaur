@@ -1,0 +1,24 @@
+pkgbase = python-mecab
+	pkgdesc = Morphological Analysis Tool - Python3 interface
+	pkgver = 1.0.12
+	pkgrel = 1
+	url = https://github.com/SamuraiT/mecab-python3
+	arch = x86_64
+	arch = i686
+	license = BSD-3-Clause
+	license = LGPL-2.1-only
+	license = GPL-2.0-only
+	makedepends = python-build
+	makedepends = python-setuptools
+	makedepends = python-setuptools-scm
+	makedepends = python-wheel
+	makedepends = python-installer
+	makedepends = python-pip
+	makedepends = swig
+	depends = python
+	depends = mecab
+	depends = mecab-ipadic
+	source = https://pypi.org/packages/source/m/mecab_python3/mecab_python3-1.0.12.tar.gz
+	sha1sums = 1f84048deea4c4c464c87219d2edaa9fb3f9f890
+
+pkgname = python-mecab

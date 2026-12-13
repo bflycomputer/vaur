@@ -1,0 +1,20 @@
+pkgbase = discimagecreator-git
+	pkgdesc = A disk image creation tool supporting a large number of formats
+	pkgver = 20260101.r0.g4de6850
+	pkgrel = 2
+	url = https://github.com/saramibreak/DiscImageCreator
+	arch = x86_64
+	license = Apache-2.0
+	makedepends = git
+	makedepends = meson
+	makedepends = ninja
+	depends = libarchive
+	depends = openssl
+	depends = zlib
+	optdepends = unscrambler: Unscramble GC/Wii optical disks
+	provides = discimagecreator
+	conflicts = discimagecreator
+	source = discimagecreator::git+https://github.com/saramibreak/DiscImageCreator.git
+	sha256sums = SKIP
+
+pkgname = discimagecreator-git

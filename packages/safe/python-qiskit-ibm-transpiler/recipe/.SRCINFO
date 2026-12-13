@@ -1,0 +1,23 @@
+pkgbase = python-qiskit-ibm-transpiler
+	pkgdesc = A library to use the Qiskit Transpiler Service and the AI-powered transpiler passes
+	pkgver = 0.19.0
+	pkgrel = 1
+	url = https://github.com/Qiskit/qiskit-ibm-transpiler
+	arch = x86_64
+	license = Apache-2.0
+	checkdepends = python-pytest
+	makedepends = git
+	makedepends = python-build
+	makedepends = python-installer
+	makedepends = python-maturin
+	depends = python-backoff
+	depends = python-networkx
+	depends = python-pyaml
+	depends = python-qiskit
+	depends = python-qiskit-gym
+	depends = python-qiskit-qasm3-import
+	depends = python-requests
+	source = qiskit-ibm-transpiler::git+https://github.com/Qiskit/qiskit-ibm-transpiler.git#tag=0.19.0
+	b2sums = 750e49160a632745b0d3e6cfb59322b1820ff5c644ef485b97ee7c854df283794fdcf0073e3ae601eef56e3b98b3f44ea1069e9bc259a97d97dc3da43d7396a7
+
+pkgname = python-qiskit-ibm-transpiler

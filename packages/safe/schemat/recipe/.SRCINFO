@@ -1,0 +1,15 @@
+pkgbase = schemat
+	pkgdesc = Code formatter for Scheme, Lisp, and any S-expressions
+	pkgver = 0.5.16
+	pkgrel = 1
+	url = https://github.com/raviqqe/schemat
+	arch = x86_64
+	arch = aarch64
+	license = Unlicense
+	makedepends = cargo
+	depends = glibc
+	depends = libgcc
+	source = schemat-0.5.16.tar.gz::https://github.com/raviqqe/schemat/archive/v0.5.16.tar.gz
+	b2sums = 43d8feead251446e8324ab8745554a003aeca27d21d8e01d4e0deb49a9ccc34bb15cad3674537134f5542c1c1299ed341dea7c4ebf3918bb880e3f228e3b5aff
+
+pkgname = schemat

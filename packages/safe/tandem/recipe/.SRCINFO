@@ -1,0 +1,15 @@
+pkgbase = tandem
+	pkgdesc = Local-first CLI/TUI for human and agent project coordination
+	pkgver = 0.4.1
+	pkgrel = 1
+	url = https://github.com/Algorant/tandem
+	arch = x86_64
+	license = MIT
+	makedepends = cargo
+	depends = gcc-libs
+	depends = glibc
+	options = !debug
+	source = tandem-0.4.1.tar.gz::https://github.com/Algorant/tandem/archive/refs/tags/tandem-v0.4.1.tar.gz
+	sha256sums = d4251dc317296c047172bcea072d3ac459cfbbefb439fa7dda46279938d60142
+
+pkgname = tandem

@@ -1,0 +1,24 @@
+pkgbase = vfox-bin
+	pkgdesc = A cross-platform and extendable version manager with support for Java, Node.js, Golang, Python, Flutter, .NET & more.
+	pkgver = 1.1.1
+	pkgrel = 1
+	url = https://vfox.dev
+	arch = aarch64
+	arch = armv7h
+	arch = i686
+	arch = x86_64
+	license = Apache-2.0
+	depends = bash
+	optdepends = zsh
+	provides = vfox=1.1.1
+	conflicts = vfox
+	source_aarch64 = vfox-1.1.1-aarch64.rpm::https://github.com/version-fox/vfox/releases/download/v1.1.1/vfox_1.1.1_linux_aarch64.rpm
+	sha256sums_aarch64 = b50275e1166129d263e490608d7b92dbc40215f96c72c9f95a462d2482932dc3
+	source_armv7h = vfox-1.1.1-armv7h.rpm::https://github.com/version-fox/vfox/releases/download/v1.1.1/vfox_1.1.1_linux_armv7.rpm
+	sha256sums_armv7h = 3a20cd09dc1d2a08f7b46bae35b6c1e72d21afd2d2cedb2227a96388b6045815
+	source_i686 = vfox-1.1.1-i686.rpm::https://github.com/version-fox/vfox/releases/download/v1.1.1/vfox_1.1.1_linux_i386.rpm
+	sha256sums_i686 = ae06d256c1e98f93954e63faff01db11fdd2638e433ad36a21997e88b051166c
+	source_x86_64 = vfox-1.1.1-x86_64.rpm::https://github.com/version-fox/vfox/releases/download/v1.1.1/vfox_1.1.1_linux_x86_64.rpm
+	sha256sums_x86_64 = 66f4472e03728fc279c454b640383fd08d20eec751c51cdeabcf9535eab48b4d
+
+pkgname = vfox-bin

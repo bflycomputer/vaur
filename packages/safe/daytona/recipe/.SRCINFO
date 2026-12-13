@@ -1,0 +1,14 @@
+pkgbase = daytona
+	pkgdesc = The Open Source Dev Environment Manager.
+	pkgver = 0.190.0
+	pkgrel = 1
+	url = https://www.daytona.io/
+	arch = x86_64
+	license = Apache
+	makedepends = go
+	optdepends = docker
+	provides = daytona
+	source = daytona-v0.190.0.zip::https://github.com/daytonaio/daytona/archive/refs/tags/v0.190.0.zip
+	sha256sums = 29e65678f4db9ad7dc0fda8fd3316b5bfd54f9b240b6d911d23aaae5084d5319
+
+pkgname = daytona

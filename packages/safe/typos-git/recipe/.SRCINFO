@@ -1,0 +1,19 @@
+pkgbase = typos-git
+	pkgdesc = Source code spell checker
+	pkgver = 1.52.0.r2.g7cd4cdb2
+	pkgrel = 1
+	url = https://github.com/crate-ci/typos
+	arch = i686
+	arch = x86_64
+	license = Apache-2.0
+	license = MIT
+	makedepends = git
+	makedepends = cargo
+	depends = glibc
+	depends = libgcc
+	provides = typos=1.52.0.r2.g7cd4cdb2
+	conflicts = typos
+	source = git+https://github.com/crate-ci/typos.git
+	sha256sums = SKIP
+
+pkgname = typos-git

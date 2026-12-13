@@ -1,0 +1,16 @@
+pkgbase = quire
+	pkgdesc = Desktop document scanning application — scan, crop, export JPEG
+	pkgver = 0.1.0
+	pkgrel = 1
+	url = https://github.com/NebuPookins/quire
+	arch = x86_64
+	license = MIT
+	makedepends = go
+	makedepends = inkscape
+	depends = libglvnd
+	depends = libx11
+	depends = sane
+	source = quire-0.1.0.tar.gz::https://github.com/NebuPookins/quire/archive/refs/tags/v0.1.0.tar.gz
+	sha256sums = 804420389bf7b04722a44afbab9dbe2ecf3fa2cbec5e62758f270777b39e9b47
+
+pkgname = quire

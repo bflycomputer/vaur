@@ -1,0 +1,19 @@
+diff --git a/kauai/src/midistreamfluidsynth.cpp b/kauai/src/midistreamfluidsynth.cpp
+index 2cebd9c..7c27d41 100644
+--- a/kauai/src/midistreamfluidsynth.cpp
++++ b/kauai/src/midistreamfluidsynth.cpp
+@@ -169,8 +169,12 @@ bool FMS::_FInit(void)
+         ret = fluid_synth_sfload(_flsynth, stnSoundFontPath.Psz(), true);
+         if (ret == FLUID_FAILED)
+         {
+-            Bug("failed to load soundfont");
+-            goto LFail;
++            ret = fluid_synth_sfload(_flsynth, "/usr/share/soundfonts/FluidR3_GM.sf2", true);
++            if (ret == FLUID_FAILED)
++            {
++                Bug("failed to load soundfont");
++                goto LFail;
++            }
+         }
+    }
+

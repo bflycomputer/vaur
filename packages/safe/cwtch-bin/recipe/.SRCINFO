@@ -1,0 +1,20 @@
+pkgbase = cwtch-bin
+	pkgdesc = Decentralized, privacy-preserving, multi-party messaging protocol client (binary distribution)
+	pkgver = 1.17.2
+	pkgrel = 1
+	url = https://cwtch.im
+	arch = x86_64
+	license = MIT
+	depends = gtk3
+	depends = hicolor-icon-theme
+	depends = tor
+	optdepends = tor: use system tor instead of bundled (required by upstream deb)
+	provides = cwtch
+	conflicts = cwtch
+	conflicts = cwtch-git
+	conflicts = libcwtch-go
+	options = !strip
+	source_x86_64 = https://git.openprivacy.ca/cwtch.im/cwtch-ui/releases/download/v1.17.2/cwtch-1.17.2_amd64.deb
+	sha256sums_x86_64 = fc696cf2880738bab2ab9aaa0c871b1f134ed337d0f50c51da7cfb94be19daaf
+
+pkgname = cwtch-bin

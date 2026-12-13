@@ -1,0 +1,16 @@
+pkgbase = open-pha
+	pkgdesc = A comprehensive PHA, HAZOP and LOPA software solution from Kenexis
+	pkgver = 2.11.5
+	pkgrel = 1
+	url = https://www.kenexis.com/software/openpha/
+	arch = x86_64
+	license = custom:Commercial
+	depends = zlib
+	depends = fuse2
+	noextract = open-pha-2.11.5.AppImage
+	options = !strip
+	options = !debug
+	source_x86_64 = open-pha-2.11.5.AppImage::https://d22j4f41zcdpc.cloudfront.net/Open+PHA-2.11.5.AppImage
+	sha256sums_x86_64 = a6405afb85467b22a6d319efc92e9f0954af449b780523496861b8308fe8a99a
+
+pkgname = open-pha

@@ -1,0 +1,19 @@
+pkgbase = rustdesk-appimage
+	pkgdesc = Yet another remote desktop software, written in Rust. Works out of the box, no configuration required.
+	pkgver = 1.5.5
+	pkgrel = 1
+	url = https://github.com/rustdesk/rustdesk
+	arch = x86_64
+	arch = aarch64
+	license = AGPL-3.0-only
+	optdepends = libappindicator-gtk3: tray icon
+	optdepends = libayatana-appindicator: tray icon
+	provides = rustdesk
+	conflicts = rustdesk
+	options = !strip
+	source_x86_64 = rustdesk-1.5.5-1-x86_64.AppImage::https://github.com/rustdesk/rustdesk/releases/download/1.5.5/rustdesk-1.5.5-x86_64.AppImage
+	sha256sums_x86_64 = 9ba9e4f84956ddbe72199876d2b14380eadef4c604a0e6d203367c0a91a46df3
+	source_aarch64 = rustdesk-1.5.5-1-aarch64.AppImage::https://github.com/rustdesk/rustdesk/releases/download/1.5.5/rustdesk-1.5.5-aarch64.AppImage
+	sha256sums_aarch64 = 41f31ea10069d0dc86a8bf12014d59525508ff4af98706ccf24785c37e0a6555
+
+pkgname = rustdesk-appimage

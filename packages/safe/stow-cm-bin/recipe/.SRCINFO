@@ -1,0 +1,18 @@
+pkgbase = stow-cm-bin
+	pkgdesc = Config manager (gnu-stow like)
+	pkgver = 0.31.1
+	pkgrel = 1
+	url = https://github.com/someoneonsmile/stow-cm
+	arch = x86_64
+	arch = aarch64
+	license = GPL2
+	provides = stow-cm
+	conflicts = stow-cm
+	options = !strip
+	options = !debug
+	source_x86_64 = stow-cm-0.31.1-x86_64-linux-gnu.tar.gz::https://github.com/someoneonsmile/stow-cm/releases/download/v0.31.1/stow-cm-x86_64-linux-gnu.tar.gz
+	sha256sums_x86_64 = SKIP
+	source_aarch64 = stow-cm-0.31.1-aarch64-linux-gnu.tar.gz::https://github.com/someoneonsmile/stow-cm/releases/download/v0.31.1/stow-cm-aarch64-linux-gnu.tar.gz
+	sha256sums_aarch64 = SKIP
+
+pkgname = stow-cm-bin

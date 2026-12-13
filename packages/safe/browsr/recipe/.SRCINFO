@@ -1,0 +1,24 @@
+pkgbase = browsr
+	pkgdesc = TUI File Browser App
+	pkgver = 1.26.0
+	pkgrel = 1
+	url = https://github.com/juftin/browsr
+	arch = any
+	license = MIT
+	makedepends = python-build
+	makedepends = python-installer
+	makedepends = python-hatchling
+	makedepends = python-wheel
+	depends = python-art
+	depends = python-pandas
+	depends = python-rich-click
+	depends = python-rich-pixels
+	depends = python-textual-universal-directorytree
+	depends = python-pillow
+	depends = python-pymupdf
+	depends = python-pyperclip
+	optdepends = python-pyarrow
+	source = browsr-1.26.0.tar.gz::https://github.com/juftin/browsr/archive/v1.26.0.tar.gz
+	sha512sums = 0abbb0ae389d7d8737cf551254fb173112d2b024f62699965c0b7ed3ecafe63cd40b2fdb51de504f539a2b56e20e03252dcb2ac3fc1f76dac7334747b446f9df
+
+pkgname = browsr

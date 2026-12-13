@@ -1,0 +1,41 @@
+# Maintainer: taotieren <admin@taotieren.com>
+
+pkgname=python-spsdk-offline-signature-provider
+_name=${pkgname#python-}
+pkgver=0.2.4
+pkgrel=2
+pkgdesc="Offline Signature Provider for SPSDK."
+arch=(any)
+url="https://pypi.org/project/${_name}"
+license=(BSD-3-Clause)
+depends=(
+  python
+  # AUR
+  python-spsdk
+)
+makedepends=(
+  python-build
+  python-installer
+  python-setuptools
+  python-wheel
+)
+checkdepends=()
+optdepends=()
+groups=(spsdk-plugins)
+provides=(${_name})
+conflicts=(${_name})
+replaces=(${_name})
+_name=${_name//-/_}
+source=("${_name}-${pkgver}.tar.gz::https://files.pythonhosted.org/packages/source/${_name::1}/$_name/$_name-$pkgver.tar.gz")
+sha512sums=('d5c4173bf2eaafbae3d5e6d0d0dbf15cacddeb485877ebd0f509a6e362301cc172b51160fe2c32474a2d616b90c1869757f882ccea085360945f36ce9ad902a3')
+
+build() {
+  cd ${srcdir}/$_name-$pkgver
+  python -m build --wheel --no-isolation
+}
+
+package() {
+  cd ${srcdir}/$_name-$pkgver
+  python -m installer --destdir="$pkgdir" dist/*.whl
+  install -Dm644 LICENSE -t ${pkgdir}/usr/share/licenses/${pkgname}/
+}

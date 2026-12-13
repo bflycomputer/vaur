@@ -1,0 +1,17 @@
+pkgbase = perl-x11-guitest
+	pkgdesc = Provides GUI testing/interaction routines
+	pkgver = 0.29
+	pkgrel = 1
+	url = https://metacpan.org/release/X11-GUITest
+	arch = i686
+	arch = x86_64
+	license = GPL-2.0-or-later
+	makedepends = libxt
+	depends = perl
+	depends = libx11
+	depends = libxtst
+	options = !emptydirs
+	source = https://cpan.metacpan.org/authors/id/C/CT/CTRONDLP/X11-GUITest-0.29.tar.gz
+	sha256sums = 59f78085e48f7b0400cfcf82617de0f4c87514273951573fbe733b491befc5c5
+
+pkgname = perl-x11-guitest

@@ -1,0 +1,17 @@
+pkgbase = gnome-shell-extension-applications-overview-tooltip-git
+	pkgdesc = Shows a tooltip over applications icons on applications overview
+	pkgver = 24.r2.ged10d7b
+	pkgrel = 1
+	url = https://codeberg.org/RaphaelRochet/applications-overview-tooltip
+	arch = any
+	license = CC0-1.0
+	makedepends = git
+	makedepends = glib2
+	depends = dconf
+	depends = gnome-shell>=1:46
+	provides = gnome-shell-extension-applications-overview-tooltip
+	conflicts = gnome-shell-extension-applications-overview-tooltip
+	source = gnome-shell-extension-applications-overview-tooltip::git+https://codeberg.org/RaphaelRochet/applications-overview-tooltip.git
+	b2sums = SKIP
+
+pkgname = gnome-shell-extension-applications-overview-tooltip-git

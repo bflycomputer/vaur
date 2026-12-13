@@ -1,0 +1,18 @@
+pkgbase = filen-cli-bin
+	pkgdesc = The Filen CLI provides a set of useful tools for interacting with the cloud.
+	pkgver = 0.0.36
+	pkgrel = 1
+	url = https://github.com/FilenCloudDienste/filen-cli
+	arch = x86_64
+	arch = aarch64
+	license = AGPL3
+	provides = filen-cli
+	conflicts = filen-cli
+	conflicts = filen-cli-git
+	options = !strip
+	source_x86_64 = https://github.com/FilenCloudDienste/filen-cli/releases/download/v0.0.36/filen-cli-v0.0.36-linux-x64
+	sha256sums_x86_64 = be690d94d3310187dc7b4fe46b3e49becfb327c29ac64d49cfe73252c7c3c04a
+	source_aarch64 = https://github.com/FilenCloudDienste/filen-cli/releases/download/v0.0.36/filen-cli-v0.0.36-linux-arm64
+	sha256sums_aarch64 = fda28526b5d11f9e860eb1bce8a8069da30fe03ccb5b58d6558e0c24845cbca4
+
+pkgname = filen-cli-bin

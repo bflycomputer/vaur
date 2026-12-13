@@ -1,0 +1,22 @@
+pkgbase = zero-beat-bin
+	pkgdesc = Terminal music player for NetEase Cloud Music and Bilibili (prebuilt binary)
+	pkgver = 0.8.0
+	pkgrel = 1
+	url = https://github.com/Sheyiyuan/zero-beat
+	arch = x86_64
+	arch = aarch64
+	license = AGPL-3.0-only
+	depends = ffmpeg
+	depends = alsa-lib
+	depends = libpulse
+	provides = zero-beat
+	conflicts = zero-beat
+	conflicts = zero-beat-git
+	options = !strip
+	options = !debug
+	source_x86_64 = zero_0.8.0_linux_amd64.tar.gz::https://github.com/Sheyiyuan/zero-beat/releases/download/v0.8.0/zero_0.8.0_linux_amd64.tar.gz
+	sha256sums_x86_64 = bfc987cfa7a574db13b33882edfb62071f0b36aa1eb7f0eca647e828eab21ab7
+	source_aarch64 = zero_0.8.0_linux_arm64.tar.gz::https://github.com/Sheyiyuan/zero-beat/releases/download/v0.8.0/zero_0.8.0_linux_arm64.tar.gz
+	sha256sums_aarch64 = 803e0c83b123c0db20f3e4fd46bf1967d9736c9f163abd95a582e873650997e9
+
+pkgname = zero-beat-bin

@@ -1,0 +1,13 @@
+pkgbase = virtctl-bin
+	pkgdesc = Kubernetes Virtualization API and runtime in order to define and manage virtual machines (CLI)
+	pkgver = 1.10.0
+	pkgrel = 1
+	url = https://github.com/kubevirt/kubevirt
+	arch = x86_64
+	license = Apache
+	provides = virtctl
+	conflicts = virtctl
+	source = https://github.com/kubevirt/kubevirt/releases/download/v1.10.0/virtctl-v1.10.0-linux-amd64
+	sha512sums = 31a0f3ce6fe51ca0f0642d8a2723ccc097c34451a8775dc55bf214e9ef9d0335eaaf4ddced120957cab8591d947477514abcc71289acee9ff00a61f94c1e7c96
+
+pkgname = virtctl-bin

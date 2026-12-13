@@ -1,0 +1,24 @@
+pkgbase = ripwire-bin
+	pkgdesc = C++23 CLI and MCP server providing ranked repository context, blast radius, tests-to-run and quality deltas for AI agents
+	pkgver = 0.6.10
+	pkgrel = 1
+	url = https://github.com/redhat-et/ripwire
+	arch = x86_64
+	arch = aarch64
+	license = Apache-2.0
+	depends = glibc
+	depends = libgcc
+	depends = libstdc++
+	depends = bash
+	optdepends = git: remote repository cloning and Git history features
+	optdepends = jq: optional agent hook integration
+	provides = ripwire=0.6.10
+	conflicts = ripwire
+	options = !strip
+	options = !debug
+	source_x86_64 = ripwire-0.6.10-linux-x64.tar.gz::https://github.com/redhat-et/ripwire/releases/download/v0.6.10/ripwire-0.6.10-linux-x64.tar.gz
+	sha256sums_x86_64 = 84346e9d487d94c1021810ecb3169ae125bc15529d1662a3463070e851f3be87
+	source_aarch64 = ripwire-0.6.10-linux-arm64.tar.gz::https://github.com/redhat-et/ripwire/releases/download/v0.6.10/ripwire-0.6.10-linux-arm64.tar.gz
+	sha256sums_aarch64 = c30c28df31357b648d58d2796d64a5c63e5f1e71d0940bafd007b2dd7c8d15f2
+
+pkgname = ripwire-bin

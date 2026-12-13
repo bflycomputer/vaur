@@ -1,0 +1,24 @@
+pkgbase = yesplaymusic-bin
+	pkgdesc = A better-looking desktop music player for local files, media servers, and plugins.高颜值的桌面音乐播放器，音乐源由插件提供
+	pkgver = 3.1.1
+	pkgrel = 1
+	url = https://yesplaymusic.0xtangerine.com
+	arch = x86_64
+	license = GPL-3.0-or-later
+	depends = gtk3
+	provides = yesplaymusic=3.1.1
+	conflicts = yesplaymusic
+	conflicts = yesplaymusic-electron
+	conflicts = yesplaymusicosd-electron
+	conflicts = yesplaymusicosd-origin
+	conflicts = my-yesplaymusic
+	conflicts = r3play
+	conflicts = r3playx
+	source = yesplaymusic-3.1.1.tar.gz::https://github.com/qier222/YesPlayMusic/releases/download/v3.1.1/YesPlayMusic-3.1.1-linux-x64.tar.gz
+	source = LICENSE-3.1.1::https://raw.githubusercontent.com/qier222/YesPlayMusic/v3.1.1/LICENSE
+	source = yesplaymusic.sh
+	sha256sums = c22b46e276f0a776e8bd0f64da13500cbe3676cbc8ba965527b2ca66a554ddd5
+	sha256sums = 3972dc9744f6499f0f9b2dbf76696f2ae7ad8af9b23dde66d6af86c9dfb36986
+	sha256sums = d7002fa1a9ae60749490e982fa8a4f4622f7381b02559f5b014df033c0773a3c
+
+pkgname = yesplaymusic-bin

@@ -1,0 +1,24 @@
+pkgbase = fluxer-git
+	pkgdesc = A free and open source instant messaging and VoIP platform built for friends, groups, and communities.
+	pkgver = r192.a45693f
+	pkgrel = 1
+	url = https://fluxer.app/
+	arch = x86_64
+	arch = aarch64
+	license = AGPL-3.0-or-later
+	makedepends = git
+	makedepends = nodejs>=20
+	makedepends = electron39
+	makedepends = npm
+	makedepends = pnpm
+	makedepends = python
+	makedepends = rust
+	makedepends = clang
+	makedepends = libfido2
+	provides = fluxer
+	conflicts = fluxer
+	options = !lto
+	source = fluxer::git+https://github.com/fluxerapp/fluxer.git#branch=main
+	sha256sums = SKIP
+
+pkgname = fluxer-git

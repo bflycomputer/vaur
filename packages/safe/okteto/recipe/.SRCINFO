@@ -1,0 +1,15 @@
+pkgbase = okteto
+	pkgdesc = Build better applications by developing and testing your code directly in Kubernetes
+	pkgver = 3.26.0
+	pkgrel = 1
+	url = https://www.okteto.com
+	arch = aarch64
+	arch = x86_64
+	license = Apache-2.0
+	makedepends = go
+	depends = glibc
+	optdepends = kubectl
+	source = okteto-3.26.0.tar.gz::https://github.com/okteto/okteto/archive/refs/tags/3.26.0.tar.gz
+	sha256sums = b25aa17707bab24b6466ce4ad4b1a8ef8c0da028248ac68ea18e2cbc7febee99
+
+pkgname = okteto

@@ -1,0 +1,22 @@
+pkgbase = zulu-jdk-fx-bin
+	pkgdesc = Azul Zulu builds of OpenJDK are open source, TCK-tested and certified builds of OpenJDK.
+	pkgver = 27.0.1.0.3
+	pkgrel = 1
+	url = https://www.azul.com/downloads/
+	install = zulu-jdk-fx-bin.install
+	arch = x86_64
+	license = custom
+	depends = java-runtime-common>=3
+	depends = ca-certificates-utils
+	provides = java-environment=27
+	provides = java-environment-openjdk=27
+	provides = java-runtime-headless=27
+	provides = java-runtime-headless-openjdk=27
+	provides = java-runtime=27
+	provides = java-runtime-openjdk=27
+	provides = java-openjfx=27
+	options = !strip
+	source = https://cdn.azul.com/zulu/bin/zulu27.30.109-ca-fx-jdk27.0.1.0.3-linux_x64.tar.gz
+	sha256sums = d3c292cedfd0fed36454601916982b77a907fe95d97afc3e88669934a70e8fb6
+
+pkgname = zulu-jdk-fx-bin

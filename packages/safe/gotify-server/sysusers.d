@@ -1,2 +1,0 @@
-u gotify - -
-g gotify - -

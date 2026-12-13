@@ -1,0 +1,27 @@
+pkgbase = aimp
+	pkgdesc = Powerful free audio player, converter and tag editor (v6 Beta, Unstable)
+	pkgver = 6.00.3098
+	pkgrel = 1
+	url = https://www.aimp.ru
+	changelog = changelog
+	arch = x86_64
+	license = custom
+	depends = hicolor-icon-theme
+	depends = gtk3
+	depends = gdk-pixbuf2
+	depends = cairo
+	depends = pango
+	depends = sqlite
+	depends = libvorbis
+	depends = harfbuzz
+	optdepends = libappindicator: extend app-menu support
+	optdepends = opus-tools: audio codec support
+	optdepends = aimp-skins: external skins
+	provides = aimp
+	conflicts = aimp
+	source = https://aimp.ru/files/desktop/builds/aimp-6.00.3098rc1-1-x86_64.pkg.tar.zst
+	source = changelog
+	sha256sums = 74b9aa7190a35a176d3c35402d034aceb24bbcc624d530236b4f9cc77c924cc2
+	sha256sums = 70550e419cbf649cd9c78816f307d7438b8b56c32aa7d827ab621fb02e3ed6c7
+
+pkgname = aimp

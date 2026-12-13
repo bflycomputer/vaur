@@ -1,0 +1,21 @@
+pkgbase = proton-vpn-browser-extension
+	pkgdesc = Proton VPN browser extension
+	pkgver = 1.3.11
+	pkgrel = 1
+	url = https://protonvpn.com/
+	arch = any
+	license = GPL-3.0-only
+	makedepends = git
+	makedepends = npm
+	makedepends = zip
+	source = git+https://github.com/ProtonVPN/proton-vpn-browser-extension.git#commit=158d3971b5912ecf4984afcc1c0ce3180804a4fa
+	sha256sums = 4f3bfa5ab441f8ce32ba52cb71bd2e9ef5f43aa4a1956799c0de51b6b22226d0
+
+pkgname = firefox-extension-proton-vpn
+	pkgdesc = Proton VPN extension for Firefox
+	install = firefox-extension-proton-vpn.install
+	groups = firefox-addons
+
+pkgname = proton-vpn-browser-extension
+	pkgdesc = Proton VPN unpacked extension for Chromium compatible browsers
+	install = proton-vpn-browser-extension.install

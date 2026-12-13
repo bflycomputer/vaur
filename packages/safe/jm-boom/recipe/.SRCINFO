@@ -1,0 +1,27 @@
+pkgbase = jm-boom
+	pkgdesc = Cross-platform third-party JM comic client (Tauri desktop app, continued from ppxb/jm-boom)
+	pkgver = 0.4.7
+	pkgrel = 1
+	url = https://github.com/numb747/jm-boom
+	arch = x86_64
+	arch = aarch64
+	license = MIT
+	makedepends = bun
+	makedepends = cargo
+	depends = cairo
+	depends = dbus
+	depends = gcc-libs
+	depends = gdk-pixbuf2
+	depends = glib2
+	depends = glibc
+	depends = gtk3
+	depends = hicolor-icon-theme
+	depends = libsoup3
+	depends = webkit2gtk-4.1
+	options = !lto
+	source = jm-boom-0.4.7.tar.gz::https://github.com/numb747/jm-boom/archive/refs/tags/v0.4.7.tar.gz
+	source = jm-boom.desktop
+	sha256sums = 27817c71d63ae18d2672d60649faee37e2387ac3a9cdf0851ecd46c5709e440e
+	sha256sums = 60fa5fb473a42cf9b0e428c56bf568d06d9a65012210aca3cd8a2173867671f3
+
+pkgname = jm-boom

@@ -1,0 +1,5 @@
+[weaviate]
+source = "git"
+git = "https://github.com/weaviate/weaviate.git"
+prefix = "v"
+include_regex = "v[\\d\\.]+\\d"

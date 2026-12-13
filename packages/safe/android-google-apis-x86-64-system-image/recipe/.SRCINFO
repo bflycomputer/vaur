@@ -1,0 +1,20 @@
+pkgbase = android-google-apis-x86-64-system-image
+	pkgdesc = Android with Google APIs x86_64 Atom System Image, latest API
+	pkgver = 37.0_r08
+	pkgrel = 1
+	url = https://software.intel.com/en-us/android/tools
+	arch = any
+	license = LicenseRef-custom
+	provides = android-google-apis-x86-64-system-image-37.0
+	conflicts = android-google-apis-x86-64-system-image-37.0
+	options = !strip
+	options = !debug
+	source = https://dl.google.com/android/repository/sys-img/google_apis/x86_64-37.0_r08.zip
+	source = package.xml
+	sha256sums = 75ed072b88f9bb7edde0e3d22427deddbdad8be168b058a79269b55de40f6f25
+	sha256sums = eaa32c775da3293e3c995bb98819b9bddaad7787ff3c3708911cea745ea72724
+
+pkgname = android-google-apis-x86-64-system-image
+	depends = android-platform
+	optdepends = qemu
+	optdepends = libvirt

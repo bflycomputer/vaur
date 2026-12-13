@@ -1,0 +1,25 @@
+pkgbase = qownnotes
+	pkgdesc = Plain-text file markdown note taking with Nextcloud/ownCloud integration
+	pkgver = 26.12.9
+	pkgrel = 1
+	url = https://www.qownnotes.org/
+	arch = i686
+	arch = x86_64
+	arch = armv7h
+	arch = aarch64
+	groups = qownnotes
+	license = GPL2
+	makedepends = qt6-tools
+	makedepends = cmake
+	depends = qt6-base
+	depends = qt6-svg
+	depends = qt6-declarative
+	depends = qt6-websockets
+	depends = aspell
+	depends = botan
+	depends = libgit2
+	depends = libsecret
+	source = https://github.com/pbek/QOwnNotes/releases/download/v26.12.9/qownnotes-26.12.9.tar.xz
+	sha256sums = ARCHIVE-SHA256
+
+pkgname = qownnotes

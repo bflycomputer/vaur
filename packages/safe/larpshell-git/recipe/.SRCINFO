@@ -1,0 +1,19 @@
+pkgbase = larpshell-git
+	pkgdesc = Convert natural language to shell commands using an LLM
+	pkgver = r244.fc41c1e
+	pkgrel = 1
+	url = https://github.com/uwuclxdy/larpshell
+	arch = x86_64
+	license = GPL-3.0-or-later
+	makedepends = cargo
+	makedepends = git
+	depends = gcc-libs
+	depends = glibc
+	provides = larpshell
+	conflicts = larpshell
+	options = !lto
+	options = !debug
+	source = larpshell-git::git+https://github.com/uwuclxdy/larpshell.git#branch=mommy
+	sha256sums = SKIP
+
+pkgname = larpshell-git

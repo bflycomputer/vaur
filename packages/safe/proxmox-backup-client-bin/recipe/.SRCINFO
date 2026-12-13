@@ -1,0 +1,21 @@
+pkgbase = proxmox-backup-client-bin
+	pkgdesc = Client for Proxmox Backup Server (binary release from Debian)
+	pkgver = 4.2.14_1
+	pkgrel = 1
+	url = https://pbs.proxmox.com
+	arch = x86_64
+	license = AGPL-3.0-or-later
+	makedepends = patchelf>=0.18.0
+	depends = acl>=2.2.23
+	depends = fuse3>=3.2.3
+	depends = openssl>=3.0.0
+	depends = zstd>=1.5.2
+	depends = libgcc>=15.2.1
+	depends = glibc>=2.27
+	conflicts = proxmox-backup-client
+	options = !strip
+	options = !emptydirs
+	source_x86_64 = https://download.proxmox.com/debian/pbs-client/dists/trixie/test/binary-amd64/proxmox-backup-client_4.2.14-1_amd64.deb
+	sha512sums_x86_64 = f1ec2b6a93087469e7b0493bafa22a419aea3085bdd8593911516eb4503bd224b5aabb71dd14e12033de94fd92d367f7ba71cbc22b9cba03c0aa0dd75b6a8832
+
+pkgname = proxmox-backup-client-bin

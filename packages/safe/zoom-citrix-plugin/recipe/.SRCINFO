@@ -1,0 +1,14 @@
+pkgbase = zoom-citrix-plugin
+	pkgdesc = Zoom VDI Citrix plugin
+	pkgver = 7.2.10
+	pkgrel = 1
+	url = https://support.zoom.us/hc/en-us/articles/4415057249549-VDI-releases-and-downloads
+	install = zoom-citrix-plugin.install
+	arch = x86_64
+	license = custom
+	depends = icaclient
+	replaces = zoomcitrixplugin
+	source = https://zoom.us/download/vdi/7.2.10.27220/zoomvdi-universal-plugin-centos_7.2.10.rpm
+	sha512sums = 716f4c88df59bc10f62c4466173823ca5945faef7cf89870a504cd22f5fa9e63ca4b4c4d7dcbe19cdb74a4f74882edaa70888d4f674692c53194db57d6d4f6d8
+
+pkgname = zoom-citrix-plugin

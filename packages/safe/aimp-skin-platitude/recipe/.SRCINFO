@@ -1,0 +1,17 @@
+pkgbase = aimp-skin-platitude
+	pkgdesc = AIMP skin: Platitude 2013-10-21 (by kestiq)
+	pkgver = 20261014
+	pkgrel = 1
+	url = https://github.com/badcast/aimpskins
+	arch = any
+	license = custom
+	groups = AIMP_Skins
+	makedepends = libarchive
+	depends = aimp
+	noextract = aimp-skin-platitude-409.archive
+	options = !strip
+	options = !debug
+	source = aimp-skin-platitude-409.archive::https://aimp.ru/?do=catalog.download&id=409
+	sha256sums = SKIP
+
+pkgname = aimp-skin-platitude

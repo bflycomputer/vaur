@@ -1,0 +1,24 @@
+pkgbase = subtitles-contact-sheet-qt
+	pkgdesc = Create subtitles/video contact sheets, previews, small animations, screenshots and thumbnails
+	pkgver = 1.22
+	pkgrel = 1
+	url = https://vongoob9.gitlab.io/subtitles_contact_sheet_qt
+	arch = x86_64
+	license = GPL-3.0-or-later
+	makedepends = pandoc-cli
+	depends = qt6-base
+	depends = ffmpeg
+	optdepends = ttf-dejavu: default font for scs
+	conflicts = subtitles-contact-sheet-qt-cli-git
+	conflicts = subtitles-contact-sheet-qt-gui-git
+	source = subtitles_contact_sheet_qt-1.22.tar.gz::https://gitlab.com/vongooB9/subtitles_contact_sheet_qt/-/archive/1.22/subtitles_contact_sheet_qt-1.22.tar.gz
+	b2sums = d9b2cdb20d4286ae2a4f95c87fa9b27b09acab5b012d59a893be34f38b13b96a0e4b2a9852bb7a7bd79eff773b40efdcdea7b255914bbfd53d67b47ff3590f2d
+
+pkgname = subtitles-contact-sheet-qt-cli
+	pkgdesc = Create subtitles/video contact sheets, previews, small animations, screenshots and thumbnails (CLI)
+
+pkgname = subtitles-contact-sheet-qt-gui
+	pkgdesc = Create subtitles/video contact sheets, previews, small animations, screenshots and thumbnails (Qt GUI)
+	depends = qt6-base
+	depends = ffmpeg
+	depends = subtitles-contact-sheet-qt-cli

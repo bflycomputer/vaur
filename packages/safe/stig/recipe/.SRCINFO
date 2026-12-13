@@ -1,0 +1,25 @@
+pkgbase = stig
+	pkgdesc = TUI and CLI client for the Transmission daemon
+	pkgver = 0.14.2a0
+	pkgrel = 1
+	url = https://github.com/rndusr/stig
+	arch = any
+	license = GPL-3.0-or-later
+	makedepends = python-setuptools
+	depends = python
+	depends = python-urwid
+	depends = python-urwidtrees
+	depends = python-aiohttp
+	depends = python-pyxdg
+	depends = python-blinker
+	depends = python-natsort
+	depends = python-async-timeout
+	optdepends = python-pprofile: profiling
+	optdepends = python-setproctitle: prettifies the process name
+	optdepends = python-aiohttp-socks: proxy support
+	provides = stig
+	conflicts = stig-git
+	source = stig-0.14.2a0.tar.gz::https://github.com/rndusr/stig/archive/v0.14.2a0.tar.gz
+	b2sums = f48147769c46cd3c5f2acb8d0027faeaa5306ab4b39d58938175dafe01e479027dd590ce759f882c7bba039ca48801503b42c4d4dc28a99232c9bd8c597efab4
+
+pkgname = stig

@@ -1,0 +1,21 @@
+pkgbase = wev-git
+	pkgdesc = A tool for debugging wayland events on a Wayland window, analagous to the X11 tool xev
+	pkgver = 1.1.0.r1.gb09b664
+	pkgrel = 1
+	url = https://git.sr.ht/~sircmpwn/wev
+	arch = i686
+	arch = x86_64
+	arch = armv6h
+	arch = armv7h
+	license = MIT
+	makedepends = git
+	makedepends = scdoc
+	makedepends = wayland-protocols
+	depends = wayland
+	depends = libxkbcommon
+	provides = wev
+	conflicts = wev
+	source = wev-git::git+https://git.sr.ht/~sircmpwn/wev
+	sha256sums = SKIP
+
+pkgname = wev-git

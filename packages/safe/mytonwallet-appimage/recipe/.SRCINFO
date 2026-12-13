@@ -1,0 +1,14 @@
+pkgbase = mytonwallet-appimage
+	pkgdesc = Feature rich TON wallet
+	pkgver = 26.11.8
+	pkgrel = 2
+	url = https://mytonwallet.io/
+	arch = x86_64
+	depends = fuse2
+	provides = mytonwallet
+	conflicts = mytonwallet
+	options = !strip
+	source = https://github.com/mytonwallet-org/mytonwallet/releases/download/v26.11.8/MyWallet-x86_64.AppImage
+	sha256sums = 60f5c35f5a1e69d070f19b80ca88f49156fb6058f51c94e55608a919c059ba3b
+
+pkgname = mytonwallet-appimage

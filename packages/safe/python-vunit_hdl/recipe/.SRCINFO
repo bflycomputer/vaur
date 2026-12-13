@@ -1,0 +1,21 @@
+pkgbase = python-vunit_hdl
+	pkgdesc = Unit Testing Framework for VHDL/SystemVerilog
+	pkgver = 4.7.1
+	pkgrel = 1
+	url = https://github.com/vunit/vunit
+	arch = any
+	license = MPL2
+	makedepends = python-build
+	makedepends = python-installer
+	makedepends = python-setuptools
+	makedepends = python-setuptools-scm
+	makedepends = python-wheel
+	depends = python-colorama
+	optdepends = ghdl: VHDL simulator
+	optdepends = nvc: VHDL simulator
+	source = python-vunit_hdl-4.7.1.tar.gz::https://files.pythonhosted.org/packages/source/v/vunit_hdl/vunit_hdl-4.7.1.tar.gz
+	source = python-vunit_hdl-fix-install.diff
+	sha256sums = 3a6f0e19eaa1e79899676aa4cdce95ec8f649002362c4458c3e0412d0f7d0912
+	sha256sums = a914037dc44c47dc8f4c64f5559f1f2bfec418acdf812714321fd48ddb99498d
+
+pkgname = python-vunit_hdl

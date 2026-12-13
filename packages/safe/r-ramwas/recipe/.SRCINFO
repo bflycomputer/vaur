@@ -1,0 +1,25 @@
+pkgbase = r-ramwas
+	pkgdesc = Fast Methylome-Wide Association Study Pipeline for Enrichment Platforms
+	pkgver = 1.37.0
+	pkgrel = 1
+	url = https://bioconductor.org/packages/ramwas
+	arch = x86_64
+	license = LGPL
+	depends = r
+	depends = r-biocgenerics
+	depends = r-biomart
+	depends = r-biostrings
+	depends = r-digest
+	depends = r-filematrix
+	depends = r-genomicalignments
+	depends = r-glmnet
+	depends = r-rsamtools
+	optdepends = r-biocstyle
+	optdepends = r-bsgenome.ecoli.ncbi.20080805
+	optdepends = r-knitr
+	optdepends = r-pander
+	optdepends = r-rmarkdown
+	source = https://bioconductor.org/packages/release/bioc/src/contrib/ramwas_1.37.0.tar.gz
+	sha256sums = f61144a479dbbd418e2eb7ed233f033abb3d12546790e2b4791841f850c89d3e
+
+pkgname = r-ramwas

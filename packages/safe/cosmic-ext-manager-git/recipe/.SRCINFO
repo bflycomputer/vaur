@@ -1,0 +1,26 @@
+pkgbase = cosmic-ext-manager-git
+	pkgdesc = DEPRECATED: renamed to cosmic-applet-manager-git
+	pkgver = 0.1.1
+	pkgrel = 2
+	url = https://github.com/kevinRForshey/CosmicExtensionManager
+	arch = x86_64
+	arch = aarch64
+	license = Apache-2.0
+	makedepends = cargo
+	makedepends = just
+	makedepends = git
+	makedepends = pkgconf
+	depends = git
+	depends = just
+	depends = rust
+	depends = libxkbcommon
+	depends = wayland
+	depends = vulkan-icd-loader
+	depends = fontconfig
+	provides = cosmic-ext-manager
+	conflicts = cosmic-ext-manager
+	options = !lto
+	source = cosmic-ext-manager::git+https://github.com/kevinRForshey/CosmicExtensionManager.git
+	sha256sums = SKIP
+
+pkgname = cosmic-ext-manager-git

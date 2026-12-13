@@ -1,8 +1,0 @@
-post_install() {
-    echo ">>> To allow non-root freeze/thaw (including btop & Node.js/copilot) with CRIU, run:"
-    echo ">>>   sudo setcap cap_checkpoint_restore,cap_sys_ptrace,cap_sys_admin,cap_dac_read_search+eip /usr/bin/criu"
-}
-
-post_upgrade() {
-    post_install
-}

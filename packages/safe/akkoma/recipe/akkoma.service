@@ -1,0 +1,31 @@
+[Unit]
+Description=Akkoma social network
+Wants=postgresql.service nginx.service
+After=network.target postgresql.service nginx.service
+
+[Service]
+KillMode=process
+Restart=on-failure
+
+User=akkoma
+
+Environment="PLEROMA_CONFIG_PATH=/etc/akkoma/config.exs"
+Environment="HOME=/opt/akkoma"
+WorkingDirectory=/opt/akkoma
+ReadWritePaths=/opt/akkoma
+StateDirectory=akkoma
+
+ExecStart=/opt/akkoma/bin/pleroma start
+ExecStop=/opt/akkoma/bin/pleroma stop
+
+ExecSearchPath=/usr/bin:/usr/bin/vendor_perl
+
+PrivateTmp=true
+ProtectHome=true
+ProtectSystem=strict
+PrivateDevices=true
+NoNewPrivileges=true
+CapabilityBoundingSet=~CAP_SYS_ADMIN
+
+[Install]
+WantedBy=multi-user.target
