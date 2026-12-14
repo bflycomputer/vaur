@@ -21,6 +21,9 @@ const size = (table: Table): number => table.at.length - 1
 
 const entry = (table: Table, index: number): string => table.bytes.toString('utf8', table.at[index], table.at[index + 1])
 
+const inflate = (table: Table, index: number) =>
+  inflateRawSync(table.bytes.subarray(table.at[index], table.at[index + 1]))
+
 function find(table: Table, text: string): number {
   const key = Buffer.from(text)
   let low = 0
@@ -46,10 +49,11 @@ function holder(table: Table, position: number): number {
   return low
 }
 
-function containing(table: Table, arg: string): number[] {
+function containing(table: Table, arg: string, wildcards = true): number[] {
   const hits: number[] = []
+  if (!arg) return hits
   const pattern = lower(arg)
-  if (/[%_]/.test(pattern)) {
+  if (wildcards && /[%_]/.test(pattern)) {
     const wanted = like(`%${pattern}%`)
     for (let index = 0; index < size(table); index++) if (wanted.test(entry(table, index))) hits.push(index)
     return hits
@@ -67,10 +71,12 @@ function containing(table: Table, arg: string): number[] {
 
 export class Lookup {
   readonly generation: number
-  private readonly group: number
+  readonly group: number
+  readonly site?: Site
   private readonly rows: Table
   private readonly names: Table
   private readonly owners: Uint32Array
+  private nameIndex?: Uint32Array
   private readonly descriptions: Table
   private readonly keys: Table
   private readonly spans: Uint32Array
@@ -99,6 +105,9 @@ export class Lookup {
     this.links = words('links')
     this.bases = table('bases')
     this.heads = bytes('heads')
+    if (header.sections['site.scores']) {
+      this.site = new Site(this, bytes('site.scores'), table('site.details'), table('site.unsafe'))
+    }
   }
 
   private linked(kind: string, value: string): number[] {
@@ -122,13 +131,40 @@ export class Lookup {
     return [...new Set(found)].sort((a, b) => a - b)
   }
 
+  matching(query: string): number[] {
+    const matches = new Uint8Array(this.owners.length)
+    for (const index of containing(this.names, query, false)) matches[this.owners[index]!] = 1
+    for (const index of containing(this.descriptions, query, false)) matches[index] = 1
+    const found: number[] = []
+    for (let i = 0; i < matches.length; i++) if (matches[i]) found.push(i)
+    return found
+  }
+
+  requiredBy(name: string, provides: string[]): string[] {
+    const names = new Set([name, ...provides.map((value) => value.replace(/[<>=].*$/, ''))])
+    const found = new Set<number>()
+    for (const value of names) for (const row of this.linked('depends', value)) found.add(row)
+    if (!found.size) return []
+    // Reverse the name-to-row index once so even large dependency lists need no row inflation.
+    if (!this.nameIndex) {
+      const indices = new Uint32Array(this.owners.length)
+      this.owners.forEach((row, index) => { indices[row] = index })
+      this.nameIndex = indices
+    }
+    const index = this.nameIndex
+    const self = lower(name)
+    return [...found].sort((a, b) => a - b)
+      .map((row) => entry(this.names, index[row]!))
+      .filter((other) => other !== self)
+  }
+
   read(packages: number[], column: 0 | 1): string[] {
     let group = -1
     let lines = Buffer.alloc(0)
     return packages.map((index) => {
       if (Math.floor(index / this.group) !== group) {
         group = Math.floor(index / this.group)
-        lines = inflateRawSync(this.rows.bytes.subarray(this.rows.at[group], this.rows.at[group + 1]))
+        lines = inflate(this.rows, group)
       }
       let start = 0
       for (let skipped = index % this.group; skipped > 0; skipped--) start = lines.indexOf(10, start) + 1
@@ -152,5 +188,105 @@ export class Lookup {
   head(base: string): string | null {
     const index = find(this.bases, base)
     return index < 0 ? null : this.heads.toString('hex', index * 20, index * 20 + 20)
+  }
+}
+
+interface Brief {
+  Name: string
+  Description: string | null
+  Version: string | null
+  Maintainer: string | null
+  NumVotes: number | null
+  Popularity: number | null
+  LastModified: number | null
+}
+
+interface Detail extends Brief {
+  PackageBase: string
+  Submitter: string | null
+  FirstSubmitted: number | null
+  URL: string | null
+  License: string[]
+  Depends?: string[]
+  OptDepends?: string[]
+  Provides?: string[]
+  Score: number | null
+  ReviewedBy: string[]
+  Findings: string[]
+  Sources: string[]
+  CommitAuthor: string | null
+}
+
+const PAGE_SIZE = 50
+
+function row(pkg: Brief, status: 'safe' | 'unsafe', risk: number | null) {
+  return {
+    name: pkg.Name, description: pkg.Description ?? '', version: pkg.Version,
+    maintainer: pkg.Maintainer, votes: pkg.NumVotes, popularity: pkg.Popularity,
+    lastUpdated: pkg.LastModified, status, risk,
+  }
+}
+
+class Site {
+  private readonly lookup: Lookup
+  private readonly scores: Buffer
+  private readonly details: Table
+  private readonly unsafe: Table
+  private removed?: Detail[]
+
+  constructor(lookup: Lookup, scores: Buffer, details: Table, unsafe: Table) {
+    this.lookup = lookup
+    this.scores = scores
+    this.details = details
+    this.unsafe = unsafe
+  }
+
+  private unsafePackages(): Detail[] {
+    if (this.removed) return this.removed
+    const packages: Detail[] = []
+    for (let i = 0; i < size(this.unsafe); i++) {
+      for (const line of inflate(this.unsafe, i).toString().split('\n')) packages.push(JSON.parse(line))
+    }
+    this.removed = packages
+    return packages
+  }
+
+  list(query: string, status: 'safe' | 'unsafe', requested: number) {
+    const unsafe = status === 'unsafe' ? this.unsafePackages().filter((pkg) =>
+      !query || lower(pkg.Name).includes(query) || lower(pkg.Description ?? '').includes(query)) : null
+    const safe = status === 'safe' && query ? this.lookup.matching(query) : null
+    const total = unsafe?.length ?? safe?.length ?? this.scores.length
+    const pages = Math.max(1, Math.ceil(total / PAGE_SIZE))
+    const page = Math.min(requested, pages)
+    const start = (page - 1) * PAGE_SIZE
+    const end = Math.min(start + PAGE_SIZE, total)
+    if (unsafe) {
+      const rows = unsafe.slice(start, end).map((pkg) => row(pkg, status, pkg.Score))
+      return { rows, total, page, pages }
+    }
+    const indices = safe?.slice(start, end) ?? Array.from({ length: end - start }, (_, i) => start + i)
+    const rows = this.lookup.read(indices, 0).map((line, i) => row(JSON.parse(line), status, this.scores[indices[i]!] || null))
+    return { rows, total, page, pages }
+  }
+
+  get(name: string) {
+    const [index] = this.lookup.named([name])
+    let pkg: Detail | undefined
+    if (index === undefined) {
+      const key = lower(name)
+      pkg = this.unsafePackages().find((item) => lower(item.Name) === key)
+      if (!pkg) return null
+    } else {
+      const group = Math.floor(index / this.lookup.group)
+      const metadata = inflate(this.details, group).toString().split('\n')[index % this.lookup.group]!
+      pkg = { ...JSON.parse(this.lookup.read([index], 1)[0]!), ...JSON.parse(metadata) } as Detail
+    }
+    return {
+      ...row(pkg, index === undefined ? 'unsafe' : 'safe', pkg.Score),
+      base: pkg.PackageBase, submitter: pkg.Submitter, firstSubmitted: pkg.FirstSubmitted,
+      upstreamUrl: pkg.URL, licenses: pkg.License, depends: pkg.Depends ?? [], optDepends: pkg.OptDepends ?? [],
+      requiredBy: this.lookup.requiredBy(pkg.Name, pkg.Provides ?? []),
+      commitAuthor: pkg.CommitAuthor, sources: pkg.Sources, reviewedBy: pkg.ReviewedBy, findings: pkg.Findings,
+    }
   }
 }

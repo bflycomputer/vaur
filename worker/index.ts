@@ -271,6 +271,32 @@ async function refresh(env: Store, ctx: ExecutionContext, origin: string): Promi
   }
 }
 
+async function packages(params: URLSearchParams, encoded?: string): Promise<Response> {
+  const status = params.get('status') ?? 'safe'
+  const page = integer(params.get('page') ?? '1')
+  if (status !== 'safe' && status !== 'unsafe') return Response.json({ error: 'Invalid status' }, { status: 400 })
+  if (!page || page < 1 || !Number.isSafeInteger(page)) return Response.json({ error: 'Invalid page' }, { status: 400 })
+  let name: string | undefined
+  if (encoded) {
+    try {
+      name = decodeURIComponent(encoded)
+    } catch {
+      return Response.json({ error: 'Invalid package name' }, { status: 400 })
+    }
+    if (name.includes('/')) return Response.json({ error: 'Invalid package name' }, { status: 400 })
+  }
+
+  await loading.catch(() => {})
+  if (!lookup?.site) {
+    return Response.json({ error: 'Package catalogue unavailable' }, {
+      status: 503, headers: { 'Retry-After': String(CHECK / 1000), 'Cache-Control': 'no-store' },
+    })
+  }
+  const result = name ? lookup.site.get(name) : lookup.site.list(lower(params.get('q')?.trim() ?? ''), status, page)
+  if (!result) return Response.json({ error: 'Package not found' }, { status: 404 })
+  return Response.json(result, { headers: { 'Server-Timing': 'memory' + load } })
+}
+
 export default {
   async fetch(request: Request, bindings: Env, ctx: ExecutionContext): Promise<Response> {
     const url = new URL(request.url)
@@ -288,6 +314,9 @@ export default {
     if (!['GET', 'HEAD', 'POST'].includes(request.method)) return text('method not allowed\n', 405)
     if (/^\/rpc(\.php)?\/?$/.test(path) || RPC_PATH.test(path)) return rpc(request, env, url)
     if (request.method === 'POST') return text('method not allowed\n', 405)
+
+    const site = path.match(/^\/api\/packages(?:\/([^/]+))?\/?$/)
+    if (site) return packages(url.searchParams, site[1])
 
     if (path === '/state.json') {
       return Response.json({ generation: await generation(env) }, { headers: { 'Cache-Control': 'no-store' } })
