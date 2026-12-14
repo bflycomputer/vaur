@@ -11,6 +11,11 @@ import uuid
 from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
 
+if __package__:
+    from . import srcinfo
+else:
+    import srcinfo
+
 ROOT = Path(__file__).resolve().parents[1]
 STAGE = Path('/var/tmp/vr')
 MODEL = 'claude-mythos-5-2'
@@ -90,10 +95,10 @@ def review(run, prompt, name):
     shutil.rmtree(home, ignore_errors=True)
     source = next(p for p in [run / 'pkgbuilds' / name, *(ROOT / 'packages' / group / name / 'recipe'
                                                            for group in ('unsafe', 'safe'))] if p.is_dir())
-    info = dict(line.strip().split(' = ', 1) for line in (source / '.SRCINFO').read_text().splitlines()
-                if ' = ' in line)
-    epoch = info.get('epoch', '0')
-    version = ('' if epoch == '0' else epoch + ':') + info['pkgver'] + '-' + info['pkgrel']
+    base, _ = srcinfo.parse_srcinfo((source / '.SRCINFO').read_text(errors='replace'))
+    version = srcinfo.version(base)
+    if version is None:
+        raise ValueError('missing or ambiguous .SRCINFO version')
     shutil.copytree(source, package, symlinks=True)
     (scratch / 'tmp').mkdir(parents=True)
     clean = dict(PATH=os.environ['PATH'], HOME=str(Path.home()), LANG='C.UTF-8', TMPDIR=str(scratch / 'tmp'))
@@ -187,14 +192,15 @@ def main(run_name, names, concurrency):
         list(pool.map(work, pending))
     print('after', json.dumps(log_usage(run, 'after')['limits']), flush=True)
 
-    versions = {r['package']: r['version'] for r in csv.DictReader((ROOT / 'runs.csv').open())}
     records = [json.loads(p.read_text()) for p in sorted((run / 'responses').glob('*.json'))]
     with (run / 'verdicts.csv').open('w', newline='') as f:
         writer = csv.writer(f, lineterminator='\n')
         writer.writerow(['package', 'version', 'danger score', 'model', 'reasoning depth', 'prompt', 'safe'])
         for r in records:
-            writer.writerow([r['package'], r.get('version') or versions[r['package']], r['danger_score'], MODEL, EFFORT, LABEL,
-                             str(r['safe']).lower()])
+            if not r.get('version'):
+                print('Skipping verdict without a recorded version:', r['package'], file=sys.stderr)
+                continue
+            writer.writerow([r['package'], r['version'], r['danger_score'], MODEL, EFFORT, LABEL, str(r['safe']).lower()])
     total = dict(requests=0, input=0, output=0, thinking=0, cache_read=0, write_5m=0, write_1h=0)
     for r in records:
         for key in total:

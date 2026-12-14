@@ -3,6 +3,11 @@ import re
 import sys
 from pathlib import Path
 
+if __package__:
+    from . import srcinfo as metadata
+else:
+    import srcinfo as metadata
+
 PACKAGES = Path(__file__).resolve().parents[1] / 'packages'
 CHECKSUMS = ('b2sums', 'sha512sums', 'sha384sums', 'sha256sums', 'sha224sums', 'sha1sums', 'md5sums', 'cksums')
 VCS = re.compile(r'^(git|hg|svn|bzr|fossil)\+|^git://')
@@ -13,10 +18,8 @@ SKIP_IN_RECIPE = re.compile(r'^\s*\w+sums(?:_\w+)?=\([^)]*SKIP', re.M)
 
 def parse(srcinfo):
     fields = {}
-    for line in srcinfo.splitlines():
-        key, separator, value = line.strip().partition(' = ')
-        if separator:
-            fields.setdefault(key, []).append(value)
+    for key, value in metadata.fields(srcinfo):
+        fields.setdefault(key, []).append(value)
     return fields
 
 
@@ -45,13 +48,14 @@ def uncommented(text):
 
 
 def status(name, srcinfo, pkgbuild):
-    sources = list(remote_sources(parse(srcinfo)))
+    fields = parse(srcinfo)
+    sources = list(remote_sources(fields))
     unpinned = [url for url, checksummed in sources if not is_pinned(url, checksummed)]
     if name.endswith('-git'):
         return 'git', unpinned
     if unpinned:
         return 'unpinned', unpinned
-    if SKIP_IN_RECIPE.search(uncommented(pkgbuild)) and ' = SKIP' not in srcinfo:
+    if SKIP_IN_RECIPE.search(uncommented(pkgbuild)) and not any('SKIP' in values for values in fields.values()):
         return 'mismatch', []
     return ('pinned' if sources else 'local'), []
 

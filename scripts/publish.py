@@ -14,6 +14,11 @@ import urllib.request
 import zlib
 from pathlib import Path
 
+if __package__:
+    from .srcinfo import parse_srcinfo, version
+else:
+    from srcinfo import parse_srcinfo, version
+
 ROOT = Path(__file__).resolve().parents[1]
 WORK = ROOT / 'local' / 'publish'
 MIRROR = WORK / 'aur-commits.git'
@@ -139,24 +144,6 @@ def synthesize(raw, tree, parent):
     return b'\n'.join(lines) + b'\n\n' + message
 
 
-def parse_srcinfo(text):
-    base, packages, current = {}, {}, None
-    for line in text.splitlines():
-        key, separator, value = line.partition('=')
-        key, value = key.strip(), value.strip()
-        if not separator or key.startswith('#'):
-            continue
-        if key == 'pkgbase':
-            current = base
-        elif key == 'pkgname':
-            current = packages.setdefault(value, {})
-        elif current is not None:
-            current.setdefault(key, [])
-            if value:
-                current[key].append(value)
-    return base, list(packages.items())
-
-
 def recipe_fields(base, package):
     def field(key):
         return package[key] if key in package else base.get(key, [])
@@ -169,10 +156,10 @@ def recipe_fields(base, package):
             values = [v.split(': ', 1)[0].rstrip(':').strip() for v in values]
         return list(dict.fromkeys(values))
 
-    epoch = field('epoch')
-    version = f"{field('pkgver')[0]}-{field('pkgrel')[0]}"
+    ver = version(base)
+    if ver is None: return None
     fields = {
-        'Version': f'{epoch[0]}:{version}' if epoch else version,
+        'Version': ver,
         'Description': (field('pkgdesc') or [None])[0],
         'URL': (field('url') or [None])[0],
     }
@@ -202,10 +189,13 @@ def recipe_entries(repo, dump, base, tree, at_tip):
         if not entry or entry['PackageBase'] != base:
             missing.append(name)
             continue
-        try:
-            entries.append(entry if at_tip else merged(entry, recipe_fields(fields, package)))
-        except IndexError:
-            missing.append(name)
+        if not at_tip:
+            overrides = recipe_fields(fields, package)
+            if overrides is None:
+                missing.append(name)
+                continue
+            entry = merged(entry, overrides)
+        entries.append(entry)
     return entries, missing
 
 
