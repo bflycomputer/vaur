@@ -9,6 +9,7 @@ import shutil
 import sqlite3
 import struct
 import subprocess
+import tomllib
 import urllib.error
 import urllib.request
 import zlib
@@ -110,14 +111,56 @@ class Store:
 
 
 def recipe_trees(listing):
-    trees = {}
+    trees, reviews = {}, {}
     for entry in listing.split(b'\0'):
-        if entry:
-            meta, path = entry.split(b'\t', 1)
-            parts = os.fsdecode(path).split('/')
-            if len(parts) == 4 and parts[3] == 'recipe':
-                trees[parts[2]] = meta.split()[2].decode()
-    return trees
+        if not entry:
+            continue
+        meta, path = entry.split(b'\t', 1)
+        parts = path.split(b'/', 3)
+        if len(parts) != 4 or parts[3] not in (b'recipe', b'review.toml'):
+            continue
+        mode, _, sha = meta.split()
+        base = os.fsdecode(parts[2])
+        if parts[3] == b'recipe' and mode == b'040000':
+            trees[base] = sha.decode()
+        elif parts[3] == b'review.toml' and mode in (b'100644', b'100755'):
+            reviews[base] = sha.decode()
+        else:
+            raise ValueError(f'Unexpected file mode for {os.fsdecode(path)}')
+    if trees.keys() != reviews.keys():
+        raise ValueError(f'Unpaired recipes and reviews: {sorted(trees.keys() ^ reviews.keys())}')
+    return {base: (tree, reviews[base]) for base, tree in trees.items()}
+
+
+def read_review(body):
+    review = tomllib.loads(body.decode())
+    if unknown := review.keys() - {'score', 'reviewed_by', 'findings'}:
+        raise ValueError(f'unknown keys: {sorted(unknown)}')
+    score = review.get('score')
+    if score is not None and (type(score) is not int or not 1 <= score <= 10):
+        raise ValueError('score must be an integer from 1 to 10')
+    reviewers = review.get('reviewed_by')
+    findings = review.get('findings', [])
+    for key, items in (('reviewed_by', reviewers), ('findings', findings)):
+        if not isinstance(items, list) or not all(isinstance(s, str) and s.strip() for s in items):
+            raise ValueError(f'{key} must be a list of nonempty strings')
+    if not reviewers:
+        raise ValueError('reviewed_by must not be empty')
+    return {'Score': score, 'ReviewedBy': reviewers, 'Findings': findings}
+
+
+def reviewed_recipes(repo, revision, status):
+    # Read the recipe tree and its sibling review from the same Git snapshot.
+    trees = recipe_trees(subprocess.check_output([
+        'git', '-C', str(ROOT), 'ls-tree', '-r', '-t', '-z', revision, f'packages/{status}/']))
+    parsed = {}
+    for base, (tree, sha) in sorted(trees.items()):
+        if sha not in parsed:
+            try:
+                parsed[sha] = read_review(repo.get(sha)[2])
+            except ValueError as error:
+                raise ValueError(f'packages/{status}/{base}/review.toml: {error}') from error
+        yield base, tree, parsed[sha]
 
 
 def upstream(mirror, base, tree):
@@ -156,10 +199,8 @@ def recipe_fields(base, package):
             values = [v.split(': ', 1)[0].rstrip(':').strip() for v in values]
         return list(dict.fromkeys(values))
 
-    ver = version(base)
-    if ver is None: return None
     fields = {
-        'Version': ver,
+        'Version': version(base),
         'Description': (field('pkgdesc') or [None])[0],
         'URL': (field('url') or [None])[0],
     }
@@ -180,9 +221,13 @@ def merged(entry, fields):
     return result
 
 
-def recipe_entries(repo, dump, base, tree, at_tip):
+def read_recipe(repo, tree):
     srcinfo = repo.get(f'{tree}:.SRCINFO')
-    fields, packages = parse_srcinfo(srcinfo[2].decode(errors='replace')) if srcinfo else ({}, [])
+    return parse_srcinfo(srcinfo[2].decode(errors='replace')) if srcinfo else ({}, [])
+
+
+def recipe_entries(dump, base, recipe, at_tip):
+    fields, packages = recipe
     entries, missing = [], []
     for name, package in packages:
         entry = dump.get(name)
@@ -191,12 +236,52 @@ def recipe_entries(repo, dump, base, tree, at_tip):
             continue
         if not at_tip:
             overrides = recipe_fields(fields, package)
-            if overrides is None:
+            if not overrides['Version']:
                 missing.append(name)
                 continue
             entry = merged(entry, overrides)
         entries.append(entry)
     return entries, missing
+
+
+def site_metadata(review, fields, commit):
+    # Only the display name from the matching upstream commit is public here.
+    author = re.search(rb'^author ([^\n<]*)<', commit.partition(b'\n\n')[0], re.M)
+    name = author[1].decode(errors='replace').strip() if author else None
+    sources = [v for k, values in fields.items() if k == 'source' or k.startswith('source_') for v in values]
+    return {**review, 'CommitAuthor': name or None, 'Sources': list(dict.fromkeys(sources))}
+
+
+def unsafe_entries(repo, mirror, revision, dump, safe_names):
+    # Removed packages can outlive their upstream branch and dump entry.
+    entries, owners, skipped, repeated = {}, {}, [], set()
+    for base, tree, review in reviewed_recipes(repo, revision, 'unsafe'):
+        found = upstream(mirror, base, tree)
+        fields, packages = read_recipe(repo, tree)
+        if not packages:
+            skipped.append(base + ' (no package names)')
+            continue
+        metadata = site_metadata(review, fields, found[1] if found else b'')
+        for name, package in packages:
+            if fold(name) in owners:
+                repeated.add(fold(name))
+                continue
+            owners[fold(name)] = name
+            entry = dump.get(name, {})
+            if entry.get('PackageBase') != base:
+                entry = {}
+            upstream_fields = {k: entry.get(k) for k in (
+                'Maintainer', 'Submitter', 'NumVotes', 'Popularity', 'FirstSubmitted', 'LastModified')}
+            entries[name] = {
+                'Name': name, 'PackageBase': base, **upstream_fields,
+                **recipe_fields(fields, package), **metadata,
+            }
+    if overlap := sorted(name for name in safe_names if fold(name) in owners):
+        raise ValueError(f'Packages in both safe and unsafe: {overlap}')
+    for key in sorted(repeated):
+        del entries[owners[key]]
+        skipped.append(owners[key] + ' (in several unsafe bases)')
+    return entries, skipped
 
 
 def compact(value):
@@ -259,7 +344,12 @@ def fold(text):
     return (text or '').encode().lower()
 
 
-def pack(db, path, generation):
+def grouped(lines):
+    return table([zlib.compress(b'\n'.join(lines[start:start + GROUP]), 9, wbits=-15)
+                  for start in range(0, len(lines), GROUP)])
+
+
+def pack(db, path, generation, *, site, unsafe):
     rows = db.execute('SELECT name, brief, info, descr, maintainer, submitter FROM main.pkg ORDER BY name COLLATE BINARY').fetchall()
     position = {name: index for index, (name, *_) in enumerate(rows)}
     lines = [f'{brief}\t{info}'.encode() for _, brief, info, *_ in rows]
@@ -275,8 +365,7 @@ def pack(db, path, generation):
     bases = sorted((name.encode(), head) for name, head in db.execute('SELECT name, head FROM main.base'))
 
     sections = {}
-    sections['rows'], sections['rows.at'] = table(
-        [zlib.compress(b'\n'.join(lines[start:start + GROUP]), 9, wbits=-15) for start in range(0, len(lines), GROUP)])
+    sections['rows'], sections['rows.at'] = grouped(lines)
     sections['names'], sections['names.at'] = table([fold(rows[index][0]) for index in owners])
     sections['owners'] = words(owners)
     sections['descriptions'], sections['descriptions.at'] = table([fold(descr) for _, _, _, descr, *_ in rows])
@@ -285,6 +374,15 @@ def pack(db, path, generation):
     sections['links'] = words([index for key in keys for index in sorted(links[key])])
     sections['bases'], sections['bases.at'] = table([name for name, _ in bases])
     sections['heads'] = b''.join(bytes.fromhex(head) for _, head in bases)
+
+    # Both safe sections follow RPC row order. Lists need only the score byte
+    # (0 = unscored).
+    sections['site.scores'] = bytes(site[name]['Score'] or 0 for name in position)
+    sections['site.details'], sections['site.details.at'] = grouped(
+        [compact(site[name]).encode() for name in position])
+    # Unsafe rows stand alone. They have no indices in the installable tables.
+    sections['site.unsafe'], sections['site.unsafe.at'] = grouped(
+        [compact(unsafe[name]).encode() for name in sorted(unsafe)])
 
     layout, offset = {}, 0
     for name, data in sections.items():
@@ -332,14 +430,16 @@ def build():
     known = len(store.shas)
 
     entries, unmatched, nometa, counts = [], [], [], {'new': 0, 'updated': 0, 'unchanged': 0}
-    listing = subprocess.check_output(['git', '-C', str(ROOT), 'ls-tree', '-d', '-r', '-z', 'HEAD', 'packages/safe/'])
-    for base, tree in sorted(recipe_trees(listing).items()):
+    revision = subprocess.check_output(['git', '-C', str(ROOT), 'rev-parse', 'HEAD'], text=True).strip()
+    site = {}
+    for base, tree, review in reviewed_recipes(repo, revision, 'safe'):
         found = upstream(mirror, base, tree)
         if not found:
             unmatched.append(base)
             continue
         commit, raw, at_tip = found
-        named, missing = recipe_entries(repo, dump, base, tree, at_tip)
+        recipe = read_recipe(repo, tree)
+        named, missing = recipe_entries(dump, base, recipe, at_tip)
         nometa += missing
         if not named:
             nometa.append(base + ' (whole package base)')
@@ -353,10 +453,13 @@ def build():
             counts['unchanged'] += 1
         last[base] = (head, tree)
         db.execute('INSERT INTO base VALUES (?, ?, ?, ?)', (base, head, tree, commit))
+        metadata = site_metadata(review, recipe[0], raw)
         for entry in named:
             insert_package(db, base, entry)
+            site[entry['Name']] = metadata
         entries += named
 
+    unsafe, unsafe_skipped = unsafe_entries(repo, mirror, revision, dump, site.keys())
     db.executemany('INSERT INTO last VALUES (?, ?, ?)', ((n, h, t) for n, (h, t) in last.items()))
     db.executemany('INSERT INTO obj VALUES (?)', ((sha,) for sha in store.shas))
     db.commit()
@@ -364,14 +467,15 @@ def build():
         for statement in statements(db):
             handle.write(statement + '\n')
     removed = [n for n, in db.execute('SELECT name FROM old.base EXCEPT SELECT name FROM main.base')]
-    pack(db, OUT / 'lookup' / str(previous + 1), previous + 1)
+    pack(db, OUT / 'lookup' / str(previous + 1), previous + 1, site=site, unsafe=unsafe)
     db.close()
     with open(OUT / 'db.sqlite', 'rb') as source, gzip.open(OUT / 'state.sqlite.gz', 'wb', compresslevel=6) as target:
         shutil.copyfileobj(source, target)
     write_archives(entries)
 
     report = {'previous_generation': previous, 'generation': previous + 1, **counts, 'removed': removed,
-              'packages': len(entries), 'objects': len(store.shas) - known, 'unmatched': unmatched, 'nometa': nometa}
+              'packages': len(entries), 'unsafe_packages': len(unsafe), 'unsafe_skipped': unsafe_skipped,
+              'objects': len(store.shas) - known, 'unmatched': unmatched, 'nometa': nometa}
     (OUT / 'report.json').write_text(json.dumps(report, indent=1))
     for key, value in report.items():
         print(f'{key}: {len(value) if isinstance(value, list) else value}')
