@@ -363,6 +363,17 @@ def grouped(lines):
                   for start in range(0, len(lines), GROUP)])
 
 
+def sort_orders(entries):
+    columns = {'votes': [], 'popularity': [], 'score': []}
+    for entry in entries:
+        columns['votes'].append(entry.get('NumVotes'))
+        columns['popularity'].append(entry.get('Popularity'))
+        columns['score'].append(entry.get('Score'))
+    # Input is in name order, so ties stay alphabetical. Missing values sort first.
+    for key, values in columns.items():
+        yield key, words(sorted(range(len(values)), key=lambda i: (values[i] is not None, values[i])))
+
+
 def pack(db, path, generation, *, unsafe):
     rows = db.execute('SELECT name, brief, info, descr, maintainer, submitter FROM main.pkg ORDER BY name COLLATE BINARY').fetchall()
     position = {name: index for index, (name, *_) in enumerate(rows)}
@@ -390,8 +401,12 @@ def pack(db, path, generation, *, unsafe):
     sections['heads'] = b''.join(bytes.fromhex(head) for _, head in bases)
 
     # Unsafe rows stand alone. They have no indices in the installable tables.
-    sections['unsafe'], sections['unsafe.at'] = grouped(
-        [compact(unsafe[name]).encode() for name in sorted(unsafe)])
+    removed = [unsafe[name] for name in sorted(unsafe)]
+    sections['unsafe'], sections['unsafe.at'] = grouped([compact(entry).encode() for entry in removed])
+    for key, order in sort_orders(json.loads(row[1]) for row in rows):
+        sections[f'safe.{key}'] = order
+    for key, order in sort_orders(removed):
+        sections[f'unsafe.{key}'] = order
 
     layout, offset = {}, 0
     for name, data in sections.items():
