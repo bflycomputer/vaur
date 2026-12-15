@@ -243,11 +243,15 @@ async function plain(env: Store, base: string, path: string): Promise<Uint8Array
   return blob && blob.kind === 'blob' ? blob.body : null
 }
 
-async function recipe(env: Store, tip: string | null) {
+async function recipe(env: Store, ctx: ExecutionContext, origin: string, tip: string): Promise<Response> {
+  const key = new Request(`${origin}/recipe/${tip}`)
+  const cached = await caches.default.match(key)
+  if (cached) return cached
   const decode = (bytes: Uint8Array): string => new TextDecoder().decode(bytes)
-  const commit = tip ? await gitObject(env, tip) : null
-  const header = commit ? decode(commit.body).split('\n\n', 1)[0] ?? '' : ''
-  const tree = commit && await gitObject(env, header.slice(5, 45))
+  const commit = await gitObject(env, tip)
+  if (commit?.kind !== 'commit') return text('not found\n', 404, { 'Cache-Control': 'no-store' })
+  const header = decode(commit.body).split('\n\n', 1)[0] ?? ''
+  const tree = await gitObject(env, header.slice(5, 45))
   const file = async (name: string): Promise<string | null> => {
     const sha = tree?.kind === 'tree' ? child(tree.body, name) : null
     const blob = sha ? await gitObject(env, sha) : null
@@ -255,11 +259,15 @@ async function recipe(env: Store, tip: string | null) {
   }
   const [PKGBUILD, srcinfo] = await Promise.all([file('PKGBUILD'), file('.SRCINFO')])
   const sources = Array.from((srcinfo ?? '').matchAll(/^[ \t]*source(?:_\w+)?[ \t]*=[ \t]*(.*\S)/gm), (found) => found[1]!)
-  return {
+  const result = {
     PKGBUILD,
     Sources: srcinfo === null ? null : [...new Set(sources)],
     CommitAuthor: /^author ([^<\n]*)</m.exec(header)?.[1]?.trim() || null,
   }
+  const complete = PKGBUILD !== null && srcinfo !== null
+  const response = Response.json(result, { headers: { 'Cache-Control': complete ? IMMUTABLE : 'no-store' } })
+  if (complete) ctx.waitUntil(caches.default.put(key, response.clone()))
+  return response
 }
 
 async function generation(env: Store): Promise<number> {
@@ -291,7 +299,7 @@ async function refresh(env: Store, ctx: ExecutionContext, origin: string): Promi
   }
 }
 
-async function packages(env: Store, params: URLSearchParams, encoded?: string): Promise<Response> {
+async function packages(params: URLSearchParams, encoded?: string): Promise<Response> {
   const status = params.get('status') ?? 'safe'
   const page = integer(params.get('page') ?? '1')
   if (status !== 'safe' && status !== 'unsafe') return Response.json({ error: 'Invalid status' }, { status: 400 })
@@ -317,11 +325,8 @@ async function packages(env: Store, params: URLSearchParams, encoded?: string): 
   if (!name) return Response.json(data.catalog.list(lower(params.get('q')?.trim() ?? ''), status, page), { headers })
   const found = data.catalog.get(name)
   if (!found) return Response.json({ error: 'Package not found' }, { status: 404 })
-  const unavailable = { PKGBUILD: null, Sources: null, CommitAuthor: null }
-  const extra = !params.has('recipe') ? {}
-    : found.Status === 'unsafe' ? { PKGBUILD: null }
-    : await recipe(env, data.head(found.PackageBase)).catch(() => unavailable)
-  return Response.json({ ...found, ...extra }, { headers })
+  const Commit = found.Status === 'safe' ? data.head(found.PackageBase) : null
+  return Response.json({ ...found, Commit }, { headers })
 }
 
 export default {
@@ -333,6 +338,11 @@ export default {
       BUCKET: bindings.BUCKET,
       data: lookup,
     }
+    const pinned = path.match(/^\/api\/recipes\/([0-9a-f]{40})$/)
+    if (pinned?.[1] && (request.method === 'GET' || request.method === 'HEAD')) {
+      return recipe(env, ctx, url.origin, pinned[1]).catch(() =>
+        text('recipe unavailable\n', 503, { 'Cache-Control': 'no-store' }))
+    }
     if (Date.now() >= due) {
       due = Date.now() + CHECK
       loading = refresh(env, ctx, url.origin)
@@ -343,7 +353,7 @@ export default {
     if (request.method === 'POST') return text('method not allowed\n', 405)
 
     const route = path.match(/^\/api\/packages(?:\/([^/]+))?\/?$/)
-    if (route) return packages(env, url.searchParams, route[1])
+    if (route) return packages(url.searchParams, route[1])
 
     if (path === '/state.json') {
       return Response.json({ generation: await generation(env) }, { headers: { 'Cache-Control': 'no-store' } })
