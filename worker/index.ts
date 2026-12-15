@@ -265,11 +265,7 @@ async function recipe(env: Store, ctx: ExecutionContext, origin: string, tip: st
   }
   const [PKGBUILD, srcinfo] = await Promise.all([file('PKGBUILD'), file('.SRCINFO')])
   const sources = Array.from((srcinfo ?? '').matchAll(/^[ \t]*source(?:_\w+)?[ \t]*=[ \t]*(.*\S)/gm), (found) => found[1]!)
-  const result = {
-    PKGBUILD,
-    Sources: srcinfo === null ? null : [...new Set(sources)],
-    CommitAuthor: /^author ([^<\n]*)</m.exec(header)?.[1]?.trim() || null,
-  }
+  const result = { PKGBUILD, Sources: srcinfo === null ? null : [...new Set(sources)] }
   const complete = PKGBUILD !== null && srcinfo !== null
   const response = Response.json(result, { headers: { 'Cache-Control': complete ? IMMUTABLE : 'no-store' } })
   if (complete) ctx.waitUntil(caches.default.put(key, response.clone()))
