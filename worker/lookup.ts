@@ -105,7 +105,10 @@ export class Lookup {
     this.links = words('links')
     this.bases = table('bases')
     this.heads = bytes('heads')
-    if (header.sections.unsafe) this.catalog = new Catalog(this, size(this.names), table('unsafe'))
+    if (header.sections.unsafe) {
+      this.catalog = new Catalog(this, size(this.names), table('unsafe'),
+        (name) => header.sections[name] ? words(name) : undefined)
+    }
   }
 
   private linked(kind: string, value: string): number[] {
@@ -129,10 +132,15 @@ export class Lookup {
     return [...new Set(found)].sort((a, b) => a - b)
   }
 
-  matching(query: string): number[] {
+  matching(query: string, order?: Uint32Array): number[] {
     const matches = new Uint8Array(this.owners.length)
     for (const index of containing(this.names, query, false)) matches[this.owners[index]!] = 1
     for (const index of containing(this.descriptions, query, false)) matches[index] = 1
+    const found: number[] = []
+    if (order) {
+      for (const index of order) if (matches[index]) found.push(index)
+      return found
+    }
     const key = Buffer.from(query)
     let low = 0
     let high = size(this.names)
@@ -141,7 +149,6 @@ export class Lookup {
       if (this.names.bytes.compare(key, 0, key.length, this.names.at[middle], this.names.at[middle + 1]) < 0) low = middle + 1
       else high = middle
     }
-    const found: number[] = []
     for (; low < size(this.names) && entry(this.names, low).startsWith(query); low++) {
       found.push(this.owners[low]!)
       matches[this.owners[low]!] = 0
@@ -211,16 +218,22 @@ interface Package {
 
 const PAGE_SIZE = 50
 
+export const SORTS = ['votes', 'popularity', 'score'] as const
+type Sort = typeof SORTS[number]
+type SortOrder = (name: string) => Uint32Array | undefined
+
 class Catalog {
   private readonly lookup: Lookup
   private readonly safeCount: number
   private readonly unsafe: Table
   private removed?: Package[]
+  private readonly order: SortOrder
 
-  constructor(lookup: Lookup, safeCount: number, unsafe: Table) {
+  constructor(lookup: Lookup, safeCount: number, unsafe: Table, order: SortOrder) {
     this.lookup = lookup
     this.safeCount = safeCount
     this.unsafe = unsafe
+    this.order = order
   }
 
   private unsafePackages(): Package[] {
@@ -233,20 +246,33 @@ class Catalog {
     return packages
   }
 
-  list(query: string, status: 'safe' | 'unsafe', requested: number) {
-    const starts = (pkg: Package): number => Number(lower(pkg.Name).startsWith(query))
-    const unsafe = status === 'unsafe' ? this.unsafePackages().filter((pkg) =>
-      !query || lower(pkg.Name).includes(query) || lower(pkg.Description ?? '').includes(query))
-      .sort((a, b) => starts(b) - starts(a)) : null
-    const safe = status === 'safe' && query ? this.lookup.matching(query) : null
-    const total = unsafe?.length ?? safe?.length ?? this.safeCount
+  private matchingUnsafe(query: string, order?: Uint32Array): number[] {
+    const packages = this.unsafePackages()
+    const matches = (index: number) => {
+      const pkg = packages[index]!
+      return lower(pkg.Name).includes(query) || lower(pkg.Description ?? '').includes(query)
+    }
+    if (order) return Array.from(order).filter(matches)
+    const starts = (index: number) => Number(lower(packages[index]!.Name).startsWith(query))
+    return packages.map((_, index) => index).filter(matches).sort((a, b) => starts(b) - starts(a))
+  }
+
+  list(query: string, status: 'safe' | 'unsafe', requested: number, sort?: Sort, descending = false) {
+    const order = sort ? this.order(`${status}.${sort}`) : undefined
+    const unsafe = status === 'unsafe' ? this.unsafePackages() : null
+    const matches = !query ? order : unsafe ? this.matchingUnsafe(query, order) : this.lookup.matching(query, order)
+    const total = matches?.length ?? unsafe?.length ?? this.safeCount
     const pages = Math.max(1, Math.ceil(total / PAGE_SIZE))
     const page = Math.min(requested, pages)
     const start = (page - 1) * PAGE_SIZE
     const end = Math.min(start + PAGE_SIZE, total)
-    const indices = safe?.slice(start, end) ?? Array.from({ length: end - start }, (_, i) => start + i)
+    const indices = Array.from({ length: end - start }, (_, i) =>
+      matches?.[order && descending ? total - 1 - start - i : start + i] ?? start + i)
     const found: Package[] = unsafe
-      ? unsafe.slice(start, end).map(({ PKGBUILD: _, ...pkg }) => pkg)
+      ? indices.map((index) => {
+          const { PKGBUILD: _, ...pkg } = unsafe[index]!
+          return pkg
+        })
       : this.lookup.read(indices, 0).map((line) => JSON.parse(line))
     return { rows: found.map((pkg) => ({ ...pkg, Status: status })), total, page, pages }
   }

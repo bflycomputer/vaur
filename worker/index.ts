@@ -1,7 +1,7 @@
 import { Buffer } from 'node:buffer'
 import { createHash } from 'node:crypto'
 import { inflateSync } from 'node:zlib'
-import { Lookup, lower } from './lookup.ts'
+import { Lookup, lower, SORTS } from './lookup.ts'
 
 interface Env {
   DB: D1Database
@@ -357,6 +357,10 @@ async function packages(params: URLSearchParams, encoded?: string): Promise<Resp
   const page = integer(params.get('page') ?? '1')
   if (status !== 'safe' && status !== 'unsafe') return Response.json({ error: 'Invalid status' }, { status: 400 })
   if (!page || page < 1 || !Number.isSafeInteger(page)) return Response.json({ error: 'Invalid page' }, { status: 400 })
+  const sort = SORTS.find((key) => key === params.get('sort'))
+  const order = params.get('order') ?? 'desc'
+  if (params.has('sort') && !sort) return Response.json({ error: 'Invalid sort' }, { status: 400 })
+  if (order !== 'asc' && order !== 'desc') return Response.json({ error: 'Invalid order' }, { status: 400 })
   let name: string | undefined
   if (encoded) {
     try {
@@ -375,7 +379,10 @@ async function packages(params: URLSearchParams, encoded?: string): Promise<Resp
     })
   }
   const headers = { 'Server-Timing': 'memory' + load }
-  if (!name) return Response.json(data.catalog.list(lower(params.get('q')?.trim() ?? ''), status, page), { headers })
+  if (!name) {
+    const query = lower(params.get('q')?.trim() ?? '')
+    return Response.json(data.catalog.list(query, status, page, sort, order === 'desc'), { headers })
+  }
   const found = data.catalog.get(name)
   if (!found) return Response.json({ error: 'Package not found' }, { status: 404 })
   const Commit = found.Status === 'safe' ? data.head(found.PackageBase) : null
