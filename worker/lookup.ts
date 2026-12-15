@@ -206,6 +206,7 @@ interface Package {
   PackageBase: string
   Description: string | null
   Provides?: string[]
+  PKGBUILD?: string | null
 }
 
 const PAGE_SIZE = 50
@@ -244,7 +245,9 @@ class Catalog {
     const start = (page - 1) * PAGE_SIZE
     const end = Math.min(start + PAGE_SIZE, total)
     const indices = safe?.slice(start, end) ?? Array.from({ length: end - start }, (_, i) => start + i)
-    const found: Package[] = unsafe?.slice(start, end) ?? this.lookup.read(indices, 0).map((line) => JSON.parse(line))
+    const found: Package[] = unsafe
+      ? unsafe.slice(start, end).map(({ PKGBUILD: _, ...pkg }) => pkg)
+      : this.lookup.read(indices, 0).map((line) => JSON.parse(line))
     return { rows: found.map((pkg) => ({ ...pkg, Status: status })), total, page, pages }
   }
 

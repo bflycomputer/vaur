@@ -83,7 +83,8 @@ def tree_entries(body):
     pos = 0
     while pos < len(body):
         end = body.index(b'\0', pos)
-        yield body[pos:end].split(b' ', 1)[0], body[end + 1:end + 21].hex()
+        mode, name = body[pos:end].split(b' ', 1)
+        yield mode, name, body[end + 1:end + 21].hex()
         pos = end + 21
 
 
@@ -105,7 +106,7 @@ class Store:
             return
         _, kind, body = self.repo.get(sha)
         if kind == 'tree':
-            for mode, child in tree_entries(body):
+            for mode, _, child in tree_entries(body):
                 if mode != b'160000':
                     self.export(child)
         self.put(kind, body)
@@ -258,6 +259,13 @@ def recipe_entries(dump, base, recipe, at_tip):
     return entries, missing
 
 
+def read_pkgbuild(repo, tree):
+    for mode, name, sha in tree_entries(repo.get(tree)[2]):
+        if name == b'PKGBUILD' and mode in (b'100644', b'100755'):
+            return repo.get(sha)[2].decode(errors='replace')
+    return None
+
+
 def unsafe_entries(repo, revision, dump, safe_names):
     # Removed packages can outlive their upstream branch and dump entry.
     entries, owners, skipped, repeated = {}, {}, [], set()
@@ -266,6 +274,7 @@ def unsafe_entries(repo, revision, dump, safe_names):
         if not packages:
             skipped.append(base + ' (no package names)')
             continue
+        pkgbuild = read_pkgbuild(repo, tree)
         sources = [v for k, values in fields.items() if k == 'source' or k.startswith('source_') for v in values]
         for name, package in packages:
             if fold(name) in owners:
@@ -279,7 +288,7 @@ def unsafe_entries(repo, revision, dump, safe_names):
                 'Maintainer', 'Submitter', 'NumVotes', 'Popularity', 'FirstSubmitted', 'LastModified')}
             entries[name] = {
                 'Name': name, 'PackageBase': base, **upstream_fields,
-                **recipe_fields(fields, package), **review, 'Sources': list(dict.fromkeys(sources)),
+                **recipe_fields(fields, package), **review, 'Sources': list(dict.fromkeys(sources)), 'PKGBUILD': pkgbuild,
             }
     if overlap := sorted(name for name in safe_names if fold(name) in owners):
         raise ValueError(f'Packages in both safe and unsafe: {overlap}')
