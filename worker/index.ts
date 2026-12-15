@@ -33,6 +33,12 @@ class RpcError extends Error {}
 const text = (body: BodyInit | null, status = 200, headers: Record<string, string> = {}): Response =>
   new Response(body, { status, headers: { 'Content-Type': 'text/plain; charset=UTF-8', ...headers } })
 
+function shared(found: Response): Response {
+  const response = new Response(found.body, found)
+  response.headers.set('Access-Control-Allow-Origin', '*')
+  return response
+}
+
 const hex = (bytes: Uint8Array): string => [...bytes].map((b) => b.toString(16).padStart(2, '0')).join('')
 
 const rows = <T>(env: Store, sql: string, ...args: unknown[]): Promise<T[]> =>
@@ -340,8 +346,8 @@ export default {
     }
     const pinned = path.match(/^\/api\/recipes\/([0-9a-f]{40})$/)
     if (pinned?.[1] && (request.method === 'GET' || request.method === 'HEAD')) {
-      return recipe(env, ctx, url.origin, pinned[1]).catch(() =>
-        text('recipe unavailable\n', 503, { 'Cache-Control': 'no-store' }))
+      return shared(await recipe(env, ctx, url.origin, pinned[1]).catch(() =>
+        text('recipe unavailable\n', 503, { 'Cache-Control': 'no-store' })))
     }
     if (Date.now() >= due) {
       due = Date.now() + CHECK
@@ -353,7 +359,7 @@ export default {
     if (request.method === 'POST') return text('method not allowed\n', 405)
 
     const route = path.match(/^\/api\/packages(?:\/([^/]+))?\/?$/)
-    if (route) return packages(url.searchParams, route[1])
+    if (route) return shared(await packages(url.searchParams, route[1]))
 
     if (path === '/state.json') {
       return Response.json({ generation: await generation(env) }, { headers: { 'Cache-Control': 'no-store' } })
