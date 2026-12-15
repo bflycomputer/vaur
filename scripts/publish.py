@@ -51,7 +51,7 @@ LISTS = {
     'Replaces': 'replaces', 'Groups': 'groups', 'License': 'license',
 }
 SEARCHED = {**LISTS, 'Keywords': 'keywords', 'CoMaintainers': 'comaintainers'}
-EXTENDED = (*SEARCHED, 'Submitter')
+EXTENDED = (*SEARCHED, 'ReviewedBy', 'Findings')
 CONDITION = re.compile('[<>=]')
 GROUP = 16
 
@@ -244,12 +244,12 @@ def recipe_entries(dump, base, recipe, at_tip):
     return entries, missing
 
 
-def site_metadata(review, fields, commit):
+def recipe_details(fields, commit):
     # Only the display name from the matching upstream commit is public here.
     author = re.search(rb'^author ([^\n<]*)<', commit.partition(b'\n\n')[0], re.M)
     name = author[1].decode(errors='replace').strip() if author else None
     sources = [v for k, values in fields.items() if k == 'source' or k.startswith('source_') for v in values]
-    return {**review, 'CommitAuthor': name or None, 'Sources': list(dict.fromkeys(sources))}
+    return {'CommitAuthor': name or None, 'Sources': list(dict.fromkeys(sources))}
 
 
 def unsafe_entries(repo, mirror, revision, dump, safe_names):
@@ -261,7 +261,7 @@ def unsafe_entries(repo, mirror, revision, dump, safe_names):
         if not packages:
             skipped.append(base + ' (no package names)')
             continue
-        metadata = site_metadata(review, fields, found[1] if found else b'')
+        details = recipe_details(fields, found[1] if found else b'')
         for name, package in packages:
             if fold(name) in owners:
                 repeated.add(fold(name))
@@ -274,7 +274,7 @@ def unsafe_entries(repo, mirror, revision, dump, safe_names):
                 'Maintainer', 'Submitter', 'NumVotes', 'Popularity', 'FirstSubmitted', 'LastModified')}
             entries[name] = {
                 'Name': name, 'PackageBase': base, **upstream_fields,
-                **recipe_fields(fields, package), **metadata,
+                **recipe_fields(fields, package), **review, **details,
             }
     if overlap := sorted(name for name in safe_names if fold(name) in owners):
         raise ValueError(f'Packages in both safe and unsafe: {overlap}')
@@ -290,7 +290,7 @@ def compact(value):
 
 def insert_package(db, base, entry):
     info = {'License': [], 'Keywords': [], **entry}
-    brief = {k: v for k, v in info.items() if k not in EXTENDED}
+    brief = {k: v for k, v in info.items() if k not in EXTENDED and k != 'Submitter'}
     db.execute('INSERT INTO pkg VALUES (?, ?, ?, ?, ?, ?, ?, ?)', (
         entry['Name'], entry['ID'], base, entry['Description'], entry['Maintainer'],
         entry['Submitter'], compact(info), compact(brief)))
@@ -349,7 +349,7 @@ def grouped(lines):
                   for start in range(0, len(lines), GROUP)])
 
 
-def pack(db, path, generation, *, site, unsafe):
+def pack(db, path, generation, *, unsafe):
     rows = db.execute('SELECT name, brief, info, descr, maintainer, submitter FROM main.pkg ORDER BY name COLLATE BINARY').fetchall()
     position = {name: index for index, (name, *_) in enumerate(rows)}
     lines = [f'{brief}\t{info}'.encode() for _, brief, info, *_ in rows]
@@ -375,13 +375,8 @@ def pack(db, path, generation, *, site, unsafe):
     sections['bases'], sections['bases.at'] = table([name for name, _ in bases])
     sections['heads'] = b''.join(bytes.fromhex(head) for _, head in bases)
 
-    # Both safe sections follow RPC row order. Lists need only the score byte
-    # (0 = unscored).
-    sections['site.scores'] = bytes(site[name]['Score'] or 0 for name in position)
-    sections['site.details'], sections['site.details.at'] = grouped(
-        [compact(site[name]).encode() for name in position])
     # Unsafe rows stand alone. They have no indices in the installable tables.
-    sections['site.unsafe'], sections['site.unsafe.at'] = grouped(
+    sections['unsafe'], sections['unsafe.at'] = grouped(
         [compact(unsafe[name]).encode() for name in sorted(unsafe)])
 
     layout, offset = {}, 0
@@ -409,7 +404,7 @@ def write_archives(entries):
     write('packages.gz', ''.join(e['Name'] + '\n' for e in entries).encode())
     write('pkgbase.gz', ''.join(b + '\n' for b in sorted({e['PackageBase'] for e in entries})).encode())
     write('packages-meta-ext-v1.json.gz', dumped(entries))
-    write('packages-meta-v1.json.gz', dumped({k: v for k, v in e.items() if k not in SEARCHED} for e in entries))
+    write('packages-meta-v1.json.gz', dumped({k: v for k, v in e.items() if k not in EXTENDED} for e in entries))
 
 
 def build():
@@ -431,7 +426,6 @@ def build():
 
     entries, unmatched, nometa, counts = [], [], [], {'new': 0, 'updated': 0, 'unchanged': 0}
     revision = subprocess.check_output(['git', '-C', str(ROOT), 'rev-parse', 'HEAD'], text=True).strip()
-    site = {}
     for base, tree, review in reviewed_recipes(repo, revision, 'safe'):
         found = upstream(mirror, base, tree)
         if not found:
@@ -453,13 +447,12 @@ def build():
             counts['unchanged'] += 1
         last[base] = (head, tree)
         db.execute('INSERT INTO base VALUES (?, ?, ?, ?)', (base, head, tree, commit))
-        metadata = site_metadata(review, recipe[0], raw)
         for entry in named:
+            entry = {**entry, **review}
             insert_package(db, base, entry)
-            site[entry['Name']] = metadata
-        entries += named
+            entries.append(entry)
 
-    unsafe, unsafe_skipped = unsafe_entries(repo, mirror, revision, dump, site.keys())
+    unsafe, unsafe_skipped = unsafe_entries(repo, mirror, revision, dump, (entry['Name'] for entry in entries))
     db.executemany('INSERT INTO last VALUES (?, ?, ?)', ((n, h, t) for n, (h, t) in last.items()))
     db.executemany('INSERT INTO obj VALUES (?)', ((sha,) for sha in store.shas))
     db.commit()
@@ -467,7 +460,7 @@ def build():
         for statement in statements(db):
             handle.write(statement + '\n')
     removed = [n for n, in db.execute('SELECT name FROM old.base EXCEPT SELECT name FROM main.base')]
-    pack(db, OUT / 'lookup' / str(previous + 1), previous + 1, site=site, unsafe=unsafe)
+    pack(db, OUT / 'lookup' / str(previous + 1), previous + 1, unsafe=unsafe)
     db.close()
     with open(OUT / 'db.sqlite', 'rb') as source, gzip.open(OUT / 'state.sqlite.gz', 'wb', compresslevel=6) as target:
         shutil.copyfileobj(source, target)
