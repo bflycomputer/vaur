@@ -216,6 +216,18 @@ async function gitObject(env: Store, sha: string): Promise<{ kind: string, body:
   return { kind, body: inflated.subarray(inflated.indexOf(0) + 1) }
 }
 
+function child(tree: Uint8Array, segment: string): string | null {
+  const wanted = new TextEncoder().encode(segment)
+  for (let pos = 0; pos < tree.length;) {
+    const space = tree.indexOf(32, pos)
+    const end = tree.indexOf(0, space)
+    const name = tree.subarray(space + 1, end)
+    if (name.length === wanted.length && name.every((byte, i) => byte === wanted[i])) return hex(tree.subarray(end + 1, end + 21))
+    pos = end + 21
+  }
+  return null
+}
+
 async function plain(env: Store, base: string, path: string): Promise<Uint8Array | null> {
   const tip = await head(env, base)
   const commit = tip && await gitObject(env, tip)
@@ -224,22 +236,30 @@ async function plain(env: Store, base: string, path: string): Promise<Uint8Array
   for (const segment of path.split('/')) {
     const tree: { kind: string, body: Uint8Array } | null = await gitObject(env, sha)
     if (!tree || tree.kind !== 'tree') return null
-    const wanted = new TextEncoder().encode(segment)
-    sha = null
-    for (let pos = 0; pos < tree.body.length;) {
-      const space = tree.body.indexOf(32, pos)
-      const end = tree.body.indexOf(0, space)
-      const name = tree.body.subarray(space + 1, end)
-      if (name.length === wanted.length && name.every((byte, i) => byte === wanted[i])) {
-        sha = hex(tree.body.subarray(end + 1, end + 21))
-        break
-      }
-      pos = end + 21
-    }
+    sha = child(tree.body, segment)
     if (!sha) return null
   }
   const blob = await gitObject(env, sha)
   return blob && blob.kind === 'blob' ? blob.body : null
+}
+
+async function recipe(env: Store, tip: string | null) {
+  const decode = (bytes: Uint8Array): string => new TextDecoder().decode(bytes)
+  const commit = tip ? await gitObject(env, tip) : null
+  const header = commit ? decode(commit.body).split('\n\n', 1)[0] ?? '' : ''
+  const tree = commit && await gitObject(env, header.slice(5, 45))
+  const file = async (name: string): Promise<string | null> => {
+    const sha = tree?.kind === 'tree' ? child(tree.body, name) : null
+    const blob = sha ? await gitObject(env, sha) : null
+    return blob?.kind === 'blob' ? decode(blob.body) : null
+  }
+  const [PKGBUILD, srcinfo] = await Promise.all([file('PKGBUILD'), file('.SRCINFO')])
+  const sources = Array.from((srcinfo ?? '').matchAll(/^[ \t]*source(?:_\w+)?[ \t]*=[ \t]*(.*\S)/gm), (found) => found[1]!)
+  return {
+    PKGBUILD,
+    Sources: srcinfo === null ? null : [...new Set(sources)],
+    CommitAuthor: /^author ([^<\n]*)</m.exec(header)?.[1]?.trim() || null,
+  }
 }
 
 async function generation(env: Store): Promise<number> {
@@ -271,7 +291,7 @@ async function refresh(env: Store, ctx: ExecutionContext, origin: string): Promi
   }
 }
 
-async function packages(params: URLSearchParams, encoded?: string): Promise<Response> {
+async function packages(env: Store, params: URLSearchParams, encoded?: string): Promise<Response> {
   const status = params.get('status') ?? 'safe'
   const page = integer(params.get('page') ?? '1')
   if (status !== 'safe' && status !== 'unsafe') return Response.json({ error: 'Invalid status' }, { status: 400 })
@@ -287,14 +307,21 @@ async function packages(params: URLSearchParams, encoded?: string): Promise<Resp
   }
 
   await loading.catch(() => {})
-  if (!lookup?.catalog) {
+  const data = lookup
+  if (!data?.catalog) {
     return Response.json({ error: 'Package catalogue unavailable' }, {
       status: 503, headers: { 'Retry-After': String(CHECK / 1000), 'Cache-Control': 'no-store' },
     })
   }
-  const result = name ? lookup.catalog.get(name) : lookup.catalog.list(lower(params.get('q')?.trim() ?? ''), status, page)
-  if (!result) return Response.json({ error: 'Package not found' }, { status: 404 })
-  return Response.json(result, { headers: { 'Server-Timing': 'memory' + load } })
+  const headers = { 'Server-Timing': 'memory' + load }
+  if (!name) return Response.json(data.catalog.list(lower(params.get('q')?.trim() ?? ''), status, page), { headers })
+  const found = data.catalog.get(name)
+  if (!found) return Response.json({ error: 'Package not found' }, { status: 404 })
+  const unavailable = { PKGBUILD: null, Sources: null, CommitAuthor: null }
+  const extra = !params.has('recipe') ? {}
+    : found.Status === 'unsafe' ? { PKGBUILD: null }
+    : await recipe(env, data.head(found.PackageBase)).catch(() => unavailable)
+  return Response.json({ ...found, ...extra }, { headers })
 }
 
 export default {
@@ -316,7 +343,7 @@ export default {
     if (request.method === 'POST') return text('method not allowed\n', 405)
 
     const route = path.match(/^\/api\/packages(?:\/([^/]+))?\/?$/)
-    if (route) return packages(url.searchParams, route[1])
+    if (route) return packages(env, url.searchParams, route[1])
 
     if (path === '/state.json') {
       return Response.json({ generation: await generation(env) }, { headers: { 'Cache-Control': 'no-store' } })

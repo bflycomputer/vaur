@@ -133,7 +133,19 @@ export class Lookup {
     const matches = new Uint8Array(this.owners.length)
     for (const index of containing(this.names, query, false)) matches[this.owners[index]!] = 1
     for (const index of containing(this.descriptions, query, false)) matches[index] = 1
+    const key = Buffer.from(query)
+    let low = 0
+    let high = size(this.names)
+    while (low < high) {
+      const middle = (low + high) >> 1
+      if (this.names.bytes.compare(key, 0, key.length, this.names.at[middle], this.names.at[middle + 1]) < 0) low = middle + 1
+      else high = middle
+    }
     const found: number[] = []
+    for (; low < size(this.names) && entry(this.names, low).startsWith(query); low++) {
+      found.push(this.owners[low]!)
+      matches[this.owners[low]!] = 0
+    }
     for (let i = 0; i < matches.length; i++) if (matches[i]) found.push(i)
     return found
   }
@@ -191,6 +203,7 @@ export class Lookup {
 
 interface Package {
   Name: string
+  PackageBase: string
   Description: string | null
   Provides?: string[]
 }
@@ -220,8 +233,10 @@ class Catalog {
   }
 
   list(query: string, status: 'safe' | 'unsafe', requested: number) {
+    const starts = (pkg: Package): number => Number(lower(pkg.Name).startsWith(query))
     const unsafe = status === 'unsafe' ? this.unsafePackages().filter((pkg) =>
-      !query || lower(pkg.Name).includes(query) || lower(pkg.Description ?? '').includes(query)) : null
+      !query || lower(pkg.Name).includes(query) || lower(pkg.Description ?? '').includes(query))
+      .sort((a, b) => starts(b) - starts(a)) : null
     const safe = status === 'safe' && query ? this.lookup.matching(query) : null
     const total = unsafe?.length ?? safe?.length ?? this.safeCount
     const pages = Math.max(1, Math.ceil(total / PAGE_SIZE))
@@ -241,7 +256,7 @@ class Catalog {
       : JSON.parse(this.lookup.read([index], 1)[0]!)
     if (!pkg) return null
     return {
-      ...pkg, Status: index === undefined ? 'unsafe' : 'safe',
+      ...pkg, Status: index === undefined ? 'unsafe' as const : 'safe' as const,
       RequiredBy: this.lookup.requiredBy(pkg.Name, pkg.Provides ?? []),
     }
   }
