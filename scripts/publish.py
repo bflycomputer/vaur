@@ -43,6 +43,7 @@ CREATE TABLE IF NOT EXISTS meta (key TEXT PRIMARY KEY, value INTEGER NOT NULL) W
 LOCAL = '''
 CREATE TABLE IF NOT EXISTS last (name TEXT PRIMARY KEY, head TEXT NOT NULL, tree TEXT NOT NULL) WITHOUT ROWID;
 CREATE TABLE IF NOT EXISTS obj (sha TEXT PRIMARY KEY) WITHOUT ROWID;
+CREATE TABLE IF NOT EXISTS recipe (head TEXT PRIMARY KEY) WITHOUT ROWID;
 '''
 KEY_COLUMNS = {'base': 1, 'pkg': 1, 'rel': 3, 'search': 1, 'meta': 1}
 LISTS = {
@@ -187,6 +188,19 @@ def synthesize(raw, tree, parent):
     return b'\n'.join(lines) + b'\n\n' + message
 
 
+def recipe_bundle(repo, tree, head, commit):
+    # Four length-prefixed loose Git objects. For a pre-existing head with an
+    # unknown parent, the uploader fills the empty commit slot from R2.
+    sha, data = loose('commit', commit)
+    parts = [zlib.compress(data) if sha == head else b'']
+    for name, kind in ((tree, 'tree'), (f'{tree}:PKGBUILD', 'blob'), (f'{tree}:.SRCINFO', 'blob')):
+        obj = repo.get(name)
+        if not obj or obj[1] != kind:
+            return None
+        parts.append(zlib.compress(loose(kind, obj[2])[1]))
+    return b''.join(struct.pack('<I', len(part)) + part for part in parts)
+
+
 def recipe_fields(base, package):
     def field(key):
         return package[key] if key in package else base.get(key, [])
@@ -244,24 +258,15 @@ def recipe_entries(dump, base, recipe, at_tip):
     return entries, missing
 
 
-def recipe_details(fields, commit):
-    # Only the display name from the matching upstream commit is public here.
-    author = re.search(rb'^author ([^\n<]*)<', commit.partition(b'\n\n')[0], re.M)
-    name = author[1].decode(errors='replace').strip() if author else None
-    sources = [v for k, values in fields.items() if k == 'source' or k.startswith('source_') for v in values]
-    return {'CommitAuthor': name or None, 'Sources': list(dict.fromkeys(sources))}
-
-
-def unsafe_entries(repo, mirror, revision, dump, safe_names):
+def unsafe_entries(repo, revision, dump, safe_names):
     # Removed packages can outlive their upstream branch and dump entry.
     entries, owners, skipped, repeated = {}, {}, [], set()
     for base, tree, review in reviewed_recipes(repo, revision, 'unsafe'):
-        found = upstream(mirror, base, tree)
         fields, packages = read_recipe(repo, tree)
         if not packages:
             skipped.append(base + ' (no package names)')
             continue
-        details = recipe_details(fields, found[1] if found else b'')
+        sources = [v for k, values in fields.items() if k == 'source' or k.startswith('source_') for v in values]
         for name, package in packages:
             if fold(name) in owners:
                 repeated.add(fold(name))
@@ -274,7 +279,7 @@ def unsafe_entries(repo, mirror, revision, dump, safe_names):
                 'Maintainer', 'Submitter', 'NumVotes', 'Popularity', 'FirstSubmitted', 'LastModified')}
             entries[name] = {
                 'Name': name, 'PackageBase': base, **upstream_fields,
-                **recipe_fields(fields, package), **review, **details,
+                **recipe_fields(fields, package), **review, 'Sources': list(dict.fromkeys(sources)),
             }
     if overlap := sorted(name for name in safe_names if fold(name) in owners):
         raise ValueError(f'Packages in both safe and unsafe: {overlap}')
@@ -411,6 +416,7 @@ def build():
     shutil.rmtree(OUT, ignore_errors=True)
     (OUT / 'archives').mkdir(parents=True)
     (OUT / 'objects').mkdir()
+    (OUT / 'recipes').mkdir()
     (OUT / 'lookup').mkdir()
     database(PUBLISHED, SERVED + LOCAL).close()
     db = database(OUT / 'db.sqlite', SERVED + LOCAL)
@@ -423,6 +429,8 @@ def build():
     repo, mirror = Objects(ROOT / '.git'), Objects(MIRROR)
     store = Store(repo, {sha for sha, in db.execute('SELECT sha FROM old.obj')})
     known = len(store.shas)
+    bundled = {head for head, in db.execute('SELECT head FROM old.recipe')}
+    previous_recipes = len(bundled)
 
     entries, unmatched, nometa, counts = [], [], [], {'new': 0, 'updated': 0, 'unchanged': 0}
     revision = subprocess.check_output(['git', '-C', str(ROOT), 'rev-parse', 'HEAD'], text=True).strip()
@@ -439,12 +447,19 @@ def build():
             nometa.append(base + ' (whole package base)')
             continue
         head, old_tree = last.get(base, (None, None))
+        published = None
         if old_tree != tree:
             store.export(tree)
             counts['updated' if head else 'new'] += 1
-            head = store.put('commit', synthesize(raw, tree, head))
+            published = synthesize(raw, tree, head)
+            head = store.put('commit', published)
         else:
             counts['unchanged'] += 1
+        if head not in bundled:
+            bundle = recipe_bundle(repo, tree, head, published or synthesize(raw, tree, None))
+            if bundle is not None:
+                (OUT / 'recipes' / head).write_bytes(bundle)
+                bundled.add(head)
         last[base] = (head, tree)
         db.execute('INSERT INTO base VALUES (?, ?, ?, ?)', (base, head, tree, commit))
         for entry in named:
@@ -452,9 +467,10 @@ def build():
             insert_package(db, base, entry)
             entries.append(entry)
 
-    unsafe, unsafe_skipped = unsafe_entries(repo, mirror, revision, dump, (entry['Name'] for entry in entries))
+    unsafe, unsafe_skipped = unsafe_entries(repo, revision, dump, (entry['Name'] for entry in entries))
     db.executemany('INSERT INTO last VALUES (?, ?, ?)', ((n, h, t) for n, (h, t) in last.items()))
     db.executemany('INSERT INTO obj VALUES (?)', ((sha,) for sha in store.shas))
+    db.executemany('INSERT INTO recipe VALUES (?)', ((head,) for head in bundled))
     db.commit()
     with open(OUT / 'delta.sql', 'w') as handle:
         for statement in statements(db):
@@ -468,7 +484,8 @@ def build():
 
     report = {'previous_generation': previous, 'generation': previous + 1, **counts, 'removed': removed,
               'packages': len(entries), 'unsafe_packages': len(unsafe), 'unsafe_skipped': unsafe_skipped,
-              'objects': len(store.shas) - known, 'unmatched': unmatched, 'nometa': nometa}
+              'objects': len(store.shas) - known, 'recipes': len(bundled) - previous_recipes,
+              'unmatched': unmatched, 'nometa': nometa}
     (OUT / 'report.json').write_text(json.dumps(report, indent=1))
     for key, value in report.items():
         print(f'{key}: {len(value) if isinstance(value, list) else value}')
