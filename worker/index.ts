@@ -1,3 +1,6 @@
+import { Buffer } from 'node:buffer'
+import { createHash } from 'node:crypto'
+import { inflateSync } from 'node:zlib'
 import { Lookup, lower } from './lookup.ts'
 
 interface Env {
@@ -21,6 +24,7 @@ const MAX_RESULTS = 5000
 const GIT = /^\/([^/]+?)(?:\.git)?\/(HEAD|info\/refs|objects\/[0-9a-f]{2}\/[0-9a-f]{38})$/
 const RPC_PATH = /^\/rpc\/v(\d+)\/(info|search|suggest)(?:\/(.+))?$/
 const IMMUTABLE = 'public, max-age=31536000, immutable'
+const OBJECT_HEADERS = { 'Content-Type': 'application/octet-stream', 'Cache-Control': IMMUTABLE }
 const CHECK = 30_000
 
 let lookup: Lookup | null = null
@@ -214,12 +218,36 @@ async function head(env: Store, base: string): Promise<string | null> {
   return found[0]?.head ?? null
 }
 
-async function gitObject(env: Store, sha: string): Promise<{ kind: string, body: Uint8Array } | null> {
-  const stored = await env.BUCKET.get(`objects/${sha.slice(0, 2)}/${sha.slice(2)}`)
-  if (!stored) return null
-  const inflated = new Uint8Array(await new Response(stored.body.pipeThrough(new DecompressionStream('deflate'))).arrayBuffer())
+const objectPath = (sha: string) => `objects/${sha.slice(0, 2)}/${sha.slice(2)}`
+const objectKey = (origin: string, file: string) => new Request(`${origin}/${file}`)
+
+function parseObject(inflated: Uint8Array) {
   const kind = new TextDecoder().decode(inflated.subarray(0, inflated.indexOf(32)))
   return { kind, body: inflated.subarray(inflated.indexOf(0) + 1) }
+}
+
+async function gitObject(env: Store, sha: string) {
+  const stored = await env.BUCKET.get(objectPath(sha))
+  if (!stored) return null
+  const stream = stored.body.pipeThrough(new DecompressionStream('deflate'))
+  return parseObject(new Uint8Array(await new Response(stream).arrayBuffer()))
+}
+
+async function recipeBundle(env: Store, tip: string) {
+  const stored = await env.BUCKET.get(`recipes/${tip}`)
+  if (!stored) return null
+  const data = Buffer.from(await new Response(stored.body).arrayBuffer())
+  const parts = []
+  let offset = 0
+  for (let i = 0; i < 4; i++) {
+    const length = data.readUInt32LE(offset)
+    offset += 4
+    if (!length || offset + length > data.length) throw new Error('Invalid recipe object')
+    parts.push(data.subarray(offset, offset + length))
+    offset += length
+  }
+  if (offset !== data.length) throw new Error('Trailing recipe data')
+  return parts
 }
 
 function child(tree: Uint8Array, segment: string): string | null {
@@ -227,6 +255,7 @@ function child(tree: Uint8Array, segment: string): string | null {
   for (let pos = 0; pos < tree.length;) {
     const space = tree.indexOf(32, pos)
     const end = tree.indexOf(0, space)
+    if (space < 0 || end < 0 || end + 21 > tree.length) return null
     const name = tree.subarray(space + 1, end)
     if (name.length === wanted.length && name.every((byte, i) => byte === wanted[i])) return hex(tree.subarray(end + 1, end + 21))
     pos = end + 21
@@ -253,22 +282,44 @@ async function recipe(env: Store, ctx: ExecutionContext, origin: string, tip: st
   const key = new Request(`${origin}/recipe/${tip}`)
   const cached = await caches.default.match(key)
   if (cached) return cached
+  // The first missing Git object starts one shared read, even if both blobs miss.
+  let bundle: ReturnType<typeof recipeBundle> | undefined
+  const warm = new Map<Request, Uint8Array>()
+  const read = async (sha: string, index: number) => {
+    const object = objectKey(origin, objectPath(sha))
+    if (!bundle) {
+      const hit = await caches.default.match(object)
+      if (hit) return parseObject(inflateSync(new Uint8Array(await hit.arrayBuffer())))
+    }
+    const parts = await (bundle ??= recipeBundle(env, tip))
+    if (!parts) return gitObject(env, sha) // Historical commits can predate bundles.
+    const compressed = parts[index]!
+    const raw = inflateSync(compressed)
+    if (createHash('sha1').update(raw).digest('hex') !== sha) throw new Error('Recipe object mismatch')
+    warm.set(object, compressed)
+    return parseObject(raw)
+  }
   const decode = (bytes: Uint8Array): string => new TextDecoder().decode(bytes)
-  const commit = await gitObject(env, tip)
+  const commit = await read(tip, 0)
   if (commit?.kind !== 'commit') return text('not found\n', 404, { 'Cache-Control': 'no-store' })
   const header = decode(commit.body).split('\n\n', 1)[0] ?? ''
-  const tree = await gitObject(env, header.slice(5, 45))
-  const file = async (name: string): Promise<string | null> => {
+  const tree = await read(header.slice(5, 45), 1)
+  const file = async (name: string, index: number): Promise<string | null> => {
     const sha = tree?.kind === 'tree' ? child(tree.body, name) : null
-    const blob = sha ? await gitObject(env, sha) : null
+    const blob = sha ? await read(sha, index) : null
     return blob?.kind === 'blob' ? decode(blob.body) : null
   }
-  const [PKGBUILD, srcinfo] = await Promise.all([file('PKGBUILD'), file('.SRCINFO')])
+  const [PKGBUILD, srcinfo] = await Promise.all([file('PKGBUILD', 2), file('.SRCINFO', 3)])
   const sources = Array.from((srcinfo ?? '').matchAll(/^[ \t]*source(?:_\w+)?[ \t]*=[ \t]*(.*\S)/gm), (found) => found[1]!)
   const result = { PKGBUILD, Sources: srcinfo === null ? null : [...new Set(sources)] }
   const complete = PKGBUILD !== null && srcinfo !== null
   const response = Response.json(result, { headers: { 'Cache-Control': complete ? IMMUTABLE : 'no-store' } })
-  if (complete) ctx.waitUntil(caches.default.put(key, response.clone()))
+  if (complete) {
+    for (const [object, body] of warm) {
+      ctx.waitUntil(caches.default.put(object, new Response(body, { headers: OBJECT_HEADERS })))
+    }
+    ctx.waitUntil(caches.default.put(key, response.clone()))
+  }
   return response
 }
 
@@ -383,12 +434,12 @@ export default {
         const commit = await head(env, decodeURIComponent(base))
         return commit ? text(`${commit}\trefs/heads/master\n`, 200, { 'Cache-Control': 'no-cache' }) : text('not found\n', 404)
       }
-      const key = new Request(`${url.origin}/${file}`)
+      const key = objectKey(url.origin, file)
       const cached = await caches.default.match(key)
       if (cached) return cached
       const stored = await env.BUCKET.get(file)
       if (!stored) return text('not found\n', 404)
-      const response = new Response(stored.body, { headers: { 'Content-Type': 'application/octet-stream', 'Cache-Control': IMMUTABLE } })
+      const response = new Response(stored.body, { headers: OBJECT_HEADERS })
       ctx.waitUntil(caches.default.put(key, response.clone()))
       return response
     }
