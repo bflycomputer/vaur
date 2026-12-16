@@ -1,0 +1,17 @@
+pkgbase = aimp-skin-tron-laser
+	pkgdesc = AIMP skin: Tron Laser 2012-08-17 (by trancepx)
+	pkgver = 20261014
+	pkgrel = 1
+	url = https://github.com/badcast/aimpskins
+	arch = any
+	groups = AIMP_Skins
+	license = custom
+	makedepends = libarchive
+	depends = aimp
+	noextract = aimp-skin-tron-laser-319.archive
+	options = !strip
+	options = !debug
+	source = aimp-skin-tron-laser-319.archive::https://aimp.ru/?do=catalog.download&id=319
+	sha256sums = SKIP
+
+pkgname = aimp-skin-tron-laser

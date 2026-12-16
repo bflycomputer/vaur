@@ -1,0 +1,16 @@
+pkgbase = yrsa-font
+	pkgdesc = Serif font for continuous reading on the web
+	pkgver = 2.005
+	pkgrel = 1
+	url = https://github.com/rosettatype/yrsa-rasa
+	arch = any
+	groups = yrsa-rasa-fonts
+	license = OFL
+	source = yrsa-font-2.005.zip::https://github.com/rosettatype/yrsa-rasa/releases/download/v2.005/Yrsa-fonts-v2.005.zip
+	sha256sums = 2af2a9a1d2473cbd9e5b40b460c8fb8dc204efd0c11b5a3562f1ef3c04363201
+
+pkgname = otf-yrsa
+	conflicts = ttf-yrsa
+
+pkgname = ttf-yrsa
+	conflicts = otf-yrsa

@@ -1,0 +1,17 @@
+pkgbase = ldash
+	pkgdesc = Terminal dashboard TUI for hledger — crypto portfolio, net worth, monthly income/expenses
+	pkgver = 1.6.0
+	pkgrel = 1
+	url = https://github.com/md-weber/ldash
+	arch = x86_64
+	arch = aarch64
+	license = GPL-3.0-or-later
+	makedepends = rust
+	makedepends = cargo
+	depends = hledger
+	provides = ldash
+	conflicts = ldash-bin
+	source = ldash-1.6.0.tar.gz::https://github.com/md-weber/ldash/archive/refs/tags/v1.6.0.tar.gz
+	sha256sums = ef1d04f4d482565fdefecb0713ceb231b9f241fb05e2d45c668bad109ec79dd4
+
+pkgname = ldash

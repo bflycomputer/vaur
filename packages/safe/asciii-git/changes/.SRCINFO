@@ -1,0 +1,14 @@
+pkgbase = asciii-git
+	pkgver = 3.0.0
+	pkgrel = 1
+	arch = i686
+	arch = x86_64
+	license = MIT/Apache-2.0
+	makedepends = rust
+	makedepends = cargo
+	makedepends = cmake
+	replaces = asciii
+	source = git+https://github.com/ascii-dresden/asciii-rs.git
+	md5sums = SKIP
+
+pkgname = asciii-git

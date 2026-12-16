@@ -1,0 +1,17 @@
+pkgbase = augeas-git
+	pkgdesc = A configuration editing tool that parses config files and transforms them into a tree (Git checkout)
+	pkgver = r2665.6418925
+	pkgrel = 1
+	url = http://augeas.net
+	arch = i686
+	arch = x86_64
+	license = LGPL
+	depends = libxml2
+	depends = gcc-libs
+	provides = augeas
+	conflicts = augeas
+	source = augeas::git+https://github.com/hercules-team/augeas.git
+	validpgpkeys = 748231EBCBD808A14F5E85D28C004C2F93481F6B
+	sha512sums = SKIP
+
+pkgname = augeas-git

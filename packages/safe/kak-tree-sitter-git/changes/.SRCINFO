@@ -1,0 +1,17 @@
+pkgbase = kak-tree-sitter-git
+	pkgdesc = A binary server that interfaces tree-sitter with kakoune.
+	pkgver = r857.f5f9ac1
+	pkgrel = 1
+	url = https://git.sr.ht/~hadronized/kak-tree-sitter
+	install = kak-tree-sitter-git.install
+	arch = x86_64
+	license = BSD3
+	makedepends = cargo
+	makedepends = git
+	depends = kakoune
+	options = !debug
+	options = !lto
+	source = kak-tree-sitter-git::git+https://git.sr.ht/~hadronized/kak-tree-sitter
+	md5sums = SKIP
+
+pkgname = kak-tree-sitter-git

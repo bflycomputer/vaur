@@ -1,0 +1,17 @@
+pkgbase = aimp-skin-tunes
+	pkgdesc = AIMP skin: Tunes v1.1 (by Braindefender)
+	pkgver = 20261014
+	pkgrel = 1
+	url = https://github.com/badcast/aimpskins
+	arch = any
+	groups = AIMP_Skins
+	license = custom
+	makedepends = libarchive
+	depends = aimp
+	noextract = aimp-skin-tunes-733.archive
+	options = !strip
+	options = !debug
+	source = aimp-skin-tunes-733.archive::https://aimp.ru/?do=catalog.download&id=733
+	sha256sums = SKIP
+
+pkgname = aimp-skin-tunes

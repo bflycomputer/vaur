@@ -1,0 +1,17 @@
+pkgbase = aimp-skin-aimp-win7-blue
+	pkgdesc = AIMP skin: Aimp Win7 (Blue) v2.2 (by Raider01)
+	pkgver = 20261014
+	pkgrel = 1
+	url = https://github.com/badcast/aimpskins
+	arch = any
+	groups = AIMP_Skins
+	license = custom
+	makedepends = libarchive
+	depends = aimp
+	noextract = aimp-skin-aimp-win7-blue-156.archive
+	options = !strip
+	options = !debug
+	source = aimp-skin-aimp-win7-blue-156.archive::https://aimp.ru/?do=catalog.download&id=156
+	sha256sums = SKIP
+
+pkgname = aimp-skin-aimp-win7-blue

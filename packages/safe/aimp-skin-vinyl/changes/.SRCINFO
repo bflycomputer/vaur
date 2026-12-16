@@ -1,0 +1,17 @@
+pkgbase = aimp-skin-vinyl
+	pkgdesc = AIMP skin: Vinyl 2018-05-04 (by BoB Post)
+	pkgver = 20261014
+	pkgrel = 1
+	url = https://github.com/badcast/aimpskins
+	arch = any
+	groups = AIMP_Skins
+	license = custom
+	makedepends = libarchive
+	depends = aimp
+	noextract = aimp-skin-vinyl-973.archive
+	options = !strip
+	options = !debug
+	source = aimp-skin-vinyl-973.archive::https://aimp.ru/?do=catalog.download&id=973
+	sha256sums = SKIP
+
+pkgname = aimp-skin-vinyl

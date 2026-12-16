@@ -1,0 +1,14 @@
+pkgbase = merikens-tripcode-engine-v3-git
+	pkgdesc = OpenCL- and CUDA-compatible custom tripcode generator
+	pkgver = 110.g2d9cd3b
+	pkgrel = 1
+	url = https://github.com/meriken/merikens-tripcode-engine-v3
+	arch = i686
+	arch = x86_64
+	license = GPLv3
+	makedepends = ocl-icd
+	optdepends = cuda: Support for NVIDIA GPUs
+	source = git+https://github.com/meriken/merikens-tripcode-engine-v3
+	md5sums = SKIP
+
+pkgname = merikens-tripcode-engine-v3-git

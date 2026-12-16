@@ -1,0 +1,25 @@
+pkgbase = bugdom2
+	pkgdesc = Sequel to the original Bugdom
+	pkgver = 4.0.0
+	pkgrel = 2
+	url = https://github.com/jorio/Bugdom2
+	arch = x86_64
+	license = CC-BY-NC-SA-4.0
+	makedepends = cmake
+	makedepends = git
+	depends = sh
+	depends = glibc
+	depends = libgcc
+	depends = libstdc++
+	depends = libglvnd
+	depends = sdl2-compat
+	depends = glu
+	depends = hicolor-icon-theme
+	source = bugdom2::git+https://github.com/jorio/Bugdom2.git#tag=v4.0.0
+	source = github.com-jorio-Pomme::git+https://github.com/jorio/Pomme
+	source = wrapper.sh
+	b2sums = ea8a0adc085b4bd10f258308be3b2a193f9f0a737c976147a44e0bb91892faff20625f7dc290e5c4038060739d79faab3ea5a21d59f06cd8879d3a14fc6390ca
+	b2sums = SKIP
+	b2sums = d4754dfe099330afddfc9d213ba581276924ca4efe0c15043d25c5881b9b5d34c99ffcce5062d62a1044b858ecf52d6bfde0bae6f76c0a425855ca1e3590061c
+
+pkgname = bugdom2

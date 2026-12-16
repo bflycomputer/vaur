@@ -1,0 +1,16 @@
+pkgbase = tubenoisseur-bin
+	pkgdesc = YouTuber Reference Scraper.
+	pkgver = 1.0.0
+	pkgrel = 1
+	url = https://gbr-ufs.github.io/tubenoisseur/
+	arch = aarch64
+	arch = x86_64
+	license = GPL
+	provides = tubenoisseur
+	conflicts = tubenoisseur
+	source_aarch64 = tubenoisseur-bin_1.0.0_aarch64.tar.gz::https://github.com/gbr-ufs/tubenoisseur/releases/download/v1.0.0/tubenoisseur_Linux_arm64.tar.gz
+	sha256sums_aarch64 = 805b69bb5bc61747405e0041cb40ab60ed1e6b3c906d6aa4a36a5cee56a7d851
+	source_x86_64 = tubenoisseur-bin_1.0.0_x86_64.tar.gz::https://github.com/gbr-ufs/tubenoisseur/releases/download/v1.0.0/tubenoisseur_Linux_x86_64.tar.gz
+	sha256sums_x86_64 = 5243135423e34776b0428fddd0d589323d979ab9f02ee6e737c7a4c9da8d655b
+
+pkgname = tubenoisseur-bin

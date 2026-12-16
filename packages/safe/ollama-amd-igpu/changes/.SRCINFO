@@ -1,0 +1,41 @@
+pkgbase = ollama-amd-igpu
+	pkgdesc = Create, run and share large language models (LLMs) with ROCm, patched for AMD iGPUs
+	pkgver = 0.11.4
+	pkgrel = 1
+	url = https://github.com/Crandel/ollama-amd-igpu
+	arch = x86_64
+	license = MIT
+	makedepends = cmake
+	makedepends = ninja
+	makedepends = git
+	makedepends = go
+	makedepends = hipblas
+	makedepends = cuda
+	makedepends = clblast
+	conflicts = ollama
+	options = !lto
+	source = ollama::git+https://github.com/Crandel/ollama-amd-igpu#branch=amd-igpu
+	source = ollama-ld.conf
+	source = ollama.service
+	source = sysusers.conf
+	source = tmpfiles.d
+	sha256sums = SKIP
+	sha256sums = 5e94c1a5a71e44a0dcde082f0c0a26667c6601db53c8ed340c7533ea8aa9c86e
+	sha256sums = 9177dd27de7ec74cf4f74790e0d1db373f0da3fd6efe3e856b089e0124a4c1ed
+	sha256sums = 14e2e267be85b6943f66dfe60e73f5e0a611eaf40ee69a4cc0d497d071392cf4
+	sha256sums = 137e1d50a5f3058c30a73b7bb3c323888d225e6a7ae47564be869827db0659a3
+
+pkgname = ollama-amd-igpu
+
+pkgname = ollama-amd-igpu-rocm
+	pkgdesc = Create, run and share large language models (LLMs) with ROCm
+	depends = ollama-amd-igpu
+	depends = hipblas
+
+pkgname = ollama-amd-igpu-cuda
+	pkgdesc = Create, run and share large language models (LLMs) with CUDA
+	depends = ollama-amd-igpu
+	depends = cuda
+
+pkgname = ollama-amd-igpu-docs
+	pkgdesc = Documentation for Ollama

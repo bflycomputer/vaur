@@ -1,0 +1,14 @@
+pkgbase = python-sphinxcontrib-globalsubs
+	pkgdesc = Sphinx needs extension to add support for global substitutions to conf.py
+	pkgver = 1.1.0
+	pkgrel = 1
+	url = https://github.com/missinglinkelectronics/sphinxcontrib-globalsubs
+	arch = any
+	license = BSD-2-Clause
+	checkdepends = python-nose
+	makedepends = python-setuptools
+	source = https://files.pythonhosted.org/packages/source/s/sphinxcontrib_globalsubs/sphinxcontrib_globalsubs-1.1.0.tar.gz
+	sha256sums = 439c899035d54a14c097ea0b908d76c87c8f6d8914dccffd2f5fa5ad5edd3288
+
+pkgname = python-sphinxcontrib-globalsubs
+	depends = python-sphinx>=7.0

@@ -1,0 +1,21 @@
+pkgbase = raysession-git
+	pkgdesc = Session manager for audio programs using the Non Session Manager (NSM) API
+	pkgver = r2552.8f6657ab
+	pkgrel = 1
+	url = https://github.com/Houston4444/RaySession
+	arch = x86_64
+	license = GPL
+	makedepends = git
+	makedepends = qt6-tools
+	depends = python-pyqt6
+	depends = python-pyliblo
+	depends = python-pyxdg
+	depends = python-qtpy
+	provides = raysession
+	provides = raysession-git
+	conflicts = raysession
+	conflicts = raysession-git
+	source = git+https://github.com/Houston4444/RaySession
+	md5sums = SKIP
+
+pkgname = raysession-git

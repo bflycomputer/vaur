@@ -1,0 +1,20 @@
+pkgbase = python-xhistogram
+	pkgdesc = fast, flexible, label-aware histograms for numpy and xarray
+	pkgver = 0.3.2
+	pkgrel = 1
+	url = https://github.com/xgcm/xhistogram
+	arch = any
+	license = Apache-2.0
+	makedepends = python-build
+	makedepends = python-installer
+	makedepends = python-wheel
+	depends = python
+	depends = python-numpy
+	depends = python-xarray
+	depends = python-dask
+	source = python-xhistogram-0.3.2.tar.gz::https://github.com/xgcm/xhistogram/archive/refs/tags/v0.3.2.tar.gz
+	source = versioneer.patch
+	sha256sums = f46ea6af5ef3fbafb999f5ca3a99332f8296cb8f1f09dfffa2c599bfcaf7c5d2
+	sha256sums = 7e7da17ed7a0a2d0e25180600bdd5e4e0da191d72bb4af6c69702e5179c39adb
+
+pkgname = python-xhistogram

@@ -1,0 +1,16 @@
+pkgbase = opencorsairlink-git
+	pkgdesc = Linux® support for Corsair H100i and other water coolers of the same brand.
+	pkgver = 20180506
+	pkgrel = 1
+	url = https://github.com/audiohacked/OpenCorsairLink
+	arch = x86_64
+	license = GPL
+	makedepends = git
+	makedepends = libdrm
+	makedepends = pkg-config
+	depends = libusb
+	provides = opencorsairlink=20180506
+	source = git+https://github.com/audiohacked/OpenCorsairLink#branch=master
+	md5sums = SKIP
+
+pkgname = opencorsairlink-git

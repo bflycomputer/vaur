@@ -1,0 +1,18 @@
+pkgbase = mrcpp-git
+	pkgdesc = MultiResolution Computation Program Package
+	pkgver = r1025.134cf94
+	pkgrel = 1
+	url = https://github.com/MRChemSoft/mrcpp
+	arch = x86_64
+	license = LGPL
+	makedepends = cmake
+	depends = eigen
+	depends = blas
+	depends = openmp
+	depends = openmpi
+	provides = mrcpp
+	conflicts = mrcpp
+	source = mrcpp-git::git+https://github.com/MRChemSoft/mrcpp
+	sha256sums = SKIP
+
+pkgname = mrcpp-git

@@ -1,0 +1,73 @@
+pkgbase = ledspicer
+	pkgdesc = LED controller daemon for arcade cabinets and RGB lighting
+	pkgver = 0.7.8
+	pkgrel = 1
+	url = https://github.com/meduzapat/LEDSpicer
+	arch = x86_64
+	arch = aarch64
+	arch = armv7h
+	license = GPL3
+	makedepends = cmake>=3.10
+	makedepends = gcc
+	makedepends = pkg-config
+	makedepends = tinyxml2>=6.0
+	makedepends = libusb>=1.0.22
+	makedepends = libpulse>=0.9
+	makedepends = alsa-lib>=0.2
+	options = docs
+	source = ledspicer-0.7.8.tar.gz::https://github.com/meduzapat/LEDSpicer/archive/refs/tags/0.7.8.tar.gz
+	sha256sums = e30adb58a2cf6be90cbbeddffd878586449d5945bebb2fa0459ea12014172b3f
+
+pkgname = libledspicer
+	pkgdesc = LEDSpicer shared runtime library
+	depends = tinyxml2>=6.0
+	depends = libusb>=1.0.22
+
+pkgname = ledspicer
+	pkgdesc = LED controller daemon for arcade cabinets and RGB lighting
+	install = ledspicer.install
+	depends = libledspicer
+	depends = tinyxml2>=6.0
+	depends = libusb>=1.0.22
+	depends = libpulse>=0.9
+	depends = alsa-lib>=0.2
+	optdepends = ledspicer-nanoled: Ultimarc NanoLed support
+	optdepends = ledspicer-pacdrive: Ultimarc PacDrive support
+	optdepends = ledspicer-pacled64: Ultimarc PacLed64 support
+	optdepends = ledspicer-ultimateio: Ultimarc Ultimate I/O support
+	optdepends = ledspicer-ledwiz32: Groovy Game Gear LedWiz32 support
+	optdepends = ledspicer-howler: WolfWareTech Howler support
+	optdepends = ledspicer-adalight: Adalight serial LED support
+	optdepends = ledspicer-dev: Development headers
+
+pkgname = ledspicer-nanoled
+	pkgdesc = LEDSpicer plugin for Ultimarc NanoLed
+	depends = ledspicer
+
+pkgname = ledspicer-pacdrive
+	pkgdesc = LEDSpicer plugin for Ultimarc PacDrive
+	depends = ledspicer
+
+pkgname = ledspicer-pacled64
+	pkgdesc = LEDSpicer plugin for Ultimarc PacLed64
+	depends = ledspicer
+
+pkgname = ledspicer-ultimateio
+	pkgdesc = LEDSpicer plugin for Ultimarc Ultimate I/O
+	depends = ledspicer
+
+pkgname = ledspicer-ledwiz32
+	pkgdesc = LEDSpicer plugin for Groovy Game Gear LedWiz32
+	depends = ledspicer
+
+pkgname = ledspicer-howler
+	pkgdesc = LEDSpicer plugin for WolfWareTech Howler
+	depends = ledspicer
+
+pkgname = ledspicer-adalight
+	pkgdesc = LEDSpicer plugin for Adalight serial LEDs
+	depends = ledspicer
+
+pkgname = ledspicer-dev
+	pkgdesc = LEDSpicer development headers and pkg-config metadata
+	depends = libledspicer

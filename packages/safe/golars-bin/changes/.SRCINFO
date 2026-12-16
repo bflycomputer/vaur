@@ -1,0 +1,19 @@
+pkgbase = golars-bin
+	pkgdesc = Pure-Go DataFrames modeled on polars. Eager + lazy + streaming, no cgo.
+	pkgver = 0.1.8
+	pkgrel = 1
+	url = https://github.com/Gaurav-Gosain/golars
+	arch = aarch64
+	arch = x86_64
+	license = MIT
+	provides = golars
+	provides = golars-lsp
+	provides = golars-mcp
+	provides = golars-kernel
+	conflicts = golars
+	source_aarch64 = golars-bin_0.1.8_aarch64.tar.gz::https://github.com/Gaurav-Gosain/golars/releases/download/v0.1.8/golars_0.1.8_Linux_arm64.tar.gz
+	sha256sums_aarch64 = 6391438950c65f90977c935574792e45b561b60df26581b822f99d58049b889d
+	source_x86_64 = golars-bin_0.1.8_x86_64.tar.gz::https://github.com/Gaurav-Gosain/golars/releases/download/v0.1.8/golars_0.1.8_Linux_x86_64.tar.gz
+	sha256sums_x86_64 = 794b8eac5d559e89581218a1b01bdd9fd903d2d5c1d095d943223f9117f9abfd
+
+pkgname = golars-bin

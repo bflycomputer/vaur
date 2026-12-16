@@ -1,0 +1,17 @@
+pkgbase = aimp-skin-genter
+	pkgdesc = AIMP skin: Genter v1.7 (by Nitehost)
+	pkgver = 20261014
+	pkgrel = 1
+	url = https://github.com/badcast/aimpskins
+	arch = any
+	groups = AIMP_Skins
+	license = custom
+	makedepends = libarchive
+	depends = aimp
+	noextract = aimp-skin-genter-177.archive
+	options = !strip
+	options = !debug
+	source = aimp-skin-genter-177.archive::https://aimp.ru/?do=catalog.download&id=177
+	sha256sums = SKIP
+
+pkgname = aimp-skin-genter

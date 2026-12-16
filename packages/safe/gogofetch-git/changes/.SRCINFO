@@ -1,0 +1,18 @@
+pkgbase = gogofetch-git
+	pkgdesc = Fetch written in Go with image support
+	pkgver = r134.da944b7
+	pkgrel = 1
+	url = https://codeberg.org/nekohepott/goGoFetch
+	arch = x86_64
+	license = MIT
+	makedepends = git
+	makedepends = go
+	makedepends = git-lfs
+	depends = glibc
+	depends = chafa
+	provides = gogofetch
+	conflicts = gogofetch
+	source = goGoFetch::git+https://codeberg.org/nekohepott/goGoFetch.git#branch=master
+	sha256sums = SKIP
+
+pkgname = gogofetch-git

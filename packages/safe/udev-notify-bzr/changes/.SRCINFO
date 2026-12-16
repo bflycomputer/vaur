@@ -1,0 +1,19 @@
+pkgbase = udev-notify-bzr
+	pkgdesc = Visual hardware notifications for Linux. (Bazaar version)
+	pkgver = 42
+	pkgrel = 3
+	url = https://launchpad.net/udev-notify
+	arch = i686
+	arch = x86_64
+	license = GPL3
+	makedepends = git
+	depends = libnotify
+	depends = udev
+	depends = python-notify2
+	depends = python-pyudev
+	provides = udev-notify-bzr
+	conflicts = udev-notify-bzr
+	source = git+https://github.com/asciiscry3r/udev-notify-bzr.git
+	sha1sums = SKIP
+
+pkgname = udev-notify-bzr

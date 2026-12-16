@@ -1,0 +1,18 @@
+pkgbase = python-purple-git
+	pkgdesc = Python bind for libpurple using the Cython extension
+	pkgver = 2021.02.14
+	pkgrel = 0
+	url = https://github.com/fahhem/python-purple
+	arch = any
+	license = GPL3
+	makedepends = gcc
+	makedepends = git
+	depends = libpurple
+	depends = cython2
+	depends = python2
+	provides = python-purple
+	conflicts = python-purple
+	source = git+https://github.com/fahhem/python-purple.git
+	md5sums = SKIP
+
+pkgname = python-purple-git

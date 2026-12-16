@@ -1,0 +1,31 @@
+pkgbase = nebu
+	pkgdesc = Model storage, inference runtime management, and API gateway
+	pkgver = 1.4.0
+	pkgrel = 1
+	url = https://github.com/nickheyer/nebu
+	arch = aarch64
+	arch = x86_64
+	license = MIT
+	makedepends = go>=1.27
+	makedepends = nodejs>=24
+	makedepends = npm
+	makedepends = buf
+	makedepends = make
+	depends = ca-certificates
+	optdepends = git: git model sources
+	optdepends = cmake: building llama.cpp and stable-diffusion.cpp
+	optdepends = gcc: compiling inference runtimes
+	optdepends = python: Python inference runtimes
+	optdepends = python-pip: installing Python inference runtimes
+	optdepends = cuda: building CUDA inference runtimes
+	optdepends = nvidia-utils: NVIDIA device probing
+	optdepends = hip-runtime-amd: AMD inference runtimes
+	optdepends = rocm-smi-lib: AMD device probing
+	optdepends = docker: optional container build sandbox
+	provides = nebu
+	conflicts = nebu-bin
+	backup = etc/nebu/config.yaml
+	source = nebu_1.4.0.tar.gz::https://github.com/nickheyer/nebu/releases/download/v1.4.0/nebu_1.4.0_source.tar.gz
+	sha256sums = 402399fa5025422c1ffd795ea14e65c2788c9135ba1ab51f3b2a1e2796054267
+
+pkgname = nebu

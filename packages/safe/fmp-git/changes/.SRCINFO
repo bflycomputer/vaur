@@ -1,0 +1,17 @@
+pkgbase = fmp-git
+	pkgdesc = A simple secure password manager written in rust.
+	pkgver = 1.5.1
+	pkgrel = 1
+	url = https://codeberg.org/lwilko/fmp
+	arch = x86_64
+	license = GPL-3.0
+	makedepends = cargo
+	makedepends = tar
+	depends = gpgme
+	depends = libgpg-error
+	conflicts = fmp-bin
+	conflicts = fmp-bin-debug
+	source = fmp-1.5.1.tar.gz::https://codeberg.org/lwilko/fmp/archive/v1.5.1.tar.gz
+	sha512sums = 1ac9edb1692f054c2147b17c73eb356913fa97e02b3a0c1f6dfa2412d55595237bea01e75b5b48ffb9c7d737c0c6e17fc7bdae903828bd19fec147e9078ca282
+
+pkgname = fmp-git

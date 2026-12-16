@@ -1,0 +1,16 @@
+pkgbase = portty-git
+	pkgdesc = XDG Desktop Portal backend for TTY environments
+	pkgver = 0.2.0.r1.geb7e375
+	pkgrel = 2
+	url = https://github.com/werdxz/portty
+	arch = x86_64
+	license = MIT
+	makedepends = rustup
+	makedepends = git
+	depends = xdg-desktop-portal
+	provides = portty
+	conflicts = portty
+	source = portty-git::git+https://github.com/werdxz/portty.git
+	sha256sums = SKIP
+
+pkgname = portty-git

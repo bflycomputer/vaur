@@ -1,0 +1,13 @@
+pkgbase = xroach
+	pkgdesc = Cockroaches hide under your windows
+	pkgver = 4.4
+	pkgrel = 1.3
+	url = ftp://ftp.netbsd.org/pub/pkgsrc/distfiles/xroach-4.4/xroach.tar
+	arch = any
+	license = Unknown
+	depends = libx11
+	source = ftp://ftp.netbsd.org/pub/pkgsrc/distfiles/xroach-4.4/xroach.tar
+	md5sums = 06f3887f12ab623642b446f7b330ae80
+
+pkgname = xroach
+	install = xroach.install

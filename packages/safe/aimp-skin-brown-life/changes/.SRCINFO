@@ -1,0 +1,17 @@
+pkgbase = aimp-skin-brown-life
+	pkgdesc = AIMP skin: Brown Life 2011-09-29 (by Nitehost)
+	pkgver = 20261014
+	pkgrel = 1
+	url = https://github.com/badcast/aimpskins
+	arch = any
+	groups = AIMP_Skins
+	license = custom
+	makedepends = libarchive
+	depends = aimp
+	noextract = aimp-skin-brown-life-172.archive
+	options = !strip
+	options = !debug
+	source = aimp-skin-brown-life-172.archive::https://aimp.ru/?do=catalog.download&id=172
+	sha256sums = SKIP
+
+pkgname = aimp-skin-brown-life

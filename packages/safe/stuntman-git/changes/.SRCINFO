@@ -1,0 +1,16 @@
+pkgbase = stuntman-git
+	pkgdesc = An open source STUN server and client code
+	pkgver = 1.2.1.r42.g4c9272e
+	pkgrel = 1
+	url = http://www.stunprotocol.org/
+	arch = i686
+	arch = x86_64
+	license = Apache
+	makedepends = boost-libs
+	provides = stuntman
+	conflicts = stuntman
+	source = stuntman::git+https://github.com/jselbie/stunserver.git
+	validpgpkeys = 748231EBCBD808A14F5E85D28C004C2F93481F6B
+	sha512sums = SKIP
+
+pkgname = stuntman-git

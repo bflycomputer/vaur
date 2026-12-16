@@ -1,0 +1,15 @@
+pkgbase = fnpack-bin
+	pkgdesc = 飞牛 fnOS 应用打包工具
+	pkgver = 1.2.1
+	pkgrel = 1
+	url = https://developer.fnnas.com/docs/cli/fnpack
+	arch = x86_64
+	arch = aarch64
+	license = MIT
+	provides = fnpack
+	conflicts = fnpack
+	options = !debug
+	source = https://static2.fnnas.com/fnpack/fnpack-1.2.1-linux-amd64
+	sha256sums = 72d2a4095da676b64510b023731a227b369d80f8079bc45ff8a2f802ec0480c1
+
+pkgname = fnpack-bin

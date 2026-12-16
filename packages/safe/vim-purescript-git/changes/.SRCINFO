@@ -1,0 +1,15 @@
+pkgbase = vim-purescript-git
+	pkgdesc = Vim syntax support for the Purescript language.
+	pkgver = 17.92dd6bc
+	pkgrel = 1
+	url = https://github.com/raichoo/purescript-vim
+	arch = any
+	license = MIT
+	makedepends = git
+	depends = vim
+	provides = vim-purescript
+	conflicts = vim-purescript
+	source = git://github.com/raichoo/purescript-vim.git
+	md5sums = SKIP
+
+pkgname = vim-purescript-git

@@ -1,0 +1,16 @@
+pkgbase = telebot-git
+	pkgdesc = Telegram Bot API in C
+	pkgver = r133.6cff657
+	pkgrel = 2
+	url = https://elmurod.net/telebot/
+	arch = any
+	license = Apache
+	makedepends = cmake
+	depends = json-c
+	depends = curl
+	source = git+https://github.com/smartnode/telebot
+	source = patch
+	b2sums = SKIP
+	b2sums = b3ad5aaa931cbeaf03a829f5d5c51d139c73aa3b659bf5a01d5c2689d5f27c5d77fffb5ad2f323193b6953e5fc8e62529c726ff94c84ebbda540debcdce2ff67
+
+pkgname = telebot-git

@@ -1,0 +1,21 @@
+pkgbase = varicad-view
+	pkgdesc = Free viewer, convertor & printing software working with 2D DWG, DXF, 3D STEP formats.
+	pkgver = 2026.2.01
+	pkgrel = 1
+	url = https://www.varicad.com/
+	arch = x86_64
+	license = custom
+	depends = libx11
+	depends = libxcomposite
+	depends = libxdamage
+	depends = libxext
+	depends = libxfixes
+	depends = libxrender
+	depends = mime-types
+	depends = gtk2
+	depends = hicolor-icon-theme
+	provides = varicad-view
+	source = https://www.varicad.com/userdata/files/release/VariCAD_View-2026.2.01-1.x86_64.rpm
+	sha256sums = c408220944aa4c4247cdb4d15677eaee1a9e0980f53c4fab24e1f7a4b57f9ffe
+
+pkgname = varicad-view

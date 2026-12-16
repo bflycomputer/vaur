@@ -1,0 +1,23 @@
+pkgbase = kgames
+	pkgdesc = A collection of old Xt/Xaw games refurbished to use modern drawing
+	pkgver = 2.2
+	pkgrel = 1
+	url = https://keithp.com
+	arch = x86_64
+	license = BSD
+	license = MIT
+	makedepends = meson
+	makedepends = ninja
+	makedepends = git
+	makedepends = bison
+	depends = libxaw
+	depends = libxrender
+	depends = freetype2
+	depends = fontconfig
+	depends = cairo
+	depends = libxft
+	depends = librsvg
+	source = kgames::git+https://keithp.com/cgit/kgames.git#tag=2.2
+	sha512sums = SKIP
+
+pkgname = kgames

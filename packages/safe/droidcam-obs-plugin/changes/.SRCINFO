@@ -1,0 +1,19 @@
+pkgbase = droidcam-obs-plugin
+	pkgdesc = plugin for droidcam obs
+	pkgver = 2.4.3
+	pkgrel = 1
+	url = https://dev47apps.com/obs/
+	arch = x86_64
+	arch = i686
+	license = GPL
+	makedepends = git
+	depends = obs-studio
+	depends = libusbmuxd
+	depends = libjpeg-turbo
+	depends = libimobiledevice
+	provides = droidcam-obs-plugin
+	conflicts = droidcam-obs-plugin-git
+	source = droidcam-obs-plugin::git+https://github.com/dev47apps/droidcam-obs-plugin.git#tag=e873e48ec0b92b7da14d7b6d90f343ff41161a32
+	sha256sums = SKIP
+
+pkgname = droidcam-obs-plugin

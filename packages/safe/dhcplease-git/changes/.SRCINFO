@@ -1,0 +1,14 @@
+pkgbase = dhcplease-git
+	pkgdesc = A parser for dhcpcd lease files (/var/lib/dhcpcd/dhcpcd*.leases)
+	pkgver = v1.0.0.r3.gf400437
+	pkgrel = 2
+	url = https://github.com/igordcard/dhcplease
+	arch = i686
+	arch = x86_64
+	license = GPL3
+	conflicts = dhcplease
+	source = dhcplease::git+https://github.com/igordcard/dhcplease.git
+	validpgpkeys = 748231EBCBD808A14F5E85D28C004C2F93481F6B
+	sha512sums = SKIP
+
+pkgname = dhcplease-git

@@ -1,0 +1,23 @@
+pkgbase = bmcctl-bin
+	pkgdesc = AMI MegaRAC CLI for ASRock Rack BMCs: Redfish + 1Password.
+	pkgver = 0.2.0
+	pkgrel = 1
+	url = https://github.com/j4y-w4lk3r/bmcctl
+	arch = aarch64
+	arch = armv7h
+	arch = x86_64
+	license = MIT
+	depends = glibc
+	optdepends = ipmitool: required for `bmcctl fru` and `bmcctl mc` (everything else uses Redfish)
+	optdepends = 1password-cli: required for credential storage and retrieval (the `op` binary)
+	provides = bmcctl
+	conflicts = bmcctl
+	conflicts = bmcctl-git
+	source_aarch64 = bmcctl-bin_0.2.0_aarch64.tar.gz::https://github.com/j4y-w4lk3r/bmcctl/releases/download/v0.2.0/bmcctl_0.2.0_Linux_arm64.tar.gz
+	sha256sums_aarch64 = 82569ad1e3f8e1f2a76238c10fc7994d90ae6ccf940743200ea83b84407075de
+	source_armv7h = bmcctl-bin_0.2.0_armv7h.tar.gz::https://github.com/j4y-w4lk3r/bmcctl/releases/download/v0.2.0/bmcctl_0.2.0_Linux_armv7.tar.gz
+	sha256sums_armv7h = e2d8467e5b5dcc98bf7155da609e1d28b4d5d890138a88e24d0fcad372b9f403
+	source_x86_64 = bmcctl-bin_0.2.0_x86_64.tar.gz::https://github.com/j4y-w4lk3r/bmcctl/releases/download/v0.2.0/bmcctl_0.2.0_Linux_x86_64.tar.gz
+	sha256sums_x86_64 = aa5a95863fcf3b340e7d971d453f303ec874ea81e7602fcbb708daf095b34ea2
+
+pkgname = bmcctl-bin

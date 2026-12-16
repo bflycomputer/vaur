@@ -1,0 +1,17 @@
+pkgbase = aimp-skin-x-metal
+	pkgdesc = AIMP skin: X-Metal v2.9 (by VladShip)
+	pkgver = 20261014
+	pkgrel = 1
+	url = https://github.com/badcast/aimpskins
+	arch = any
+	groups = AIMP_Skins
+	license = custom
+	makedepends = libarchive
+	depends = aimp
+	noextract = aimp-skin-x-metal-357.archive
+	options = !strip
+	options = !debug
+	source = aimp-skin-x-metal-357.archive::https://aimp.ru/?do=catalog.download&id=357
+	sha256sums = SKIP
+
+pkgname = aimp-skin-x-metal

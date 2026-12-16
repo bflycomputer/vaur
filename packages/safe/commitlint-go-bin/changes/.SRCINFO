@@ -1,0 +1,17 @@
+pkgbase = commitlint-go-bin
+	pkgdesc = A lightweight, fast, and cross-platform CLI tool for linting Git commit messages.
+	pkgver = 1.9.0
+	pkgrel = 1
+	url = https://github.com/jurienhamaker/commitlint
+	arch = aarch64
+	arch = x86_64
+	license = MIT
+	depends = git
+	provides = commitlint
+	conflicts = commitlint
+	source_aarch64 = commitlint-go-bin_1.9.0_aarch64.tar.gz::https://github.com/jurienhamaker/commitlint/releases/download/v1.9.0/commitlint_Linux_arm64.tar.gz
+	sha256sums_aarch64 = f56d6b635c1dfa4bbcbb6b29c1700661cf5125e50d3592faaa87f89f8cd8395c
+	source_x86_64 = commitlint-go-bin_1.9.0_x86_64.tar.gz::https://github.com/jurienhamaker/commitlint/releases/download/v1.9.0/commitlint_Linux_x86_64.tar.gz
+	sha256sums_x86_64 = 5abc49d4095a5da57fbffe51a29bd4132f281b55ecfb60168cf36c515223beb1
+
+pkgname = commitlint-go-bin

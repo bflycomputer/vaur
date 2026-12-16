@@ -1,0 +1,19 @@
+pkgbase = wiggly-stt
+	pkgdesc = Local speech-to-text transcription with whisper.cpp, voice recording, and clipboard integration
+	pkgver = 1.1.1
+	pkgrel = 2
+	url = https://github.com/hansp27/wiggly-stt
+	arch = any
+	license = MIT
+	makedepends = git
+	depends = ffmpeg
+	depends = wl-clipboard
+	depends = libnotify
+	depends = curl
+	depends = bash
+	optdepends = ydotool: for auto-paste functionality
+	optdepends = whisper.cpp: for local AI transcription (whisper-cli and whisper-server)
+	source = wiggly-stt-1.1.1.tar.gz::https://github.com/hansp27/wiggly-stt/archive/refs/tags/v1.1.1.tar.gz
+	sha256sums = 8213b5866532ca005bda79a5d20fad57aa01ec0d7c024da0125ed69f33f99c83
+
+pkgname = wiggly-stt

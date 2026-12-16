@@ -1,0 +1,20 @@
+pkgbase = simd-git
+	pkgdesc = Telemetry Mapping Daemon for Racing Sims
+	pkgver = 0.1.0r94
+	pkgrel = 1
+	url = https://github.com/spacefreak18/simapi
+	arch = x86_64
+	license = GPL3
+	makedepends = simapi-git
+	makedepends = git
+	makedepends = cmake
+	depends = argtable
+	depends = libconfig
+	depends = libxdg-basedir
+	depends = libuv
+	depends = yder
+	depends = simapi-git
+	source = git+https://github.com/spacefreak18/simapi
+	sha256sums = SKIP
+
+pkgname = simd-git

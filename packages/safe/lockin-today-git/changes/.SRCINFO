@@ -1,0 +1,18 @@
+pkgbase = lockin-today-git
+	pkgdesc = A minimalistic pomodoro app built in Tauri and deno: With task tracker, focus music and focus timer
+	pkgver = 0.1
+	pkgrel = 1
+	url = https://github.com/purplehippo911/lockin-today
+	arch = x86_64
+	license = MIT
+	makedepends = webkit2gtk-4.1
+	makedepends = gtk3
+	makedepends = rustup
+	makedepends = cargo
+	makedepends = deno
+	depends = glibc
+	conflicts = lockin-today-git
+	source = git+https://github.com/purplehippo911/lockin-today.git
+	sha256sums = SKIP
+
+pkgname = lockin-today-git

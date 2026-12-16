@@ -1,0 +1,18 @@
+pkgbase = mgit-bin
+	pkgdesc = Manage multiple GitHub SSH profiles from one machine
+	pkgver = 1.1.0
+	pkgrel = 1
+	url = https://github.com/protibimbok/mgit
+	arch = aarch64
+	arch = x86_64
+	license = MIT
+	depends = git
+	depends = openssh
+	provides = mgit
+	conflicts = mgit
+	source_aarch64 = mgit-bin_1.1.0_aarch64.tar.gz::https://github.com/protibimbok/mgit/releases/download/v1.1.0/mgit_linux_arm64.tar.gz
+	sha256sums_aarch64 = f532f4f24020e9f479e8a0ac859072ec36ff0d7f2c0a4ff89fed1983efb54021
+	source_x86_64 = mgit-bin_1.1.0_x86_64.tar.gz::https://github.com/protibimbok/mgit/releases/download/v1.1.0/mgit_linux_amd64.tar.gz
+	sha256sums_x86_64 = 44c50daf79836fa2873769cfc13dc17d02877f42f732325534ed4f017c9d49b1
+
+pkgname = mgit-bin

@@ -1,0 +1,17 @@
+pkgbase = aimp-skin-greex
+	pkgdesc = AIMP skin: GREEX v2.0 (by HyperOne)
+	pkgver = 20261014
+	pkgrel = 1
+	url = https://github.com/badcast/aimpskins
+	arch = any
+	groups = AIMP_Skins
+	license = custom
+	makedepends = libarchive
+	depends = aimp
+	noextract = aimp-skin-greex-519.archive
+	options = !strip
+	options = !debug
+	source = aimp-skin-greex-519.archive::https://aimp.ru/?do=catalog.download&id=519
+	sha256sums = SKIP
+
+pkgname = aimp-skin-greex

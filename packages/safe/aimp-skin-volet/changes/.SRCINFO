@@ -1,0 +1,17 @@
+pkgbase = aimp-skin-volet
+	pkgdesc = AIMP skin: VOLET v1.07 (by IDimm)
+	pkgver = 20261014
+	pkgrel = 1
+	url = https://github.com/badcast/aimpskins
+	arch = any
+	groups = AIMP_Skins
+	license = custom
+	makedepends = libarchive
+	depends = aimp
+	noextract = aimp-skin-volet-942.archive
+	options = !strip
+	options = !debug
+	source = aimp-skin-volet-942.archive::https://aimp.ru/?do=catalog.download&id=942
+	sha256sums = SKIP
+
+pkgname = aimp-skin-volet

@@ -1,0 +1,16 @@
+pkgbase = docbook-xsl-ns
+	pkgdesc = The recommended namespaced XML stylesheets for Docbook5 transformations
+	pkgver = 1.79.2
+	pkgrel = 1
+	url = http://docbook.org/
+	install = docbook-xsl-ns.install
+	arch = any
+	license = custom
+	depends = libxml2
+	depends = libxslt
+	depends = sed
+	source = https://github.com/docbook/xslt10-stylesheets/releases/download/release%2F1.79.2/docbook-xsl-1.79.2.tar.gz
+	md5sums = 3eb1152abf2ab3ae01188ccf81e9a252
+	sha256sums = 966188d7c05fc76eaca115a55893e643dd01a3486f6368733c9ad974fcee7a26
+
+pkgname = docbook-xsl-ns

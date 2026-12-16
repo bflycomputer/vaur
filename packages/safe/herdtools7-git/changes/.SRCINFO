@@ -1,0 +1,21 @@
+pkgbase = herdtools7-git
+	pkgdesc = The Herd toolsuite to deal with .cat memory models
+	pkgver = 7.52.r1322.g650450b6
+	pkgrel = 1
+	url = https://github.com/herd/herdtools7
+	arch = i686
+	arch = x86_64
+	license = CeCILL-B
+	makedepends = git
+	makedepends = make
+	makedepends = dune
+	makedepends = ocaml-menhir
+	depends = ocaml
+	provides = herdtools7
+	conflicts = herdtools7
+	source = git://github.com/herd/herdtools7
+	source = 0001-Add-DESTDIR-support.patch
+	sha256sums = SKIP
+	sha256sums = f620292cd27f6183cb5029c87bf3e70ffafd3444d584055512e80a475f10f993
+
+pkgname = herdtools7-git

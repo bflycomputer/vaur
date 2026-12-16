@@ -1,0 +1,16 @@
+pkgbase = portless-bin
+	pkgdesc = Replace port numbers with stable, named .localhost URLs for local development.
+	pkgver = 0.2.0
+	pkgrel = 1
+	url = https://github.com/acmacalister/portless
+	arch = aarch64
+	arch = x86_64
+	license = MIT
+	provides = portless
+	conflicts = portless
+	source_aarch64 = portless-bin_0.2.0_aarch64.tar.gz::https://github.com/acmacalister/portless/releases/download/v0.2.0/portless_0.2.0_linux_arm64.tar.gz
+	sha256sums_aarch64 = ddcd1a432b872e9a6a88f57a4b6fd7001ba6e2e57d87924de05e67ccfe386207
+	source_x86_64 = portless-bin_0.2.0_x86_64.tar.gz::https://github.com/acmacalister/portless/releases/download/v0.2.0/portless_0.2.0_linux_amd64.tar.gz
+	sha256sums_x86_64 = 9bff6ac04cd3fabe16174fd98e853293e9f00a5ef4dd055be09adb2eb2187dba
+
+pkgname = portless-bin

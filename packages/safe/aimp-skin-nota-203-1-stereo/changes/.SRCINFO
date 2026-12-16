@@ -1,0 +1,17 @@
+pkgbase = aimp-skin-nota-203-1-stereo
+	pkgdesc = AIMP skin: НОТА 203-1 стерео v3.0 (by Пупс)
+	pkgver = 20261014
+	pkgrel = 1
+	url = https://github.com/badcast/aimpskins
+	arch = any
+	groups = AIMP_Skins
+	license = custom
+	makedepends = libarchive
+	depends = aimp
+	noextract = aimp-skin-nota-203-1-stereo-729.archive
+	options = !strip
+	options = !debug
+	source = aimp-skin-nota-203-1-stereo-729.archive::https://aimp.ru/?do=catalog.download&id=729
+	sha256sums = SKIP
+
+pkgname = aimp-skin-nota-203-1-stereo

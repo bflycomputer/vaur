@@ -1,0 +1,23 @@
+pkgbase = magicpods
+	pkgdesc = Control center for your Bluetooth headphones (AirPods, Beats, Galaxy Buds)
+	pkgver = 1.0.5
+	pkgrel = 1
+	url = https://github.com/steam3d/MagicPodsLinux
+	arch = x86_64
+	arch = aarch64
+	license = GPL-3.0-only
+	makedepends = cmake
+	makedepends = ninja
+	makedepends = qt6-tools
+	depends = qt6-base
+	depends = qt6-declarative
+	depends = qt6-websockets
+	depends = qt6-svg
+	depends = hicolor-icon-theme
+	depends = magicpodscore
+	source = magicpods-1.0.5.tar.gz::https://github.com/steam3d/MagicPodsLinux/archive/refs/tags/1.0.5.tar.gz
+	source = app.magicpods.desktop
+	sha256sums = 639e7e73d7566bd8b15db6f5a3ef7858aff39d91a36f4f7bd8a167b5d75533bd
+	sha256sums = 888797cc6355cbff5f24deb82b36e82274c793bd514bbe766eab372973d46772
+
+pkgname = magicpods

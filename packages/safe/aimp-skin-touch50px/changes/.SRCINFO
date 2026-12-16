@@ -1,0 +1,17 @@
+pkgbase = aimp-skin-touch50px
+	pkgdesc = AIMP skin: Touch50px 2013-09-10 (by ZeoN7)
+	pkgver = 20261014
+	pkgrel = 1
+	url = https://github.com/badcast/aimpskins
+	arch = any
+	groups = AIMP_Skins
+	license = custom
+	makedepends = libarchive
+	depends = aimp
+	noextract = aimp-skin-touch50px-379.archive
+	options = !strip
+	options = !debug
+	source = aimp-skin-touch50px-379.archive::https://aimp.ru/?do=catalog.download&id=379
+	sha256sums = SKIP
+
+pkgname = aimp-skin-touch50px

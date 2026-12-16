@@ -1,0 +1,18 @@
+pkgbase = aurras
+	pkgdesc = A high-end command line music player
+	pkgver = 2.0.2
+	pkgrel = 1
+	url = https://github.com/vedant-asati03/Aurras
+	arch = any
+	license = MIT
+	makedepends = python-build
+	makedepends = python-installer
+	makedepends = python-wheel
+	depends = python>=3.12
+	depends = python-pip
+	depends = mpv
+	depends = ffmpeg
+	source = https://files.pythonhosted.org/packages/source/a/aurras/aurras-2.0.2.tar.gz
+	sha256sums = SKIP
+
+pkgname = aurras

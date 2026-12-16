@@ -1,0 +1,17 @@
+pkgbase = aimp-skin-romantik-304
+	pkgdesc = AIMP skin: Romantik 304 v1.83 (by McClaud)
+	pkgver = 20261014
+	pkgrel = 1
+	url = https://github.com/badcast/aimpskins
+	arch = any
+	groups = AIMP_Skins
+	license = custom
+	makedepends = libarchive
+	depends = aimp
+	noextract = aimp-skin-romantik-304-618.archive
+	options = !strip
+	options = !debug
+	source = aimp-skin-romantik-304-618.archive::https://aimp.ru/?do=catalog.download&id=618
+	sha256sums = SKIP
+
+pkgname = aimp-skin-romantik-304

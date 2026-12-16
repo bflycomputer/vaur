@@ -1,0 +1,22 @@
+pkgbase = voiceflow-bin
+	pkgdesc = The CLI for your Voiceflow projects
+	pkgver = 1.37.6
+	pkgrel = 1
+	url = https://voiceflow.xavidop.me
+	arch = aarch64
+	arch = armv7h
+	arch = i686
+	arch = x86_64
+	license = Apache-2.0
+	provides = voiceflow-cli
+	conflicts = voiceflow-cli
+	source_aarch64 = voiceflow-bin_1.37.6_aarch64.tar.gz::https://github.com/xavidop/voiceflow-cli/releases/download/v1.37.6/voiceflow_Linux_arm64.tar.gz
+	sha256sums_aarch64 = 2bd7ca505af31b720ceafe7e6a9dc7947976d98e72ad347493e3b90af08a201e
+	source_armv7h = voiceflow-bin_1.37.6_armv7h.tar.gz::https://github.com/xavidop/voiceflow-cli/releases/download/v1.37.6/voiceflow_Linux_armv7.tar.gz
+	sha256sums_armv7h = d32058dbf0d50bad94bfff881fcb49778d4eb13b58e4aaf80680dfd7ff3ea06b
+	source_i686 = voiceflow-bin_1.37.6_i686.tar.gz::https://github.com/xavidop/voiceflow-cli/releases/download/v1.37.6/voiceflow_Linux_i386.tar.gz
+	sha256sums_i686 = b864533fb3f75e518df995e7a8fda542ae2caf3e18cd712690502a0c3eb6e398
+	source_x86_64 = voiceflow-bin_1.37.6_x86_64.tar.gz::https://github.com/xavidop/voiceflow-cli/releases/download/v1.37.6/voiceflow_Linux_x86_64.tar.gz
+	sha256sums_x86_64 = 1397834b4d45cf88abb841791ab67c12144cfe47e3cb0f38a3954e30fa00a80d
+
+pkgname = voiceflow-bin

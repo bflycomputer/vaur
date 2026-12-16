@@ -1,0 +1,18 @@
+pkgbase = protoc-gen-js-bin
+	pkgdesc = Protocol Buffers for JavaScript
+	pkgver = 4.0.3
+	pkgrel = 1
+	url = https://github.com/protocolbuffers/protobuf-javascript
+	arch = x86_64
+	arch = aarch64
+	license = Apache-2.0 AND BSD-3-Clause
+	depends = protobuf
+	provides = protoc-gen-js
+	conflicts = protoc-gen-js
+	noextract = protobuf-javascript-4.0.3-linux-*.tar.gz
+	source_x86_64 = https://github.com/protocolbuffers/protobuf-javascript/releases/download/v4.0.3/protobuf-javascript-4.0.3-linux-x86_64.tar.gz
+	sha256sums_x86_64 = 30abc1d57c3cc7105950e56e1b37b41033f6ed989b79efc59b90186c0a835c30
+	source_aarch64 = https://github.com/protocolbuffers/protobuf-javascript/releases/download/v4.0.3/protobuf-javascript-4.0.3-linux-aarch_64.tar.gz
+	sha256sums_aarch64 = 856585ad455e1f1ce82eebb95ca70415d3d8c017559e35b585d7907239bafa04
+
+pkgname = protoc-gen-js-bin

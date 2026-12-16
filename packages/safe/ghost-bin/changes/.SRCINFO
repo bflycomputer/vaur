@@ -1,0 +1,17 @@
+pkgbase = ghost-bin
+	pkgdesc = Xboard compatible chess engine - Precompiled binary from the official website
+	pkgver = 3_1
+	pkgrel = 1
+	url = http://www.ghostchess.de
+	install = install
+	arch = i686
+	arch = x86_64
+	license = BSD
+	depends = sh
+	optdepends = xboard: graphical user interface
+	source = http://www.ghostchess.de/ghost3/linux/ghost3_linux64_v3_1.tar.xz
+	source = LICENSE
+	sha256sums = 1a4d99dc73b06da6e7210d7da80e53dcbf1d67f77f27c435c805fbe6a6bc147e
+	sha256sums = SKIP
+
+pkgname = ghost-bin

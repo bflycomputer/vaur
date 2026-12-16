@@ -1,0 +1,17 @@
+pkgbase = my-femboy-roommate-bin
+	pkgdesc = Visual novel about moving in with your new femboy roommate. (bundled Ren'Py)
+	pkgver = 1.1
+	pkgrel = 1
+	url = https://nuteku.itch.io/my-femboy-roommate
+	arch = x86_64
+	license = custom
+	makedepends = imagemagick
+	depends = bash
+	options = !strip
+	options = !debug
+	source = my-femboy-roommate.desktop
+	source = file://My-Femboy-Roommate-1.1-pc.zip
+	b2sums = e5954fd93e536cb1689dc0457fc63300e59fff091a358e43ae1cb1156a357464d696444c5076d1c701fa999ab93fce633120c6fcb4c742531f50cbdac97b241e
+	b2sums = c48d65671f1523ce9108720767b5d047717542012a4482f4fe822358ea13ec5d38fd7f51e87cf72b88543dd35c8841a4d6627f3744a2f91eb437c7b5a7a9044c
+
+pkgname = my-femboy-roommate-bin

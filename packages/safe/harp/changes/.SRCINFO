@@ -1,0 +1,17 @@
+pkgbase = harp
+	pkgdesc = Data harmonization toolset for scientific earth observation data
+	pkgver = 1.30
+	pkgrel = 1
+	url = https://github.com/stcorp/harp
+	arch = x86_64
+	license = BSD
+	depends = python
+	depends = hdf4
+	depends = hdf5
+	depends = r
+	depends = stc-coda
+	provides = harp
+	source = https://github.com/stcorp/harp/releases/download/1.30/harp-1.30.tar.gz
+	md5sums = 4453985bf0f0b6e9e95beea3f1661381
+
+pkgname = harp

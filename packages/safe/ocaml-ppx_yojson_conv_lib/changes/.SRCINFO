@@ -1,0 +1,18 @@
+pkgbase = ocaml-ppx_yojson_conv_lib
+	pkgdesc = Runtime lib for ppx_yojson_conv
+	pkgver = 0.17.0
+	pkgrel = 1
+	url = https://github.com/janestreet/ppx_yojson_conv_lib
+	arch = x86_64
+	license = MIT
+	makedepends = git
+	makedepends = dune>=2.0.0
+	depends = ocaml
+	depends = ocaml-yojson>=1.7.0
+	provides = ocaml-ppx_yojson_conv_lib
+	conflicts = ocaml-ppx_yojson_conv_lib
+	options = !strip
+	source = https://github.com/janestreet/ppx_yojson_conv_lib/archive/v0.17.0.tar.gz
+	sha256sums = f6e6ee92408c53c5ecd8bb5ae93811aa4cf71f8dc144d5943be8fc2c7697b199
+
+pkgname = ocaml-ppx_yojson_conv_lib

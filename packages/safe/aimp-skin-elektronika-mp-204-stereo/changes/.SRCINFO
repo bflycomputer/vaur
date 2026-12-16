@@ -1,0 +1,17 @@
+pkgbase = aimp-skin-elektronika-mp-204-stereo
+	pkgdesc = AIMP skin: Электроника МП-204 стерео v1.5 (by Пупс)
+	pkgver = 20261014
+	pkgrel = 1
+	url = https://github.com/badcast/aimpskins
+	arch = any
+	groups = AIMP_Skins
+	license = custom
+	makedepends = libarchive
+	depends = aimp
+	noextract = aimp-skin-elektronika-mp-204-stereo-681.archive
+	options = !strip
+	options = !debug
+	source = aimp-skin-elektronika-mp-204-stereo-681.archive::https://aimp.ru/?do=catalog.download&id=681
+	sha256sums = SKIP
+
+pkgname = aimp-skin-elektronika-mp-204-stereo

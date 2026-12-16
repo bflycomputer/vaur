@@ -1,0 +1,16 @@
+pkgbase = mingw-w64-sdl_gfx
+	pkgdesc = SDL Graphic Primitives (mingw-w64)
+	pkgver = 2.0.27
+	pkgrel = 1
+	url = http://www.ferzkopp.net/joomla/software-mainmenu-14/4-ferzkopps-linux-software/19-sdlgfx
+	arch = any
+	license = LGPL
+	makedepends = mingw-w64-configure
+	depends = mingw-w64-sdl
+	options = staticlibs
+	options = !strip
+	options = !buildflags
+	source = http://www.ferzkopp.net/Software/SDL_gfx-2.0/SDL_gfx-2.0.27.tar.gz
+	md5sums = b577069aca180452ec3847cdc40dc5f8
+
+pkgname = mingw-w64-sdl_gfx

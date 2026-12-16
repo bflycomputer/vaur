@@ -1,0 +1,19 @@
+pkgbase = cnoor-git
+	pkgdesc = Simple framebuffer holy Quran viewer
+	pkgver = r94.2b58c5a
+	pkgrel = 1
+	url = https://litcave.rudi.ir/
+	arch = i686
+	arch = x86_64
+	license = unknown
+	makedepends = git
+	makedepends = mold
+	depends = pango
+	optdepends = ttf-sil-scheherazade: quran font
+	optdepends = ttf-dejavu: reader font
+	source = git://repo.or.cz/cnoor.git
+	source = cnoor.1
+	b2sums = SKIP
+	b2sums = fc621c7109234fca67915804a7f6e9b408f4d8e643cb021fd3b05a72f37bb8de9fa2df34f866b09f8a2d1a56c9e7fc8eada65753a30c217db0150468208c4b00
+
+pkgname = cnoor-git

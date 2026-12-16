@@ -1,0 +1,22 @@
+pkgbase = raku-music-bin
+	pkgdesc = Raku Music – Flutter-based Linux-first music player for your local library
+	pkgver = 1.1.1
+	pkgrel = 1
+	url = https://github.com/sauraku/Raku-Music
+	arch = x86_64
+	license = GPL3
+	depends = gtk3
+	depends = alsa-lib
+	depends = glibc
+	depends = libayatana-appindicator
+	depends = ffmpeg
+	provides = raku-music
+	conflicts = raku-music
+	source = https://github.com/sauraku/Raku-Music/releases/download/v1.1.1/raku-music-v1.1.1.tar.gz
+	source = raku-music.desktop
+	source = icon.png
+	sha256sums = 995f386f403ba1b39958e68f5350f8da300033d3d3c7ef50acc3071710d1ca1c
+	sha256sums = SKIP
+	sha256sums = SKIP
+
+pkgname = raku-music-bin

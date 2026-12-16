@@ -1,0 +1,22 @@
+pkgbase = clck
+	pkgdesc = Wayland session locker with live kiosk outputs
+	pkgver = 0.4.1
+	pkgrel = 1
+	url = https://git.corbet.ch/corbet-libre/clck
+	arch = x86_64
+	license = LGPL-3.0-only WITH LGPL-3.0-linking-exception
+	makedepends = cargo
+	makedepends = git
+	makedepends = clang
+	depends = pam
+	depends = wayland
+	depends = libxkbcommon
+	conflicts = nixlock
+	conflicts = nixlock-bin
+	conflicts = clck-bin
+	replaces = nixlock-bin
+	replaces = nixlock
+	source = clck::git+https://git.corbet.ch/corbet-libre/clck.git#tag=v0.4.1
+	sha256sums = SKIP
+
+pkgname = clck

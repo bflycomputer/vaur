@@ -1,0 +1,14 @@
+pkgbase = clipboard-go
+	pkgdesc = Share clipboard between 💻Linux & 📱iOS
+	pkgver = 1.0.2
+	pkgrel = 1
+	url = https://github.com/Xarth-Mai/Clipboard-Go
+	arch = any
+	license = MPL2
+	makedepends = go
+	depends = xclip
+	backup = etc/clipboard-go/config.json
+	source = clipboard-go-1.0.2.tar.gz::https://github.com/Xarth-Mai/Clipboard-Go/archive/refs/tags/v1.0.2.tar.gz
+	sha256sums = 3d6e69b3b0acf5beaf081e971103b989dfb7e7b82988a8431e8c1732d556cd6d
+
+pkgname = clipboard-go

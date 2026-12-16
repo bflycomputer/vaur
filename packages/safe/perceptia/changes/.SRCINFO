@@ -1,0 +1,21 @@
+pkgbase = perceptia
+	pkgdesc = Dynamic window manager with support for Wayland
+	pkgver = 0.5.0
+	pkgrel = 1
+	url = https://github.com/perceptia/perceptia
+	arch = i686
+	arch = x86_64
+	license = MPL-2.0
+	license = MIT
+	makedepends = rust
+	makedepends = cargo
+	depends = dbus
+	depends = libdrm
+	depends = libgl
+	depends = libegl
+	depends = udev
+	depends = libxkbcommon
+	source = https://github.com/perceptia/perceptia/archive/v0.5.0.tar.gz
+	md5sums = 012723663dd9adb8c52633d7c8b4d759
+
+pkgname = perceptia

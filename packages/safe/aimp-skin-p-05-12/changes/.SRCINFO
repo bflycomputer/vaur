@@ -1,0 +1,17 @@
+pkgbase = aimp-skin-p-05-12
+	pkgdesc = AIMP skin: P-05-12 2013-11-13 (by Banned)
+	pkgver = 20261014
+	pkgrel = 1
+	url = https://github.com/badcast/aimpskins
+	arch = any
+	groups = AIMP_Skins
+	license = custom
+	makedepends = libarchive
+	depends = aimp
+	noextract = aimp-skin-p-05-12-443.archive
+	options = !strip
+	options = !debug
+	source = aimp-skin-p-05-12-443.archive::https://aimp.ru/?do=catalog.download&id=443
+	sha256sums = SKIP
+
+pkgname = aimp-skin-p-05-12

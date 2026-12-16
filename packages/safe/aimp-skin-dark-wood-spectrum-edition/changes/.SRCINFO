@@ -1,0 +1,17 @@
+pkgbase = aimp-skin-dark-wood-spectrum-edition
+	pkgdesc = AIMP skin: Dark Wood (Spectrum Edition v1.3 (by shox)
+	pkgver = 20261014
+	pkgrel = 1
+	url = https://github.com/badcast/aimpskins
+	arch = any
+	groups = AIMP_Skins
+	license = custom
+	makedepends = libarchive
+	depends = aimp
+	noextract = aimp-skin-dark-wood-spectrum-edition-305.archive
+	options = !strip
+	options = !debug
+	source = aimp-skin-dark-wood-spectrum-edition-305.archive::https://aimp.ru/?do=catalog.download&id=305
+	sha256sums = SKIP
+
+pkgname = aimp-skin-dark-wood-spectrum-edition

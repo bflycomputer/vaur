@@ -1,0 +1,21 @@
+pkgbase = texlive-dummy
+	pkgdesc = Something to trick Arch into thinking it has its texlive packages installed.
+	pkgver = 2.0
+	pkgrel = 3
+	url = https://www.tug.org/texlive/
+	arch = any
+	license = GPL
+	provides = texlive-core
+	provides = texlive-bin
+	provides = texlive-doc
+	provides = luametatex
+	provides = biber
+	provides = asymptote
+	conflicts = texlive-core
+	conflicts = texlive-bin
+	conflicts = texlive-doc
+	conflicts = luametatex
+	conflicts = biber
+	conflicts = asymptote
+
+pkgname = texlive-dummy

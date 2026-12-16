@@ -1,0 +1,20 @@
+pkgbase = earnom
+	pkgdesc = A KISS search-and-play from youtube gui script using playx
+	pkgver = 0.1
+	pkgrel = 2
+	url = https://github.com/EllisCake/EarNom/
+	arch = any
+	license = GPL3
+	makedepends = git
+	depends = yad
+	depends = playx
+	depends = python-numpy
+	depends = python-selenium
+	depends = python-beautifulsoup4
+	depends = python-requests
+	provides = earnom
+	conflicts = earnom
+	source = earnom::git+https://github.com/EllisCake/EarNom/
+	sha512sums = SKIP
+
+pkgname = earnom

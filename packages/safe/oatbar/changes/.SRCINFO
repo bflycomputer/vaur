@@ -1,0 +1,20 @@
+pkgbase = oatbar
+	pkgdesc = Powerful and customizable DE and WM status bar
+	pkgver = 0.2.0
+	pkgrel = 2
+	url = https://oatbar.app/
+	arch = x86_64
+	license = Apache-2.0
+	makedepends = cargo
+	depends = pango
+	depends = cairo
+	depends = libxcb
+	depends = pkgconf
+	provides = oatbar-desktop
+	provides = oatbar-keyboard
+	provides = oatbar-stats
+	provides = oatctl
+	source = oatbar-0.2.0.tar.gz::https://static.crates.io/crates/oatbar/oatbar-0.2.0.crate
+	sha256sums = 5724e895302dd65fc507774a057d2cc525f99a3930891993474e7ddff61a056a
+
+pkgname = oatbar

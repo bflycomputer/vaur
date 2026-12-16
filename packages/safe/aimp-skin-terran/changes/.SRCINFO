@@ -1,0 +1,17 @@
+pkgbase = aimp-skin-terran
+	pkgdesc = AIMP skin: Terran v1.04 (by Argelius)
+	pkgver = 20261014
+	pkgrel = 1
+	url = https://github.com/badcast/aimpskins
+	arch = any
+	groups = AIMP_Skins
+	license = custom
+	makedepends = libarchive
+	depends = aimp
+	noextract = aimp-skin-terran-1091.archive
+	options = !strip
+	options = !debug
+	source = aimp-skin-terran-1091.archive::https://aimp.ru/?do=catalog.download&id=1091
+	sha256sums = SKIP
+
+pkgname = aimp-skin-terran

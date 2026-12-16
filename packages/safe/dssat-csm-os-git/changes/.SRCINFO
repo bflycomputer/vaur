@@ -1,0 +1,20 @@
+pkgbase = dssat-csm-os-git
+	pkgdesc = The Cropping System Model (CSM) from the Decision Support System for Agrotechnology Transfer (DSSAT)
+	pkgver = v4.8.5.41.r1.g1b7784c0
+	pkgrel = 2
+	url = https://github.com/DSSAT/dssat-csm-os
+	install = dssat-csm-os-git.install
+	arch = x86_64
+	license = LicenseRef-DSSAT
+	makedepends = gcc-fortran
+	makedepends = cmake
+	makedepends = make
+	makedepends = git
+	depends = netcdf-fortran
+	depends = libjpeg-turbo
+	provides = dssat-csm-os
+	conflicts = dssat-csm-os
+	source = git+https://github.com/DSSAT/dssat-csm-os.git
+	sha256sums = SKIP
+
+pkgname = dssat-csm-os-git

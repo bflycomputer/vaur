@@ -1,0 +1,15 @@
+pkgbase = iwdtui
+	pkgdesc = TUI tool for the IWD backend
+	pkgver = 1.1
+	pkgrel = 1
+	url = https://github.com/MatiasGabrielAraoz/IwdTUI
+	arch = x86_64
+	license = MIT
+	makedepends = cargo
+	makedepends = git
+	depends = iwd
+	depends = coreutils
+	source = iwdtui-1.1.tar.gz::https://github.com/MatiasGabrielAraoz/IwdTUI/archive/refs/tags/v1.1.tar.gz
+	sha256sums = fefbfc18f1ea030e431598ee363a2580be09f7ffe94525d88f1ef04fc516a6e5
+
+pkgname = iwdtui

@@ -1,0 +1,458 @@
+pkgbase = ceph
+	pkgdesc = Distributed, fault-tolerant storage platform delivering object, block, and file system
+	pkgver = 20.2.5
+	pkgrel = 2
+	url = https://ceph.com/
+	arch = x86_64
+	license = GPL-2.0-or-later
+	license = LGPL-2.1-or-later
+	license = LGPL-3.0-or-later
+	checkdepends = inetutils
+	checkdepends = xmlstarlet
+	checkdepends = python-pycodestyle
+	checkdepends = python-pylint
+	checkdepends = python-saml
+	checkdepends = python-xmlsec
+	makedepends = bash
+	makedepends = boost
+	makedepends = boost-libs
+	makedepends = cmake
+	makedepends = coreutils
+	makedepends = cryptsetup
+	makedepends = curl
+	makedepends = cython
+	makedepends = expat
+	makedepends = fmt
+	makedepends = fuse3
+	makedepends = gawk
+	makedepends = gcc-libs
+	makedepends = git
+	makedepends = glibc
+	makedepends = gperf
+	makedepends = gperftools
+	makedepends = jq
+	makedepends = junit
+	makedepends = keyutils
+	makedepends = libaio
+	makedepends = libatomic_ops
+	makedepends = libcap
+	makedepends = libcap-ng
+	makedepends = libcurl-compat
+	makedepends = libedit
+	makedepends = libgudev
+	makedepends = libnl
+	makedepends = librabbitmq-c
+	makedepends = librdkafka
+	makedepends = libnbd
+	makedepends = libutil-linux
+	makedepends = libuv
+	makedepends = libxcrypt
+	makedepends = lua53
+	makedepends = lz4
+	makedepends = nasm
+	makedepends = ninja
+	makedepends = nss
+	makedepends = oath-toolkit
+	makedepends = openssl-3
+	makedepends = pkgconf
+	makedepends = python
+	makedepends = snappy
+	makedepends = sqlite
+	makedepends = systemd-libs
+	makedepends = thrift
+	makedepends = util-linux
+	makedepends = xfsprogs
+	makedepends = zlib
+	makedepends = zstd
+	makedepends = python-bcrypt
+	makedepends = python-cherrypy
+	makedepends = python-coverage
+	makedepends = python-dateutil
+	makedepends = python-jinja
+	makedepends = python-packaging
+	makedepends = python-pecan
+	makedepends = python-prettytable
+	makedepends = python-pyjwt
+	makedepends = python-pyopenssl
+	makedepends = python-requests
+	makedepends = python-scipy
+	makedepends = python-setuptools
+	makedepends = python-sphinx
+	makedepends = python-typing_extensions
+	makedepends = python-werkzeug
+	makedepends = python-yaml
+	options = emptydirs
+	options = !lto
+	source = https://download.ceph.com/tarballs/ceph-20.2.5.tar.gz
+	source = ceph.sysusers
+	source = ceph.sudoers
+	source = ceph-17.2.5-logrotate-ignore-dups.patch
+	source = ceph-17.2.4-test-bluefs-split.patch
+	source = ceph-17.2.4-pybind-unmock-cythonize.patch
+	source = ceph-17.2.6-mgr-dashboard-cherrypy-18.patch
+	source = ceph-17.2.6-cython-fixes.patch
+	source = ceph-18.2.4-fmt-formatter-const.patch
+	source = ceph-19.2.2-rocksdb-cstdint.patch
+	source = ceph-20.2.0-restrict-tox-tests.patch
+	source = ceph-20.2.0-quiet-btree-array-bounds.patch
+	source = ceph-20.2.0-backport-buffer-overread-in-datagenerator.patch
+	source = ceph-20.2.0-backport-boost-190-fixes.patch
+	source = ceph-20.2.0-mgr-module-optional-notify-types.patch
+	source = ceph-20.2.0-cmake-install-fixes.patch
+	source = ceph-20.2.1-backport-boost-191-fixes.patch
+	source = ceph-20.2.1-backport-gcc16-fixes.patch
+	source = ceph-20.2.2-lua-5-3-exact.patch
+	source = ceph-20.2.5-backport-preserve-log-acknowledgements.patch
+	source = ceph-20.2.5-backport-librbd-dont-load-clone-snapshot-omap-while-parent-alive.patch
+	sha512sums = be239996ebb210fda90ee583e6706f24f277b054994be8059b036f242ad76310a6dca7ee44130ee4068ae7b36f2e3dda1aa49711b78af6a25407fc52cda247eb
+	sha512sums = 4354001c1abd9a0c385ba7bd529e3638fb6660b6a88d4e49706d4ac21c81b8e829303a20fb5445730bdac18c4865efb10bc809c1cd56d743c12aa9a52e160049
+	sha512sums = 41dbc1c395cdf9b3edf5c5d91bbc90f416b4338ad964fa3471f26a4312d3ec2a5dcebbc351a1640dc4b047b4f71aa134ac7486747e5f62980092b0176e7567f5
+	sha512sums = b12cabda7184721c494edd22250fd05019694d2bc445722d100cdefab5385bd25c2267a029d2f6053932fa6717e38c4314385afd986969ee2744d745b53c8b58
+	sha512sums = 2132fcc800e8b515b5e7facdb9da45812472750b1bd12dd4442bae8748654802c4303d0f330848e6d83f458051369199ee8a9cdbaa40dceaf27a1b64105bf669
+	sha512sums = 781a01e622a70d56bf1948bdc0b427ffa95a86cec7dd9d26c6007a9ec024a942a8ca55f2acc3d37344862f1d6bf11cae998d8071754cd841a66bfba4ec9c58bf
+	sha512sums = 79be1630ae4a599509e5d789d4aefe412ce47e67ad482f853664fa4b01e063c20593e3da668e6a776ad038fb07606ae948eea41bab20776c33c87f9ab49505e0
+	sha512sums = 0c5124693bd317a73707dfd34b17664cc05233aec08e07739fe08fc9a73be7a1f4446052b1addde832cba141a382c35f45e60c89a00bb7dab81cee7ed6be07e1
+	sha512sums = 1547210e4b2a64d5fe3d45621d6f17fe91cb38592fc799a446aba6dc4e363b7e16f807e502cc739ce489f637bbfafadaee5657e86e7475edd67e39226e76fd2b
+	sha512sums = 286db9845a005fac92fafd749959419ec7ceca78e50880c31415f3e0477e18d732c763964e743e0e954c0e7b08c25c16793e5caf83d44cfa16033c40f76106b4
+	sha512sums = 9bc32100aeb10099c05bd175f422f30f4c415755129e675dfb52212a9f822fcdae40638fe8351eed03816aacf41290837d5a900e81d7d9760e8a8c7c97679ee3
+	sha512sums = 24ed165a1ea73a6ed7cf840a0d0ef8082e93ff9822ea9c3c4256d7de67deb485c7ca77f9f42f64e857a6f84fc137a73cf2458b08a50dd73caa4a42c7cf4a8f6f
+	sha512sums = e07f77097b1ba49cdcbad432225f3b11b8df5dad003624f13bd5c7f33c48c30354486a4b294733d2abc26790f74feb01e334a8ce02adaed435287fe52ac4b91c
+	sha512sums = 2b97b90bd2e942ec75f5b092c0ffa2a5e4c9e8992bbf96455de72a9462e1832f3703f0026fc1fcfddbad135024d134ce4a9b6adcd0d25dfb89fa625a7e0ea547
+	sha512sums = 690ddbebbbce9e0b52c9c401e668226cb0f9cea843d85ff5e5095e990df6a2905189dd9baaf21f71efc8153319a2cec16ded335bfdf40d34dbb2e33925c240ef
+	sha512sums = 14212332af61a6d055acedc8f12be6f769b49568309d5b357c40b4263d087e83b3f71f2632385c5020d487f0420f978e53fe3c3dc7c3dead75216119412fd03d
+	sha512sums = 46866375f573505c04652b5679cecb138d8d53d772ace54e45a1e557bf0fe009e03d657b44cdbc33d8f96746760ae1c969ce2e30d0ea4a7933aa3ff28b9e2b4e
+	sha512sums = 011f9a756d95d03ac6ddc0b7008071f8aa23a9660855a5583e08da59e025802d06603642d14b8d0606c8823fa208d873d7d1a467b23b413e96432499effc7f74
+	sha512sums = ce1c5ccfdc595ce87ecf164a99d4205f7e303f527a9e3528c8a2e54ef387cff34eb03cbd9b25e6ba09fbc7efed23536d1612f57d0f9671a62e1e9dce05fdec35
+	sha512sums = 4b4c9c378518006c6b0720ac10b4c79aa6122cfe82e159517e32e4318d108712785709b5359000032db6850ab65949135cfc19d932f474935ea95a2a3fe97088
+	sha512sums = 06c0935cc26907361c6dbaa4f5826c2f06a82fe28f7f05bf73a4574f7effd68946f971d11e00a23314d474b2a161bcfb78a239e35b6f1a078c56d85aef1f5a19
+
+pkgname = ceph-common
+	pkgdesc = Ceph Storage common libraries and dependencies
+	depends = ceph-compressor=20.2.5-2
+	depends = ceph-crypto=20.2.5-2
+	depends = ceph-erasure=20.2.5-2
+	depends = boost-libs
+	depends = curl
+	depends = glibc
+	depends = keyutils
+	depends = libutil-linux
+	depends = nss
+	depends = systemd-libs
+	depends = bash
+	depends = fmt
+	depends = cryptsetup
+	depends = libxcrypt
+	depends = libaio
+	depends = libcap
+	depends = gperftools
+	provides = libceph-common.so
+	provides = libceph_ebd_vdo.so
+
+pkgname = ceph-compressor
+	pkgdesc = Ceph Storage compressor libs
+	depends = gcc-libs
+	depends = lz4
+	depends = snappy
+	depends = zlib
+	depends = zstd
+
+pkgname = ceph-crypto
+	pkgdesc = Ceph Storage crypto libs
+	depends = gcc-libs
+	depends = openssl-3
+
+pkgname = ceph-erasure
+	pkgdesc = Ceph Storage erasure coding libs
+	depends = gcc-libs
+
+pkgname = ceph-tools
+	pkgdesc = Ceph Storage miscellaneous tooling and utilities
+	depends = ceph-base=20.2.5-2
+	depends = bash
+	depends = boost-libs
+	depends = gperftools
+	depends = libaio
+	depends = libcap
+	depends = snappy
+
+pkgname = ceph-test
+	pkgdesc = Ceph Storage tools for benchmarking and testing live clusters
+	depends = ceph-base=20.2.5-2
+	depends = libcap
+	depends = libaio
+	depends = boost-libs
+	depends = fmt
+	depends = gperftools
+	depends = snappy
+
+pkgname = ceph-volume
+	pkgdesc = Ceph Storage utility for preparing block devices for use as OSDs
+	depends = python-ceph-common=20.2.5-2
+	depends = ceph-osd=20.2.5-2
+	depends = python
+	depends = lvm2
+	depends = python-setuptools
+	depends = python-importlib-metadata
+
+pkgname = ceph-cephadm
+	pkgdesc = Ceph Storage adminstration and configuration utility
+	depends = python
+	depends = podman
+	provides = cephadm
+	conflicts = cephadm
+
+pkgname = ceph-node-proxy
+	pkgdesc = Ceph Storage daemon for cephadm deployments to collect RedFishAPI hardware metrics
+	depends = python
+
+pkgname = ceph-node-exporter
+	pkgdesc = Ceph Storage daemon for exporting Prometheus compatible metrics from node local services
+	depends = ceph-base=20.2.5-2
+
+pkgname = ceph-rados
+	pkgdesc = Ceph Storage utilities and tools for librados
+	depends = librados=20.2.5-2
+	depends = gcc-libs
+
+pkgname = ceph-base
+	pkgdesc = Ceph Storage cluster base utilities and configuration
+	depends = ceph-common=20.2.5-2
+	depends = librados=20.2.5-2
+	depends = python-ceph-common=20.2.5-2
+	depends = python-rados=20.2.5-2
+	depends = python
+	backup = etc/logrotate.d/ceph
+	backup = etc/sudoers.d/90-ceph
+
+pkgname = ceph-mon
+	pkgdesc = Ceph Storage cluster monitor daemon, for distributed state storage via PAXOS
+	depends = ceph-base=20.2.5-2
+	depends = bash
+	depends = boost-libs
+	depends = fmt
+	depends = gperftools
+	depends = snappy
+
+pkgname = ceph-mgr
+	pkgdesc = Ceph Storage cluster manager daemon, the API gateway for cluster management
+	depends = ceph-base=20.2.5-2
+	depends = python-cephfs=20.2.5-2
+	depends = python-rbd=20.2.5-2
+	depends = libcephsqlite=20.2.5-2
+	depends = sqlite
+	depends = python
+	depends = boost-libs
+	depends = fmt
+	depends = gperftools
+	depends = python-bcrypt
+	depends = python-cheroot
+	depends = python-cherrypy
+	depends = python-coverage
+	depends = python-dateutil
+	depends = python-jinja
+	depends = python-jmespath
+	depends = python-jsonpatch
+	depends = python-packaging
+	depends = python-pecan
+	depends = python-prettytable
+	depends = python-pyopenssl
+	depends = python-requests
+	depends = python-scipy
+	depends = python-setuptools
+	depends = python-typing_extensions
+	depends = python-urllib3
+	depends = python-werkzeug
+	depends = python-xmltodict
+	depends = python-yaml
+	optdepends = cephadm: Required if cluster is managed via cephadm
+	optdepends = python-kubernetes: For mgr/module:rook,k8sevents
+	optdepends = python-numpy: For mgr/module:diskprediction_local
+	optdepends = python-influxdb: For mgr/module:influx
+
+pkgname = ceph-osd
+	pkgdesc = Ceph Storage cluster object storage daemon, for managing block devices
+	depends = ceph-base=20.2.5-2
+	depends = fuse3
+	depends = bash
+	depends = boost-libs
+	depends = fmt
+	depends = gperftools
+	depends = libaio
+	depends = snappy
+	depends = systemd-libs
+	depends = python
+	optdepends = ceph-volume: For preparing block devices for OSD daemons
+	optdepends = ceph-node-proxy: For RedFishAPI hardware metrics
+	optdepends = smartmontools: disk monitoring via S.M.A.R.T
+	optdepends = nvme-cli: disk monitoring for NVMe drives
+	backup = etc/sysctl.d/90-ceph-osd.conf
+
+pkgname = ceph-mds
+	pkgdesc = Ceph Storage cluster metadata server, the API gateway for CephFS
+	depends = ceph-base=20.2.5-2
+	depends = lua53
+	depends = fmt
+	depends = gperftools
+
+pkgname = ceph-rbd
+	pkgdesc = Ceph Storage utilities and tooling for librbd
+	depends = librbd=20.2.5-2
+	depends = libnl
+	depends = fmt
+	depends = fuse3
+	depends = gperftools
+	depends = boost-libs
+	depends = bash
+	depends = cryptsetup
+	backup = etc/udev/rules.d/50-ceph-rbd.rules
+
+pkgname = ceph-cephfs
+	pkgdesc = Ceph Storage utilities and tooling for libcephfs
+	depends = libcephfs=20.2.5-2
+	depends = fuse3
+	depends = fmt
+	depends = gperftools
+	depends = libcap-ng
+	depends = lua53
+	depends = python
+	optdepends = cephfs-shell: Shell access to a CephFS filesystem
+	optdepends = cephfs-top: Usage and metrics for CephFS, inspired by top(1)
+
+pkgname = ceph-rgw
+	pkgdesc = Ceph Storage cluster RADOS Object Gateway daemon, for serving RESTful traffic
+	depends = librgw=20.2.5-2
+	depends = gawk
+	depends = oath-toolkit
+	depends = boost-libs
+	depends = expat
+	depends = gperftools
+	depends = librabbitmq-c
+	depends = librdkafka
+	depends = lua53
+
+pkgname = librados
+	pkgdesc = Ceph Storage client library to the RADOS distributed object store
+	depends = ceph-common=20.2.5-2
+	depends = bash
+	depends = boost-libs
+	depends = fmt
+	depends = lua53
+	depends = oath-toolkit
+	provides = libradosstriper.so
+	provides = librados.so
+
+pkgname = libcephfs
+	pkgdesc = Ceph Storage client library for CephFS, a distributed POSIX filesystem
+	depends = librados=20.2.5-2
+	depends = fmt
+	provides = libcephfs.so
+
+pkgname = librbd
+	pkgdesc = Ceph Storage client library for RADOS block devices
+	depends = librados=20.2.5-2
+	depends = cryptsetup
+	depends = fmt
+	depends = libnbd
+	provides = librbd.so
+	provides = libceph_librbd_parent_cache.so
+
+pkgname = librgw
+	pkgdesc = Ceph Storage client library to RADOS Object Gateway, a S3 and Swift compatible REST API
+	depends = librados=20.2.5-2
+	depends = librabbitmq-c
+	depends = lua53
+	depends = librdkafka
+	depends = expat
+	depends = boost-libs
+	depends = gperftools
+	provides = librgw.so
+
+pkgname = libcephsqlite
+	pkgdesc = Ceph Storage client library for a RADOS backed sqlite3 VFS extension
+	depends = librados=20.2.5-2
+	depends = fmt
+	provides = libcephsqlite.so
+
+pkgname = python-ceph-common
+	pkgdesc = Ceph Storage python module for common classes, objects and types
+	depends = ceph-common=20.2.5-2
+	depends = python
+	depends = python-setuptools
+	depends = python-prettytable
+	depends = python-yaml
+
+pkgname = python-rados
+	pkgdesc = Ceph Storage python library for librados
+	depends = python-ceph-common=20.2.5-2
+	depends = librados=20.2.5-2
+	depends = libxcrypt
+
+pkgname = python-rbd
+	pkgdesc = Ceph Storage python library for librbd
+	depends = python-ceph-common=20.2.5-2
+	depends = python-rados=20.2.5-2
+	depends = librbd=20.2.5-2
+	depends = libxcrypt
+
+pkgname = python-cephfs
+	pkgdesc = Ceph Storage python library for libcephfs
+	depends = python-ceph-common=20.2.5-2
+	depends = python-rados=20.2.5-2
+	depends = libcephfs=20.2.5-2
+	depends = libxcrypt
+
+pkgname = python-rgw
+	pkgdesc = Ceph Storage python library for librgw
+	depends = python-ceph-common=20.2.5-2
+	depends = python-rados=20.2.5-2
+	depends = librgw=20.2.5-2
+	depends = libxcrypt
+
+pkgname = cephfs-top
+	pkgdesc = Ceph Storage utility for a top(1) inspired curses TUI for CephFS metrics
+	depends = python-ceph-common=20.2.5-2
+	depends = python-cephfs=20.2.5-2
+	depends = python
+
+pkgname = cephfs-shell
+	pkgdesc = Ceph Storage utility for accessing a CephFS filesystem shell
+	depends = python-ceph-common=20.2.5-2
+	depends = python-cephfs=20.2.5-2
+	depends = python
+	depends = python-cmd2
+	depends = python-colorama
+
+pkgname = ceph
+	pkgdesc = Ceph Storage full install [VIRTUAL]
+	depends = ceph-libs=20.2.5-2
+	depends = ceph-cluster=20.2.5-2
+	depends = ceph-rados=20.2.5-2
+	depends = ceph-rbd=20.2.5-2
+	depends = ceph-cephfs=20.2.5-2
+	depends = ceph-tools=20.2.5-2
+	depends = ceph-test=20.2.5-2
+	depends = python-rados=20.2.5-2
+	depends = python-rbd=20.2.5-2
+	depends = python-cephfs=20.2.5-2
+	depends = python-rgw=20.2.5-2
+
+pkgname = ceph-libs
+	pkgdesc = Ceph Storage client libraries [VIRTUAL]
+	depends = librados=20.2.5-2
+	depends = librbd=20.2.5-2
+	depends = libcephfs=20.2.5-2
+	depends = librgw=20.2.5-2
+	depends = libcephsqlite=20.2.5-2
+
+pkgname = ceph-cluster
+	pkgdesc = Ceph Storage cluster daemons and components [VIRTUAL]
+	depends = ceph-mon=20.2.5-2
+	depends = ceph-mgr=20.2.5-2
+	depends = ceph-osd=20.2.5-2
+	depends = ceph-mds=20.2.5-2
+	depends = ceph-rgw=20.2.5-2
+	depends = ceph-volume=20.2.5-2
+
+pkgname = ceph-cli
+	pkgdesc = Ceph Storage CLI utility [VIRTUAL]
+	depends = ceph-base=20.2.5-2

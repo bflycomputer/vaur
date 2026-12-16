@@ -1,0 +1,17 @@
+pkgbase = aimp-skin-grundig-cf-7500
+	pkgdesc = AIMP skin: Grundig CF 7500 2017-08-18 (by Black_AVP)
+	pkgver = 20261014
+	pkgrel = 1
+	url = https://github.com/badcast/aimpskins
+	arch = any
+	groups = AIMP_Skins
+	license = custom
+	makedepends = libarchive
+	depends = aimp
+	noextract = aimp-skin-grundig-cf-7500-908.archive
+	options = !strip
+	options = !debug
+	source = aimp-skin-grundig-cf-7500-908.archive::https://aimp.ru/?do=catalog.download&id=908
+	sha256sums = SKIP
+
+pkgname = aimp-skin-grundig-cf-7500

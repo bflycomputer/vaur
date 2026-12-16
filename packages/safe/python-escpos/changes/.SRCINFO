@@ -1,0 +1,25 @@
+pkgbase = python-escpos
+	pkgdesc = Python ESC/POS is a library which lets the user have access to all those printers handled by ESC/POS commands, as defined by Epson, from a Python application.
+	pkgver = 3.1
+	pkgrel = 2
+	url = https://pypi.python.org/pypi/python-escpos
+	arch = any
+	license = MIT
+	makedepends = python
+	makedepends = python-setuptools
+	makedepends = python-wheel
+	makedepends = python-build
+	makedepends = python-installer
+	makedepends = python-setuptools-scm
+	depends = python
+	depends = python-pyusb
+	depends = python-pyserial
+	depends = python-pillow
+	depends = python-qrcode
+	depends = python-barcode
+	depends = python-importlib_resources
+	provides = python-escpos
+	source = https://files.pythonhosted.org/packages/b5/e8/dbcaca6c9db8d133e3a2fc36982f20bb0bdc9bdc9e04a540b231dd75b2d1/python-escpos-3.1.tar.gz
+	sha256sums = 31240cdd43a6d3371c2c536f8dec02f31bf68ee967cd2edb255a94cf67295ac0
+
+pkgname = python-escpos

@@ -1,0 +1,17 @@
+pkgbase = aimp-skin-windows-7
+	pkgdesc = AIMP skin: Windows 7 2013-10-24 (by Tenek)
+	pkgver = 20261014
+	pkgrel = 1
+	url = https://github.com/badcast/aimpskins
+	arch = any
+	groups = AIMP_Skins
+	license = custom
+	makedepends = libarchive
+	depends = aimp
+	noextract = aimp-skin-windows-7-414.archive
+	options = !strip
+	options = !debug
+	source = aimp-skin-windows-7-414.archive::https://aimp.ru/?do=catalog.download&id=414
+	sha256sums = SKIP
+
+pkgname = aimp-skin-windows-7

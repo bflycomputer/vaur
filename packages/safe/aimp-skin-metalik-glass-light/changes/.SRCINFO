@@ -1,0 +1,17 @@
+pkgbase = aimp-skin-metalik-glass-light
+	pkgdesc = AIMP skin: Metalik Glass (Light) v1.04 (by Banned)
+	pkgver = 20261014
+	pkgrel = 1
+	url = https://github.com/badcast/aimpskins
+	arch = any
+	groups = AIMP_Skins
+	license = custom
+	makedepends = libarchive
+	depends = aimp
+	noextract = aimp-skin-metalik-glass-light-533.archive
+	options = !strip
+	options = !debug
+	source = aimp-skin-metalik-glass-light-533.archive::https://aimp.ru/?do=catalog.download&id=533
+	sha256sums = SKIP
+
+pkgname = aimp-skin-metalik-glass-light

@@ -1,0 +1,19 @@
+pkgbase = octrafic-bin
+	pkgdesc = Test APIs naturally with AI - OpenAPI specs, natural language, intelligent responses
+	pkgver = 0.6.0
+	pkgrel = 1
+	url = https://octrafic.com
+	arch = aarch64
+	arch = armv7h
+	arch = x86_64
+	license = MIT
+	provides = octrafic
+	conflicts = octrafic
+	source_aarch64 = octrafic-bin_0.6.0_aarch64.tar.gz::https://github.com/Octrafic/octrafic-cli/releases/download/v0.6.0/octrafic_Linux_arm64.tar.gz
+	sha256sums_aarch64 = e431e45c58650e91f06abfca46b365dd6186aab20b69367649b8e3265cdb3f93
+	source_armv7h = octrafic-bin_0.6.0_armv7h.tar.gz::https://github.com/Octrafic/octrafic-cli/releases/download/v0.6.0/octrafic_Linux_armv7.tar.gz
+	sha256sums_armv7h = 300f1a304df644635ff4c9b6684912eefc9db24112757900cd5123243da24812
+	source_x86_64 = octrafic-bin_0.6.0_x86_64.tar.gz::https://github.com/Octrafic/octrafic-cli/releases/download/v0.6.0/octrafic_Linux_x86_64.tar.gz
+	sha256sums_x86_64 = 1addfef2d4720a43e98f0dfe31e488b454e92738fec11c6e13a93a3ee2253c9c
+
+pkgname = octrafic-bin

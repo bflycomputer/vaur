@@ -1,0 +1,17 @@
+pkgbase = dots-hyprland-fork-git
+	pkgdesc = dots-hyprland fork - Hyprland config framework
+	pkgver = 0.0.0
+	pkgrel = 1
+	url = https://github.com/LIghtJUNction/dots-hyprland
+	install = dots-hyprland-fork-git.install
+	arch = any
+	license = MIT
+	makedepends = git
+	depends = hyprland
+	depends = quickshell
+	depends = fish
+	depends = starship
+	source = git+https://github.com/LIghtJUNction/dots-hyprland.git
+	sha256sums = SKIP
+
+pkgname = dots-hyprland-fork-git

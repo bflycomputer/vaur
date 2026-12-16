@@ -1,0 +1,21 @@
+pkgbase = mkinitcpio-hook-neoshy
+	pkgdesc = Custom mkinitcpio hook to mount container file from block device before running encrypt-hook
+	pkgver = 1.2
+	pkgrel = 1
+	url = https://github.com/andr31ab/mkinitcpio-hook-neoshy
+	arch = any
+	license = MIT
+	depends = mkinitcpio
+	depends = cryptsetup
+	source = hook
+	source = install
+	source = README.md
+	source = README-ru.md
+	source = CHANGELOG.md
+	sha256sums = ee2565a266693e3d17daafcb6b9b45af997f892d1d3b1e00cae85c14b00c2d2c
+	sha256sums = 3414397af335d5073e8bc479f1f163e6367aab0f5aad334f799f3c6cf315f0c5
+	sha256sums = 8190fc6022673e0aaffa64ded20a2dd6d35fd44954b20fecc6b8c8c9f8f34f57
+	sha256sums = 6c8bf4b8ad7ec57fa6d867b5bc22fc4af4e57f4a71b64f3f3e1c6d504cc575ba
+	sha256sums = d49e1e017b864fd67126fb19177586b0fa2ea676a197a25a1196c7b4c17d4c4b
+
+pkgname = mkinitcpio-hook-neoshy

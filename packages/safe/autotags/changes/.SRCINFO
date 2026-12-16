@@ -1,0 +1,14 @@
+pkgbase = autotags
+	pkgdesc = A little tool that watches your source code and generates ctags.
+	pkgver = 0.2.0
+	pkgrel = 1
+	url = https://github.com/beraboris/autotags
+	arch = any
+	license = MIT
+	depends = bash
+	depends = ctags
+	depends = inotify-tools
+	source = https://github.com/beraboris/autotags/archive/v0.2.0.tar.gz
+	md5sums = bd6453fd58e01815f68f27d298f0e6d5
+
+pkgname = autotags

@@ -1,0 +1,17 @@
+pkgbase = aimp-skin-prestige
+	pkgdesc = AIMP skin: Prestige 2013-07-30 (by Hawk)
+	pkgver = 20261014
+	pkgrel = 1
+	url = https://github.com/badcast/aimpskins
+	arch = any
+	groups = AIMP_Skins
+	license = custom
+	makedepends = libarchive
+	depends = aimp
+	noextract = aimp-skin-prestige-366.archive
+	options = !strip
+	options = !debug
+	source = aimp-skin-prestige-366.archive::https://aimp.ru/?do=catalog.download&id=366
+	sha256sums = SKIP
+
+pkgname = aimp-skin-prestige

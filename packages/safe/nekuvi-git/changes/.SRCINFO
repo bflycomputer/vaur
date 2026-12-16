@@ -1,0 +1,24 @@
+pkgbase = nekuvi-git
+	pkgdesc = नेपाली कुन्जीपेटि विन्यास A better layout for Nepali Keyboards based for xkb system
+	pkgver = 0.1
+	pkgrel = 1
+	url = https://gitlab.com/ayys/nekuvi
+	arch = any
+	license = GPL
+	depends = xkeyboard-config
+	source = https://gitlab.com/saprasorg/nekuvi/-/raw/master/addVariantList.py
+	source = https://gitlab.com/saprasorg/nekuvi/-/raw/master/install.sh
+	source = https://gitlab.com/saprasorg/nekuvi/-/raw/master/uninstall.sh
+	source = https://gitlab.com/saprasorg/nekuvi/-/raw/master/level3_np
+	source = https://gitlab.com/saprasorg/nekuvi/-/raw/master/np
+	source = https://gitlab.com/saprasorg/nekuvi/-/raw/master/layout-evdev-install.hook
+	source = https://gitlab.com/saprasorg/nekuvi/-/raw/master/layout-evdev-remove.hook
+	sha256sums = daeae22db4a6e745650be793d82b5e1c0dceb02122b3ba062d4d94bdf76154ce
+	sha256sums = b7c1ab2e61d95f7fa06e3e9d3853211150d3769db5c5fbc80ce6c5804e464eb2
+	sha256sums = 83eb435dc710ee2fa4d9ccac12a31148673a90566e12bc198a5dc220143cdcca
+	sha256sums = d5965a2ad14b8d9f6bed0bfdd37282dc1a67938577fa7fbe53d56be305583688
+	sha256sums = acff172c2bfc152090678c0797f063d047686ba18b57093532cf7d8366363ede
+	sha256sums = b4787622f07f2be1a94c2807bcc4c1d4e993e32f1cbf237bdc686f7930d26ca5
+	sha256sums = 3e334d271d5c43185cab000cda8117fa4bcd58412591d0b0a8566d68a010a5b6
+
+pkgname = nekuvi-git

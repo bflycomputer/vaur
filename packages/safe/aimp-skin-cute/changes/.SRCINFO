@@ -1,0 +1,17 @@
+pkgbase = aimp-skin-cute
+	pkgdesc = AIMP skin: Cute v1.2 (by Wispik)
+	pkgver = 20261014
+	pkgrel = 1
+	url = https://github.com/badcast/aimpskins
+	arch = any
+	groups = AIMP_Skins
+	license = custom
+	makedepends = libarchive
+	depends = aimp
+	noextract = aimp-skin-cute-290.archive
+	options = !strip
+	options = !debug
+	source = aimp-skin-cute-290.archive::https://aimp.ru/?do=catalog.download&id=290
+	sha256sums = SKIP
+
+pkgname = aimp-skin-cute

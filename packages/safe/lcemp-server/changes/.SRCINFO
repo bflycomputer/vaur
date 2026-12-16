@@ -1,0 +1,15 @@
+pkgbase = lcemp-server
+	pkgdesc = Dedicated Minecraft Legacy Edition server
+	pkgver = 1.0.1
+	pkgrel = 1
+	url = https://github.com/LCEMP/LCEMP-Server
+	install = lcemp-server.install
+	arch = x86_64
+	license = Other
+	depends = screen
+	source = https://github.com/LCEMP/LCEMP-Server/releases/download/1.0.1/MinecraftDedicatedServer-Linux
+	source = lcemp-server.service
+	sha256sums = SKIP
+	sha256sums = SKIP
+
+pkgname = lcemp-server

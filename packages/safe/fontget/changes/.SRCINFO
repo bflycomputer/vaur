@@ -1,0 +1,17 @@
+pkgbase = fontget
+	pkgdesc = A tiny, cross-platform CLI tool to install and manage fonts from the command line
+	pkgver = 3.0.0
+	pkgrel = 1
+	url = https://github.com/Graphixa/FontGet
+	arch = aarch64
+	arch = x86_64
+	license = MIT
+	makedepends = go
+	makedepends = git
+	depends = glibc
+	provides = fontget
+	conflicts = fontget
+	source = fontget_3.0.0.tar.gz::https://github.com/Graphixa/FontGet/releases/download/v3.0.0/fontget-3.0.0.tar.gz
+	sha256sums = 5d5fb29ec40055e627ddbb7cbaae02f1b84da4157db954f70e91d89d136fdde0
+
+pkgname = fontget

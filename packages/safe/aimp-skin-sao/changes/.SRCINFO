@@ -1,0 +1,17 @@
+pkgbase = aimp-skin-sao
+	pkgdesc = AIMP skin: SAO 2014-02-14 (by AlexF)
+	pkgver = 20261014
+	pkgrel = 1
+	url = https://github.com/badcast/aimpskins
+	arch = any
+	groups = AIMP_Skins
+	license = custom
+	makedepends = libarchive
+	depends = aimp
+	noextract = aimp-skin-sao-542.archive
+	options = !strip
+	options = !debug
+	source = aimp-skin-sao-542.archive::https://aimp.ru/?do=catalog.download&id=542
+	sha256sums = SKIP
+
+pkgname = aimp-skin-sao

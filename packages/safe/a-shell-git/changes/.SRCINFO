@@ -1,0 +1,18 @@
+pkgbase = a-shell-git
+	pkgdesc = A Shell - Simple shell made in c
+	pkgver = r18.8de0d26
+	pkgrel = 1
+	url = https://codeberg.org/VAISHAKH-GK/ash
+	arch = x86_64
+	license = GPL-3.0-or-later
+	makedepends = git
+	makedepends = make
+	makedepends = gcc
+	depends = glibc
+	provides = ash=r18.8de0d26
+	conflicts = ash-git
+	conflicts = ash-shell-git
+	source = a-shell-git::git+https://codeberg.org/VAISHAKH-GK/ash.git
+	sha256sums = SKIP
+
+pkgname = a-shell-git

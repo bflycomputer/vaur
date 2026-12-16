@@ -1,0 +1,19 @@
+pkgbase = tuidoku-git
+	pkgdesc = Play, solve and generate sudoku puzzles in the console
+	pkgver = r230.7a7dcfe
+	pkgrel = 1
+	url = https://github.com/flyingpeakock/tuidoku
+	arch = x86_64
+	license = MIT
+	makedepends = gcc
+	makedepends = cmake
+	depends = ncurses
+	depends = git
+	depends = ninja
+	provides = tuidoku
+	replaces = console_sudoku
+	noextract = tuidoku.git
+	source = git+https://github.com/flyingpeakock/tuidoku.git
+	md5sums = SKIP
+
+pkgname = tuidoku-git

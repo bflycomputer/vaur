@@ -1,0 +1,15 @@
+pkgbase = nodejs-mcp-hub
+	pkgdesc = A centralized manager for Model Context Protocol (MCP) servers with dynamic server management and monitoring
+	pkgver = 4.2.1
+	pkgrel = 1
+	url = https://github.com/ravitemer/mcp-hub
+	arch = any
+	license = MIT
+	makedepends = npm
+	makedepends = jq
+	depends = nodejs
+	noextract = mcp-hub-4.2.1.tgz
+	source = https://registry.npmjs.org/mcp-hub/-/mcp-hub-4.2.1.tgz
+	sha256sums = 6b6508da13c96e72609466d7ed809ec7638df3e9b5e21a1cdc0a59bb6d4fb82b
+
+pkgname = nodejs-mcp-hub

@@ -1,0 +1,19 @@
+pkgbase = ejabberd-mod_all-git
+	pkgdesc = A package for ALL ejabberd modules
+	pkgver = r278.9aa4cd4
+	pkgrel = 4
+	url = https://www.ejabberd.im/ejabberd-contrib
+	arch = any
+	license = GPL
+	makedepends = erlang-nox
+	makedepends = git
+	makedepends = ejabberd-git
+	depends = ejabberd-git
+	conflicts = ejabberd-mod_admin_extra-svn
+	conflicts = ejabberd-mod_archive
+	conflicts = ejabberd-mod_muc_admin
+	source = git+git://github.com/processone/ejabberd-contrib.git
+	validpgpkeys = 748231EBCBD808A14F5E85D28C004C2F93481F6B
+	sha512sums = SKIP
+
+pkgname = ejabberd-mod_all-git

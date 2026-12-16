@@ -1,0 +1,17 @@
+pkgbase = aimp-skin-granatum
+	pkgdesc = AIMP skin: Granatum 2016-03-28 (by sagitt.67)
+	pkgver = 20261014
+	pkgrel = 1
+	url = https://github.com/badcast/aimpskins
+	arch = any
+	groups = AIMP_Skins
+	license = custom
+	makedepends = libarchive
+	depends = aimp
+	noextract = aimp-skin-granatum-781.archive
+	options = !strip
+	options = !debug
+	source = aimp-skin-granatum-781.archive::https://aimp.ru/?do=catalog.download&id=781
+	sha256sums = SKIP
+
+pkgname = aimp-skin-granatum

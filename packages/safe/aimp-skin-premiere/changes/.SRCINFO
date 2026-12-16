@@ -1,0 +1,17 @@
+pkgbase = aimp-skin-premiere
+	pkgdesc = AIMP skin: Premiere v1.1 (by Prince)
+	pkgver = 20261014
+	pkgrel = 1
+	url = https://github.com/badcast/aimpskins
+	arch = any
+	groups = AIMP_Skins
+	license = custom
+	makedepends = libarchive
+	depends = aimp
+	noextract = aimp-skin-premiere-239.archive
+	options = !strip
+	options = !debug
+	source = aimp-skin-premiere-239.archive::https://aimp.ru/?do=catalog.download&id=239
+	sha256sums = SKIP
+
+pkgname = aimp-skin-premiere

@@ -1,0 +1,18 @@
+pkgbase = bam-build
+	pkgdesc = build optimally
+	pkgver = 0.8.3
+	pkgrel = 1
+	url = https://github.com/hossbeast/bam
+	arch = x86_64
+	license = GPL-3.0-only
+	makedepends = git
+	depends = glibc
+	depends = gcc-libs
+	depends = perl
+	options = !strip
+	options = debug
+	source = bam::git+https://github.com/hossbeast/bam#tag=v0.8.3?signed
+	validpgpkeys = 79154EE9C4811D32B814EB88B1B3C76D76638462
+	sha512sums = SKIP
+
+pkgname = bam-build

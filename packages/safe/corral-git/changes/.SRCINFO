@@ -1,0 +1,16 @@
+pkgbase = corral-git
+	pkgdesc = Pony dependency manager tool
+	pkgver = 0.9.2.r45.gae805cb
+	pkgrel = 1
+	url = https://github.com/ponylang/corral
+	arch = x86_64
+	license = BSD-2-Clause
+	makedepends = ponyc
+	makedepends = git
+	makedepends = compiler-rt
+	provides = corrall
+	conflicts = corral
+	source = corral::git+https://github.com/ponylang/corral.git
+	sha256sums = SKIP
+
+pkgname = corral-git

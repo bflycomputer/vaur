@@ -1,0 +1,20 @@
+pkgbase = k380-function-keys-conf-git
+	pkgdesc = Make function keys on Logitech K380 bluetooth keyboard default
+	pkgver = r8.ed8eb60
+	pkgrel = 1
+	url = https://github.com/jergusg/k380-function-keys-conf
+	install = k380-function-keys-conf.install
+	arch = x86_64
+	arch = i686
+	license = GPL
+	makedepends = git
+	depends = glibc
+	depends = sh
+	source = k380-function-keys-conf::git+https://github.com/jergusg/k380-function-keys-conf
+	source = 70-k380.rules
+	source = k380_enable_function_keys.sh
+	md5sums = SKIP
+	md5sums = 429c5f97b7fc599b8e8ed198f1a5447f
+	md5sums = 39780ae6cbb26dc2c9e179c53155e33e
+
+pkgname = k380-function-keys-conf-git

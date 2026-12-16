@@ -1,0 +1,16 @@
+pkgbase = ssh-chat-git
+	pkgdesc = Chat over SSH
+	pkgver = r583.daf4677
+	pkgrel = 1
+	url = https://github.com/shazow/ssh-chat
+	arch = i686
+	arch = x86_64
+	license = MIT
+	makedepends = go
+	makedepends = git
+	provides = ssh-chat=r583.daf4677
+	conflicts = ssh-chat
+	source = git+https://github.com/shazow/ssh-chat.git
+	sha256sums = SKIP
+
+pkgname = ssh-chat-git

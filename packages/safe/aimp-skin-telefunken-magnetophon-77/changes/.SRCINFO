@@ -1,0 +1,17 @@
+pkgbase = aimp-skin-telefunken-magnetophon-77
+	pkgdesc = AIMP skin: Telefunken Magnetophon 77 v1.73 (by McClaud)
+	pkgver = 20261014
+	pkgrel = 1
+	url = https://github.com/badcast/aimpskins
+	arch = any
+	groups = AIMP_Skins
+	license = custom
+	makedepends = libarchive
+	depends = aimp
+	noextract = aimp-skin-telefunken-magnetophon-77-837.archive
+	options = !strip
+	options = !debug
+	source = aimp-skin-telefunken-magnetophon-77-837.archive::https://aimp.ru/?do=catalog.download&id=837
+	sha256sums = SKIP
+
+pkgname = aimp-skin-telefunken-magnetophon-77

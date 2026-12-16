@@ -1,0 +1,15 @@
+pkgbase = static-git
+	pkgdesc = A static HTML site generator inspired by React
+	pkgver = 2.0
+	pkgrel = 0
+	epoch = 0
+	url = https://github.com/GearFox98/static.git
+	install = static.install
+	arch = any
+	license = MIT
+	provides = static-init
+	conflicts = static-init
+	source = git+https://github.com/GearFox98/static.git#branch=master
+	sha256sums = SKIP
+
+pkgname = static-git

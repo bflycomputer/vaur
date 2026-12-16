@@ -1,0 +1,18 @@
+pkgbase = disc-image-studio-rust-appimage
+	pkgdesc = Linux-native physical disc image generator, calibration wizard, and safe burning tool
+	pkgver = 0.1.2
+	pkgrel = 1
+	url = https://github.com/IMEXOQQ/DiscImageStudioLinuxRust
+	arch = x86_64
+	license = custom:none
+	depends = fuse2
+	depends = zlib
+	depends = hicolor-icon-theme
+	provides = disc-image-studio-rust
+	conflicts = disc-image-studio-rust
+	options = !strip
+	options = !debug
+	source = DiscImageStudio-0.1.2-x86_64.AppImage::https://github.com/IMEXOQQ/DiscImageStudioLinuxRust/releases/download/v0.1.2/DiscImageStudio-0.1.2-x86_64.AppImage
+	sha256sums = 8480ee61b836f92975088f64b5d5924496a4117665c14c3b5d48ca5a02df6464
+
+pkgname = disc-image-studio-rust-appimage

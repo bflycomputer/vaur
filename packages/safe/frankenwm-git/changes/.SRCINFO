@@ -1,0 +1,19 @@
+pkgbase = frankenwm-git
+	pkgdesc = Fast dynamic tiling window manager based on monsterwm-xcb
+	pkgver = 1.0.22
+	pkgrel = 3
+	url = https://github.com/sulami/FrankenWM
+	arch = i686
+	arch = x86_64
+	license = custom:MIT/X
+	makedepends = git
+	depends = xcb-util-wm
+	depends = xcb-util-keysyms
+	depends = libx11
+	depends = libxcb
+	depends = xcb-util
+	conflicts = frankenwm
+	source = git+https://github.com/sulami/FrankenWM.git
+	md5sums = SKIP
+
+pkgname = frankenwm-git

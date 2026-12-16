@@ -1,0 +1,23 @@
+pkgbase = actionlint-kjanat
+	pkgdesc = Static checker for GitHub Actions workflow files (kjanat fork)
+	pkgver = 1.17.1
+	pkgrel = 1
+	url = https://actionlint.kjanat.dev
+	arch = aarch64
+	arch = armv7h
+	arch = x86_64
+	license = MIT
+	makedepends = go
+	makedepends = git
+	depends = glibc
+	optdepends = shellcheck: check shell scripts in run steps
+	optdepends = python-pyflakes: check Python scripts in run steps
+	provides = actionlint
+	conflicts = actionlint
+	conflicts = actionlint-bin
+	conflicts = actionlint-git
+	conflicts = actionlint-kjanat-bin
+	source = actionlint-kjanat_1.17.1.tar.gz::https://github.com/kjanat/actionlint/releases/download/v1.17.1/actionlint-1.17.1.tar.gz
+	sha256sums = 0b0f458f47ec10f2f999ee5be4801f8683359d817f7d2634821633d2e790ee89
+
+pkgname = actionlint-kjanat

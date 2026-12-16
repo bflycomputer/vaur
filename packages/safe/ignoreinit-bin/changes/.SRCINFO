@@ -1,0 +1,16 @@
+pkgbase = ignoreinit-bin
+	pkgdesc = A tool for creating .gitignore files from the command line
+	pkgver = 1.2.0
+	pkgrel = 1
+	url = https://github.com/Loupeznik/ignoreinit
+	arch = aarch64
+	arch = x86_64
+	license = MIT
+	provides = ignoreinit
+	conflicts = ignoreinit
+	source_aarch64 = ignoreinit-bin_1.2.0_aarch64.tar.gz::https://github.com/Loupeznik/ignoreinit/releases/download/v1.2.0/ignoreinit_1.2.0_linux_arm64.tar.gz
+	sha256sums_aarch64 = 5e0fada0918d63a3ef990c9d5717d57cc8a3af895ddae45338e7a5c716e4219c
+	source_x86_64 = ignoreinit-bin_1.2.0_x86_64.tar.gz::https://github.com/Loupeznik/ignoreinit/releases/download/v1.2.0/ignoreinit_1.2.0_linux_amd64.tar.gz
+	sha256sums_x86_64 = 55125459890e9b91bee860f8124fc366a695f309ba0f43f78857f909ef7c249d
+
+pkgname = ignoreinit-bin

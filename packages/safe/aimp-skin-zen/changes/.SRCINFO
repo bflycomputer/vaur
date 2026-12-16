@@ -1,0 +1,17 @@
+pkgbase = aimp-skin-zen
+	pkgdesc = AIMP skin: ZEN v1.11 (by SanekK)
+	pkgver = 20261014
+	pkgrel = 1
+	url = https://github.com/badcast/aimpskins
+	arch = any
+	groups = AIMP_Skins
+	license = custom
+	makedepends = libarchive
+	depends = aimp
+	noextract = aimp-skin-zen-123.archive
+	options = !strip
+	options = !debug
+	source = aimp-skin-zen-123.archive::https://aimp.ru/?do=catalog.download&id=123
+	sha256sums = SKIP
+
+pkgname = aimp-skin-zen

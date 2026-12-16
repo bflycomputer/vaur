@@ -1,0 +1,17 @@
+pkgbase = truecrack-git
+	pkgdesc = TrueCrack is a brute-force password cracker for TrueCrypt volume files.
+	pkgver = r64.50eca69
+	pkgrel = 3
+	url = https://code.google.com/p/truecrack
+	arch = i686
+	arch = x86_64
+	license = GPL3
+	makedepends = gcc
+	optdepends = cuda: GPU Support
+	provides = truecrack
+	conflicts = truecrack-svn
+	source = git+https://github.com/lvaccaro/truecrack.git
+	validpgpkeys = 748231EBCBD808A14F5E85D28C004C2F93481F6B
+	sha512sums = SKIP
+
+pkgname = truecrack-git

@@ -1,0 +1,19 @@
+pkgbase = python-openlp-osc-control
+	pkgdesc = Daemon to allow control of OpenLP using OSC control
+	pkgver = 0.1.7
+	pkgrel = 1
+	url = https://github.com/rickprice/openlp-OSC-control
+	arch = any
+	license = MIT
+	makedepends = git
+	makedepends = python-flit
+	depends = python
+	depends = python-osc
+	depends = python-requests
+	depends = python-cysystemd
+	source = https://pypi.org/packages/source/o/openlposccontrol/openlposccontrol-0.1.7.tar.gz
+	source = OpenLPOSCControl@.service
+	sha256sums = 0568d1b52f07da7726526e5fc7c4884ec34aee570ce9f020e621233793308a3f
+	sha256sums = a6e6d767595f32941c73cb1f69a62c572c8febb71aab501aae3bf866b0aeb4ad
+
+pkgname = python-openlp-osc-control

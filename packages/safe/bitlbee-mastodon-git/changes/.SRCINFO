@@ -1,0 +1,19 @@
+pkgbase = bitlbee-mastodon-git
+	pkgdesc = Mastodon protocol plugin for BitlBee
+	pkgver = r151.cf2c48a
+	pkgrel = 2
+	url = https://github.com/kensanata/bitlbee-mastodon
+	arch = i686
+	arch = x86_64
+	license = GPL2
+	makedepends = git
+	makedepends = autoconf
+	makedepends = automake
+	makedepends = gcc
+	depends = bitlbee
+	depends = glib2
+	conflicts = bitlbee-mastodon
+	source = git+https://github.com/kensanata/bitlbee-mastodon.git#branch=master
+	md5sums = SKIP
+
+pkgname = bitlbee-mastodon-git

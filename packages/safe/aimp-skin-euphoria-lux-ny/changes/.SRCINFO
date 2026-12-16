@@ -1,0 +1,17 @@
+pkgbase = aimp-skin-euphoria-lux-ny
+	pkgdesc = AIMP skin: Euphoria Lux NY v2.3 (by Aleksandr009)
+	pkgver = 20261014
+	pkgrel = 1
+	url = https://github.com/badcast/aimpskins
+	arch = any
+	groups = AIMP_Skins
+	license = custom
+	makedepends = libarchive
+	depends = aimp
+	noextract = aimp-skin-euphoria-lux-ny-941.archive
+	options = !strip
+	options = !debug
+	source = aimp-skin-euphoria-lux-ny-941.archive::https://aimp.ru/?do=catalog.download&id=941
+	sha256sums = SKIP
+
+pkgname = aimp-skin-euphoria-lux-ny

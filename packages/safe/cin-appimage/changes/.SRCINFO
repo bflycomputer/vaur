@@ -1,0 +1,20 @@
+pkgbase = cin-appimage
+	pkgdesc = Cinelerra GG Infinity is a free and open source video editing software for Linux..
+	pkgver = 20260831
+	pkgrel = 1
+	url = https://www.cinelerra-gg.org/
+	arch = x86_64
+	license = GPL-2.0-only
+	makedepends = desktop-file-utils
+	depends = fuse2
+	depends = fuse3
+	depends = libxcrypt-compat
+	provides = cinelerra-gg
+	conflicts = cin
+	options = !strip
+	source = https://download.cinelerra-gg.org/download.php?file=images/CinGG-20260831-x86_64.AppImage
+	source = Cinelerra-GG.desktop
+	sha256sums = f126e9241b75b00aed81a4d43f157903385afa1528811794a7086a98c863e966
+	sha256sums = 74d4ee8095035a3bff7c787804e85e91a4d673f638cc642fb69e196aecfd5d61
+
+pkgname = cin-appimage

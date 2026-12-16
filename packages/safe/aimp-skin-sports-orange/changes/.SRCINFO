@@ -1,0 +1,17 @@
+pkgbase = aimp-skin-sports-orange
+	pkgdesc = AIMP skin: Sports Orange v1.02 (by FreeZeek)
+	pkgver = 20261014
+	pkgrel = 1
+	url = https://github.com/badcast/aimpskins
+	arch = any
+	groups = AIMP_Skins
+	license = custom
+	makedepends = libarchive
+	depends = aimp
+	noextract = aimp-skin-sports-orange-120.archive
+	options = !strip
+	options = !debug
+	source = aimp-skin-sports-orange-120.archive::https://aimp.ru/?do=catalog.download&id=120
+	sha256sums = SKIP
+
+pkgname = aimp-skin-sports-orange

@@ -1,0 +1,17 @@
+pkgbase = aimp-skin-snow-pie
+	pkgdesc = AIMP skin: Snow Pie v1.02 (by Arindel)
+	pkgver = 20261014
+	pkgrel = 1
+	url = https://github.com/badcast/aimpskins
+	arch = any
+	groups = AIMP_Skins
+	license = custom
+	makedepends = libarchive
+	depends = aimp
+	noextract = aimp-skin-snow-pie-579.archive
+	options = !strip
+	options = !debug
+	source = aimp-skin-snow-pie-579.archive::https://aimp.ru/?do=catalog.download&id=579
+	sha256sums = SKIP
+
+pkgname = aimp-skin-snow-pie

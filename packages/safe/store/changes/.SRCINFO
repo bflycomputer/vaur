@@ -1,0 +1,17 @@
+pkgbase = store
+	pkgdesc = Dotfile symlink manager — one repo, one config, one command per machine
+	pkgver = 2.5.0
+	pkgrel = 1
+	url = https://github.com/cushycush/store
+	arch = x86_64
+	arch = aarch64
+	license = MIT
+	makedepends = go
+	depends = glibc
+	provides = store
+	conflicts = store-bin
+	conflicts = store-git
+	source = store-2.5.0.tar.gz::https://github.com/cushycush/store/archive/v2.5.0.tar.gz
+	sha256sums = SKIP
+
+pkgname = store

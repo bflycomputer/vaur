@@ -1,0 +1,18 @@
+pkgbase = termbox-git
+	pkgdesc = termbox library (ncurses alternative)
+	pkgver = r230.707f62e
+	pkgrel = 1
+	url = http://code.google.com/p/termbox/
+	arch = i686
+	arch = x86_64
+	license = custom
+	makedepends = git
+	makedepends = python
+	depends = glibc
+	provides = termbox
+	conflicts = termbox
+	options = staticlibs
+	source = termbox::git+https://github.com/nsf/termbox.git
+	sha1sums = SKIP
+
+pkgname = termbox-git

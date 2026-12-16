@@ -1,0 +1,17 @@
+pkgbase = aimp-skin-dekor-blue
+	pkgdesc = AIMP skin: Dekor Blue 2013-12-30 (by varlesh)
+	pkgver = 20261014
+	pkgrel = 1
+	url = https://github.com/badcast/aimpskins
+	arch = any
+	groups = AIMP_Skins
+	license = custom
+	makedepends = libarchive
+	depends = aimp
+	noextract = aimp-skin-dekor-blue-497.archive
+	options = !strip
+	options = !debug
+	source = aimp-skin-dekor-blue-497.archive::https://aimp.ru/?do=catalog.download&id=497
+	sha256sums = SKIP
+
+pkgname = aimp-skin-dekor-blue

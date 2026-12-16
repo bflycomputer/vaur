@@ -1,0 +1,22 @@
+pkgbase = lazydocker-ng-bin
+	pkgdesc = The continuation of lazydocker the simple terminal UI for docker, written in Go
+	pkgver = 0.28.0
+	pkgrel = 1
+	url = https://github.com/peauc/lazydocker-ng/
+	arch = aarch64
+	arch = armv7h
+	arch = i686
+	arch = x86_64
+	license = MIT
+	provides = lazydocker-ng
+	conflicts = lazydocker-ng
+	source_aarch64 = lazydocker-ng-bin_0.28.0_aarch64.tar.gz::https://github.com/peauc/lazydocker-ng/releases/download/v0.28.0/lazydocker-ng_0.28.0_Linux_arm64.tar.gz
+	sha256sums_aarch64 = 091d93b3009cfd8454e592fe5424a1f50941b61dcce74ab9b59444d095a579a5
+	source_armv7h = lazydocker-ng-bin_0.28.0_armv7h.tar.gz::https://github.com/peauc/lazydocker-ng/releases/download/v0.28.0/lazydocker-ng_0.28.0_Linux_armv7.tar.gz
+	sha256sums_armv7h = 445a128432af4cd34c941279f72af6ab73bb822a8bce1dcbb72d47a4dc51e472
+	source_i686 = lazydocker-ng-bin_0.28.0_i686.tar.gz::https://github.com/peauc/lazydocker-ng/releases/download/v0.28.0/lazydocker-ng_0.28.0_Linux_x86.tar.gz
+	sha256sums_i686 = b09677895dbf338143b83e21bb25ef36a1ae74006595faa7e07ec589e8d4c748
+	source_x86_64 = lazydocker-ng-bin_0.28.0_x86_64.tar.gz::https://github.com/peauc/lazydocker-ng/releases/download/v0.28.0/lazydocker-ng_0.28.0_Linux_x86_64.tar.gz
+	sha256sums_x86_64 = 66f6968c1a1730f8f49d4a797357fb0210a6736b04aa25fd56e12a8af562409b
+
+pkgname = lazydocker-ng-bin

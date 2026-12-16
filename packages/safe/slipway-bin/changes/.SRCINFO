@@ -1,0 +1,16 @@
+pkgbase = slipway-bin
+	pkgdesc = Governance CLI for AI-assisted software delivery
+	pkgver = 0.41.1
+	pkgrel = 1
+	url = https://github.com/signalridge/slipway
+	arch = aarch64
+	arch = x86_64
+	license = UNLICENSED
+	provides = slipway
+	conflicts = slipway
+	source_aarch64 = slipway-bin_0.41.1_aarch64.tar.gz::https://github.com/signalridge/slipway/releases/download/v0.41.1/slipway_0.41.1_linux_arm64.tar.gz
+	sha256sums_aarch64 = fc1ed15bc451db800c8b0f6b42533206e5e285cdd1aae0f8b8efa8be388fb9f0
+	source_x86_64 = slipway-bin_0.41.1_x86_64.tar.gz::https://github.com/signalridge/slipway/releases/download/v0.41.1/slipway_0.41.1_linux_amd64.tar.gz
+	sha256sums_x86_64 = 6ae4b27cbdb3f47357257d1b57d100d77adcf2912dd68f2edd9afb4cef18e309
+
+pkgname = slipway-bin

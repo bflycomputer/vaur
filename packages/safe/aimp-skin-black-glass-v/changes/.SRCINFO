@@ -1,0 +1,17 @@
+pkgbase = aimp-skin-black-glass-v
+	pkgdesc = AIMP skin: Black Glass V 2013-12-16 (by Virys90)
+	pkgver = 20261014
+	pkgrel = 1
+	url = https://github.com/badcast/aimpskins
+	arch = any
+	groups = AIMP_Skins
+	license = custom
+	makedepends = libarchive
+	depends = aimp
+	noextract = aimp-skin-black-glass-v-469.archive
+	options = !strip
+	options = !debug
+	source = aimp-skin-black-glass-v-469.archive::https://aimp.ru/?do=catalog.download&id=469
+	sha256sums = SKIP
+
+pkgname = aimp-skin-black-glass-v

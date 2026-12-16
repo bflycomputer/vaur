@@ -1,0 +1,16 @@
+pkgbase = red_lenlab
+	pkgdesc = Lenlab ist eine Oszilloskop-Software für das TI LaunchPad EK-TM4C123GXL.
+	pkgver = 7.5.2
+	pkgrel = 1
+	url = https://github.com/kalanzun/red_lenlab
+	arch = x86_64
+	license = GPL3
+	depends = libusb
+	depends = qt5-base
+	depends = qt5-charts
+	source = https://github.com/kalanzun/red_lenlab/archive/refs/tags/7.5.2.tar.gz
+	source = 20-lenlab.rules
+	md5sums = 2b9394c4137d5ec18e69688c9c37788a
+	md5sums = 1966217f850fd434a9699327cdfe8572
+
+pkgname = red_lenlab

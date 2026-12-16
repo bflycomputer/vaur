@@ -1,0 +1,15 @@
+pkgbase = lifx-cli-git
+	pkgdesc = Command line interface for LIFX light bulbs written in Python 3
+	pkgver = v1.2.r0.gdeabe9c
+	pkgrel = 3
+	url = https://github.com/Rawa/lifx-cli
+	arch = any
+	license = MIT
+	depends = python
+	depends = python-requests
+	depends = python-setuptools
+	provides = lifx
+	source = lifx-cli::git+https://github.com/Rawa/lifx-cli.git
+	md5sums = SKIP
+
+pkgname = lifx-cli-git

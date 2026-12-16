@@ -1,0 +1,18 @@
+pkgbase = mclip-bin
+	pkgdesc = Clipboard sync between Mac and ArchLinux
+	pkgver = 1.0.5
+	pkgrel = 1
+	url = https://github.com/thismixer/MultiClip
+	arch = aarch64
+	arch = x86_64
+	license = MIT
+	optdepends = wl-clipboard: For Wayland support
+	optdepends = xclip: For X11 support
+	provides = mclip
+	conflicts = mclip
+	source_aarch64 = mclip-bin_1.0.5_aarch64.tar.gz::https://github.com/thismixer/MultiClip/releases/download/v1.0.5/mclip_linux_arm64.tar.gz
+	sha256sums_aarch64 = 5c47a157009937137a6050ce94d5d48eedd2744a7091d8287499809bf9f0ad51
+	source_x86_64 = mclip-bin_1.0.5_x86_64.tar.gz::https://github.com/thismixer/MultiClip/releases/download/v1.0.5/mclip_linux_amd64.tar.gz
+	sha256sums_x86_64 = aa220e3ddae8118771fde9cf3b9af71f2aed8676797c0ac7525305d696a90cde
+
+pkgname = mclip-bin

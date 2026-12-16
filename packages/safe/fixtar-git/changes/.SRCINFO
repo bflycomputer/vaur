@@ -1,0 +1,15 @@
+pkgbase = fixtar-git
+	pkgdesc = A tool to fix some common issues with tarballs
+	pkgver = r4.87bb44a
+	pkgrel = 3
+	url = https://github.com/BestSolution-at/fixtar
+	arch = i686
+	arch = x86_64
+	license = GPL2
+	makedepends = flex
+	provides = fixtar
+	source = fixtar::git+https://github.com/BestSolution-at/fixtar.git
+	validpgpkeys = 748231EBCBD808A14F5E85D28C004C2F93481F6B
+	sha512sums = SKIP
+
+pkgname = fixtar-git

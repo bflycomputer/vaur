@@ -1,0 +1,23 @@
+pkgbase = python-stt-bin
+	pkgdesc = Coqui-STT - Python native client + CTC decoder.
+	pkgver = 1.4.0
+	pkgrel = 1
+	url = https://github.com/coqui-ai/STT
+	arch = x86_64
+	arch = armv7h
+	arch = aarch64
+	license = MPL2
+	makedepends = wget
+	makedepends = tar
+	provides = python-stt
+	conflicts = python-stt
+	source_x86_64 = https://github.com/coqui-ai/STT/releases/download/v1.4.0/stt-1.4.0-cp310-cp310-manylinux_2_24_x86_64.whl
+	source_x86_64 = https://github.com/coqui-ai/STT/releases/download/v1.4.0/coqui_stt_ctcdecoder-1.4.0-cp310-cp310-manylinux_2_24_x86_64.whl
+	sha512sums_x86_64 = ed90874b04964e5c76f45521137a51d663fbeda505c45b0a19d267538e1a0a2106dfbf968a2c411b566917417b0dcd70459fd03bb0502fa78c27585c579668f2
+	sha512sums_x86_64 = 9f26ac886e1c7e62eeaeacf35f64121fdaa82e7f5edae08fe729a3985f10982dcef644a16858d2a62bfc78a10f819933854c2b191ec57bdb20a9a61a3728decb
+	source_armv7h = https://github.com/coqui-ai/STT/releases/download/v1.4.0/stt-1.4.0-cp37-cp37m-linux_armv7l.whl
+	sha512sums_armv7h = 1d9811c71020e493be8070d82b5d73d5815a454a1b9d0381798f15b4ed1a39c5cd3381c944cb106089e62402f016d18b8066010d1d4462518ada09cdc421d274
+	source_aarch64 = https://github.com/coqui-ai/STT/releases/download/v1.4.0/stt-1.4.0-cp37-cp37m-linux_aarch64.whl
+	sha512sums_aarch64 = 61062cfd914f48bc4c7c04867f5261a4c8800ed79b4519335d4f8ef672df0308b5fccd176849dcf23af412eb138bb71034f0b276f5f1f6ef9ea726d95bcb7c24
+
+pkgname = python-stt-bin

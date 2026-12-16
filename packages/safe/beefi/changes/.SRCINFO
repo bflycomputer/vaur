@@ -1,0 +1,17 @@
+pkgbase = beefi
+	pkgdesc = a bootable EFISTUB kernel image creator (for UEFI systems)
+	pkgver = 0.1.1
+	pkgrel = 2
+	url = https://github.com/jfeick/beefi.git
+	install = beefi.install
+	arch = any
+	license = GPL
+	depends = binutils
+	provides = beefi
+	conflicts = beefi
+	backup = etc/beefi/beefi.conf
+	backup = etc/pacman.d/hooks/beefi.hook
+	source = https://github.com/jfeick/beefi/archive/0.1.1.tar.gz
+	sha256sums = 263c278da055365b9ffd7c1777e0efbb85cff430f69f2dd02f9e7e09c553d6fe
+
+pkgname = beefi

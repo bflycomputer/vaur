@@ -1,0 +1,17 @@
+pkgbase = aimp-skin-plastic
+	pkgdesc = AIMP skin: Plastic 2014-01-21 (by NikolavRj)
+	pkgver = 20261014
+	pkgrel = 1
+	url = https://github.com/badcast/aimpskins
+	arch = any
+	groups = AIMP_Skins
+	license = custom
+	makedepends = libarchive
+	depends = aimp
+	noextract = aimp-skin-plastic-510.archive
+	options = !strip
+	options = !debug
+	source = aimp-skin-plastic-510.archive::https://aimp.ru/?do=catalog.download&id=510
+	sha256sums = SKIP
+
+pkgname = aimp-skin-plastic

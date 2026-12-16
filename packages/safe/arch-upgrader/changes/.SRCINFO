@@ -1,0 +1,17 @@
+pkgbase = arch-upgrader
+	pkgdesc = Update Arch: pacman & flatpak, rank mirrors, send notification on update and failure
+	pkgver = 1.1.1
+	pkgrel = 2
+	url = https://github.com/Drazape/arch-upgrader
+	install = systemd-reload.install
+	arch = any
+	license = MIT
+	makedepends = fish
+	depends = fish
+	depends = rate-mirrors
+	depends = gnome-console
+	conflicts = arch-upgrader-git
+	source = arch-upgrader-1.1.1.tar.gz::https://github.com/Drazape/arch-upgrader/archive/refs/tags/1.1.1.zip
+	b2sums = 978b59da781f1a8aa7ef285996904b676448e27a9a6c179d2cdde25de296a592ab5c496ac189d9b58495aac3e64b0a69f1a8d66a940a739e84a59d042a7c3b97
+
+pkgname = arch-upgrader

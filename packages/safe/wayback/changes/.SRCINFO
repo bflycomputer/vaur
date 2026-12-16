@@ -1,0 +1,19 @@
+pkgbase = wayback
+	pkgdesc = A toolkit for snapshot webpage to Internet Archive, archive.today, IPFS and beyond
+	pkgver = 0.21.1
+	pkgrel = 1
+	url = https://github.com/wabarc/wayback
+	arch = x86_64
+	license = GPL3
+	makedepends = git
+	makedepends = go
+	optdepends = chromium: capture webpage support
+	optdepends = youtube-dl: download media support
+	optdepends = tor: onion service support
+	optdepends = wget: warc support
+	optdepends = libwebp: convert webp support
+	optdepends = nss: network security service
+	source = git+https://github.com/wabarc/wayback.git
+	sha256sums = SKIP
+
+pkgname = wayback

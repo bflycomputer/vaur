@@ -1,0 +1,17 @@
+pkgbase = aimp-skin-prolux-mini
+	pkgdesc = AIMP skin: Prolux Mini 2016-04-20 (by Aleksandr009)
+	pkgver = 20261014
+	pkgrel = 1
+	url = https://github.com/badcast/aimpskins
+	arch = any
+	groups = AIMP_Skins
+	license = custom
+	makedepends = libarchive
+	depends = aimp
+	noextract = aimp-skin-prolux-mini-800.archive
+	options = !strip
+	options = !debug
+	source = aimp-skin-prolux-mini-800.archive::https://aimp.ru/?do=catalog.download&id=800
+	sha256sums = SKIP
+
+pkgname = aimp-skin-prolux-mini

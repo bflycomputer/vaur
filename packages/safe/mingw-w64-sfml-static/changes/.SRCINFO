@@ -1,0 +1,22 @@
+pkgbase = mingw-w64-sfml-static
+	pkgdesc = A simple, fast, cross-platform, and object-oriented multimedia API (mingw-w64)
+	pkgver = 2.6.1
+	pkgrel = 4
+	url = https://www.sfml-dev.org
+	arch = any
+	license = zlib
+	makedepends = mingw-w64-cmake
+	depends = mingw-w64-libsndfile
+	depends = mingw-w64-libjpeg-turbo
+	depends = mingw-w64-openal
+	depends = mingw-w64-glew
+	depends = mingw-w64-freetype2
+	provides = mingw-w64-sfml
+	conflicts = mingw-w64-sfml
+	options = staticlibs
+	options = !strip
+	options = !buildflags
+	source = https://github.com/SFML/SFML/archive/2.6.1.tar.gz
+	md5sums = dbcd89cd92fa17050a9a1205207bd025
+
+pkgname = mingw-w64-sfml-static

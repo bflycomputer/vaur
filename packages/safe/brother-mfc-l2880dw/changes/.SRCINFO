@@ -1,0 +1,17 @@
+pkgbase = brother-mfc-l2880dw
+	pkgdesc = LPR and CUPS driver for the Brother MFC-L2880DW
+	pkgver = 4.1.0
+	pkgrel = 2
+	url = http://solutions.brother.com/linux/en_us/
+	install = brother-mfc-l2880dw.install
+	arch = i686
+	arch = x86_64
+	license = custom:brother commercial license
+	depends = cups
+	source = brother-mfc-l2880dw.install
+	source = http://download.brother.com/welcome/dlf106075/mfcl2880dwpdrv-4.1.0-2.i386.rpm
+	sha256sums = 4f230a6d3590e2065821d57adce6917c9a3159d155da12083e5121abe84a4b40
+	sha256sums = e3fbb03a00788c6832ce0254864bf407061727eceb8202a05fe45779c4c82558
+	depends_x86_64 = lib32-glibc
+
+pkgname = brother-mfc-l2880dw

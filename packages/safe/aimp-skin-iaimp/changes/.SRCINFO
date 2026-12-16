@@ -1,0 +1,17 @@
+pkgbase = aimp-skin-iaimp
+	pkgdesc = AIMP skin: iAIMP v2.52 (by Hajuskin)
+	pkgver = 20261014
+	pkgrel = 1
+	url = https://github.com/badcast/aimpskins
+	arch = any
+	groups = AIMP_Skins
+	license = custom
+	makedepends = libarchive
+	depends = aimp
+	noextract = aimp-skin-iaimp-131.archive
+	options = !strip
+	options = !debug
+	source = aimp-skin-iaimp-131.archive::https://aimp.ru/?do=catalog.download&id=131
+	sha256sums = SKIP
+
+pkgname = aimp-skin-iaimp

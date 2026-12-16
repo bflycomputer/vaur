@@ -1,0 +1,17 @@
+pkgbase = dapr-cli-bin
+	pkgdesc = Command-line tools for Dapr
+	pkgver = 1.19.1
+	pkgrel = 1
+	url = https://github.com/dapr/cli
+	arch = x86_64
+	arch = aarch64
+	license = Apache-2.0
+	provides = dapr
+	options = !strip
+	options = !emptydirs
+	source_x86_64 = dapr-cli-1.19.1-linux-amd64.tar.gz::https://github.com/dapr/cli/releases/download/v1.19.1/dapr_linux_amd64.tar.gz
+	sha256sums_x86_64 = 6e9a339d261e430e5914909cc4443572573c197c174c3e14504c34116831de3b
+	source_aarch64 = dapr-cli-1.19.1-linux-arm64.tar.gz::https://github.com/dapr/cli/releases/download/v1.19.1/dapr_linux_arm64.tar.gz
+	sha256sums_aarch64 = b28bfa9a6aa6748e082bfcf97534fef68cae32a05f19c0b5c0dba8a70182a3d7
+
+pkgname = dapr-cli-bin

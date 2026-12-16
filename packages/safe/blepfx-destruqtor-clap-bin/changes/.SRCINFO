@@ -1,0 +1,15 @@
+pkgbase = blepfx-destruqtor-clap-bin
+	pkgdesc = companding distortion/saturation/exciter plugin.
+	pkgver = release_128
+	pkgrel = 1
+	url = https://fx.amee.ee/plugin/destruqtor
+	arch = x86_64
+	license = custom:Potion Seller Public License
+	options = strip
+	options = !debug
+	source = https://github.com/blepfx/dist/releases/download/release-128/destruqtor-x86_64-unknown-linux-gnu.zip
+	source = LICENSE::https://raw.githubusercontent.com/blepfx/dist/refs/heads/main/LICENSE.txt
+	sha256sums = 1ca5d8051c5953bc42a2ef3107c7b3fe98bbaf38e336a0ac4d4afa2893de7853
+	sha256sums = 1cba06d144eb15023d17c4f41ff04ec404bb19550cec408f72373effdb6463ed
+
+pkgname = blepfx-destruqtor-clap-bin

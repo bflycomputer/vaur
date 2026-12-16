@@ -1,0 +1,17 @@
+pkgbase = aimp-skin-oda-102-stereo
+	pkgdesc = AIMP skin: Ода-102-стерео v1.05 (by McClaud)
+	pkgver = 20261014
+	pkgrel = 1
+	url = https://github.com/badcast/aimpskins
+	arch = any
+	groups = AIMP_Skins
+	license = custom
+	makedepends = libarchive
+	depends = aimp
+	noextract = aimp-skin-oda-102-stereo-1330.archive
+	options = !strip
+	options = !debug
+	source = aimp-skin-oda-102-stereo-1330.archive::https://aimp.ru/?do=catalog.download&id=1330
+	sha256sums = SKIP
+
+pkgname = aimp-skin-oda-102-stereo

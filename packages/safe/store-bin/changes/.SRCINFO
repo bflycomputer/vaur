@@ -1,0 +1,23 @@
+pkgbase = store-bin
+	pkgdesc = Manages dotfile symlinks from a single repository without requiring a mirrored target directory layout
+	pkgver = 2.5.0
+	pkgrel = 1
+	url = https://github.com/cushycush/store
+	arch = x86_64
+	arch = aarch64
+	license = MIT
+	depends = glibc
+	provides = store
+	conflicts = store
+	conflicts = store-git
+	options = !strip
+	source = README-2.5.0.md::https://raw.githubusercontent.com/cushycush/store/v2.5.0/README.md
+	source = LICENSE-2.5.0::https://raw.githubusercontent.com/cushycush/store/v2.5.0/LICENSE
+	sha256sums = f88cb84006246973e116629ec86c5f97f8d39d4878be868dd40cd7c13035f1dd
+	sha256sums = c4c73cfe3e7d8e4cae57635b5d7bde8f256d5eb8e5766ce80b22b0cf3de9cca5
+	source_x86_64 = store-x86_64-2.5.0.zip::https://github.com/cushycush/store/releases/download/v2.5.0/store-v2.5.0-linux-amd64.zip
+	sha256sums_x86_64 = 013ef0ccbf34cae9d3f9fcfa4a0a4d7c15b433de63b49e06b77827c6f6577f30
+	source_aarch64 = store-aarch64-2.5.0.zip::https://github.com/cushycush/store/releases/download/v2.5.0/store-v2.5.0-linux-arm64.zip
+	sha256sums_aarch64 = a5c59337ef6509cddb4d63d659d0ff6c7b84df0549d50127f47d67d97ad18662
+
+pkgname = store-bin

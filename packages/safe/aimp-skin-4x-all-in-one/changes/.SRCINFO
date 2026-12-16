@@ -1,0 +1,17 @@
+pkgbase = aimp-skin-4x-all-in-one
+	pkgdesc = AIMP skin: 4X All-in-One 2015-05-19 (by Henrique Oliveira)
+	pkgver = 20261014
+	pkgrel = 1
+	url = https://github.com/badcast/aimpskins
+	arch = any
+	groups = AIMP_Skins
+	license = custom
+	makedepends = libarchive
+	depends = aimp
+	noextract = aimp-skin-4x-all-in-one-682.archive
+	options = !strip
+	options = !debug
+	source = aimp-skin-4x-all-in-one-682.archive::https://aimp.ru/?do=catalog.download&id=682
+	sha256sums = SKIP
+
+pkgname = aimp-skin-4x-all-in-one

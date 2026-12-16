@@ -1,0 +1,22 @@
+pkgbase = hrmp
+	pkgdesc = High resolution music player for Linux
+	pkgver = 0.15.0
+	pkgrel = 1
+	url = https://github.com/HighResMusicPlayer/hrmp
+	arch = x86_64
+	license = GPLv3
+	makedepends = clang
+	makedepends = cmake
+	depends = libsndfile
+	depends = opus
+	depends = faad2
+	depends = gtk4
+	depends = ncurses
+	depends = python-docutils
+	optdepends = pandoc
+	optdepends = texlive-basic
+	provides = hrmp
+	source = https://github.com/HighResMusicPlayer/hrmp/releases/download/0.15.0/hrmp-0.15.0.tar.gz
+	sha256sums = 3fed633f720e832372d7cd339f57ba5684f33aa6cdcf3110a0b58a8d8ca4f695
+
+pkgname = hrmp

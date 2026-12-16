@@ -1,0 +1,20 @@
+pkgbase = nylas-bin
+	pkgdesc = CLI for Nylas API - manage email, calendar, and contacts
+	pkgver = 3.1.31
+	pkgrel = 1
+	url = https://cli.nylas.com/
+	arch = aarch64
+	arch = x86_64
+	license = MIT
+	depends = glibc
+	optdepends = bash-completion: for bash completions
+	optdepends = zsh: for zsh completions
+	optdepends = fish: for fish completions
+	provides = nylas
+	conflicts = nylas
+	source_aarch64 = nylas-bin_3.1.31_aarch64.tar.gz::https://github.com/nylas/cli/releases/download/v3.1.31/nylas_3.1.31_linux_arm64.tar.gz
+	sha256sums_aarch64 = acdeb17eef730370f32732f89af605788575e74a1dda425eff8c0068013e3d06
+	source_x86_64 = nylas-bin_3.1.31_x86_64.tar.gz::https://github.com/nylas/cli/releases/download/v3.1.31/nylas_3.1.31_linux_amd64.tar.gz
+	sha256sums_x86_64 = aa7d43688704b6e1ba11b7f7946aed65e4295357bd8c0bacecb109d8ddddd241
+
+pkgname = nylas-bin

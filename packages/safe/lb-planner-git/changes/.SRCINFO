@@ -1,0 +1,25 @@
+pkgbase = lb-planner-git
+	pkgdesc = a Planning tool for students at the TGM Vienna (unstable version)
+	pkgver = 1.2.0.979_1c505a5
+	pkgrel = 1
+	url = https://github.com/necodeIT/lb_planner_app
+	arch = x86_64
+	license = CC-NC-SA 4.0
+	makedepends = cmake
+	makedepends = clang
+	makedepends = ninja
+	makedepends = fvm
+	makedepends = pkgconf
+	makedepends = gtk3
+	makedepends = xz
+	depends = gtk3
+	depends = xz
+	provides = lb-planner
+	source = lb-planner::git+https://github.com/necodeIT/lb_planner_app.git#branch=main
+	source = lb-planner.desktop
+	source = .env
+	sha256sums = SKIP
+	sha256sums = 60e1bd92785022878f71b51f972ddf9dabb851951432e1cb72c69640b6f02bb6
+	sha256sums = bf1c21c5307e93b8234072a7c1490c4fc6152588f0eec3fdddef08ca22ce4de4
+
+pkgname = lb-planner-git

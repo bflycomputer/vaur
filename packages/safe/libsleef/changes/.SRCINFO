@@ -1,0 +1,15 @@
+pkgbase = libsleef
+	pkgdesc = SIMD Library for Evaluating Elementary Functions, vectorized libm and DFT
+	pkgver = 3.9.0
+	pkgrel = 1
+	url = https://sleef.org
+	arch = any
+	license = Boost
+	checkdepends = mpfr
+	checkdepends = openssl
+	checkdepends = fftw
+	makedepends = openmp
+	source = https://github.com/shibatch/sleef/archive/refs/tags/3.9.0.tar.gz
+	sha256sums = af60856abac08a3b5e72a8d156dd71fec1f7ac23de8ee67793f45f9edcdf0908
+
+pkgname = libsleef

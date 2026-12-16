@@ -1,0 +1,15 @@
+pkgbase = pcsx2-plugin-usbqemu-wheel
+	pkgdesc = A USB plugin modified to support steering wheels in pcsx2.
+	pkgver = 0.8.2_3
+	pkgrel = 1
+	url = https://github.com/jackun/USBqemu-wheel
+	arch = i686
+	arch = x86_64
+	license = Unlicense
+	makedepends = cmake
+	depends = pcsx2
+	source = https://github.com/jackun/USBqemu-wheel/archive/0.8.2-3.tar.gz
+	sha256sums = 0c82476c08547bb3a16b24a9a8399e7ddc5f35f157a60fcdbd760f38fa793986
+	makedepends_x86_64 = gcc-multilib
+
+pkgname = pcsx2-plugin-usbqemu-wheel

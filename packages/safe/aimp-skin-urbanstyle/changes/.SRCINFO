@@ -1,0 +1,17 @@
+pkgbase = aimp-skin-urbanstyle
+	pkgdesc = AIMP skin: UrbanStyle v4.0.5 (by eugeneknaub)
+	pkgver = 20261014
+	pkgrel = 1
+	url = https://github.com/badcast/aimpskins
+	arch = any
+	groups = AIMP_Skins
+	license = custom
+	makedepends = libarchive
+	depends = aimp
+	noextract = aimp-skin-urbanstyle-269.archive
+	options = !strip
+	options = !debug
+	source = aimp-skin-urbanstyle-269.archive::https://aimp.ru/?do=catalog.download&id=269
+	sha256sums = SKIP
+
+pkgname = aimp-skin-urbanstyle

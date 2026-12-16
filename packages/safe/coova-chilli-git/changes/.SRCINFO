@@ -1,0 +1,22 @@
+pkgbase = coova-chilli-git
+	pkgdesc = an open-source software access controller
+	pkgver = r2.fdcae6a
+	pkgrel = 1
+	url = https://coova.github.io/
+	arch = any
+	license = GPL
+	makedepends = git
+	makedepends = autoconf
+	makedepends = make
+	makedepends = gcc
+	makedepends = m4
+	makedepends = gengetopt
+	depends = curl
+	depends = libpcap
+	optdepends = python
+	options = !libtool
+	backup = etc/chilli.conf
+	source = coova-chilli-git::git+https://github.com/coova/coova-chilli
+	md5sums = SKIP
+
+pkgname = coova-chilli-git

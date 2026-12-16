@@ -1,0 +1,17 @@
+pkgbase = aimp-skin-lineage-v-3
+	pkgdesc = AIMP skin: Lineage v.3 2011-12-09 (by San4o)
+	pkgver = 20261014
+	pkgrel = 1
+	url = https://github.com/badcast/aimpskins
+	arch = any
+	groups = AIMP_Skins
+	license = custom
+	makedepends = libarchive
+	depends = aimp
+	noextract = aimp-skin-lineage-v-3-230.archive
+	options = !strip
+	options = !debug
+	source = aimp-skin-lineage-v-3-230.archive::https://aimp.ru/?do=catalog.download&id=230
+	sha256sums = SKIP
+
+pkgname = aimp-skin-lineage-v-3

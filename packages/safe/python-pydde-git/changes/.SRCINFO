@@ -1,0 +1,19 @@
+pkgbase = python-pydde-git
+	pkgdesc = A solver for delay differential equations written in Python and C.
+	pkgver = 0.2.2.r13.g602c0aa
+	pkgrel = 1
+	url = https://github.com/hensing/PyDDE
+	arch = i686
+	arch = x86_64
+	license = GPL
+	makedepends = python-setuptools
+	source = git+https://github.com/hensing/PyDDE.git
+	md5sums = SKIP
+
+pkgname = python-pydde-git
+	depends = python-numpy
+	provides = python-pydde
+
+pkgname = python2-pydde-git
+	depends = python2-numpy
+	provides = python2-pydde

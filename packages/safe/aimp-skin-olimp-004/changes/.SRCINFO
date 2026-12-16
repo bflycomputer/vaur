@@ -1,0 +1,17 @@
+pkgbase = aimp-skin-olimp-004
+	pkgdesc = AIMP skin: Olimp 004 v1.2 (by Пупс)
+	pkgver = 20261014
+	pkgrel = 1
+	url = https://github.com/badcast/aimpskins
+	arch = any
+	groups = AIMP_Skins
+	license = custom
+	makedepends = libarchive
+	depends = aimp
+	noextract = aimp-skin-olimp-004-1194.archive
+	options = !strip
+	options = !debug
+	source = aimp-skin-olimp-004-1194.archive::https://aimp.ru/?do=catalog.download&id=1194
+	sha256sums = SKIP
+
+pkgname = aimp-skin-olimp-004

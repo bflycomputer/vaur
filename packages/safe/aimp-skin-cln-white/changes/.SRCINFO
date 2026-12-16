@@ -1,0 +1,17 @@
+pkgbase = aimp-skin-cln-white
+	pkgdesc = AIMP skin: CLN White 2012-10-24 (by Alekz)
+	pkgver = 20261014
+	pkgrel = 1
+	url = https://github.com/badcast/aimpskins
+	arch = any
+	groups = AIMP_Skins
+	license = custom
+	makedepends = libarchive
+	depends = aimp
+	noextract = aimp-skin-cln-white-330.archive
+	options = !strip
+	options = !debug
+	source = aimp-skin-cln-white-330.archive::https://aimp.ru/?do=catalog.download&id=330
+	sha256sums = SKIP
+
+pkgname = aimp-skin-cln-white

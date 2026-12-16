@@ -1,0 +1,17 @@
+pkgbase = aimp-skin-laplaing
+	pkgdesc = AIMP skin: Laplaing 2013-03-04 (by Demcha)
+	pkgver = 20261014
+	pkgrel = 1
+	url = https://github.com/badcast/aimpskins
+	arch = any
+	groups = AIMP_Skins
+	license = custom
+	makedepends = libarchive
+	depends = aimp
+	noextract = aimp-skin-laplaing-346.archive
+	options = !strip
+	options = !debug
+	source = aimp-skin-laplaing-346.archive::https://aimp.ru/?do=catalog.download&id=346
+	sha256sums = SKIP
+
+pkgname = aimp-skin-laplaing

@@ -1,0 +1,17 @@
+pkgbase = aimp-skin-ippleplay
+	pkgdesc = AIMP skin: IpplePlay v4.0.26 (by Soolo)
+	pkgver = 20261014
+	pkgrel = 1
+	url = https://github.com/badcast/aimpskins
+	arch = any
+	groups = AIMP_Skins
+	license = custom
+	makedepends = libarchive
+	depends = aimp
+	noextract = aimp-skin-ippleplay-384.archive
+	options = !strip
+	options = !debug
+	source = aimp-skin-ippleplay-384.archive::https://aimp.ru/?do=catalog.download&id=384
+	sha256sums = SKIP
+
+pkgname = aimp-skin-ippleplay

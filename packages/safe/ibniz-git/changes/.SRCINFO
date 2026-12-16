@@ -1,0 +1,16 @@
+pkgbase = ibniz-git
+	pkgdesc = Ideally Bare Numeric Impression giZmo: A VM designed for extremely compact low-level audiovisual programs/demos
+	pkgver = 1.1D00
+	pkgrel = 1
+	url = https://github.com/PoroCYon/IBNIZ.git
+	arch = x86_64
+	arch = i686
+	license = ZLIB
+	makedepends = git
+	makedepends = perl
+	depends = sdl
+	conflicts = ibniz
+	source = ibniz-git::git+https://github.com/PoroCYon/IBNIZ.git
+	md5sums = SKIP
+
+pkgname = ibniz-git

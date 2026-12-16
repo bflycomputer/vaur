@@ -1,0 +1,18 @@
+pkgbase = ecdsatool-git
+	pkgdesc = Creates and manipulates ECC NISTP256 keypairs
+	pkgver = r23.7a196ce
+	pkgrel = 4
+	url = https://github.com/kaniini/ecdsatool
+	arch = i686
+	arch = x86_64
+	license = custom
+	provides = ecdsatool
+	conflicts = ecdsatool
+	conflicts = irssi-script-sasl
+	source = ecdsatool::git+https://github.com/kaniini/ecdsatool.git
+	source = https://raw.githubusercontent.com/atheme/atheme/master/contrib/cap_sasl.pl
+	validpgpkeys = 748231EBCBD808A14F5E85D28C004C2F93481F6B
+	sha512sums = SKIP
+	sha512sums = SKIP
+
+pkgname = ecdsatool-git

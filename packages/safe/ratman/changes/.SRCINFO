@@ -1,0 +1,20 @@
+pkgbase = ratman
+	pkgdesc = A modular decentralised userspace packet router.
+	pkgver = 0.6.0
+	pkgrel = 1
+	url = https://irde.st
+	arch = any
+	license = AGPL3
+	makedepends = git
+	makedepends = rust
+	makedepends = pkg-config
+	makedepends = clang
+	makedepends = mdbook
+	provides = ratman
+	provides = ratcat
+	provides = ratctl
+	conflicts = ratmand
+	source = ratman::git+https://git.irde.st/we/irdest.git#tag=0.6.0
+	sha1sums = SKIP
+
+pkgname = ratman

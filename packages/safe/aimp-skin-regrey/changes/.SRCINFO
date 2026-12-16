@@ -1,0 +1,17 @@
+pkgbase = aimp-skin-regrey
+	pkgdesc = AIMP skin: Regrey 2011-11-17 (by -=Lee=-)
+	pkgver = 20261014
+	pkgrel = 1
+	url = https://github.com/badcast/aimpskins
+	arch = any
+	groups = AIMP_Skins
+	license = custom
+	makedepends = libarchive
+	depends = aimp
+	noextract = aimp-skin-regrey-202.archive
+	options = !strip
+	options = !debug
+	source = aimp-skin-regrey-202.archive::https://aimp.ru/?do=catalog.download&id=202
+	sha256sums = SKIP
+
+pkgname = aimp-skin-regrey

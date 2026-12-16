@@ -1,0 +1,18 @@
+pkgbase = fwts-git
+	pkgdesc = The FirmWare Test Suite is a tool to do automatic testing of a PC's firmware
+	pkgver = 26.09.00.r0.f06eeafe
+	pkgrel = 1
+	url = https://github.com/fwts/fwts
+	arch = x86_64
+	license = GPL-2.0-or-later
+	makedepends = git
+	depends = dtc
+	depends = libbsd
+	depends = pcre
+	depends = json-c
+	provides = fwts
+	conflicts = fwts
+	source = fwts::git+https://github.com/fwts/fwts
+	sha256sums = SKIP
+
+pkgname = fwts-git

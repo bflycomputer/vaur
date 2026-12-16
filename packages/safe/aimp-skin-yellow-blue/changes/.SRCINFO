@@ -1,0 +1,17 @@
+pkgbase = aimp-skin-yellow-blue
+	pkgdesc = AIMP skin: Yellow-blue 2009-12-28 (by k.egor)
+	pkgver = 20261014
+	pkgrel = 1
+	url = https://github.com/badcast/aimpskins
+	arch = any
+	groups = AIMP_Skins
+	license = custom
+	makedepends = libarchive
+	depends = aimp
+	noextract = aimp-skin-yellow-blue-15.archive
+	options = !strip
+	options = !debug
+	source = aimp-skin-yellow-blue-15.archive::https://aimp.ru/?do=catalog.download&id=15
+	sha256sums = SKIP
+
+pkgname = aimp-skin-yellow-blue

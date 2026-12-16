@@ -1,0 +1,18 @@
+pkgbase = preserve-git
+	pkgdesc = Efficiency oriented media player/jellyfin frontend
+	pkgver = 0.5.2.r2.g46f085d
+	pkgrel = 1
+	url = https://gitlab.com/tonyfinn/preserve
+	arch = any
+	license = GPL
+	makedepends = git
+	makedepends = jq
+	makedepends = npm
+	optdepends = caddy: systemd unit,
+	optdepends = nginx: web server config provided,
+	provides = preserve=0.5.2.r2.g46f085d
+	conflicts = preserve
+	source = git+https://gitlab.com/tonyfinn/preserve.git
+	sha256sums = SKIP
+
+pkgname = preserve-git

@@ -1,0 +1,17 @@
+pkgbase = aimp-skin-night-light
+	pkgdesc = AIMP skin: Night-Light 2014-05-28 (by Braindefender)
+	pkgver = 20261014
+	pkgrel = 1
+	url = https://github.com/badcast/aimpskins
+	arch = any
+	groups = AIMP_Skins
+	license = custom
+	makedepends = libarchive
+	depends = aimp
+	noextract = aimp-skin-night-light-565.archive
+	options = !strip
+	options = !debug
+	source = aimp-skin-night-light-565.archive::https://aimp.ru/?do=catalog.download&id=565
+	sha256sums = SKIP
+
+pkgname = aimp-skin-night-light

@@ -1,0 +1,16 @@
+pkgbase = talhelper-bin
+	pkgdesc = A tool to help creating Talos cluster in GitOps way.
+	pkgver = 3.1.17
+	pkgrel = 1
+	url = https://github.com/budimanjojo/talhelper
+	arch = aarch64
+	arch = x86_64
+	license = BSD-3-Clause
+	provides = talhelper
+	conflicts = talhelper
+	source_aarch64 = talhelper-bin_3.1.17_aarch64.tar.gz::https://github.com/budimanjojo/talhelper/releases/download/v3.1.17/talhelper_linux_arm64.tar.gz
+	sha256sums_aarch64 = 1841915ec6f533ef653baedc5f1cbf68683e0ca9a72f240ac2f257d94f68798b
+	source_x86_64 = talhelper-bin_3.1.17_x86_64.tar.gz::https://github.com/budimanjojo/talhelper/releases/download/v3.1.17/talhelper_linux_amd64.tar.gz
+	sha256sums_x86_64 = dff9162569004637b6a842c4020d909b0ffbc7fbbe2fca23a754708db95be204
+
+pkgname = talhelper-bin

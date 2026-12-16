@@ -1,0 +1,20 @@
+pkgbase = cocainate-bin
+	pkgdesc = Cross-platform caffeinate alternative.
+	pkgver = 1.1.4
+	pkgrel = 1
+	url = https://github.com/AppleGamer22/cocainate
+	arch = aarch64
+	arch = x86_64
+	license = GPL3
+	depends = dbus
+	optdepends = bash
+	optdepends = fish
+	optdepends = zsh
+	provides = cocainate
+	conflicts = cocainate
+	source_aarch64 = cocainate-bin_1.1.4_aarch64.tar.gz::https://github.com/AppleGamer22/cocainate/releases/download/v1.1.4/cocainate_1.1.4_linux_arm64.tar.gz
+	sha256sums_aarch64 = b7641d96c9dbddc6813d72411b3d965598a4c30a1002f4fb03886bfb884faa71
+	source_x86_64 = cocainate-bin_1.1.4_x86_64.tar.gz::https://github.com/AppleGamer22/cocainate/releases/download/v1.1.4/cocainate_1.1.4_linux_amd64.tar.gz
+	sha256sums_x86_64 = e1966d787732e84ec1688989298631b5ab7734c10a7ef744189b38237f1614fe
+
+pkgname = cocainate-bin

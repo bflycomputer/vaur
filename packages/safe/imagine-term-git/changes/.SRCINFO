@@ -1,0 +1,15 @@
+pkgbase = imagine-term-git
+	pkgdesc = Imagine is a program that displays images and video in the terminal.
+	pkgver = 1.2.4
+	pkgrel = 1
+	url = https://github.com/spynets/imagine
+	arch = x86_64
+	license = GPL-3.0-or-later
+	makedepends = git
+	makedepends = meson
+	depends = ffmpeg
+	conflicts = imagine
+	source = git+https://github.com/spynets/imagine.git
+	md5sums = SKIP
+
+pkgname = imagine-term-git

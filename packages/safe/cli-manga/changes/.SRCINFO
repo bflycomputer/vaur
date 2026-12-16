@@ -1,0 +1,22 @@
+pkgbase = cli-manga
+	pkgdesc = Search, read and download manga from the terminal
+	pkgver = 1.0.0
+	pkgrel = 1
+	url = https://github.com/aloy55555123/manga-cli
+	arch = any
+	license = custom
+	depends = python
+	depends = fzf
+	depends = imagemagick
+	depends = kcc
+	depends = kindlegen
+	depends = okular
+	depends = python-requests
+	depends = python-beautifulsoup4
+	optdepends = python-ua-generator: random user agents to avoid blocks
+	source = cli-manga.py
+	source = LICENSE
+	sha256sums = SKIP
+	sha256sums = SKIP
+
+pkgname = cli-manga

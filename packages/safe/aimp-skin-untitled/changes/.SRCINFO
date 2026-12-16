@@ -1,0 +1,17 @@
+pkgbase = aimp-skin-untitled
+	pkgdesc = AIMP skin: Untitled 2013-11-01 (by RaDMaN)
+	pkgver = 20261014
+	pkgrel = 1
+	url = https://github.com/badcast/aimpskins
+	arch = any
+	groups = AIMP_Skins
+	license = custom
+	makedepends = libarchive
+	depends = aimp
+	noextract = aimp-skin-untitled-432.archive
+	options = !strip
+	options = !debug
+	source = aimp-skin-untitled-432.archive::https://aimp.ru/?do=catalog.download&id=432
+	sha256sums = SKIP
+
+pkgname = aimp-skin-untitled

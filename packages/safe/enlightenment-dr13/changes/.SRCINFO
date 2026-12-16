@@ -1,0 +1,22 @@
+pkgbase = enlightenment-dr13
+	pkgdesc = Enlightenment BETA 0.13.3.
+	pkgver = v0.13.3
+	pkgrel = 20230302
+	url = http://enlightenment.org
+	arch = i686
+	arch = x86_64
+	license = GPLv2
+	makedepends = git
+	makedepends = scons
+	makedepends = cmake
+	makedepends = libxext
+	makedepends = libpng
+	makedepends = giflib
+	makedepends = libjpeg
+	depends = imlib
+	source = v0.13.3-20230302.tar.gz::https://github.com/mathieujobin/enlightenment-13/archive/refs/tags/v0.13.3-20230302.tar.gz
+	source = enl-0.13-themes.tar.gz::http://www.somekool.net/HTML/smk2k3/stuff/enl-0.13-themes.tar.gz
+	md5sums = 91b757e066c61def2f581f188ea1fcf3
+	md5sums = 817a338117d52505bb50cfb63a18a96a
+
+pkgname = enlightenment-dr13

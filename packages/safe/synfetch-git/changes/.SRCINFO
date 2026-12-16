@@ -1,0 +1,17 @@
+pkgbase = synfetch-git
+	pkgdesc = A fast and customizable system info tool with a synthwave theme and live mode
+	pkgver = r15.5700ec7
+	pkgrel = 1
+	url = https://codeberg.org/SXSLVT/synfetch
+	arch = any
+	license = GPL3
+	makedepends = git
+	depends = bash
+	optdepends = nvidia-utils: Better NVIDIA GPU usage monitoring
+	optdepends = pciutils: Better for accurate GPU detection
+	provides = synfetch
+	conflicts = synfetch
+	source = synfetch::git+https://codeberg.org/SXSLVT/synfetch.git
+	sha256sums = SKIP
+
+pkgname = synfetch-git

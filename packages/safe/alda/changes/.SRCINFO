@@ -1,0 +1,18 @@
+pkgbase = alda
+	pkgdesc = A music programming language for musicians
+	pkgver = 2.4.8
+	pkgrel = 1
+	url = https://github.com/alda-lang/alda
+	arch = x86_64
+	license = EPL-2.0
+	makedepends = go
+	depends = java-runtime>=8
+	provides = alda
+	conflicts = alda-bin
+	conflicts = icedtea-web
+	source = alda-release-2.4.8.tar.gz::https://codeload.github.com/alda-lang/alda/tar.gz/refs/tags/release-2.4.8
+	source = alda-player
+	b2sums = dfe1780c6301e097d64e3b19a485ba1aa16c92bdd5a0f4f255377e09925e2797858576eaa3ba409e8168d5093094ad19799b952d77eb65c8bd04273790ce09d1
+	b2sums = 5d6bdd39c1178fd5504a308d95606a82bae781159128e3c5d79c989a253871b36f92123410479d8734df2dbf335ccab2f194d99503fddb76f9e86bb0ed8acee4
+
+pkgname = alda

@@ -1,0 +1,20 @@
+pkgbase = qrop
+	pkgdesc = Crop planning and recordkeeping software for and by market gardeners.
+	pkgver = 0.4.6
+	pkgrel = 1
+	url = https://qrop.frama.io/
+	arch = x86_64
+	license = GPL3
+	makedepends = make
+	makedepends = cmake
+	makedepends = sqlite
+	depends = qt5-base
+	depends = qt5-charts
+	depends = qt5-quickcontrols2
+	depends = qt5-tools
+	source = https://framagit.org/ah/qrop/-/archive/v0.4.6/qrop-v0.4.6.tar.gz
+	source = qrop.desktop::https://framagit.org/-/snippets/6043/raw/main/snippetfile1.txt
+	sha256sums = 3e75c7050688aabb358668a4820f3401952142832bf4e7a4975500fe73243d5a
+	sha256sums = 0659fd27c86e86e62bce66525e0c738c2975f28c68faf18d696634a0e59c88fd
+
+pkgname = qrop

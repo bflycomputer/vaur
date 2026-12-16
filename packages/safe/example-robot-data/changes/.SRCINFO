@@ -1,0 +1,16 @@
+pkgbase = example-robot-data
+	pkgdesc = Set of robot URDFs for benchmarking and developed examples.
+	pkgver = 6.0.0
+	pkgrel = 1
+	url = https://github.com/gepetto/example-robot-data
+	arch = any
+	license = BSD-2-Clause
+	makedepends = cmake
+	depends = pinocchio
+	source = example-robot-data-6.0.0.tar.gz::https://github.com/gepetto/example-robot-data/archive/refs/tags/v6.0.0.tar.gz
+	sha256sums = 10e2e6081a69b91dffad568f64173f025320d886d2f866f193384f2026495524
+
+pkgname = example-robot-data
+
+pkgname = example-robot-data-docs
+	depends = 

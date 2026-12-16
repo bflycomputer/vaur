@@ -1,0 +1,16 @@
+pkgbase = zinkrun
+	pkgdesc = Wrapper for Zink, to use it to run OpenGL games in the top of Vulkan
+	pkgver = 1.1
+	pkgrel = 1
+	url = https://aur.archlinux.org/packages/zinkrun
+	install = zinkrun.install
+	arch = any
+	license = GPL
+	depends = bash
+	depends = mesa
+	depends = opengl-driver
+	depends = vulkan-icd-loader
+	source = zinkrun
+	sha256sums = a8a47ed06e68e5071cd3009d3ee7e2b01e04680659d3bbd01f14dbf57589ae7c
+
+pkgname = zinkrun

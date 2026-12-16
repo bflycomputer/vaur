@@ -1,0 +1,17 @@
+pkgbase = aimp-skin-glass-and-pixels
+	pkgdesc = AIMP skin: Glass & Pixels v1.0.2 (by Xpand)
+	pkgver = 20261014
+	pkgrel = 1
+	url = https://github.com/badcast/aimpskins
+	arch = any
+	groups = AIMP_Skins
+	license = custom
+	makedepends = libarchive
+	depends = aimp
+	noextract = aimp-skin-glass-and-pixels-226.archive
+	options = !strip
+	options = !debug
+	source = aimp-skin-glass-and-pixels-226.archive::https://aimp.ru/?do=catalog.download&id=226
+	sha256sums = SKIP
+
+pkgname = aimp-skin-glass-and-pixels

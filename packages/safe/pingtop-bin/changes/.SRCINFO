@@ -1,0 +1,16 @@
+pkgbase = pingtop-bin
+	pkgdesc = htop-style live dashboard for ping
+	pkgver = 0.14.1
+	pkgrel = 1
+	url = https://github.com/guerrieroriccardo/pingtop
+	arch = aarch64
+	arch = x86_64
+	license = Apache-2.0
+	provides = pingtop
+	conflicts = pingtop
+	source_aarch64 = pingtop-bin_0.14.1_aarch64.tar.gz::https://github.com/guerrieroriccardo/pingtop/releases/download/v0.14.1/pingtop_0.14.1_linux_arm64.tar.gz
+	sha256sums_aarch64 = 36f6399c7ecc3b2c8117dcc5aafd6c8694a96561d8b83127237453a2603781ad
+	source_x86_64 = pingtop-bin_0.14.1_x86_64.tar.gz::https://github.com/guerrieroriccardo/pingtop/releases/download/v0.14.1/pingtop_0.14.1_linux_amd64.tar.gz
+	sha256sums_x86_64 = d365d6dcfbf76b16022d1fdb3a98724ecbc1ac798c05b6cf32b57886b155f1f0
+
+pkgname = pingtop-bin

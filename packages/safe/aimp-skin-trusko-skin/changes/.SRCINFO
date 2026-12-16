@@ -1,0 +1,17 @@
+pkgbase = aimp-skin-trusko-skin
+	pkgdesc = AIMP skin: TRUSKO Skin 2013-12-25 (by t_RUS_ko)
+	pkgver = 20261014
+	pkgrel = 1
+	url = https://github.com/badcast/aimpskins
+	arch = any
+	groups = AIMP_Skins
+	license = custom
+	makedepends = libarchive
+	depends = aimp
+	noextract = aimp-skin-trusko-skin-491.archive
+	options = !strip
+	options = !debug
+	source = aimp-skin-trusko-skin-491.archive::https://aimp.ru/?do=catalog.download&id=491
+	sha256sums = SKIP
+
+pkgname = aimp-skin-trusko-skin

@@ -1,0 +1,17 @@
+pkgbase = aimp-skin-retrix
+	pkgdesc = AIMP skin: Retrix v2.3 (by Starkad)
+	pkgver = 20261014
+	pkgrel = 1
+	url = https://github.com/badcast/aimpskins
+	arch = any
+	groups = AIMP_Skins
+	license = custom
+	makedepends = libarchive
+	depends = aimp
+	noextract = aimp-skin-retrix-679.archive
+	options = !strip
+	options = !debug
+	source = aimp-skin-retrix-679.archive::https://aimp.ru/?do=catalog.download&id=679
+	sha256sums = SKIP
+
+pkgname = aimp-skin-retrix

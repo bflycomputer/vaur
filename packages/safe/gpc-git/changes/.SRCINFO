@@ -1,0 +1,16 @@
+pkgbase = gpc-git
+	pkgdesc = Geometic Algebra Algorithms Optimizer (Precompiler)
+	pkgver = r1146.e7691789
+	pkgrel = 1
+	url = https://github.com/CallForSanity/Gaalop
+	arch = any
+	license = GPL3
+	makedepends = jdk8-openjdk
+	makedepends = maven
+	depends = jre8-openjdk
+	source = gpc-git::git+https://github.com/CallForSanity/Gaalop#branch=gaalop_precompiler
+	source = gpc
+	sha256sums = SKIP
+	sha256sums = c3680dbdfe86bbf35361d9afa2f02155488625cc380e4689919c91284ca2c0b5
+
+pkgname = gpc-git

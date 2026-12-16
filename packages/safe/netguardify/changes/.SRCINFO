@@ -1,0 +1,18 @@
+pkgbase = netguardify
+	pkgdesc = Professional, open-source cybersecurity CLI tool for Linux
+	pkgver = 1.0.5
+	pkgrel = 1
+	url = https://github.com/Bangkah/sentinel
+	arch = any
+	license = MIT
+	makedepends = python-build
+	makedepends = python-installer
+	makedepends = python-wheel
+	makedepends = python-setuptools
+	depends = python
+	depends = python-psutil
+	depends = python-colorama
+	source = netguardify-1.0.5.tar.gz::https://github.com/Bangkah/sentinel/archive/refs/tags/v1.0.5.tar.gz
+	sha256sums = SKIP
+
+pkgname = netguardify

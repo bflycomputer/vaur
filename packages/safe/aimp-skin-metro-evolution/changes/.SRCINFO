@@ -1,0 +1,17 @@
+pkgbase = aimp-skin-metro-evolution
+	pkgdesc = AIMP skin: Metro Evolution 2013-10-10 (by bro)
+	pkgver = 20261014
+	pkgrel = 1
+	url = https://github.com/badcast/aimpskins
+	arch = any
+	groups = AIMP_Skins
+	license = custom
+	makedepends = libarchive
+	depends = aimp
+	noextract = aimp-skin-metro-evolution-392.archive
+	options = !strip
+	options = !debug
+	source = aimp-skin-metro-evolution-392.archive::https://aimp.ru/?do=catalog.download&id=392
+	sha256sums = SKIP
+
+pkgname = aimp-skin-metro-evolution

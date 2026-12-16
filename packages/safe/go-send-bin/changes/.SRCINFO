@@ -1,0 +1,17 @@
+pkgbase = go-send-bin
+	pkgdesc = Secure file transfer tool with challenge-response authentication (Binary)
+	pkgver = 2.1.2
+	pkgrel = 1
+	url = https://github.com/VinMeld/go-send
+	arch = aarch64
+	arch = x86_64
+	license = GPL-3.0
+	provides = go-send
+	conflicts = go-send
+	conflicts = go-send-git
+	source_aarch64 = go-send-bin_2.1.2_aarch64.tar.gz::https://github.com/VinMeld/go-send/releases/download/v2.1.2/go-send_2.1.2_linux_arm64.tar.gz
+	sha256sums_aarch64 = 1eaa1f412d60aa0ee1a5bae769b3e5ba0c9a3e34c721f0a411144454ca4880d7
+	source_x86_64 = go-send-bin_2.1.2_x86_64.tar.gz::https://github.com/VinMeld/go-send/releases/download/v2.1.2/go-send_2.1.2_linux_amd64.tar.gz
+	sha256sums_x86_64 = c0637b61d93dd5f3c8e2246606378d877201c2004cdeefff95a604bd54303a37
+
+pkgname = go-send-bin

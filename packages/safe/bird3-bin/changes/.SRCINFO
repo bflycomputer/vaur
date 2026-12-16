@@ -1,0 +1,15 @@
+pkgbase = bird3-bin
+	pkgdesc = BIRD Internet Routing Daemon
+	pkgver = 3.0.4
+	pkgrel = 1
+	url = https://pkg.labs.nic.cz/doc/?project=bird
+	arch = x86_64
+	license = GNU General Public License
+	conflicts = bird
+	backup = etc/bird
+	backup = etc/bird/bird.conf
+	backup = etc/bird/envvars
+	source = https://pkg.labs.nic.cz/bird3/pool/main/b/bird3/bird3_3.0.4-cznic.1~bookworm_amd64.deb
+	sha256sums = 57804c45426bd9f1e6492d06b56322b8e0927363239607cb73a29e68bc6d8b9d
+
+pkgname = bird3-bin

@@ -1,0 +1,17 @@
+pkgbase = ppr-bin
+	pkgdesc = ppr - CLI tool for creating themed wallpapers from SVG templates
+	pkgver = 1.1.3
+	pkgrel = 1
+	url = https://github.com/byteowlz/ppr
+	arch = aarch64
+	arch = x86_64
+	license = MIT
+	depends = go
+	provides = ppr
+	conflicts = ppr
+	source_aarch64 = ppr-bin_1.1.3_aarch64.tar.gz::https://github.com/byteowlz/ppr/releases/download/1.1.3/ppr-1.1.3.tar.gz
+	sha256sums_aarch64 = 5b5141b51ef6198ac37be01fe5392779c7425f1bd840433761d154c3a709d820
+	source_x86_64 = ppr-bin_1.1.3_x86_64.tar.gz::https://github.com/byteowlz/ppr/releases/download/1.1.3/ppr-1.1.3.tar.gz
+	sha256sums_x86_64 = b233a1a8b1f1f3885315e82decaad7870226b3e1a8d6a80deda7376524d12570
+
+pkgname = ppr-bin

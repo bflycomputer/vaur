@@ -1,0 +1,17 @@
+pkgbase = go-better-html-coverage-bin
+	pkgdesc = A better HTML Go Coverage - Single-file HTML coverage reports for Go
+	pkgver = 1.2.0
+	pkgrel = 1
+	url = https://github.com/chmouel/go-better-html-coverage
+	arch = aarch64
+	arch = x86_64
+	license = Apache-2.0
+	optdepends = xdg-utils
+	provides = go-better-html-coverage
+	conflicts = go-better-html-coverage
+	source_aarch64 = go-better-html-coverage-bin_1.2.0_aarch64.tar.gz::https://github.com/chmouel/go-better-html-coverage/releases/download/v1.2.0/go-better-html-coverage-1.2.0-linux-arm64.tar.gz
+	sha256sums_aarch64 = ec59591cabd6b710149c0d11bb40f09d2519c8defe2f7dbd5dbbbf4fdbacc026
+	source_x86_64 = go-better-html-coverage-bin_1.2.0_x86_64.tar.gz::https://github.com/chmouel/go-better-html-coverage/releases/download/v1.2.0/go-better-html-coverage-1.2.0-linux-amd64.tar.gz
+	sha256sums_x86_64 = c8a92c24a70a2518be59955c57f1150c0ccbdf3a3ed04461f5d599f5c6000570
+
+pkgname = go-better-html-coverage-bin

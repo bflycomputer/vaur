@@ -1,0 +1,17 @@
+pkgbase = aimp-skin-new-wave-long-full
+	pkgdesc = AIMP skin: New Wave (long_full) 2011-11-28 (by SerogaPP)
+	pkgver = 20261014
+	pkgrel = 1
+	url = https://github.com/badcast/aimpskins
+	arch = any
+	groups = AIMP_Skins
+	license = custom
+	makedepends = libarchive
+	depends = aimp
+	noextract = aimp-skin-new-wave-long-full-215.archive
+	options = !strip
+	options = !debug
+	source = aimp-skin-new-wave-long-full-215.archive::https://aimp.ru/?do=catalog.download&id=215
+	sha256sums = SKIP
+
+pkgname = aimp-skin-new-wave-long-full

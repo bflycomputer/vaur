@@ -1,0 +1,16 @@
+pkgbase = snry-shell-bin
+	pkgdesc = Modern Wayland desktop shell for Hyprland
+	pkgver = 0.8.1
+	pkgrel = 1
+	url = https://github.com/sonroyaalmerol/snry-shell
+	arch = x86_64
+	license = MIT
+	depends = gtk4
+	depends = gtk4-layer-shell
+	depends = hyprland
+	provides = snry-shell
+	conflicts = snry-shell
+	source_x86_64 = snry-shell-bin_0.8.1_x86_64.tar.gz::https://github.com/sonroyaalmerol/snry-shell/releases/download/v0.8.1/snry-shell_0.8.1_linux_amd64.tar.gz
+	sha256sums_x86_64 = cfd6807754f69ffe727073d1baaba3915823e56cf5e738438585720065f71091
+
+pkgname = snry-shell-bin

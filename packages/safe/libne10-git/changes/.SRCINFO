@@ -1,0 +1,19 @@
+pkgbase = libne10-git
+	pkgdesc = An open optimized software library project for the ARM® Architecture
+	pkgver = v1.1.2.r98.ga778f6d
+	pkgrel = 1
+	url = https://github.com/projectNe10/Ne10
+	arch = armv7h
+	arch = aarch64
+	license = BSD
+	makedepends = git
+	makedepends = doxygen
+	makedepends = cmake
+	provides = libne10
+	conflicts = libne10
+	source = libne10::git+https://github.com/projectNe10/Ne10
+	source = linux-install-rules.patch
+	sha256sums = SKIP
+	sha256sums = 8e958fb35b71b46e53966ade8add96f81c5390ce4d2dc8028e4634802929b88c
+
+pkgname = libne10-git

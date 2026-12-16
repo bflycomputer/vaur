@@ -1,0 +1,24 @@
+pkgbase = no-risk-client-bin
+	pkgdesc = NoRiskClient Launcher to install and launch Minecraft with several new features
+	pkgver = 0.6.9
+	pkgrel = 10
+	url = norisk.gg
+	arch = x86_64
+	groups = NoRiskClient
+	license = GPL
+	depends = cairo
+	depends = desktop-file-utils
+	depends = gdk-pixbuf2
+	depends = glib2
+	depends = gtk3
+	depends = hicolor-icon-theme
+	depends = libsoup
+	depends = openssl
+	depends = pango
+	depends = webkit2gtk
+	options = !strip
+	options = !emptydirs
+	source_x86_64 = https://github.com/NoRiskClient/noriskclient-launcher/releases/latest/download/NoRiskClient-Linux.deb
+	sha256sums_x86_64 = 735a4008498be89d5c7bc8434a0b77041db506109cf17314a32528d75465c1fe
+
+pkgname = no-risk-client-bin

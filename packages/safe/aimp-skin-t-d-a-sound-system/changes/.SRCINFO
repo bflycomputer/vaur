@@ -1,0 +1,17 @@
+pkgbase = aimp-skin-t-d-a-sound-system
+	pkgdesc = AIMP skin: T.D.A. Sound System v2.0 (by TurboDISCO Adept)
+	pkgver = 20261014
+	pkgrel = 1
+	url = https://github.com/badcast/aimpskins
+	arch = any
+	groups = AIMP_Skins
+	license = custom
+	makedepends = libarchive
+	depends = aimp
+	noextract = aimp-skin-t-d-a-sound-system-1096.archive
+	options = !strip
+	options = !debug
+	source = aimp-skin-t-d-a-sound-system-1096.archive::https://aimp.ru/?do=catalog.download&id=1096
+	sha256sums = SKIP
+
+pkgname = aimp-skin-t-d-a-sound-system

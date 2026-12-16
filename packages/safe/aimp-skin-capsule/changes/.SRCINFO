@@ -1,0 +1,17 @@
+pkgbase = aimp-skin-capsule
+	pkgdesc = AIMP skin: Capsule 2011-06-06 (by AngelAG)
+	pkgver = 20261014
+	pkgrel = 1
+	url = https://github.com/badcast/aimpskins
+	arch = any
+	groups = AIMP_Skins
+	license = custom
+	makedepends = libarchive
+	depends = aimp
+	noextract = aimp-skin-capsule-146.archive
+	options = !strip
+	options = !debug
+	source = aimp-skin-capsule-146.archive::https://aimp.ru/?do=catalog.download&id=146
+	sha256sums = SKIP
+
+pkgname = aimp-skin-capsule

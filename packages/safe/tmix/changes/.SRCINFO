@@ -1,0 +1,19 @@
+pkgbase = tmix
+	pkgdesc = Tmux service and mixer
+	pkgver = 0.1.0
+	pkgrel = 1
+	url = https://wiki.archlinux.org/index.php/Tmux#Clients_simultaneously_interacting_with_various_windows_of_a_session
+	arch = any
+	license = GPL
+	depends = tmux
+	source = tmix.sh
+	source = tmix.sh.sig
+	source = tmux.service
+	source = tmux.service.sig
+	validpgpkeys = 8710F6CEE12649E205BA39E67D4C5DFC6C76C13E
+	md5sums = dac6d14cb5d026be0bc9525f443eda27
+	md5sums = cd0aa7a6e61ed48f178f8cbfa719f4c1
+	md5sums = 2387d9b98aada06e24050438f8f1c7aa
+	md5sums = bfd88c60618a6808308a20dcbe7bf823
+
+pkgname = tmix

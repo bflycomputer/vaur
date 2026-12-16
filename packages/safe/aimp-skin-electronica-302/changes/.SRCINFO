@@ -1,0 +1,17 @@
+pkgbase = aimp-skin-electronica-302
+	pkgdesc = AIMP skin: Electronica-302 v2.22 (by McClaud)
+	pkgver = 20261014
+	pkgrel = 1
+	url = https://github.com/badcast/aimpskins
+	arch = any
+	groups = AIMP_Skins
+	license = custom
+	makedepends = libarchive
+	depends = aimp
+	noextract = aimp-skin-electronica-302-583.archive
+	options = !strip
+	options = !debug
+	source = aimp-skin-electronica-302-583.archive::https://aimp.ru/?do=catalog.download&id=583
+	sha256sums = SKIP
+
+pkgname = aimp-skin-electronica-302

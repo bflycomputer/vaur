@@ -1,0 +1,17 @@
+pkgbase = aimp-skin-revox-b-710
+	pkgdesc = AIMP skin: Revox B-710 v1.51 (by McClaud)
+	pkgver = 20261014
+	pkgrel = 1
+	url = https://github.com/badcast/aimpskins
+	arch = any
+	groups = AIMP_Skins
+	license = custom
+	makedepends = libarchive
+	depends = aimp
+	noextract = aimp-skin-revox-b-710-575.archive
+	options = !strip
+	options = !debug
+	source = aimp-skin-revox-b-710-575.archive::https://aimp.ru/?do=catalog.download&id=575
+	sha256sums = SKIP
+
+pkgname = aimp-skin-revox-b-710

@@ -1,0 +1,17 @@
+pkgbase = apparmor-language-server
+	pkgdesc = Language server for AppArmor profiles
+	pkgver = 0.10.0
+	pkgrel = 1
+	url = https://gitlab.com/apparmor/apparmor-language-server
+	arch = any
+	license = GPL3
+	makedepends = python-setuptools
+	makedepends = python-build
+	makedepends = python-installer
+	depends = python
+	depends = python-pygls
+	depends = python-lsprotocol
+	source = https://gitlab.com/apparmor/apparmor-language-server/-/archive/v0.10.0/apparmor-language-server-v0.10.0.tar.gz
+	sha256sums = 5bd65cdc3b5572570ef3f6d62ed093990856e1c32701247217979a03e4e1534f
+
+pkgname = apparmor-language-server

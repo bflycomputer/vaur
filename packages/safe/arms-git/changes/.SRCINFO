@@ -1,0 +1,17 @@
+pkgbase = arms-git
+	pkgdesc = ARMS: The Arch Regular Maintenance Script
+	pkgver = 1.1.0.r4.3a927e7
+	pkgrel = 1
+	url = https://github.com/qguv/arms
+	arch = any
+	license = GPL
+	makedepends = git
+	depends = sudo
+	depends = less
+	optdepends = reflector: to automatically update the mirrorlist
+	provides = arms
+	conflicts = arms
+	source = arms::git+https://github.com/qguv/arms
+	md5sums = SKIP
+
+pkgname = arms-git

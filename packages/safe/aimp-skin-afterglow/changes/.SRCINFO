@@ -1,0 +1,17 @@
+pkgbase = aimp-skin-afterglow
+	pkgdesc = AIMP skin: Afterglow 2012-03-12 (by Denisan)
+	pkgver = 20261014
+	pkgrel = 1
+	url = https://github.com/badcast/aimpskins
+	arch = any
+	groups = AIMP_Skins
+	license = custom
+	makedepends = libarchive
+	depends = aimp
+	noextract = aimp-skin-afterglow-266.archive
+	options = !strip
+	options = !debug
+	source = aimp-skin-afterglow-266.archive::https://aimp.ru/?do=catalog.download&id=266
+	sha256sums = SKIP
+
+pkgname = aimp-skin-afterglow

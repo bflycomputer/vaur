@@ -1,0 +1,16 @@
+pkgbase = libpam-pwdfile-git
+	pkgdesc = A PAM module allowing authentication via an /etc/passwd-like file
+	pkgver = 57.f46bd38
+	pkgrel = 1
+	url = https://git.tiwe.de/libpam-pwdfile.git/about
+	arch = x86_64
+	license = GPL
+	makedepends = git
+	depends = pam
+	optdepends = whois: password generation
+	provides = libpam-pwdfile
+	conflicts = libpam_pwdfile
+	source = git+https://git.tiwe.de/libpam-pwdfile.git
+	sha256sums = SKIP
+
+pkgname = libpam-pwdfile-git

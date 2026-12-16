@@ -1,0 +1,17 @@
+pkgbase = aimp-skin-invi-pro-round
+	pkgdesc = AIMP skin: INVI Pro (Round) v1.5 (by Imperator3)
+	pkgver = 20261014
+	pkgrel = 1
+	url = https://github.com/badcast/aimpskins
+	arch = any
+	groups = AIMP_Skins
+	license = custom
+	makedepends = libarchive
+	depends = aimp
+	noextract = aimp-skin-invi-pro-round-136.archive
+	options = !strip
+	options = !debug
+	source = aimp-skin-invi-pro-round-136.archive::https://aimp.ru/?do=catalog.download&id=136
+	sha256sums = SKIP
+
+pkgname = aimp-skin-invi-pro-round

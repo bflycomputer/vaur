@@ -1,0 +1,16 @@
+pkgbase = graft-bin
+	pkgdesc = Agentless deployment tool extending Docker Compose to cloud via SSH
+	pkgver = 2.7.2
+	pkgrel = 1
+	url = https://github.com/skssmd/graft
+	arch = aarch64
+	arch = x86_64
+	license = MIT
+	provides = Graft
+	conflicts = Graft
+	source_aarch64 = graft-bin_2.7.2_aarch64.tar.gz::https://github.com/The-Graft-Project/Graft/releases/download/v2.7.2/Graft_2.7.2_Linux_arm64.tar.gz
+	sha256sums_aarch64 = 036071f92d25f555819431f84d4ec94d29b1053d31145d54511e2c165b4b7674
+	source_x86_64 = graft-bin_2.7.2_x86_64.tar.gz::https://github.com/The-Graft-Project/Graft/releases/download/v2.7.2/Graft_2.7.2_Linux_amd64.tar.gz
+	sha256sums_x86_64 = 4ccae2420fdeb3ee21124f5658a90e05d212f164b886281e9c0079cafc88020d
+
+pkgname = graft-bin

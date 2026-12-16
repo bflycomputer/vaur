@@ -1,0 +1,16 @@
+pkgbase = zs-git
+	pkgdesc = Copy objects from one AS/400 to another
+	pkgver = 2.0
+	pkgrel = 1
+	url = https://github.com/andlrc/zs
+	arch = any
+	license = GPL
+	makedepends = git
+	makedepends = make
+	depends = glibc
+	provides = zs
+	provides = zs
+	source = zs::git+git://github.com/andlrc/zs#branch=master
+	md5sums = SKIP
+
+pkgname = zs-git

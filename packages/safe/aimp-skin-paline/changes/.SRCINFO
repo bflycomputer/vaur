@@ -1,0 +1,17 @@
+pkgbase = aimp-skin-paline
+	pkgdesc = AIMP skin: Paline v1.5.1 (by kestiq)
+	pkgver = 20261014
+	pkgrel = 1
+	url = https://github.com/badcast/aimpskins
+	arch = any
+	groups = AIMP_Skins
+	license = custom
+	makedepends = libarchive
+	depends = aimp
+	noextract = aimp-skin-paline-374.archive
+	options = !strip
+	options = !debug
+	source = aimp-skin-paline-374.archive::https://aimp.ru/?do=catalog.download&id=374
+	sha256sums = SKIP
+
+pkgname = aimp-skin-paline

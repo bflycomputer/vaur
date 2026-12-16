@@ -1,0 +1,18 @@
+pkgbase = goplaying-bin
+	pkgdesc = Now Playing TUI written in Go (binary release)
+	pkgver = 0.3.11
+	pkgrel = 1
+	url = https://github.com/justinmdickey/goplaying
+	arch = aarch64
+	arch = x86_64
+	license = MIT
+	depends = playerctl
+	provides = goplaying
+	conflicts = goplaying
+	conflicts = goplaying-git
+	source_aarch64 = goplaying-bin_0.3.11_aarch64.tar.gz::https://github.com/justinmdickey/goplaying/releases/download/v0.3.11/goplaying_0.3.11_Linux_arm64.tar.gz
+	sha256sums_aarch64 = 8ca28d0510a02b9a91a08318ddee8a626289e657cc043d036def230a22f88d48
+	source_x86_64 = goplaying-bin_0.3.11_x86_64.tar.gz::https://github.com/justinmdickey/goplaying/releases/download/v0.3.11/goplaying_0.3.11_Linux_x86_64.tar.gz
+	sha256sums_x86_64 = 67a9cdb9d0ece39f0cb1e4e22b5ca973ea30d81d3d789f9a8a0f4253614b67b1
+
+pkgname = goplaying-bin

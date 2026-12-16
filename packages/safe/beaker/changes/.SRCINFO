@@ -1,0 +1,40 @@
+pkgbase = beaker
+	pkgdesc = Full-stack software and hardware integration testing system
+	pkgver = 29.3
+	pkgrel = 1
+	url = https://beaker-project.org/
+	arch = any
+	license = GPL-2.0-or-later
+	makedepends = python-setuptools
+	makedepends = python-sphinx
+	makedepends = python-sphinxcontrib-httpdomain
+	makedepends = python-docutils
+	makedepends = python-six
+	makedepends = python-gssapi
+	makedepends = python-lxml
+	depends = python3
+	depends = python-six
+	depends = python-setuptools
+	depends = python-gssapi
+	depends = python-lxml
+	provides = bkr
+	provides = beaker-wizard
+	options = zipman
+	source = https://github.com/beaker-project/beaker/archive/refs/tags/beaker-29.3.tar.gz
+	sha256sums = dd4b03f48da62409cd35a2997d571c2f0c553516eb1b531f90bfd9048b9e863a
+
+pkgname = beaker-common
+	pkgdesc = Full-stack software and hardware integration testing system - common files
+
+pkgname = beaker-client
+	pkgdesc = Full-stack software and hardware integration testing system - cli
+	depends = python3
+	depends = python-six
+	depends = python-setuptools
+	depends = python-gssapi
+	depends = python-lxml
+	depends = python-requests
+	depends = python-prettytable
+	depends = python-jinja
+	depends = python-importlib-metadata
+	depends = beaker-common=29.3

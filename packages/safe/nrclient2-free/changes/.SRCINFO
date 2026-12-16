@@ -1,0 +1,22 @@
+pkgbase = nrclient2-free
+	pkgdesc = NeoRouter is a cross-platform zero-configuration VPN solution
+	pkgver = 2.3.1.4360
+	pkgrel = 1
+	url = http://www.neorouter.com/
+	install = nrclient.install
+	arch = i686
+	arch = x86_64
+	license = custom
+	makedepends = rpmextract
+	provides = nrclient
+	provides = nrclient-free
+	provides = nrclient2-free
+	conflicts = nrclient
+	conflicts = nrclient-free
+	options = !strip
+	source = http://download.neorouter.com/Downloads/NRFree/Update_2.3.1.4360/Linux/CentOS/nrclient-2.3.1.4360-free-centos-x86_64.rpm
+	source = nrclient.service
+	md5sums = 046449a46ee5e7b6bc67b8c079e3e307
+	md5sums = 051c0ba7598249e035368f8ecb6ea44d
+
+pkgname = nrclient2-free

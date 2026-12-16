@@ -1,0 +1,18 @@
+pkgbase = ynab4
+	pkgdesc = You Need A Budget, installs with wine
+	pkgver = 4.3.857
+	pkgrel = 3
+	url = http://youneedabudget.com/
+	arch = x86_64
+	license = unknown
+	depends = wine
+	depends = lib32-mpg123
+	depends = lib32-libpulse
+	optdepends = dropbox: Needed for YNAB's Cloud-Sync
+	noextract = Setup.exe
+	source = ynab4
+	source = Setup.exe::https://web.archive.org/web/20190112221247/https://classic.youneedabudget.com/CDNOrigin/download/ynab4/liveCaptive/Win/YNAB%204_4.3.857_Setup.exe
+	md5sums = 75854469a4abb1132b93a80c2336d7c6
+	md5sums = a25c0a73350a99559f1e30c2f86ad0b9
+
+pkgname = ynab4

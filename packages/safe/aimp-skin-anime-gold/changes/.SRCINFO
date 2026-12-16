@@ -1,0 +1,17 @@
+pkgbase = aimp-skin-anime-gold
+	pkgdesc = AIMP skin: Anime Gold 2013-12-16 (by AztekLORD)
+	pkgver = 20261014
+	pkgrel = 1
+	url = https://github.com/badcast/aimpskins
+	arch = any
+	groups = AIMP_Skins
+	license = custom
+	makedepends = libarchive
+	depends = aimp
+	noextract = aimp-skin-anime-gold-471.archive
+	options = !strip
+	options = !debug
+	source = aimp-skin-anime-gold-471.archive::https://aimp.ru/?do=catalog.download&id=471
+	sha256sums = SKIP
+
+pkgname = aimp-skin-anime-gold

@@ -1,0 +1,19 @@
+pkgbase = caudio-git
+	pkgdesc = Advanced C++ wrapper around OpenAL
+	pkgver = 2.3.0.r283.4f36d26
+	pkgrel = 1
+	url = https://git.socialnerds.org/gfxdev/caudio.git
+	arch = i686
+	arch = x86_64
+	license = zlib
+	makedepends = git
+	makedepends = cmake
+	depends = openal
+	depends = libogg
+	depends = libvorbis
+	provides = caudio
+	conflicts = caudio
+	source = git+https://git.socialnerds.org/gfxdev/caudio.git
+	md5sums = SKIP
+
+pkgname = caudio-git

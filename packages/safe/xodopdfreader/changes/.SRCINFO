@@ -1,0 +1,19 @@
+pkgbase = xodopdfreader
+	pkgdesc = Open, view, annotate, fill out forms, and sign PDF documents
+	pkgver = 2026.3.0
+	pkgrel = 1
+	url = https://xodo.com/pdf-studio/free-pdf-reader
+	arch = x86_64
+	arch = aarch64
+	license = LicenseRef-Apryse
+	makedepends = dpkg
+	makedepends = desktop-file-utils
+	makedepends = gendesk
+	makedepends = libarchive
+	noextract = xodopdfreader-2026.3.0_linux64.deb
+	source = xodopdfreader-2026.3.0_linux64.deb::https://getpdfstudio.xodo.com/xodopdfreader/XodoPDFReader_linux64.deb
+	b2sums = faf629c9f5dd3dd1fc018ffb3badd354969c51373bf1442d5b870628b297c287fd956dd05ee1299297366a3d4f04f6f4ecb64525891569910f97e07667dd4760
+
+pkgname = xodopdfreader
+	depends = java-runtime-openjdk=25
+	depends = sane

@@ -1,0 +1,20 @@
+pkgbase = hcloud-upload-image-bin
+	pkgdesc = Manage custom OS images on Hetzner Cloud.
+	pkgver = 1.5.0
+	pkgrel = 1
+	url = https://github.com/apricote/hcloud-upload-image
+	arch = aarch64
+	arch = i686
+	arch = x86_64
+	license = MIT
+	depends = openssh
+	provides = hcloud-upload-image
+	conflicts = hcloud-upload-image
+	source_aarch64 = hcloud-upload-image-bin_1.5.0_aarch64.tar.gz::https://github.com/apricote/hcloud-upload-image/releases/download/v1.5.0/hcloud-upload-image_Linux_arm64.tar.gz
+	sha256sums_aarch64 = cf6736a34b7c28d4f84982be7a07c9422caad3a419606cd38f18f47405ae598b
+	source_i686 = hcloud-upload-image-bin_1.5.0_i686.tar.gz::https://github.com/apricote/hcloud-upload-image/releases/download/v1.5.0/hcloud-upload-image_Linux_i386.tar.gz
+	sha256sums_i686 = ae41e350806260d7cf8e6f44132372add72e7f950c442a383dce768a450e08df
+	source_x86_64 = hcloud-upload-image-bin_1.5.0_x86_64.tar.gz::https://github.com/apricote/hcloud-upload-image/releases/download/v1.5.0/hcloud-upload-image_Linux_x86_64.tar.gz
+	sha256sums_x86_64 = 1b8b74e919a8192b23bdbd61fa145bbe49bd76f8595ec52d46f9f9b37a048596
+
+pkgname = hcloud-upload-image-bin

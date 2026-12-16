@@ -1,0 +1,17 @@
+pkgbase = lmfit-git
+	pkgdesc = Self-contained C library for Levenberg-Marquardt least-squares minimization and curve fitting.
+	pkgver = 396.e71e485
+	pkgrel = 1
+	url = https://jugit.fz-juelich.de/mlz/lmfit
+	arch = i686
+	arch = x86_64
+	license = FreeBSD
+	makedepends = cmake
+	makedepends = git
+	provides = lmfit
+	conflicts = lmfit
+	replaces = lmfit
+	source = git+https://jugit.fz-juelich.de/mlz/lmfit.git
+	md5sums = SKIP
+
+pkgname = lmfit-git

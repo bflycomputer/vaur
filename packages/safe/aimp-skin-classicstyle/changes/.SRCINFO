@@ -1,0 +1,17 @@
+pkgbase = aimp-skin-classicstyle
+	pkgdesc = AIMP skin: ClassicStyle v3.5.16 (by Soolo)
+	pkgver = 20261014
+	pkgrel = 1
+	url = https://github.com/badcast/aimpskins
+	arch = any
+	groups = AIMP_Skins
+	license = custom
+	makedepends = libarchive
+	depends = aimp
+	noextract = aimp-skin-classicstyle-157.archive
+	options = !strip
+	options = !debug
+	source = aimp-skin-classicstyle-157.archive::https://aimp.ru/?do=catalog.download&id=157
+	sha256sums = SKIP
+
+pkgname = aimp-skin-classicstyle

@@ -1,0 +1,17 @@
+pkgbase = aimp-skin-trident
+	pkgdesc = AIMP skin: Trident v3.1.4 (by drunkentigerijk)
+	pkgver = 20261014
+	pkgrel = 1
+	url = https://github.com/badcast/aimpskins
+	arch = any
+	groups = AIMP_Skins
+	license = custom
+	makedepends = libarchive
+	depends = aimp
+	noextract = aimp-skin-trident-621.archive
+	options = !strip
+	options = !debug
+	source = aimp-skin-trident-621.archive::https://aimp.ru/?do=catalog.download&id=621
+	sha256sums = SKIP
+
+pkgname = aimp-skin-trident

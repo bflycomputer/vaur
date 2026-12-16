@@ -1,0 +1,17 @@
+pkgbase = paperflow-bin
+	pkgdesc = File organizer and Paperless-ngx ingestion tool
+	pkgver = 0.5.2
+	pkgrel = 1
+	url = https://github.com/alcxyz/paperflow
+	arch = aarch64
+	arch = x86_64
+	license = MIT
+	depends = libnotify
+	provides = paperflow
+	conflicts = paperflow
+	source_aarch64 = paperflow-bin_0.5.2_aarch64.tar.gz::https://github.com/alcxyz/paperflow/releases/download/v0.5.2/paperflow_0.5.2_linux_arm64.tar.gz
+	sha256sums_aarch64 = 99a93108cfdfa8ede58e58fc869d94dd7c0d304357c6b6b9f969d18ad2484c74
+	source_x86_64 = paperflow-bin_0.5.2_x86_64.tar.gz::https://github.com/alcxyz/paperflow/releases/download/v0.5.2/paperflow_0.5.2_linux_amd64.tar.gz
+	sha256sums_x86_64 = 9033f73f57d4c95549d1e77e393ebf44e9dcd6e33726d863012f554fe7ea3330
+
+pkgname = paperflow-bin

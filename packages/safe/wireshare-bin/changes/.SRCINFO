@@ -1,0 +1,14 @@
+pkgbase = wireshare-bin
+	pkgdesc = Peer-to-peer sharing for Gnutella, BitTorrent, magnet, and eD2k (prebuilt jar)
+	pkgver = 7.0
+	pkgrel = 1
+	url = https://github.com/nmatavka/hermes-wireshare
+	arch = x86_64
+	license = GPL-3.0-or-later
+	depends = java-runtime>=21
+	source = wireshare-7.0-source.tar.gz::https://github.com/nmatavka/hermes-wireshare/releases/download/release/7.0/WireShare-7.0-source.tar.gz
+	source = WireShare.jar::https://github.com/nmatavka/hermes-wireshare/releases/download/release/7.0/WireShare.jar
+	sha256sums = 1d7fa2db828b7488b010f7ffa13e466c0f5810dab7eb1eb16ffb1eb7070bedef
+	sha256sums = 25e8349124a7e1c5ad289f4259aad070b6d2348a73386a4871f48e8f3e2a1ef6
+
+pkgname = wireshare-bin

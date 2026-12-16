@@ -1,0 +1,16 @@
+pkgbase = yanc-font
+	pkgdesc = yet another neat condensed font. based on gohufont.
+	pkgver = 1.0.0
+	pkgrel = 2
+	url = https://github.com/repomaa/yanc-font
+	arch = any
+	license = MIT
+	makedepends = git
+	makedepends = fonttosfnt
+	provides = yanc-font
+	conflicts = yanc-font-git
+	source = yanc-font::git+https://github.com/repomaa/yanc-font.git?signed#tag=v1.0.0
+	validpgpkeys = F0AF1CE34733B22317A8937D05557F53CD3C6458
+	sha512sums = SKIP
+
+pkgname = yanc-font

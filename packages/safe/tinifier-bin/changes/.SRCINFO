@@ -1,0 +1,16 @@
+pkgbase = tinifier-bin
+	pkgdesc = CLI tool for compressing images using the TinyPNG
+	pkgver = 5.1.3
+	pkgrel = 1
+	url = https://github.com/tarampampam/tinifier
+	arch = aarch64
+	arch = x86_64
+	license = MIT
+	provides = tinifier
+	conflicts = tinifier
+	source_aarch64 = tinifier-bin_5.1.3_aarch64.tar.gz::https://github.com/tarampampam/tinifier/releases/download/v5.1.3/tinifier-linux-arm64.tar.gz
+	sha256sums_aarch64 = 2694b6adfa779bbd541a1a9617741c4c766ae12517d80c93ab20d1fef1287fea
+	source_x86_64 = tinifier-bin_5.1.3_x86_64.tar.gz::https://github.com/tarampampam/tinifier/releases/download/v5.1.3/tinifier-linux-amd64.tar.gz
+	sha256sums_x86_64 = 6fceff18046ab789a185d35c814f474d08a8f95d192ac5a88afa41f3c90246ba
+
+pkgname = tinifier-bin

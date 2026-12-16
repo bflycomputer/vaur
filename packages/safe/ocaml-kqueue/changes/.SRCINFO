@@ -1,0 +1,15 @@
+pkgbase = ocaml-kqueue
+	pkgdesc = OCaml bindings to kqueue
+	pkgver = 0.4.0
+	pkgrel = 2
+	url = https://github.com/anuragsoni/kqueue-ml
+	arch = x86_64
+	license = BSD-3-Clause
+	makedepends = dune
+	depends = ocaml
+	depends = ocaml-ppx_optcomp
+	options = !strip
+	source = ocaml-kqueue-0.4.0.tbz::https://github.com/anuragsoni/kqueue-ml/releases/download/0.4.0/kqueue-0.4.0.tbz
+	sha512sums = e3ddea1744713aebb980745381b0cbc86365ba0ae022ba38714199928cb6df06ee2cdb1bb928bf0100b6aaf8839b0ffce71f284962e4275cabc5cd645b5324bc
+
+pkgname = ocaml-kqueue

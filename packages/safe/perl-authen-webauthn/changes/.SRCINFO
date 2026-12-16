@@ -1,0 +1,21 @@
+pkgbase = perl-authen-webauthn
+	pkgdesc = A library to add Web Authentication support to server applications
+	pkgver = 0.005
+	pkgrel = 1
+	url = https://metacpan.org/release/Authen-WebAuthn
+	arch = any
+	license = GPL
+	license = PerlArtistic
+	checkdepends = perl-hash-merge-simple
+	depends = perl
+	depends = perl-cbor-xs
+	depends = perl-cryptx
+	depends = perl-crypt-openssl-x509
+	depends = perl-json-xs
+	depends = perl-mouse
+	depends = perl-uri
+	options = !emptydirs
+	source = https://cpan.metacpan.org/authors/id/M/MB/MBESSON/Authen-WebAuthn-0.005.tar.gz
+	sha256sums = d583bf5dacb4fef19379ab24348bfea230cca97c4e078e1836ad0a421200014e
+
+pkgname = perl-authen-webauthn

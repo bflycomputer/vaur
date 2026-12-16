@@ -1,0 +1,26 @@
+pkgbase = glew-wayland-git
+	pkgdesc = The OpenGL Extension Wrangler Library (wayland enabled)
+	pkgver = 2.3.1.r25.g684c84d
+	pkgrel = 1
+	url = https://github.com/nigels-com/glew
+	arch = i686
+	arch = x86_64
+	license = BSD
+	license = MIT
+	license = GPL
+	makedepends = git
+	makedepends = python
+	makedepends = perl
+	makedepends = wget
+	depends = libxmu
+	depends = libxi
+	depends = glu
+	provides = glew
+	provides = libGLEW.so
+	conflicts = glew
+	source = git+https://github.com/nigels-com/glew.git
+	source = glew-install.patch
+	sha256sums = SKIP
+	sha256sums = 16663ce392c78f3ebd8ad7c3a2defda810a10ffa179fb601bc225c2c39a72fbc
+
+pkgname = glew-wayland-git

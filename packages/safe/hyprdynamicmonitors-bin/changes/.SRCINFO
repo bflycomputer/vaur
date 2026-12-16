@@ -1,0 +1,21 @@
+pkgbase = hyprdynamicmonitors-bin
+	pkgdesc = Dynamic monitor configuration for Hyprland.
+	pkgver = 1.4.0
+	pkgrel = 1
+	url = https://github.com/fiffeek/hyprdynamicmonitors
+	arch = aarch64
+	arch = i686
+	arch = x86_64
+	license = MIT
+	optdepends = hyprland
+	optdepends = upower
+	provides = hyprdynamicmonitors-bin
+	conflicts = hyprdynamicmonitors
+	source_aarch64 = hyprdynamicmonitors-bin_1.4.0_aarch64.tar.gz::https://github.com/fiffeek/hyprdynamicmonitors/releases/download/v1.4.0/hyprdynamicmonitors_Linux_arm64.tar.gz
+	sha256sums_aarch64 = 8a62f4e7570bc3b162e70207b6ed1c1acd61c2e7f4ec866f77f3b5c6cd20bd91
+	source_i686 = hyprdynamicmonitors-bin_1.4.0_i686.tar.gz::https://github.com/fiffeek/hyprdynamicmonitors/releases/download/v1.4.0/hyprdynamicmonitors_Linux_i386.tar.gz
+	sha256sums_i686 = dae8a718f94f931a69307bb235788bd608aae379f030e7d3f5087b03fe4c3539
+	source_x86_64 = hyprdynamicmonitors-bin_1.4.0_x86_64.tar.gz::https://github.com/fiffeek/hyprdynamicmonitors/releases/download/v1.4.0/hyprdynamicmonitors_Linux_x86_64.tar.gz
+	sha256sums_x86_64 = 1a188f975dee39113ae36872195c052159a92939c07461907427a47e35297589
+
+pkgname = hyprdynamicmonitors-bin

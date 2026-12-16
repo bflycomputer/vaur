@@ -1,0 +1,16 @@
+pkgbase = stl-thumbnailer
+	pkgdesc = Allow file managers (nautilus,caja etc) to geterate thumbnails for stl files using openscad
+	pkgver = 2
+	pkgrel = 1
+	url = https://www.thingiverse.com/thing:258653
+	arch = any
+	license = GPL
+	makedepends = sed
+	depends = openscad
+	depends = python2
+	source = stl.thumbnailer
+	source = stl.thumbnailer.py
+	md5sums = 9c7df1b5640440193408b21620c1f91f
+	md5sums = 8ab41a0aa264ecdeff07d427d35a21e1
+
+pkgname = stl-thumbnailer

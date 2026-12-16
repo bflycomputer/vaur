@@ -1,0 +1,14 @@
+pkgbase = rsusage-bin
+	pkgdesc = Blazing fast usage reports for coding agents - a Rust rewrite of ccusage (binary release)
+	pkgver = 0.2.5
+	pkgrel = 1
+	url = https://github.com/Coobyk/rsusage
+	arch = x86_64
+	license = MIT
+	depends = gcc-libs
+	provides = rsusage
+	conflicts = rsusage
+	source = https://github.com/Coobyk/rsusage/releases/download/v0.2.5/rsusage-0.2.5-linux-x86_64.tar.gz
+	sha256sums = 4e689e8afd2ad70add28167adb873b025a7be579ff6e5cb14004e8b1050aace7
+
+pkgname = rsusage-bin

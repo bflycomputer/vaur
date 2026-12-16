@@ -1,0 +1,18 @@
+pkgbase = b3sumr
+	pkgdesc = Compare large folders recursively using BLAKE3 checksum and multithreaded per CPU core
+	pkgver = 0.3.1
+	pkgrel = 1
+	url = https://github.com/boussou/b3sumr
+	arch = x86_64
+	arch = i686
+	arch = arm
+	arch = armv6h
+	arch = armv7h
+	arch = aarch64
+	license = custom
+	makedepends = go
+	depends = glibc
+	source = git+https://github.com/boussou/b3sumr.git#tag=v0.3.1
+	sha256sums = dfd03904caf18aada48746c3ac261db7a8d3d23bc46f7a47abb0bde4d55875a1
+
+pkgname = b3sumr

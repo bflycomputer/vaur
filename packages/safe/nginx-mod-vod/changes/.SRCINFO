@@ -1,0 +1,18 @@
+pkgbase = nginx-mod-vod
+	pkgdesc = Module for nginx that adds VOD packager/support
+	pkgver = 1.27
+	pkgrel = 1
+	url = https://github.com/kaltura/nginx-vod-module
+	arch = i686
+	arch = x86_64
+	license = BSD
+	depends = nginx
+	source = http://nginx.org/download/nginx-8.tar.gz
+	source = http://nginx.org/download/nginx-8.tar.gz.asc
+	source = https://github.com/kaltura/nginx-vod-module/archive/1.27.tar.gz
+	validpgpkeys = B0F4253373F8F6F510D42178520A9993A1C052F8
+	sha256sums = SKIP
+	sha256sums = SKIP
+	sha256sums = b7f0e2eecbcdb8ed1f8c90eb86c756f563fc5d21768a351abe4de63f3ddf01d6
+
+pkgname = nginx-mod-vod

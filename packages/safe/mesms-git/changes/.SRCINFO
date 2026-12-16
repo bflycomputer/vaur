@@ -1,0 +1,16 @@
+pkgbase = mesms-git
+	pkgdesc = A ncurses based SMS manager
+	pkgver = 20190918
+	pkgrel = 1
+	url = https://git.ache.one/mesms
+	arch = any
+	license = GPL3
+	makedepends = git
+	makedepends = readline
+	makedepends = ncurses
+	optdepends = gammu
+	provides = mesms
+	source = mesms::git+https://git.ache.one/mesms
+	md5sums = SKIP
+
+pkgname = mesms-git

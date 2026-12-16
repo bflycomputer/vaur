@@ -1,0 +1,17 @@
+pkgbase = aimp-skin-skin-metall
+	pkgdesc = AIMP skin: Skin Metall 2013-12-30 (by Demcha)
+	pkgver = 20261014
+	pkgrel = 1
+	url = https://github.com/badcast/aimpskins
+	arch = any
+	groups = AIMP_Skins
+	license = custom
+	makedepends = libarchive
+	depends = aimp
+	noextract = aimp-skin-skin-metall-496.archive
+	options = !strip
+	options = !debug
+	source = aimp-skin-skin-metall-496.archive::https://aimp.ru/?do=catalog.download&id=496
+	sha256sums = SKIP
+
+pkgname = aimp-skin-skin-metall

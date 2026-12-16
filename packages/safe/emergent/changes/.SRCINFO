@@ -1,0 +1,17 @@
+pkgbase = emergent
+	pkgdesc = emergent is a comprehensive neural network simulator that enables the creation and analysis of complex, sophisticated models of the brain in the world
+	pkgver = 8.2.0
+	pkgrel = 1
+	url = https://grey.colorado.edu/emergent
+	arch = i686
+	arch = x86_64
+	license = GPL
+	depends = qt5-base
+	depends = cmake
+	depends = subversion
+	depends = libsndfile
+	depends = coin
+	source = git+https://github.com/emer/cemer
+	md5sums = 79fde976b2c89590fb78854aa2c04101
+
+pkgname = emergent

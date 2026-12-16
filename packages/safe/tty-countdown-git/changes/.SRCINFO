@@ -1,0 +1,15 @@
+pkgbase = tty-countdown-git
+	pkgdesc = Simple countdown timer
+	pkgver = r18.e41e733
+	pkgrel = 1
+	url = https://github.com/veggiedefender/tty-countdown
+	arch = any
+	license = GPL
+	makedepends = git
+	depends = python
+	source = git+https://github.com/veggiedefender/tty-countdown
+	source = tty-countdown.sh
+	sha512sums = SKIP
+	sha512sums = c4f1a07806919b834e8de9f978ac044d3665f48a8310978d6823a7a9191f7f8755465eb37481242d407d3d47a43e0d76ecc32a78b1067a3c696d672aaa11f7b5
+
+pkgname = tty-countdown-git

@@ -1,0 +1,20 @@
+pkgbase = wander-bin
+	pkgdesc = An efficient terminal application/TUI for interacting with your HashiCorp Nomad cluster.
+	pkgver = 1.1.2
+	pkgrel = 1
+	url = https://github.com/robinovitch61/wander
+	arch = aarch64
+	arch = i686
+	arch = x86_64
+	license = MIT
+	depends = glibc
+	provides = wander
+	conflicts = wander
+	source_aarch64 = wander-bin_1.1.2_aarch64.tar.gz::https://github.com/robinovitch61/wander/releases/download/v1.1.2/wander_1.1.2_Linux_arm64.tar.gz
+	sha256sums_aarch64 = 13223246d0429c0bbaa4f1a4166eae978e585b2d06be26117863b561a37770a5
+	source_i686 = wander-bin_1.1.2_i686.tar.gz::https://github.com/robinovitch61/wander/releases/download/v1.1.2/wander_1.1.2_Linux_i386.tar.gz
+	sha256sums_i686 = 82cca33c0575b062bb1e68ed336b93d6dc795ce9010bde0201c0ab24d750f075
+	source_x86_64 = wander-bin_1.1.2_x86_64.tar.gz::https://github.com/robinovitch61/wander/releases/download/v1.1.2/wander_1.1.2_Linux_x86_64.tar.gz
+	sha256sums_x86_64 = e96e450d30272f4f6f47997046c6e418281976f4e96459fbb0cd5c6082390413
+
+pkgname = wander-bin

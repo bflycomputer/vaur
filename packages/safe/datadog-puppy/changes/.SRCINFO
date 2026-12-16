@@ -1,0 +1,21 @@
+pkgbase = datadog-puppy
+	pkgdesc = Lightweight (Pythonless) Datadog Agent
+	pkgver = 6.13.0
+	pkgrel = 3
+	url = https://datadoghq.com
+	arch = any
+	license = Apache
+	makedepends = git
+	makedepends = go
+	makedepends = python
+	makedepends = python-virtualenv
+	depends = glibc
+	provides = datadog-agent
+	source = datadog-agent.sysusers
+	source = datadog-agent.tmpfiles
+	source = datadog-agent.service
+	sha512sums = SKIP
+	sha512sums = SKIP
+	sha512sums = SKIP
+
+pkgname = datadog-puppy

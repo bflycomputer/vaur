@@ -1,0 +1,15 @@
+pkgbase = colorex-git
+	pkgdesc = colorex (colorize + regular expression) colorize input lines that match given patterns.
+	pkgver = r10.292a6e1
+	pkgrel = 1
+	url = https://github.com/maxjoehnk/colorex
+	arch = x86_64
+	license = unknown
+	makedepends = git
+	makedepends = go-pie
+	depends = glibc
+	provides = colorex
+	source = colorex-git::git+https://github.com/maxjoehnk/colorex
+	md5sums = SKIP
+
+pkgname = colorex-git

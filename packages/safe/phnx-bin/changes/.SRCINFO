@@ -1,0 +1,20 @@
+pkgbase = phnx-bin
+	pkgdesc = PHP + Nginx local development environment manager
+	pkgver = 1.2.1
+	pkgrel = 1
+	url = https://github.com/protibimbok/phnx
+	arch = aarch64
+	arch = x86_64
+	license = MIT
+	depends = nginx
+	depends = php-fpm
+	optdepends = composer: PHP dependency manager
+	optdepends = wp-cli: WordPress CLI
+	provides = phnx
+	conflicts = phnx
+	source_aarch64 = phnx-bin_1.2.1_aarch64.tar.gz::https://github.com/protibimbok/phnx/releases/download/v1.2.1/phnx_linux_arm64.tar.gz
+	sha256sums_aarch64 = 538d2fa670c0af508e189d8800d05cdd2fd906cd35483207a82b8c9c5b57677c
+	source_x86_64 = phnx-bin_1.2.1_x86_64.tar.gz::https://github.com/protibimbok/phnx/releases/download/v1.2.1/phnx_linux_amd64.tar.gz
+	sha256sums_x86_64 = 518e2be71c9629243932005ebe9f19c8d4bececd7e44d9ee6becf31ad1b50638
+
+pkgname = phnx-bin

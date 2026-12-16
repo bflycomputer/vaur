@@ -1,0 +1,27 @@
+pkgbase = shrimp
+	pkgdesc = Self-hosted AI productivity assistant
+	pkgver = 0.1.7
+	pkgrel = 1
+	url = https://github.com/TheSingularis/shrimp
+	install = shrimp.install
+	arch = x86_64
+	license = MIT
+	depends = electron39
+	depends = python
+	depends = python-numpy
+	depends = python-pillow
+	depends = python-sqlalchemy
+	depends = python-networkx
+	depends = python-fastapi
+	depends = python-aiohttp
+	depends = python-pydantic
+	depends = python-httpx
+	depends = python-grpcio
+	depends = python-requests
+	depends = python-rich
+	depends = python-keyring
+	conflicts = shrimp-bin
+	source = shrimp-0.1.7.tar.gz::https://github.com/TheSingularis/shrimp/releases/download/v0.1.7/shrimp-0.1.7.tar.gz
+	sha256sums = 4aa0278a715894e56273c8c445a1171ecfbbf54ab557370c871e7c10c385d6e0
+
+pkgname = shrimp

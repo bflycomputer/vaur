@@ -1,0 +1,18 @@
+pkgbase = gnome-search-provider-emoji-shortcodes
+	pkgdesc = GNOME Search Provider for Emoji Shortcodes
+	pkgver = 0.1.1
+	pkgrel = 1
+	url = https://codeberg.org/mkhl/gnome-search-provider-emoji-shortcodes
+	arch = i686
+	arch = x86_64
+	arch = armv6h
+	arch = armv7h
+	license = custom:0BSD
+	makedepends = cargo
+	makedepends = sed
+	depends = dbus
+	depends = gnome-shell
+	source = gnome-search-provider-emoji-shortcodes-0.1.1.tar.gz::https://codeberg.org/mkhl/gnome-search-provider-emoji-shortcodes/archive/v0.1.1.tar.gz
+	sha512sums = 01eb8a5cb162b5dd109ffa7704a4b6f8c440c537478d8b49e87c91d85019dd195cb441b0115bbe4a18d6d260dfdccd0736495ad3341d0a9eda421483cd5d026b
+
+pkgname = gnome-search-provider-emoji-shortcodes

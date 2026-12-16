@@ -1,0 +1,17 @@
+pkgbase = aimp-skin-lite-style
+	pkgdesc = AIMP skin: Lite Style 2011-05-29 (by RESIN)
+	pkgver = 20261014
+	pkgrel = 1
+	url = https://github.com/badcast/aimpskins
+	arch = any
+	groups = AIMP_Skins
+	license = custom
+	makedepends = libarchive
+	depends = aimp
+	noextract = aimp-skin-lite-style-132.archive
+	options = !strip
+	options = !debug
+	source = aimp-skin-lite-style-132.archive::https://aimp.ru/?do=catalog.download&id=132
+	sha256sums = SKIP
+
+pkgname = aimp-skin-lite-style

@@ -1,0 +1,16 @@
+pkgbase = glsl_analyzer-bin
+	pkgdesc = A language server for the GLSL shading language
+	pkgver = 1.7.1
+	pkgrel = 1
+	url = https://github.com/nolanderc/glsl_analyzer
+	arch = x86_64
+	arch = aarch64
+	license = GPL3
+	provides = glsl_analyzer
+	conflicts = glsl_analyzer
+	source_x86_64 = glsl_analyzer-1.7.1-x86_64.zip::https://github.com/nolanderc/glsl_analyzer/releases/download/v1.7.1/x86_64-linux-musl.zip
+	sha256sums_x86_64 = 7c929b304e0d34abf4305d07895c409861f054613c3ae4070baa7ca15c916e7a
+	source_aarch64 = glsl_analyzer-1.7.1-x86_64.zip::https://github.com/nolanderc/glsl_analyzer/releases/download/v1.7.1/x86_64-linux-musl.zip
+	sha256sums_aarch64 = dda05d727979c34333b86562bb706122ab95d17cd7298665e8afbaba79f76ea6
+
+pkgname = glsl_analyzer-bin

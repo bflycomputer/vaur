@@ -1,0 +1,22 @@
+pkgbase = psysonic-bin
+	pkgdesc = Desktop music player for Subsonic API-compatible servers (pre-built binary)
+	pkgver = 1.56.0
+	pkgrel = 1
+	url = https://github.com/Psychotoxical/psysonic
+	arch = x86_64
+	license = GPL-3.0-only
+	depends = alsa-lib
+	depends = gtk3
+	depends = webkit2gtk-4.1
+	depends = libappindicator-gtk3
+	depends = nss
+	depends = at-spi2-core
+	depends = libxtst
+	depends = xorg-xwayland
+	provides = psysonic
+	conflicts = psysonic
+	options = !debug
+	source = https://github.com/Psychotoxical/psysonic/releases/download/app-v1.56.0/Psysonic_1.56.0_amd64.deb
+	sha256sums = 45461c19f9d469705e3edb77ed592c87dc00f7f684c90d41effce99747217ed9
+
+pkgname = psysonic-bin

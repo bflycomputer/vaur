@@ -1,0 +1,20 @@
+pkgbase = flypaper
+	pkgdesc = Externally bind or mark sockets on the fly
+	pkgver = 0.5.1
+	pkgrel = 0
+	url = https://codeberg.org/iguanajuice/flypaper
+	arch = x86_64
+	license = GPL-3.0
+	depends = bpf
+	depends = cjson
+	depends = clang
+	depends = grep
+	depends = iproute2
+	depends = libbpf
+	depends = linux-headers
+	depends = meson
+	options = !debug
+	source = https://codeberg.org/iguanajuice/flypaper/archive/v0.5.1.tar.gz
+	sha256sums = 8485a362b5124b9b5923536fad0ad8afcdfcdade58969e8864d968f0f06ef6aa
+
+pkgname = flypaper

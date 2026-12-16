@@ -1,0 +1,18 @@
+pkgbase = pam-luks-keyring-unlock
+	pkgdesc = A PAM module that seamlessly unlocks your Gnome Keyring and KDE Wallet using your LUKS encryption key.
+	pkgver = 1.0.1
+	pkgrel = 1
+	url = https://github.com/cubic3d/pam-luks-keyring-unlock
+	arch = aarch64
+	arch = x86_64
+	license = MIT
+	makedepends = meson
+	makedepends = ninja
+	depends = pam
+	depends = keyutils
+	provides = pam-luks-keyring-unlock
+	conflicts = pam-luks-keyring-unlock
+	source = pam-luks-keyring-unlock_1.0.1.tar.gz::https://github.com/cubic3d/pam-luks-keyring-unlock/releases/download/v1.0.1/pam-luks-keyring-unlock-1.0.1.tar.gz
+	sha256sums = b2b3b39a174978f57c02aa2a8d99eb410a3ec241f95ca40e21b8ecf2cd252243
+
+pkgname = pam-luks-keyring-unlock

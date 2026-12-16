@@ -1,0 +1,16 @@
+pkgbase = python-juliacall
+	pkgdesc = Julia and Python in seamless harmony
+	pkgver = 0.9.31
+	pkgrel = 1
+	url = https://github.com/JuliaPy/PythonCall.jl
+	arch = x86_64
+	license = MIT
+	checkdepends = python-pytest
+	makedepends = python-build
+	makedepends = python-installer
+	makedepends = python-hatchling
+	depends = python-juliapkg
+	source = PythonCall.jl-0.9.31.tar.gz::https://github.com/JuliaPy/PythonCall.jl/archive/v0.9.31.tar.gz
+	sha512sums = 091d9cc2b60ae934938fe9ad1e5826d8ff6d51337c6c72a9e5c457b4efd82ee15f6cf52744943cb07d7694247bbaf303bac5de355674038a9d1317082288e348
+
+pkgname = python-juliacall

@@ -1,0 +1,16 @@
+pkgbase = mspdebug
+	pkgdesc = A free debugger and firmware downloader for the MSP430/CC430 MCU family
+	pkgver = 0.26
+	pkgrel = 1
+	url = http://dlbeer.co.nz/mspdebug/
+	arch = i686
+	arch = x86_64
+	license = GPL
+	depends = libusb
+	depends = readline
+	depends = libusb-compat
+	conflicts = mspdebug-git
+	source = https://github.com/dlbeer/mspdebug/archive/v0.26.tar.gz
+	sha256sums = 9e2c1562adeee79c73d75f0521032b01543163772f5ec30a7d6e9f6d708214b8
+
+pkgname = mspdebug

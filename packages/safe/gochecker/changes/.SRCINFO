@@ -1,0 +1,15 @@
+pkgbase = gochecker
+	pkgdesc = Version checker for software releases written in go.
+	pkgver = 0.0.2
+	pkgrel = 1
+	url = https://github.com/cilginc/gochecker
+	arch = x86_64
+	license = GPL-3.0
+	makedepends = go
+	depends = glibc
+	provides = gochecker
+	conflicts = gochecker
+	source = gochecker-0.0.2.tar.gz::https://github.com/cilginc/gochecker/archive/v0.0.2.tar.gz
+	sha512sums = 3cedeae2c1186de63ee4cf5fd54974656f52bc6b0f54da07382f78d4289d2ec7fa8ac8086764974df1ae010d95c0ec0c1a9baffbc5de23d6047df755a19f221a
+
+pkgname = gochecker

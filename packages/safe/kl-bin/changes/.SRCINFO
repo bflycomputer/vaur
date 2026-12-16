@@ -1,0 +1,20 @@
+pkgbase = kl-bin
+	pkgdesc = An interactive Kubernetes log viewer for your terminal.
+	pkgver = 0.9.1
+	pkgrel = 1
+	url = https://github.com/robinovitch61/kl
+	arch = aarch64
+	arch = i686
+	arch = x86_64
+	license = MIT
+	depends = glibc
+	provides = kl
+	conflicts = kl
+	source_aarch64 = kl-bin_0.9.1_aarch64.tar.gz::https://github.com/robinovitch61/kl/releases/download/v0.9.1/kl_0.9.1_Linux_arm64.tar.gz
+	sha256sums_aarch64 = ec86fe5d2cbf6c9960afb50251016ecc4e6257ff0d96313341e3f972897c9be6
+	source_i686 = kl-bin_0.9.1_i686.tar.gz::https://github.com/robinovitch61/kl/releases/download/v0.9.1/kl_0.9.1_Linux_i386.tar.gz
+	sha256sums_i686 = 2b2642c8aa6ef85b07f2df176883e10d0052213a8ede093701f9e91b8663febd
+	source_x86_64 = kl-bin_0.9.1_x86_64.tar.gz::https://github.com/robinovitch61/kl/releases/download/v0.9.1/kl_0.9.1_Linux_x86_64.tar.gz
+	sha256sums_x86_64 = 2fb308cbc9dc0fd85a5fb4233e209d986fd55f7a7d774713c7583dbfc83ae2e9
+
+pkgname = kl-bin

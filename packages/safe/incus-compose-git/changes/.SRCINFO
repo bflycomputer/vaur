@@ -1,0 +1,20 @@
+pkgbase = incus-compose-git
+	pkgdesc = Bring the familiar Docker Compose workflow to Incus containers
+	pkgver = r577.f885e8b
+	pkgrel = 2
+	url = https://github.com/lxc/incus-compose
+	arch = x86_64
+	arch = aarch64
+	license = Apache-2.0
+	makedepends = git
+	makedepends = go>=1.26.5
+	depends = incus
+	optdepends = podman: build service images locally with `incus-compose build`
+	optdepends = docker: build service images locally with `incus-compose build`
+	provides = incus-compose
+	conflicts = incus-compose
+	conflicts = incus-compose-bin
+	source = git+https://github.com/lxc/incus-compose.git
+	b2sums = SKIP
+
+pkgname = incus-compose-git

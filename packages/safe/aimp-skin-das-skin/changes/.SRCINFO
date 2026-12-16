@@ -1,0 +1,17 @@
+pkgbase = aimp-skin-das-skin
+	pkgdesc = AIMP skin: Das Skin v1.5 (by Hayo Tee (aka HX722))
+	pkgver = 20261014
+	pkgrel = 1
+	url = https://github.com/badcast/aimpskins
+	arch = any
+	groups = AIMP_Skins
+	license = custom
+	makedepends = libarchive
+	depends = aimp
+	noextract = aimp-skin-das-skin-197.archive
+	options = !strip
+	options = !debug
+	source = aimp-skin-das-skin-197.archive::https://aimp.ru/?do=catalog.download&id=197
+	sha256sums = SKIP
+
+pkgname = aimp-skin-das-skin

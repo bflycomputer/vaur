@@ -1,0 +1,20 @@
+pkgbase = pocketnes
+	pkgdesc = PocketNES ROM Builder
+	pkgver = 1.2a
+	pkgrel = 1
+	arch = x86_64
+	arch = i686
+	depends = wine
+	depends = winetricks
+	options = !debug
+	options = !strip
+	source = https://www.dwedit.org/gba/pocketnes_2013_07_01.zip
+	source = pocketnes
+	source = pocketnes.desktop
+	source = pocketnes.png
+	md5sums = 2bc7fbfaf80eeadfc5b6145d370db800
+	md5sums = SKIP
+	md5sums = SKIP
+	md5sums = SKIP
+
+pkgname = pocketnes

@@ -1,0 +1,16 @@
+pkgbase = mogura-bin
+	pkgdesc = Interactive disk cleaner and analyzer for Linux — dig out caches, build artifacts and orphaned configs
+	pkgver = 0.14.0
+	pkgrel = 1
+	url = https://github.com/cluion/Mogura
+	arch = aarch64
+	arch = x86_64
+	license = MIT
+	provides = mogura
+	conflicts = mogura
+	source_aarch64 = mogura-bin_0.14.0_aarch64.tar.gz::https://github.com/cluion/Mogura/releases/download/v0.14.0/mogura_0.14.0_linux_arm64.tar.gz
+	sha256sums_aarch64 = 7778d5b08e159d7739735da2fd29e71487bb1f9499acb6d6ca6e0bf6469083e7
+	source_x86_64 = mogura-bin_0.14.0_x86_64.tar.gz::https://github.com/cluion/Mogura/releases/download/v0.14.0/mogura_0.14.0_linux_amd64.tar.gz
+	sha256sums_x86_64 = f00e9030c936268f2b055897c21620e849724b460ae4a6dc105e277af5f3397c
+
+pkgname = mogura-bin

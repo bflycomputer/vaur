@@ -1,0 +1,16 @@
+pkgbase = systemd-godns
+	pkgdesc = systemd for godns
+	pkgver = 1.0.1
+	pkgrel = 27
+	arch = any
+	groups = lcj-all
+	groups = lcj-desk
+	groups = lcj-route
+	groups = lcj-server
+	license = GPL3
+	depends = godns-bin
+	conflicts = godns
+	source = godns@.service
+	sha512sums = 684ae45c61d2ad2591c39e0be13bde6e10a9d6563d567cb58568f105a8da6e05d5a817ac1b72367bad1e0d360d6f60bafb13053b6169d78932c297f71d7e7fa8
+
+pkgname = systemd-godns

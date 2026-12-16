@@ -1,0 +1,14 @@
+pkgbase = tmux-sessionizer-bin
+	pkgdesc = A tool for opening git repositories as tmux sessions
+	pkgver = 0.6.1
+	pkgrel = 1
+	url = https://github.com/jrmoulton/tmux-sessionizer
+	arch = x86_64
+	license = MIT
+	depends = tmux
+	provides = tmux-sessionizer
+	conflicts = tmux-sessionizer
+	source = tmux-sessionizer-bin-0.6.1.tar.gz::https://github.com/jrmoulton/tmux-sessionizer/releases/download/v0.6.1/tmux-sessionizer-x86_64-unknown-linux-gnu.tar.xz
+	sha256sums = 210a63eeaaa11844f8341bd0929d7a6868d8aac47056a55a70d485f061429fda
+
+pkgname = tmux-sessionizer-bin

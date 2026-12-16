@@ -1,0 +1,17 @@
+pkgbase = aimp-skin-windows-media-player-12-sb
+	pkgdesc = AIMP skin: Windows Media Player 12 SB 2019-06-14 (by memo-se)
+	pkgver = 20261014
+	pkgrel = 1
+	url = https://github.com/badcast/aimpskins
+	arch = any
+	groups = AIMP_Skins
+	license = custom
+	makedepends = libarchive
+	depends = aimp
+	noextract = aimp-skin-windows-media-player-12-sb-1077.archive
+	options = !strip
+	options = !debug
+	source = aimp-skin-windows-media-player-12-sb-1077.archive::https://aimp.ru/?do=catalog.download&id=1077
+	sha256sums = SKIP
+
+pkgname = aimp-skin-windows-media-player-12-sb

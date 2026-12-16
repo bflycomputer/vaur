@@ -1,0 +1,17 @@
+pkgbase = aimp-skin-pipboy-f4
+	pkgdesc = AIMP skin: PipBoy F4 v1.11 (by Russell)
+	pkgver = 20261014
+	pkgrel = 1
+	url = https://github.com/badcast/aimpskins
+	arch = any
+	groups = AIMP_Skins
+	license = custom
+	makedepends = libarchive
+	depends = aimp
+	noextract = aimp-skin-pipboy-f4-1061.archive
+	options = !strip
+	options = !debug
+	source = aimp-skin-pipboy-f4-1061.archive::https://aimp.ru/?do=catalog.download&id=1061
+	sha256sums = SKIP
+
+pkgname = aimp-skin-pipboy-f4

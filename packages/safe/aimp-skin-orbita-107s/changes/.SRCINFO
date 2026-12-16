@@ -1,0 +1,17 @@
+pkgbase = aimp-skin-orbita-107s
+	pkgdesc = AIMP skin: ОРБИТА-107С v4.0 (by Пупс)
+	pkgver = 20261014
+	pkgrel = 1
+	url = https://github.com/badcast/aimpskins
+	arch = any
+	groups = AIMP_Skins
+	license = custom
+	makedepends = libarchive
+	depends = aimp
+	noextract = aimp-skin-orbita-107s-836.archive
+	options = !strip
+	options = !debug
+	source = aimp-skin-orbita-107s-836.archive::https://aimp.ru/?do=catalog.download&id=836
+	sha256sums = SKIP
+
+pkgname = aimp-skin-orbita-107s

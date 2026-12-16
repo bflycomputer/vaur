@@ -1,0 +1,17 @@
+pkgbase = aimp-skin-hm-fullhd
+	pkgdesc = AIMP skin: hm_fullHD 2013-10-04 (by flon)
+	pkgver = 20261014
+	pkgrel = 1
+	url = https://github.com/badcast/aimpskins
+	arch = any
+	groups = AIMP_Skins
+	license = custom
+	makedepends = libarchive
+	depends = aimp
+	noextract = aimp-skin-hm-fullhd-386.archive
+	options = !strip
+	options = !debug
+	source = aimp-skin-hm-fullhd-386.archive::https://aimp.ru/?do=catalog.download&id=386
+	sha256sums = SKIP
+
+pkgname = aimp-skin-hm-fullhd

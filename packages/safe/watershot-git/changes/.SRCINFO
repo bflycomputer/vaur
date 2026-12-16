@@ -1,0 +1,17 @@
+pkgbase = watershot-git
+	pkgdesc = A simple wayland native screenshot tool.
+	pkgver = r18.f31e40f
+	pkgrel = 1
+	url = github.com/Kirottu/watershot
+	arch = x86_64
+	license = GPL3
+	makedepends = git
+	makedepends = cargo
+	depends = grim
+	depends = vulkan-driver
+	provides = watershot
+	conflicts = watershot
+	source = watershot::git+https://github.com/Kirottu/watershot.git
+	sha256sums = SKIP
+
+pkgname = watershot-git

@@ -1,0 +1,16 @@
+pkgbase = yolocam-bin
+	pkgdesc = Control YoloLiv YoloCam S3 camera settings from the command line
+	pkgver = 1.1.0
+	pkgrel = 1
+	url = https://github.com/bemoty/yolocam
+	arch = aarch64
+	arch = x86_64
+	license = Apache-2.0
+	provides = yolocam
+	conflicts = yolocam
+	source_aarch64 = yolocam-bin_1.1.0_aarch64.tar.gz::https://github.com/bemoty/yolocam/releases/download/v1.1.0/yolocam_1.1.0_linux_arm64.tar.gz
+	sha256sums_aarch64 = 198afd687ae39bf842bfa4fa4a668c017aff4e0726e7192e2fcdc31daee010bc
+	source_x86_64 = yolocam-bin_1.1.0_x86_64.tar.gz::https://github.com/bemoty/yolocam/releases/download/v1.1.0/yolocam_1.1.0_linux_amd64.tar.gz
+	sha256sums_x86_64 = 9770c628e2cde87a39e80fc098a4310352bc9adcbcc929bcb50f0e6ebf031522
+
+pkgname = yolocam-bin

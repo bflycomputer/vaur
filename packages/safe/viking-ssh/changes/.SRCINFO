@@ -1,0 +1,16 @@
+pkgbase = viking-ssh
+	pkgdesc = Simple way to manage your remote machines and SSH keys
+	pkgver = 0.2.1
+	pkgrel = 2
+	url = https://github.com/d3witt/viking
+	arch = i686
+	arch = x86_64
+	arch = aarch64
+	arch = riscv64
+	license = MIT
+	makedepends = go
+	depends = glibc
+	source = viking-ssh-0.2.1.tar.gz::https://github.com/d3witt/viking/archive/refs/tags/v0.2.1.tar.gz
+	sha256sums = 1d201609dae92055f236bc57306ec177c0ef1ad20553aab8281d4deb0ff5ae84
+
+pkgname = viking-ssh

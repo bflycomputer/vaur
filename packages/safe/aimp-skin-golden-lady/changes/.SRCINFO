@@ -1,0 +1,17 @@
+pkgbase = aimp-skin-golden-lady
+	pkgdesc = AIMP skin: Golden Lady 2016-03-04 (by NoHealer)
+	pkgver = 20261014
+	pkgrel = 1
+	url = https://github.com/badcast/aimpskins
+	arch = any
+	groups = AIMP_Skins
+	license = custom
+	makedepends = libarchive
+	depends = aimp
+	noextract = aimp-skin-golden-lady-760.archive
+	options = !strip
+	options = !debug
+	source = aimp-skin-golden-lady-760.archive::https://aimp.ru/?do=catalog.download&id=760
+	sha256sums = SKIP
+
+pkgname = aimp-skin-golden-lady

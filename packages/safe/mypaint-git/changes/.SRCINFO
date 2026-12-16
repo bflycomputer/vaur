@@ -1,0 +1,31 @@
+pkgbase = mypaint-git
+	pkgdesc = Simple drawing & painting program that works well with graphics tablets (git).
+	pkgver = 2.0.0.main.r6225.00483b9e
+	pkgrel = 1
+	url = http://mypaint.org/
+	install = mypaint-git.install
+	arch = i686
+	arch = x86_64
+	license = GPL-2.0-only
+	makedepends = git
+	makedepends = swig
+	makedepends = pygobject-devel
+	makedepends = python
+	makedepends = python-setuptools
+	depends = desktop-file-utils
+	depends = gtk3
+	depends = json-c
+	depends = lcms2
+	depends = librsvg
+	depends = python-cairo
+	depends = python-gobject
+	depends = python-numpy
+	depends = mypaint-brushes-git
+	provides = mypaint=2.0.0.main
+	conflicts = mypaint
+	source = git+https://github.com/mypaint/mypaint.git
+	source = mypaint-git.install
+	sha256sums = SKIP
+	sha256sums = 53b5959262452a2611f2e733b48c5c7a610ea84b0b05f4a85e83d0857d79b85a
+
+pkgname = mypaint-git

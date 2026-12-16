@@ -1,0 +1,17 @@
+pkgbase = aimp-skin-saturn-202-2s
+	pkgdesc = AIMP skin: САТУРН 202-2С v3.0 (by Пупс)
+	pkgver = 20261014
+	pkgrel = 1
+	url = https://github.com/badcast/aimpskins
+	arch = any
+	groups = AIMP_Skins
+	license = custom
+	makedepends = libarchive
+	depends = aimp
+	noextract = aimp-skin-saturn-202-2s-738.archive
+	options = !strip
+	options = !debug
+	source = aimp-skin-saturn-202-2s-738.archive::https://aimp.ru/?do=catalog.download&id=738
+	sha256sums = SKIP
+
+pkgname = aimp-skin-saturn-202-2s

@@ -1,0 +1,19 @@
+pkgbase = aur-repro
+	pkgdesc = Reproducible Builds for packages in the Arch User Repository (AUR)
+	pkgver = 0.0.0
+	pkgrel = 1
+	url = https://github.com/kpcyrd/aur-repro
+	arch = any
+	license = MIT
+	makedepends = git
+	makedepends = asciidoc
+	depends = diffoscope
+	depends = curl
+	depends = gnupg
+	depends = git
+	depends = diffutils
+	depends = zstd
+	source = git+https://github.com/kpcyrd/aur-repro.git#commit=b30ddcbdec3d95d48f1a86fa89fa28d676eda46b
+	sha256sums = SKIP
+
+pkgname = aur-repro

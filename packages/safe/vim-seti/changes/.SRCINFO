@@ -1,0 +1,14 @@
+pkgbase = vim-seti
+	pkgdesc = Colorscheme based on Jesse Weed's Seti theme for the Atom editor
+	pkgver = 1.0.0
+	pkgrel = 7
+	url = https://github.com/trusktr/seti.vim
+	arch = any
+	groups = vim-plugins
+	license = custom:unknown
+	makedepends = git
+	depends = vim-plugin-runtime
+	source = vim-seti::git+https://github.com/trusktr/seti.vim#commit=a4781817e75a627b54403a92683516aee6230091
+	b2sums = e09d94e51c02b9ca002b45b59ab8bc6f51b1e5886e11630e27886f43adf270749ca597ea0e823b479d8ff735b118588448d37822680523f57599259ffaf1aaff
+
+pkgname = vim-seti

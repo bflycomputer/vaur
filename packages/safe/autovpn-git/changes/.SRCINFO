@@ -1,0 +1,16 @@
+pkgbase = autovpn-git
+	pkgdesc = Easily connect to a VPN in a country of your choice.
+	pkgver = placeholder
+	pkgrel = 1
+	url = https://github.com/DevelopedLogic/autovpn.git
+	arch = x86_64
+	license = GPL
+	makedepends = go
+	makedepends = go-pie
+	depends = openvpn
+	provides = autovpn-git
+	conflicts = autovpn-git
+	source = git+https://github.com/DevelopedLogic/autovpn.git
+	md5sums = SKIP
+
+pkgname = autovpn-git

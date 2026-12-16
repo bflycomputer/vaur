@@ -1,0 +1,18 @@
+pkgbase = icingaweb2-module-director-git
+	pkgdesc = Manage Icinga 2 configuration from Icinga Web 2
+	pkgver = 1.12.0.r2.g4554f5be
+	pkgrel = 1
+	url = https://www.icinga.org
+	install = icingaweb2-module-director.install
+	arch = any
+	license = GPL-3.0-or-later
+	depends = icingaweb2
+	depends = icinga-php-legacy
+	provides = icingaweb2-module-director
+	conflicts = icingaweb2-module-director
+	source = git+https://github.com/Icinga/icingaweb2-module-director.git
+	source = icingaweb2-module-director.sysusers
+	sha256sums = SKIP
+	sha256sums = 311043f4f4da68e5fcf8ad8593475d8287fe2f681e52940b33d41bc681d74cec
+
+pkgname = icingaweb2-module-director-git

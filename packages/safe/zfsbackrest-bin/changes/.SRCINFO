@@ -1,0 +1,21 @@
+pkgbase = zfsbackrest-bin
+	pkgdesc = ZFS Backup and Restore Tool
+	pkgver = 0.2.0
+	pkgrel = 5
+	url = https://github.com/gargakshit/zfsbackrest
+	install = zfsbackrest.install
+	arch = aarch64
+	arch = x86_64
+	license = MIT
+	depends = zfs-utils
+	depends = libunwind
+	optdepends = age: for generating encryption keys
+	provides = zfsbackrest
+	conflicts = zfsbackrest
+	backup = etc/zfsbackrest.toml
+	source_aarch64 = zfsbackrest-bin_0.2.0_aarch64.tar.gz::https://github.com/gargakshit/zfsbackrest/releases/download/v0.2.0/zfsbackrest_Linux_arm64.tar.gz
+	sha256sums_aarch64 = 850ec657cc05d9d7852ac590dfc2279547975d11f96ef2c0ec2673c53f61b290
+	source_x86_64 = zfsbackrest-bin_0.2.0_x86_64.tar.gz::https://github.com/gargakshit/zfsbackrest/releases/download/v0.2.0/zfsbackrest_Linux_x86_64.tar.gz
+	sha256sums_x86_64 = 2d052e36491a973fc6bb5371b021fe7413c01dcc126fe5999c7313fa5d4d2d33
+
+pkgname = zfsbackrest-bin

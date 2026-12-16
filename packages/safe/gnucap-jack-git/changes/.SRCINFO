@@ -1,0 +1,18 @@
+pkgbase = gnucap-jack-git
+	pkgdesc = jack audio devices and simulation for Gnucap
+	pkgver = r11.a1ba7a1
+	pkgrel = 1
+	url = http://gnucap.org/
+	arch = i686
+	arch = x86_64
+	license = GPL
+	makedepends = git
+	depends = gnucap
+	depends = boost
+	depends = jack
+	provides = gnucap-jack
+	conflicts = gnucap-jack
+	source = gnucap-jack::git+https://codeberg.org/gnucap/gnucap-jack.git#branch=develop
+	md5sums = SKIP
+
+pkgname = gnucap-jack-git

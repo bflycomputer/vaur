@@ -1,0 +1,23 @@
+pkgbase = ogdf
+	pkgdesc = The Open Graph Drawing Framework/Open Graph algorithms and Data structure Framework.
+	pkgver = 202510
+	pkgrel = 3
+	url = https://ogdf.uos.de/
+	arch = i686
+	arch = x86_64
+	license = LicenseRef-custom AND GPL-2.0-or-later AND GPL-3.0-or-later
+	makedepends = cmake
+	makedepends = doxygen
+	makedepends = graphviz
+	makedepends = bash
+	source = https://github.com/ogdf/ogdf/archive/refs/tags/foxglove-202510.tar.gz
+	sha256sums = e0496c2ac53f5bef3639ebac0f6110323bdd938b7d29ea5da79aced4a28f99b5
+
+pkgname = ogdf
+	conflicts = coin-or-clp
+	conflicts = coin-or-osi
+	conflicts = coin-or-coinutils
+
+pkgname = ogdf-docs
+	pkgdesc = The Open Graph Drawing Framework/Open Graph algorithms and Data structure Framework. (documentation)
+	depends = 

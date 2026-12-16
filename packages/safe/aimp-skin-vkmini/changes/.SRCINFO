@@ -1,0 +1,17 @@
+pkgbase = aimp-skin-vkmini
+	pkgdesc = AIMP skin: Vkmini v3.5.3 (by Soolo)
+	pkgver = 20261014
+	pkgrel = 1
+	url = https://github.com/badcast/aimpskins
+	arch = any
+	groups = AIMP_Skins
+	license = custom
+	makedepends = libarchive
+	depends = aimp
+	noextract = aimp-skin-vkmini-360.archive
+	options = !strip
+	options = !debug
+	source = aimp-skin-vkmini-360.archive::https://aimp.ru/?do=catalog.download&id=360
+	sha256sums = SKIP
+
+pkgname = aimp-skin-vkmini

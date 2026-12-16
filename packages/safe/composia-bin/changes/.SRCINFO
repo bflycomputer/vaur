@@ -1,0 +1,22 @@
+pkgbase = composia-bin
+	pkgdesc = Self-hosted Docker Compose control plane and CLI.
+	pkgver = 0.4.0
+	pkgrel = 1
+	url = https://composia.xyz
+	arch = aarch64
+	arch = armv7h
+	arch = i686
+	arch = x86_64
+	license = AGPL-3.0-only
+	provides = composia
+	conflicts = composia
+	source_aarch64 = composia-bin_0.4.0_aarch64.tar.gz::https://forgejo.alexma.top/alexma233/composia/releases/download/v0.4.0/composia_0.4.0_linux_arm64.tar.gz
+	sha256sums_aarch64 = a7d7c6812ffbf742c91f4a66d2396c74fbc05ff62bc558b34826fa35828a1104
+	source_armv7h = composia-bin_0.4.0_armv7h.tar.gz::https://forgejo.alexma.top/alexma233/composia/releases/download/v0.4.0/composia_0.4.0_linux_armv7.tar.gz
+	sha256sums_armv7h = e005c48801c88f536ee507902baad678c73a803faee54182f7700a938515706d
+	source_i686 = composia-bin_0.4.0_i686.tar.gz::https://forgejo.alexma.top/alexma233/composia/releases/download/v0.4.0/composia_0.4.0_linux_386.tar.gz
+	sha256sums_i686 = 1922b7af420255fc43d2fc70765a165de8047380e61edf458eca48e093d762af
+	source_x86_64 = composia-bin_0.4.0_x86_64.tar.gz::https://forgejo.alexma.top/alexma233/composia/releases/download/v0.4.0/composia_0.4.0_linux_amd64.tar.gz
+	sha256sums_x86_64 = 21da4ad003359d0049d8d923e1d63386bc2fad99ea6452968e5e5932015e7215
+
+pkgname = composia-bin

@@ -1,0 +1,15 @@
+pkgbase = subvars
+	pkgdesc = Substitute environment variables from command line for template driven configuration files.
+	pkgver = 0.1.4
+	pkgrel = 1
+	url = https://subvars.lmno.pk
+	arch = i686
+	arch = x86_64
+	arch = aarch64
+	license = MIT
+	makedepends = go>=1.16
+	depends = glibc
+	source = subvars-0.1.4.tar.gz::https://github.com/kha7iq/subvars/archive/v0.1.4.tar.gz
+	sha256sums = b5331f0170a73a1341c732580ce9f515e5679e97230f3d0a7cd5e19b8dfacbe8
+
+pkgname = subvars

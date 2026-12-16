@@ -1,0 +1,19 @@
+pkgbase = python-x-python
+	pkgdesc = Python cross-version byte-code interpeter
+	pkgver = 1.5.3
+	pkgrel = 1
+	url = https://github.com/rocky/x-python
+	arch = any
+	license = MIT
+	makedepends = python-setuptools
+	makedepends = python-wheel
+	makedepends = python-build
+	makedepends = python-installer
+	depends = python
+	depends = python-xdis
+	depends = python-py
+	depends = python-click
+	source = https://files.pythonhosted.org/packages/source/x/x_python/x_python-1.5.3.tar.gz
+	sha256sums = 31823584a821ed2345ac4157f79e03560c1aad35fd226c12b701b244e07d18e6
+
+pkgname = python-x-python

@@ -1,0 +1,20 @@
+pkgbase = bobcat-git
+	pkgdesc = CLI script to browse and solve problems on Kattis, the online judge
+	pkgver = r67.fdcb96a
+	pkgrel = 1
+	url = https://github.com/0WN463/bobcat
+	arch = any
+	license = MIT
+	makedepends = git
+	makedepends = python-build
+	makedepends = python-installer
+	makedepends = python-wheel
+	depends = python
+	depends = python-requests
+	depends = python-lxml
+	depends = python-beautifulsoup4
+	optdepends = python-unicodeit: LaTeX to unicode conversion
+	source = git+https://github.com/0WN463/bobcat
+	sha256sums = SKIP
+
+pkgname = bobcat-git

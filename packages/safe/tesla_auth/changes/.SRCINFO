@@ -1,0 +1,21 @@
+pkgbase = tesla_auth
+	pkgdesc = Tesla token generator
+	pkgver = 0.14.0
+	pkgrel = 1
+	url = https://github.com/adriankumpf/tesla_auth
+	arch = i686
+	arch = x86_64
+	arch = armv6h
+	arch = armv7h
+	license = MIT OR Apache-2.0
+	makedepends = rust
+	makedepends = cargo
+	depends = webkit2gtk-4.1
+	depends = xdotool
+	provides = tesla_auth
+	conflicts = tesla_auth
+	options = !lto
+	source = tesla_auth-0.14.0.tar.gz::https://github.com/adriankumpf/tesla_auth/archive/refs/tags/v0.14.0.tar.gz
+	sha256sums = b5b109d2d8e09458524443c2dd3fb6b3d3a22cc9df36c735b779bfff37c09c79
+
+pkgname = tesla_auth

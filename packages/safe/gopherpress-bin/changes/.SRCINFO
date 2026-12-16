@@ -1,0 +1,22 @@
+pkgbase = gopherpress-bin
+	pkgdesc = CLI tool for creating epubs from markdown files (with links to HTML pages)
+	pkgver = 0.2.1
+	pkgrel = 1
+	url = https://github.com/SphericalKat/gopherpress
+	arch = aarch64
+	arch = armv7h
+	arch = i686
+	arch = x86_64
+	license = GPL3
+	provides = gopherpress
+	conflicts = gopherpress
+	source_aarch64 = gopherpress-bin_0.2.1_aarch64.binary::https://github.com/SphericalKat/gopherpress/releases/download/v0.2.1/gopherpress_linux_arm64
+	sha256sums_aarch64 = 99c33c2aecfa629fec579aaf8604eb35caa593d2db2040f55f295811acd5b57d
+	source_armv7h = gopherpress-bin_0.2.1_armv7h.binary::https://github.com/SphericalKat/gopherpress/releases/download/v0.2.1/gopherpress_linux_armv7
+	sha256sums_armv7h = e660a0ac3841af2e39b1c6497b05393f0c4172e37dc6bfeb5afd126d50929587
+	source_i686 = gopherpress-bin_0.2.1_i686.binary::https://github.com/SphericalKat/gopherpress/releases/download/v0.2.1/gopherpress_linux_386
+	sha256sums_i686 = 3b5cc1d67231e011e5460c21058c25fbd632035ac307060ae5bfdd4bd72240ef
+	source_x86_64 = gopherpress-bin_0.2.1_x86_64.binary::https://github.com/SphericalKat/gopherpress/releases/download/v0.2.1/gopherpress_linux_amd64
+	sha256sums_x86_64 = 193ae3f96182527b8861b956b6bfa57b91b10e8e28da47fefbe6128aca1f46a9
+
+pkgname = gopherpress-bin

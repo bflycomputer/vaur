@@ -1,0 +1,17 @@
+pkgbase = aimp-skin-kass
+	pkgdesc = AIMP skin: Kass 2014-01-23 (by Your Creations)
+	pkgver = 20261014
+	pkgrel = 1
+	url = https://github.com/badcast/aimpskins
+	arch = any
+	groups = AIMP_Skins
+	license = custom
+	makedepends = libarchive
+	depends = aimp
+	noextract = aimp-skin-kass-513.archive
+	options = !strip
+	options = !debug
+	source = aimp-skin-kass-513.archive::https://aimp.ru/?do=catalog.download&id=513
+	sha256sums = SKIP
+
+pkgname = aimp-skin-kass

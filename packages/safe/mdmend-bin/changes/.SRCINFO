@@ -1,0 +1,16 @@
+pkgbase = mdmend-bin
+	pkgdesc = Fast, zero-dependency Markdown linter and fixer
+	pkgver = 1.0.2
+	pkgrel = 1
+	url = https://github.com/mohitmishra786/mdmend
+	arch = aarch64
+	arch = x86_64
+	license = MIT
+	provides = mdmend
+	conflicts = mdmend
+	source_aarch64 = mdmend-bin_1.0.2_aarch64.tar.gz::https://github.com/mohitmishra786/mdmend/releases/download/v1.0.2/mdmend_1.0.2_linux_arm64.tar.gz
+	sha256sums_aarch64 = 96a31280ff2852317b0c5e5c458724de5f26ee125551375e30c20f37e517b7e7
+	source_x86_64 = mdmend-bin_1.0.2_x86_64.tar.gz::https://github.com/mohitmishra786/mdmend/releases/download/v1.0.2/mdmend_1.0.2_linux_amd64.tar.gz
+	sha256sums_x86_64 = 2b7ac79bf77a390ea2dde3fcb5d6b8511e0e5dc83a60e747e2b2d7ec371a3563
+
+pkgname = mdmend-bin

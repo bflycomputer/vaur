@@ -1,0 +1,17 @@
+pkgbase = aimp-skin-contrast
+	pkgdesc = AIMP skin: Contrast 2011-11-30 (by Trifon)
+	pkgver = 20261014
+	pkgrel = 1
+	url = https://github.com/badcast/aimpskins
+	arch = any
+	groups = AIMP_Skins
+	license = custom
+	makedepends = libarchive
+	depends = aimp
+	noextract = aimp-skin-contrast-216.archive
+	options = !strip
+	options = !debug
+	source = aimp-skin-contrast-216.archive::https://aimp.ru/?do=catalog.download&id=216
+	sha256sums = SKIP
+
+pkgname = aimp-skin-contrast

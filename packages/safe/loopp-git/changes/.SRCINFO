@@ -1,0 +1,17 @@
+pkgbase = loopp-git
+	pkgdesc = A music creation tool, intended for live use
+	pkgver = 1.2.1.r70.g82e3fbc
+	pkgrel = 1
+	url = https://loopp.soundship.de/
+	arch = x86_64
+	groups = pro-audio
+	license = GPL3
+	makedepends = meson
+	makedepends = git
+	depends = jack
+	depends = liblo
+	depends = ntk
+	source = loopp-git::git+https://git.netzspielplatz.de/soundship/loopp.git
+	sha512sums = SKIP
+
+pkgname = loopp-git

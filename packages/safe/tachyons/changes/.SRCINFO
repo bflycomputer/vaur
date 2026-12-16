@@ -1,0 +1,19 @@
+pkgbase = tachyons
+	pkgdesc = It's like FTL but multiplayer :)
+	pkgver = a0.8.34
+	pkgrel = 1
+	url = https://spektor.itch.io/tachyon
+	arch = any
+	license = custom
+	depends = java-runtime<15
+	depends = jre8-openjdk
+	depends = alsa-lib
+	depends = openal
+	source = file://Tachyons a0834 lin.zip
+	source = tachyons-client
+	source = tachyons-server
+	sha256sums = 7d2f77204595c5c1cf7931cbcc1207e675213dc0f0693ea9f6192e58509027cd
+	sha256sums = 1f33ccd0e0b55d9ddda075d300bd7d003df704335aed0b7429c1dc7ea94c25a4
+	sha256sums = eadb62ef496b569acdc49f25aa6abe2f2a9f5504b173edd04de4a5a2db4535ba
+
+pkgname = tachyons

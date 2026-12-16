@@ -1,0 +1,21 @@
+pkgbase = rtl8189es-dkms-git
+	pkgdesc = RTL8189ES / RTL8189ETV modules (DKMS)
+	pkgver = 89.e58bd86
+	pkgrel = 2
+	url = https://github.com/jwrdegoede/rtl8189ES_linux.git
+	arch = i686
+	arch = x86_64
+	arch = armv6h
+	arch = armv7h
+	arch = aarch64
+	license = GPL2
+	makedepends = git
+	depends = dkms
+	depends = bc
+	conflicts = rtl8189es
+	source = git+https://github.com/jwrdegoede/rtl8189ES_linux.git
+	source = dkms.conf
+	md5sums = SKIP
+	md5sums = 55150e05b10b9d9a21c8cb9868d8c793
+
+pkgname = rtl8189es-dkms-git

@@ -1,0 +1,24 @@
+pkgbase = python-pims
+	pkgdesc = Python Image Sequence: Load video and sequential images
+	pkgver = 0.7
+	pkgrel = 1
+	url = https://soft-matter.github.io/pims
+	arch = any
+	license = BSD-3-Clause
+	checkdepends = python-pytest
+	checkdepends = python-imageio
+	checkdepends = python-slicerator
+	checkdepends = python-scikit-image
+	makedepends = python-setuptools
+	makedepends = python-build
+	makedepends = python-installer
+	source = https://github.com/soft-matter/pims/archive/refs/tags/v0.7.tar.gz
+	sha256sums = e320fff0bdb3e407413e3096b53d3da1f57fd8b0c2fd26ef8b8027f6aa75e719
+
+pkgname = python-pims
+	depends = python>=3.7
+	depends = python-imageio
+	depends = python-numpy>=1.19
+	depends = python-packaging
+	depends = python-slicerator>=0.9.8
+	optdepends = python-tifffile: alternative TIFF support

@@ -1,0 +1,26 @@
+pkgbase = foomuuri-git
+	pkgdesc = Multizone bidirectional nftables firewall
+	pkgver = r754.8054f2c
+	pkgrel = 1
+	url = https://github.com/FoobarOy/foomuuri
+	arch = x86_64
+	license = GPL-2.0-or-later
+	makedepends = make
+	makedepends = python-ruff
+	makedepends = python-pylint
+	makedepends = ty
+	makedepends = git
+	depends = python
+	depends = python-requests
+	depends = nftables
+	optdepends = dbus-python: D-Bus interface for dynamic zone/interface changes
+	optdepends = python-systemd: systemd journal logging
+	optdepends = python-gobject: D-Bus mainloop
+	optdepends = python-lxml: HTML/XML parsing in iplist filters
+	optdepends = python-prometheus_client: foomuuri_exporter for Prometheus metrics
+	provides = foomuuri
+	conflicts = foomuuri
+	source = git+https://github.com/FoobarOy/foomuuri.git
+	sha256sums = SKIP
+
+pkgname = foomuuri-git

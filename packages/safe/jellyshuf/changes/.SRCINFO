@@ -1,0 +1,22 @@
+pkgbase = jellyshuf
+	pkgdesc = Randomly add items to mpd queue from jellyfin (use in tandem with mopidy-jellyfin)
+	pkgver = 0.3.0
+	pkgrel = 1
+	url = https://github.com/deafmute1/jellyshuf
+	arch = any
+	license = MIT
+	license = Apache
+	makedepends = python-setuptools
+	depends = python
+	depends = python-requests
+	depends = python-appdirs
+	depends = python-musicpd
+	depends = python-keyring
+	depends = dbus-python
+	optdepends = mopidy: to enable access to jellyfin music files via a local MPD server
+	optdepends = mopidy-jellyfin: to enable access to jellyfin music files via a local MPD server
+	optdepends = mopidy-mpd: to enable access to jellyfin music files via a local MPD server
+	source = https://files.pythonhosted.org/packages/source/j/jellyshuf/jellyshuf-0.3.0.tar.gz
+	sha256sums = 0719a321578edd2b8d54145e8f1ddd58037be3050a801b70e888f713bcad6227
+
+pkgname = jellyshuf

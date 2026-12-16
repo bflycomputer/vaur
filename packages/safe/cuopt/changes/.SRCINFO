@@ -1,0 +1,50 @@
+pkgbase = cuopt
+	pkgdesc = NVIDIA cuOpt is an open-source GPU-accelerated optimization engine delivering near real-time solutions for complex decision-making challenges.
+	pkgver = 26.10.01
+	pkgrel = 1
+	url = https://github.com/NVIDIA/cuopt
+	arch = x86_64
+	license = Apache-2.0
+	makedepends = cuda
+	makedepends = python-setuptools
+	makedepends = python-build
+	makedepends = python-installer
+	makedepends = cmake
+	makedepends = python-scikit-build-core
+	makedepends = python-rapids-build-backend
+	makedepends = ninja
+	makedepends = cython
+	makedepends = gcc
+	depends = cuda
+	depends = rmm
+	depends = libraft
+	depends = argparse
+	depends = cudss>=1.0
+	depends = protobuf
+	source = https://github.com/NVIDIA/cuopt/archive/refs/tags/v26.10.01.tar.gz
+	source = system-lib.patch
+	source = missing-pkg.patch
+	source = fix-nvcc-dependent-value-type.patch
+	source = cudss-1.0.patch
+	sha256sums = d247b4d19bd284cc80b6e215a7e800beabf3804f05025c37f6a64f4ff3ccafd3
+	sha256sums = 6cdead3b18e784c5b8654239be1bdb02862d4c37d5d4c2798f6d111c8ccb7829
+	sha256sums = 162f42f35f0727f68f3890f454749e04f129b023c06e0fdf99122b1d4de3ca0c
+	sha256sums = cdc0181943c79531760ec98346b86b75e90ae2332d821bc4d7187ae8dd3fb77a
+	sha256sums = 9933407d154a9f24f640214bc065a8326a3baf8ba71a73f0f72404b669ee632f
+
+pkgname = cuopt
+
+pkgname = python-cuopt
+	depends = cuda
+	depends = rmm
+	depends = libraft
+	depends = argparse
+	depends = cudss>=1.0
+	depends = protobuf
+	depends = python
+	depends = python-cupy
+	depends = python-cudf
+	depends = python-numpy
+	depends = python-rmm
+	depends = python-raft-dask
+	depends = cuopt

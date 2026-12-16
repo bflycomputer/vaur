@@ -1,0 +1,15 @@
+pkgbase = gonepass-git
+	pkgdesc = GTK+ 1Password reader
+	pkgver = r37.22ea069
+	pkgrel = 1
+	url = https://github.com/jbreams/gonepass
+	arch = x86_64
+	license = Apache2
+	makedepends = git
+	makedepends = cmake
+	depends = openssl
+	depends = gtkmm3
+	source = git+https://github.com/jbreams/gonepass
+	md5sums = SKIP
+
+pkgname = gonepass-git

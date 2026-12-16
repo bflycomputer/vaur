@@ -1,0 +1,18 @@
+pkgbase = tez-bin
+	pkgdesc = A typing game with a stretchy blob
+	pkgver = 1.0.4
+	pkgrel = 1
+	url = https://github.com/vyrx-dev/tez
+	arch = x86_64
+	license = MIT
+	depends = libffi
+	depends = libx11
+	depends = wayland
+	depends = mesa
+	depends = alsa-lib
+	provides = tez
+	conflicts = tez
+	source_x86_64 = tez-bin_1.0.4_x86_64.tar.gz::https://github.com/vyrx-dev/tez/releases/download/v1.0.4/tez_1.0.4_linux_amd64.tar.gz
+	sha256sums_x86_64 = 878bbcb2acc96fbcaef8fb2173c92d207139c7220a6a0378792cf01a353e3af8
+
+pkgname = tez-bin

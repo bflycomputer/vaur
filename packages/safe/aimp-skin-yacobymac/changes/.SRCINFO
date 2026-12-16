@@ -1,0 +1,17 @@
+pkgbase = aimp-skin-yacobymac
+	pkgdesc = AIMP skin: YacobyMac 2013-10-31 (by Marat_S)
+	pkgver = 20261014
+	pkgrel = 1
+	url = https://github.com/badcast/aimpskins
+	arch = any
+	groups = AIMP_Skins
+	license = custom
+	makedepends = libarchive
+	depends = aimp
+	noextract = aimp-skin-yacobymac-429.archive
+	options = !strip
+	options = !debug
+	source = aimp-skin-yacobymac-429.archive::https://aimp.ru/?do=catalog.download&id=429
+	sha256sums = SKIP
+
+pkgname = aimp-skin-yacobymac

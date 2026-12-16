@@ -1,0 +1,18 @@
+pkgbase = tree-sitter-fish-git
+	pkgdesc = Fish shell grammar for tree-sitter
+	pkgver = v3.7.0.b0ca570
+	pkgrel = 1
+	url = https://github.com/allysawada/tree-sitter-fish-aur
+	arch = x86_64
+	groups = tree-sitter-grammars
+	license = MIT
+	makedepends = git
+	makedepends = tree-sitter
+	makedepends = npm
+	depends = glibc
+	provides = tree-sitter-fish
+	conflicts = tree-sitter-fish
+	source = tree-sitter-fish-aur::git+https://github.com/allysawada/tree-sitter-fish-aur.git
+	sha256sums = SKIP
+
+pkgname = tree-sitter-fish-git

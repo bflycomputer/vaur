@@ -1,0 +1,20 @@
+pkgbase = zxadvance
+	pkgdesc = ARM Powered ZX Spectrum emulator for the GBA (tm)
+	pkgver = 1.0.1
+	pkgrel = 1
+	arch = x86_64
+	arch = i686
+	depends = wine
+	depends = winetricks
+	options = !debug
+	options = !strip
+	source = https://www.zophar.net/fileuploads/1/267umkwg/ZXAdvance101.zip
+	source = zxadvance
+	source = zxadvance.desktop
+	source = zxadvance.png
+	md5sums = 2114f492d4b55d8e13ddde1c777ad905
+	md5sums = SKIP
+	md5sums = SKIP
+	md5sums = SKIP
+
+pkgname = zxadvance

@@ -1,0 +1,18 @@
+pkgbase = dasht-git
+	pkgdesc = API documentation in your terminal
+	pkgver = 1.1.0.r1.g02e96d7
+	pkgrel = 1
+	url = https://github.com/sunaku/dasht
+	arch = any
+	license = ISC
+	makedepends = git
+	depends = bash
+	depends = sqlite
+	depends = wget
+	depends = socat
+	depends = w3m
+	conflicts = dasht
+	source = git+https://github.com/sunaku/dasht.git
+	md5sums = SKIP
+
+pkgname = dasht-git

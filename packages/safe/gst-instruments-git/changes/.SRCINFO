@@ -1,0 +1,17 @@
+pkgbase = gst-instruments-git
+	pkgdesc = Set of performance analyzing tools for time profiling and data flow inspection in GStreamer apps.
+	pkgver = 0.1
+	pkgrel = 4
+	url = https://github.com/kirushyk/gst-instruments
+	arch = x86_64
+	license = GPL3
+	makedepends = meson
+	makedepends = git
+	depends = gstreamer
+	depends = gtk3
+	depends = vala
+	depends = xdot
+	source = git+https://github.com/kirushyk/gst-instruments.git
+	sha512sums = SKIP
+
+pkgname = gst-instruments-git

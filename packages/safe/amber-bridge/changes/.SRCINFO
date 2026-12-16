@@ -1,0 +1,21 @@
+pkgbase = amber-bridge
+	pkgdesc = Bring the Unix philosophy to the browser.
+	pkgver = 0.2.0
+	pkgrel = 1
+	url = https://github.com/paysonwallach/amber-bridge
+	arch = x86_64
+	license = GPL
+	makedepends = jq
+	makedepends = meson
+	makedepends = vala
+	depends = glib2
+	depends = gtk3
+	depends = json-glib
+	depends = libgee
+	source = https://github.com/paysonwallach/amber-bridge/archive/refs/tags/v0.2.0.tar.gz
+	sha256sums = 7389c5abb8edf1ccf24ae793e0d41e346990f37463c8e446d01fc328ac50614a
+
+pkgname = amber-bridge
+
+pkgname = firefox-extension-amber-bridge
+	depends = amber-bridge

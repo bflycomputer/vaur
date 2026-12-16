@@ -1,0 +1,23 @@
+pkgbase = wio
+	pkgdesc = An IoT Development Environment
+	pkgver = 0.9.0
+	pkgrel = 1
+	url = https://github.com/wio/wio
+	arch = x86_64
+	arch = i686
+	arch = arm
+	arch = armv6h
+	arch = armv7h
+	arch = aarch64
+	license = MIT
+	depends = make
+	depends = cmake
+	optdepends = avr-gcc: compiler for AVR
+	optdepends = avr-libc: libc for AVR
+	optdepends = avrdude: for uploading to Arduino based boards
+	optdepends = gcc: for compiling natively
+	options = !strip
+	source = wio-0.9.0.tar.gz::https://github.com/wio/wio/releases/download/v0.9.0/wio_0.9.0_linux_64bit.tar.gz
+	sha256sums = f52fe2c53868cd7d481abefd136728887165c84826f429bd275830817764aba2
+
+pkgname = wio

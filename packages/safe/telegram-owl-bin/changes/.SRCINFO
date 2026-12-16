@@ -1,0 +1,23 @@
+pkgbase = telegram-owl-bin
+	pkgdesc = CLI utility to send messages and files to Telegram chats and channels
+	pkgver = 2.2.0
+	pkgrel = 1
+	url = https://github.com/beeyev/telegram-owl
+	arch = aarch64
+	arch = armv7h
+	arch = i686
+	arch = x86_64
+	license = MIT
+	depends = ca-certificates
+	provides = telegram-owl
+	conflicts = telegram-owl
+	source_aarch64 = telegram-owl-bin_2.2.0_aarch64.tar.gz::https://github.com/beeyev/telegram-owl/releases/download/v2.2.0/telegram-owl_v2.2.0_Linux_ARM64.tar.gz
+	sha256sums_aarch64 = 2fe6787fffb793c06f1a2f716ece73609f61de8b1490d84e731ec051a5d7c95e
+	source_armv7h = telegram-owl-bin_2.2.0_armv7h.tar.gz::https://github.com/beeyev/telegram-owl/releases/download/v2.2.0/telegram-owl_v2.2.0_Linux_ARM.tar.gz
+	sha256sums_armv7h = c89a4a7fd543a84f21db48c275fe10eeebcb2da1a9278951e6c67ba8bcb426e9
+	source_i686 = telegram-owl-bin_2.2.0_i686.tar.gz::https://github.com/beeyev/telegram-owl/releases/download/v2.2.0/telegram-owl_v2.2.0_Linux_32bit.tar.gz
+	sha256sums_i686 = e64178b06a7a94e90e1e47107f0285ffebeedcd1f359c06b1d24832bfe6cf227
+	source_x86_64 = telegram-owl-bin_2.2.0_x86_64.tar.gz::https://github.com/beeyev/telegram-owl/releases/download/v2.2.0/telegram-owl_v2.2.0_Linux_64bit.tar.gz
+	sha256sums_x86_64 = 991f2c0fd7ab11cdb4b1c37e9eab23f936faa8fa97e4a093cd7348a059852f67
+
+pkgname = telegram-owl-bin

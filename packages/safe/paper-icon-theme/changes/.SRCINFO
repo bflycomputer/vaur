@@ -1,0 +1,15 @@
+pkgbase = paper-icon-theme
+	pkgdesc = Paper is an open source desktop theme and icon project by Sam Hewitt
+	pkgver = 1.5.0
+	pkgrel = 3
+	url = https://snwh.org/paper
+	arch = any
+	license = CCPL:by-sa-4.0
+	makedepends = meson
+	depends = gtk-update-icon-cache
+	provides = paper-icon-theme
+	conflicts = paper-icon-theme-git
+	source = paper-icon-theme-1.5.0.tar.gz::https://github.com/snwh/paper-icon-theme/archive/v.1.5.0.tar.gz
+	b2sums = dd7e327e83e1a79754a35f225d2c99745fd5628b00d54097f25fd4488fcd7d8defee060fa85fe79112f1ab1df07748aa7ccf8e37359d953dfad8e7a9174f4fef
+
+pkgname = paper-icon-theme

@@ -1,0 +1,20 @@
+pkgbase = kim6
+	pkgdesc = Kde Image Menu to compress, resize, convert, rename and much more (for KDE Plasma 6)
+	pkgver = 2.2.0
+	pkgrel = 1
+	url = https://skatox.com/blog/kim-kde-image-manipulator-for-plasma-6/
+	arch = i686
+	arch = x86_64
+	license = GPL
+	depends = imagemagick
+	depends = intltool
+	depends = gettext
+	depends = kdialog
+	depends = perl-image-exiftool
+	depends = kdialog
+	optdepends = ffmpeg: video resizing/encoding features
+	optdepends = xdg-utils: xdg-email support
+	source = kim6-2.2.0.tar.gz::https://github.com/KIM-6/kim6/archive/refs/tags/v2.2.0.tar.gz
+	sha512sums = b7ef7a041c84d6617cb9b38cba9b26df1de7a94d8a0bfed315b251fae45ea049af0f5762861cfdfe59c31ccec3f0688d109c97e253bebc9b49324cc29b2ec919
+
+pkgname = kim6

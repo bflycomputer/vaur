@@ -1,0 +1,17 @@
+pkgbase = aimp-skin-dark
+	pkgdesc = AIMP skin: Dark v1.7 (by svist0plas)
+	pkgver = 20261014
+	pkgrel = 1
+	url = https://github.com/badcast/aimpskins
+	arch = any
+	groups = AIMP_Skins
+	license = custom
+	makedepends = libarchive
+	depends = aimp
+	noextract = aimp-skin-dark-1067.archive
+	options = !strip
+	options = !debug
+	source = aimp-skin-dark-1067.archive::https://aimp.ru/?do=catalog.download&id=1067
+	sha256sums = SKIP
+
+pkgname = aimp-skin-dark

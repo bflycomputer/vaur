@@ -1,0 +1,17 @@
+pkgbase = aimp-skin-zero
+	pkgdesc = AIMP skin: Zero 2015-07-07 (by MaxAx)
+	pkgver = 20261014
+	pkgrel = 1
+	url = https://github.com/badcast/aimpskins
+	arch = any
+	groups = AIMP_Skins
+	license = custom
+	makedepends = libarchive
+	depends = aimp
+	noextract = aimp-skin-zero-704.archive
+	options = !strip
+	options = !debug
+	source = aimp-skin-zero-704.archive::https://aimp.ru/?do=catalog.download&id=704
+	sha256sums = SKIP
+
+pkgname = aimp-skin-zero

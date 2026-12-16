@@ -1,0 +1,20 @@
+pkgbase = baryon-mcp-bin
+	pkgdesc = Read Proton Mail and save drafts through your local Proton Mail Bridge.
+	pkgver = 0.7.5
+	pkgrel = 1
+	url = https://github.com/combor/baryon-mcp
+	install = baryon-mcp.install
+	arch = aarch64
+	arch = x86_64
+	license = BSD-3-Clause
+	optdepends = gnome-keyring: Secret Service keyring for the Bridge password (auto-unlocks at login)
+	optdepends = kwallet: Secret Service provider on KDE Plasma
+	optdepends = keepassxc: Secret Service provider while its database is unlocked
+	provides = baryon-mcp
+	conflicts = baryon-mcp
+	source_aarch64 = baryon-mcp-bin_0.7.5_aarch64.tar.gz::https://github.com/combor/baryon-mcp/releases/download/v0.7.5/baryon-mcp_0.7.5_linux_arm64.tar.gz
+	sha256sums_aarch64 = 2891c830c2ca209b0f529c5c8a1239e5e5bf6af12f371deb859698731f4dc5c2
+	source_x86_64 = baryon-mcp-bin_0.7.5_x86_64.tar.gz::https://github.com/combor/baryon-mcp/releases/download/v0.7.5/baryon-mcp_0.7.5_linux_amd64.tar.gz
+	sha256sums_x86_64 = 4e46ff03cad3107d3b1ec7c7502c62117488113b2bf679955f97fe2425cff2dc
+
+pkgname = baryon-mcp-bin

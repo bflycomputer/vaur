@@ -1,0 +1,17 @@
+pkgbase = aimp-skin-skumfuk3
+	pkgdesc = AIMP skin: SKUMFUK3 2014-12-16 (by Arthur «d1sapp3ar» Habirov)
+	pkgver = 20261014
+	pkgrel = 1
+	url = https://github.com/badcast/aimpskins
+	arch = any
+	groups = AIMP_Skins
+	license = custom
+	makedepends = libarchive
+	depends = aimp
+	noextract = aimp-skin-skumfuk3-612.archive
+	options = !strip
+	options = !debug
+	source = aimp-skin-skumfuk3-612.archive::https://aimp.ru/?do=catalog.download&id=612
+	sha256sums = SKIP
+
+pkgname = aimp-skin-skumfuk3

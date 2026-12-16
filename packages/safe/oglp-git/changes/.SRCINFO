@@ -1,0 +1,15 @@
+pkgbase = oglp-git
+	pkgdesc = OpenGL wrapper for C++
+	pkgver = r129.898edaa
+	pkgrel = 1
+	url = http://github.com/ekpyron/oglp/
+	arch = any
+	license = MIT
+	makedepends = git
+	makedepends = python
+	makedepends = cmake
+	depends = glm
+	source = git+https://github.com/ekpyron/oglp
+	md5sums = SKIP
+
+pkgname = oglp-git

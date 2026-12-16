@@ -1,0 +1,16 @@
+pkgbase = teabag-bin
+	pkgdesc = TUI AppImage installer tool
+	pkgver = 0.1.0
+	pkgrel = 1
+	url = https://github.com/sivepanda/teabag
+	arch = aarch64
+	arch = x86_64
+	license = MIT
+	provides = teabag
+	conflicts = teabag
+	source_aarch64 = teabag-bin_0.1.0_aarch64.tar.gz::https://github.com/sivepanda/teabag/releases/download/v0.1.0/teabag_0.1.0_linux_arm64.tar.gz
+	sha256sums_aarch64 = 5b98c87b05d754dd9d2c523b45e1b207a0d5c019793c037e49fcda10756b0a5b
+	source_x86_64 = teabag-bin_0.1.0_x86_64.tar.gz::https://github.com/sivepanda/teabag/releases/download/v0.1.0/teabag_0.1.0_linux_amd64.tar.gz
+	sha256sums_x86_64 = 85045f4ca26c82f71e38ce137f95ab02bbb74dd677540075b9ade8c846bea3ca
+
+pkgname = teabag-bin

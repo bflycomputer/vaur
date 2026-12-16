@@ -1,0 +1,19 @@
+pkgbase = livekeys
+	pkgdesc = Computer vision coding environment that displays results in real time
+	pkgver = 1.9.1
+	pkgrel = 1
+	url = https://github.com/live-keys/livekeys
+	arch = x86_64
+	license = LGPL3
+	makedepends = qt5-base
+	makedepends = python-pipx
+	depends = opencv
+	depends = qt5-quickcontrols
+	depends = qt5-websockets
+	provides = livekeys
+	source = livekeys-1.9.1.tar.gz::https://github.com/live-keys/livekeys/archive/v1.9.1.tar.gz
+	source = https://github.com/livecv/live-pm/archive/master.zip
+	sha256sums = 6b4869697dfbd416cfac352f273fd8a0c18d00b8afa8904e5b44451b617d5f43
+	sha256sums = f8b9aeda707e80bc81d0c2aad0a37eb85bb886ba5a59d68daac98310a8ccf772
+
+pkgname = livekeys

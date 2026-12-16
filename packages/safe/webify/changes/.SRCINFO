@@ -1,0 +1,19 @@
+pkgbase = webify
+	pkgdesc = webfont generator - converts ttf to woff, eot and svg
+	pkgver = 0.1.7.0
+	pkgrel = 1
+	url = https://github.com/ananthakumaran/webify
+	arch = i686
+	arch = x86_64
+	license = MIT
+	depends = zlib
+	depends = libffi
+	depends = gmp
+	source = LICENSE
+	md5sums = aabfb78191314e2b916dddac818da678
+	source_i686 = https://github.com/ananthakumaran/webify/releases/download/0.1.7.0/webify-linux-x86_32
+	md5sums_i686 = 2b61c12e9add6a5f47c688c90073ddc0
+	source_x86_64 = https://github.com/ananthakumaran/webify/releases/download/0.1.7.0/webify-linux-x86_64
+	md5sums_x86_64 = 75e1660050dd88153231945c16e32cb3
+
+pkgname = webify

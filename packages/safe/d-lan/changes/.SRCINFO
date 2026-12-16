@@ -1,0 +1,42 @@
+pkgbase = d-lan
+	pkgver = 1.6.3
+	pkgrel = 1
+	url = https://www.d-lan.net/
+	arch = x86_64
+	license = GPL-3.0-or-later
+	makedepends = protobuf
+	makedepends = libblake3
+	makedepends = git
+	makedepends = cmake
+	makedepends = ninja
+	makedepends = qt6-base
+	makedepends = qt6-svg
+	options = strip
+	source = git+https://github.com/Ummon/D-LAN.git#commit=ba420e751866c802eb375e8d39b9315206e0580c
+	sha256sums = 810da595cf76a520a57bda8b8a657f3e68f3d320421d2ca67bdbb02617381a00
+
+pkgname = d-lan-core
+	pkgdesc = A free LAN file sharing software (headless core)
+	depends = libstdc++
+	depends = openssl
+	depends = abseil-cpp
+	depends = protobuf
+	depends = libblake3
+	depends = libgcc
+	depends = qt6-base
+	optdepends = d-lan-gui: Graphical user interface
+
+pkgname = d-lan-gui
+	pkgdesc = A free LAN file sharing software (GUI)
+	depends = d-lan-core
+	depends = openssl
+	depends = libgcc
+	depends = abseil-cpp
+	depends = libstdc++
+	depends = protobuf
+	depends = libblake3
+	depends = libglvnd
+	depends = qt6-svg
+	depends = hicolor-icon-theme
+	depends = qt6-base
+	depends = desktop-file-utils

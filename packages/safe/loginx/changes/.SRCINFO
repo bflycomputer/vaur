@@ -1,0 +1,13 @@
+pkgbase = loginx
+	pkgdesc = Console getty/login/xinit replacement
+	pkgver = 1.5
+	pkgrel = 1
+	url = https://sourceforge.net/projects/loginx
+	arch = x86_64
+	license = ISC
+	depends = pam
+	depends = ncurses
+	source = loginx-1.5.tar.gz::https://sourceforge.net/projects/loginx/files/loginx-1.5.tar.gz/download
+	sha256sums = fa699469cae83ae639b6b8d6f7a2855993df2603a2fb732709f0f2d21ea4e2b4
+
+pkgname = loginx

@@ -1,0 +1,17 @@
+pkgbase = veracrypt-hook-nonroot
+	pkgdesc = Extensive hook for operations on a veracrypt encrypted non root devices
+	pkgver = 1.0
+	pkgrel = 2
+	url = https://veracrypt.codeplex.com/
+	install = veracrypt-hook-nonroot.install
+	arch = any
+	license = GPL
+	depends = mkinitcpio
+	depends = veracrypt
+	conflicts = veracrypt-hook
+	source = veracrypt_hook_nonroot
+	source = veracrypt_install
+	sha512sums = fc36ea94a02e801141a41a9063385f17a84c5d1ad44dbb1567cad77ae31bb431ba36c88bfb86d80f87a185f48fd24140a636be117967a279673ee879a286be34
+	sha512sums = a1e3a7af939cabd928b0aafebc6718d687693118ea59ab21f4c160c8449e5e52872674af42511d32884f288ba76fa3b2da1ac98df77ad64e01a629bd63d3eaf5
+
+pkgname = veracrypt-hook-nonroot

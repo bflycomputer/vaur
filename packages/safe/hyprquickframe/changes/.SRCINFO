@@ -1,0 +1,22 @@
+pkgbase = hyprquickframe
+	pkgdesc = Quickshell-based screenshot utility for Hyprland
+	pkgver = 1.0.0
+	pkgrel = 1
+	url = https://github.com/Ronin-CK/HyprQuickFrame
+	arch = any
+	license = MIT
+	depends = quickshell
+	depends = grim
+	depends = imagemagick
+	depends = wl-clipboard
+	depends = satty
+	depends = libnotify
+	provides = hyprquickframe
+	conflicts = hyprquickframe
+	backup = etc/xdg/quickshell/HyprQuickFrame/theme.toml
+	source = HyprQuickFrame-1.0.0.tar.gz::https://github.com/Ronin-CK/HyprQuickFrame/archive/refs/tags/v1.0.0.tar.gz
+	source = hyprquickframe
+	sha256sums = 1d2ce9afc34194cb4ad8348a448f6554800fb949fdcd333fcf558d8060490919
+	sha256sums = 6ecde2b0c6ead2a5f19be7029e75c398fbf834373f6ecf800f72aa99c6901582
+
+pkgname = hyprquickframe

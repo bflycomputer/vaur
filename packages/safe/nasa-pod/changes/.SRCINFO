@@ -1,0 +1,18 @@
+pkgbase = nasa-pod
+	pkgdesc = Systemd service and timer for fetching Nasa's picture of the day and setting it as wallpaper in Gnome.
+	pkgver = 1
+	pkgrel = 4
+	url = https://github.com/EgidioCaprino/nasa-pod
+	arch = x86_64
+	arch = i686
+	license = MIT
+	depends = wget
+	depends = gconf
+	source = nasa-pod.sh
+	source = nasa-pod.service
+	source = nasa-pod.timer
+	sha256sums = 65e4f3c957682eb43a73afc2ae0d1be475102ac73192ddbb35c849f7a1a742a6
+	sha256sums = 4ff5f1c0c80624d7526cb076014984a52677c9be33f402e288dd0dd293a97538
+	sha256sums = 882b872c26dcc4ba76cdf3ae5641648ddfcebdd19d888540a2182286713e6a6b
+
+pkgname = nasa-pod

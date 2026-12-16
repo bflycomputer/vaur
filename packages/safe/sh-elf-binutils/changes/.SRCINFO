@@ -1,0 +1,18 @@
+pkgbase = sh-elf-binutils
+	pkgdesc = A set of programs to assemble and manipulate binary and object files for the SuperH (bare-metal) target
+	pkgver = 2.45.1
+	pkgrel = 1
+	url = http://www.gnu.org/software/binutils/
+	arch = x86_64
+	arch = i686
+	arch = armv7h
+	license = GPL
+	depends = zlib
+	depends = libelf
+	source = https://ftp.gnu.org/gnu/binutils/binutils-2.45.1.tar.bz2
+	source = https://ftp.gnu.org/gnu/binutils/binutils-2.45.1.tar.bz2.sig
+	validpgpkeys = 5EF3A41171BB77E6110ED2D01F3D03348DB1A3E2
+	sha512sums = a5934bc5ec5d6fac45fe6f9ab863e7aa0f0608348e32dc2794f2a4aebba703992d5d30b5107afee0571aecfd4788a73a5bb3b0ee1028249547765b5787dd0274
+	sha512sums = SKIP
+
+pkgname = sh-elf-binutils

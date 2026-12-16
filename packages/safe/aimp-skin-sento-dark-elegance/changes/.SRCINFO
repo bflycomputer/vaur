@@ -1,0 +1,17 @@
+pkgbase = aimp-skin-sento-dark-elegance
+	pkgdesc = AIMP skin: Sento Dark Elegance v1.1 (by Zigar)
+	pkgver = 20261014
+	pkgrel = 1
+	url = https://github.com/badcast/aimpskins
+	arch = any
+	groups = AIMP_Skins
+	license = custom
+	makedepends = libarchive
+	depends = aimp
+	noextract = aimp-skin-sento-dark-elegance-684.archive
+	options = !strip
+	options = !debug
+	source = aimp-skin-sento-dark-elegance-684.archive::https://aimp.ru/?do=catalog.download&id=684
+	sha256sums = SKIP
+
+pkgname = aimp-skin-sento-dark-elegance

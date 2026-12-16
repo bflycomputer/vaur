@@ -1,0 +1,17 @@
+pkgbase = gde-creator-bin
+	pkgdesc = GDE-Creator is a modern CLI tool that automatically search steam database, fetch name and icons and generate compliant .desktop file in your Linux system.
+	pkgver = 1.0.5
+	pkgrel = 1
+	url = https://github.com/gmzr0/gde-creator
+	arch = x86_64
+	license = MIT
+	depends = glibc
+	depends = zlib
+	provides = gde-creator
+	conflicts = gde-creator
+	conflicts = gde-creator-git
+	options = !strip
+	source = https://github.com/gmzr0/gde-creator/releases/download/v1.0.5/gde-creator-linux-x64.tar.gz
+	sha256sums = b1e077e98e5e5903f1ba40c86d9fc2d914cc08b70e7faa7af3988a606ca9c98e
+
+pkgname = gde-creator-bin

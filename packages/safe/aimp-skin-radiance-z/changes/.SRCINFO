@@ -1,0 +1,17 @@
+pkgbase = aimp-skin-radiance-z
+	pkgdesc = AIMP skin: Radiance Z 2013-12-25 (by ZeoN7)
+	pkgver = 20261014
+	pkgrel = 1
+	url = https://github.com/badcast/aimpskins
+	arch = any
+	groups = AIMP_Skins
+	license = custom
+	makedepends = libarchive
+	depends = aimp
+	noextract = aimp-skin-radiance-z-492.archive
+	options = !strip
+	options = !debug
+	source = aimp-skin-radiance-z-492.archive::https://aimp.ru/?do=catalog.download&id=492
+	sha256sums = SKIP
+
+pkgname = aimp-skin-radiance-z

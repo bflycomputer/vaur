@@ -1,0 +1,17 @@
+pkgbase = aimp-skin-gentator
+	pkgdesc = AIMP skin: Gentator 2012-04-10 (by sagitt.67)
+	pkgver = 20261014
+	pkgrel = 1
+	url = https://github.com/badcast/aimpskins
+	arch = any
+	groups = AIMP_Skins
+	license = custom
+	makedepends = libarchive
+	depends = aimp
+	noextract = aimp-skin-gentator-291.archive
+	options = !strip
+	options = !debug
+	source = aimp-skin-gentator-291.archive::https://aimp.ru/?do=catalog.download&id=291
+	sha256sums = SKIP
+
+pkgname = aimp-skin-gentator

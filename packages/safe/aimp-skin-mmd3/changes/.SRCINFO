@@ -1,0 +1,17 @@
+pkgbase = aimp-skin-mmd3
+	pkgdesc = AIMP skin: MMD3 v5.77 (by memo-se)
+	pkgver = 20261014
+	pkgrel = 1
+	url = https://github.com/badcast/aimpskins
+	arch = any
+	groups = AIMP_Skins
+	license = custom
+	makedepends = libarchive
+	depends = aimp
+	noextract = aimp-skin-mmd3-701.archive
+	options = !strip
+	options = !debug
+	source = aimp-skin-mmd3-701.archive::https://aimp.ru/?do=catalog.download&id=701
+	sha256sums = SKIP
+
+pkgname = aimp-skin-mmd3

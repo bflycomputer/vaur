@@ -1,0 +1,17 @@
+pkgbase = aimp-skin-acubens
+	pkgdesc = AIMP skin: Acubens v1.7 (by Remoder)
+	pkgver = 20261014
+	pkgrel = 1
+	url = https://github.com/badcast/aimpskins
+	arch = any
+	groups = AIMP_Skins
+	license = custom
+	makedepends = libarchive
+	depends = aimp
+	noextract = aimp-skin-acubens-1198.archive
+	options = !strip
+	options = !debug
+	source = aimp-skin-acubens-1198.archive::https://aimp.ru/?do=catalog.download&id=1198
+	sha256sums = SKIP
+
+pkgname = aimp-skin-acubens

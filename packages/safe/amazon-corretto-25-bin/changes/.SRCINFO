@@ -1,0 +1,19 @@
+pkgbase = amazon-corretto-25-bin
+	pkgdesc = No-cost, multiplatform, production-ready distribution of OpenJDK
+	pkgver = 25.0.5.0.9
+	pkgrel = 1
+	url = https://aws.amazon.com/corretto/
+	arch = x86_64
+	license = GPL2
+	depends = java-runtime-common
+	depends = java-environment-common
+	provides = java-runtime-headless=25
+	provides = java-runtime=25
+	provides = java-environment=25
+	source = https://corretto.aws/downloads/resources/25.0.5.0.9/amazon-corretto-25.0.5.0.9-linux-x64.tar.gz
+	source = https://corretto.aws/downloads/resources/25.0.5.0.9/amazon-corretto-25.0.5.0.9-linux-x64.tar.gz.sig
+	validpgpkeys = 6DC3636DAE534049C8B94623A122542AB04F24E3
+	sha256sums = 64dc9d922aebf67d7d940e6f688bfeb737a21f37cb5da179b09069183a06e312
+	sha256sums = SKIP
+
+pkgname = amazon-corretto-25-bin

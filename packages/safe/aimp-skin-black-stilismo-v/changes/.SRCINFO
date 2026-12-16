@@ -1,0 +1,17 @@
+pkgbase = aimp-skin-black-stilismo-v
+	pkgdesc = AIMP skin: Black Stilismo V 2009-12-28 (by San4o)
+	pkgver = 20261014
+	pkgrel = 1
+	url = https://github.com/badcast/aimpskins
+	arch = any
+	groups = AIMP_Skins
+	license = custom
+	makedepends = libarchive
+	depends = aimp
+	noextract = aimp-skin-black-stilismo-v-2.archive
+	options = !strip
+	options = !debug
+	source = aimp-skin-black-stilismo-v-2.archive::https://aimp.ru/?do=catalog.download&id=2
+	sha256sums = SKIP
+
+pkgname = aimp-skin-black-stilismo-v

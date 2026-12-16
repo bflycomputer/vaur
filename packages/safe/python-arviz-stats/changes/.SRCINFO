@@ -1,0 +1,27 @@
+pkgbase = python-arviz-stats
+	pkgdesc = Statistical computation and diagnostics for ArviZ.
+	pkgver = 1.2.0
+	pkgrel = 1
+	url = https://python.arviz.org/projects/stats
+	arch = any
+	license = MIT
+	checkdepends = python-pytest
+	checkdepends = python-arviz-base
+	checkdepends = python-scipy
+	checkdepends = python-h5netcdf
+	checkdepends = python-numba
+	checkdepends = python-xarray-einstats
+	checkdepends = python-einops
+	makedepends = python-flit-core>=3.4
+	makedepends = python-build
+	makedepends = python-installer
+	source = https://github.com/arviz-devs/arviz-stats/archive/refs/tags/v1.2.0.tar.gz
+	md5sums = a5e11cd0cab46d18e76845bc0ffeadfc
+
+pkgname = python-arviz-stats
+	depends = python>=3.12
+	depends = python-numpy>=2
+	depends = python-scipy>=1.13
+	optdepends = python-arviz-base>=1.2
+	optdepends = python-xarray-einstats
+	optdepends = python-xarray>=2024.11.0

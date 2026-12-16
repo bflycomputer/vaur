@@ -1,0 +1,17 @@
+pkgbase = cmsis-svd-git
+	pkgdesc = Aggegration of ARM Cortex-M CMSIS SVDs and related tools
+	pkgver = python.0.5.r21.gd2b2a41
+	pkgrel = 1
+	url = https://github.com/cmsis-svd/cmsis-svd
+	arch = any
+	license = custom
+	makedepends = git
+	makedepends = python-setuptools
+	depends = python
+	provides = cmsis-svd
+	conflicts = cmsis-svd
+	conflicts = python-cmsis-svd-git
+	source = cmsis-svd::git+https://github.com/cmsis-svd/cmsis-svd
+	md5sums = SKIP
+
+pkgname = cmsis-svd-git

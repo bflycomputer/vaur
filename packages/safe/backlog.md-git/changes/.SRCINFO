@@ -1,0 +1,20 @@
+pkgbase = backlog.md-git
+	pkgdesc = Markdown-based task management CLI with a Kanban board, git-integrated
+	pkgver = 1.53.0.r1.c310b708
+	pkgrel = 1
+	url = https://backlog.md
+	arch = any
+	license = MIT
+	makedepends = git
+	depends = bun
+	optdepends = bash-completion: bash completion support
+	optdepends = zsh: zsh completion support
+	optdepends = fish: fish completion support
+	provides = backlog
+	conflicts = backlog
+	source = backlog.md-git::git+https://github.com/MrLesk/Backlog.md.git
+	source = backlog.sh
+	sha256sums = SKIP
+	sha256sums = bf4a644f0fb9580d5883a3507bb96e864cf05c1f06abb5a9a84b0e14c129f023
+
+pkgname = backlog.md-git

@@ -1,0 +1,18 @@
+pkgbase = bitetorrent
+	pkgdesc = A service seeding the torrent root filsystem for PXE boot
+	pkgver = 1.0
+	pkgrel = 1
+	url = https://github.com/lse/bitetorrent/
+	arch = any
+	license = None
+	depends = diskfile-git
+	depends = enhanced-ctorrent
+	depends = curl
+	depends = util-linux
+	depends = sed
+	depends = grep
+	provides = bitetorrent
+	source = https://github.com/lse/bitetorrent/archive/1.0.tar.gz
+	md5sums = c0f784562d984af07fac74fa5460f026
+
+pkgname = bitetorrent

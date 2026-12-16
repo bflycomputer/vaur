@@ -1,0 +1,16 @@
+pkgbase = isola-bin
+	pkgdesc = Isolated dev environment for every git worktree: ports, proxy, and databases
+	pkgver = 0.7.1
+	pkgrel = 1
+	url = https://github.com/cyucelen/isola
+	arch = aarch64
+	arch = x86_64
+	license = MIT
+	provides = isola
+	conflicts = isola
+	source_aarch64 = isola-bin_0.7.1_aarch64.tar.gz::https://github.com/cyucelen/isola/releases/download/v0.7.1/isola_0.7.1_linux_arm64.tar.gz
+	sha256sums_aarch64 = 9a5db2d91cc610aa00bfca36d085042d031d75f1aa3c396ae7b700cb76e68a17
+	source_x86_64 = isola-bin_0.7.1_x86_64.tar.gz::https://github.com/cyucelen/isola/releases/download/v0.7.1/isola_0.7.1_linux_amd64.tar.gz
+	sha256sums_x86_64 = e26b6a07df641acc68f111bc19125289b159b06e9e44d4e7c659b63a796f2a55
+
+pkgname = isola-bin

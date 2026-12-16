@@ -1,0 +1,17 @@
+pkgbase = aimp-skin-a4-negative
+	pkgdesc = AIMP skin: A4 Negative v0.9.4 (by ELECTRON!CK)
+	pkgver = 20261014
+	pkgrel = 1
+	url = https://github.com/badcast/aimpskins
+	arch = any
+	groups = AIMP_Skins
+	license = custom
+	makedepends = libarchive
+	depends = aimp
+	noextract = aimp-skin-a4-negative-839.archive
+	options = !strip
+	options = !debug
+	source = aimp-skin-a4-negative-839.archive::https://aimp.ru/?do=catalog.download&id=839
+	sha256sums = SKIP
+
+pkgname = aimp-skin-a4-negative

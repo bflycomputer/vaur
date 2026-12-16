@@ -1,0 +1,22 @@
+pkgbase = kaspa_exporter-bin
+	pkgdesc = wishlist using netbox as inventory source
+	pkgver = 0.2.5
+	pkgrel = 1
+	url = https://jon4hz.io
+	arch = aarch64
+	arch = armv7h
+	arch = i686
+	arch = x86_64
+	license = MIT
+	provides = kaspa_exporter
+	conflicts = kaspa_exporter
+	source_aarch64 = kaspa_exporter-bin_0.2.5_aarch64.tar.gz::https://github.com/jon4hz/kaspa_exporter/releases/download/v0.2.5/kaspa_exporter-v0.2.5-linux-arm64.tar.gz
+	sha256sums_aarch64 = 4b456c006182ddb57aebef81a90d0ba76137a480f11c52abe32fcb42b2457653
+	source_armv7h = kaspa_exporter-bin_0.2.5_armv7h.tar.gz::https://github.com/jon4hz/kaspa_exporter/releases/download/v0.2.5/kaspa_exporter-v0.2.5-linux-armv7.tar.gz
+	sha256sums_armv7h = 829ff93416ddf4da25a134633a4dce88d68e0af1bbe449e4d183f6c0a6407e1d
+	source_i686 = kaspa_exporter-bin_0.2.5_i686.tar.gz::https://github.com/jon4hz/kaspa_exporter/releases/download/v0.2.5/kaspa_exporter-v0.2.5-linux-386.tar.gz
+	sha256sums_i686 = b004cf3962691e2fb8a4f82b04705d6e3688efd12739457cce4baf99d186c51c
+	source_x86_64 = kaspa_exporter-bin_0.2.5_x86_64.tar.gz::https://github.com/jon4hz/kaspa_exporter/releases/download/v0.2.5/kaspa_exporter-v0.2.5-linux-amd64.tar.gz
+	sha256sums_x86_64 = a059ab4530935afb03cb3f0fc7e9ab2d04e938da4e872e4dbfd79f6ff03ffc09
+
+pkgname = kaspa_exporter-bin

@@ -1,0 +1,17 @@
+pkgbase = aimp-skin-metro-color
+	pkgdesc = AIMP skin: Metro Color v1.9 (by danyBatinF1)
+	pkgver = 20261014
+	pkgrel = 1
+	url = https://github.com/badcast/aimpskins
+	arch = any
+	groups = AIMP_Skins
+	license = custom
+	makedepends = libarchive
+	depends = aimp
+	noextract = aimp-skin-metro-color-844.archive
+	options = !strip
+	options = !debug
+	source = aimp-skin-metro-color-844.archive::https://aimp.ru/?do=catalog.download&id=844
+	sha256sums = SKIP
+
+pkgname = aimp-skin-metro-color

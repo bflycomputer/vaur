@@ -1,0 +1,23 @@
+pkgbase = rui-bin
+	pkgdesc = Terminal UI for managing home routers (Orange Livebox/Funbox today; Play/Fritz on the roadmap)
+	pkgver = 0.1.9
+	pkgrel = 1
+	url = https://github.com/j4y-w4lk3r/rui
+	arch = aarch64
+	arch = armv7h
+	arch = x86_64
+	license = MIT
+	depends = glibc
+	optdepends = chromium: --capture mode (records router web UI traffic) needs a Chrome/Chromium binary
+	optdepends = xdg-utils: ergonomic clipboard support for `y`/`Y` device-copy keys
+	provides = rui
+	conflicts = rui
+	conflicts = rui-git
+	source_aarch64 = rui-bin_0.1.9_aarch64.tar.gz::https://github.com/j4y-w4lk3r/rui/releases/download/v0.1.9/rui_0.1.9_Linux_arm64.tar.gz
+	sha256sums_aarch64 = 99cbbcdaef9b7454b26af50ff7eaafeef966ed3baf84842fe9c8c45c9340424d
+	source_armv7h = rui-bin_0.1.9_armv7h.tar.gz::https://github.com/j4y-w4lk3r/rui/releases/download/v0.1.9/rui_0.1.9_Linux_armv7.tar.gz
+	sha256sums_armv7h = 1d509b0c621932d67455ab0b624599c308221a2f07440de32619696f4c7e574a
+	source_x86_64 = rui-bin_0.1.9_x86_64.tar.gz::https://github.com/j4y-w4lk3r/rui/releases/download/v0.1.9/rui_0.1.9_Linux_x86_64.tar.gz
+	sha256sums_x86_64 = dea175df1661d55a4531302e4efa4a4e9827ef2cee8628349b88f5ad64f8e319
+
+pkgname = rui-bin

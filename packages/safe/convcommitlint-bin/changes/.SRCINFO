@@ -1,0 +1,19 @@
+pkgbase = convcommitlint-bin
+	pkgdesc = A simple, opinionated, yet usable linter for conventional commits, written in Go.
+	pkgver = 0.3.2
+	pkgrel = 1
+	url = https://github.com/coolapso/convcommitlint
+	arch = aarch64
+	arch = i686
+	arch = x86_64
+	license = MIT
+	provides = convcommitlint
+	conflicts = convcommitlint
+	source_aarch64 = convcommitlint-bin_0.3.2_aarch64.tar.gz::https://github.com/coolapso/convcommitlint/releases/download/v0.3.2/convcommitlint_0.3.2_linux_arm64.tar.gz
+	sha256sums_aarch64 = 6137262457d07903e03d51548c163f501f10850aa8b89fb138a1282a58e57f92
+	source_i686 = convcommitlint-bin_0.3.2_i686.tar.gz::https://github.com/coolapso/convcommitlint/releases/download/v0.3.2/convcommitlint_0.3.2_linux_386.tar.gz
+	sha256sums_i686 = 2cc7db2866a9ef289e96be6fb32fd921f2509f9b00ae205fdb35a5e8b3362491
+	source_x86_64 = convcommitlint-bin_0.3.2_x86_64.tar.gz::https://github.com/coolapso/convcommitlint/releases/download/v0.3.2/convcommitlint_0.3.2_linux_amd64.tar.gz
+	sha256sums_x86_64 = fd523cc1290986b4289735991fd8ca5b71982666150da70fd21c78b10a428c72
+
+pkgname = convcommitlint-bin

@@ -1,0 +1,16 @@
+pkgbase = ch341eeprom-git
+	pkgdesc = A libusb based programming tool for 24xx I²C EEPROMs using the WCH CH341A
+	pkgver = a
+	pkgrel = 1
+	url = https://github.com/commandtab/ch341eeprom
+	arch = i686
+	arch = x86_64
+	arch = armv6h
+	arch = armv7h
+	license = GPL
+	makedepends = git
+	depends = libusb>=1
+	source = ch341eeprom::git+https://github.com/commandtab/ch341eeprom.git
+	md5sums = SKIP
+
+pkgname = ch341eeprom-git

@@ -1,0 +1,15 @@
+pkgbase = decker-bin
+	pkgdesc = Decker is used to create interactive webpresentations.
+	pkgver = 0.14.0.rc2
+	pkgrel = 1
+	url = https://decker.cs.tu-dortmund.de/
+	arch = x86_64
+	license = gpl-3.0
+	provides = decker
+	conflicts = decker
+	noextract = decker-v0.14.0-rc2-Linux-X64
+	options = !strip
+	source_x86_64 = https://github.com/decker-edu/decker/releases/download/v0.14.0-rc2/decker-v0.14.0-rc2-Linux-X64
+	sha256sums_x86_64 = a1833b8f01135be57d547c08f91f227b31c2a9b6f5403cdd6ae72a0e2a5d9c22
+
+pkgname = decker-bin

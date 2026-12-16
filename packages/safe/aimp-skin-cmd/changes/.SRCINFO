@@ -1,0 +1,17 @@
+pkgbase = aimp-skin-cmd
+	pkgdesc = AIMP skin: CMD v1.2 (by MPman)
+	pkgver = 20261014
+	pkgrel = 1
+	url = https://github.com/badcast/aimpskins
+	arch = any
+	groups = AIMP_Skins
+	license = custom
+	makedepends = libarchive
+	depends = aimp
+	noextract = aimp-skin-cmd-484.archive
+	options = !strip
+	options = !debug
+	source = aimp-skin-cmd-484.archive::https://aimp.ru/?do=catalog.download&id=484
+	sha256sums = SKIP
+
+pkgname = aimp-skin-cmd

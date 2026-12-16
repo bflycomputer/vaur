@@ -1,0 +1,17 @@
+pkgbase = aimp-skin-morion
+	pkgdesc = AIMP skin: Morion v1.33 (by McClaud)
+	pkgver = 20261014
+	pkgrel = 1
+	url = https://github.com/badcast/aimpskins
+	arch = any
+	groups = AIMP_Skins
+	license = custom
+	makedepends = libarchive
+	depends = aimp
+	noextract = aimp-skin-morion-889.archive
+	options = !strip
+	options = !debug
+	source = aimp-skin-morion-889.archive::https://aimp.ru/?do=catalog.download&id=889
+	sha256sums = SKIP
+
+pkgname = aimp-skin-morion

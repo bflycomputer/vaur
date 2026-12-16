@@ -1,0 +1,16 @@
+pkgbase = geoda-bin
+	pkgdesc = GeoDa is an Exploratory (Spatial) Data Analysis and Spatial Regression software, for spatial data analysis including spatial econometrics.
+	pkgver = 1.18.0
+	pkgrel = 13
+	url = http://geodacenter.github.io/download_linux.html
+	install = geoda-bin.install
+	arch = x86_64
+	license = custom:free_for_non_commercial_use
+	makedepends = wget
+	makedepends = dpkg
+	makedepends = rsync
+	depends = libcurl-gnutls
+	source = https://github.com/GeoDaCenter/geoda/releases/download/v1.18/geoda_1.18-1disco1_amd64.deb
+	sha512sums = a476ebeeed45b80c8866912f5b28c29a3d9ea9c2a257f2f45114422fbc5471f4976cd2a7cbbf2a9805f7b72f68052ef042bf440e0a874a88ebb9452dfc441f90
+
+pkgname = geoda-bin

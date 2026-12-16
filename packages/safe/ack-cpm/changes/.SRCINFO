@@ -1,0 +1,16 @@
+pkgbase = ack-cpm
+	pkgdesc = A C compiler for 8-bit CPUs, configured for CP/M
+	pkgver = dev
+	pkgrel = 1
+	url = https://github.com/davidgiven/ack
+	arch = x86_64
+	license = BSD-3-Clause
+	provides = ack=dev
+	conflicts = ack
+	conflicts = ack-git
+	source = git+https://github.com/davidgiven/ack.git
+	source = prefix.patch
+	sha256sums = SKIP
+	sha256sums = f1e363499fdd8353a9546626e78c846b52d84477610798fbae19ae732d8f4871
+
+pkgname = ack-cpm

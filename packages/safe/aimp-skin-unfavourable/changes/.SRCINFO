@@ -1,0 +1,17 @@
+pkgbase = aimp-skin-unfavourable
+	pkgdesc = AIMP skin: Unfavourable v1.96 (by quefcyze)
+	pkgver = 20261014
+	pkgrel = 1
+	url = https://github.com/badcast/aimpskins
+	arch = any
+	groups = AIMP_Skins
+	license = custom
+	makedepends = libarchive
+	depends = aimp
+	noextract = aimp-skin-unfavourable-881.archive
+	options = !strip
+	options = !debug
+	source = aimp-skin-unfavourable-881.archive::https://aimp.ru/?do=catalog.download&id=881
+	sha256sums = SKIP
+
+pkgname = aimp-skin-unfavourable

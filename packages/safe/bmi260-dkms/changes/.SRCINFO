@@ -1,0 +1,16 @@
+pkgbase = bmi260-dkms
+	pkgdesc = Driver for the Bosch BMI260 IMU. Provided as a DKMS module.
+	pkgver = 1.1.0
+	pkgrel = 1
+	url = https://github.com/hhd-dev/bmi260
+	arch = any
+	license = GPL2
+	makedepends = git
+	depends = dkms
+	provides = bmi260=1.1.0-1
+	source = git+https://github.com/hhd-dev/bmi260.git#tag=v1.1.0
+	source = dkms.conf
+	sha256sums = 9e28f3b9f32d265910953d4da60728e3d56ecf0044646650b8008460379a7700
+	sha256sums = a7234c31281bb83c382a1d94b4d8843a55d681c6b894d033b2840d008ba84606
+
+pkgname = bmi260-dkms

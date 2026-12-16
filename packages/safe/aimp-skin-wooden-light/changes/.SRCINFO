@@ -1,0 +1,17 @@
+pkgbase = aimp-skin-wooden-light
+	pkgdesc = AIMP skin: Wooden Light 2012-03-13 (by FreeZeek)
+	pkgver = 20261014
+	pkgrel = 1
+	url = https://github.com/badcast/aimpskins
+	arch = any
+	groups = AIMP_Skins
+	license = custom
+	makedepends = libarchive
+	depends = aimp
+	noextract = aimp-skin-wooden-light-272.archive
+	options = !strip
+	options = !debug
+	source = aimp-skin-wooden-light-272.archive::https://aimp.ru/?do=catalog.download&id=272
+	sha256sums = SKIP
+
+pkgname = aimp-skin-wooden-light

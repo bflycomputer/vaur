@@ -1,0 +1,16 @@
+pkgbase = yapi-bin
+	pkgdesc = The API client that lives in your terminal (and your git repo)
+	pkgver = 0.7.1
+	pkgrel = 1
+	url = https://yapi.run/
+	arch = aarch64
+	arch = x86_64
+	license = MIT
+	provides = yapi
+	conflicts = yapi
+	source_aarch64 = yapi-bin_0.7.1_aarch64.tar.gz::https://github.com/jamierpond/yapi/releases/download/v0.7.1/yapi_linux_arm64.tar.gz
+	sha256sums_aarch64 = 1a4cf9acad0f0474f072bae6131c1845c3e6161c3099fb4bde3eb79e62230ccd
+	source_x86_64 = yapi-bin_0.7.1_x86_64.tar.gz::https://github.com/jamierpond/yapi/releases/download/v0.7.1/yapi_linux_amd64.tar.gz
+	sha256sums_x86_64 = 7b96fefa3e93837faf813dd645e23bdaaee95b6527ffdf3dabea415b1f904eb3
+
+pkgname = yapi-bin

@@ -1,0 +1,20 @@
+pkgbase = msxadvance
+	pkgdesc = MSXAdvance ROM Builder
+	pkgver = 0.4
+	pkgrel = 1
+	arch = x86_64
+	arch = i686
+	depends = wine
+	depends = winetricks
+	options = !debug
+	options = !strip
+	source = https://www.zophar.net/fileuploads/2/16423qstzl/MSXAdvance04Bin.zip
+	source = msxadvance
+	source = msxadvance.desktop
+	source = msxadvance.png
+	md5sums = cdaa002e25c1967be341a4008b4b08cd
+	md5sums = SKIP
+	md5sums = SKIP
+	md5sums = SKIP
+
+pkgname = msxadvance

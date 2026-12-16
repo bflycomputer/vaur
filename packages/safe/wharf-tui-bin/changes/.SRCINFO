@@ -1,0 +1,17 @@
+pkgbase = wharf-tui-bin
+	pkgdesc = Keyboard-driven terminal SSH client with a local-first encrypted vault
+	pkgver = 0.1.1
+	pkgrel = 1
+	url = https://wharf.jannekeipert.de
+	arch = aarch64
+	arch = x86_64
+	license = MIT
+	optdepends = openssh: ssh-agent support and ~/.ssh/config import
+	provides = wharf
+	conflicts = wharf
+	source_aarch64 = wharf-tui-bin_0.1.1_aarch64.tar.gz::https://github.com/Janne6565/wharf-tui/releases/download/v0.1.1/wharf_0.1.1_linux_arm64.tar.gz
+	sha256sums_aarch64 = adbd60c6699ab27cabac1da86d5d8ab95e7bb446cd74854802cc6ccf1e285c06
+	source_x86_64 = wharf-tui-bin_0.1.1_x86_64.tar.gz::https://github.com/Janne6565/wharf-tui/releases/download/v0.1.1/wharf_0.1.1_linux_amd64.tar.gz
+	sha256sums_x86_64 = bd23a29ee5b444ec175ccead06456a90808d5ce466e46b844372d91a000b590c
+
+pkgname = wharf-tui-bin

@@ -1,0 +1,13 @@
+pkgbase = csvargs
+	pkgdesc = A command-line tool for processing CSV files with Jinja2 templates and executing commands on each row
+	pkgver = 0.3.1
+	pkgrel = 1
+	url = https://github.com/rickprice/csvargs
+	arch = x86_64
+	license = BSD-3-Clause
+	makedepends = rust
+	makedepends = cargo
+	source = csvargs-0.3.1.tar.gz::https://github.com/rickprice/csvargs/archive/v0.3.1.tar.gz
+	sha256sums = 66e6c0db46ddf103268ca56c30313d4bc1fe6bf8f954bef677b0937580498b25
+
+pkgname = csvargs

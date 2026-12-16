@@ -1,0 +1,16 @@
+pkgbase = switchtube-downloader-bin
+	pkgdesc = A lightweight CLI to download SwitchTube videos
+	pkgver = 0.6.2
+	pkgrel = 1
+	url = https://github.com/domi413/SwitchTube-Downloader
+	arch = aarch64
+	arch = x86_64
+	license = MIT
+	provides = SwitchTube-Downloader
+	conflicts = SwitchTube-Downloader
+	source_aarch64 = switchtube-downloader-bin_0.6.2_aarch64.zip::https://github.com/niekdomi/SwitchTube-Downloader/releases/download/v0.6.2/switchtube-downloader_linux_arm64.zip
+	sha256sums_aarch64 = 7fa91b4c8b0a66bbf865670b94d5a00498f31dc46457ee05d206331c72bf273c
+	source_x86_64 = switchtube-downloader-bin_0.6.2_x86_64.zip::https://github.com/niekdomi/SwitchTube-Downloader/releases/download/v0.6.2/switchtube-downloader_linux_amd64.zip
+	sha256sums_x86_64 = 23931022720b087613a0a2ae2915096153a2b0bdb673f67e0a6ab535bd0f55d4
+
+pkgname = switchtube-downloader-bin

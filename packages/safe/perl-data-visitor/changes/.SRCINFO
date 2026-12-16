@@ -1,0 +1,19 @@
+pkgbase = perl-data-visitor
+	pkgdesc = Perl/CPAN Module Data::Visitor: Visitor style traversal of Perl data structures
+	pkgver = 0.32
+	pkgrel = 1
+	url = https://metacpan.org/release/Data-Visitor
+	arch = any
+	license = PerlArtistic
+	license = GPL
+	checkdepends = perl-test-needs
+	depends = perl-moose>=0.89
+	depends = perl-tie-toobject>=0.01
+	depends = perl-namespace-clean>=0.19
+	depends = perl>=5.006
+	options = !emptydirs
+	source = http://search.cpan.org/CPAN/authors/id/E/ET/ETHER/Data-Visitor-0.32.tar.gz
+	md5sums = eea307c1211209ca9c6b286e7373813d
+	sha512sums = f192f851d0e31b432c89573d85a165c9bc7e7f687980610ed8841bc77d72a55d4d3a2c104bab04d0b797ebc18f4b134596683be865aa052cde2b837a02426632
+
+pkgname = perl-data-visitor

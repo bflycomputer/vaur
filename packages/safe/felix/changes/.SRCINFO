@@ -1,0 +1,20 @@
+pkgbase = felix
+	pkgdesc = The Felix programming language
+	pkgver = 2019.01.06.r82.gb2de456f4
+	pkgrel = 1
+	url = https://github.com/felix-lang/felix
+	arch = x86_64
+	license = Felix is Free For Any Use (FFAU)/Public Domain.
+	makedepends = ocaml
+	depends = python3
+	depends = gcc
+	depends = gmp
+	depends = gsl
+	depends = sdl2
+	depends = sdl2_ttf
+	depends = sdl2_gfx
+	depends = sdl2_image
+	source = felix::git+https://github.com/felix-lang/felix
+	sha512sums = SKIP
+
+pkgname = felix

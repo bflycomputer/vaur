@@ -1,0 +1,20 @@
+pkgbase = rivalcfg-gui
+	pkgdesc = GTK3 GUI configuration tool for SteelSeries mice (via rivalcfg)
+	pkgver = 1.5.1
+	pkgrel = 2
+	url = https://github.com/MrGodzilla38/rivalcfg-gui
+	install = rivalcfg-gui.install
+	arch = any
+	license = GPL-3.0-or-later
+	makedepends = gcc
+	depends = python
+	depends = python-gobject
+	depends = python-cairo
+	depends = rivalcfg
+	depends = python-evdev
+	depends = python-pynput
+	depends = python-xlib
+	source = rivalcfg-gui-1.5.1.tar.gz::https://github.com/MrGodzilla38/rivalcfg-gui/archive/refs/tags/v1.5.1.tar.gz
+	sha256sums = 3edcf1ab14fee1987c087f1f26e1a3c7b5537b0b7561927e659c64e0bca396e1
+
+pkgname = rivalcfg-gui

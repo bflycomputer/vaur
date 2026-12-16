@@ -1,0 +1,18 @@
+pkgbase = easyterm-git
+	pkgdesc = Serial Port Terminal Emulator
+	pkgver = r140.6e52c8e
+	pkgrel = 1
+	url = https://github.com/marker5a/EasyTerm
+	arch = x86_64
+	arch = i686
+	license = GPLv3
+	makedepends = git
+	makedepends = qt5-base
+	depends = qt5-serialport
+	provides = easyterm
+	conflicts = easyterm
+	replaces = easyterm
+	source = easyterm-git::git+https://github.com/marker5a/EasyTerm.git
+	md5sums = SKIP
+
+pkgname = easyterm-git

@@ -1,0 +1,14 @@
+pkgbase = alloyctl-bin
+	pkgdesc = SteelSeries device configuration TUI for Linux (prebuilt binary)
+	pkgver = 0.3.2
+	pkgrel = 1
+	url = https://github.com/szymonwilczek/alloyctl
+	arch = x86_64
+	license = GPL-2.0-only
+	depends = ncurses
+	provides = alloyctl
+	conflicts = alloyctl
+	source = https://github.com/szymonwilczek/alloyctl/releases/download/v0.3.2/alloyctl-0.3.2-linux-x86_64.tar.gz
+	sha256sums = d6a1d477dc103e22e5dfaf98a0227d75ac99502e76358f8baff26cba7386f071
+
+pkgname = alloyctl-bin

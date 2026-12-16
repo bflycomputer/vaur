@@ -1,0 +1,17 @@
+pkgbase = aimp-skin-t-white
+	pkgdesc = AIMP skin: T-White v1.1 (by NikolavRj)
+	pkgver = 20261014
+	pkgrel = 1
+	url = https://github.com/badcast/aimpskins
+	arch = any
+	groups = AIMP_Skins
+	license = custom
+	makedepends = libarchive
+	depends = aimp
+	noextract = aimp-skin-t-white-190.archive
+	options = !strip
+	options = !debug
+	source = aimp-skin-t-white-190.archive::https://aimp.ru/?do=catalog.download&id=190
+	sha256sums = SKIP
+
+pkgname = aimp-skin-t-white

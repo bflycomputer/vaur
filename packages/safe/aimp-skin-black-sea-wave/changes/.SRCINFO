@@ -1,0 +1,17 @@
+pkgbase = aimp-skin-black-sea-wave
+	pkgdesc = AIMP skin: Black sea wave 2014-03-07 (by Marat_S)
+	pkgver = 20261014
+	pkgrel = 1
+	url = https://github.com/badcast/aimpskins
+	arch = any
+	groups = AIMP_Skins
+	license = custom
+	makedepends = libarchive
+	depends = aimp
+	noextract = aimp-skin-black-sea-wave-555.archive
+	options = !strip
+	options = !debug
+	source = aimp-skin-black-sea-wave-555.archive::https://aimp.ru/?do=catalog.download&id=555
+	sha256sums = SKIP
+
+pkgname = aimp-skin-black-sea-wave

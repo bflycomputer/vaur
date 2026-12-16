@@ -1,0 +1,19 @@
+pkgbase = yt-dlp-gui
+	pkgdesc = A modern Qt6 GUI for yt-dlp
+	pkgver = r20.db8f441
+	pkgrel = 1
+	url = https://github.com/enesehs/yt-dlp-gui
+	arch = any
+	license = MIT
+	makedepends = git
+	depends = python
+	depends = pyside6
+	depends = python-requests
+	depends = yt-dlp
+	depends = ffmpeg
+	provides = yt-dlp-gui
+	conflicts = yt-dlp-gui
+	source = git+https://github.com/enesehs/yt-dlp-gui.git
+	sha256sums = SKIP
+
+pkgname = yt-dlp-gui

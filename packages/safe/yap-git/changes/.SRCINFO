@@ -1,0 +1,24 @@
+pkgbase = yap-git
+	pkgdesc = Package software with ease
+	pkgver = v2.6.3.r3.5117614
+	pkgrel = 1
+	url = https://github.com/M0Rf30/yap
+	arch = armv6h
+	arch = armv7h
+	arch = arm
+	arch = aarch64
+	arch = x86_64
+	license = GPL-3.0-only
+	makedepends = git
+	makedepends = go
+	makedepends = upx
+	depends = glibc
+	optdepends = apk-tools: for alpine experimenting on native host
+	optdepends = pacman: for arch experimenting on native host
+	provides = yap
+	conflicts = yap
+	options = !strip
+	source = yap::git+https://github.com/M0Rf30/yap
+	sha256sums = SKIP
+
+pkgname = yap-git

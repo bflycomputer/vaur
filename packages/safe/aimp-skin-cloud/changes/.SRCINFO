@@ -1,0 +1,17 @@
+pkgbase = aimp-skin-cloud
+	pkgdesc = AIMP skin: Cloud v1.4 (by Kadae)
+	pkgver = 20261014
+	pkgrel = 1
+	url = https://github.com/badcast/aimpskins
+	arch = any
+	groups = AIMP_Skins
+	license = custom
+	makedepends = libarchive
+	depends = aimp
+	noextract = aimp-skin-cloud-538.archive
+	options = !strip
+	options = !debug
+	source = aimp-skin-cloud-538.archive::https://aimp.ru/?do=catalog.download&id=538
+	sha256sums = SKIP
+
+pkgname = aimp-skin-cloud

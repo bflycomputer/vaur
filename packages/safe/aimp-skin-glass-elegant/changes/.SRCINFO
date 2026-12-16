@@ -1,0 +1,17 @@
+pkgbase = aimp-skin-glass-elegant
+	pkgdesc = AIMP skin: Glass Elegant 2011-12-02 (by Xpand)
+	pkgver = 20261014
+	pkgrel = 1
+	url = https://github.com/badcast/aimpskins
+	arch = any
+	groups = AIMP_Skins
+	license = custom
+	makedepends = libarchive
+	depends = aimp
+	noextract = aimp-skin-glass-elegant-220.archive
+	options = !strip
+	options = !debug
+	source = aimp-skin-glass-elegant-220.archive::https://aimp.ru/?do=catalog.download&id=220
+	sha256sums = SKIP
+
+pkgname = aimp-skin-glass-elegant

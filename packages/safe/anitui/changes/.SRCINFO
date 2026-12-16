@@ -1,0 +1,16 @@
+pkgbase = anitui
+	pkgdesc = a tui for browsing and streaming anime
+	pkgver = 0.2.2
+	pkgrel = 1
+	url = https://github.com/typechecks/anitui
+	arch = x86_64
+	arch = aarch64
+	license = GPL-3.0-only
+	makedepends = go
+	optdepends = mpv: media player for streaming
+	optdepends = vlc: media player for streaming
+	optdepends = haruna: media player for streaming
+	source = anitui-0.2.2.tar.gz::https://github.com/typechecks/anitui/archive/v0.2.2.tar.gz
+	sha256sums = SKIP
+
+pkgname = anitui

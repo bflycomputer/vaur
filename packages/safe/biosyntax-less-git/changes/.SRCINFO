@@ -1,0 +1,15 @@
+pkgbase = biosyntax-less-git
+	pkgdesc = Syntax Highlighting for Computational Biology, less plugin
+	pkgver = 1.0.0.r20.g23259cd
+	pkgrel = 1
+	url = https://biosyntax.org/
+	arch = any
+	license = GPL3
+	makedepends = sed
+	makedepends = git
+	depends = less
+	depends = source-highlight
+	source = biosyntax-less-git::git+https://github.com/bioSyntax/bioSyntax.git
+	sha256sums = SKIP
+
+pkgname = biosyntax-less-git

@@ -1,0 +1,13 @@
+pkgbase = hstdb
+	pkgdesc = Better history management for zsh.
+	pkgver = 2.1.0
+	pkgrel = 1
+	url = https://github.com/AlexanderThaller/hstdb
+	arch = x86_64
+	license = MIT
+	makedepends = cargo
+	depends = sqlite
+	source = hstdb-2.1.0.tar.gz::https://github.com/AlexanderThaller/hstdb/archive/refs/tags/2.1.0.tar.gz
+	sha512sums = 1a29c81e52822823967178e53f9135ba66ed156ebe36145e778f48e8390e7e6b8420897d07d40dfc9434d3068fdbafc1831bf441d127d2f3ba42d7a2e686188e
+
+pkgname = hstdb

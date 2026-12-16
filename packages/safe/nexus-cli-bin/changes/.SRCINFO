@@ -1,0 +1,16 @@
+pkgbase = nexus-cli-bin
+	pkgdesc = Command-line client and MCP server for self-hosted Nexus personal search
+	pkgver = 0.12.1
+	pkgrel = 1
+	url = https://github.com/yasen-pavlov/nexus
+	arch = aarch64
+	arch = x86_64
+	license = MIT
+	provides = nexus-cli
+	conflicts = nexus-cli
+	source_aarch64 = nexus-cli-bin_0.12.1_aarch64.tar.gz::https://github.com/yasen-pavlov/nexus/releases/download/v0.12.1/nexus-cli_0.12.1_linux_arm64.tar.gz
+	sha256sums_aarch64 = 85f4e4e70e4b09170bd9c067e08e2e079f6d7d1abaf56e3e559ebdab8133136b
+	source_x86_64 = nexus-cli-bin_0.12.1_x86_64.tar.gz::https://github.com/yasen-pavlov/nexus/releases/download/v0.12.1/nexus-cli_0.12.1_linux_amd64.tar.gz
+	sha256sums_x86_64 = 441097813c3552e5318dc849c739596ca198add81989d8e78cee3bc7a12867f2
+
+pkgname = nexus-cli-bin

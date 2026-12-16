@@ -1,0 +1,17 @@
+pkgbase = aimp-skin-xiialive
+	pkgdesc = AIMP skin: XiiaLive v1.1 (by Sergio7786)
+	pkgver = 20261014
+	pkgrel = 1
+	url = https://github.com/badcast/aimpskins
+	arch = any
+	groups = AIMP_Skins
+	license = custom
+	makedepends = libarchive
+	depends = aimp
+	noextract = aimp-skin-xiialive-292.archive
+	options = !strip
+	options = !debug
+	source = aimp-skin-xiialive-292.archive::https://aimp.ru/?do=catalog.download&id=292
+	sha256sums = SKIP
+
+pkgname = aimp-skin-xiialive

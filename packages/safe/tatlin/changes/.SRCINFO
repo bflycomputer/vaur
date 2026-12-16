@@ -1,0 +1,17 @@
+pkgbase = tatlin
+	pkgdesc = 3D STL and G-code viewer
+	pkgver = 0.3.1
+	pkgrel = 1
+	url = https://github.com/dkobozev/tatlin
+	arch = any
+	license = GPL2
+	makedepends = python-setuptools
+	depends = python-wxpython
+	depends = python-numpy
+	depends = python-pillow
+	depends = python-opengl
+	depends = python-six
+	source = tatlin-0.3.1.tar.gz::https://github.com/dkobozev/tatlin/archive/refs/tags/v0.3.1.tar.gz
+	sha256sums = b907ecd9b7c06b9754f1e9237ca78c180a4e4c36ab73955de0ad205978c054ee
+
+pkgname = tatlin

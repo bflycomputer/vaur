@@ -1,0 +1,14 @@
+pkgbase = shipments
+	pkgdesc = A GTK3 mobile/desktop application for tracking multiple shipments
+	pkgver = 0.3.0
+	pkgrel = 1
+	url = https://git.sr.ht/~martijnbraam/shipments
+	arch = any
+	license = GPLv3
+	makedepends = git
+	makedepends = meson
+	depends = python-gobject
+	source = shipments::git+https://git.sr.ht/~martijnbraam/shipments#tag=0.3.0
+	sha256sums = SKIP
+
+pkgname = shipments

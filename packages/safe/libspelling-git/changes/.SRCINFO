@@ -1,0 +1,22 @@
+pkgbase = libspelling-git
+	pkgdesc = Spellcheck library for GTK4
+	pkgver = r29.8a8b31b
+	pkgrel = 1
+	url = https://gitlab.gnome.org/chergert/libspelling/
+	arch = x86_64
+	license = LGPL
+	makedepends = autoconf-archive
+	makedepends = git
+	makedepends = gtk-doc
+	makedepends = gobject-introspection
+	makedepends = gi-docgen
+	makedepends = vala
+	depends = gtk4
+	depends = enchant
+	depends = gtksourceview5
+	provides = libspelling
+	conflicts = libspelling
+	source = git+https://gitlab.gnome.org/chergert/libspelling.git#commit=HEAD
+	b2sums = SKIP
+
+pkgname = libspelling-git

@@ -1,0 +1,19 @@
+pkgbase = carapace-spec-bin
+	pkgdesc = A multi-shell completion spec
+	pkgver = 1.10.2
+	pkgrel = 1
+	url = https://github.com/rsteube/carapace-spec
+	arch = aarch64
+	arch = i686
+	arch = x86_64
+	license = MIT
+	provides = carapace-spec
+	conflicts = carapace-spec
+	source_aarch64 = carapace-spec-bin_1.10.2_aarch64.tar.gz::https://github.com/carapace-sh/carapace-spec/releases/download/v1.10.2/carapace-spec_1.10.2_linux_arm64.tar.gz
+	sha256sums_aarch64 = 6d8260887be02ca01adf157011dc8649504dcdd8cb93bc80735d9317df29a268
+	source_i686 = carapace-spec-bin_1.10.2_i686.tar.gz::https://github.com/carapace-sh/carapace-spec/releases/download/v1.10.2/carapace-spec_1.10.2_linux_386.tar.gz
+	sha256sums_i686 = 045c642f80e7d7eba1edd0ec9cf2d0eb46dbbf22fa8ad71ff2a281e86cca51fb
+	source_x86_64 = carapace-spec-bin_1.10.2_x86_64.tar.gz::https://github.com/carapace-sh/carapace-spec/releases/download/v1.10.2/carapace-spec_1.10.2_linux_amd64.tar.gz
+	sha256sums_x86_64 = 1ff3a7423dd9f22b01d3a6d92965af3a1b956ba94815cd79dead0fdccb2bdb59
+
+pkgname = carapace-spec-bin

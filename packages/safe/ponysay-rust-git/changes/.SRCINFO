@@ -1,0 +1,16 @@
+pkgbase = ponysay-rust-git
+	pkgdesc = Bare-bones implementation of ponysay in rust
+	pkgver = 0.2.r0.gcacf653
+	pkgrel = 1
+	url = https://github.com/evant/ponysay-rust
+	arch = any
+	license = GPL3
+	license = FDL
+	makedepends = rust
+	makedepends = git
+	provides = ponysay
+	conflicts = ponysay
+	source = ponysay::git+https://github.com/evant/ponysay-rust.git
+	sha256sums = SKIP
+
+pkgname = ponysay-rust-git

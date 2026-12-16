@@ -1,0 +1,17 @@
+pkgbase = cspace
+	pkgdesc = A simple color conversion and formatting tool
+	pkgver = 1.0.1
+	pkgrel = 1
+	url = https://github.com/DRKblade/cspace
+	install = cspace.install
+	arch = i686
+	arch = x86_64
+	license = GPL3
+	makedepends = cmake
+	makedepends = git
+	makedepends = pkg-config
+	depends = gcc-libs
+	source = https://github.com/DRKblade/cspace/releases/download/v1.0.1/cspace-1.0.1.tar
+	sha256sums = d40e95dbaefb324c1f2ac78db5d122d9a864a8dcbb226585ebebdfdf99dec8f4
+
+pkgname = cspace

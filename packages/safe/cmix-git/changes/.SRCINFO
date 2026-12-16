@@ -1,0 +1,19 @@
+pkgbase = cmix-git
+	pkgdesc = lossless data compression program aimed at optimizing compression ratio at the cost of high CPU/memory usage
+	pkgver = 21.r10.g38e2a9e
+	pkgrel = 1
+	url = https://github.com/byronknoll/cmix
+	arch = x86_64
+	license = GPL-3.0-only
+	makedepends = git
+	makedepends = clang
+	depends = glibc
+	depends = gcc-libs
+	provides = cmix
+	conflicts = cmix
+	source = cmix-git::git+https://github.com/byronknoll/cmix
+	source = clang21.patch
+	sha256sums = SKIP
+	sha256sums = 50e77b7ffb8ead9b3a4d109f909830764816edf997887d30bfdcc26385b35fa1
+
+pkgname = cmix-git

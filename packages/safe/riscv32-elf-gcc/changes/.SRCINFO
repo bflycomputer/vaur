@@ -1,0 +1,27 @@
+pkgbase = riscv32-elf-gcc
+	pkgdesc = The GNU Compiler Collection - cross compiler for RISCV32 (bare-metal) target
+	pkgver = 9.3.0
+	pkgrel = 1
+	url = https://gcc.gnu.org/
+	arch = x86_64
+	license = GPL
+	license = LGPL
+	license = FDL
+	makedepends = gmp
+	makedepends = mpfr
+	makedepends = riscv32-elf-newlib
+	depends = riscv32-elf-binutils
+	depends = zlib
+	depends = libmpc
+	optdepends = riscv32-elf-newlib: Standard C library optimized for embedded systems
+	options = !emptydirs
+	options = !strip
+	source = https://ftp.gnu.org/gnu/gcc/gcc-9.3.0/gcc-9.3.0.tar.xz
+	source = https://ftp.gnu.org/gnu/gcc/gcc-9.3.0/gcc-9.3.0.tar.xz.sig
+	source = https://libisl.sourceforge.io/isl-0.22.tar.xz
+	validpgpkeys = 33C235A34C46AA3FFB293709A328C3A2C3C45C06
+	sha512sums = 4b9e3639eef6e623747a22c37a904b4750c93b6da77cf3958d5047e9b5ebddb7eebe091cc16ca0a227c0ecbd2bf3b984b221130f269a97ee4cc18f9cf6c444de
+	sha512sums = SKIP
+	sha512sums = 7c3c9502ea07e4d47a823841837c3aa0b9d7ba0fe58deaf180734e44c18e53735ec783645da0bdc56b617c9e639b226cc03b40a947f852e1e787166a64f59424
+
+pkgname = riscv32-elf-gcc

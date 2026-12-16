@@ -1,0 +1,18 @@
+pkgbase = python-opt-einsum-fx
+	pkgdesc = Optimizing einsum with torch.fx
+	pkgver = 0.1.4
+	pkgrel = 1
+	url = https://github.com/zasdfgbnm/opt-einsum-fx
+	arch = any
+	license = MIT
+	makedepends = python-build
+	makedepends = python-installer
+	makedepends = python-setuptools
+	makedepends = python-wheel
+	depends = python-pytorch
+	depends = python-opt_einsum
+	depends = python-packaging
+	source = opt_einsum_fx-0.1.4.tar.gz::https://files.pythonhosted.org/packages/source/o/opt_einsum_fx/opt_einsum_fx-0.1.4.tar.gz
+	sha256sums = 7eeb7f91ecb70be65e6179c106ea7f64fc1db6319e3d1289a4518b384f81e74f
+
+pkgname = python-opt-einsum-fx

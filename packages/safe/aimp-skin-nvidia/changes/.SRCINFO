@@ -1,0 +1,17 @@
+pkgbase = aimp-skin-nvidia
+	pkgdesc = AIMP skin: NVIDIA 2013-10-30 (by sagitt.67)
+	pkgver = 20261014
+	pkgrel = 1
+	url = https://github.com/badcast/aimpskins
+	arch = any
+	groups = AIMP_Skins
+	license = custom
+	makedepends = libarchive
+	depends = aimp
+	noextract = aimp-skin-nvidia-425.archive
+	options = !strip
+	options = !debug
+	source = aimp-skin-nvidia-425.archive::https://aimp.ru/?do=catalog.download&id=425
+	sha256sums = SKIP
+
+pkgname = aimp-skin-nvidia

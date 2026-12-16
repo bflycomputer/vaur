@@ -1,0 +1,13 @@
+pkgbase = eclipse-rcp-source
+	pkgdesc = RCP sources for Eclipse IDE
+	pkgver = 4.21
+	pkgrel = 1
+	url = http://eclipse.org/platform/
+	arch = any
+	license = EPL
+	depends = eclipse>=4.3.0
+	options = !strip
+	source = https://www.eclipse.org/downloads/download.php?file=/eclipse/downloads/drops4/R-4.21-202109060500/org.eclipse.rcp.source-4.21.zip&r=1
+	sha256sums = cc5a35a6ce818b5aee182ab5915955b51604e8214a42cba2258f434a837271fe
+
+pkgname = eclipse-rcp-source

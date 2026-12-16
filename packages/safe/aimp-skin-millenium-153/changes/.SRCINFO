@@ -1,0 +1,17 @@
+pkgbase = aimp-skin-millenium-153
+	pkgdesc = AIMP skin: Millenium v2.0 (by Prince)
+	pkgver = 20261014
+	pkgrel = 1
+	url = https://github.com/badcast/aimpskins
+	arch = any
+	groups = AIMP_Skins
+	license = custom
+	makedepends = libarchive
+	depends = aimp
+	noextract = aimp-skin-millenium-153-153.archive
+	options = !strip
+	options = !debug
+	source = aimp-skin-millenium-153-153.archive::https://aimp.ru/?do=catalog.download&id=153
+	sha256sums = SKIP
+
+pkgname = aimp-skin-millenium-153

@@ -1,0 +1,16 @@
+pkgbase = fprettify
+	pkgdesc = An auto-formatter for modern Fortran code that imposes strict whitespace formatting, written in Python.
+	pkgver = 0.3.7
+	pkgrel = 3
+	arch = x86_64
+	arch = i686
+	license = GPL-3.0-or-later
+	makedepends = python-build
+	makedepends = python-installer
+	makedepends = python-wheel
+	makedepends = python-setuptools
+	depends = python
+	source = https://github.com/pseewald/fprettify/archive/v0.3.7.tar.gz
+	sha256sums = 052da19a9080a6641d3202e10572cf3d978e6bcc0e7db29c1eb8ba724e89adc7
+
+pkgname = fprettify

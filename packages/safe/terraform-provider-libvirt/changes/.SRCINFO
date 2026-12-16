@@ -1,0 +1,20 @@
+pkgbase = terraform-provider-libvirt
+	pkgver = v0.9.7
+	pkgrel = 1
+	url = https://github.com/dmacvicar/terraform-provider-libvirt
+	install = terraform-provider-libvirt.install
+	arch = x86_64
+	license = Apache
+	checkdepends = go
+	makedepends = git
+	makedepends = go
+	depends = libvirt
+	depends = cdrtools
+	source = terraform-provider-libvirt-v0.9.7.tar.gz::https://github.com/dmacvicar/terraform-provider-libvirt/archive/refs/tags/v0.9.7.tar.gz
+	sha256sums = 94b859477830e8d0d7a6a8a0fa5ac714b714e114d90242d2a285dc3b4905a03f
+
+pkgname = terraform-provider-libvirt
+	pkgdesc = Provision libvirt machines with terraform
+
+pkgname = opentofu-provider-libvirt
+	pkgdesc = Provision libvirt machines with OpenTofu

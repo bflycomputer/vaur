@@ -1,0 +1,17 @@
+pkgbase = aimp-skin-tech
+	pkgdesc = AIMP skin: Tech 2011-12-01 (by AngelAG)
+	pkgver = 20261014
+	pkgrel = 1
+	url = https://github.com/badcast/aimpskins
+	arch = any
+	groups = AIMP_Skins
+	license = custom
+	makedepends = libarchive
+	depends = aimp
+	noextract = aimp-skin-tech-219.archive
+	options = !strip
+	options = !debug
+	source = aimp-skin-tech-219.archive::https://aimp.ru/?do=catalog.download&id=219
+	sha256sums = SKIP
+
+pkgname = aimp-skin-tech

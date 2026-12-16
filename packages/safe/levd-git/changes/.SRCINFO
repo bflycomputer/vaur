@@ -1,0 +1,21 @@
+pkgbase = levd-git
+	pkgdesc = Daemon to control NZXT Kraken x61
+	pkgver = r24.cd12fdf
+	pkgrel = 4
+	url = https://github.com/graphcareful/levd
+	arch = i686
+	arch = x86_64
+	license = MIT
+	makedepends = git
+	makedepends = cmake
+	depends = google-glog
+	depends = yaml-cpp
+	depends = libusb
+	depends = lm_sensors
+	provides = levd
+	conflicts = levd
+	backup = etc/leviathan/levd.cfg
+	source = levd::git+https://github.com/graphcareful/levd.git
+	md5sums = SKIP
+
+pkgname = levd-git

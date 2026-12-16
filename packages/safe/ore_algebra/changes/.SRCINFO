@@ -1,0 +1,19 @@
+pkgbase = ore_algebra
+	pkgdesc = An implementation of Ore algebras for Sage
+	pkgver = 0.5
+	pkgrel = 1
+	url = http://www.risc.jku.at/research/combinat/software/ore_algebra/
+	arch = x86_64
+	license = GPL-2.0-only
+	makedepends = cython
+	makedepends = git
+	makedepends = python-build
+	makedepends = python-installer
+	makedepends = python-pkgconfig
+	makedepends = python-setuptools
+	makedepends = python-wheel
+	depends = sagemath
+	source = git+https://github.com/mkauers/ore_algebra#tag=0.5
+	sha256sums = 880ee5826144e3d37042e053d6d094c2e7219adb0623060a98eb3859336fbf00
+
+pkgname = ore_algebra

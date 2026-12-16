@@ -1,0 +1,26 @@
+pkgbase = ffdiaporama
+	pkgdesc = application for creating video sequences consisting of photos, movies, music
+	pkgver = 2.1
+	pkgrel = 5
+	url = http://ffdiaporama.tuxfamily.org
+	arch = x86_64
+	license = GPL2
+	makedepends = gcc
+	depends = ffmpeg2.1
+	depends = sdl
+	depends = sdl_mixer
+	depends = qt6-base
+	depends = qt6-tools
+	depends = qt6-svg
+	depends = sqlite
+	depends = exiv2
+	depends = taglib
+	options = debug
+	source = https://sourceforge.net/projects/ffdiaporama/files/ffdiaporama_bin_2.1.2014.0209.tar.gz
+	source = exiv2_0-28_fix.patch
+	source = ffdiaporama_2.1-1.diff.gz
+	md5sums = f9f46277153cf49f6947973778516adb
+	md5sums = SKIP
+	md5sums = SKIP
+
+pkgname = ffdiaporama

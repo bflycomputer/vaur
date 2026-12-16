@@ -1,0 +1,13 @@
+pkgbase = gnome-shell-extension-panel-date-format
+	pkgdesc = Allows to customize the date format on the panel
+	pkgver = 25
+	pkgrel = 1
+	url = https://github.com/KEIII/gnome-shell-panel-date-format
+	arch = any
+	license = MIT
+	depends = gnome-shell>=1:45
+	depends = gnome-shell<1:52
+	source = panel-date-format-25.tar.gz::https://github.com/KEIII/gnome-shell-panel-date-format/archive/v25.tar.gz
+	sha256sums = c78ad44f1aef58c6d57edff16b6f4f2e2cf672e3b2dedd35400ac4d1cd4989b8
+
+pkgname = gnome-shell-extension-panel-date-format

@@ -1,0 +1,17 @@
+pkgbase = aimp-skin-220v
+	pkgdesc = AIMP skin: 220V 2011-11-05 (by Xpand)
+	pkgver = 20261014
+	pkgrel = 1
+	url = https://github.com/badcast/aimpskins
+	arch = any
+	groups = AIMP_Skins
+	license = custom
+	makedepends = libarchive
+	depends = aimp
+	noextract = aimp-skin-220v-191.archive
+	options = !strip
+	options = !debug
+	source = aimp-skin-220v-191.archive::https://aimp.ru/?do=catalog.download&id=191
+	sha256sums = SKIP
+
+pkgname = aimp-skin-220v

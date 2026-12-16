@@ -1,0 +1,23 @@
+pkgbase = walltone-git
+	pkgdesc = Wallpaper and theme management application
+	pkgver = r158.gab5a860
+	pkgrel = 1
+	url = https://github.com/kasper24/walltone
+	arch = x86_64
+	license = GPL3
+	makedepends = npm
+	makedepends = nodejs
+	makedepends = git
+	depends = nss
+	depends = libsecret
+	depends = swaybg
+	depends = mpvpaper
+	depends = linux-wallpaperengine
+	depends = cage
+	depends = grim
+	depends = ffmpeg
+	depends = steamcmd
+	source = walltone-git::git+https://github.com/kasper24/walltone.git
+	sha256sums = SKIP
+
+pkgname = walltone-git

@@ -1,0 +1,22 @@
+pkgbase = q2pro-git
+	pkgdesc = An enhanced Quake 2 client and server (Git/source build)
+	pkgver = r1713
+	pkgrel = 1
+	url = http://skuller.net/q2pro/
+	install = q2pro.install
+	arch = i686
+	arch = x86_64
+	license = GPL2
+	makedepends = libpng12
+	makedepends = libjpeg6-turbo
+	makedepends = curl
+	makedepends = openal
+	depends = sdl
+	depends = zlib
+	optdepends = quake2: additional mods (symlink to ~/.q2pro)
+	conflicts = q2pro
+	source = q2pro::git+https://github.com/AndreyNazarov/q2pro.git
+	validpgpkeys = 748231EBCBD808A14F5E85D28C004C2F93481F6B
+	sha512sums = SKIP
+
+pkgname = q2pro-git

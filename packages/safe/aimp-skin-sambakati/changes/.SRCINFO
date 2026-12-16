@@ -1,0 +1,17 @@
+pkgbase = aimp-skin-sambakati
+	pkgdesc = AIMP skin: Sambakati 2015-06-01 (by amdpastrana)
+	pkgver = 20261014
+	pkgrel = 1
+	url = https://github.com/badcast/aimpskins
+	arch = any
+	groups = AIMP_Skins
+	license = custom
+	makedepends = libarchive
+	depends = aimp
+	noextract = aimp-skin-sambakati-689.archive
+	options = !strip
+	options = !debug
+	source = aimp-skin-sambakati-689.archive::https://aimp.ru/?do=catalog.download&id=689
+	sha256sums = SKIP
+
+pkgname = aimp-skin-sambakati

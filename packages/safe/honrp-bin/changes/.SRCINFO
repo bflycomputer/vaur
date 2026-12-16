@@ -1,0 +1,23 @@
+pkgbase = honrp-bin
+	pkgdesc = Discord Rich Presence for Heroes of Newerth (Juvio) on Linux/Steam Proton
+	pkgver = 0.3.12
+	pkgrel = 1
+	url = https://github.com/NasirA1991/honrp
+	arch = x86_64
+	license = MIT
+	depends = glibc
+	depends = libxkbcommon
+	depends = wayland
+	depends = libx11
+	depends = libxcursor
+	depends = libxi
+	depends = libxrandr
+	depends = vulkan-icd-loader
+	depends = hicolor-icon-theme
+	provides = honrp
+	conflicts = honrp
+	options = !strip
+	source = honrp-0.3.12-x86_64-linux.tar.gz::https://github.com/NasirA1991/honrp/releases/download/v0.3.12/honrp-v0.3.12-x86_64-linux.tar.gz
+	sha256sums = cb5e7bb303744081834f21d8a0d9d9b6ac3638717fb1a38c0da21bff766628b5
+
+pkgname = honrp-bin

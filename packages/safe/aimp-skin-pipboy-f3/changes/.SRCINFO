@@ -1,0 +1,17 @@
+pkgbase = aimp-skin-pipboy-f3
+	pkgdesc = AIMP skin: PipBoy F3 2015-09-08 (by Russell)
+	pkgver = 20261014
+	pkgrel = 1
+	url = https://github.com/badcast/aimpskins
+	arch = any
+	groups = AIMP_Skins
+	license = custom
+	makedepends = libarchive
+	depends = aimp
+	noextract = aimp-skin-pipboy-f3-725.archive
+	options = !strip
+	options = !debug
+	source = aimp-skin-pipboy-f3-725.archive::https://aimp.ru/?do=catalog.download&id=725
+	sha256sums = SKIP
+
+pkgname = aimp-skin-pipboy-f3

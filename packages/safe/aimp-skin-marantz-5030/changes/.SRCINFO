@@ -1,0 +1,17 @@
+pkgbase = aimp-skin-marantz-5030
+	pkgdesc = AIMP skin: Marantz 5030 v1.61 (by McClaud)
+	pkgver = 20261014
+	pkgrel = 1
+	url = https://github.com/badcast/aimpskins
+	arch = any
+	groups = AIMP_Skins
+	license = custom
+	makedepends = libarchive
+	depends = aimp
+	noextract = aimp-skin-marantz-5030-563.archive
+	options = !strip
+	options = !debug
+	source = aimp-skin-marantz-5030-563.archive::https://aimp.ru/?do=catalog.download&id=563
+	sha256sums = SKIP
+
+pkgname = aimp-skin-marantz-5030

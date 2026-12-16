@@ -1,0 +1,17 @@
+pkgbase = aimp-skin-bezimeni1
+	pkgdesc = AIMP skin: BezImeni1 v1.04 (by Banned)
+	pkgver = 20261014
+	pkgrel = 1
+	url = https://github.com/badcast/aimpskins
+	arch = any
+	groups = AIMP_Skins
+	license = custom
+	makedepends = libarchive
+	depends = aimp
+	noextract = aimp-skin-bezimeni1-528.archive
+	options = !strip
+	options = !debug
+	source = aimp-skin-bezimeni1-528.archive::https://aimp.ru/?do=catalog.download&id=528
+	sha256sums = SKIP
+
+pkgname = aimp-skin-bezimeni1

@@ -1,0 +1,17 @@
+pkgbase = aimp-skin-tiesto
+	pkgdesc = AIMP skin: Tiesto v1.1 (by -=Lee=-)
+	pkgver = 20261014
+	pkgrel = 1
+	url = https://github.com/badcast/aimpskins
+	arch = any
+	groups = AIMP_Skins
+	license = custom
+	makedepends = libarchive
+	depends = aimp
+	noextract = aimp-skin-tiesto-316.archive
+	options = !strip
+	options = !debug
+	source = aimp-skin-tiesto-316.archive::https://aimp.ru/?do=catalog.download&id=316
+	sha256sums = SKIP
+
+pkgname = aimp-skin-tiesto

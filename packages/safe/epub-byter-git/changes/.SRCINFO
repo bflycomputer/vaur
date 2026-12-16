@@ -1,0 +1,25 @@
+pkgbase = epub-byter-git
+	pkgdesc = Cross-platform eReader: multi-book EPUB library, terminal reader and SDL2 GUI (from git)
+	pkgver = 0.1.0
+	pkgrel = 1
+	url = https://github.com/Bytewheel/epub-byter
+	arch = x86_64
+	arch = aarch64
+	license = MIT
+	makedepends = cmake
+	makedepends = git
+	depends = glibc
+	depends = libxml2
+	depends = libsixel
+	depends = libzip
+	depends = sdl2
+	depends = sdl2_image
+	depends = sdl2_ttf
+	depends = zlib
+	provides = epub-byter
+	conflicts = epub-byter
+	conflicts = epub-byter-bin
+	source = git+https://github.com/Bytewheel/epub-byter.git
+	b2sums = SKIP
+
+pkgname = epub-byter-git

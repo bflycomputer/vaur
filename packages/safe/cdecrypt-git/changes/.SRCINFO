@@ -1,0 +1,15 @@
+pkgbase = cdecrypt-git
+	pkgdesc = A utility that decrypts Wii U NUS content files.
+	pkgver = 4.8.r1.g0ca58c6
+	pkgrel = 1
+	url = https://github.com/VitaSmith/cdecrypt
+	arch = x86_64
+	license = GPL-3.0-or-later
+	makedepends = git
+	depends = glibc
+	provides = cdecrypt
+	conflicts = cdecrypt
+	source = git+https://github.com/VitaSmith/cdecrypt
+	md5sums = SKIP
+
+pkgname = cdecrypt-git

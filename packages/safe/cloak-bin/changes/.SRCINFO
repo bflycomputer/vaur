@@ -1,0 +1,16 @@
+pkgbase = cloak-bin
+	pkgdesc = Securely inject environment variables into trusted subprocesses
+	pkgver = 0.2.7
+	pkgrel = 1
+	url = https://github.com/DavidHoenisch/cloak
+	arch = aarch64
+	arch = x86_64
+	license = MIT
+	provides = cloak
+	conflicts = cloak
+	source_aarch64 = cloak-bin_0.2.7_aarch64.tar.gz::https://github.com/DavidHoenisch/cloak/releases/download/v0.2.7/cloak_0.2.7_linux_arm64.tar.gz
+	sha256sums_aarch64 = e717895f3bba6d68bbd1ae99d044e20fe3fe50a251972231c7fbb29898a109ba
+	source_x86_64 = cloak-bin_0.2.7_x86_64.tar.gz::https://github.com/DavidHoenisch/cloak/releases/download/v0.2.7/cloak_0.2.7_linux_amd64.tar.gz
+	sha256sums_x86_64 = bd320f0a8ef5a0b93f4ef102f76c510bd66650a09ac513b5d9a0194cfeefff10
+
+pkgname = cloak-bin

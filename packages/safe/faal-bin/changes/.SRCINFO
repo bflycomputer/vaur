@@ -1,0 +1,18 @@
+pkgbase = faal-bin
+	pkgdesc = Simple application menu because why not
+	pkgver = 1.0.4.3
+	pkgrel = 1
+	url = https://github.com/Polokalap/FAAL
+	arch = x86_64
+	license = MIT
+	depends = gtk3
+	depends = gtk-layer-shell
+	depends = glibc
+	depends = gcc-libs
+	depends = glib2
+	source = https://github.com/Polokalap/FAAL/releases/download/v1.0.4.3/FAAL
+	source = https://raw.githubusercontent.com/Polokalap/LICENSE/refs/heads/main/LICENSE
+	sha256sums = 487d20ba56b1d970ff08bec7d30c327770a4050c6fb26e8cdf85216f23aab492
+	sha256sums = d96585293c5ebc2dc94a8eae952be12ff22639924a42e4a0ebda4ae0e779301f
+
+pkgname = faal-bin

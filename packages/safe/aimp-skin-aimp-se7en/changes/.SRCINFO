@@ -1,0 +1,17 @@
+pkgbase = aimp-skin-aimp-se7en
+	pkgdesc = AIMP skin: AIMP Se7en 2011-09-29 (by Nitehost)
+	pkgver = 20261014
+	pkgrel = 1
+	url = https://github.com/badcast/aimpskins
+	arch = any
+	groups = AIMP_Skins
+	license = custom
+	makedepends = libarchive
+	depends = aimp
+	noextract = aimp-skin-aimp-se7en-167.archive
+	options = !strip
+	options = !debug
+	source = aimp-skin-aimp-se7en-167.archive::https://aimp.ru/?do=catalog.download&id=167
+	sha256sums = SKIP
+
+pkgname = aimp-skin-aimp-se7en

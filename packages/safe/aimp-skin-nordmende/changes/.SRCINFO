@@ -1,0 +1,17 @@
+pkgbase = aimp-skin-nordmende
+	pkgdesc = AIMP skin: NordMende v1.07 (by McClaud)
+	pkgver = 20261014
+	pkgrel = 1
+	url = https://github.com/badcast/aimpskins
+	arch = any
+	groups = AIMP_Skins
+	license = custom
+	makedepends = libarchive
+	depends = aimp
+	noextract = aimp-skin-nordmende-1260.archive
+	options = !strip
+	options = !debug
+	source = aimp-skin-nordmende-1260.archive::https://aimp.ru/?do=catalog.download&id=1260
+	sha256sums = SKIP
+
+pkgname = aimp-skin-nordmende

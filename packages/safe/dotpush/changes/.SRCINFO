@@ -1,0 +1,19 @@
+pkgbase = dotpush
+	pkgdesc = A tool to back up dotfiles and push to GitHub.
+	pkgver = 1.1.1
+	pkgrel = 1
+	url = https://github.com/woterr/dotpush
+	install = dotpush.install
+	arch = any
+	license = MIT
+	makedepends = python-build
+	makedepends = python-wheel
+	makedepends = python-setuptools
+	depends = python
+	depends = python-keyring
+	depends = python-requests
+	depends = python-installer
+	source = dotpush-1.1.1.tar.gz::https://github.com/woterr/dotpush/archive/refs/tags/v1.1.1.tar.gz
+	sha256sums = SKIP
+
+pkgname = dotpush

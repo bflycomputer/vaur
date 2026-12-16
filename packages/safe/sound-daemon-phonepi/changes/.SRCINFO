@@ -1,0 +1,16 @@
+pkgbase = sound-daemon-phonepi
+	pkgdesc = Sound control daemon for PhonePi project
+	pkgver = 1
+	pkgrel = 4
+	url = https://gitlab.com/PhonePi
+	arch = i686
+	arch = x86_64
+	arch = armv6h
+	license = GPL2
+	makedepends = git
+	depends = qt5-base
+	depends = qt5-tools
+	source = git+https://gitlab.com/PhonePi/Phone
+	sha256sums = SKIP
+
+pkgname = sound-daemon-phonepi

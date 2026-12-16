@@ -1,0 +1,17 @@
+pkgbase = gifcurry
+	pkgdesc = The open-source, Haskell-built video editor for GIF makers.
+	pkgver = 6.0.1.0_0
+	pkgrel = 1
+	url = https://github.com/lettier/gifcurry
+	arch = x86_64
+	license = BSD3
+	depends = gtk3
+	depends = imagemagick
+	depends = gstreamer
+	depends = gst-plugins-base-libs
+	depends = gst-plugins-base
+	depends = gst-plugins-good
+	source = https://www.github.com/lettier/gifcurry/releases/download/6.0.1.0/gifcurry-linux-6.0.1.0.tar.gz
+	md5sums = e244e8d17c0bdb6c1fb260e95363c242
+
+pkgname = gifcurry

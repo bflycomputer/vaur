@@ -1,0 +1,16 @@
+pkgbase = mkgmap
+	pkgdesc = Create maps for Garmin GPS devices from OpenStreetMap (OSM) data.
+	pkgver = 4924
+	pkgrel = 1
+	url = https://www.mkgmap.org.uk
+	arch = any
+	license = GPL2
+	depends = java-runtime>=8
+	optdepends = splitter
+	conflicts = mkgmap-svn
+	source = mkgmap
+	source = https://www.mkgmap.org.uk/download/mkgmap-r4924.zip
+	sha256sums = 135dfbca5146cea34ef48ed6908a817efdfbbcccbb8adfbbb6a100f58c2c7bb6
+	sha256sums = b2170799b61a95d4fc258e8e4fb4e21396809e0390789178f94c77109f8e0d84
+
+pkgname = mkgmap

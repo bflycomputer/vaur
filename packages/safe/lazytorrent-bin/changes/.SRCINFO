@@ -1,0 +1,17 @@
+pkgbase = lazytorrent-bin
+	pkgdesc = A lazygit-style terminal UI for torrents over transmission-daemon
+	pkgver = 0.1.3
+	pkgrel = 1
+	url = https://github.com/hansbala/lazytorrent
+	arch = aarch64
+	arch = x86_64
+	license = MIT
+	depends = transmission-cli
+	provides = lazytorrent
+	conflicts = lazytorrent
+	source_aarch64 = lazytorrent-bin_0.1.3_aarch64.tar.gz::https://github.com/hansbala/lazytorrent/releases/download/v0.1.3/lazytorrent_0.1.3_linux_arm64.tar.gz
+	sha256sums_aarch64 = bb34499376c20bc5ba89ca236e8ca85eca260b2f4539918256e1c39cc9c4a1d8
+	source_x86_64 = lazytorrent-bin_0.1.3_x86_64.tar.gz::https://github.com/hansbala/lazytorrent/releases/download/v0.1.3/lazytorrent_0.1.3_linux_x86_64.tar.gz
+	sha256sums_x86_64 = 68345fda7d2035d0e204489d62841f4839dbb56a13734a3b8c17e6d10be5e2fe
+
+pkgname = lazytorrent-bin

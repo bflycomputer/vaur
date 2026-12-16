@@ -1,0 +1,22 @@
+pkgbase = charmtone-bin
+	pkgdesc = A command line tool for rendering the CharmTone color palette.
+	pkgver = 0.2.0
+	pkgrel = 1
+	url = https://charm.land/
+	arch = aarch64
+	arch = armv7h
+	arch = i686
+	arch = x86_64
+	license = Apache-2.0
+	provides = charmtone
+	conflicts = charmtone
+	source_aarch64 = charmtone-bin_0.2.0_aarch64.tar.gz::https://github.com/charmbracelet/tone/releases/download/v0.2.0/charmtone_0.2.0_Linux_arm64.tar.gz
+	sha256sums_aarch64 = d9668d8b5c6f5ebf2a136f54068fa6e16c8e717f3e2e3c09cfa336e539e73966
+	source_armv7h = charmtone-bin_0.2.0_armv7h.tar.gz::https://github.com/charmbracelet/tone/releases/download/v0.2.0/charmtone_0.2.0_Linux_arm.tar.gz
+	sha256sums_armv7h = 98bfee00e44e4e4395b3c22f94e0396a1a66ca2102779da22db3eb1d70dc2a41
+	source_i686 = charmtone-bin_0.2.0_i686.tar.gz::https://github.com/charmbracelet/tone/releases/download/v0.2.0/charmtone_0.2.0_Linux_i386.tar.gz
+	sha256sums_i686 = 6ebc1fd5e5ee5d60c532ede05da0823bdb54ae72aed9119e95d62bd0781e6782
+	source_x86_64 = charmtone-bin_0.2.0_x86_64.tar.gz::https://github.com/charmbracelet/tone/releases/download/v0.2.0/charmtone_0.2.0_Linux_x86_64.tar.gz
+	sha256sums_x86_64 = 1113382a55b9ba7343c61866ed82c46634570a65ee024738def19dbe9108d5ec
+
+pkgname = charmtone-bin

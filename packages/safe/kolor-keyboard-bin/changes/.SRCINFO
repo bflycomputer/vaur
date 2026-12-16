@@ -1,0 +1,17 @@
+pkgbase = kolor-keyboard-bin
+	pkgdesc = RGB keyboard backlight based on keyboard layout
+	pkgver = 0.1.5
+	pkgrel = 1
+	url = https://github.com/jidckii/kolor-keyboard
+	install = kolor-keyboard.install
+	arch = x86_64
+	license = MIT
+	depends = systemd
+	depends = hidapi
+	optdepends = plasma-desktop: for KDE Plasma layout detection
+	provides = kolor-keyboard
+	conflicts = kolor-keyboard
+	source_x86_64 = kolor-keyboard-bin_0.1.5_x86_64.tar.gz::https://github.com/jidckii/kolor-keyboard/releases/download/v0.1.5/kolor-keyboard_0.1.5_linux_amd64.tar.gz
+	sha256sums_x86_64 = 95147399a6af1377d1253e3a0a832432b6ebb6a9fa81ebd7e6f40d0687676ad9
+
+pkgname = kolor-keyboard-bin

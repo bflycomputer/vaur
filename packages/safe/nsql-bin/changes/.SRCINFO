@@ -1,0 +1,18 @@
+pkgbase = nsql-bin
+	pkgdesc = Run SQL from your terminal, composed in your real neovim — without taking over the screen.
+	pkgver = 0.1.14
+	pkgrel = 1
+	url = https://github.com/fredrir/nsql
+	arch = aarch64
+	arch = x86_64
+	license = 0BSD
+	depends = dbus
+	optdepends = neovim: inline/embedded SQL editor (falls back to vim/vi/$EDITOR otherwise)
+	provides = nsql
+	conflicts = nsql
+	source_aarch64 = nsql-bin_0.1.14_aarch64.tar.gz::https://github.com/fredrir/nsql/releases/download/v0.1.14/nsql-aarch64-unknown-linux-gnu-v0.1.14.tar.gz
+	sha256sums_aarch64 = 750fce742a454e96bba66cd2dfc2ee953d0dfa5f1f2e26f44dda807014184e4e
+	source_x86_64 = nsql-bin_0.1.14_x86_64.tar.gz::https://github.com/fredrir/nsql/releases/download/v0.1.14/nsql-x86_64-unknown-linux-gnu-v0.1.14.tar.gz
+	sha256sums_x86_64 = 091c7132224106e5ee28c2feadddd665f23f0c5688258173f473d1bb812441c6
+
+pkgname = nsql-bin

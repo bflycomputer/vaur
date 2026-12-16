@@ -1,0 +1,17 @@
+pkgbase = aimp-skin-lw
+	pkgdesc = AIMP skin: LW v2.1 (by Aleksandr009)
+	pkgver = 20261014
+	pkgrel = 1
+	url = https://github.com/badcast/aimpskins
+	arch = any
+	groups = AIMP_Skins
+	license = custom
+	makedepends = libarchive
+	depends = aimp
+	noextract = aimp-skin-lw-795.archive
+	options = !strip
+	options = !debug
+	source = aimp-skin-lw-795.archive::https://aimp.ru/?do=catalog.download&id=795
+	sha256sums = SKIP
+
+pkgname = aimp-skin-lw

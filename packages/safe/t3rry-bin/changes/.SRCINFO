@@ -1,0 +1,16 @@
+pkgbase = t3rry-bin
+	pkgdesc = Move T3 Code projects and threads between server instances
+	pkgver = 0.1.5
+	pkgrel = 1
+	url = https://github.com/alcxyz/t3rry
+	arch = aarch64
+	arch = x86_64
+	license = MIT
+	provides = t3rry
+	conflicts = t3rry
+	source_aarch64 = t3rry-bin_0.1.5_aarch64.tar.gz::https://github.com/alcxyz/t3rry/releases/download/v0.1.5/t3rry_0.1.5_linux_arm64.tar.gz
+	sha256sums_aarch64 = 3b421b4273fb9351b51284ad3ae37e77b186521f9e58654fb429daffff6457de
+	source_x86_64 = t3rry-bin_0.1.5_x86_64.tar.gz::https://github.com/alcxyz/t3rry/releases/download/v0.1.5/t3rry_0.1.5_linux_amd64.tar.gz
+	sha256sums_x86_64 = ed59a37b72f22209d8dc7abb0ceabe706dcf051365d33766828d254a247abff7
+
+pkgname = t3rry-bin

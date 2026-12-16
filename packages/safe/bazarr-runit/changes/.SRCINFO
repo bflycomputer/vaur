@@ -1,0 +1,14 @@
+pkgbase = bazarr-runit
+	pkgdesc = Runit service script for bazarr.
+	pkgver = 20241225
+	pkgrel = 1
+	url = https://bazarr.media
+	install = bazarr.install
+	arch = any
+	license = GPL-3.0-or-later
+	depends = bazarr
+	depends = runit
+	source = bazarr.run
+	sha256sums = 25e8b8f20d46e7d534a88f7d0aaf0c7da852bda9f4be7b7ec2d8a24016b1afcc
+
+pkgname = bazarr-runit

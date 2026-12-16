@@ -1,0 +1,25 @@
+pkgbase = python-mapnik
+	pkgdesc = Python3 bindings for Mapnik
+	pkgver = 3.0.16
+	pkgrel = 4
+	url = https://github.com/mapnik/python-mapnik
+	arch = any
+	license = LGPL
+	makedepends = python-setuptools
+	depends = python
+	depends = mapnik
+	depends = python-cairo
+	depends = python-pyarrow
+	depends = python-pypdf2
+	source = https://github.com/mapnik/python-mapnik/archive/v3.0.16.tar.gz
+	source = package.patch
+	source = proj6-syntax.patch
+	source = no-distutils.patch
+	source = boost1.71.patch
+	sha1sums = 8e30049954b14282667677a5d5a145eddedfc8df
+	sha1sums = b85f58f54a3353fbb51df79ea4d337f3b299cac7
+	sha1sums = bf4118f8770c8a6ebfe144fbd8293c461de63ac8
+	sha1sums = 57272b7d7424c9f1b9650305738f46dd1d757348
+	sha1sums = 3a595137ebf04e96b18b672ce1aa0e20bcb72ee2
+
+pkgname = python-mapnik

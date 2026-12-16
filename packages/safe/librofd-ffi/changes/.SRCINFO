@@ -1,0 +1,18 @@
+pkgbase = librofd-ffi
+	pkgdesc = Stable C ABI for the rofd OFD parser and renderer
+	pkgver = 0.4.3.fork.2
+	pkgrel = 1
+	url = https://github.com/YangtseSu/rofd
+	arch = x86_64
+	license = LGPL-2.1-or-later
+	makedepends = cargo
+	makedepends = rust
+	depends = cairo
+	depends = freetype2
+	depends = glibc
+	depends = gcc-libs
+	depends = jbig2dec
+	source = librofd-ffi-0.4.3.fork.2.tar.gz::https://github.com/YangtseSu/rofd/archive/refs/tags/v0.4.3-fork.2.tar.gz
+	sha256sums = 6b6c462a1494ee1118f2b344ca127ce233b5d5f332acd319cbfccb373c5ba6c0
+
+pkgname = librofd-ffi

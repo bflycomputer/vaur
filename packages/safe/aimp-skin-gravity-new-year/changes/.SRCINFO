@@ -1,0 +1,17 @@
+pkgbase = aimp-skin-gravity-new-year
+	pkgdesc = AIMP skin: Gravity - New Year 2025-12-22 (by Raider01)
+	pkgver = 20261014
+	pkgrel = 1
+	url = https://github.com/badcast/aimpskins
+	arch = any
+	groups = AIMP_Skins
+	license = custom
+	makedepends = libarchive
+	depends = aimp
+	noextract = aimp-skin-gravity-new-year-498.archive
+	options = !strip
+	options = !debug
+	source = aimp-skin-gravity-new-year-498.archive::https://aimp.ru/?do=catalog.download&id=498
+	sha256sums = SKIP
+
+pkgname = aimp-skin-gravity-new-year

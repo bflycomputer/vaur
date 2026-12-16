@@ -1,0 +1,17 @@
+pkgbase = aimp-skin-prolux-revolution
+	pkgdesc = AIMP skin: Prolux Revolution 2013-11-15 (by Aleksandr009)
+	pkgver = 20261014
+	pkgrel = 1
+	url = https://github.com/badcast/aimpskins
+	arch = any
+	groups = AIMP_Skins
+	license = custom
+	makedepends = libarchive
+	depends = aimp
+	noextract = aimp-skin-prolux-revolution-449.archive
+	options = !strip
+	options = !debug
+	source = aimp-skin-prolux-revolution-449.archive::https://aimp.ru/?do=catalog.download&id=449
+	sha256sums = SKIP
+
+pkgname = aimp-skin-prolux-revolution

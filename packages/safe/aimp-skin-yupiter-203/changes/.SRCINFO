@@ -1,0 +1,17 @@
+pkgbase = aimp-skin-yupiter-203
+	pkgdesc = AIMP skin: Юпитер 203 v1.33 (by McClaud)
+	pkgver = 20261014
+	pkgrel = 1
+	url = https://github.com/badcast/aimpskins
+	arch = any
+	groups = AIMP_Skins
+	license = custom
+	makedepends = libarchive
+	depends = aimp
+	noextract = aimp-skin-yupiter-203-1206.archive
+	options = !strip
+	options = !debug
+	source = aimp-skin-yupiter-203-1206.archive::https://aimp.ru/?do=catalog.download&id=1206
+	sha256sums = SKIP
+
+pkgname = aimp-skin-yupiter-203

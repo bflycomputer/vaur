@@ -1,0 +1,17 @@
+pkgbase = aimp-skin-black-hoop
+	pkgdesc = AIMP skin: Black Hoop v1.1 (by San4o)
+	pkgver = 20261014
+	pkgrel = 1
+	url = https://github.com/badcast/aimpskins
+	arch = any
+	groups = AIMP_Skins
+	license = custom
+	makedepends = libarchive
+	depends = aimp
+	noextract = aimp-skin-black-hoop-129.archive
+	options = !strip
+	options = !debug
+	source = aimp-skin-black-hoop-129.archive::https://aimp.ru/?do=catalog.download&id=129
+	sha256sums = SKIP
+
+pkgname = aimp-skin-black-hoop

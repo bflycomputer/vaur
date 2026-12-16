@@ -1,0 +1,19 @@
+pkgbase = ls++-git
+	pkgdesc = Colorized LS on steroids
+	pkgver = 0.62.8.567ff82
+	pkgrel = 1
+	epoch = 1
+	url = https://github.com/trapd00r/ls--/
+	arch = any
+	license = GPL2
+	makedepends = git
+	makedepends = cpanminus
+	depends = perl-term-extendedcolor
+	provides = ls++
+	conflicts = ls++
+	options = !emptydirs
+	backup = etc/ls++.conf
+	source = git+https://github.com/trapd00r/ls--.git#commit=567ff82bfedd345ac3feb89d61b22f3d24726145
+	sha256sums = SKIP
+
+pkgname = ls++-git

@@ -1,0 +1,20 @@
+pkgbase = fastly-bin
+	pkgdesc = A CLI for interacting with the Fastly platform
+	pkgver = 15.2.0
+	pkgrel = 1
+	url = https://github.com/fastly/cli
+	arch = aarch64
+	arch = i686
+	arch = x86_64
+	license = Apache license 2.0
+	optdepends = viceroy: for running service locally
+	provides = fastly
+	conflicts = fastly
+	source_aarch64 = fastly-bin_15.2.0_aarch64.tar.gz::https://github.com/fastly/cli/releases/download/v15.2.0/fastly_v15.2.0_linux-arm64.tar.gz
+	sha256sums_aarch64 = 26e45c20d57e8d9c0f310609e027b0361119652cd9a957e8db79cdbc78ad121d
+	source_i686 = fastly-bin_15.2.0_i686.tar.gz::https://github.com/fastly/cli/releases/download/v15.2.0/fastly_v15.2.0_linux-386.tar.gz
+	sha256sums_i686 = 8b7dd113ed224574b8075fe6827f419edf8cb5e395143d8494f21988b6879a5d
+	source_x86_64 = fastly-bin_15.2.0_x86_64.tar.gz::https://github.com/fastly/cli/releases/download/v15.2.0/fastly_v15.2.0_linux-amd64.tar.gz
+	sha256sums_x86_64 = a66ea66e324979547a44781a3dadd25848035189a363061f098d95bb91c67d7d
+
+pkgname = fastly-bin

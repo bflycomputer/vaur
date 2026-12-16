@@ -1,0 +1,20 @@
+pkgbase = xkeysnail-git
+	pkgdesc = Yet another keyboard remapping tool for X environment.
+	pkgver = r114.gbf3c93b
+	pkgrel = 1
+	url = https://github.com/mooz/xkeysnail
+	arch = any
+	license = GPL
+	makedepends = python-setuptools
+	makedepends = git
+	depends = python
+	depends = python-xlib
+	depends = python-evdev
+	depends = python-inotify-simple
+	depends = python-appdirs
+	provides = xkeysnail
+	conflicts = xkeysnail
+	source = git://github.com/mooz/xkeysnail.git
+	md5sums = SKIP
+
+pkgname = xkeysnail-git

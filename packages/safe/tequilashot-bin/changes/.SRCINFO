@@ -1,0 +1,19 @@
+pkgbase = tequilashot-bin
+	pkgdesc = Tequilashot - screenshots and screen recording for Wayland
+	pkgver = 0.6.1
+	pkgrel = 1
+	url = https://github.com/chmouel/tequilashot
+	arch = x86_64
+	license = Apache 2.0
+	depends = gtk4
+	depends = libadwaita>=1:1.9
+	depends = libgirepository
+	optdepends = gtk4-layer-shell: round camera bubble
+	provides = tequilashot
+	conflicts = tequilashot
+	conflicts = sway-easyshot
+	conflicts = sway-easyshot-bin
+	source_x86_64 = tequilashot-bin_0.6.1_x86_64.tar.gz::https://github.com/chmouel/tequilashot/releases/download/v0.6.1/tequilashot_0.6.1_linux_x86_64.tar.gz
+	sha256sums_x86_64 = 5808b36ef151fe640273c2808fd461aa33023c819e76ad4fcfcb1e56fe291e33
+
+pkgname = tequilashot-bin

@@ -1,0 +1,17 @@
+pkgbase = aimp-skin-wzp-albahd
+	pkgdesc = AIMP skin: WZP AlbaHD v3.0 (by memo-se)
+	pkgver = 20261014
+	pkgrel = 1
+	url = https://github.com/badcast/aimpskins
+	arch = any
+	groups = AIMP_Skins
+	license = custom
+	makedepends = libarchive
+	depends = aimp
+	noextract = aimp-skin-wzp-albahd-433.archive
+	options = !strip
+	options = !debug
+	source = aimp-skin-wzp-albahd-433.archive::https://aimp.ru/?do=catalog.download&id=433
+	sha256sums = SKIP
+
+pkgname = aimp-skin-wzp-albahd

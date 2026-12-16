@@ -1,0 +1,18 @@
+pkgbase = sift-context-bin
+	pkgdesc = Sift a codebase into an LLM-friendly context document
+	pkgver = 1.12.0
+	pkgrel = 1
+	url = https://github.com/bethropolis/sift
+	arch = aarch64
+	arch = x86_64
+	license = MIT
+	optdepends = chromium: chromeless window for sift serve --app
+	optdepends = git: repository cloning with sift clone and serve --allow-clone
+	provides = sift
+	conflicts = sift
+	source_aarch64 = sift-context-bin_1.12.0_aarch64.tar.gz::https://github.com/bethropolis/sift/releases/download/v1.12.0/sift_1.12.0_linux_arm64.tar.gz
+	sha256sums_aarch64 = a52489f8fac21549549827a7a92e25a6765ec984f9be2fedd2f5a122a7894a37
+	source_x86_64 = sift-context-bin_1.12.0_x86_64.tar.gz::https://github.com/bethropolis/sift/releases/download/v1.12.0/sift_1.12.0_linux_amd64.tar.gz
+	sha256sums_x86_64 = fec457690765506070bfbc1a38a696bf187fdd14f813fd4979e9e7aca434f86e
+
+pkgname = sift-context-bin

@@ -1,0 +1,24 @@
+pkgbase = photosuite-bin
+	pkgdesc = A desktop image editor, faithful to classic Adobe Photoshop, with native PSD/PSB compatibility (prebuilt AppImage)
+	pkgver = 0.9.16
+	pkgrel = 1
+	url = https://github.com/eolix/photosuite
+	arch = x86_64
+	license = Apache-2.0
+	depends = gtk3
+	depends = gdk-pixbuf2
+	depends = shared-mime-info
+	depends = openal
+	depends = ftgl
+	depends = openjpeg2
+	depends = sqlite
+	depends = curl
+	depends = libsoup3
+	options = !strip
+	options = !debug
+	source = photosuite.AppImage::https://github.com/eolix/photosuite/releases/download/v0.9.16/PhotoSuite_0.9.16_amd64.AppImage
+	source = LICENSE-APACHE::https://raw.githubusercontent.com/eolix/photosuite/main/LICENSE-APACHE
+	sha256sums = SKIP
+	sha256sums = SKIP
+
+pkgname = photosuite-bin

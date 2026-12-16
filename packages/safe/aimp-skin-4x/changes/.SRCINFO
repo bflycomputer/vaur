@@ -1,0 +1,17 @@
+pkgbase = aimp-skin-4x
+	pkgdesc = AIMP skin: 4X 2015-04-29 (by Henrique Oliveira)
+	pkgver = 20261014
+	pkgrel = 1
+	url = https://github.com/badcast/aimpskins
+	arch = any
+	groups = AIMP_Skins
+	license = custom
+	makedepends = libarchive
+	depends = aimp
+	noextract = aimp-skin-4x-673.archive
+	options = !strip
+	options = !debug
+	source = aimp-skin-4x-673.archive::https://aimp.ru/?do=catalog.download&id=673
+	sha256sums = SKIP
+
+pkgname = aimp-skin-4x

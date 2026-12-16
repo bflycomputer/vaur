@@ -1,0 +1,19 @@
+pkgbase = goshawk-bin
+	pkgdesc = Goshawk server monitoring tool
+	pkgver = 0.1.0
+	pkgrel = 1
+	url = https://github.com/gonimals/goshawk
+	arch = aarch64
+	arch = x86_64
+	license = MIT
+	provides = goshawk
+	conflicts = goshawk
+	backup = etc/goshawk.yml
+	source_aarch64 = goshawk-bin_0.1.0_aarch64.tar.gz::https://github.com/gonimals/goshawk/releases/download/v0.1.0/goshawk_0.1.0_linux_arm64.tar.gz
+	sha256sums_aarch64 = cbba79d2830598037923d396d9b817a14c0387c8bf341151e19bb4733d847859
+	source_x86_64 = goshawk-bin_0.1.0_x86_64.tar.gz::https://github.com/gonimals/goshawk/releases/download/v0.1.0/goshawk_0.1.0_linux_amd64.tar.gz
+	sha256sums_x86_64 = dd142f4d554a37b5009b1c0152a2fcda79349ebc3fe58e869fe72eeb21cb02c8
+
+pkgname = goshawk-bin
+	options = !strip
+	options = !debug

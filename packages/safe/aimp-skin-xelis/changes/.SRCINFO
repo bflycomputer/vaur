@@ -1,0 +1,17 @@
+pkgbase = aimp-skin-xelis
+	pkgdesc = AIMP skin: Xelis v1.1 (by -=Lee=-)
+	pkgver = 20261014
+	pkgrel = 1
+	url = https://github.com/badcast/aimpskins
+	arch = any
+	groups = AIMP_Skins
+	license = custom
+	makedepends = libarchive
+	depends = aimp
+	noextract = aimp-skin-xelis-218.archive
+	options = !strip
+	options = !debug
+	source = aimp-skin-xelis-218.archive::https://aimp.ru/?do=catalog.download&id=218
+	sha256sums = SKIP
+
+pkgname = aimp-skin-xelis

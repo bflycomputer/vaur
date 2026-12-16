@@ -1,0 +1,21 @@
+pkgbase = jfa-go
+	pkgdesc = A web app for managing users on Jellyfin
+	pkgver = 0.6.0
+	pkgrel = 2
+	url = https://github.com/hrfee/jfa-go
+	arch = x86_64
+	arch = aarch64
+	arch = armv6h
+	arch = armv7h
+	license = MIT
+	makedepends = go>=1.24
+	makedepends = nodejs
+	makedepends = npm
+	makedepends = esbuild
+	makedepends = swag
+	depends = libayatana-appindicator
+	depends = libolm
+	source = jfa-go::git+https://github.com/hrfee/jfa-go.git#tag=v0.6.0
+	md5sums = SKIP
+
+pkgname = jfa-go

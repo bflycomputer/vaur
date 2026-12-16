@@ -1,0 +1,23 @@
+pkgbase = dott
+	pkgdesc = Day of the Tentacle Remastered
+	pkgver = 20161228
+	pkgrel = 1
+	url = http://dott.doublefine.com
+	changelog = dott.changelog
+	arch = i686
+	arch = x86_64
+	groups = games
+	license = unknown
+	makedepends = tar
+	noextract = DayOfTheTentacle_Linux_NoSteam_v1.4.1.tar.gz
+	source = local://DayOfTheTentacle_Linux_NoSteam_v1.4.1.tar.gz
+	source = dott.desktop
+	source = dott.changelog
+	md5sums = 667b2a8a082702832242321515e55e70
+	depends_i686 = mesa-libgl
+	depends_i686 = alsa-lib
+	depends_x86_64 = lib32-mesa-libgl
+	depends_x86_64 = lib32-alsa-lib
+	depends_x86_64 = lib32-libudev0-shim
+
+pkgname = dott

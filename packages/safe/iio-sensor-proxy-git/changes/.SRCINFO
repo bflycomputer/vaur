@@ -1,0 +1,19 @@
+pkgbase = iio-sensor-proxy-git
+	pkgdesc = IIO accelerometer sensor to input device proxy
+	pkgver = 3.9.r0.0085ddf
+	pkgrel = 1
+	url = https://gitlab.freedesktop.org/hadess/iio-sensor-proxy
+	arch = x86_64
+	license = GPL-2.0-or-later
+	makedepends = git
+	makedepends = meson
+	depends = libgudev
+	depends = gtk3
+	depends = polkit
+	depends = systemd
+	provides = iio-sensor-proxy
+	conflicts = iio-sensor-proxy
+	source = git+https://gitlab.freedesktop.org/hadess/iio-sensor-proxy
+	sha256sums = SKIP
+
+pkgname = iio-sensor-proxy-git

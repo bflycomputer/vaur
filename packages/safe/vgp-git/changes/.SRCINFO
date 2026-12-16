@@ -1,0 +1,24 @@
+pkgbase = vgp-git
+	pkgdesc = GPU-accelerated vector display server and desktop environment
+	pkgver = 0.2.1
+	pkgrel = 1
+	url = https://github.com/theesfeld/VGP
+	arch = x86_64
+	license = MIT
+	makedepends = meson
+	makedepends = ninja
+	makedepends = git
+	depends = libdrm
+	depends = libinput
+	depends = libxkbcommon
+	depends = seatd
+	depends = dbus
+	depends = libvterm
+	depends = mesa
+	depends = pam
+	provides = vgp
+	conflicts = vgp
+	source = git+https://github.com/theesfeld/VGP.git
+	sha256sums = SKIP
+
+pkgname = vgp-git

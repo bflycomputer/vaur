@@ -1,0 +1,17 @@
+pkgbase = aimp-skin-eres-blue
+	pkgdesc = AIMP skin: Eres Blue v2 (by ReZaK)
+	pkgver = 20261014
+	pkgrel = 1
+	url = https://github.com/badcast/aimpskins
+	arch = any
+	groups = AIMP_Skins
+	license = custom
+	makedepends = libarchive
+	depends = aimp
+	noextract = aimp-skin-eres-blue-200.archive
+	options = !strip
+	options = !debug
+	source = aimp-skin-eres-blue-200.archive::https://aimp.ru/?do=catalog.download&id=200
+	sha256sums = SKIP
+
+pkgname = aimp-skin-eres-blue

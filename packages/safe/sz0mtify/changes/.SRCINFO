@@ -1,0 +1,19 @@
+pkgbase = sz0mtify
+	pkgdesc = Self-hosted music analytics and listening companion for Subsonic/Navidrome libraries
+	pkgver = 0.1.0
+	pkgrel = 1
+	url = https://github.com/Sz0msz3dvagy0k/sz0mtify-dashboard
+	arch = x86_64
+	license = MIT
+	makedepends = cargo
+	makedepends = nodejs
+	makedepends = npm
+	makedepends = pkgconf
+	depends = gtk3
+	depends = hicolor-icon-theme
+	depends = libsoup3
+	depends = webkit2gtk-4.1
+	source = sz0mtify-0.1.0.tar.gz::https://github.com/Sz0msz3dvagy0k/sz0mtify-dashboard/archive/refs/tags/v0.1.0.tar.gz
+	sha256sums = 026cc04974bd2c601afdd28ac13425f5f9f15c5454a46fd4dc1a0d3f181602e0
+
+pkgname = sz0mtify

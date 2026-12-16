@@ -1,0 +1,19 @@
+pkgbase = tfimport-bin
+	pkgdesc = The auto-pilot for tfimports
+	pkgver = 0.6.0
+	pkgrel = 1
+	url = https://tfimport.cooolapso.sh
+	arch = aarch64
+	arch = i686
+	arch = x86_64
+	license = MIT
+	provides = tfimport
+	conflicts = tfimport
+	source_aarch64 = tfimport-bin_0.6.0_aarch64.tar.gz::https://github.com/coolapso/tfimport/releases/download/v0.6.0/tfimport_0.6.0_linux_arm64.tar.gz
+	sha256sums_aarch64 = 4cf3793c180044ebcb9f680b906d8ad4a65e99b33ed6071d0ba7f82645def7ba
+	source_i686 = tfimport-bin_0.6.0_i686.tar.gz::https://github.com/coolapso/tfimport/releases/download/v0.6.0/tfimport_0.6.0_linux_386.tar.gz
+	sha256sums_i686 = e4b1edd1b26b06853a9e525f9263e58c2c205da93a59e0dd94d94872f0c32747
+	source_x86_64 = tfimport-bin_0.6.0_x86_64.tar.gz::https://github.com/coolapso/tfimport/releases/download/v0.6.0/tfimport_0.6.0_linux_amd64.tar.gz
+	sha256sums_x86_64 = 0fc89bd505b6d6d55a5d7ade062c0d75af1f2fe655de4d3ec872cd3d8bd90bb2
+
+pkgname = tfimport-bin

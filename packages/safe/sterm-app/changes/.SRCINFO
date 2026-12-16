@@ -1,0 +1,15 @@
+pkgbase = sterm-app
+	pkgdesc = Sulincix Terminal
+	pkgver = master
+	pkgrel = 1
+	url = https://gitlab.com/sulincix/sterm
+	arch = any
+	license = GPL3
+	makedepends = meson
+	makedepends = vala
+	depends = vte3
+	depends = gtk3
+	source = https://gitlab.com/sulincix/sterm/-/archive/master/sterm-master.tar.gz
+	md5sums = SKIP
+
+pkgname = sterm-app

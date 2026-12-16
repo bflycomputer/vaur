@@ -1,0 +1,17 @@
+pkgbase = aimp-skin-himera
+	pkgdesc = AIMP skin: Himera v1.1 (by Starkad)
+	pkgver = 20261014
+	pkgrel = 1
+	url = https://github.com/badcast/aimpskins
+	arch = any
+	groups = AIMP_Skins
+	license = custom
+	makedepends = libarchive
+	depends = aimp
+	noextract = aimp-skin-himera-851.archive
+	options = !strip
+	options = !debug
+	source = aimp-skin-himera-851.archive::https://aimp.ru/?do=catalog.download&id=851
+	sha256sums = SKIP
+
+pkgname = aimp-skin-himera

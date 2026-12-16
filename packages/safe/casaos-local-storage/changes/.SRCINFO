@@ -1,0 +1,25 @@
+pkgbase = casaos-local-storage
+	pkgdesc = Local Storage service provides local storage and disk management functionalities to CasaOS.
+	pkgver = 0.4.10
+	pkgrel = 1
+	url = https://github.com/IceWhaleTech/CasaOS-LocalStorage
+	arch = x86_64
+	arch = aarch64
+	arch = armv7h
+	groups = casaos
+	license = APACHE
+	backup = etc/casaos/local-storage.conf
+	source_x86_64 = https://github.com/IceWhaleTech/CasaOS-LocalStorage/releases/download/v0.4.10-alpha1/linux-amd64-casaos-local-storage-v0.4.10-alpha1.tar.gz
+	source_x86_64 = https://github.com/IceWhaleTech/CasaOS-LocalStorage/releases/download/v0.4.10-alpha1/linux-amd64-casaos-local-storage-migration-tool-v0.4.10-alpha1.tar.gz
+	sha256sums_x86_64 = 5b0ace5862f25567a0e817283d7a8985afd9ae577a90328a1111c94c2d6e5d98
+	sha256sums_x86_64 = 9ab2011a6a349652ede47f8153aaffb7781eeb3897b6422f0cf9677142b81cc4
+	source_aarch64 = https://github.com/IceWhaleTech/CasaOS-LocalStorage/releases/download/v0.4.10-alpha1/linux-arm64-casaos-local-storage-v0.4.10-alpha1.tar.gz
+	source_aarch64 = https://github.com/IceWhaleTech/CasaOS-LocalStorage/releases/download/v0.4.10-alpha1/linux-arm64-casaos-local-storage-migration-tool-v0.4.10-alpha1.tar.gz
+	sha256sums_aarch64 = cd1486ed86676cf22e2da02bc0d26c9bec1ecb76a5a67a4a4fe2936f6dffddfd
+	sha256sums_aarch64 = d0aad1a0ee92377d529c77877aedf1466726e8078690cb7532938efd521f4744
+	source_armv7h = https://github.com/IceWhaleTech/CasaOS-LocalStorage/releases/download/v0.4.10-alpha1/linux-arm-7-casaos-local-storage-v0.4.10-alpha1.tar.gz
+	source_armv7h = https://github.com/IceWhaleTech/CasaOS-LocalStorage/releases/download/v0.4.10-alpha1/linux-arm-7-casaos-local-storage-migration-tool-v0.4.10-alpha1.tar.gz
+	sha256sums_armv7h = c0ac6e2efbf711eb7501f4af57316aa59d11e1eed83469dcd74cc40231aa8196
+	sha256sums_armv7h = a92d72b2039939834ef1a44846b2e5476b44d6d383d9bc0ddc2ba524d6963d7b
+
+pkgname = casaos-local-storage

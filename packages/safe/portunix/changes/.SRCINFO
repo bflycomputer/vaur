@@ -1,0 +1,15 @@
+pkgbase = portunix
+	pkgdesc = Portunix CLI – intelligent developer environment automation toolkit
+	pkgver = 1.9.1
+	pkgrel = 1
+	url = https://github.com/cassandragargoyle/portunix
+	arch = x86_64
+	license = MIT
+	makedepends = go
+	makedepends = git
+	provides = portunix
+	conflicts = portunix-bin
+	source = portunix-1.9.1.tar.gz::https://github.com/cassandragargoyle/portunix/archive/refs/tags/v1.9.1.tar.gz
+	sha256sums = SKIP
+
+pkgname = portunix

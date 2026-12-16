@@ -1,0 +1,17 @@
+pkgbase = lunatask
+	pkgdesc = all-in-one encrypted productivity app (unofficial, not supported by upstream)
+	pkgver = 2.1.29
+	pkgrel = 1
+	url = https://lunatask.app
+	arch = x86_64
+	license = LicenseRef-proprietary
+	depends = libindicator-gtk3
+	depends = libappindicator-gtk3
+	depends = libnotify
+	depends = libxss
+	depends = libxtst
+	options = !strip
+	source = https://github.com/lunatask/lunatask/releases/download/v2.1.29/Lunatask-2.1.29.AppImage
+	sha512sums = 85ae33ffd3b51727cfd52963b2495e6e29ce51edec4229102e4aac65a0b118dda5d6a9097cd28c17e462e5952146f4a3a9242cde9d237f3b341b83b880fb58b1
+
+pkgname = lunatask

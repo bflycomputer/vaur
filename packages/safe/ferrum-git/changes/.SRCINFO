@@ -1,0 +1,18 @@
+pkgbase = ferrum-git
+	pkgdesc = Electron frontend + Spring Boot backend for browsing Metal Archives
+	pkgver = 1.0.0.r11.gf843552
+	pkgrel = 1
+	url = https://github.com/prezdev88/ferrum
+	arch = x86_64
+	license = custom
+	makedepends = git
+	makedepends = maven
+	depends = electron
+	depends = jre21-openjdk
+	optdepends = firefox: browser runtime for Playwright (if not using bundled download)
+	provides = ferrum
+	conflicts = ferrum
+	source = git+https://github.com/prezdev88/ferrum.git
+	sha256sums = SKIP
+
+pkgname = ferrum-git

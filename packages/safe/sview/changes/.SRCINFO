@@ -1,0 +1,24 @@
+pkgbase = sview
+	pkgdesc = Stereoscopic 3D video player with OpenGL UI
+	pkgver = 23.02
+	pkgrel = 1
+	url = http://www.sview.ru/en
+	arch = i686
+	arch = x86_64
+	license = custom
+	depends = libconfig
+	depends = ffmpeg
+	depends = freetype2
+	depends = gtk2
+	depends = libgl
+	depends = libx11
+	depends = libxext
+	depends = libxpm
+	depends = openal
+	depends = ttf-droid
+	depends = gnu-free-fonts
+	optdepends = ttf-nanum
+	source = https://github.com/gkv311/sview/archive/301eccf5f81e0483710e01ec477906a13fb8988b.tar.gz
+	sha256sums = 50b51e897251c2f2b91e605b8c41b32f59dc77d36b18a9eb20927938e43ea2d4
+
+pkgname = sview

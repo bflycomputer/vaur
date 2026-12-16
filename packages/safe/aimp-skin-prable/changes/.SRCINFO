@@ -1,0 +1,17 @@
+pkgbase = aimp-skin-prable
+	pkgdesc = AIMP skin: Prable 2013-11-12 (by Aleksandr009)
+	pkgver = 20261014
+	pkgrel = 1
+	url = https://github.com/badcast/aimpskins
+	arch = any
+	groups = AIMP_Skins
+	license = custom
+	makedepends = libarchive
+	depends = aimp
+	noextract = aimp-skin-prable-442.archive
+	options = !strip
+	options = !debug
+	source = aimp-skin-prable-442.archive::https://aimp.ru/?do=catalog.download&id=442
+	sha256sums = SKIP
+
+pkgname = aimp-skin-prable

@@ -1,0 +1,16 @@
+pkgbase = ghinst-bin
+	pkgdesc = Install binaries from GitHub releases to `~/.local/bin`.
+	pkgver = 0.7.0
+	pkgrel = 1
+	url = https://github.com/tebeka/ghinst
+	arch = aarch64
+	arch = x86_64
+	license = MIT
+	provides = ghinst
+	conflicts = ghinst
+	source_aarch64 = ghinst-bin_0.7.0_aarch64.tar.gz::https://github.com/tebeka/ghinst/releases/download/v0.7.0/ghinst_0.7.0_linux_arm64.tar.gz
+	sha256sums_aarch64 = 94135b54486c99409164ffedf65837bc9a88344605669807508708db238953b0
+	source_x86_64 = ghinst-bin_0.7.0_x86_64.tar.gz::https://github.com/tebeka/ghinst/releases/download/v0.7.0/ghinst_0.7.0_linux_amd64.tar.gz
+	sha256sums_x86_64 = b4808097cf54f928a36a449f49e07c1b4bb4ce8538d53d2a0a7cbba368b5ba2e
+
+pkgname = ghinst-bin

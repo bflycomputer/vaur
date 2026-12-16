@@ -1,0 +1,26 @@
+pkgbase = cproof-git
+	pkgdesc = CLI XMPP client.
+	pkgver = 7654.5d7b7bb2
+	pkgrel = 1
+	url = https://jabber.space/
+	arch = i686
+	arch = x86_64
+	license = GPL3
+	makedepends = git
+	makedepends = autoconf-archive
+	depends = curl
+	depends = expat
+	depends = libgcrypt
+	depends = libnotify
+	depends = libotr
+	depends = libxss
+	depends = libsignal-protocol-c
+	depends = gpgme
+	depends = libstrophe-git
+	provides = cproof
+	conflicts = cproof
+	replaces = jabber-space
+	source = git+https://git.jabber.space/devs/cproof.git#branch=master
+	sha256sums = SKIP
+
+pkgname = cproof-git

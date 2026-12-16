@@ -1,0 +1,17 @@
+pkgbase = aimp-skin-red-house
+	pkgdesc = AIMP skin: Red House 2016-03-15 (by NoHealer)
+	pkgver = 20261014
+	pkgrel = 1
+	url = https://github.com/badcast/aimpskins
+	arch = any
+	groups = AIMP_Skins
+	license = custom
+	makedepends = libarchive
+	depends = aimp
+	noextract = aimp-skin-red-house-771.archive
+	options = !strip
+	options = !debug
+	source = aimp-skin-red-house-771.archive::https://aimp.ru/?do=catalog.download&id=771
+	sha256sums = SKIP
+
+pkgname = aimp-skin-red-house

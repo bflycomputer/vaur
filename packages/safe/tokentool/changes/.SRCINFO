@@ -1,0 +1,17 @@
+pkgbase = tokentool
+	pkgdesc = A free tool written in Java for building digital avatars, focussed around Virtual Tabletops.
+	pkgver = 2.2.1
+	pkgrel = 2
+	url = https://rptools.net/toolbox/token-tool
+	arch = x86_64
+	license = AGPL3
+	makedepends = git
+	makedepends = gradle
+	makedepends = dpkg
+	makedepends = jdk10
+	provides = tokentool
+	conflicts = tokentool
+	source = git+https://github.com/RPTools/tokentool.git#tag=2.2.1
+	sha256sums = SKIP
+
+pkgname = tokentool

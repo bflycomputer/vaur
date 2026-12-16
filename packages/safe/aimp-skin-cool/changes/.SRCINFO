@@ -1,0 +1,17 @@
+pkgbase = aimp-skin-cool
+	pkgdesc = AIMP skin: Cool v2 (by ART)
+	pkgver = 20261014
+	pkgrel = 1
+	url = https://github.com/badcast/aimpskins
+	arch = any
+	groups = AIMP_Skins
+	license = custom
+	makedepends = libarchive
+	depends = aimp
+	noextract = aimp-skin-cool-248.archive
+	options = !strip
+	options = !debug
+	source = aimp-skin-cool-248.archive::https://aimp.ru/?do=catalog.download&id=248
+	sha256sums = SKIP
+
+pkgname = aimp-skin-cool

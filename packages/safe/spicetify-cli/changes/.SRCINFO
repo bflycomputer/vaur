@@ -1,0 +1,17 @@
+pkgbase = spicetify-cli
+	pkgdesc = Command-line tool to customize Spotify client
+	pkgver = 2.46.7
+	pkgrel = 1
+	url = https://github.com/spicetify/cli
+	arch = x86_64
+	arch = i686
+	license = LGPL-2.1-only
+	makedepends = go
+	makedepends = pnpm
+	depends = glibc
+	depends = bash
+	optdepends = xdg-utils: Allows for opening directories in default file manager
+	source = spicetify-cli-2.46.7.tar.gz::https://github.com/spicetify/cli/archive/v2.46.7.tar.gz
+	sha256sums = b6609b1f62cd2ee6bd8a6c4512d010f9ef041a219ae615cfa1d2c0904bb74729
+
+pkgname = spicetify-cli

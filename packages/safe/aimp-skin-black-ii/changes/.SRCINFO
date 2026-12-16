@@ -1,0 +1,17 @@
+pkgbase = aimp-skin-black-ii
+	pkgdesc = AIMP skin: Black II 2011-09-29 (by Nitehost)
+	pkgver = 20261014
+	pkgrel = 1
+	url = https://github.com/badcast/aimpskins
+	arch = any
+	groups = AIMP_Skins
+	license = custom
+	makedepends = libarchive
+	depends = aimp
+	noextract = aimp-skin-black-ii-171.archive
+	options = !strip
+	options = !debug
+	source = aimp-skin-black-ii-171.archive::https://aimp.ru/?do=catalog.download&id=171
+	sha256sums = SKIP
+
+pkgname = aimp-skin-black-ii

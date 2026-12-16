@@ -1,0 +1,13 @@
+pkgbase = crab-bin
+	pkgdesc = A versatile tool to crawl dozens of URLs from a given source, like a sitemap or an URL list.
+	pkgver = 1.5.0
+	pkgrel = 1
+	url = https://github.com/atomicptr/crab
+	arch = x86_64
+	license = MIT
+	provides = tmplr
+	conflicts = crab
+	source_x86_64 = crab-bin_1.5.0_x86_64.tar.gz::https://github.com/atomicptr/crab/releases/download/v1.5.0/crab_1.5.0_linux_amd64.tar.gz
+	sha256sums_x86_64 = a5ffb6b2501ebfbfaea3b3658cde7391fcf2ad84ce24d4ad15dafc49f8d70e7d
+
+pkgname = crab-bin

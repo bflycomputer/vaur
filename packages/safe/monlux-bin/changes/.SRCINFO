@@ -1,0 +1,17 @@
+pkgbase = monlux-bin
+	pkgdesc = Control external monitor brightness over DDC/CI on Linux (prebuilt binary)
+	pkgver = 0.2.3
+	pkgrel = 1
+	url = https://github.com/ubiqel/monlux
+	install = monlux.install
+	arch = aarch64
+	arch = x86_64
+	license = MIT
+	provides = monlux
+	conflicts = monlux
+	source_aarch64 = monlux-bin_0.2.3_aarch64.tar.gz::https://github.com/ubiqel/monlux/releases/download/v0.2.3/monlux_0.2.3_linux_arm64.tar.gz
+	sha256sums_aarch64 = 178933e81c0ba4f8c5c3daa52d05ed1b716146fa17696c4874a57bc2ce1c4670
+	source_x86_64 = monlux-bin_0.2.3_x86_64.tar.gz::https://github.com/ubiqel/monlux/releases/download/v0.2.3/monlux_0.2.3_linux_amd64.tar.gz
+	sha256sums_x86_64 = 8c05b2c25e59942cfea49c0b52c03bb5aaffaa849101d3637052ba01f0bd1c17
+
+pkgname = monlux-bin

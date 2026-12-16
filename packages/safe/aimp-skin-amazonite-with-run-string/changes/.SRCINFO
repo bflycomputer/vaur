@@ -1,0 +1,17 @@
+pkgbase = aimp-skin-amazonite-with-run-string
+	pkgdesc = AIMP skin: Amazonite (with run string) 2012-11-01 (by Zhenya)
+	pkgver = 20261014
+	pkgrel = 1
+	url = https://github.com/badcast/aimpskins
+	arch = any
+	groups = AIMP_Skins
+	license = custom
+	makedepends = libarchive
+	depends = aimp
+	noextract = aimp-skin-amazonite-with-run-string-342.archive
+	options = !strip
+	options = !debug
+	source = aimp-skin-amazonite-with-run-string-342.archive::https://aimp.ru/?do=catalog.download&id=342
+	sha256sums = SKIP
+
+pkgname = aimp-skin-amazonite-with-run-string

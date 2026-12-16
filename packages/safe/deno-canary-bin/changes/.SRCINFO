@@ -1,0 +1,23 @@
+pkgbase = deno-canary-bin
+	pkgdesc = A secure runtime for JavaScript and TypeScript, Canary build
+	pkgver = 2.3.7.ec32c6e5
+	pkgrel = 1
+	url = https://dl.deno.land/
+	arch = x86_64
+	arch = aarch64
+	license = MIT
+	makedepends = curl
+	makedepends = unzip
+	provides = deno
+	conflicts = deno
+	noextract = release-latest.txt
+	noextract = canary-latest.txt
+	noextract = LICENSE.md
+	source = https://dl.deno.land/release-latest.txt
+	source = canary-latest.txt::https://dl.deno.land/canary-x86_64-unknown-linux-gnu-latest.txt
+	source = https://raw.githubusercontent.com/denoland/deno/refs/heads/main/LICENSE.md
+	sha256sums = SKIP
+	sha256sums = SKIP
+	sha256sums = SKIP
+
+pkgname = deno-canary-bin

@@ -1,0 +1,17 @@
+pkgbase = aimp-skin-romantik-guitar-skin
+	pkgdesc = AIMP skin: RomaNtik Guitar Skin v1.1 (by RomaNtik)
+	pkgver = 20261014
+	pkgrel = 1
+	url = https://github.com/badcast/aimpskins
+	arch = any
+	groups = AIMP_Skins
+	license = custom
+	makedepends = libarchive
+	depends = aimp
+	noextract = aimp-skin-romantik-guitar-skin-816.archive
+	options = !strip
+	options = !debug
+	source = aimp-skin-romantik-guitar-skin-816.archive::https://aimp.ru/?do=catalog.download&id=816
+	sha256sums = SKIP
+
+pkgname = aimp-skin-romantik-guitar-skin

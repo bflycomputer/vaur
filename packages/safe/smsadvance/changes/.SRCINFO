@@ -1,0 +1,20 @@
+pkgbase = smsadvance
+	pkgdesc = SMSAdvance ROM Builder
+	pkgver = 2.5
+	pkgrel = 1
+	arch = x86_64
+	arch = i686
+	depends = wine
+	depends = winetricks
+	options = !debug
+	options = !strip
+	source = https://www.zophar.net/fileuploads/2/16428iussy/SMSAdvance25Bin.zip
+	source = smsadvance
+	source = smsadvance.desktop
+	source = smsadvance.png
+	md5sums = 91ece0acb6f5a3b7e83d22904dceccce
+	md5sums = SKIP
+	md5sums = SKIP
+	md5sums = SKIP
+
+pkgname = smsadvance

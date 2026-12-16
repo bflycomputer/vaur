@@ -1,0 +1,20 @@
+pkgbase = fogtrack
+	pkgdesc = A cli tool for all you fogbugz tracking needs
+	pkgver = 0.4.9
+	pkgrel = 1
+	url = https://gitlab.com/jreinert/fogtrack
+	arch = x86_64
+	arch = i686
+	license = MIT
+	makedepends = crystal
+	makedepends = shards
+	depends = pcre
+	depends = gc
+	depends = libevent
+	optdepends = rofi: for task switching dialog
+	provides = fogtrack
+	conflicts = fogtrack-git
+	source = https://gitlab.com/jreinert/fogtrack/-/archive/v0.4.9/fogtrack-v0.4.9.tar.gz
+	sha512sums = 215d4061bc61db3dda15c590f4f935ab8b97aeb1add5fdec2a2b7ef38e03771dcc41308634067614c844f95b94ab51511f47b22dc2d5728421196e0a7fd2e932
+
+pkgname = fogtrack

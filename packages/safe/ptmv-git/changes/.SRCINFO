@@ -1,0 +1,18 @@
+pkgbase = ptmv-git
+	pkgdesc = An utf-8/truecolor image and video viewer for the terminal.
+	pkgver = 46b3d29
+	pkgrel = 1
+	url = https://github.com/kal39/ptmv.git
+	arch = any
+	license = MIT
+	makedepends = git
+	makedepends = python
+	makedepends = python-setuptools
+	depends = youtube-dl
+	depends = python
+	provides = ptmv
+	conflicts = ptmv
+	source = git+https://github.com/kal39/ptmv.git
+	md5sums = SKIP
+
+pkgname = ptmv-git

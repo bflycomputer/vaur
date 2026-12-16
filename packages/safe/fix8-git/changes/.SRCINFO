@@ -1,0 +1,19 @@
+pkgbase = fix8-git
+	pkgdesc = Open Source C++ FIX Engine
+	pkgver = 1.3.3
+	pkgrel = 1
+	url = http://www.fix8.org
+	arch = x86
+	arch = x86_64
+	license = LGPL3
+	makedepends = doxygen
+	makedepends = libtool
+	depends = poco
+	depends = gperftools
+	depends = intel-tbb
+	provides = fix8
+	options = !libtool
+	source = fix8::git+https://github.com/fix8/fix8
+	md5sums = SKIP
+
+pkgname = fix8-git

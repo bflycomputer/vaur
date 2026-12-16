@@ -1,0 +1,22 @@
+pkgbase = youtube-dl-gui
+	pkgdesc = [StefanLobbenmeier/youtube-dl-gui] A cross-platform GUI for youtube-dl made in Electron and node.js
+	pkgver = 2.5.7
+	pkgrel = 1
+	url = https://github.com/StefanLobbenmeier/youtube-dl-gui
+	arch = x86_64
+	license = AGPL3
+	makedepends = git
+	makedepends = nodejs
+	makedepends = npm
+	depends = python-mutagen
+	options = !strip
+	source = https://github.com/StefanLobbenmeier/youtube-dl-gui/archive/refs/tags/v2.5.7.tar.gz
+	source = Square150x150Logo.png::https://raw.githubusercontent.com/StefanLobbenmeier/youtube-dl-gui/master/build/appx/Square150x150Logo.png
+	source = Square44x44Logo.png::https://raw.githubusercontent.com/StefanLobbenmeier/youtube-dl-gui/master/build/appx/Square44x44Logo.png
+	source = StoreLogo.png::https://raw.githubusercontent.com/StefanLobbenmeier/youtube-dl-gui/master/build/appx/StoreLogo.png
+	md5sums = 3be7b8b182ccd96e48989b4e57311193
+	md5sums = SKIP
+	md5sums = SKIP
+	md5sums = SKIP
+
+pkgname = youtube-dl-gui

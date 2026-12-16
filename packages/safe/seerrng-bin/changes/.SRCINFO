@@ -1,0 +1,24 @@
+pkgbase = seerrng-bin
+	pkgdesc = Standalone media request and discovery service with optional external service integrations
+	pkgver = 3.72.53
+	pkgrel = 2
+	url = https://github.com/snapetech-org/seerrng
+	install = seerrng.install
+	arch = x86_64
+	license = MIT
+	depends = nodejs>=24.24.0
+	provides = seerrng
+	conflicts = seerrng
+	options = !strip
+	source = https://github.com/snapetech-org/seerrng/releases/download/v3.72.53/seerrng-v3.72.53-linux-x64.tar.gz
+	source = seerrng.service
+	source = seerrng.env
+	source = seerrng.sysusers
+	source = seerrng.tmpfiles
+	sha256sums = 84aa65aa4a7b08ce89219bfd07aa97060dd0e388777391826f975995b63e7579
+	sha256sums = 5f85a0dbe7d1e8b07da64ec70ff2aed89c86447b6a2af53535c94073e07ccbe0
+	sha256sums = dd48963dad7fd1a059bb0a036ff416404c673d5932f31188a4760306293bcede
+	sha256sums = 2d838557b8d3976095299731450c4fd665d29b2dc5f27d13bcba7d5ea4c3569f
+	sha256sums = be404a3b331f0fe01e1755c7cd54ed70ce9cd2758d037f8391aaedfef11d2319
+
+pkgname = seerrng-bin

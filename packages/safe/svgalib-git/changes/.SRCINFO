@@ -1,0 +1,21 @@
+pkgbase = svgalib-git
+	pkgdesc = A low-level SuperVGA graphics library
+	pkgver = 1.9.27.r0.gefe6e10
+	pkgrel = 1
+	url = http://www.svgalib.org/
+	arch = i686
+	arch = x86_64
+	license = GPL
+	makedepends = git
+	depends = perl
+	conflicts = svgalib
+	source = git+https://github.com/akosela/svgalib.git
+	source = 0001-fix-parallel-build-race.patch
+	source = 0002-remove-ldconfig-call-top-makefile.patch
+	source = 0003-remove-ldconfig-call-src-makefile.patch
+	md5sums = SKIP
+	md5sums = de12acfa01c667abb76164ad84380fdd
+	md5sums = ca103df0772c1959b2db6eddb293a4a8
+	md5sums = 4a2162161ecae03a107402cb0b1933a2
+
+pkgname = svgalib-git

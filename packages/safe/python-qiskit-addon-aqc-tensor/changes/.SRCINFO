@@ -1,0 +1,24 @@
+pkgbase = python-qiskit-addon-aqc-tensor
+	pkgdesc = Approximate quantum compilation with tensor networks
+	pkgver = 0.3.1
+	pkgrel = 1
+	url = https://github.com/Qiskit/qiskit-addon-aqc-tensor
+	arch = any
+	license = Apache-2.0
+	checkdepends = python-pytest
+	checkdepends = python-pytest-randomly
+	checkdepends = python-pytest-subtests
+	checkdepends = python-qiskit-addon-utils
+	makedepends = git
+	makedepends = python-build
+	makedepends = python-installer
+	makedepends = python-hatchling
+	depends = python-numpy
+	depends = python-plum-dispatch
+	depends = python-qiskit
+	depends = python-scipy
+	depends = python-wrapt
+	source = qiskit-addon-aqc-tensor::git+https://github.com/Qiskit/qiskit-addon-aqc-tensor.git#tag=0.3.1
+	b2sums = 775bcabb2696b8d29fa8b5c9f1f680f6249f6344fa7c2b4271d6f71ca1c6bf9788d87c2a89da33ed5bcade84fd8b4d5cf9250e841378523d76ce6c9054a176ba
+
+pkgname = python-qiskit-addon-aqc-tensor

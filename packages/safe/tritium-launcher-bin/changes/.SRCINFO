@@ -1,0 +1,24 @@
+pkgbase = tritium-launcher-bin
+	pkgdesc = Minecraft Launcher IDE for Modpack Developers
+	pkgver = 0.1.6
+	pkgrel = 1
+	url = https://github.com/Tritium-Launcher/Launcher
+	arch = x86_64
+	license = MIT
+	depends = alsa-lib
+	depends = glibc
+	depends = libx11
+	depends = libxext
+	depends = libxi
+	depends = libxrender
+	depends = libxtst
+	source = tritium-launcher-bin-0.1.6.tar.gz::https://github.com/Tritium-Launcher/Launcher/releases/download/v0.1.6/tritium-linux-x64.tar.gz
+	source = tritium-launcher-bin.desktop
+	source = tritium-launcher.png
+	source = tritium-launcher.svg
+	sha256sums = d03019169ba29e0e8283a80e4c03d2e26289c2625b9e39bfee6b1d1b62687037
+	sha256sums = SKIP
+	sha256sums = SKIP
+	sha256sums = SKIP
+
+pkgname = tritium-launcher-bin

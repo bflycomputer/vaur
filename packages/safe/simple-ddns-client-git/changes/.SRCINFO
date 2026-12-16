@@ -1,0 +1,14 @@
+pkgbase = simple-ddns-client-git
+	pkgdesc = A simple DDNS client for Porkbun
+	pkgver = r6.e63ab9a
+	pkgrel = 1
+	url = https://git.nadeko.net/Fijxu/simple-ddns-client
+	arch = any
+	license = GPL-3.0-only
+	makedepends = git
+	makedepends = go
+	backup = etc/simple-ddns-client/config.json
+	source = git+https://git.nadeko.net/Fijxu/simple-ddns-client.git
+	sha256sums = SKIP
+
+pkgname = simple-ddns-client-git

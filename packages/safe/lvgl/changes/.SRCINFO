@@ -1,0 +1,14 @@
+pkgbase = lvgl
+	pkgdesc = Light and Versatile Graphics Library
+	pkgver = 9.6.0
+	pkgrel = 1
+	url = https://lvgl.io/
+	arch = x86_64
+	license = MIT
+	makedepends = cmake>=3.12.4
+	makedepends = ninja
+	makedepends = sdl2
+	source = lvgl-9.6.0.tar.gz::https://github.com/lvgl/lvgl/archive/refs/tags/v9.6.0.tar.gz
+	sha256sums = b20ee3acc1bba13c62d854f9ebd62e4c51e0b443b1e0225892e86442defa84df
+
+pkgname = lvgl

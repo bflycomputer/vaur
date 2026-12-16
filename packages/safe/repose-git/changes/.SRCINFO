@@ -1,0 +1,23 @@
+pkgbase = repose-git
+	pkgdesc = A archlinux repo building tool
+	pkgver = 7.1
+	pkgrel = 1
+	url = http://github.com/vodik/repose
+	arch = i686
+	arch = x86_64
+	arch = armv7h
+	license = GPL
+	checkdepends = python-cffi
+	checkdepends = python-pytest
+	checkdepends = python-pytest-xdist
+	makedepends = git
+	makedepends = ragel
+	depends = pacman
+	depends = libarchive
+	depends = gnupg
+	provides = repose
+	conflicts = repose
+	source = git+git://github.com/vodik/repose.git
+	sha1sums = SKIP
+
+pkgname = repose-git

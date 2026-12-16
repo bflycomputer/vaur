@@ -1,0 +1,28 @@
+pkgbase = cronboard
+	pkgdesc = A terminal-based dashboard for managing cron jobs
+	pkgver = 1.4.0
+	pkgrel = 1
+	url = https://github.com/antoniorodr/cronboard
+	arch = any
+	license = Apache 2.0
+	makedepends = git
+	makedepends = python-build
+	makedepends = python-installer
+	makedepends = python-wheel
+	makedepends = python-setuptools
+	makedepends = python-pytest
+	makedepends = python-textual-dev
+	depends = python>=3.13
+	depends = python-bcrypt
+	depends = python-cron-descriptor
+	depends = python-croniter
+	depends = python-paramiko
+	depends = python-python-crontab
+	depends = python-textual
+	depends = python-textual-autocomplete
+	depends = python-tomlkit
+	depends = cronie
+	source = cronboard-1.4.0.tar.gz::https://github.com/antoniorodr/cronboard/releases/download/v1.4.0/cronboard-1.4.0.tar.gz
+	sha256sums = 015ba6590eca22451c83a8ff825d0876a2c4adb9d2d3587a65a81f48fd91a1b2
+
+pkgname = cronboard

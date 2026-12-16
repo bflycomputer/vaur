@@ -1,0 +1,18 @@
+pkgbase = zeyple
+	pkgdesc = Zeyple is a Postfix filter/hook to automatically encrypt outgoing emails with GPG/PGP
+	pkgver = 1.2.2
+	pkgrel = 2
+	url = https://github.com/infertux/zeyple
+	install = zeyple.install
+	arch = any
+	license = AGPL3
+	depends = gnupg
+	depends = python-gpgme
+	source = https://github.com/infertux/zeyple/archive/v1.2.2.tar.gz
+	source = zeyple.sysusers
+	source = zeyple.install
+	sha512sums = 76ae94af969b780ca1085abeb7c815f59d74701d4837fd39af8152ef98bddb5dc10ee137fc303e29202ca26efee0d0c76ffc0633ac14437648c0be3b472eebb7
+	sha512sums = e28eb51cd4da24785929f8de642443624dfb4b6ced4df7be714ad0a1b33327c909bbf8fd7aedbda0a3c151d17b306de3a19408d0f975f267228e87ae8c4d6800
+	sha512sums = f1b8b2b20ae00dbdcba445d9e37a24455395a64124df33219c0cf37e5e13699d39d673ff17dc12c5a9808fca3fbdd5ce0a814bf29913d570bb56e7c77d77e59e
+
+pkgname = zeyple

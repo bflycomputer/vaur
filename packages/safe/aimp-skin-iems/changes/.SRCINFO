@@ -1,0 +1,17 @@
+pkgbase = aimp-skin-iems
+	pkgdesc = AIMP skin: iEMS 2013-12-23 (by Banned)
+	pkgver = 20261014
+	pkgrel = 1
+	url = https://github.com/badcast/aimpskins
+	arch = any
+	groups = AIMP_Skins
+	license = custom
+	makedepends = libarchive
+	depends = aimp
+	noextract = aimp-skin-iems-486.archive
+	options = !strip
+	options = !debug
+	source = aimp-skin-iems-486.archive::https://aimp.ru/?do=catalog.download&id=486
+	sha256sums = SKIP
+
+pkgname = aimp-skin-iems

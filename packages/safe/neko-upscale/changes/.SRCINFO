@@ -1,0 +1,15 @@
+pkgbase = neko-upscale
+	pkgdesc = A simple Qt6 GUI for realesrgan-ncnn-vulkan.
+	pkgver = 1.0.1
+	pkgrel = 1
+	url = https://github.com/hv0905/neko-upscale
+	arch = x86_64
+	license = MIT
+	makedepends = cmake
+	makedepends = git
+	depends = qt6-base
+	depends = realesrgan-ncnn-vulkan-bin
+	source = neko-upscale-1.0.1.tar.gz::https://github.com/hv0905/neko-upscale/archive/v1.0.1.tar.gz
+	sha256sums = 8f1470646d116ecc816d629966e357e3f41d70d7843192a3006273c44fc65605
+
+pkgname = neko-upscale

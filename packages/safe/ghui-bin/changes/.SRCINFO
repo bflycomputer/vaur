@@ -1,0 +1,21 @@
+pkgbase = ghui-bin
+	pkgdesc = Terminal UI for GitHub pull requests
+	pkgver = 0.9.1
+	pkgrel = 1
+	url = https://github.com/kitlangton/ghui
+	arch = x86_64
+	arch = aarch64
+	license = MIT
+	depends = glibc
+	provides = ghui
+	conflicts = ghui
+	conflicts = ghui-git
+	options = !strip
+	source = LICENSE-0.9.1::https://github.com/kitlangton/ghui/raw/v0.9.1/LICENSE
+	sha256sums = 4994c24b5bbb85529407e8cd0211efcf819236899d2c911cbdb18c00f231273a
+	source_x86_64 = ghui-0.9.1-linux-x64.tar.gz::https://github.com/kitlangton/ghui/releases/download/v0.9.1/ghui-linux-x64.tar.gz
+	sha256sums_x86_64 = dd46f080000a3ab9a03a3fc8b14ac0449728b002875365530de5f47375f37921
+	source_aarch64 = ghui-0.9.1-linux-arm64.tar.gz::https://github.com/kitlangton/ghui/releases/download/v0.9.1/ghui-linux-arm64.tar.gz
+	sha256sums_aarch64 = 9a90264d830d1dc3388086f0e55a294364beb53c48f33e6e2e7c58a52f044c0d
+
+pkgname = ghui-bin

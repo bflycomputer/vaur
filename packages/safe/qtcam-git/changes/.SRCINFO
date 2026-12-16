@@ -1,0 +1,19 @@
+pkgbase = qtcam-git
+	pkgdesc = A free, Open Source Linux Webcamera Software with more than 10 image control settings - alexzk1 fork
+	pkgver = r190.d989fea
+	pkgrel = 1
+	url = http://www.e-consystems.com/opensource-linux-webcam-software-application.asp
+	arch = i686
+	arch = x86_64
+	license = GPL
+	makedepends = git
+	makedepends = dpkg
+	makedepends = lsb-release
+	depends = qt5-declarative
+	depends = qt5-multimedia
+	depends = ffmpeg
+	depends = libusb
+	source = git://github.com/econsysqtcam/qtcam.git
+	sha256sums = SKIP
+
+pkgname = qtcam-git

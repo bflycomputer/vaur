@@ -1,0 +1,15 @@
+pkgbase = slacktee-git
+	pkgdesc = slacktee is a bash script that works like tee command. Instead of writing the standard input to files, slacktee posts it to Slack.
+	pkgver = v1.2.15.r5.ca68683
+	pkgrel = 1
+	url = https://github.com/course-hero/slacktee
+	install = slacktee-git.install
+	arch = any
+	license = Apache
+	depends = bash
+	provides = slacktee
+	conflicts = slacktee
+	source = slacktee::git+https://github.com/course-hero/slacktee
+	sha256sums = SKIP
+
+pkgname = slacktee-git

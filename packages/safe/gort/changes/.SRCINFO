@@ -1,0 +1,18 @@
+pkgbase = gort
+	pkgdesc = Command Line Toolkit for RobotOps.
+	pkgver = 0.9.0
+	pkgrel = 3
+	url = http://gort.io
+	arch = i686
+	arch = x86_64
+	arch = arm
+	license = Apache
+	depends = bluez
+	source_i686 = https://github.com/hybridgroup/gort/releases/download/v0.9.0/gort_0.9.0_linux_386.tar.gz
+	md5sums_i686 = d3a22208c7bc1fea8ff12f66e4e8935e
+	source_x86_64 = https://github.com/hybridgroup/gort/releases/download/v0.9.0/gort_0.9.0_linux_amd64.tar.gz
+	md5sums_x86_64 = f79015e1577abbb45feb36f53be9268e
+	source_arm = https://github.com/hybridgroup/gort/releases/download/v0.9.0/gort_0.9.0_linux_arm.tar.gz
+	md5sums_arm = 26fb4e0126763784bafa708c2c77c641
+
+pkgname = gort

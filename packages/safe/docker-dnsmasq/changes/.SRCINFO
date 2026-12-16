@@ -1,0 +1,17 @@
+pkgbase = docker-dnsmasq
+	pkgdesc = Daemon to add docker containers to dnsmasq
+	pkgver = 20211118.9_62c4564
+	pkgrel = 1
+	arch = i686
+	arch = x86_64
+	license = mit
+	makedepends = go
+	makedepends = git
+	depends = docker
+	depends = dnsmasq
+	source = docker-dnsmasq::git+https://github.com/defektive/docker-dnsmasq
+	source = docker-dnsmasq.service
+	md5sums = SKIP
+	md5sums = b130c034d31318433ed81e71114edb4d
+
+pkgname = docker-dnsmasq

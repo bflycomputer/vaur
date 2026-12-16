@@ -1,0 +1,17 @@
+pkgbase = aimp-skin-metro-3-0-8
+	pkgdesc = AIMP skin: Metro 3/0.8 2013-09-05 (by D_DeYneko)
+	pkgver = 20261014
+	pkgrel = 1
+	url = https://github.com/badcast/aimpskins
+	arch = any
+	groups = AIMP_Skins
+	license = custom
+	makedepends = libarchive
+	depends = aimp
+	noextract = aimp-skin-metro-3-0-8-376.archive
+	options = !strip
+	options = !debug
+	source = aimp-skin-metro-3-0-8-376.archive::https://aimp.ru/?do=catalog.download&id=376
+	sha256sums = SKIP
+
+pkgname = aimp-skin-metro-3-0-8

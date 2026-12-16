@@ -1,0 +1,20 @@
+pkgbase = snitch-bin
+	pkgdesc = a friendlier ss/netstat for humans
+	pkgver = 0.2.2
+	pkgrel = 1
+	url = https://github.com/karol-broda/snitch
+	arch = aarch64
+	arch = armv7h
+	arch = x86_64
+	license = MIT
+	depends = glibc
+	provides = snitch
+	conflicts = snitch
+	source_aarch64 = snitch-bin_0.2.2_aarch64.tar.gz::https://github.com/karol-broda/snitch/releases/download/v0.2.2/snitch_0.2.2_linux_arm64.tar.gz
+	sha256sums_aarch64 = 32b486ad5ade3821783d3c4fa71531902bc33c2362c0f0aaa1ddc1ef247b190f
+	source_armv7h = snitch-bin_0.2.2_armv7h.tar.gz::https://github.com/karol-broda/snitch/releases/download/v0.2.2/snitch_0.2.2_linux_armv7.tar.gz
+	sha256sums_armv7h = 690d0250b0bed14d15784d964052d7c5d50097840aaa1ccc1ef0768524d1724f
+	source_x86_64 = snitch-bin_0.2.2_x86_64.tar.gz::https://github.com/karol-broda/snitch/releases/download/v0.2.2/snitch_0.2.2_linux_amd64.tar.gz
+	sha256sums_x86_64 = 2f96c67306bade30270fb424f462f4d00e4d33112c946fec0c4511efc6e3dce1
+
+pkgname = snitch-bin

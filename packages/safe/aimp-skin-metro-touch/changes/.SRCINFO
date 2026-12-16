@@ -1,0 +1,17 @@
+pkgbase = aimp-skin-metro-touch
+	pkgdesc = AIMP skin: Metro Touch 2013-10-10 (by jaredi)
+	pkgver = 20261014
+	pkgrel = 1
+	url = https://github.com/badcast/aimpskins
+	arch = any
+	groups = AIMP_Skins
+	license = custom
+	makedepends = libarchive
+	depends = aimp
+	noextract = aimp-skin-metro-touch-391.archive
+	options = !strip
+	options = !debug
+	source = aimp-skin-metro-touch-391.archive::https://aimp.ru/?do=catalog.download&id=391
+	sha256sums = SKIP
+
+pkgname = aimp-skin-metro-touch

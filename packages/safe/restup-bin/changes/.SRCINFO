@@ -1,0 +1,13 @@
+pkgbase = restup-bin
+	pkgdesc = A small ReST server for providing data and issuing commands, primarily for integrating with the Restful integrations in Home Assistant
+	pkgver = 0.1.1
+	pkgrel = 1
+	url = https://github.com/Lindenk/restup
+	arch = x86_64
+	license = MIT
+	provides = restup
+	conflicts = restup
+	source = https://github.com/Lindenk/restup/releases/download/v0.1.1/restup-0.1.1-x86_64.tar.gz
+	sha256sums = 292c5e36ecfa3bdb443a922c2dac8c790fb8f6b3df834ed9d0962fffd9241e1d
+
+pkgname = restup-bin

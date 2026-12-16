@@ -1,0 +1,14 @@
+pkgbase = openlibm-casio
+	pkgdesc = Fork of the OpenLibm math library with support for fx-9860G and fx-CG 50
+	pkgver = 0.7.5
+	pkgrel = 2
+	url = https://gitea.planet-casio.com/Lephenixnoir/OpenLibm
+	arch = i686
+	arch = x86_64
+	makedepends = sh-elf-gcc-casio
+	options = !buildflags
+	options = !strip
+	source = openlibm-casio-0.7.5.tar.gz::https://gitea.planet-casio.com/Lephenixnoir/OpenLibm/archive/0.7.5-sh3eb.tar.gz
+	sha256sums = 2176ed381d11e6bbdad8052781349b04999947805536fd1d40b150551fb634a3
+
+pkgname = openlibm-casio

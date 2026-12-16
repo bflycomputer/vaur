@@ -1,0 +1,17 @@
+pkgbase = aimp-skin-pirate
+	pkgdesc = AIMP skin: Pirate 2013-11-13 (by McZloy)
+	pkgver = 20261014
+	pkgrel = 1
+	url = https://github.com/badcast/aimpskins
+	arch = any
+	groups = AIMP_Skins
+	license = custom
+	makedepends = libarchive
+	depends = aimp
+	noextract = aimp-skin-pirate-444.archive
+	options = !strip
+	options = !debug
+	source = aimp-skin-pirate-444.archive::https://aimp.ru/?do=catalog.download&id=444
+	sha256sums = SKIP
+
+pkgname = aimp-skin-pirate

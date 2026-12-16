@@ -1,0 +1,21 @@
+pkgbase = ruby-dry-schema
+	pkgdesc = Coercion and validation for data structures
+	pkgver = 1.7.0
+	pkgrel = 1
+	url = https://github.com/dry-rb/dry-schema
+	arch = any
+	license = MIT
+	makedepends = ruby-rdoc
+	depends = ruby
+	depends = ruby-concurrent
+	depends = ruby-dry-configurable
+	depends = ruby-dry-core
+	depends = ruby-dry-initializer
+	depends = ruby-dry-logic
+	depends = ruby-dry-types
+	noextract = dry-schema-1.7.0.gem
+	options = !emptydirs
+	source = https://rubygems.org/downloads/dry-schema-1.7.0.gem
+	b2sums = 6dc014069efee3bc0b2d4443fb331f16558c482c647350eb604bb464660eeae2d11e50e90a33d8454cb5ba0fc43a6bf1412bf8568deed404619c2aabe255d359
+
+pkgname = ruby-dry-schema

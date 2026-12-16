@@ -1,0 +1,14 @@
+pkgbase = rofi-process-killer
+	pkgdesc = A rofi module for listing and killing Linux processes with full command line display
+	pkgver = 1.0.0
+	pkgrel = 1
+	url = https://github.com/madhur/rofi-process-killer
+	arch = any
+	license = MIT
+	depends = rofi
+	depends = procps-ng
+	optdepends = libnotify: desktop notifications for kill status
+	source = rofi-process-killer-1.0.0.tar.gz::https://github.com/madhur/rofi-process-killer/archive/v1.0.0.tar.gz
+	sha256sums = 5a590cef291728f774c9f77df9b7136c5b2683999dd496e82c0aebf0cd0b0453
+
+pkgname = rofi-process-killer

@@ -1,0 +1,15 @@
+pkgbase = waf-gnome-shell-extension-git
+	pkgdesc = A waf tool to install gnome-shell extensions
+	pkgver = r0
+	pkgrel = 1
+	url = https://github.com/dffischer/waf-gnome-shell-extension
+	arch = any
+	license = GPL
+	makedepends = git
+	depends = waf
+	depends = gnome-shell
+	provides = waf-gnome-shell-extension=r0
+	conflicts = waf-gnome-shell-extension
+	source = waf-gnome-shell-extension::git+https://github.com/dffischer/waf-gnome-shell-extension
+
+pkgname = waf-gnome-shell-extension-git

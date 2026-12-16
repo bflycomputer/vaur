@@ -1,0 +1,16 @@
+pkgbase = simapi-git
+	pkgdesc = Telemetry Mapping Library for Racing Sims
+	pkgver = 0.1.0r94
+	pkgrel = 1
+	url = https://github.com/spacefreak18/simapi
+	arch = x86_64
+	license = GPL3
+	makedepends = git
+	makedepends = cmake
+	depends = procps-ng
+	depends = mosquitto
+	depends = json-c
+	source = git+https://github.com/spacefreak18/simapi
+	sha256sums = SKIP
+
+pkgname = simapi-git

@@ -1,0 +1,16 @@
+pkgbase = froggit
+	pkgdesc = simplify your Git workflow with visual feedback, keyboard-driven controls, and a streamlined experience
+	pkgver = 0.4.1
+	pkgrel = 1
+	url = https://github.com/thewizardshell/froggit
+	arch = x86_64
+	license = MIT
+	makedepends = go
+	depends = glibc
+	depends = ttf-nerd-fonts-symbols-mono
+	depends = git
+	optdepends = github-cli: GitHub integration
+	source = froggit-0.4.1.tar.gz::https://github.com/thewizardshell/froggit/archive/refs/tags/v0.4.1-beta.tar.gz
+	sha256sums = ec82b0f055b2924c722b48087b2cc06bb56e55fba4881f6f7418633b7d751fa3
+
+pkgname = froggit

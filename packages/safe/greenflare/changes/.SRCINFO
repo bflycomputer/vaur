@@ -1,0 +1,23 @@
+pkgbase = greenflare
+	pkgdesc = A light weight SEO web crawler and analysis tool
+	pkgver = 0.98.1
+	pkgrel = 1
+	url = https://greenflare.io
+	arch = any
+	license = GPLv3
+	makedepends = python-setuptools
+	depends = python
+	depends = tcl
+	depends = tk
+	depends = python-lxml
+	depends = python-requests
+	depends = python-cssselect
+	depends = python-pillow
+	depends = python-packaging
+	depends = python-ua-parser
+	optdepends = python-ttkthemes: modern gui theme support
+	conflicts = greenflare-git
+	source = greenflare-0.98.1.tar.gz::https://github.com/beb7/gflare-tk/archive/0.98.1.tar.gz
+	sha256sums = 2a2c73bc6bbb69efff75c7aa0850d1b0602d7705517d2321046114af1841bc15
+
+pkgname = greenflare

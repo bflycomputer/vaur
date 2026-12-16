@@ -1,0 +1,16 @@
+pkgbase = gohome
+	pkgdesc = A fast, configurable Git standup & activity reporting CLI written in Go
+	pkgver = 1.3.1
+	pkgrel = 1
+	url = https://github.com/anIcedAntFA/gohome
+	arch = aarch64
+	arch = x86_64
+	license = MIT
+	makedepends = go
+	makedepends = git
+	provides = gohome
+	conflicts = gohome-bin
+	source = gohome_1.3.1.tar.gz::https://github.com/anIcedAntFA/gohome/releases/download/v1.3.1/gohome-1.3.1.tar.gz
+	sha256sums = d262adb98272e0f3a7f75183e2ceb508fc81e9ada3261152dcd5f11b9a922fb7
+
+pkgname = gohome

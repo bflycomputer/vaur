@@ -1,0 +1,25 @@
+pkgbase = dnscrypt-proxy-git
+	pkgdesc = A flexible DNS proxy, with support for modern encrypted DNS protocols such as DNSCrypt v2 and DNS-over-HTTP/2.
+	pkgver = 2.0.31.r25.ge6a4a4f
+	pkgrel = 4
+	url = https://github.com/jedisct1/dnscrypt-proxy
+	arch = i686
+	arch = x86_64
+	arch = arm
+	arch = armv6h
+	arch = armv7h
+	arch = aarch64
+	license = custom:ISC
+	makedepends = git
+	makedepends = go
+	provides = dnscrypt-proxy
+	conflicts = dnscrypt-proxy
+	backup = etc/dnscrypt-proxy/dnscrypt-proxy.toml
+	source = git+https://github.com/jedisct1/dnscrypt-proxy.git
+	source = dnscrypt-proxy.service
+	source = dnscrypt-proxy.socket
+	sha512sums = SKIP
+	sha512sums = aa871927bbc37d0c629e75a39cbfe50ce6062a19d7fe5b61895c604d6a480ba8f484cf207943c6ee7bf2dc3c7799d8f7a2b1ea5c8e586920c97730a7c503985e
+	sha512sums = 56a56e87032da9316b392b0613124b0743673041596c717005541ae9b3994c7fc16c02497ea773d321f45d8e0f9ea8fda00783062cef4d5c8277b5b6f7cb10d5
+
+pkgname = dnscrypt-proxy-git

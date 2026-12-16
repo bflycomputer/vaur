@@ -1,0 +1,17 @@
+pkgbase = ttf-typopro
+	pkgdesc = TypoPRO fonts from http://typopro.org/
+	pkgver = 3.7.8
+	pkgrel = 1
+	url = http://typopro.org/
+	install = ttf-typopro.install
+	arch = any
+	license = MIT
+	license = Apache
+	license = OFL
+	license = CC0
+	depends = fontconfig
+	depends = xorg-font-utils
+	source = https://github.com/rse/typopro-web/archive/3.7.8.zip
+	sha256sums = 0ddac4b0d27b957000c63b19dc052d1478ec7a92d094b3d549117dc508a36a44
+
+pkgname = ttf-typopro

@@ -1,0 +1,17 @@
+pkgbase = aimp-skin-violet-aio
+	pkgdesc = AIMP skin: ViOLET AIO 2011-05-15 (by ELECTRON!CK)
+	pkgver = 20261014
+	pkgrel = 1
+	url = https://github.com/badcast/aimpskins
+	arch = any
+	groups = AIMP_Skins
+	license = custom
+	makedepends = libarchive
+	depends = aimp
+	noextract = aimp-skin-violet-aio-99.archive
+	options = !strip
+	options = !debug
+	source = aimp-skin-violet-aio-99.archive::https://aimp.ru/?do=catalog.download&id=99
+	sha256sums = SKIP
+
+pkgname = aimp-skin-violet-aio

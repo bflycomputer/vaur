@@ -1,0 +1,20 @@
+pkgbase = sddm-theme-catppuccin-git
+	pkgdesc = Soothing pastel theme for SDDM
+	pkgver = 1.1.1.r6.g2869909
+	pkgrel = 1
+	url = https://github.com/catppuccin/sddm
+	arch = any
+	license = MIT
+	makedepends = git
+	makedepends = just
+	makedepends = whiskers
+	depends = sddm
+	depends = qt6-svg
+	depends = qt6-declarative
+	provides = sddm-theme-catppuccin
+	conflicts = sddm-theme-catppuccin
+	backup = usr/share/sddm/themes//theme.conf
+	source = sddm-theme-catppuccin::git+https://github.com/catppuccin/sddm.git
+	sha256sums = SKIP
+
+pkgname = sddm-theme-catppuccin-git

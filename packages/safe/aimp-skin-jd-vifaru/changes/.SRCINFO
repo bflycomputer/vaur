@@ -1,0 +1,17 @@
+pkgbase = aimp-skin-jd-vifaru
+	pkgdesc = AIMP skin: JD Vifaru 2013-11-19 (by GreenEyesMan)
+	pkgver = 20261014
+	pkgrel = 1
+	url = https://github.com/badcast/aimpskins
+	arch = any
+	groups = AIMP_Skins
+	license = custom
+	makedepends = libarchive
+	depends = aimp
+	noextract = aimp-skin-jd-vifaru-452.archive
+	options = !strip
+	options = !debug
+	source = aimp-skin-jd-vifaru-452.archive::https://aimp.ru/?do=catalog.download&id=452
+	sha256sums = SKIP
+
+pkgname = aimp-skin-jd-vifaru

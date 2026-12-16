@@ -1,0 +1,23 @@
+pkgbase = perl-lingua-stem
+	pkgdesc = Perl/CPAN Module Lingua::Steam: Stemming of words in various languages
+	pkgver = 2.31
+	pkgrel = 1
+	url = http://search.cpan.org/dist/Lingua-Stem
+	arch = any
+	license = PerlArtistic
+	license = GPL
+	checkdepends = perl-test-distribution
+	depends = perl-lingua-pt-stemmer
+	depends = perl-lingua-stem-fr
+	depends = perl-lingua-stem-it
+	depends = perl-lingua-stem-ru
+	depends = perl-lingua-stem-snowball-da
+	depends = perl-snowball-norwegian
+	depends = perl-snowball-swedish
+	depends = perl-text-german
+	options = !emptydirs
+	source = https://search.cpan.org/CPAN/authors/id/S/SN/SNOWHARE/Lingua-Stem-2.31.tar.gz
+	md5sums = 8603031c938cfd75266a18da132d33c4
+	sha512sums = 34edbe25e1d48019114b91e2a7f723d73d08431fa0f2f3de51e11d17cfd57bb1da2e557188fd2ef8c88eb27334f2896036d67506848938e49bf6165d33fadbe5
+
+pkgname = perl-lingua-stem

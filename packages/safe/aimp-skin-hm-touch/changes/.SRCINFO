@@ -1,0 +1,17 @@
+pkgbase = aimp-skin-hm-touch
+	pkgdesc = AIMP skin: hm_Touch 2016-03-28 (by flon)
+	pkgver = 20261014
+	pkgrel = 1
+	url = https://github.com/badcast/aimpskins
+	arch = any
+	groups = AIMP_Skins
+	license = custom
+	makedepends = libarchive
+	depends = aimp
+	noextract = aimp-skin-hm-touch-782.archive
+	options = !strip
+	options = !debug
+	source = aimp-skin-hm-touch-782.archive::https://aimp.ru/?do=catalog.download&id=782
+	sha256sums = SKIP
+
+pkgname = aimp-skin-hm-touch

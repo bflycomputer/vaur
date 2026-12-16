@@ -1,0 +1,18 @@
+pkgbase = prometheus-git
+	pkgdesc = An open-source service monitoring system and time series database.
+	pkgver = r2764.322ad49
+	pkgrel = 1
+	url = http://prometheus.io
+	install = prometheus.install
+	arch = i686
+	arch = x86_64
+	license = APACHE
+	makedepends = go
+	makedepends = git
+	backup = etc/prometheus.yml
+	source = git://github.com/prometheus/prometheus.git
+	source = prometheus.service
+	sha256sums = SKIP
+	sha256sums = f73d892a4a151c196d46d51ec1dc2b1e6ef18d9e6f018fe4aa5065d589cf938d
+
+pkgname = prometheus-git

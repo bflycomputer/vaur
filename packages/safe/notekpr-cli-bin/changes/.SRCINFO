@@ -1,0 +1,17 @@
+pkgbase = notekpr-cli-bin
+	pkgdesc = Command-line client for notekpr, end-to-end encrypted Markdown notes
+	pkgver = 1.4.0
+	pkgrel = 1
+	url = https://notekpr.md
+	arch = aarch64
+	arch = x86_64
+	license = AGPL-3.0-or-later
+	depends = glibc
+	provides = notekpr-cli
+	conflicts = notekpr-cli
+	source_aarch64 = notekpr-cli-bin_1.4.0_aarch64.tar.gz::https://github.com/coolapso/notekpr/releases/download/v1.4.0/notekpr-cli_linux_arm64.tar.gz
+	sha256sums_aarch64 = 1cb7ba570fcb11b657e7a283cf482acbbf18f29bbdab94ccd89f243d86e18d5d
+	source_x86_64 = notekpr-cli-bin_1.4.0_x86_64.tar.gz::https://github.com/coolapso/notekpr/releases/download/v1.4.0/notekpr-cli_linux_amd64.tar.gz
+	sha256sums_x86_64 = fadd7f654fce7d9c6d5b253c5fb3d2194678f6abae06004725fea7a74f0356a2
+
+pkgname = notekpr-cli-bin
