@@ -411,7 +411,7 @@ def sort_orders(entries):
         columns['score'].append(entry.get('Score'))
     # Input is in name order, so ties stay alphabetical. Missing values sort first.
     for key, values in columns.items():
-        yield key, words(sorted(range(len(values)), key=lambda i: (values[i] is not None, values[i])))
+        yield key, sorted(range(len(values)), key=lambda i: (values[i] is not None, values[i]))
 
 
 def pack(db, path, generation, *, unsafe):
@@ -443,10 +443,15 @@ def pack(db, path, generation, *, unsafe):
     # Unsafe rows stand alone. They have no indices in the installable tables.
     removed = [unsafe[name] for name in sorted(unsafe)]
     sections['unsafe'], sections['unsafe.at'] = grouped([compact(entry).encode() for entry in removed])
-    for key, order in sort_orders(json.loads(row[1]) for row in rows):
-        sections[f'safe.{key}'] = order
+    briefs = [json.loads(row[1]) for row in rows]
+    for key, order in sort_orders(briefs):
+        sections[f'safe.{key}'] = words(order)
     for key, order in sort_orders(removed):
-        sections[f'unsafe.{key}'] = order
+        sections[f'unsafe.{key}'] = words(order)
+    everything = briefs + removed
+    named = sorted(range(len(everything)), key=lambda index: everything[index]['Name'])
+    for key, order in sort_orders(everything[index] for index in named):
+        sections[f'all.{key}'] = words([named[index] for index in order])
 
     layout, offset = {}, 0
     for name, data in sections.items():

@@ -355,7 +355,7 @@ async function refresh(env: Store, ctx: ExecutionContext, origin: string): Promi
 async function packages(params: URLSearchParams, encoded?: string): Promise<Response> {
   const status = params.get('status') ?? 'safe'
   const page = integer(params.get('page') ?? '1')
-  if (status !== 'safe' && status !== 'unsafe') return Response.json({ error: 'Invalid status' }, { status: 400 })
+  if (status !== 'all' && status !== 'safe' && status !== 'unsafe') return Response.json({ error: 'Invalid status' }, { status: 400 })
   if (!page || page < 1 || !Number.isSafeInteger(page)) return Response.json({ error: 'Invalid page' }, { status: 400 })
   const sort = SORTS.find((key) => key === params.get('sort'))
   const order = params.get('order') ?? 'desc'

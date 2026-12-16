@@ -257,24 +257,35 @@ class Catalog {
     return packages.map((_, index) => index).filter(matches).sort((a, b) => starts(b) - starts(a))
   }
 
-  list(query: string, status: 'safe' | 'unsafe', requested: number, sort?: Sort, descending = false) {
+  private matchingAll(query: string, order?: Uint32Array): number[] {
+    const found = [...this.lookup.matching(query), ...this.matchingUnsafe(query).map((index) => index + this.safeCount)]
+    if (!order) return found
+    const hits = new Set(found)
+    return Array.from(order).filter((index) => hits.has(index))
+  }
+
+  list(query: string, status: 'all' | 'safe' | 'unsafe', requested: number, sort?: Sort, descending = false) {
     const order = sort ? this.order(`${status}.${sort}`) : undefined
-    const unsafe = status === 'unsafe' ? this.unsafePackages() : null
-    const matches = !query ? order : unsafe ? this.matchingUnsafe(query, order) : this.lookup.matching(query, order)
-    const total = matches?.length ?? unsafe?.length ?? this.safeCount
+    const unsafe = status === 'safe' ? [] : this.unsafePackages()
+    const safe = status === 'unsafe' ? 0 : this.safeCount
+    const matches = !query ? order
+      : status === 'all' ? this.matchingAll(query, order)
+      : status === 'unsafe' ? this.matchingUnsafe(query, order) : this.lookup.matching(query, order)
+    const total = matches?.length ?? safe + unsafe.length
     const pages = Math.max(1, Math.ceil(total / PAGE_SIZE))
     const page = Math.min(requested, pages)
     const start = (page - 1) * PAGE_SIZE
     const end = Math.min(start + PAGE_SIZE, total)
     const indices = Array.from({ length: end - start }, (_, i) =>
       matches?.[order && descending ? total - 1 - start - i : start + i] ?? start + i)
-    const found: Package[] = unsafe
-      ? indices.map((index) => {
-          const { PKGBUILD: _, ...pkg } = unsafe[index]!
-          return pkg
-        })
-      : this.lookup.read(indices, 0).map((line) => JSON.parse(line))
-    return { rows: found.map((pkg) => ({ ...pkg, Status: status })), total, page, pages }
+    const briefs = this.lookup.read(indices.filter((index) => index < safe), 0)
+    let read = 0
+    const rows = indices.map((index) => {
+      if (index < safe) return { ...JSON.parse(briefs[read++]!) as Package, Status: 'safe' as const }
+      const { PKGBUILD: _, ...pkg } = unsafe[index - safe]!
+      return { ...pkg, Status: 'unsafe' as const }
+    })
+    return { rows, total, page, pages }
   }
 
   get(name: string) {
