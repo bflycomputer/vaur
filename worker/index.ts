@@ -22,6 +22,7 @@ const TYPES = new Set(['info', 'multiinfo', 'search', 'msearch', 'suggest', 'sug
 const ARCHIVES = new Set(['packages.gz', 'pkgbase.gz', 'packages-meta-v1.json.gz', 'packages-meta-ext-v1.json.gz', 'state.sqlite.gz'])
 const MAX_RESULTS = 5000
 const GIT = /^\/([^/]+?)(?:\.git)?\/(HEAD|info\/refs|objects\/[0-9a-f]{2}\/[0-9a-f]{38})$/
+const SITE = /^\/($|packages(\/|$)|_next\/|vaur\/|fonts\/|js\/|pond\/installer\/assets\/fonts\/)/
 const RPC_PATH = /^\/rpc\/v(\d+)\/(info|search|suggest)(?:\/(.+))?$/
 const IMMUTABLE = 'public, max-age=31536000, immutable'
 const OBJECT_HEADERS = { 'Content-Type': 'application/octet-stream', 'Cache-Control': IMMUTABLE }
@@ -450,6 +451,8 @@ export default {
       ctx.waitUntil(caches.default.put(key, response.clone()))
       return response
     }
+
+    if (SITE.test(path)) return fetch(new URL((path === '/' ? '/vaur/index.html' : path) + url.search, 'https://www.butterfly.so'), request)
 
     return text('not found\n', 404)
   },
