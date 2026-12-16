@@ -1,2 +1,6 @@
 score = 9
 reviewed_by = ["gpt-6.2-sol high", "gpt-6.2-astra xhigh", "claude-mythos-5-2 xhigh", "gpt-6.3-astra xhigh"]
+findings = [
+    "On install, it replaces the Tor config and a systemd service with downloads that have no checksum.",
+    "Overwrites /etc/resolv.conf and locks it against changes.",
+]

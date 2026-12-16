@@ -1,2 +1,7 @@
 score = 9
 reviewed_by = ["gpt-6.2-sol high", "gpt-6.2-astra xhigh", "claude-mythos-5-2 xhigh", "gpt-6.3-astra xhigh"]
+findings = [
+    "Installing it starts a root remote desktop service with the vendor's staff access enabled by default.",
+    "The vendor's server can approve a login even when the password fails on the user's machine.",
+    "Every upgrade runs the staff access setup again with Yes as the default.",
+]

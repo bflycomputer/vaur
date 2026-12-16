@@ -1,2 +1,6 @@
 score = 9
 reviewed_by = ["gpt-6.2-sol high", "gpt-6.2-astra xhigh", "claude-mythos-5-2 xhigh", "gpt-6.3-astra xhigh"]
+findings = [
+    "Building it runs make install from an unpinned upstream repository as root with sudo.",
+    "The source URL uses an old GitHub username that no longer exists, so anyone who registers it can supply that code.",
+]

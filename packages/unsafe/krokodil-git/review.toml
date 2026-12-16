@@ -1,2 +1,7 @@
 score = 9
 reviewed_by = ["gpt-6.2-sol high", "gpt-6.2-astra xhigh", "claude-mythos-5-2 xhigh", "gpt-6.3-astra xhigh"]
+findings = [
+    "Building it runs an unpinned upstream installer that uses sudo to install a Discord nuker and a third-party library.",
+    "The installer builds that library in a fixed /tmp folder and installs it as root, so another local user can plant their own code there.",
+    "If compiling fails, it silently installs a prebuilt binary from the upstream repository instead.",
+]

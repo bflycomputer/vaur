@@ -1,2 +1,8 @@
 score = 9
 reviewed_by = ["gpt-6.2-sol high", "gpt-6.2-astra xhigh", "claude-mythos-5-2 xhigh", "gpt-6.3-astra xhigh"]
+findings = [
+    "The archived browser silently reports the user's hardware identifiers, username and IP addresses to its operator on startup, attempting to bypass configured proxies.",
+    "Automatically grants websites permission to access the camera and microphone without asking the user.",
+    "Lets any local program read open tabs and run JavaScript in the active tab without authentication.",
+    "The download server operator can replace the browser with arbitrary code without changing the package version or AUR recipe.",
+]

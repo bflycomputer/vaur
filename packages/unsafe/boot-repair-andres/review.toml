@@ -1,2 +1,7 @@
 score = 9
 reviewed_by = ["gpt-6.2-sol high", "gpt-6.2-astra xhigh", "claude-mythos-5-2 xhigh", "gpt-6.3-astra xhigh"]
+findings = [
+    "Its polkit policy lets any user at the desktop run the repair tool as root without a password.",
+    "In automatic mode, the tool runs commands from a fixed file in /tmp as root, where another local user can plant their own.",
+    "The tool is installed from unpinned upstream code with no checksum.",
+]
