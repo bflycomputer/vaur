@@ -1,2 +1,6 @@
 score = 9
 reviewed_by = ["gpt-6.2-sol high", "gpt-6.2-astra xhigh", "claude-mythos-5-2 xhigh", "gpt-6.3-astra xhigh"]
+findings = [
+    "Installing it sets its install folder to 777, so any local user can replace the code others run.",
+    "Building it downloads the program with no checksum.",
+]
