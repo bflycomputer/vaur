@@ -73,7 +73,9 @@ def main(paths):
     out = csv.writer(sys.stdout, lineterminator='\n')
     out.writerow(['package', 'status', 'unpinned'])
     for name, directory in recipes:
-        srcinfo = directory / '.SRCINFO'
+        changed = directory.parent / 'changes' / '.SRCINFO'
+        packaged = (directory.parent / 'review.toml').is_file()
+        srcinfo = changed if packaged and changed.is_file() else directory / '.SRCINFO'
         pkgbuild = directory / 'PKGBUILD'
         if srcinfo.is_file():
             recipe = pkgbuild.read_text(errors='replace') if pkgbuild.is_file() else ''

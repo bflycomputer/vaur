@@ -95,11 +95,16 @@ def review(run, prompt, name):
     shutil.rmtree(home, ignore_errors=True)
     source = next(p for p in [run / 'pkgbuilds' / name, *(ROOT / 'packages' / group / name / 'recipe'
                                                            for group in ('unsafe', 'safe'))] if p.is_dir())
-    base, _ = srcinfo.parse_srcinfo((source / '.SRCINFO').read_text(errors='replace'))
+    changed = source.parent / 'changes' / '.SRCINFO'
+    regenerated = (source.parent / 'review.toml').is_file() and changed.is_file()
+    metadata = changed if regenerated else source / '.SRCINFO'
+    base, _ = srcinfo.parse_srcinfo(metadata.read_text(errors='replace'))
     version = srcinfo.version(base)
     if version is None:
         raise ValueError('missing or ambiguous .SRCINFO version')
     shutil.copytree(source, package, symlinks=True)
+    if regenerated:
+        (package / '.SRCINFO').write_bytes(changed.read_bytes())
     (scratch / 'tmp').mkdir(parents=True)
     clean = dict(PATH=os.environ['PATH'], HOME=str(Path.home()), LANG='C.UTF-8', TMPDIR=str(scratch / 'tmp'))
     command = ['claude', '-p', '--safe-mode', '--strict-mcp-config',
