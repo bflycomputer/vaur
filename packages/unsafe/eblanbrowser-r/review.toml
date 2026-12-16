@@ -1,8 +1,11 @@
 score = 9
-reviewed_by = ["gpt-6.2-sol high", "gpt-6.2-astra xhigh", "claude-mythos-5-2 xhigh", "gpt-6.3-astra xhigh"]
+reviewed_by = ["gpt-6.2-astra xhigh", "claude-mythos-5-2 xhigh", "gpt-6.3-astra xhigh", "Maintainer"]
 findings = [
-    "The archived browser silently reports the user's hardware identifiers, username and IP addresses to its operator on startup, attempting to bypass configured proxies.",
-    "Automatically grants websites permission to access the camera and microphone without asking the user.",
-    "Lets any local program read open tabs and run JavaScript in the active tab without authentication.",
-    "The download server operator can replace the browser with arbitrary code without changing the package version or AUR recipe.",
+    "Lets any local program see open tabs, type, click and run JavaScript in the active tab without a password.",
+    "Automatically grants every website permission request, including camera and microphone access.",
+    "Tries to find the user's real IP address behind a VPN or proxy, and sends it to the operator.",
+    "On every launch, the archived browser silently sends its operator the user's username, disk serial numbers, MAC addresses and machine ID.",
+    "Has a remote kill switch that lets the operator stop the browser from starting on any machine they ban.",
+    "Signing in can upload the user's AI API key, chat login tokens and VPN settings in a form the operator can read.",
+    "Downloads an unversioned ZIP with no checksum, so the operator can replace the browser at any time without an AUR update.",
 ]
