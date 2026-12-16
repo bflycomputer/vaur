@@ -1,2 +1,3 @@
 score = 5
 reviewed_by = ["gpt-6.3-astra xhigh"]
+findings = ["Its service runs as root, redirects DNS requests sent to the machine, and leaves IP forwarding on after it stops."]

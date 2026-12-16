@@ -1,2 +1,6 @@
 score = 4
 reviewed_by = ["gpt-6.2-sol high", "gpt-6.2-astra xhigh", "claude-mythos-5-2 xhigh"]
+findings = [
+    "Building it downloads a program with no checksum from whatever address an unpinned upstream file points to.",
+    "The upstream repository no longer exists, so it can't be reviewed.",
+]

@@ -1,2 +1,6 @@
 score = 4
 reviewed_by = ["gpt-6.2-sol high", "gpt-6.2-astra xhigh", "claude-mythos-5-2 xhigh"]
+findings = [
+    "Stores the user's WiFi login in a file that every local user can read.",
+    "Installs whatever the latest upstream script is, with no checksum.",
+]

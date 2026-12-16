@@ -1,2 +1,3 @@
 score = 8
 reviewed_by = ["gpt-6.2-astra xhigh", "claude-mythos-5-2 xhigh", "gpt-6.3-astra xhigh"]
+findings = ["Makes its shared package cache writable by any local user, and its previews put text from that cache into a sed command, so they may be able to run code as whoever browses packages."]

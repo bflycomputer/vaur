@@ -1,2 +1,6 @@
 score = 8
 reviewed_by = ["gpt-6.2-astra xhigh", "claude-mythos-5-2 xhigh", "gpt-6.3-astra xhigh"]
+findings = [
+    "Builds from an unpinned upstream branch whose GitHub account was compromised twice in October 2026.",
+    "Installing it writes into every user's home as root, so a local user can use a symlink to place files elsewhere on the system.",
+]

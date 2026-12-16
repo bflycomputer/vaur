@@ -1,2 +1,6 @@
 score = 7
 reviewed_by = ["gpt-6.3-astra xhigh", "claude-mythos-5-2 xhigh"]
+findings = [
+    "Lets wheel users run its helper as root without a password, and the helper runs any program named nfqws2, so any program they run can become root.",
+    "Changes the system's pkexec rule so that one password prompt also covers later root commands.",
+]

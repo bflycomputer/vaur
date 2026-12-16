@@ -1,2 +1,6 @@
 score = 6
 reviewed_by = ["gpt-6.2-astra xhigh", "claude-mythos-5-2 xhigh", "gpt-6.3-astra xhigh"]
+findings = [
+    "Upgrading it changes the owner of a settings file as root that the playit account can swap for a symlink, so a compromised service can take over system files.",
+    "Every upgrade turns the tunneling service back on, even if the user disabled it.",
+]

@@ -1,2 +1,3 @@
 score = 6
 reviewed_by = ["gpt-6.2-astra xhigh", "claude-mythos-5-2 xhigh"]
+findings = ["Its optional makepkg wrapper runs code from a PKGBUILD before scanning it, so a malicious package can act before it's blocked."]

@@ -1,2 +1,3 @@
 score = 6
 reviewed_by = ["gpt-6.3-astra xhigh"]
+findings = ["Its service runs chmod as root on a folder the pihole account can swap for a symlink, so a compromised Pi-hole can change the permissions of other system folders."]

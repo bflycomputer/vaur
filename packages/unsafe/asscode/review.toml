@@ -1,2 +1,6 @@
 score = 7
 reviewed_by = ["gpt-6.3-astra xhigh"]
+findings = [
+    "Installing it turns on a background service for every user that reads their Claude login to check usage.",
+    "Installing it also sends a request on the user's Claude and Codex plans without asking.",
+]

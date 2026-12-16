@@ -1,2 +1,6 @@
 score = 4
 reviewed_by = ["gpt-6.3-astra xhigh", "claude-mythos-5-2 xhigh"]
+findings = [
+    "Building it runs the vendor's installer, which downloads programs and checks them only against a list from the same server.",
+    "Its updater builds and installs new AUR versions without showing the PKGBUILD.",
+]
