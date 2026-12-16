@@ -1,15 +1,15 @@
 pkgbase = fsautocomplete
 	pkgdesc = F# language server using Language Server Protocol (LSP)
-	pkgver = 0.87.0
-	pkgrel = 1
+	pkgver = 0.88.1
+	pkgrel = 2
 	url = https://ionide.io/Tools/fsac.html
 	arch = any
 	license = Apache-2.0
-	makedepends = dotnet-sdk-10.0
-	depends = dotnet-sdk-10.0
+	makedepends = dotnet-sdk-11.0
+	depends = dotnet-sdk-11.0
 	depends = sh
 	conflicts = fsautocomplete-bin
-	source = fsautocomplete-0.87.0.tar.gz::https://github.com/ionide/FsAutoComplete/archive/refs/tags/v0.87.0.tar.gz
-	sha256sums = d2a80ffe1e4fd564550d391f99fb7dc6d3f1f74a4807e092f395de8cb0f24fe8
+	source = fsautocomplete-0.88.1.tar.gz::https://github.com/ionide/FsAutoComplete/archive/refs/tags/v0.88.1.tar.gz
+	sha256sums = b4b5c9cf26a3e37082d360703889ad0daff23bc73425b0c28a0cf057fefaa629
 
 pkgname = fsautocomplete

@@ -1,0 +1,356 @@
+[
+  {
+    "id": "linux-log-file",
+    "language": "JavaScript",
+    "files": ["src/main.js"],
+    "metadata": {"expectedMatches": "1"},
+    "rule": {"pattern": "function Ir() { $$$BODY }"},
+    "fix": "function Ir() { return require(\"./linux.cjs\").logFile(); }"
+  },
+  {
+    "id": "linux-crash-directory",
+    "language": "JavaScript",
+    "files": ["src/main.js"],
+    "metadata": {"expectedMatches": "1"},
+    "rule": {"pattern": "function cO($$$ARGS) { $$$BODY }"},
+    "fix": "function cO($$$ARGS) { return require(\"./linux.cjs\").crashDir(); }"
+  },
+  {
+    "id": "linux-start-helper",
+    "language": "JavaScript",
+    "files": ["src/main.js"],
+    "metadata": {"expectedMatches": "1"},
+    "rule": {"pattern": "function yO($CALLBACK) { $$$BODY }"},
+    "fix": "function yO($CALLBACK) { wo = $CALLBACK; Nr = true; require(\"./linux.cjs\").start(TG, Z, g); }"
+  },
+  {
+    "id": "linux-send-helper",
+    "language": "JavaScript",
+    "files": ["src/main.js"],
+    "metadata": {"expectedMatches": "1"},
+    "rule": {"pattern": "function dn($MESSAGE) { $$$BODY }"},
+    "fix": "function dn($MESSAGE) { return require(\"./linux.cjs\").send($MESSAGE); }"
+  },
+  {
+    "id": "linux-stop-helper",
+    "language": "JavaScript",
+    "files": ["src/main.js"],
+    "metadata": {"expectedMatches": "1"},
+    "rule": {"pattern": "function nf() { $$$BODY }"},
+    "fix": "function nf() { require(\"./linux.cjs\").stop(); Nr = false; }"
+  },
+  {
+    "id": "linux-check-updates",
+    "language": "JavaScript",
+    "files": ["src/main.js"],
+    "metadata": {"expectedMatches": "1"},
+    "rule": {"pattern": "async function Qw($$$ARGS) { $$$BODY }"},
+    "fix": "async function Qw($$$ARGS) { return require(\"./linux.cjs\").updates(); }"
+  },
+  {
+    "id": "linux-install-updates",
+    "language": "JavaScript",
+    "files": ["src/main.js"],
+    "metadata": {"expectedMatches": "1"},
+    "rule": {"pattern": "async function Zw($$$ARGS) { $$$BODY }"},
+    "fix": "async function Zw($$$ARGS) { return require(\"./linux.cjs\").updates(); }"
+  },
+  {
+    "id": "linux-disable-update-timer",
+    "language": "JavaScript",
+    "files": ["src/main.js"],
+    "metadata": {"expectedMatches": "1"},
+    "rule": {"pattern": "function ou($$$ARGS) { $$$BODY }"},
+    "fix": "function ou($$$ARGS) {}"
+  },
+  {
+    "id": "linux-disable-update-notifications",
+    "language": "JavaScript",
+    "files": ["src/main.js"],
+    "metadata": {"expectedMatches": "1"},
+    "rule": {"pattern": "function uk($$$ARGS) { $$$BODY }"},
+    "fix": "function uk($$$ARGS) {}"
+  },
+  {
+    "id": "linux-disable-staged-update",
+    "language": "JavaScript",
+    "files": ["src/main.js"],
+    "metadata": {"expectedMatches": "1"},
+    "rule": {"pattern": "function Ds() { $$$BODY }"},
+    "fix": "function Ds() { return null; }"
+  },
+  {
+    "id": "linux-autostart-status",
+    "language": "JavaScript",
+    "files": ["src/main.js"],
+    "metadata": {"expectedMatches": "1"},
+    "rule": {"pattern": "async function nx() { $$$BODY }"},
+    "fix": "async function nx() { return require(\"./linux.cjs\").autostartStatus(); }"
+  },
+  {
+    "id": "linux-location-status",
+    "language": "JavaScript",
+    "files": ["src/main.js"],
+    "metadata": {"expectedMatches": "1"},
+    "rule": {"pattern": "async function Mg() { $$$BODY }"},
+    "fix": "async function Mg() { return false; }"
+  },
+  {
+    "id": "linux-reserved-shortcuts",
+    "language": "JavaScript",
+    "files": ["src/main.js"],
+    "metadata": {"expectedMatches": "1"},
+    "rule": {"pattern": "function pb() { $$$BODY }"},
+    "fix": "function pb() { return []; }"
+  },
+  {
+    "id": "linux-shortcut-validation",
+    "language": "JavaScript",
+    "files": ["src/main.js"],
+    "metadata": {"expectedMatches": "1"},
+    "rule": {"pattern": "function Xk($$$ARGS) { $$$BODY }"},
+    "fix": "function Xk($$$ARGS) { return false; }"
+  },
+  {
+    "id": "linux-default-shortcut-config",
+    "language": "JavaScript",
+    "files": ["src/main.js"],
+    "metadata": {"expectedMatches": "1"},
+    "rule": {"pattern": {"context": "({ shortcut: \"Alt+G\" })", "selector": "pair"}},
+    "fix": "shortcut: \"Ctrl+Alt+G\""
+  },
+  {
+    "id": "linux-default-shortcut",
+    "language": "JavaScript",
+    "files": ["src/main.js"],
+    "metadata": {"expectedMatches": "1"},
+    "rule": {"pattern": "function Qk() { $$$BODY }"},
+    "fix": "function Qk() { return \"Ctrl+Alt+G\"; }"
+  },
+  {
+    "id": "linux-desktop-identity",
+    "language": "JavaScript",
+    "files": ["src/main.js"],
+    "metadata": {"expectedMatches": "1"},
+    "rule": {"pattern": "$ELECTRON.app.setAppUserModelId($ID)"},
+    "fix": "$ELECTRON.app.setDesktopName(\"com.google.Gemini.desktop\")"
+  },
+  {
+    "id": "linux-package-manager-updates",
+    "language": "JavaScript",
+    "files": ["src/main.js"],
+    "metadata": {"expectedMatches": "1"},
+    "rule": {"pattern": {"context": "let $DISABLED = x === \"dev\" && !Yd()", "selector": "variable_declarator"}},
+    "fix": "$DISABLED = true"
+  },
+  {
+    "id": "linux-autostart-not-blocked",
+    "language": "JavaScript",
+    "files": ["src/main.js"],
+    "metadata": {"expectedMatches": "1"},
+    "rule": {"pattern": "$WINDOW.webContents.send(\"settings:open-at-login-status\", {enabled: $ENABLED, blocked: uf() && !$ENABLED})"},
+    "fix": "$WINDOW.webContents.send(\"settings:open-at-login-status\", {enabled: $ENABLED, blocked: false})"
+  },
+  {
+    "id": "linux-close-to-tray",
+    "language": "JavaScript",
+    "files": ["src/main.js"],
+    "metadata": {"expectedMatches": "1"},
+    "rule": {
+      "pattern": "$WINDOW.on(\"close\", $EVENT => { $$$BODY })",
+      "inside": {"pattern": "function iS() { $$$INIT }", "stopBy": "end"}
+    },
+    "fix": "$WINDOW.on(\"close\", $EVENT => { if (require(\"./linux.cjs\").closeToTray($EVENT)) { Ld(); lc(); return; } $$$BODY })"
+  },
+  {
+    "id": "linux-stc-inject",
+    "language": "JavaScript",
+    "files": ["src/main.js"],
+    "metadata": {"expectedMatches": "1"},
+    "rule": {"pattern": "async function c1($TEXT, $TARGET) { $$$BODY }"},
+    "fix": "async function c1($TEXT, $TARGET) { if (!$TEXT) return true; let n = pe(); if (!n) return false; if ($TARGET && !zR($TARGET)) return false; return fY(n, $TEXT); }"
+  },
+  {
+    "id": "linux-open-settings",
+    "language": "JavaScript",
+    "files": ["src/main.js"],
+    "metadata": {"expectedMatches": "1"},
+    "rule": {"pattern": "async function Si($KIND) { $$$BODY }"},
+    "fix": "async function Si($KIND) { return require(\"./linux.cjs\").openSettings($KIND); }"
+  },
+  {
+    "id": "linux-display-capture-consent",
+    "language": "JavaScript",
+    "files": ["src/main.js"],
+    "metadata": {"expectedMatches": "1"},
+    "rule": {"pattern": "async function uH($DECISION, $WC) { $$$BODY }"},
+    "fix": "async function uH($DECISION, $WC) { if (require(\"./linux.cjs\").allowDisplayCapture($DECISION)) return; $$$BODY }"
+  },
+  {
+    "id": "linux-display-media-handler",
+    "language": "JavaScript",
+    "files": ["src/main.js"],
+    "metadata": {"expectedMatches": "1"},
+    "rule": {"pattern": "function sH($REQ, $CB) { $$$BODY }"},
+    "fix": "function sH($REQ, $CB) { return require(\"./linux.cjs\").handleDisplayMedia($REQ, $CB, gs(iH($REQ.frame))); }"
+  },
+  {
+    "id": "linux-display-media-system-picker",
+    "language": "JavaScript",
+    "files": ["src/main.js"],
+    "metadata": {"expectedMatches": "2"},
+    "rule": {
+      "pattern": "$SESSION?.setDisplayMediaRequestHandler(($REQ, $CB) => { sH($REQ, $CB) })",
+      "inside": {"pattern": "function dH($$$ARGS) { $$$BODY }", "stopBy": "end"}
+    },
+    "fix": "$SESSION?.setDisplayMediaRequestHandler(($REQ, $CB) => { sH($REQ, $CB) }, { useSystemPicker: true })"
+  },
+  {
+    "id": "linux-list-window-sources",
+    "language": "JavaScript",
+    "files": ["src/main.js"],
+    "metadata": {"expectedMatches": "1"},
+    "rule": {"pattern": "async function z7() { $$$BODY }"},
+    "fix": "async function z7() { return require(\"./linux.cjs\").listWindowSources(); }"
+  },
+  {
+    "id": "linux-capture-window-source",
+    "language": "JavaScript",
+    "files": ["src/main.js"],
+    "metadata": {"expectedMatches": "1"},
+    "rule": {"pattern": "async function j7($ID) { $$$BODY }"},
+    "fix": "async function j7($ID) { return require(\"./linux.cjs\").captureWindowSource($ID); }"
+  },
+  {
+    "id": "linux-package-metadata",
+    "language": "Json",
+    "files": ["package.json"],
+    "metadata": {"expectedMatches": "1"},
+    "rule": {
+      "kind": "object",
+      "all": [
+        {"has": {"pattern": {"context": "{\"name\": \"$NAME\"}", "selector": "pair"}, "stopBy": "end"}},
+        {"has": {"pattern": {"context": "{\"main\": \"$MAIN\"}", "selector": "pair"}, "stopBy": "end"}},
+        {"has": {"pattern": {"context": "{\"author\": \"$AUTHOR\"}", "selector": "pair"}, "stopBy": "end"}},
+        {"has": {"pattern": {"context": "{\"license\": \"$LICENSE\"}", "selector": "pair"}, "stopBy": "end"}}
+      ]
+    },
+    "fix": "{\n  \"name\": \"$NAME\",\n  \"version\": \"1.27.4\",\n  \"description\": \"Google Gemini desktop client with Linux integration\",\n  \"main\": \"$MAIN\",\n  \"private\": true,\n  \"author\": \"$AUTHOR\",\n  \"license\": \"$LICENSE\",\n  \"desktopName\": \"com.google.Gemini.desktop\",\n  \"productName\": \"Gemini\"\n}"
+  },
+  {
+    "id": "linux-narrow-settings-layout",
+    "language": "Html",
+    "files": ["src/settings/settings.html"],
+    "metadata": {"expectedMatches": "1"},
+    "rule": {"pattern": "<style>$CSS</style>"},
+    "fix": "<style>$CSS\n@media (max-width:760px){.setting-item{flex-direction:column;align-items:stretch}.select-container{width:100%}.setting-select,.shortcut-recorder-box{width:100%;min-width:0}}</style>"
+  },
+  {
+    "id": "linux-update-message-en",
+    "language": "Json",
+    "files": ["src/_locales/en/messages.json"],
+    "metadata": {"expectedMatches": "1"},
+    "rule": {
+      "kind": "pair",
+      "has": {"field": "key", "regex": "^\"message\"$", "stopBy": "end"},
+      "inside": {"kind": "pair", "has": {"field": "key", "regex": "^\"settings_update_unavailable\"$", "stopBy": "end"}, "stopBy": "end"}
+    },
+    "fix": "\"message\": \"Updates are managed by your system package manager.\""
+  },
+  {
+    "id": "linux-autostart-message-en",
+    "language": "Json",
+    "files": ["src/_locales/en/messages.json"],
+    "metadata": {"expectedMatches": "1"},
+    "rule": {
+      "kind": "pair",
+      "has": {"field": "key", "regex": "^\"message\"$", "stopBy": "end"},
+      "inside": {"kind": "pair", "has": {"field": "key", "regex": "^\"settings_open_at_login_windows_warning\"$", "stopBy": "end"}, "stopBy": "end"}
+    },
+    "fix": "\"message\": \"Automatic startup is disabled in desktop settings.\""
+  },
+  {
+    "id": "linux-shortcut-message-en",
+    "language": "Json",
+    "files": ["src/_locales/en/messages.json"],
+    "metadata": {"expectedMatches": "1"},
+    "rule": {
+      "kind": "pair",
+      "has": {"field": "key", "regex": "^\"message\"$", "stopBy": "end"},
+      "inside": {"kind": "pair", "has": {"field": "key", "regex": "^\"settings_shortcut_reserved\"$", "stopBy": "end"}, "stopBy": "end"}
+    },
+    "fix": "\"message\": \"This shortcut is not available. Select another shortcut.\""
+  },
+  {
+    "id": "linux-update-message-zh-cn",
+    "language": "Json",
+    "files": ["src/_locales/zh_CN/messages.json"],
+    "metadata": {"expectedMatches": "1"},
+    "rule": {
+      "kind": "pair",
+      "has": {"field": "key", "regex": "^\"message\"$", "stopBy": "end"},
+      "inside": {"kind": "pair", "has": {"field": "key", "regex": "^\"settings_update_unavailable\"$", "stopBy": "end"}, "stopBy": "end"}
+    },
+    "fix": "\"message\": \"请使用系统包管理器更新 Gemini。\""
+  },
+  {
+    "id": "linux-autostart-message-zh-cn",
+    "language": "Json",
+    "files": ["src/_locales/zh_CN/messages.json"],
+    "metadata": {"expectedMatches": "1"},
+    "rule": {
+      "kind": "pair",
+      "has": {"field": "key", "regex": "^\"message\"$", "stopBy": "end"},
+      "inside": {"kind": "pair", "has": {"field": "key", "regex": "^\"settings_open_at_login_windows_warning\"$", "stopBy": "end"}, "stopBy": "end"}
+    },
+    "fix": "\"message\": \"桌面设置已禁用自动启动。\""
+  },
+  {
+    "id": "linux-shortcut-message-zh-cn",
+    "language": "Json",
+    "files": ["src/_locales/zh_CN/messages.json"],
+    "metadata": {"expectedMatches": "1"},
+    "rule": {
+      "kind": "pair",
+      "has": {"field": "key", "regex": "^\"message\"$", "stopBy": "end"},
+      "inside": {"kind": "pair", "has": {"field": "key", "regex": "^\"settings_shortcut_reserved\"$", "stopBy": "end"}, "stopBy": "end"}
+    },
+    "fix": "\"message\": \"此快捷键不可用。请选择其他快捷键。\""
+  },
+  {
+    "id": "linux-update-message-zh-tw",
+    "language": "Json",
+    "files": ["src/_locales/zh_TW/messages.json"],
+    "metadata": {"expectedMatches": "1"},
+    "rule": {
+      "kind": "pair",
+      "has": {"field": "key", "regex": "^\"message\"$", "stopBy": "end"},
+      "inside": {"kind": "pair", "has": {"field": "key", "regex": "^\"settings_update_unavailable\"$", "stopBy": "end"}, "stopBy": "end"}
+    },
+    "fix": "\"message\": \"請使用系統套件管理器更新 Gemini。\""
+  },
+  {
+    "id": "linux-autostart-message-zh-tw",
+    "language": "Json",
+    "files": ["src/_locales/zh_TW/messages.json"],
+    "metadata": {"expectedMatches": "1"},
+    "rule": {
+      "kind": "pair",
+      "has": {"field": "key", "regex": "^\"message\"$", "stopBy": "end"},
+      "inside": {"kind": "pair", "has": {"field": "key", "regex": "^\"settings_open_at_login_windows_warning\"$", "stopBy": "end"}, "stopBy": "end"}
+    },
+    "fix": "\"message\": \"桌面設定已停用自動啟動。\""
+  },
+  {
+    "id": "linux-shortcut-message-zh-tw",
+    "language": "Json",
+    "files": ["src/_locales/zh_TW/messages.json"],
+    "metadata": {"expectedMatches": "1"},
+    "rule": {
+      "kind": "pair",
+      "has": {"field": "key", "regex": "^\"message\"$", "stopBy": "end"},
+      "inside": {"kind": "pair", "has": {"field": "key", "regex": "^\"settings_shortcut_reserved\"$", "stopBy": "end"}, "stopBy": "end"}
+    },
+    "fix": "\"message\": \"此快捷鍵無法使用。請選擇其他快捷鍵。\""
+  }
+]

@@ -1,5 +1,5 @@
 pkgname=sfptool-bin
-pkgver=1.10.5
+pkgver=1.11.2
 pkgrel=1
 pkgdesc="Desktop utility for reading and programming SFP and QSFP transceivers"
 arch=('x86_64')
@@ -9,12 +9,12 @@ depends=('gtk3' 'webkit2gtk-4.1' 'libayatana-appindicator')
 makedeps=('binutils')
 provides=('sfptool')
 conflicts=('sfptool')
-source=("sfp-tool_1.10.5_amd64.deb::https://s3.jonasled.de/sfp-tool/linux/x86_64/sfp-tool_1.10.5_amd64.deb")
-sha256sums=('9a93be6ba78e8a7e9cc2c97ef8076f4b388fa4948f1542792c0a12db1bdc0718')
+source=("sfp-tool_1.11.2_amd64.deb::https://s3.jonasled.de/sfp-tool/linux/x86_64/sfp-tool_1.11.2_amd64.deb")
+sha256sums=('028b642a75e68470a0152926d3f227929c7555a2fddc2d05758245ccb658e76c')
 
 package() {
   cd "$srcdir"
   local data_archive
-  ar x "sfp-tool_1.10.5_amd64.deb"
+  ar x "sfp-tool_1.11.2_amd64.deb"
   tar -xvf data.tar.* -C "$pkgdir/"
 }

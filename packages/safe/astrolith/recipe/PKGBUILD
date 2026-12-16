@@ -1,5 +1,5 @@
 pkgname=astrolith
-pkgver=0.1.1
+pkgver=0.1.3
 pkgrel=1
 pkgdesc='Local-first editor for Astro Markdown and MDX content'
 arch=('x86_64')
@@ -13,7 +13,7 @@ optdepends=('git: Git integration')
 # Cargo enables Rust ThinLTO. GCC LTO objects from native crates cannot link with rust-lld.
 options=('!strip' '!lto')
 source=("$pkgname-$pkgver.tar.gz::$url/archive/refs/tags/v$pkgver.tar.gz")
-sha256sums=('3a953d761427660de7c1adf771069521c6b15413238cac96b2e084a39e81d80c')
+sha256sums=('1ac5df33807fefd35e50e238c892da182f543a3128321b4d21fbbd1e33c926e4')
 
 prepare() {
   cd "Astrolith-$pkgver"

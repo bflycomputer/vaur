@@ -1,5 +1,31 @@
 # Release Notes
 
+## 2.109.1
+
+This release fixes lock artifact hashing for indexes that do not serve artifact hash metadata.
+Previously, `pex3 lock create` would work for such indexes but `pex3 lock sync` would fail.
+
+* Fix ArtifactURL Fingerprint `__{hash,eq}__`. (#3358)
+
+## 2.109.0
+
+This release adds support for `pexrc` binary mirroring when using `--rc` via the new
+`--pexrc-base-url`.
+
+* Add `pex --rc` support for `--pexrc-base-url`. (#3355)
+
+## 2.108.1
+
+This release fixes `pex3 interpreter inspect -v` for certain venvs with a missing base interpreter.
+
+* Remove second "base_interpreter" population. (#3353)
+
+## 2.108.0
+
+This release adds support for Pip 26.3.1.
+
+* Add support for Pip 26.3.1. (#3350)
+
 ## 2.107.6
 
 This release fixes `pex --scie {eager,lazy}` auto-detection of when a free-threaded runtime is

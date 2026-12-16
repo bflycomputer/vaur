@@ -1,6 +1,6 @@
 pkgbase = skykeep
 	pkgdesc = Native iCloud apps: Notes, Reminders, Calendar, Contacts, Drive and Photos, offline and in sync
-	pkgver = 0.1.61
+	pkgver = 0.2.1
 	pkgrel = 1
 	url = https://github.com/YashwanthKamireddi/Skykeep
 	arch = x86_64
@@ -27,9 +27,10 @@ pkgbase = skykeep
 	depends = webkit2gtk-4.1
 	optdepends = org.freedesktop.secrets: stay signed in
 	optdepends = fuse3: iCloud Drive and Photos as folders in the file manager
+	optdepends = nautilus-python: Send to iPhone in the GNOME Files menu
 	options = !lto
 	options = !debug
-	source = skykeep-0.1.61.tar.gz::https://github.com/YashwanthKamireddi/Skykeep/archive/refs/tags/v0.1.61.tar.gz
-	sha256sums = 05a8c991f79feaa5ba338834c16c98974e1eb525a56f04ae055ada71fa7aafc8
+	source = skykeep-0.2.1.tar.gz::https://github.com/YashwanthKamireddi/Skykeep/archive/refs/tags/v0.2.1.tar.gz
+	sha256sums = baa72d0c74feae61dd2bf246a39e98b22f5ac66f95657d4af385b5f0791432e5
 
 pkgname = skykeep

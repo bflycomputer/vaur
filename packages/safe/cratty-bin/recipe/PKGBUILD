@@ -9,7 +9,7 @@ _gitname='cratty'
 _giturl="https://github.com/auf-gg/${_gitname}"
 
 pkgname=cratty-bin
-pkgver=0.3.5
+pkgver=0.3.8
 pkgrel=1
 pkgdesc='Native GPU-rendered SSH client with an encrypted host vault (release binaries)'
 arch=('x86_64' 'aarch64')
@@ -37,10 +37,10 @@ conflicts=('cratty' 'cratty-git')
 # Tarballs produced by build.yml: cratty-<version>-<arch>-linux.tar.gz
 # containing the binary, .desktop file, icons and LICENSE.
 source_x86_64=("${_giturl}/releases/download/v${pkgver}/cratty-${pkgver}-x86_64-linux.tar.gz")
-sha256sums_x86_64=('1875fba61a5fa18503794c4548b8646ad3f3c5724029510ab904c1624722aa36')
+sha256sums_x86_64=('25faa263eea8fa59e2538f3126eff23db76cdf31b764d089cf947895be4bc389')
 
 source_aarch64=("${_giturl}/releases/download/v${pkgver}/cratty-${pkgver}-aarch64-linux.tar.gz")
-sha256sums_aarch64=('fa3d70d90661c5c99f6710fe6b8a34b02e34b13d55fe533494ff85d193990d46')
+sha256sums_aarch64=('53b970d8bc1c53398541c74181bda2971a99a970e4f10abe99aaef10b61ecf2f')
 
 package() {
   cd "cratty-${pkgver}-${CARCH}-linux"

@@ -1,0 +1,25 @@
+pkgbase = gitpane
+	pkgdesc = Multi-repo Git workspace dashboard for the terminal
+	pkgver = 0.22.0
+	pkgrel = 2
+	url = https://github.com/affromero/gitpane
+	arch = x86_64
+	arch = aarch64
+	arch = riscv64
+	license = MIT
+	makedepends = cargo
+	makedepends = patch
+	depends = git
+	depends = xdg-utils
+	optdepends = github-cli: For improved github integration
+	provides = gitpane
+	conflicts = gitpane-git
+	conflicts = gitpane-bin
+	options = !lto
+	options = !debug
+	source = gitpane-0.22.0.tar.gz::https://github.com/affromero/gitpane/archive/refs/tags/v0.22.0.tar.gz
+	source = 0001-clean-disable-the-self-update-subcommand.patch
+	sha256sums = a0dcf5b342c24bcddee71e4794a7b899ecf42c778397631959234c251ec0edfd
+	sha256sums = 220b5b9efabfe89220b675d6ecc2690d1a6c3c177234959030121a92c100c406
+
+pkgname = gitpane

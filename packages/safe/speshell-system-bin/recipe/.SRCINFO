@@ -1,0 +1,27 @@
+pkgbase = speshell-system-bin
+	pkgdesc = Plan and apply declarative Arch Linux configurations
+	pkgver = r70.g5ca4762
+	pkgrel = 1
+	url = https://github.com/vcoscrato/speshell
+	arch = x86_64
+	license = GPL-3.0-only
+	depends = bash
+	depends = coreutils
+	depends = diffutils
+	depends = gcc-libs
+	depends = glibc
+	depends = pacman
+	depends = shadow
+	depends = sudo
+	depends = systemd
+	depends = tar
+	depends = zstd
+	optdepends = paru: AUR packages (or yay)
+	provides = speshell-system
+	conflicts = speshell-system
+	options = !strip
+	options = !debug
+	source = https://github.com/vcoscrato/speshell/releases/download/r70.g5ca4762/speshell-system-r70.g5ca4762-x86_64.tar.zst
+	sha256sums = cf7ab1be696d693d2acb94caa9b47eca9ecdf1cfb103a6423b79d48ec2556861
+
+pkgname = speshell-system-bin

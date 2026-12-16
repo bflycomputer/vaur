@@ -1,19 +1,19 @@
 pkgbase = rustingstrata-bin
 	pkgdesc = Pure-Rust inference engine for Qwen GGUF models. Precompiled binaries
-	pkgver = 1.8.2
+	pkgver = 1.8.5
 	pkgrel = 1
 	url = https://github.com/RustingStudio/RustingStrata
 	arch = x86_64
 	license = RustingStrata License 1.0
 	depends = glibc
 	depends = vulkan-driver
-	provides = rustingstrata=1.8.2
+	provides = rustingstrata=1.8.5
 	conflicts = rustingstrata
-	source = README.md::https://raw.githubusercontent.com/RustingStudio/RustingStrata/refs/tags/v1.8.2/README.md
+	source = README.md::https://raw.githubusercontent.com/RustingStudio/RustingStrata/refs/tags/v1.8.5/README.md
 	source = LICENSE.md::https://raw.githubusercontent.com/RustingStudio/RustingStrata/refs/heads/main/LICENSE.md
-	sha256sums = a3dd82788e3d978508ca7bb5565f36b7dedf8e6762fa6f641bb4b348098d4d2c
+	sha256sums = 8ebfc21a58d955c45ba006e94307471b26b0e9d6aad2f9690b0bf85bda4d01f2
 	sha256sums = 4c9f9033588ba45efa888d96a6d3d7354a075300a984722acf28013b9c8c4e57
-	source_x86_64 = rustingstrata-1.8.2-1::https://github.com/RustingStudio/RustingStrata/releases/download/v1.8.2/rustingstrata-linux-x86_64
-	sha256sums_x86_64 = 52ada220b4dcef5f6aff731ed013ce2900cd9c7e159bdd3b17dae1e32fcac3e4
+	source_x86_64 = rustingstrata-1.8.5-1::https://github.com/RustingStudio/RustingStrata/releases/download/v1.8.5/rustingstrata-linux-x86_64
+	sha256sums_x86_64 = e540a2008f7f70496245c954280025b7ac8ce5f8806ccba5667960206cf91b35
 
 pkgname = rustingstrata-bin

@@ -1,0 +1,15 @@
+[Unit]
+Description=rumu AI agent server
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+ExecStart=/usr/bin/rumu
+# Take the login shell's environment (PATH and all), not systemd's
+# minimal one, for the tools rumu runs.
+Environment=RUMU_LOGIN_SHELL_ENV=1
+Restart=on-failure
+RestartSec=5
+
+[Install]
+WantedBy=default.target

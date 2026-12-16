@@ -1,6 +1,6 @@
 pkgbase = zero-beat-bin
-	pkgdesc = Terminal music player for NetEase Cloud Music and Bilibili (prebuilt binary)
-	pkgver = 0.8.0
+	pkgdesc = AI-native Linux music daemon, TUI, CLI, and MCP player for NetEase Cloud Music, Bilibili, and local library (prebuilt binary)
+	pkgver = 1.0.1
 	pkgrel = 1
 	url = https://github.com/Sheyiyuan/zero-beat
 	arch = x86_64
@@ -14,9 +14,9 @@ pkgbase = zero-beat-bin
 	conflicts = zero-beat-git
 	options = !strip
 	options = !debug
-	source_x86_64 = zero_0.8.0_linux_amd64.tar.gz::https://github.com/Sheyiyuan/zero-beat/releases/download/v0.8.0/zero_0.8.0_linux_amd64.tar.gz
-	sha256sums_x86_64 = bfc987cfa7a574db13b33882edfb62071f0b36aa1eb7f0eca647e828eab21ab7
-	source_aarch64 = zero_0.8.0_linux_arm64.tar.gz::https://github.com/Sheyiyuan/zero-beat/releases/download/v0.8.0/zero_0.8.0_linux_arm64.tar.gz
-	sha256sums_aarch64 = 803e0c83b123c0db20f3e4fd46bf1967d9736c9f163abd95a582e873650997e9
+	source_x86_64 = zero_1.0.1_linux_amd64.tar.gz::https://github.com/Sheyiyuan/zero-beat/releases/download/v1.0.1/zero_1.0.1_linux_amd64.tar.gz
+	sha256sums_x86_64 = d68d33778f1f08cadb97383cd8fbf42d8421ea7cb7c561cc3e86547e390d0240
+	source_aarch64 = zero_1.0.1_linux_arm64.tar.gz::https://github.com/Sheyiyuan/zero-beat/releases/download/v1.0.1/zero_1.0.1_linux_arm64.tar.gz
+	sha256sums_aarch64 = 48377f30cf65b1fccc492301152e8ae14e7e769d2bf7aa67837592d67dcce6e0
 
 pkgname = zero-beat-bin

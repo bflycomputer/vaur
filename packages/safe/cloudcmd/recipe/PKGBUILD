@@ -3,7 +3,7 @@
 pkgauthor="coderaiser"
 pkgname="cloudcmd"
 pkgdesc="Cloud Commander file manager for the web with console and editor."
-pkgver=19.25.4
+pkgver=20.0.2
 pkgrel=1
 arch=("x86_64")
 url="https://github.com/${pkgauthor}/${pkgname}"
@@ -23,7 +23,7 @@ noextract=("${pkgname}-${pkgver}.tgz")
 changelog="changelog.md"
 
 source=("${pkgname}-${pkgver}.tgz::https://registry.npmjs.org/${_npmname}/-/${_npmname}-${_npmver}.tgz")
-b2sums=('ca81cf255a445cc95d8df9ad65f753062d0bc2b14ec84688911d61a805cdd6ba1ddd9c9e6f6532f95ac3e85b94461730fd262ac85dae44f3e1d500d636505cc5')
+b2sums=('16eadff639c91825e45548a71a0deaa92edfa31034c5e67450f0c0b802f9bbad935ccb889877a9fbaeb92640ff05aa10b76279eba5700a427392d7ee66f71333')
 
 # Document: https://wiki.archlinux.org/title/Node.js_package_guidelines
 package() {

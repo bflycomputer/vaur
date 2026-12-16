@@ -1,7 +1,7 @@
 # Maintainer: logan_reed <liulingzhang.work@icloud.com>
 
 pkgname=rustmusic
-pkgver=0.9.1
+pkgver=0.9.3
 pkgrel=1
 pkgdesc="A high-performance music player built with Rust and Tauri"
 arch=('x86_64' 'aarch64')
@@ -17,11 +17,11 @@ source=("${pkgname}-LICENSE::https://raw.githubusercontent.com/LingyunStudio/Rus
 # 写完整字面 URL：updater 遇到含 shell 变量的 URL 会跳过更新
 # （pkgbuild_editor._update_source_field），用 ${pkgver} 模板会让
 # update_source_url 静默失效。上游文件名含版本号，SRCDEST 不会命中旧缓存
-source_x86_64=("https://github.com/LingyunStudio/RustMusic/releases/download/v0.9.1/RustMusic_0.9.1_amd64.deb")
-source_aarch64=("https://github.com/LingyunStudio/RustMusic/releases/download/v0.9.1/RustMusic_0.9.1_arm64.deb")
+source_x86_64=("https://github.com/LingyunStudio/RustMusic/releases/download/v0.9.3/RustMusic_0.9.3_amd64.deb")
+source_aarch64=("https://github.com/LingyunStudio/RustMusic/releases/download/v0.9.3/RustMusic_0.9.3_arm64.deb")
 b2sums=('5c150ef6311a8c820b2a1e29315c03569adf9fc25072f65d2e3110262455eb49ea0cff7d13862abe596c82644a99586559ff89a47deee438518d8081e6c351cc')
-b2sums_x86_64=('ae771d7c8fc09e0e1be341c287d17b2a58bfe313d29534c941ad47eca5b5c4e465f7f8431d23534bf6965abdb9478f13f3174ac132f9f407751c2b6cfe7c52e0')
-b2sums_aarch64=('3754ef16098d1d0af63b34fdad5ba3e2fd222ca42bbefe0e5f58a176d8b91b8800564ab58ad54b59926ff97b88db26b66491f90bbd2d595eaef668db4f916e2e')
+b2sums_x86_64=('44598d11add311fd1f97d4bc7e7b9e46fcc89175026c1d197ceed32839324b180d33beb0f85c42558f93679a237a2ee8b34167a55ab8629b62c0d43c1d104fdd')
+b2sums_aarch64=('5fb8178cc586c71e13df1e4b7e0bfc82522d1b7cb9e6c9bf28f3a73449242ded3c4fc46ae0b226d715b2d5bed0decff964de96f403c77d65adece47fe85cf8e5')
 
 package() {
     # 数据层是 data.tar.gz（非 xz），按解包后实际出现的文件名取

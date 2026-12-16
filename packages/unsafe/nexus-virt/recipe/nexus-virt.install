@@ -1,12 +1,64 @@
+# Privileged helpers carry file capabilities, so only root and members of the
+# "nexus" group may execute them (root:nexus, mode 0750). chgrp must run before
+# setcap: changing ownership clears file capabilities.
+_nexus_helpers() {
+    local bin caps
+    systemd-sysusers usr/lib/sysusers.d/nexus-virt.conf
+    while read -r bin caps; do
+        chown root:nexus "usr/bin/${bin}"
+        chmod 0750 "usr/bin/${bin}"
+        setcap "${caps}" "usr/bin/${bin}"
+    done <<'HELPERS'
+nexus-netns cap_sys_admin+ep
+nexus-cni-exec cap_net_admin,cap_net_raw,cap_sys_admin+ep
+nexus-quota cap_sys_admin+ep
+nexus-btrfs cap_sys_admin,cap_fowner+ep
+nexus-dns cap_net_bind_service+ep
+nexus-nft cap_net_admin+ep
+HELPERS
+}
+
+# Earlier versions of this package created the polkit rules directory as
+# root:root if polkit was not installed yet, and polkitd can't read it then.
+# pacman leaves the owner of an existing directory alone.
+_nexus_polkit_dir() {
+    if getent group polkitd >/dev/null &&
+        [ "$(stat -c %U:%G etc/polkit-1/rules.d)" = root:root ]; then
+        chgrp polkitd etc/polkit-1/rules.d
+    fi
+}
+
+# Earlier versions of this package didn't list the polkit rule in backup=(), so
+# pacman can't tell that the old rule is unchanged and installs the new one as
+# .pacnew. Replace the old rule if it is the one those versions shipped.
+_nexus_polkit_rule() {
+    local rule=etc/polkit-1/rules.d/49-nexus-resolved.rules
+    local old=79693a72bb38f31e9962ad97158540e56fb925ba286e17fb7139ef0c1e06be88
+    if [ -f "${rule}.pacnew" ] &&
+        [ "$(sha256sum "${rule}" | cut -d' ' -f1)" = "${old}" ]; then
+        mv -f "${rule}.pacnew" "${rule}"
+        echo ">>> Replaced the unchanged /${rule} with the new version"
+    fi
+}
+
 post_install() {
-    setcap cap_sys_admin+ep usr/bin/nexus-netns
-    setcap cap_net_admin,cap_net_raw,cap_sys_admin+ep usr/bin/nexus-cni-exec
-    setcap cap_sys_admin+ep usr/bin/nexus-quota
-    setcap cap_sys_admin,cap_fowner+ep usr/bin/nexus-btrfs
-    setcap cap_net_bind_service+ep usr/bin/nexus-dns
-    setcap cap_net_admin+ep usr/bin/nexus-nft
+    _nexus_helpers
+    _nexus_polkit_dir
+    echo ">>> The Nexus privileged helpers in /usr/bin are executable only by root"
+    echo ">>> and the 'nexus' group. Add the user that runs the nexus daemon:"
+    echo ">>>     usermod -aG nexus <user>"
+    echo ">>> then log that user out and back in (or restart its user manager)"
+    echo ">>> before starting nexus.service."
 }
 
 post_upgrade() {
-    post_install
+    _nexus_helpers
+    _nexus_polkit_dir
+    _nexus_polkit_rule
+    if [ -z "$(getent group nexus | cut -d: -f4)" ]; then
+        echo ">>> The Nexus privileged helpers are restricted to the 'nexus' group"
+        echo ">>> (root:nexus, mode 0750) and the group has no members. Add the"
+        echo ">>> user that runs the nexus daemon with 'usermod -aG nexus <user>',"
+        echo ">>> log it out and back in, then restart nexus.service."
+    fi
 }

@@ -2,7 +2,7 @@
 
 _pkgname='usque'
 pkgname="${_pkgname}-bin"
-pkgver=4.2.1
+pkgver=5.0.0
 pkgrel=1
 pkgdesc="Open-source reimplementation of the Cloudflare WARP client's MASQUE protocol"
 arch=('x86_64' 'aarch64' 'armv7h' 'mips64' 'mips64el')
@@ -16,11 +16,11 @@ source_aarch64=("${url}/releases/download/v${pkgver}/${_pkgname}_${pkgver}_linux
 source_armv7h=("${url}/releases/download/v${pkgver}/${_pkgname}_${pkgver}_linux_armv7.zip")
 source_mips64=("${url}/releases/download/v${pkgver}/${_pkgname}_${pkgver}_linux_mips64.zip")
 source_mips64el=("${url}/releases/download/v${pkgver}/${_pkgname}_${pkgver}_linux_mips64le.zip")
-sha256sums_x86_64=('4117e20695078af9c11edecd1a826c009bbc7ea0b7f64458612b4198910bc313')
-sha256sums_aarch64=('c88b061c2a567f30813d7505637d1fb6fe7ec5898b5b61fd05122409fa5ad925')
-sha256sums_armv7h=('5e0025f6298d3822ef13b85960fc7c5845f8510e1ddd088ea87ea0f00d39cc88')
-sha256sums_mips64=('59e65094f81f8a4fbe9bbdc6d3b4b99ef15cbe38793c9530f0bdd4223b432546')
-sha256sums_mips64el=('20b3fa8ab1f7cc5dd99ea9106deddbd6c52a5bbe89385bcf21b090f4aad4ccd8')
+sha256sums_x86_64=('5a59df1db181e4bb3b8f362534c033d5a547477656c231b6bea906b01ce7be72')
+sha256sums_aarch64=('8139041c0eaf372c2dd5408c3be0bfee56b736d50aba4d03ef1856b135783531')
+sha256sums_armv7h=('dc9f9c570056410d65c0c9f613664799ed6ec32ed6460c5da039863829728380')
+sha256sums_mips64=('798b6efc645363b258a8d586515b5d4ba4527877f55b2e8a1a2fa713c26e3a1b')
+sha256sums_mips64el=('0e0a409eb2880ac8e9a79ffe419527bf66ca025a6c82d56e691c8ba1d1f3c49b')
 
 
 package() {

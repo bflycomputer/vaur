@@ -1,0 +1,26 @@
+pkgbase = goatty-prerelease-bin
+	pkgdesc = GPU-rendered terminal with persistent sessions (pre-releases included)
+	pkgver = 0.4.6rc.1
+	pkgrel = 1
+	url = https://github.com/goatty-dev/goatty
+	arch = x86_64
+	license = MIT OR Apache-2.0
+	depends = glibc
+	depends = hicolor-icon-theme
+	depends = libgcc
+	depends = libstdc++
+	depends = libxcb
+	depends = libxkbcommon
+	depends = libxkbcommon-x11
+	depends = vulkan-driver
+	depends = vulkan-icd-loader
+	depends = wayland
+	optdepends = zsh: the managed shell (without it goatty starts your login shell)
+	provides = goatty
+	conflicts = goatty
+	options = !strip
+	options = !debug
+	source = https://github.com/goatty-dev/goatty/releases/download/v0.4.6-rc.1/goatty-0.4.6-rc.1-x86_64-linux.tar.gz
+	sha256sums = fa70d6a8af48f53b8602bc9b99f460cc9ab3bc8dba1ab15ecd93711d0b84ccc7
+
+pkgname = goatty-prerelease-bin

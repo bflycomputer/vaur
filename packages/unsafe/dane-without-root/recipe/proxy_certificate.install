@@ -1,0 +1,24 @@
+install_proxy_cert(){
+   mkdir -p etc/dane-proxy
+   cd etc/dane-proxy/
+   if [ ! -f dnssec.cer ] || [ ! -f dnssec.key ] || [ ! -s dnssec.key ] || [ ! -s dnssec.cer ]; then
+   umask 0077
+   openssl req -x509 -sha3-512 -nodes -new -days 3650 -newkey rsa:4096 -keyout 'dnssec.key' -out 'dnssec.cer' \
+    -config openssl.cnf -extensions v3_ca -subj "/CN=DNSSEC"
+   chmod 0640 dnssec.key
+   chmod 0644 dnssec.cer
+   chgrp dane-proxy dnssec.key dnssec.cer
+   fi
+}
+
+post_install(){
+   install_proxy_cert
+}
+post_upgrade(){
+   install_proxy_cert
+}
+
+pre_remove(){
+   rm -f etc/dane-proxy/dnssec.key
+   rm -f etc/dane-proxy/dnssec.cer
+}

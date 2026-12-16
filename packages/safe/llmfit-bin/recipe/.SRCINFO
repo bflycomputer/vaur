@@ -1,0 +1,19 @@
+pkgbase = llmfit-bin
+	pkgdesc = CLI tool to tell which LLM models will run best on your hardware
+	pkgver = 1.1.26
+	pkgrel = 1
+	url = https://github.com/AlexsJones/llmfit
+	arch = x86_64
+	arch = aarch64
+	license = MIT
+	depends = glibc
+	depends = libgcc
+	provides = llmfit
+	conflicts = llmfit
+	options = !strip
+	source_x86_64 = llmfit-x86_64-1.1.26.tgz::https://github.com/AlexsJones/llmfit/releases/download/v1.1.26/llmfit-v1.1.26-x86_64-unknown-linux-gnu.tar.gz
+	sha256sums_x86_64 = ff6960668b5394ecc7cb01df34855fa480122276badaaebb6c23eb1a936e5760
+	source_aarch64 = llmfit-aarch64-1.1.26.tgz::https://github.com/AlexsJones/llmfit/releases/download/v1.1.26/llmfit-v1.1.26-aarch64-unknown-linux-gnu.tar.gz
+	sha256sums_aarch64 = 017349a94614226b37a315e1557ec720b898a80d983bcd276a5af93503f93945
+
+pkgname = llmfit-bin

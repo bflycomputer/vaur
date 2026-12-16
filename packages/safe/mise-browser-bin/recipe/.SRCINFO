@@ -1,6 +1,6 @@
 pkgbase = mise-browser-bin
 	pkgdesc = Minimalist, privacy-focused, keyboard-centric web browser engineered for Linux
-	pkgver = 1.10.2
+	pkgver = 1.12.0
 	pkgrel = 1
 	url = https://github.com/Rakosn1cek/Mise-browser
 	arch = x86_64
@@ -12,6 +12,7 @@ pkgbase = mise-browser-bin
 	depends = libxtst
 	depends = nss
 	depends = xdg-utils
+	optdepends = clamav: optional OS antivirus second-opinion scanning in Mise Sentinel
 	optdepends = kitty: clipboard-mediated terminal integration
 	optdepends = alacritty: clipboard-mediated terminal integration
 	optdepends = foot: clipboard-mediated terminal integration
@@ -26,7 +27,7 @@ pkgbase = mise-browser-bin
 	sha256sums = ddef96e67b27c0d5e414b00eca783f6870035f355d1e951268b737b37bdaf068
 	sha256sums = f881e5cedbe81c2b4b2bc197837412f97498a9f546ba7c624b228a71b7e7504a
 	sha256sums = 6e87df509f054c560f1e228193a8dbc181f39847f12a8e24f1da862fe62390ea
-	source_x86_64 = https://github.com/Rakosn1cek/Mise-browser/releases/download/v1.10.2/mise-browser-1.10.2.tar.gz
-	sha256sums_x86_64 = be831646f37a4ccc7c8b214af1c5de124ff28f9e1e5b30af80e480afbe59adaf
+	source_x86_64 = https://github.com/Rakosn1cek/Mise-browser/releases/download/v1.12.0/mise-browser-1.12.0.tar.gz
+	sha256sums_x86_64 = 3c78bded3213f8d28308da2cb009d30492e1ddf95dca3bad830b0377209ea9e5
 
 pkgname = mise-browser-bin

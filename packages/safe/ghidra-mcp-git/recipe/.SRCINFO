@@ -1,6 +1,6 @@
 pkgbase = ghidra-mcp-git
-	pkgdesc = Production-ready Model Context Protocol server for Ghidra reverse engineering platform (latest git version)
-	pkgver = 7.0.0.rc.3.r119.g1a80932
+	pkgdesc = MCP server for Ghidra: a Ghidra extension with an HTTP API for reverse engineering, and the MCP bridge to it (development version)
+	pkgver = 7.0.0.rc.3.r132.g19c36f1
 	pkgrel = 1
 	url = https://github.com/bethington/ghidra-mcp
 	arch = any
@@ -30,6 +30,7 @@ pkgbase = ghidra-mcp-git
 	provides = ghidra-mcp
 	conflicts = ghidra-mcp
 	source = git+https://github.com/bethington/ghidra-mcp.git
-	sha256sums = SKIP
+	sha512sums = SKIP
+	b2sums = SKIP
 
 pkgname = ghidra-mcp-git

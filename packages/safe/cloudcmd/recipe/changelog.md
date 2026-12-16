@@ -1,3 +1,28 @@
+2026.12.15, v20.0.2
+
+fix:
+- 6982a762 docker: alpine: terminal
+
+feature:
+- e087ead8 cloudcmd: edward v17.0.0
+- bf5fb2f6 cloudcmd: deepword v12.0.0
+- 1ee55d52 cloudcmd: qword v2.0.0
+- b2e0a341 cloudcmd: dword v17.0.0
+
+2026.12.14, v20.0.1
+
+fix:
+- 898a4c25 package: engines: node v24.24.0
+- 763cb6e5 config: menu: aleman -> lunes
+
+2026.12.14, v20.0.0
+
+feature:
+- 4055e7fd cloudcmd: drop support of node < 24
+- 50dfbddf dropbox: config -> redzip
+- 8a5233ea server: rename: redzip: add support
+- 4ff9d387 server: distribute: increase limits
+
 2026.12.12, v19.25.4
 
 feature:

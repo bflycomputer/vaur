@@ -1,7 +1,7 @@
 pkgbase = tclint-git
-	pkgdesc = A collection of Tcl CLI tools: linter, formatter, language server
+	pkgdesc = Tcl linter, formatter and language server
 	pkgver = 0.8.0.r6.g04b377d
-	pkgrel = 2
+	pkgrel = 6
 	url = https://github.com/nmoroze/tclint
 	arch = any
 	license = MIT
@@ -16,10 +16,13 @@ pkgbase = tclint-git
 	depends = python-pathspec
 	depends = python-importlib-metadata
 	depends = python-pygls
+	depends = python-lsprotocol
 	depends = python-voluptuous
 	provides = tclint
 	conflicts = tclint
 	source = tclint-git::git+https://github.com/nmoroze/tclint.git
+	source = pygls-2.patch
 	sha256sums = SKIP
+	sha256sums = 0c68016acb53290bbd03df72945de3c7cf57c335e24dc141c6c21c0e599d6765
 
 pkgname = tclint-git

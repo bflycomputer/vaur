@@ -1,0 +1,30 @@
+pkgbase = rscode-bin
+	pkgdesc = Visual Studio Code rebuilt as a native Rust app on GPUI (prebuilt binary)
+	pkgver = 1.151.0.1
+	pkgrel = 1
+	url = https://github.com/rokartur/rscode
+	arch = x86_64
+	arch = aarch64
+	license = Apache-2.0
+	depends = glibc
+	depends = gcc-libs
+	depends = glib2
+	depends = gtk3
+	depends = webkit2gtk-4.1
+	depends = cairo
+	depends = libssl.so=3-64
+	depends = libcrypto.so=3-64
+	depends = libxkbcommon
+	depends = libxkbcommon-x11
+	depends = libxcb
+	depends = sqlite
+	optdepends = xdg-utils: open links in the default browser
+	provides = rscode
+	options = !strip
+	options = !debug
+	source_x86_64 = rscode-bin-1.151.0.1-linux-x64.tar.gz::https://github.com/rokartur/rscode/releases/download/v1.151.0.1/RSCode-1.151.0.1-linux-x64.tar.gz
+	sha256sums_x86_64 = 51816fb5f8cc8b15423c462642da5917b57267953b07cfcfbcfeb9b4adaf6af1
+	source_aarch64 = rscode-bin-1.151.0.1-linux-arm64.tar.gz::https://github.com/rokartur/rscode/releases/download/v1.151.0.1/RSCode-1.151.0.1-linux-arm64.tar.gz
+	sha256sums_aarch64 = ba27d5630b2bbb69198140cd3a10ad35d323264749dbe450a713e8fd6a4c1a2e
+
+pkgname = rscode-bin

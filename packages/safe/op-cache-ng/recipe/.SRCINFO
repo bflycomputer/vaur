@@ -1,0 +1,18 @@
+pkgbase = op-cache-ng
+	pkgdesc = A fast caching proxy for 1Password CLI op read commands (rewrite of op-cache)
+	pkgver = 0.2.0
+	pkgrel = 1
+	url = https://github.com/Erik-Vaughn/op-cache-ng
+	arch = x86_64
+	license = MIT
+	makedepends = cargo
+	depends = 1password-cli
+	depends = glibc
+	depends = libgcc
+	provides = op-cache
+	conflicts = op-cache
+	conflicts = op-cache-git
+	source = op-cache-ng-0.2.0.tar.gz::https://github.com/Erik-Vaughn/op-cache-ng/archive/refs/tags/v0.2.0.tar.gz
+	sha256sums = a28bd90dbeaffdc3e52babc20b1a5031d57b992522771ebaeb78eb9f933afa5e
+
+pkgname = op-cache-ng

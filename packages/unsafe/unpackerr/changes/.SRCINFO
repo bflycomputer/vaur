@@ -1,0 +1,27 @@
+pkgbase = unpackerr
+	pkgdesc = Extracts downloads so Radarr, Sonarr, Lidarr or Readarr may import them.
+	pkgver = 1.1.1
+	pkgrel = 1
+	url = https://unpackerr.zip
+	install = unpackerr.install
+	arch = x86_64
+	arch = aarch64
+	arch = arm
+	arch = armv6h
+	arch = armv7h
+	arch = i686
+	arch = pentium4
+	license = MIT
+	makedepends = go
+	makedepends = gzip
+	optdepends = transmission-cli: torrent downloader (CLI and daemon)
+	optdepends = transmission-gtk: torrent downloader (GTK+)
+	optdepends = transmission-qt: torrent downloader (Qt)
+	optdepends = deluge: torrent downloader
+	optdepends = rtorrent: torrent downloader
+	provides = unpackerr
+	backup = etc/unpackerr/unpackerr.conf
+	source = unpackerr-1.1.1.tar.gz::https://github.com/Unpackerr/unpackerr/releases/download/v1.1.1/unpackerr-1.1.1.tar.gz
+	sha256sums = f06ee9f2e81aed72bc025cef0059d11034f6d91397c16901bfdf93b212fa5e9c
+
+pkgname = unpackerr

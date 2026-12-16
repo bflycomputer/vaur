@@ -1,6 +1,6 @@
 pkgbase = nebu-bin
 	pkgdesc = Model storage, inference runtime management, and API gateway
-	pkgver = 1.4.0
+	pkgver = 1.4.2
 	pkgrel = 1
 	url = https://github.com/nickheyer/nebu
 	arch = aarch64
@@ -20,9 +20,9 @@ pkgbase = nebu-bin
 	provides = nebu
 	conflicts = nebu
 	backup = etc/nebu/config.yaml
-	source_aarch64 = nebu-bin_1.4.0_aarch64.tar.gz::https://github.com/nickheyer/nebu/releases/download/v1.4.0/nebu_1.4.0_linux_arm64.tar.gz
-	sha256sums_aarch64 = 3afa3df2f4a2fdff6dabb4eca79347da66884cc71f16d07a2b4f7da576fd44b0
-	source_x86_64 = nebu-bin_1.4.0_x86_64.tar.gz::https://github.com/nickheyer/nebu/releases/download/v1.4.0/nebu_1.4.0_linux_amd64.tar.gz
-	sha256sums_x86_64 = 0fd942ab794b7857423e503bb65f7815f7ff8ec12ffee7489cd9c2730af30f54
+	source_aarch64 = nebu-bin_1.4.2_aarch64.tar.gz::https://github.com/nickheyer/nebu/releases/download/v1.4.2/nebu_1.4.2_linux_arm64.tar.gz
+	sha256sums_aarch64 = cae3361e075f50c04db8de6d2b401a6ec938113fe170d6774b239e4d3088f775
+	source_x86_64 = nebu-bin_1.4.2_x86_64.tar.gz::https://github.com/nickheyer/nebu/releases/download/v1.4.2/nebu_1.4.2_linux_amd64.tar.gz
+	sha256sums_x86_64 = 01c45193c8c4b6f1ccd4005a8c62d55e2de427b7136ded06d03db45d941f9f5c
 
 pkgname = nebu-bin

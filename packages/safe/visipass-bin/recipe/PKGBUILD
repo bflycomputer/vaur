@@ -1,6 +1,6 @@
 # Maintainer: Robert O'Neill <robertdoneill@gmail.com>
 pkgname=visipass-bin
-pkgver=0.17.3
+pkgver=0.17.5
 pkgrel=1
 pkgdesc="Password manager for coding agents: they find, use and save secrets without seeing them"
 arch=('x86_64' 'aarch64')
@@ -17,8 +17,8 @@ provides=('visipass')
 conflicts=('visipass')
 source_x86_64=("$url/releases/download/v$pkgver/visipass-$pkgver-linux-x86_64.tar.gz")
 source_aarch64=("$url/releases/download/v$pkgver/visipass-$pkgver-linux-aarch64.tar.gz")
-sha256sums_x86_64=('43f329b78083fb245455a6feabee3e619c96a1e07c3f703fcb0b4cff5d88e3e9')
-sha256sums_aarch64=('130ffc98344e9f5434febae6aa98520c7372de3e489a7f1cf016b431db192675')
+sha256sums_x86_64=('bd89b58dfb06b5dce31cd53fe39f5064cf48fd457a514d3918286ed3f4811f64')
+sha256sums_aarch64=('c645ba34acd5a43a2a9c8cbafb5afad8c9a1fa0a8089c59ee7de69a539b599e2')
 
 package() {
   cd "visipass-$pkgver-linux-$CARCH"

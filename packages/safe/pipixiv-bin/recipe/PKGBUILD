@@ -1,21 +1,21 @@
 pkgname=pipixiv-bin
-pkgver=2.8.4
+pkgver=2.9.1
 pkgrel=1
-pkgdesc="一个使用Compose Multiplatform开发的第三方Pixiv客户端，支持国内直连"
+pkgdesc="Cross-platform Pixiv client (Compose Multiplatform) | 全平台第三方 Pixiv 客户端，支持免代理直连、AI 翻译小说与动图导出"
 arch=('x86_64')
 url="https://github.com/darriousliu/PiPixiv"
 license=('MIT')
 options=(!debug)
 depends=('glibc' 'gcc-libs' 'glib2' 'gtk3' 'libx11' 'libxcb' 'freetype2' 'fontconfig' 'mesa-utils')
-source=("PiPixiv-v$pkgver-linux-x86_64.AppImage::https://github.com/darriousliu/PiPixiv/releases/download/v$pkgver/PiPixiv-v$pkgver-linux-x86_64.AppImage")
-sha256sums=('43689421be1bd4af98c17ea9ce249c2a1050bc8c847b6c01135256b6ed008b29')
+source=("PiPixiv-v$pkgver-x86_64.AppImage::https://github.com/darriousliu/PiPixiv/releases/download/v$pkgver/PiPixiv-v$pkgver-x86_64.AppImage")
+sha256sums=('ea38b77a3b17cedfbe491cdea0681ee17ca9022946e0f1a9a3e9ecfe75b0d9ad')
 
-noextract=("PiPixiv-v$pkgver-linux-x86_64.AppImage")
+noextract=("PiPixiv-v$pkgver-x86_64.AppImage")
 
 prepare() {
     cd "$srcdir"
-    chmod +x "PiPixiv-v$pkgver-linux-x86_64.AppImage"
-    ./"PiPixiv-v$pkgver-linux-x86_64.AppImage" --appimage-extract
+    chmod +x "PiPixiv-v$pkgver-x86_64.AppImage"
+    ./"PiPixiv-v$pkgver-x86_64.AppImage" --appimage-extract
 }
 
 package() {

@@ -1,16 +1,18 @@
 pkgbase = merman
 	pkgdesc = Mermaid.js, but headless, in Rust
-	pkgver = 0.12.3
-	pkgrel = 1
+	pkgver = 0.12.4
+	pkgrel = 2
 	url = https://github.com/Latias94/merman
 	arch = x86_64
 	arch = aarch64
 	license = MIT OR Apache-2.0
+	checkdepends = ttf-dejavu
 	makedepends = cargo
+	depends = fontconfig
 	depends = glibc
 	depends = libgcc
 	options = !lto
-	source = merman-0.12.3.tar.gz::https://github.com/Latias94/merman/archive/refs/tags/v0.12.3.tar.gz
-	sha256sums = e6793afabd8ac8fec0e70045d816855d98f10f8be9d3ff95705226ea68a474ea
+	source = merman-0.12.4.tar.gz::https://github.com/Latias94/merman/archive/refs/tags/v0.12.4.tar.gz
+	sha256sums = e00538b9e6c7362b996a2954d580e5d51c0955a3dce339c71c4f573753254e87
 
 pkgname = merman

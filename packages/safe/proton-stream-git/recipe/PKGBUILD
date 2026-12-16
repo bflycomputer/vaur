@@ -1,6 +1,6 @@
 # Maintainer: Nils Pukropp <contact@narl.io>
 pkgname=proton-stream-git
-pkgver=2.8.1.r3.g0f939bf
+pkgver=2.9.0.r0.gb2d91ac
 pkgrel=1
 pkgdesc="Unofficial media library for Proton Drive: browse and stream public links and your own Drive folders (git main)"
 arch=('x86_64')
@@ -34,6 +34,10 @@ prepare() {
 
 build() {
   cd "$pkgname"
+  # With libcrypto-awslc installed, aws-lc-sys links the system library, whose
+  # symbols lack the aws_lc_ prefix rustls calls, and the link fails. Build
+  # the bundled copy.
+  export AWS_LC_SYS_USE_SYSTEM=0
   export RUSTUP_TOOLCHAIN=stable
   export CARGO_TARGET_DIR=target
   cargo build --frozen --release --bin proton-stream --bin pstr

@@ -1,18 +1,18 @@
 # Maintainer: Emanuele Sparvoli <sparvoli@gmail.com>
 pkgname=openxlr
-pkgver=0.9.9
-pkgrel=1
+pkgver=0.9.10
+pkgrel=2
 pkgdesc="A Wave Link replacement for Linux: a PipeWire mixer with effects and an OpenDeck plugin for any microphone, plus full control of Elgato XLR interfaces and Wave microphones"
 arch=('x86_64')
 url="https://github.com/emaspa/openxlr"
 license=('GPL-3.0-only' 'BSD-3-Clause' 'MIT' 'Apache-2.0' 'CC0-1.0' 'OFL-1.1')
-depends=('aspnet-runtime>=10' 'pipewire' 'pipewire-pulse' 'wireplumber' 'libpulse' 'libusb' 'lilv'
+depends=('aspnet-runtime-10.0' 'pipewire' 'pipewire-pulse' 'wireplumber' 'libpulse' 'libusb' 'lilv'
          'fontconfig' 'libx11' 'libice' 'libsm' 'glib2' 'libsndfile' 'alsa-lib'
          'dbus')
 # mingw-w64-gcc builds the Windows plugin host, openxlr-winhost.exe, and
 # the helper links libdbus (from dbus, above) to ask RTKit for its thread. Wine
 # runs it and is not needed to build it.
-makedepends=('dotnet-sdk>=10' 'dotnet-targeting-pack>=10' 'lv2' 'pkgconf' 'python' 'cargo'
+makedepends=('dotnet-sdk-10.0' 'dotnet-targeting-pack-10.0' 'lv2' 'pkgconf' 'python' 'cargo'
              'mingw-w64-gcc')
 optdepends=('swh-plugins: software ClipGuard for the XLR Dock'
             'lsp-plugins-lv2: a starter set of LV2 plugins for the inserts'
@@ -39,7 +39,7 @@ _dfver=0.5.6
 source=("$pkgname-$pkgver.tar.gz::https://github.com/emaspa/openxlr/archive/refs/tags/v$pkgver.tar.gz"
         "DeepFilterNet3_onnx-$_dfver.tar.gz::https://raw.githubusercontent.com/Rikorose/DeepFilterNet/v$_dfver/models/DeepFilterNet3_onnx.tar.gz")
 noextract=("DeepFilterNet3_onnx-$_dfver.tar.gz")
-sha256sums=('27c45504351475e1152b1bb72cae4b4369cdcc439c1dc553c55bb3f0e422858e'
+sha256sums=('8ebb3d7aae99459bbee0d311cecd819f4bcad40ee792a890f8c48302801de5d2'
             'c94d91f70911001c946e0fabb4aa9adc37045f45a03b56008cb0c8244cb63616')
 
 # DeepFilterNet's noise removal is a Rust library linked into the native

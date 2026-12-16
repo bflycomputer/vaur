@@ -1,6 +1,6 @@
 pkgbase = emaki-bin
 	pkgdesc = An agentic development environment
-	pkgver = 0.7.0
+	pkgver = 0.8.1
 	pkgrel = 1
 	url = https://github.com/alkaline-software/emaki
 	arch = x86_64
@@ -17,15 +17,15 @@ pkgbase = emaki-bin
 	depends = vulkan-icd-loader
 	depends = hicolor-icon-theme
 	optdepends = xdg-desktop-portal: file picker and secret storage
-	provides = emaki=0.7.0
+	provides = emaki=0.8.1
 	conflicts = emaki
 	options = !debug
 	options = !strip
-	source = LICENSE-0.7.0::https://raw.githubusercontent.com/alkaline-software/emaki/v0.7.0/LICENSE
+	source = LICENSE-0.8.1::https://raw.githubusercontent.com/alkaline-software/emaki/v0.8.1/LICENSE
 	sha256sums = 7c7aa1f981bbd6e9285dc04212226c84ea31caec4e01fbce6ebcc9f035d95324
-	source_x86_64 = emaki-bin-0.7.0-x86_64.deb::https://github.com/alkaline-software/emaki/releases/download/v0.7.0/Emaki-linux-x64.deb
-	sha256sums_x86_64 = c0f8165d9231f3f86b9324da84e4522fdcc26266493ef5e551084189be765788
-	source_aarch64 = emaki-bin-0.7.0-aarch64.deb::https://github.com/alkaline-software/emaki/releases/download/v0.7.0/Emaki-linux-arm64.deb
-	sha256sums_aarch64 = 8478e4f208dfda6c0f43d2ddc19a212602088015f6646525523ddfa4de4bb93a
+	source_x86_64 = emaki-bin-0.8.1-x86_64.deb::https://github.com/alkaline-software/emaki/releases/download/v0.8.1/Emaki-linux-x64.deb
+	sha256sums_x86_64 = 2c4b236ecac0bbd46b37853f5cb06f082a46395c2808d0dbb1af22bd9b371f7d
+	source_aarch64 = emaki-bin-0.8.1-aarch64.deb::https://github.com/alkaline-software/emaki/releases/download/v0.8.1/Emaki-linux-arm64.deb
+	sha256sums_aarch64 = 8e87578866a93c9a656e6d767ec5d84d63f72dcf73377c6431411af9f3e19a83
 
 pkgname = emaki-bin

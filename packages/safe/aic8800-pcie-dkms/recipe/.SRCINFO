@@ -1,0 +1,17 @@
+pkgbase = aic8800-pcie-dkms
+	pkgdesc = Linux PCIe Wi-Fi 6 + internal USB Bluetooth DKMS driver for AICSemi AIC8800D80 / AIC8800M80P cards
+	pkgver = 1.1.1
+	pkgrel = 1
+	url = https://github.com/xoykor/aic8800-pcie
+	arch = x86_64
+	license = GPL-2.0-only
+	license = LicenseRef-AICSemi-Firmware
+	depends = dkms
+	provides = aic8800-pcie-dkms
+	conflicts = aic8800d80-pcie-dkms
+	conflicts = aic8800d80-dkms
+	conflicts = aic8800-dkms
+	source = https://github.com/xoykor/aic8800-pcie/releases/download/v1.1.1/aic8800-pcie-1.1.1.tar.gz
+	sha256sums = d42aeb4f0787a2ebea7e585b6e858096436c4ff05286d93a5e51c34a9503dfd3
+
+pkgname = aic8800-pcie-dkms

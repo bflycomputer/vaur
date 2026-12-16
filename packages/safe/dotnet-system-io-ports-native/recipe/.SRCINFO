@@ -1,31 +1,29 @@
 pkgbase = dotnet-system-io-ports-native
 	pkgdesc = Native library of System.IO.Ports for .NET on Linux, runtime.linux-*.runtime.native.System.IO.Ports (NuGet package)
-	pkgver = 10.0.14
-	pkgrel = 4
+	pkgver = 11.0.1
+	pkgrel = 1
 	url = https://github.com/dotnet/runtime
 	arch = x86_64
 	arch = aarch64
 	license = MIT
 	checkdepends = python
-	makedepends = dotnet-sdk-10.0
+	makedepends = dotnet-sdk-11.0
 	makedepends = clang
 	makedepends = cmake
 	makedepends = lld
+	makedepends = ninja
 	options = !debug
-	source = runtime-6aa72daa24f66c01c3d7b6a32519e9d21396deec.tar.gz::https://github.com/dotnet/runtime/archive/6aa72daa24f66c01c3d7b6a32519e9d21396deec.tar.gz
+	source = runtime-ee358105ac01d75539f3b08a5afd8230664af4ff.tar.gz::https://github.com/dotnet/runtime/archive/ee358105ac01d75539f3b08a5afd8230664af4ff.tar.gz
 	source = check-serial.py
-	sha512sums = 58c92aaa08d3f8ff4af9eb2c75b0d1559d62c23b6043d534e8bcb5cfb371446e5ceb0dd49dc9d11bfb3a8adfc4e66d78bd79c7af84661cffa2d51909fdda5e82
+	sha512sums = a23991751dd7d446b119c446a809c8f7075ba7f0824302c1ada46ab74b819e69633a7c38d39dee4114f9c3455be8e93b308959869a39cde81e53f7e538673515
 	sha512sums = 52fccbac017ec1eb19d7b970aa3f28606986182eef0fdb84436d139399a4e7cc2ce77d74e03f738db1ab2c7bc7334e0a15811a938a7dd4860889bad4bc9b94e9
-	b2sums = 993176a52c72dd0ba44d76c08ee72ff926e688c8bb9b9121c4fbbbbfe92286ae51516ec6d4ac37ebc4f09670fb7d027719012c6b513251c1166434c260cee914
+	b2sums = f2615fc10cb3c0001d509d798947c0b908131f371dcc78a9b64edd710ff156bae6b7654e54fec53d6db53a4ffe489740866ec44a68614792264b73df707040c5
 	b2sums = 91c610080cc18e001e4559b7bda582d7fd9b31186d932a183a4f3805490b88ffab0345967c18b6d181e235b9603da6769c0d0773dde77b2693a471d179c0522b
 
 pkgname = dotnet-system-io-ports-native
-	provides = dotnet-system-io-ports-native-10.0=10.0.14
-	conflicts = dotnet-system-io-ports-native-10.0
-
-pkgname = dotnet-system-io-ports-native-10.0
-	pkgdesc = Native library of System.IO.Ports for .NET on Linux, runtime.linux-*.runtime.native.System.IO.Ports (NuGet package) (.NET 10.0)
+	provides = dotnet-system-io-ports-native-11.0=11.0.1
+	conflicts = dotnet-system-io-ports-native-11.0
 
 pkgname = dotnet-system-io-ports-native-debug
-	pkgdesc = Detached debugging symbols for dotnet-system-io-ports-native and dotnet-system-io-ports-native-10.0
+	pkgdesc = Detached debugging symbols for dotnet-system-io-ports-native
 	options = !strip

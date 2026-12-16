@@ -11,12 +11,14 @@
 
 curl -s -o updates.txt https://ltspice.analog.com/download/updates.txt
 
+# let's not require dos2unix just to strip CR
+sed -i -e 's/\r//g' updates.txt
 newversion=$(sed -n -e '/^ProductVersion/s/.*= //p' updates.txt)
 newurl=$(sed -n -e '/^URL/s/.*= //p' updates.txt)
 newsum=$(sed -n -e '/^SHA256/s/.*= //p' updates.txt)
 
-# echo $newversion
-# echo $newurl
+echo most recent version: $newversion
+echo at $newurl
 # echo $newsum
 
 sed -i -e 's/^pkgver.*/pkgver='$newversion'/' PKGBUILD
