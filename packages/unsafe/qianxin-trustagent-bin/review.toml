@@ -1,2 +1,6 @@
 score = 9
 reviewed_by = ["gpt-6.3-astra xhigh"]
+findings = [
+    "Installing it silently adds a trusted certificate authority to every user's browser profiles, including root's.",
+    "Lets any local user edit its shared settings.",
+]

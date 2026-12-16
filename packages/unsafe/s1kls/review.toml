@@ -1,2 +1,3 @@
 score = 9
 reviewed_by = ["gpt-6.2-sol high", "gpt-6.2-astra xhigh", "claude-mythos-5-2 xhigh", "gpt-6.3-astra xhigh"]
+findings = ["Installs as setuid root and doesn't limit how many arguments it stores, so any local user can corrupt its memory and may be able to become root."]

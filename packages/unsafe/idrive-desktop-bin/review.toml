@@ -1,2 +1,6 @@
 score = 9
 reviewed_by = ["gpt-6.3-astra xhigh"]
+findings = [
+    "Gives one desktop user ownership of the app's install folder, so they can replace the code others run.",
+    "Downloads an unversioned installer with no checksum.",
+]

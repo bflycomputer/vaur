@@ -1,2 +1,3 @@
 score = 9
 reviewed_by = ["gpt-6.3-astra xhigh", "claude-mythos-5-2 xhigh"]
+findings = ["Every upgrade runs a Python environment as root that the comfy service account can edit, so a compromised server can become root."]
