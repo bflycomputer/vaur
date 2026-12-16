@@ -106,7 +106,7 @@ export class Lookup {
     this.bases = table('bases')
     this.heads = bytes('heads')
     if (header.sections.unsafe) {
-      this.catalog = new Catalog(this, size(this.names), table('unsafe'),
+      this.catalog = new Catalog(this, size(this.names), table('unsafe'), header.sections.held && table('held'),
         (name) => header.sections[name] ? words(name) : undefined)
     }
   }
@@ -216,6 +216,8 @@ interface Package {
   PKGBUILD?: string | null
 }
 
+type Listed = Package & { Status: 'unsafe' | 'held' }
+
 const PAGE_SIZE = 50
 
 export const SORTS = ['votes', 'popularity', 'score'] as const
@@ -226,28 +228,34 @@ class Catalog {
   private readonly lookup: Lookup
   private readonly safeCount: number
   private readonly unsafe: Table
-  private removed?: Package[]
+  private readonly held?: Table
+  private rows?: Record<'all' | 'unsafe', Listed[]>
   private readonly order: SortOrder
 
-  constructor(lookup: Lookup, safeCount: number, unsafe: Table, order: SortOrder) {
+  constructor(lookup: Lookup, safeCount: number, unsafe: Table, held: Table | undefined, order: SortOrder) {
     this.lookup = lookup
     this.safeCount = safeCount
     this.unsafe = unsafe
+    this.held = held
     this.order = order
   }
 
-  private unsafePackages(): Package[] {
-    if (this.removed) return this.removed
-    const packages: Package[] = []
-    for (let i = 0; i < size(this.unsafe); i++) {
-      for (const line of inflate(this.unsafe, i).toString().split('\n')) packages.push(JSON.parse(line))
+  private listed(status: 'all' | 'unsafe'): Listed[] {
+    const read = (table: Table | undefined, Status: Listed['Status']) => {
+      const packages: Listed[] = []
+      for (let i = 0; table && i < size(table); i++) {
+        for (const line of inflate(table, i).toString().split('\n')) packages.push({ ...JSON.parse(line), Status })
+      }
+      return packages
     }
-    this.removed = packages
-    return packages
+    if (!this.rows) {
+      const unsafe = read(this.unsafe, 'unsafe')
+      this.rows = { unsafe, all: [...unsafe, ...read(this.held, 'held')] }
+    }
+    return this.rows[status]
   }
 
-  private matchingUnsafe(query: string, order?: Uint32Array): number[] {
-    const packages = this.unsafePackages()
+  private matchingListed(packages: Listed[], query: string, order?: Uint32Array): number[] {
     const matches = (index: number) => {
       const pkg = packages[index]!
       return lower(pkg.Name).includes(query) || lower(pkg.Description ?? '').includes(query)
@@ -258,7 +266,8 @@ class Catalog {
   }
 
   private matchingAll(query: string, order?: Uint32Array): number[] {
-    const found = [...this.lookup.matching(query), ...this.matchingUnsafe(query).map((index) => index + this.safeCount)]
+    const listed = this.matchingListed(this.listed('all'), query)
+    const found = [...this.lookup.matching(query), ...listed.map((index) => index + this.safeCount)]
     if (!order) return found
     const hits = new Set(found)
     return Array.from(order).filter((index) => hits.has(index))
@@ -266,12 +275,12 @@ class Catalog {
 
   list(query: string, status: 'all' | 'safe' | 'unsafe', requested: number, sort?: Sort, descending = false) {
     const order = sort ? this.order(`${status}.${sort}`) : undefined
-    const unsafe = status === 'safe' ? [] : this.unsafePackages()
+    const listed = status === 'safe' ? [] : this.listed(status)
     const safe = status === 'unsafe' ? 0 : this.safeCount
     const matches = !query ? order
       : status === 'all' ? this.matchingAll(query, order)
-      : status === 'unsafe' ? this.matchingUnsafe(query, order) : this.lookup.matching(query, order)
-    const total = matches?.length ?? safe + unsafe.length
+      : status === 'unsafe' ? this.matchingListed(listed, query, order) : this.lookup.matching(query, order)
+    const total = matches?.length ?? safe + listed.length
     const pages = Math.max(1, Math.ceil(total / PAGE_SIZE))
     const page = Math.min(requested, pages)
     const start = (page - 1) * PAGE_SIZE
@@ -282,8 +291,8 @@ class Catalog {
     let read = 0
     const rows = indices.map((index) => {
       if (index < safe) return { ...JSON.parse(briefs[read++]!) as Package, Status: 'safe' as const }
-      const { PKGBUILD: _, ...pkg } = unsafe[index - safe]!
-      return { ...pkg, Status: 'unsafe' as const }
+      const { PKGBUILD: _, ...pkg } = listed[index - safe]!
+      return pkg
     })
     return { rows, total, page, pages }
   }
@@ -291,13 +300,10 @@ class Catalog {
   get(name: string) {
     const [index] = this.lookup.named([name])
     const key = lower(name)
-    const pkg: Package | undefined = index === undefined
-      ? this.unsafePackages().find((item) => lower(item.Name) === key)
-      : JSON.parse(this.lookup.read([index], 1)[0]!)
+    const pkg = index === undefined
+      ? this.listed('all').find((item) => lower(item.Name) === key)
+      : { ...JSON.parse(this.lookup.read([index], 1)[0]!) as Package, Status: 'safe' as const }
     if (!pkg) return null
-    return {
-      ...pkg, Status: index === undefined ? 'unsafe' as const : 'safe' as const,
-      RequiredBy: this.lookup.requiredBy(pkg.Name, pkg.Provides ?? []),
-    }
+    return { ...pkg, RequiredBy: this.lookup.requiredBy(pkg.Name, pkg.Provides ?? []) }
   }
 }

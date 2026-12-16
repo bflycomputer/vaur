@@ -306,10 +306,10 @@ def read_pkgbuild(repo, tree):
     return None
 
 
-def unsafe_entries(repo, revision, dump, safe_names):
+def listed_entries(repo, revision, status, dump, taken):
     # Removed packages can outlive their upstream branch and dump entry.
     entries, owners, skipped, repeated = {}, {}, [], set()
-    for base, tree, _, review in reviewed_recipes(repo, revision, 'unsafe'):
+    for base, tree, _, review in reviewed_recipes(repo, revision, status):
         fields, packages = read_recipe(repo, tree)
         if not packages:
             skipped.append(base + ' (no package names)')
@@ -330,11 +330,15 @@ def unsafe_entries(repo, revision, dump, safe_names):
                 'Name': name, 'PackageBase': base, **upstream_fields,
                 **recipe_fields(fields, package), **review, 'Sources': list(dict.fromkeys(sources)), 'PKGBUILD': pkgbuild,
             }
-    if overlap := sorted(name for name in safe_names if fold(name) in owners):
+    overlap = sorted(name for name in taken if fold(name) in owners)
+    if overlap and status == 'unsafe':
         raise ValueError(f'Packages in both safe and unsafe: {overlap}')
     for key in sorted(repeated):
         del entries[owners[key]]
-        skipped.append(owners[key] + ' (in several unsafe bases)')
+        skipped.append(owners[key] + f' (in several {status} bases)')
+    for name in overlap:
+        if entries.pop(owners[fold(name)], None):
+            skipped.append(owners[fold(name)] + ' (also safe or unsafe)')
     return entries, skipped
 
 
@@ -414,7 +418,7 @@ def sort_orders(entries):
         yield key, sorted(range(len(values)), key=lambda i: (values[i] is not None, values[i]))
 
 
-def pack(db, path, generation, *, unsafe):
+def pack(db, path, generation, *, unsafe, held):
     rows = db.execute('SELECT name, brief, info, descr, maintainer, submitter FROM main.pkg ORDER BY name COLLATE BINARY').fetchall()
     position = {name: index for index, (name, *_) in enumerate(rows)}
     lines = [f'{brief}\t{info}'.encode() for _, brief, info, *_ in rows]
@@ -442,13 +446,15 @@ def pack(db, path, generation, *, unsafe):
 
     # Unsafe rows stand alone. They have no indices in the installable tables.
     removed = [unsafe[name] for name in sorted(unsafe)]
+    waiting = [held[name] for name in sorted(held)]
     sections['unsafe'], sections['unsafe.at'] = grouped([compact(entry).encode() for entry in removed])
+    sections['held'], sections['held.at'] = grouped([compact(entry).encode() for entry in waiting])
     briefs = [json.loads(row[1]) for row in rows]
     for key, order in sort_orders(briefs):
         sections[f'safe.{key}'] = words(order)
     for key, order in sort_orders(removed):
         sections[f'unsafe.{key}'] = words(order)
-    everything = briefs + removed
+    everything = briefs + removed + waiting
     named = sorted(range(len(everything)), key=lambda index: everything[index]['Name'])
     for key, order in sort_orders(everything[index] for index in named):
         sections[f'all.{key}'] = words([named[index] for index in order])
@@ -545,7 +551,9 @@ def build():
             insert_package(db, base, entry)
             entries.append(entry)
 
-    unsafe, unsafe_skipped = unsafe_entries(repo, revision, dump, (entry['Name'] for entry in entries))
+    names = [entry['Name'] for entry in entries]
+    unsafe, unsafe_skipped = listed_entries(repo, revision, 'unsafe', dump, names)
+    held, held_skipped = listed_entries(repo, revision, 'held', dump, [*names, *unsafe])
     db.executemany('INSERT INTO last VALUES (?, ?, ?)', ((n, h, t) for n, (h, t) in last.items()))
     db.executemany('INSERT INTO obj VALUES (?)', ((sha,) for sha in store.shas))
     db.executemany('INSERT INTO recipe VALUES (?)', ((head,) for head in bundled))
@@ -554,7 +562,7 @@ def build():
         for statement in statements(db):
             handle.write(statement + '\n')
     removed = [n for n, in db.execute('SELECT name FROM old.base EXCEPT SELECT name FROM main.base')]
-    pack(db, OUT / 'lookup' / str(previous + 1), previous + 1, unsafe=unsafe)
+    pack(db, OUT / 'lookup' / str(previous + 1), previous + 1, unsafe=unsafe, held=held)
     db.close()
     with open(OUT / 'db.sqlite', 'rb') as source, gzip.open(OUT / 'state.sqlite.gz', 'wb', compresslevel=6) as target:
         shutil.copyfileobj(source, target)
@@ -562,6 +570,7 @@ def build():
 
     report = {'previous_generation': previous, 'generation': previous + 1, **counts, 'removed': removed,
               'packages': len(entries), 'unsafe_packages': len(unsafe), 'unsafe_skipped': unsafe_skipped,
+              'held_packages': len(held), 'held_skipped': held_skipped,
               'objects': len(store.shas) - known, 'recipes': len(bundled) - previous_recipes,
               'changed': changed, 'unmatched': unmatched, 'nometa': nometa}
     (OUT / 'report.json').write_text(json.dumps(report, indent=1))
