@@ -1,2 +1,6 @@
 score = 7
 reviewed_by = ["gpt-6.2-astra xhigh", "claude-mythos-5-2 xhigh", "gpt-6.3-astra xhigh"]
+findings = [
+    "Installing it puts the user's wallpaper path into a shell command that runs as root, so a crafted path can run code as root.",
+    "The source has no checksum, and its Makefile runs as root on install.",
+]
