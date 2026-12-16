@@ -1,0 +1,6 @@
+score = 2
+reviewed_by = ["gpt-6.2-astra xhigh", "claude-mythos-5-2 xhigh", "gpt-6.3-astra xhigh", "Maintainer"]
+findings = [
+    "Ships a known default password for its web admin page, so change it before turning that page on.",
+    "Uninstalling it deletes any mail still waiting to be sent.",
+]
