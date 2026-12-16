@@ -126,7 +126,7 @@ def generate(recipe, *, offline=False, timeout=None, lint=True):
     ])
     if timeout is not None:
         command.append(f'--cpu={timeout}')
-    command.extend(['--', '/usr/bin/makepkg', '--printsrcinfo'])
+    command.extend(['--', '/usr/bin/bash', '-c', 'exec /usr/bin/makepkg --printsrcinfo < /dev/null'])
     env = dict(PATH='/usr/bin', HOME='/tmp', LC_ALL='C.UTF-8', TZ='UTC')
     if not lint:
         env['MAKEPKG_LINT_PKGBUILD'] = '0'
