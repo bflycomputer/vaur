@@ -29,6 +29,7 @@ PUBLISHED = WORK / 'published.sqlite'
 MIRROR_URL = 'https://github.com/archlinux/aur.git'
 DUMP_URL = 'https://aur.archlinux.org/packages-meta-ext-v1.json.gz'
 SITE = os.environ.get('VAUR_SITE', 'https://vaur.butterfly.so')
+IDENTITY = 'VAUR <vaur@butterfly.so>'
 
 SERVED = '''
 CREATE TABLE IF NOT EXISTS base (name TEXT PRIMARY KEY, head TEXT NOT NULL, tree TEXT NOT NULL, upstream TEXT NOT NULL) WITHOUT ROWID;
@@ -55,6 +56,7 @@ SEARCHED = {**LISTS, 'Keywords': 'keywords', 'CoMaintainers': 'comaintainers'}
 EXTENDED = (*SEARCHED, 'ReviewedBy', 'Findings')
 CONDITION = re.compile('[<>=]')
 GROUP = 16
+REGULAR = (b'100644', b'100755')
 
 
 class Objects:
@@ -62,8 +64,21 @@ class Objects:
         self.proc = subprocess.Popen(
             ['git', '--git-dir', str(git_dir), 'cat-file', '--batch'],
             stdin=subprocess.PIPE, stdout=subprocess.PIPE)
+        self.added = {}
+
+    def add(self, kind, body):
+        sha, _ = loose(kind, body)
+        self.added[sha] = sha, kind, body
+        return sha
 
     def get(self, name):
+        sha, _, path = name.partition(':')
+        if sha in self.added:
+            if not path:
+                return self.added[sha]
+            children = {child: oid for _, child, oid in tree_entries(self.added[sha][2])}
+            oid = children.get(path.encode())
+            return oid and self.get(oid)
         self.proc.stdin.write(name.encode() + b'\n')
         self.proc.stdin.flush()
         header = self.proc.stdout.readline().split()
@@ -113,25 +128,45 @@ class Store:
 
 
 def recipe_trees(listing):
-    trees, reviews = {}, {}
+    trees, changes, reviews = {}, {}, {}
     for entry in listing.split(b'\0'):
         if not entry:
             continue
         meta, path = entry.split(b'\t', 1)
         parts = path.split(b'/', 3)
-        if len(parts) != 4 or parts[3] not in (b'recipe', b'review.toml'):
+        if len(parts) != 4 or parts[3] not in (b'recipe', b'changes', b'review.toml'):
             continue
         mode, _, sha = meta.split()
         base = os.fsdecode(parts[2])
         if parts[3] == b'recipe' and mode == b'040000':
             trees[base] = sha.decode()
+        elif parts[3] == b'changes' and mode == b'040000':
+            changes[base] = sha.decode()
         elif parts[3] == b'review.toml' and mode in (b'100644', b'100755'):
             reviews[base] = sha.decode()
         else:
             raise ValueError(f'Unexpected file mode for {os.fsdecode(path)}')
     if trees.keys() != reviews.keys():
         raise ValueError(f'Unpaired recipes and reviews: {sorted(trees.keys() ^ reviews.keys())}')
-    return {base: (tree, reviews[base]) for base, tree in trees.items()}
+    if extra := changes.keys() - trees.keys():
+        raise ValueError(f'Changes without a recipe: {sorted(extra)}')
+    return {base: (tree, changes.get(base), reviews[base]) for base, tree in trees.items()}
+
+
+def apply_changes(repo, base, tree, changes):
+    replacements = {}
+    for mode, name, sha in tree_entries(repo.get(changes)[2]):
+        if mode not in REGULAR:
+            raise ValueError(f'{base}: changes/{os.fsdecode(name)} is not a regular file')
+        replacements[name] = sha
+    body = b''
+    for mode, name, sha in tree_entries(repo.get(tree)[2]):
+        if mode in REGULAR:
+            sha = replacements.pop(name, sha)
+        body += mode + b' ' + name + b'\0' + bytes.fromhex(sha)
+    if replacements:
+        raise ValueError(f'{base}: no regular recipe file for changes/{os.fsdecode(min(replacements))}')
+    return repo.add('tree', body)
 
 
 def read_review(body):
@@ -156,13 +191,13 @@ def reviewed_recipes(repo, revision, status):
     trees = recipe_trees(subprocess.check_output([
         'git', '-C', str(ROOT), 'ls-tree', '-r', '-t', '-z', revision, f'packages/{status}/']))
     parsed = {}
-    for base, (tree, sha) in sorted(trees.items()):
+    for base, (tree, changes, sha) in sorted(trees.items()):
         if sha not in parsed:
             try:
                 parsed[sha] = read_review(repo.get(sha)[2])
             except ValueError as error:
                 raise ValueError(f'packages/{status}/{base}/review.toml: {error}') from error
-        yield base, tree, parsed[sha]
+        yield base, tree, changes, parsed[sha]
 
 
 def upstream(mirror, base, tree):
@@ -187,6 +222,11 @@ def synthesize(raw, tree, parent):
     kept = [line for line in head.split(b'\n') if line.split(b' ', 1)[0] in (b'author', b'committer', b'encoding')]
     lines = [b'tree ' + tree.encode()] + ([b'parent ' + parent.encode()] if parent else []) + kept
     return b'\n'.join(lines) + b'\n\n' + message
+
+
+def enforcement(tree, parent, date):
+    author = f'{IDENTITY} {date} +0000'
+    return f'tree {tree}\nparent {parent}\nauthor {author}\ncommitter {author}\n\nRegenerate .SRCINFO\n'.encode()
 
 
 def recipe_bundle(repo, tree, head, commit):
@@ -269,7 +309,7 @@ def read_pkgbuild(repo, tree):
 def unsafe_entries(repo, revision, dump, safe_names):
     # Removed packages can outlive their upstream branch and dump entry.
     entries, owners, skipped, repeated = {}, {}, [], set()
-    for base, tree, review in reviewed_recipes(repo, revision, 'unsafe'):
+    for base, tree, _, review in reviewed_recipes(repo, revision, 'unsafe'):
         fields, packages = read_recipe(repo, tree)
         if not packages:
             skipped.append(base + ' (no package names)')
@@ -456,27 +496,36 @@ def build():
     bundled = {head for head, in db.execute('SELECT head FROM old.recipe')}
     previous_recipes = len(bundled)
 
-    entries, unmatched, nometa, counts = [], [], [], {'new': 0, 'updated': 0, 'unchanged': 0}
+    entries, unmatched, nometa, changed, counts = [], [], [], [], {'new': 0, 'updated': 0, 'unchanged': 0}
     revision = subprocess.check_output(['git', '-C', str(ROOT), 'rev-parse', 'HEAD'], text=True).strip()
-    for base, tree, review in reviewed_recipes(repo, revision, 'safe'):
-        found = upstream(mirror, base, tree)
+    date = subprocess.check_output(['git', '-C', str(ROOT), 'show', '-s', '--format=%ct', revision], text=True).strip()
+    for base, original, changes, review in reviewed_recipes(repo, revision, 'safe'):
+        found = upstream(mirror, base, original)
         if not found:
             unmatched.append(base)
             continue
         commit, raw, at_tip = found
+        tree = apply_changes(repo, base, original, changes) if changes else original
         recipe = read_recipe(repo, tree)
-        named, missing = recipe_entries(dump, base, recipe, at_tip)
+        named, missing = recipe_entries(dump, base, recipe, at_tip and tree == original)
         nometa += missing
         if not named:
             nometa.append(base + ' (whole package base)')
             continue
         head, old_tree = last.get(base, (None, None))
         published = None
+        if tree != original:
+            changed.append(base)
         if old_tree != tree:
-            store.export(tree)
             counts['updated' if head else 'new'] += 1
-            published = synthesize(raw, tree, head)
-            head = store.put('commit', published)
+            if old_tree != original:
+                store.export(original)
+                published = synthesize(raw, original, head)
+                head = store.put('commit', published)
+            if tree != original:
+                store.export(tree)
+                published = enforcement(tree, head, date)
+                head = store.put('commit', published)
         else:
             counts['unchanged'] += 1
         if head not in bundled:
@@ -509,7 +558,7 @@ def build():
     report = {'previous_generation': previous, 'generation': previous + 1, **counts, 'removed': removed,
               'packages': len(entries), 'unsafe_packages': len(unsafe), 'unsafe_skipped': unsafe_skipped,
               'objects': len(store.shas) - known, 'recipes': len(bundled) - previous_recipes,
-              'unmatched': unmatched, 'nometa': nometa}
+              'changed': changed, 'unmatched': unmatched, 'nometa': nometa}
     (OUT / 'report.json').write_text(json.dumps(report, indent=1))
     for key, value in report.items():
         print(f'{key}: {len(value) if isinstance(value, list) else value}')

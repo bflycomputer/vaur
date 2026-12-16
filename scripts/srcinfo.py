@@ -147,8 +147,8 @@ def generate(recipe, *, offline=False, timeout=None, lint=True):
         raise InvalidRecipe(f'makepkg exited with status {proc.returncode}' + (message and ': ' + message[-500:]))
 
 
-def check(name, recipe, *, offline=False, timeout=None, lint=True, fix=False):
-    path = recipe / '.SRCINFO'
+def check(name, recipe, *, metadata=None, offline=False, timeout=None, lint=True, fix=False):
+    path = metadata or recipe / '.SRCINFO'
     if recipe.is_symlink() or path.is_symlink() or not path.is_file():
         raise InvalidRecipe('expected a regular .SRCINFO')
     stored = path.read_bytes()
@@ -161,20 +161,24 @@ def check(name, recipe, *, offline=False, timeout=None, lint=True, fix=False):
     except UnicodeDecodeError:
         raise InvalidRecipe('invalid UTF-8 in .SRCINFO') from None
     base, _ = parse_srcinfo(text, expected_base=name)
-    if not matches:
-        path.write_bytes(generated)
     return text, version(base)
 
 
 def inspect(path, *, offline=False, timeout=None, lint=True, fix=False):
     if path.name == 'recipe' and (path.parent / 'review.toml').is_file():
         path = path.parent
-    recipe = path / 'recipe' if (path / 'review.toml').is_file() else path
-    metadata = recipe / '.SRCINFO'
-    before = metadata.is_file() and metadata.read_bytes()
+    packaged = (path / 'review.toml').is_file()
+    recipe = path / 'recipe' if packaged else path
+    changed = path / 'changes' / '.SRCINFO'
+    metadata = changed if packaged and changed.exists() else recipe / '.SRCINFO'
     try:
-        check(path.name, recipe, offline=offline, timeout=timeout, lint=lint, fix=fix)
-        return 'identical' if metadata.read_bytes() == before else 'fixed', ''
+        text, _ = check(path.name, recipe, metadata=metadata, offline=offline, timeout=timeout, lint=lint, fix=fix)
+        if text.encode() == metadata.read_bytes():
+            return 'identical', ''
+        target = changed if packaged else metadata
+        target.parent.mkdir(exist_ok=True)
+        target.write_bytes(text.encode())
+        return 'fixed', ''
     except Different as error:
         return 'different', str(error)
     except InvalidRecipe as error:
@@ -186,7 +190,7 @@ def main():
     parser.add_argument('paths', nargs='*', type=Path, help='package or recipe directories (default: all packages)')
     parser.add_argument('-j', '--jobs', type=int, default=8)
     parser.add_argument('--fix', action='store_true',
-                        help="replace .SRCINFO with makepkg's output where it differs (default: safe packages)")
+                        help="save makepkg's output to changes/.SRCINFO where it differs (default: safe packages)")
     parser.add_argument('--lint', action=argparse.BooleanOptionalAction,
                         default=os.environ.get('MAKEPKG_LINT_PKGBUILD') != '0',
                         help='run makepkg PKGBUILD checks (default: on unless MAKEPKG_LINT_PKGBUILD=0)')
