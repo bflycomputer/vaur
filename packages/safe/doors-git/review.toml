@@ -1,0 +1,3 @@
+score = 3
+reviewed_by = ["gpt-6.3-astra xhigh", "claude-mythos-5-2 xhigh", "Maintainer"]
+findings = ["Gives the compositor permission to raise its own CPU priority. It also loads plugins, so a local user could use that to slow down the whole system, but not to become root."]
