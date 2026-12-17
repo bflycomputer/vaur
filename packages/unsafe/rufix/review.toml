@@ -1,3 +1,6 @@
-score = 4
-reviewed_by = ["gpt-6.2-astra xhigh", "claude-mythos-5-2 xhigh", "gpt-6.3-astra xhigh"]
-findings = ["In December 2026 an update replaced the original app with an unrelated project of the same name."]
+score = 6
+reviewed_by = ["gpt-6.2-astra xhigh", "claude-mythos-5-2 xhigh", "gpt-6.3-astra xhigh", "Maintainer"]
+findings = [
+    "Ventoy mode runs a script as root from a cache that any of the user's programs can change, so one of them could become root. Upstream fixed this in 0.4.0, but the AUR package is still on 0.3.0. It should be safe once it updates.",
+    "In December 2026, an update replaced the original app with a different project by other developers. Existing users were switched over automatically.",
+]
