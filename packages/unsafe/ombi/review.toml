@@ -1,2 +1,6 @@
 score = 6
 reviewed_by = ["gpt-6.2-astra xhigh", "claude-mythos-5-2 xhigh", "gpt-6.3-astra xhigh"]
+findings = [
+    "Building it runs a program from a fixed path in /tmp, so another local user can plant their own.",
+    "Gives the service account ownership of its installed programs.",
+]

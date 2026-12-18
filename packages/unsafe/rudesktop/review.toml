@@ -1,2 +1,6 @@
 score = 8
 reviewed_by = ["gpt-6.3-astra xhigh", "claude-mythos-5-2 xhigh"]
+findings = [
+    "Installing it runs a setup tool as root that can execute shell commands sent by the server.",
+    "It also turns off X11 access control with xhost +.",
+]

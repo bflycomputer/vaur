@@ -1,2 +1,7 @@
 score = 8
 reviewed_by = ["gpt-6.2-astra xhigh", "claude-mythos-5-2 xhigh", "gpt-6.3-astra xhigh"]
+findings = [
+    "When run as root, the wrapper loads settings and plugins the user can edit, so any program that user runs can become root.",
+    "Installing or upgrading it overwrites ~/.local/bin/paru.",
+    "Builds AUR packages with --skipreview and --noconfirm, and installs build dependencies whose names it reads from build logs.",
+]

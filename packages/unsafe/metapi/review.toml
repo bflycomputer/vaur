@@ -1,2 +1,6 @@
 score = 6
 reviewed_by = ["gpt-6.3-astra xhigh", "claude-mythos-5-2 xhigh"]
+findings = [
+    "Installs /etc/metapi/env readable by every local user, which exposes the administrator token and encryption secret.",
+    "Upgrading it turns on a backup timer without asking.",
+]

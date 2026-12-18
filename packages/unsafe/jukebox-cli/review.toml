@@ -1,2 +1,6 @@
 score = 4
 reviewed_by = ["gpt-6.2-astra xhigh", "claude-mythos-5-2 xhigh", "gpt-6.3-astra xhigh"]
+findings = [
+    "Building it runs an upstream installer that writes files and settings outside the package.",
+    "The app downloads and runs an unpinned yt-dlp with no checksum.",
+]

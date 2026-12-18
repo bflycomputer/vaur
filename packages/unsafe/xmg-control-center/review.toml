@@ -1,2 +1,3 @@
 score = 6
 reviewed_by = ["gpt-6.3-astra xhigh", "claude-mythos-5-2 xhigh"]
+findings = ["Its firmware backup helper writes and changes ownership as root in a folder the user controls, so a symlink there could hand them ownership of system files."]

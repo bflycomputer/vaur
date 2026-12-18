@@ -1,2 +1,3 @@
 score = 6
 reviewed_by = ["gpt-6.3-astra xhigh", "claude-mythos-5-2 xhigh"]
+findings = ["An extra chmod in its install script makes a setuid-root helper runnable by every local user, not just its group."]

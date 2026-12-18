@@ -1,2 +1,3 @@
 score = 6
 reviewed_by = ["gpt-6.3-astra xhigh", "claude-mythos-5-2 xhigh"]
+findings = ["When changing power modes as root, it writes to and changes ownership of paths the user controls, so a local user could redirect that with a symlink."]

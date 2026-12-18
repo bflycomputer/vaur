@@ -1,2 +1,6 @@
 score = 8
 reviewed_by = ["gpt-6.3-astra xhigh", "claude-mythos-5-2 xhigh"]
+findings = [
+    "Installing it writes the panel's admin username and password into /usr/bin/1pctl, which every local user can read.",
+    "Says it's version 2.6.1 but installs 2.3.2.",
+]

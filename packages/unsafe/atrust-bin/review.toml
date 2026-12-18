@@ -1,2 +1,7 @@
 score = 8
 reviewed_by = ["gpt-6.2-astra xhigh", "claude-mythos-5-2 xhigh", "gpt-6.3-astra xhigh"]
+findings = [
+    "Creates its settings, database and RPC folders with 777 permissions, so any local user can tamper with them.",
+    "Its user service runs shell commands from /tmp/aTrustShell.conf, where another local user can plant them.",
+    "Its launcher turns off the Electron sandbox.",
+]

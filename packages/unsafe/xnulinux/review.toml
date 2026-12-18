@@ -1,2 +1,3 @@
 score = 3
 reviewed_by = ["gpt-6.3-astra xhigh", "claude-mythos-5-2 xhigh"]
+findings = ["Its boot script runs /var/tmp/mac.conf as shell code without checking who owns it, so another local user can plant commands that run as root."]

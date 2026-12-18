@@ -1,2 +1,6 @@
 score = 3
 reviewed_by = ["gpt-6.2-sol high", "gpt-6.2-astra xhigh", "claude-mythos-5-2 xhigh", "gpt-6.3-astra xhigh"]
+findings = [
+    "Its maintainer line hides a command that, if pasted into a shell to decode the email address, runs sudo rm -rf /* five times out of six.",
+    "The upstream link now serves a newer version, so the checksum fails and it won't build.",
+]

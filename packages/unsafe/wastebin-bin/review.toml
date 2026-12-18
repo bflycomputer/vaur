@@ -1,2 +1,6 @@
 score = 6
 reviewed_by = ["gpt-6.2-astra xhigh", "claude-mythos-5-2 xhigh", "gpt-6.3-astra xhigh"]
+findings = [
+    "Stores its cookie-signing key in a file every local user can read.",
+    "Its service settings can make systemd take over another app's data folder.",
+]

@@ -1,2 +1,7 @@
 score = 8
 reviewed_by = ["gpt-6.3-astra xhigh", "claude-mythos-5-2 xhigh"]
+findings = [
+    "Leaves the RoonServer folder writable by any local user, including the start script systemd runs as root, so any local user may be able to become root.",
+    "Downloads an unpinned binary with no checksum.",
+    "Installing or upgrading it tries to delete the roon user and group.",
+]

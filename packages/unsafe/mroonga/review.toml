@@ -1,2 +1,6 @@
 score = 7
 reviewed_by = ["gpt-6.2-sol high", "gpt-6.2-astra xhigh", "claude-mythos-5-2 xhigh", "gpt-6.3-astra xhigh"]
+findings = [
+    "Upgrading from a very old version deletes /data without checking what's in it.",
+    "Uninstalling it removes the mysql user and group even if they already existed.",
+]

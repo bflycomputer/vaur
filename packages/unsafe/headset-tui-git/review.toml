@@ -1,2 +1,3 @@
 score = 6
 reviewed_by = ["gpt-6.3-astra xhigh", "claude-mythos-5-2 xhigh"]
+findings = ["Installing or upgrading it runs an upstream script as root that can corrupt Waybar settings, kill other users' Waybar and restart Waybar as root. It looks for the config under root's home, so it often does nothing."]

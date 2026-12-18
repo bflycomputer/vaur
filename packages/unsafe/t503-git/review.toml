@@ -1,2 +1,6 @@
 score = 8
 reviewed_by = ["gpt-6.2-sol high", "gpt-6.2-astra xhigh", "claude-mythos-5-2 xhigh", "gpt-6.3-astra xhigh"]
+findings = [
+    "Its build is meant to run an installer that asks for sudo, installs packages through yay and pip, and writes outside the package. The archive has no Makefile, so the build currently fails before that.",
+    "Skips checksums, and the download doesn't match .SRCINFO.",
+]

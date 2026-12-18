@@ -1,2 +1,6 @@
 score = 5
 reviewed_by = ["gpt-6.2-astra xhigh", "claude-mythos-5-2 xhigh", "gpt-6.3-astra xhigh"]
+findings = [
+    "A patch adds bugs that could crash the network daemon, which runs as root.",
+    "Builds from unpinned source with no checksum.",
+]

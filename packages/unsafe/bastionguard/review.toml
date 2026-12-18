@@ -1,2 +1,6 @@
 score = 6
 reviewed_by = ["gpt-6.3-astra xhigh", "claude-mythos-5-2 xhigh"]
+findings = [
+    "Its upstream installer ignores the package folder and tries to write into /usr and change permissions and user groups on the real system.",
+    "No checksum on the source.",
+]

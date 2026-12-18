@@ -1,2 +1,6 @@
 score = 8
 reviewed_by = ["gpt-6.3-astra xhigh", "claude-mythos-5-2 xhigh"]
+findings = [
+    "Its install script changes ownership and permissions on a path in the user's home as root, so a local user can use a symlink to take over system folders.",
+    "Its launcher turns off the Electron sandbox.",
+]

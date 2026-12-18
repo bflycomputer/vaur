@@ -1,2 +1,6 @@
 score = 8
 reviewed_by = ["gpt-6.3-astra xhigh", "claude-mythos-5-2 xhigh"]
+findings = [
+    "Packages the site's database credentials and makes them readable by every local user.",
+    "Downloads the app's code and Python dependencies unpinned while building.",
+]

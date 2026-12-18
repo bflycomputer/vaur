@@ -1,2 +1,3 @@
 score = 6
 reviewed_by = ["gpt-6.3-astra xhigh"]
+findings = ["Installing or upgrading it changes UFW to allow incoming traffic on every port through Tailscale, without asking. The change stays after uninstall."]

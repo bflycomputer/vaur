@@ -1,2 +1,6 @@
 score = 3
 reviewed_by = ["gpt-6.2-astra xhigh", "claude-mythos-5-2 xhigh", "gpt-6.3-astra xhigh"]
+findings = [
+    "Its polkit rule lets members of its group enable any systemd unit without a password, which is enough to become root.",
+    "The source link is out of date, so it won't build.",
+]

@@ -1,2 +1,3 @@
 score = 4
 reviewed_by = ["gpt-6.2-astra xhigh", "claude-mythos-5-2 xhigh", "gpt-6.3-astra xhigh"]
+findings = ["On upgrade it rebuilds its cache as root in a folder the service account can edit, so a compromised service account may be able to influence what root does. It also builds unpinned dependencies with sandboxing off."]

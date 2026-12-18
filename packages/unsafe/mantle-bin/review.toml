@@ -1,2 +1,3 @@
 score = 5
 reviewed_by = ["gpt-6.3-astra xhigh"]
+findings = ["Its polkit rule keeps administrator authorization for pkexec, so the same program can reuse it to run other commands as root."]

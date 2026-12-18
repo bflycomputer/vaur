@@ -1,2 +1,6 @@
 score = 8
 reviewed_by = ["gpt-6.2-astra xhigh", "gpt-6.3-astra xhigh", "claude-mythos-5-2 xhigh"]
+findings = [
+    "Installing it starts a command-and-control service and creates a RabbitMQ account with a fixed password and full permissions, which stays after uninstall.",
+    "Skips all checksums.",
+]

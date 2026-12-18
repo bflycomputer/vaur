@@ -1,2 +1,6 @@
 score = 6
 reviewed_by = ["gpt-6.2-astra xhigh", "claude-mythos-5-2 xhigh", "gpt-6.3-astra xhigh"]
+findings = [
+    "If the ONNX library isn't found, the build can copy the whole filesystem into the package, which can expose private files and fill the disk.",
+    "Its setup script can also change Git hooks.",
+]

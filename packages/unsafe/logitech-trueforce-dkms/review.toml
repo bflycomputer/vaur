@@ -1,2 +1,3 @@
 score = 7
 reviewed_by = ["gpt-6.3-astra xhigh", "claude-mythos-5-2 xhigh"]
+findings = ["Its udev rule makes /dev/uhid writable by any local user, so they can create fake input devices and inject keystrokes."]

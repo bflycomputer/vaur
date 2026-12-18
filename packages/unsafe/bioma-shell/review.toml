@@ -1,2 +1,3 @@
 score = 7
 reviewed_by = ["gpt-6.3-astra xhigh", "claude-mythos-5-2 xhigh"]
+findings = ["Its optional greeter setup keeps login-screen code and a state file in a user-owned folder. The removal script, running as root, trusts that file to enable a system service."]

@@ -1,2 +1,6 @@
 score = 6
 reviewed_by = ["gpt-6.3-astra xhigh"]
+findings = [
+    "Creates a settings folder with 777 permissions, so any local user can tamper with it.",
+    "Downloads the latest prebuilt package with no checksum.",
+]

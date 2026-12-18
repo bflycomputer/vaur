@@ -1,2 +1,6 @@
 score = 5
 reviewed_by = ["gpt-6.3-astra xhigh", "claude-mythos-5-2 xhigh", "gpt-6.3-astra persistent"]
+findings = [
+    "Its version is 'null', so the download doesn't exist. .SRCINFO points at a release with a known security vulnerability.",
+    "Skips checksums, and its service runs as root by default.",
+]

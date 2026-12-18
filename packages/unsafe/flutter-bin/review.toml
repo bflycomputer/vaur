@@ -1,2 +1,6 @@
 score = 4
 reviewed_by = ["gpt-6.3-astra xhigh", "claude-mythos-5-2 xhigh"]
+findings = [
+    "Makes the SDK writable by its groups and by accounts named builder, builduser or main-builder, so they can change programs others run.",
+    "Installing or upgrading it deletes everything in /opt/flutter first.",
+]

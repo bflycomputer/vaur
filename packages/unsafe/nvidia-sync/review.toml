@@ -1,2 +1,3 @@
 score = 6
 reviewed_by = ["gpt-6.3-astra xhigh"]
+findings = ["Its optional terminal-fix package installs a gnome-terminal replacement that passes arguments through sh -c, so crafted arguments can run commands."]

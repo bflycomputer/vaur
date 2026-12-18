@@ -1,2 +1,3 @@
 score = 7
 reviewed_by = ["gpt-6.3-astra xhigh", "claude-mythos-5-2 xhigh"]
+findings = ["Installing, upgrading or removing it empties /etc/profile.d/geant4.sh and geant4.csh if they exist. The current geant4 package no longer ships those files, so most systems aren't affected."]

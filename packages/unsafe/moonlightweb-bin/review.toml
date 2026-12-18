@@ -1,2 +1,6 @@
 score = 6
 reviewed_by = ["gpt-6.2-astra xhigh", "claude-mythos-5-2 xhigh", "gpt-6.3-astra xhigh"]
+findings = [
+    "Its install script gives the launcher CAP_SYS_ADMIN, which upstream no longer does.",
+    "It also changes firewall rules and kernel settings without asking, and uninstalling can remove rules that were already there.",
+]

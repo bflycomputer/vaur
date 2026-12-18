@@ -1,2 +1,3 @@
 score = 6
 reviewed_by = ["gpt-6.2-sol high", "gpt-6.2-astra xhigh", "claude-mythos-5-2 xhigh", "gpt-6.3-astra xhigh"]
+findings = ["Its PKGBUILD runs a .env file that isn't part of the package, with command tracing on, which can run unreviewed commands and print secrets into the build log."]

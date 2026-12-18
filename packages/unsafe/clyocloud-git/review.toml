@@ -1,2 +1,6 @@
 score = 6
 reviewed_by = ["gpt-6.2-astra xhigh", "claude-mythos-5-2 xhigh", "gpt-6.3-astra xhigh"]
+findings = [
+    "Its install script guesses the service account and can leave the server running as root.",
+    "Upgrades overwrite the administrator's overrides, and uninstalling deletes them.",
+]

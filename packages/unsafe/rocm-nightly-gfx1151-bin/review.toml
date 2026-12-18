@@ -1,2 +1,3 @@
 score = 5
 reviewed_by = ["gpt-6.3-astra xhigh", "claude-mythos-5-2 xhigh"]
+findings = ["Its system-wide profile script adds the current directory to the library search path, so programs started in a folder someone else controls can load their code."]

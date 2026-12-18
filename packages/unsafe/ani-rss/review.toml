@@ -1,2 +1,3 @@
 score = 7
 reviewed_by = ["gpt-6.2-astra xhigh", "claude-mythos-5-2 xhigh", "gpt-6.3-astra xhigh"]
+findings = ["On upgrade, its install script creates a link and changes ownership as root on a path the service controls, so a compromised service could take over other system folders."]

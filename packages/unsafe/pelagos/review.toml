@@ -1,2 +1,3 @@
 score = 6
 reviewed_by = ["gpt-6.2-astra xhigh", "claude-mythos-5-2 xhigh", "gpt-6.3-astra xhigh"]
+findings = ["Installing or upgrading it runs a setup script as root that turns on FUSE's allow_other option and turns off an AppArmor restriction on user namespaces."]

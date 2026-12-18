@@ -1,2 +1,7 @@
 score = 8
 reviewed_by = ["gpt-6.2-sol high", "gpt-6.2-astra xhigh", "claude-mythos-5-2 xhigh", "gpt-6.3-astra xhigh"]
+findings = [
+    "Installs as setuid root and runs commands the user supplies without checking that it dropped root first, so a local user may be able to become root.",
+    "Downloads its source with no checksum.",
+    "The build currently fails because upstream renamed the source folder.",
+]

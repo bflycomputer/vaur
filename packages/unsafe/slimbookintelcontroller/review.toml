@@ -1,2 +1,6 @@
 score = 8
 reviewed_by = ["gpt-6.2-astra xhigh", "claude-mythos-5-2 xhigh", "gpt-6.3-astra xhigh"]
+findings = [
+    "Its install script creates files and changes ownership in user-controlled paths as root, so a local user can use a symlink to take over other files.",
+    "Its polkit policy lets any user at the desktop run a root helper with unchecked CPU settings, without a password.",
+]

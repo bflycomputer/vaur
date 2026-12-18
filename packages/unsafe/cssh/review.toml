@@ -1,2 +1,6 @@
 score = 7
 reviewed_by = ["gpt-6.3-astra xhigh"]
+findings = [
+    "Its test step creates a passphrase-free SSH key at ~/.ssh/id_rsa if none exists.",
+    "Tracks an unpinned branch with no checksum.",
+]

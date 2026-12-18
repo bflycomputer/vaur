@@ -1,2 +1,3 @@
 score = 6
 reviewed_by = ["gpt-6.3-astra xhigh", "claude-mythos-5-2 xhigh"]
+findings = ["Loads its interface from localhost:3000 with full Node.js access, so any other program serving that port can run code as the user."]

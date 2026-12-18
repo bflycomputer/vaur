@@ -1,2 +1,6 @@
 score = 5
 reviewed_by = ["gpt-6.2-sol high", "gpt-6.2-astra xhigh", "claude-mythos-5-2 xhigh", "gpt-6.3-astra xhigh"]
+findings = [
+    "Passes unchecked arguments to a shell and copies into buffers without checking their size.",
+    "Builds from unpinned source with no checksum, and installs a file that doesn't exist upstream.",
+]

@@ -1,2 +1,6 @@
 score = 6
 reviewed_by = ["gpt-6.3-astra xhigh", "claude-mythos-5-2 xhigh"]
+findings = [
+    "Its install script writes programs into user-controlled folders as root and enables a user daemon. Uninstalling leaves them behind.",
+    "Skips all checksums.",
+]

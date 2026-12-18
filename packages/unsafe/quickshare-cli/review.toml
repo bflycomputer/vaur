@@ -1,2 +1,6 @@
 score = 5
 reviewed_by = ["gpt-6.2-astra xhigh", "claude-mythos-5-2 xhigh", "gpt-6.3-astra xhigh"]
+findings = [
+    "Its root hotspot helper trusts temp files the user controls and can leave firewall rules open after it stops.",
+    "The checksum is for an older commit, so it won't build.",
+]

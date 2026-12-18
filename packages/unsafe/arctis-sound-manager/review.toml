@@ -1,2 +1,6 @@
 score = 8
 reviewed_by = ["gpt-6.3-astra xhigh", "claude-mythos-5-2 xhigh"]
+findings = [
+    "If no AUR helper is installed, its install script downloads yay-bin from the AUR, then builds and installs it without asking. This will probably fail, because pacman is already running at that point.",
+    "Its udev rules give every local user read and write access to the matching devices.",
+]

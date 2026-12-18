@@ -1,2 +1,3 @@
 score = 6
 reviewed_by = ["gpt-6.3-astra xhigh", "claude-mythos-5-2 xhigh"]
+findings = ["Its service file hardcodes the login token 'some-secret-token'. The server listens on localhost by default, so any other local user can log in."]

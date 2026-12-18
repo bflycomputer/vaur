@@ -1,2 +1,6 @@
 score = 8
 reviewed_by = ["gpt-6.2-sol high", "gpt-6.2-astra xhigh", "claude-mythos-5-2 xhigh", "gpt-6.3-astra xhigh"]
+findings = [
+    "Its login module runs Python before authentication in a way that may load code a user controls with root privileges.",
+    "Installing it runs unpinned upstream setup scripts as root, which download models with no checksum.",
+]

@@ -1,2 +1,6 @@
 score = 7
 reviewed_by = ["gpt-6.2-sol high", "gpt-6.2-astra xhigh", "claude-mythos-5-2 xhigh", "gpt-6.3-astra xhigh"]
+findings = [
+    "Building it downloads an upstream PKGBUILD from an unpinned branch with no checksum and runs it, so the build can change without an AUR update.",
+    "Its service runs as root and listens on every network interface. It isn't enabled automatically.",
+]

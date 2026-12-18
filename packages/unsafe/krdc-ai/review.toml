@@ -1,2 +1,6 @@
 score = 7
 reviewed_by = ["gpt-6.2-astra xhigh", "claude-mythos-5-2 xhigh", "gpt-6.3-astra xhigh"]
+findings = [
+    "Its AI tool sends the full connection URL to the configured AI service without asking, which can include RDP passwords.",
+    "AI input also ignores View Only mode.",
+]

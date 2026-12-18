@@ -1,2 +1,6 @@
 score = 5
 reviewed_by = ["gpt-6.2-sol high", "gpt-6.2-astra xhigh", "claude-mythos-5-2 xhigh", "gpt-6.3-astra xhigh", "gpt-6.3-astra persistent"]
+findings = [
+    "All six sources are unpinned with no checksum, including the service that runs as root.",
+    "Its daemon uses predictable log files in /tmp.",
+]

@@ -1,2 +1,3 @@
 score = 8
 reviewed_by = ["gpt-6.3-astra xhigh"]
+findings = ["Its documented 'sudo astrbotctl run' command runs Python code as root from a folder the service account can edit, so a compromised service can become root."]

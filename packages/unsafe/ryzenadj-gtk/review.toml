@@ -1,2 +1,6 @@
 score = 6
 reviewed_by = ["gpt-6.3-astra xhigh"]
+findings = [
+    "Gives everyone in the wheel group passwordless sudo for ryzenadj with any arguments, its helpers and some systemd actions.",
+    "Makes settings that root services read writable by the group.",
+]

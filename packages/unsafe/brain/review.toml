@@ -1,2 +1,6 @@
 score = 8
 reviewed_by = ["gpt-6.2-sol high", "gpt-6.2-astra xhigh", "claude-mythos-5-2 xhigh", "gpt-6.3-astra xhigh"]
+findings = [
+    "Building it runs sudo and writes directly to /usr/local/include/brain.",
+    "Uninstalling it runs rm -rf as root on /usr/local/include/brain/io, a path it never installed.",
+]

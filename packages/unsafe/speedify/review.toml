@@ -1,2 +1,3 @@
 score = 6
 reviewed_by = ["gpt-6.3-astra xhigh"]
+findings = ["On ARM it downloads a privileged VPN service over plain HTTP with no checksum, so it could be swapped."]

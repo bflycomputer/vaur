@@ -1,2 +1,6 @@
 score = 6
 reviewed_by = ["gpt-6.2-astra xhigh", "claude-mythos-5-2 xhigh", "gpt-6.3-astra xhigh"]
+findings = [
+    "Uses chown where chmod was meant, so it hands two Java files to user IDs 755 and 644.",
+    "One file is installed as a link back to the build folder, which the builder can change.",
+]

@@ -1,2 +1,6 @@
 score = 5
 reviewed_by = ["gpt-6.3-astra xhigh", "claude-mythos-5-2 xhigh"]
+findings = [
+    "Can move unrelated files even in dry-run mode, and delete cloud copies without checking the download worked.",
+    "Both Python files fail their checksums.",
+]

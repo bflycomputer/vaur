@@ -1,2 +1,6 @@
 score = 7
 reviewed_by = ["gpt-6.2-sol high", "gpt-6.2-astra xhigh", "claude-mythos-5-2 xhigh", "gpt-6.3-astra xhigh"]
+findings = [
+    "Building it changes permissions in the builder's home folder and adds a command to their .bashrc or .zshrc so the program runs in every new shell.",
+    "Builds from unpinned source with no checksum.",
+]

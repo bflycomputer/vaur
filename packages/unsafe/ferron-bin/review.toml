@@ -1,2 +1,6 @@
 score = 6
 reviewed_by = ["gpt-6.2-astra xhigh", "claude-mythos-5-2 xhigh", "gpt-6.3-astra xhigh"]
+findings = [
+    "On upgrade it writes a file with a predictable name as root in a folder the service owns, so a compromised service could overwrite other system files.",
+    "Makes logs and website files readable by every local user.",
+]

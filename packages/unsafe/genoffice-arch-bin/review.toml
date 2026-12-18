@@ -1,2 +1,3 @@
 score = 7
 reviewed_by = ["gpt-6.3-astra xhigh"]
+findings = ["On aarch64, installs all its files owned by UID 1001, so a local user with that ID could replace the program others run."]

@@ -1,2 +1,6 @@
 score = 6
 reviewed_by = ["gpt-6.2-astra xhigh", "claude-mythos-5-2 xhigh", "gpt-6.3-astra xhigh"]
+findings = [
+    "Uninstalling it deletes files and edits Hyprland settings in the user's home as root, including ~/.local/share/applications/spotify.desktop even if the user created it.",
+    "Installing it can overwrite an existing Spotify desktop entry.",
+]

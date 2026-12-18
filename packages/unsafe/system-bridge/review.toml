@@ -1,2 +1,3 @@
 score = 6
 reviewed_by = ["gpt-6.3-astra xhigh"]
+findings = ["Installs a udev rule that makes CPU energy counters readable by every local user, undoing the kernel's fix for CVE-2020-8694."]

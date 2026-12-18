@@ -1,2 +1,6 @@
 score = 8
 reviewed_by = ["gpt-6.2-sol high", "gpt-6.2-astra xhigh", "claude-mythos-5-2 xhigh", "gpt-6.3-astra xhigh"]
+findings = [
+    "Installs a login script for every user that puts a folder from their home first in PATH and runs a shell script from there that pacman doesn't manage.",
+    "Building it installs into the builder's home folder, with no checksum.",
+]

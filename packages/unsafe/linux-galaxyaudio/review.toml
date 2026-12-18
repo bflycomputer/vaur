@@ -1,2 +1,3 @@
 score = 5
 reviewed_by = ["gpt-6.3-astra xhigh"]
+findings = ["Removing only its headers package can delete the installed kernel's initramfs and boot entry, which could leave the system unbootable."]

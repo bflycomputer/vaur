@@ -1,2 +1,6 @@
 score = 6
 reviewed_by = ["gpt-6.2-sol high", "gpt-6.2-astra xhigh", "claude-mythos-5-2 xhigh", "gpt-6.3-astra xhigh"]
+findings = [
+    "Its --uninstall option uses sudo to delete /usr/bin/linuxboot, a path left over from the project's old name, and removes matching cron entries.",
+    "Downloads its script from an unpinned branch with no checksum.",
+]

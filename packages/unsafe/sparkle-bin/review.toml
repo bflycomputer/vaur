@@ -1,2 +1,3 @@
 score = 7
 reviewed_by = ["gpt-6.2-astra xhigh", "claude-mythos-5-2 xhigh", "gpt-6.3-astra xhigh"]
+findings = ["Makes both proxy programs setuid and setgid root, so any local user runs them as root."]

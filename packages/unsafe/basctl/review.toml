@@ -1,2 +1,6 @@
 score = 7
 reviewed_by = ["gpt-6.2-astra xhigh", "claude-mythos-5-2 xhigh", "gpt-6.3-astra xhigh"]
+findings = [
+    "On upgrade, its install script runs chmod as root on scripts in a folder the service account can edit, and follows symlinks.",
+    "Its passwordless root helper checks one copy of a config file but installs another from a writable location.",
+]

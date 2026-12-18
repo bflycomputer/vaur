@@ -1,2 +1,6 @@
 score = 8
 reviewed_by = ["gpt-6.2-astra xhigh", "claude-mythos-5-2 xhigh", "gpt-6.3-astra xhigh"]
+findings = [
+    "Its upgrade hook copies values an instance controls into systemd settings without escaping them, so an instance may be able to become root.",
+    "Its removal helper deletes accounts and their home folders without checking they belong to it.",
+]

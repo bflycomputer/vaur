@@ -1,2 +1,3 @@
 score = 2
 reviewed_by = ["gpt-6.3-astra xhigh", "claude-mythos-5-2 xhigh"]
+findings = ["Passes file names to a shell without fully escaping them, so a crafted file name could run commands."]

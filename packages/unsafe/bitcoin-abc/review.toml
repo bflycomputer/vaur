@@ -1,2 +1,6 @@
 score = 7
 reviewed_by = ["gpt-6.3-astra xhigh", "claude-mythos-5-2 xhigh"]
+findings = [
+    "Uninstalling it deletes /srv/bitcoin and removes the bitcoin account and its home folder, even if they already existed.",
+    "Ships a predictable RPC password.",
+]

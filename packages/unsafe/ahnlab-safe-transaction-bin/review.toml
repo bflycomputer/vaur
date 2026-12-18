@@ -1,2 +1,6 @@
 score = 7
 reviewed_by = ["gpt-6.3-astra xhigh", "claude-mythos-5-2 xhigh"]
+findings = [
+    "Makes the security daemon's config and log folder writable by any local user.",
+    "Uninstalling it deletes all of /opt/AhnLab, including other AhnLab products.",
+]

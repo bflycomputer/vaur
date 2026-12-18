@@ -1,2 +1,3 @@
 score = 6
 reviewed_by = ["claude-mythos-5-2 xhigh", "gpt-6.3-astra xhigh"]
+findings = ["A patch always opens the control socket to the user's group, so on systems with shared groups other members can control the queue and read the server's environment variables."]
