@@ -1,3 +1,3 @@
 score = 8
-reviewed_by = ["gpt-6.3-astra xhigh"]
+reviewed_by = ["gpt-6.3-astra xhigh", "claude-mythos-5-2 xhigh"]
 findings = ["Installs as setuid root, and its helper reads raw input devices without checking whose session it is, so a local user could capture other users' keystrokes."]

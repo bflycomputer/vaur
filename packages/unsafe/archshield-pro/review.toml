@@ -1,5 +1,5 @@
 score = 8
-reviewed_by = ["gpt-6.3-astra xhigh"]
+reviewed_by = ["gpt-6.3-astra xhigh", "claude-mythos-5-2 xhigh"]
 findings = [
     "Its root daemon has a control socket any local user can write to, so they can change firewall rules without a password.",
     "Builds from an unpinned branch with no checksum.",
