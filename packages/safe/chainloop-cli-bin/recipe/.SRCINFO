@@ -1,17 +1,17 @@
 pkgbase = chainloop-cli-bin
 	pkgdesc = CLI for signed, policy-checked records of AI coding agents and CI/CD pipelines (prebuilt)
-	pkgver = 1.142.0
+	pkgver = 1.142.2
 	pkgrel = 1
 	url = https://github.com/chainloop-dev/chainloop
 	install = chainloop-cli.install
 	arch = x86_64
 	arch = aarch64
 	license = Apache-2.0
-	provides = chainloop-cli=1.142.0
+	provides = chainloop-cli=1.142.2
 	conflicts = chainloop-cli
-	source_x86_64 = chainloop-1.142.0-linux-amd64::https://github.com/chainloop-dev/chainloop/releases/download/v1.142.0/chainloop-linux-amd64
-	sha256sums_x86_64 = 2f20e148b60b0f4d0db819e387da9afd3b3c2012aa56153a668456fbf0834fde
-	source_aarch64 = chainloop-1.142.0-linux-arm64::https://github.com/chainloop-dev/chainloop/releases/download/v1.142.0/chainloop-linux-arm64
-	sha256sums_aarch64 = 5992557d2e2c9560c421f525947a3ff7d6a50e3b28bbd709348dda9459f3ce6f
+	source_x86_64 = chainloop-1.142.2-linux-amd64::https://github.com/chainloop-dev/chainloop/releases/download/v1.142.2/chainloop-linux-amd64
+	sha256sums_x86_64 = 8eb4869151ce6576d56a56f479065bd3df67f3c1d64382950a9a8b41a05c4882
+	source_aarch64 = chainloop-1.142.2-linux-arm64::https://github.com/chainloop-dev/chainloop/releases/download/v1.142.2/chainloop-linux-arm64
+	sha256sums_aarch64 = 02ee6fb29dab1fa786b033216160efc7014bc7b64a5169358170bf825df63ba4
 
 pkgname = chainloop-cli-bin

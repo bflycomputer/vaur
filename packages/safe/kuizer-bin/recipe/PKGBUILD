@@ -2,7 +2,7 @@
 
 pkgname=kuizer-bin
 _pkgname=kuizer
-pkgver=0.3.9
+pkgver=0.3.11
 pkgrel=1
 pkgdesc='Keyboard-driven PC cleaner with deep cleanup of developer files, terminal UI and desktop app (release binaries)'
 arch=('x86_64' 'aarch64')
@@ -47,10 +47,10 @@ sha256sums=('3cfff865046221f50081d58b154cba5de59d9371e3f34a460ccaf917a626f403'
             '08691df3692171bf6aa79a2a49443f771f163cdb352b5da7fbe2b06f5045c44e'
             '92e95c6e09aa08dfffa29892abbf49a21df2e77473d321ac7c170f9e092bd550'
             '90d44cd1c5bc65e6388c8bed753ebac2f72753db5c37c66f648d519a3c72dc66')
-sha256sums_x86_64=('ac1dbf766c4a98d895a6f8218e225feafe01a844b373b7def662177e0462e125'
-                   'cdee6babfcacdd27465812b9ddb514b55e57cb68ba61821831713057c94b27c0')
-sha256sums_aarch64=('f114eb55dfffdb947fdaa0dd78872fe46c1b07040b4e0f0b7c105ea330570b5d'
-                    'f18712c2df074581303384973251474e7901c9f6c09034408bab665b24a0bbdb')
+sha256sums_x86_64=('3d050bda240e2a7b8a48fb4dbc180fecba945c1bd10a5e713a0f0e12e86db6ba'
+                   '58f7e2f9e4eb911e85d693234c6f9c5dcccf794c4822da4dcb552df2e11f9f08')
+sha256sums_aarch64=('c3365a232e59481d25bed45b2f8c45b037a3eccd1977a095e7d71b7f6d84fe67'
+                    'e905b93a37b6c901ce141399ce70ffca3486ea8666ad5c08fb50fadfeb4adeb7')
 
 _generate() {
   local exe=$1
