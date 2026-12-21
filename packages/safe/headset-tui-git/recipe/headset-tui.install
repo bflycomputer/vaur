@@ -1,0 +1,20 @@
+post_install() {
+    cat <<'EOF'
+=== headset-tui installed ===
+
+Waybar was not modified automatically because package hooks run as root.
+Run this as your normal user to add the module to your Waybar config:
+    headset-tui --install-waybar-config
+
+Then restart Waybar to apply the change.
+
+Config: ~/.config/headset-tui/config.toml (created on first run)
+Press 'c' in the TUI to configure keybindings and default sidetone.
+
+Usage: headset-tui
+EOF
+}
+
+post_upgrade() {
+    post_install
+}
