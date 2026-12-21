@@ -1,0 +1,24 @@
+pkgbase = python-git-pw
+	pkgdesc = Git-Patchwork integration tool
+	pkgver = 2.9.0
+	pkgrel = 1
+	url = https://github.com/getpatchwork/git-pw
+	arch = any
+	license = MIT
+	checkdepends = python-pytest
+	makedepends = git
+	makedepends = python-build
+	makedepends = python-installer
+	makedepends = python-pbr
+	depends = python
+	depends = python-click
+	depends = python-humanize
+	depends = python-yaml
+	depends = python-requests
+	depends = python-tabulate
+	source = python-git-pw::git+https://github.com/getpatchwork/git-pw.git#tag=2.9.0
+	source = 0001-Replace-arrow-with-humanize.patch
+	sha256sums = SKIP
+	sha256sums = 61d2806170ff6ec00df26ee1b3ec8412264f0148622ac149beae4db84cbe237a
+
+pkgname = python-git-pw

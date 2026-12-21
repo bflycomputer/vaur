@@ -19,7 +19,7 @@
 # reproduced here.
 
 pkgname=monkeyai-bin
-pkgver=26.1209.1
+pkgver=26.1219.1
 pkgrel=1
 _appdir='MonkeyAI'
 pkgdesc='Team AI workspace desktop client (百智办公 / MonkeyAI, official Linux build)'
@@ -56,8 +56,8 @@ source_aarch64=("monkeyai-${pkgver}-arm64.deb::https://release.monkeycode-ai.com
 noextract=("monkeyai-${pkgver}-amd64.deb"
            "monkeyai-${pkgver}-arm64.deb")
 sha256sums=()
-sha256sums_x86_64=('d4911e6c37ed01b8f1fc879402e7e16d78b03c139b0c83431b9ed5fb6a452676')
-sha256sums_aarch64=('be4b8522361db56ec0cc47f2b9b26274fa077da5522d2a67859da286a26fc3d6')
+sha256sums_x86_64=('933bb9f590ae517618e7e89d8921d9227013c5f0b4fae1b609e1b89f4542aa25')
+sha256sums_aarch64=('6361984784d21a6b120257a19947820e37dc5470696b7af4e100a1bc558ae160')
 
 package() {
   local _deb _tmp _data _icon _size

@@ -1,7 +1,8 @@
 pkgbase = crychic-git
 	pkgdesc = Crychic Matrix client
-	pkgver = 0.1.0
+	pkgver = 0
 	pkgrel = 1
+	epoch = 1
 	url = https://github.com/crychic-dev/crychic
 	arch = x86_64
 	arch = aarch64
@@ -24,6 +25,7 @@ pkgbase = crychic-git
 	optdepends = gst-plugins-good: common media demuxers and decoders
 	optdepends = gstreamer: video playback and notification sounds
 	optdepends = icu: select Chinese and Japanese text word by word
+	optdepends = libva: hardware-accelerated video encoding and decoding
 	optdepends = org.freedesktop.secrets: store login credentials in the system keyring
 	optdepends = xdg-desktop-portal: native file chooser and system settings integration
 	provides = crychic

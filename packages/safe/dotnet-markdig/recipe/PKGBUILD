@@ -3,7 +3,7 @@
 # shellcheck shell=bash
 
 pkgname=dotnet-markdig
-pkgver=1.6.0
+pkgver=1.8.0
 pkgrel=1
 pkgdesc="Fast, powerful, CommonMark compliant, extensible Markdown processor for .NET (NuGet packages)"
 arch=(any)
@@ -15,8 +15,8 @@ makedepends=(
   git
 )
 source=("git+$url.git#tag=$pkgver")
-sha512sums=('50718d39983d48ec7b5400033fb5dc6e4e4a0b27be0fa3f1258e8ece6165da65cdfae092208c9106e72ff079a270ad61b71fe4a4a1106e2f60b3b13ea020e35f')
-b2sums=('6aabc1c511308f384448a928b5f2eec2e281fb2d5b9f668c38582a544a216d157bb4470a564eadb84edbcf5069079df01ebd18a06ce46c17f68914cdbbe0abf9')
+sha512sums=('9b6769f35e04c9d93b9d0e088123c643b208cfa007cd84643501a046f53d58a0868943b3bdc2db8a77f2509efb26198dbbbce264ca76c1dedd100a3eafd5118d')
+b2sums=('f9d21c73cd55c0e9c0cad7a04e4107dcecf6eef23f468fcdde0bbb5f0f037fbed8c53a899d379c0dc8810fcb75736726a0d37faf386a694bb40c6c7d1df14077')
 
 # The .NET SDK to build with: the one the installed selector names (dotnet-build-deps-10.0, or its
 # -bin variant), whose version is its SDK's (10.0.14.sdk114 for 10.0.114), rather than the newest one
@@ -83,7 +83,7 @@ check() {
   # it, whose paths can't be longer than 108 bytes.
   local _test_tmp
   _test_tmp=$(mktemp -d)
-  export TMPDIR="$_test_tmp"
+  local -x TMPDIR="$_test_tmp"
   dotnet test src/Markdig.Tests/Markdig.Tests.csproj "${_build_arguments[@]}" --framework "net$_dotnetsdkver"
   rm -rf "${_test_tmp:?}"
 }

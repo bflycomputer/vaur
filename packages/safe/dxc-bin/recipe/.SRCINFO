@@ -1,0 +1,25 @@
+pkgbase = dxc-bin
+	pkgdesc = Microsoft DirectX Shader Compiler (dxc/dxv) and DXIL libraries (binary redistributable)
+	pkgver = 1.10.2611
+	pkgrel = 3
+	url = https://github.com/microsoft/DirectXShaderCompiler
+	arch = x86_64
+	license = NCSA
+	license = custom
+	makedepends = curl
+	makedepends = python
+	depends = glibc
+	depends = gcc-libs
+	depends = zlib
+	provides = dxc
+	provides = dxcompiler
+	provides = dxil
+	conflicts = dxc
+	conflicts = dxcompiler
+	options = !strip
+	options = !debug
+	options = !libtool
+	options = !staticlibs
+	options = !zipman
+
+pkgname = dxc-bin

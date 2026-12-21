@@ -1,0 +1,23 @@
+pkgbase = zedpro
+	pkgdesc = Zed! Encrypted containers manager
+	pkgver = 2026.3.6
+	pkgrel = 2
+	url = http://www.primx.eu
+	install = zedpro.install
+	arch = x86_64
+	license = Prim'X
+	makedepends = unzip
+	depends = libxml2-legacy
+	depends = libxslt
+	depends = qt5-base
+	depends = hicolor-icon-theme
+	depends = libldap-2.5
+	conflicts = zedfree
+	options = !strip
+	options = !emptydirs
+	source = ZEDPRO-2026.3.6.Ubuntu24.04.amd64.deb::https://www.zedencrypt.com/file/get/-/item_key/13802-25-fae4f9b1
+	source = AdminPack.Ubuntu.2025.1.zip::https://www.zedencrypt.com/file/get/-/item_key/13802-52-28933929
+	sha512sums = 55122797fd68755d47e34f12a5b0ed5364b59a8464439f11f78a92e51be5e4586e0b5f508f77e12d5414b43e26230b4f0840501c731c2606260eaa594e4036db
+	sha512sums = df1db7465fb9d7d5b53f7d65067385eae8246a7f47bb4360ab3c8900743c7548186f84e44fd83f3262e7d5e095d66151479ecd1677ec06899fdaae82598499eb
+
+pkgname = zedpro

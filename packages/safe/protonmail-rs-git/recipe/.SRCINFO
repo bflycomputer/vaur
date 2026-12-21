@@ -1,0 +1,21 @@
+pkgbase = protonmail-rs-git
+	pkgdesc = Unofficial, pure-Rust Proton Mail client (CLI and MCP server)
+	pkgver = 0.1.1.r15.g3146049
+	pkgrel = 1
+	url = https://github.com/luiscuellar31/protonmail-rs
+	arch = x86_64
+	license = MIT
+	makedepends = cargo
+	makedepends = git
+	depends = glibc
+	depends = libgcc
+	depends = org.freedesktop.secrets
+	optdepends = xdg-utils: open browser for interactive CAPTCHA verification
+	optdepends = chromium: open CAPTCHA in an isolated browser window (--captcha-chrome)
+	provides = protonmail-rs
+	conflicts = protonmail-rs
+	options = !lto
+	source = git+https://github.com/luiscuellar31/protonmail-rs.git#branch=dev/luiscuellar31
+	b2sums = SKIP
+
+pkgname = protonmail-rs-git

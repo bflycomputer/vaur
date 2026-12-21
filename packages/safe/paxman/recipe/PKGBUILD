@@ -1,7 +1,7 @@
 pkgname=paxman
-pkgver=0.5.5
+pkgver=0.6.1
 pkgrel=1
-pkgdesc="A modern and fast package manager for Arch-based systems"
+pkgdesc="A modern and fast package manager for Arch-based systems with aur and vaur support"
 arch=('x86_64')
 url='https://github.com/denix666/pax'
 license=('MIT')
@@ -28,4 +28,4 @@ package() {
     "${srcdir}/pax" --completions fish |
         install -Dm644 /dev/stdin "${pkgdir}/usr/share/fish/vendor_completions.d/pax.fish"
 }
-sha256sums=('d1efb188e670b1eebe9bcf845371b36fed59bb3ed224750bbe95e194f92e4d1e')
+sha256sums=('8af98599457720a2af0c12f4106179ef0ea0b1513a36e352d4ac77fad516b80a')

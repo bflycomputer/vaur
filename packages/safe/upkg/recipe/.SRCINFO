@@ -1,0 +1,24 @@
+pkgbase = upkg
+	pkgdesc = One package command and package catalog for Arch, Void, Debian, Fedora, and OpenBSD
+	pkgver = 0.3.0
+	pkgrel = 1
+	url = https://github.com/sobh/upkg
+	arch = any
+	license = GPL-3.0-or-later
+	depends = awk
+	depends = coreutils
+	depends = findutils
+	depends = pacman
+	depends = sed
+	depends = sh
+	optdepends = curl: Repology lookups and catalog update
+	optdepends = jq: Repology lookups and catalog update
+	optdepends = yay: installing AUR packages
+	optdepends = paru: installing AUR packages
+	optdepends = pacman-contrib: prune keeping package versions
+	optdepends = expac: catalog update
+	optdepends = github-cli: catalog update for GitHub repositories
+	source = upkg-0.3.0.tar.gz::https://github.com/sobh/upkg/archive/v0.3.0.tar.gz
+	sha256sums = 7de89ff5a483e61fe06b28b04f2c7e54e00e748f787a610d1f25cca4795a5b49
+
+pkgname = upkg

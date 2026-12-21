@@ -1,0 +1,21 @@
+pkgbase = rofi-nerdy
+	pkgdesc = Nerd font icon selector plugin for rofi
+	pkgver = 0.0.10
+	pkgrel = 1
+	url = https://github.com/rolv-apneseth/rofi-nerdy
+	arch = x86_64
+	license = AGPL v3.0
+	makedepends = rust
+	makedepends = git
+	makedepends = just
+	depends = rofi
+	optdepends = wl-clipboard: Wayland - copy icon to clipboard
+	optdepends = xclip: X11 - copy icon to clipboard
+	optdepends = wtype: Wayland - insert icon
+	optdepends = xdotool: X11 - insert icon
+	options = !debug
+	options = !lto
+	source = rofi-nerdy-0.0.10.tar.gz::https://github.com/rolv-apneseth/rofi-nerdy/archive/v0.0.10.tar.gz
+	sha512sums = 7c877529bde0306fa62810fbb802ecba855850d60f32cea65a8eb42769fec206b121b5d1fa5f750358950131fd2b67190054002433b81846004eb0a0526094ad
+
+pkgname = rofi-nerdy

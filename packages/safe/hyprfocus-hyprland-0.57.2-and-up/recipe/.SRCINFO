@@ -1,0 +1,15 @@
+pkgbase = hyprfocus-hyprland-0.57.2-and-up
+	pkgdesc = Focus animations (flash, shrink, slide) for Hyprland, pyt0xic's hyprfocus ported to Hyprland 0.57.2 and up
+	pkgver = 2.2.0
+	pkgrel = 1
+	url = https://github.com/brandonpollack23/hyprfocus
+	install = hyprfocus.install
+	arch = x86_64
+	license = BSD-3-Clause
+	depends = hyprland>=0.56.0
+	depends = gcc-libs
+	depends = glibc
+	source = hyprfocus-2.2.0.tar.gz::https://github.com/brandonpollack23/hyprfocus/archive/refs/tags/v2.2.0.tar.gz
+	sha256sums = 94de0c93cb2ba17a68eb8d5ddbc437941ce86998d89e74f9717bf98898019668
+
+pkgname = hyprfocus-hyprland-0.57.2-and-up

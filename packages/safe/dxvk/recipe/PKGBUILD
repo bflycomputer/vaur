@@ -1,8 +1,8 @@
 # Set MAKEPKG_DXVK_MULTILIB to true to enable lib32 package
 
 pkgname=(dxvk)
-pkgver=3.1.1
-pkgrel=1
+pkgver=3.2.1
+pkgrel=2
 pkgdesc="Vulkan-based implementation of D3D8, 9, 10 and 11 for Linux / Wine."
 arch=(x86_64)
 url=https://github.com/doitsujin/dxvk
@@ -22,7 +22,7 @@ source=("git+https://github.com/doitsujin/dxvk.git#tag=v$pkgver"
         "git+https://github.com/doitsujin/libdisplay-info.git"
         "git+https://github.com/doitsujin/dxbc-spirv.git"
         "0001-prefer-system-headers.diff")
-sha256sums=('a186af690b633ca3b14037e56649d1b7135e07d0b53657976330f3ab462b2a6c'
+sha256sums=('08a9c23e1fab157daefcbebecee66707b85e732445590be50a7040f0c32b7f40'
             'SKIP'
             'SKIP'
             'SKIP'
@@ -68,9 +68,9 @@ package_dxvk() {
     optdepends=('sdl2: Use SDL2 WSI driver'
                 'sdl3: Use SDL3 WSI driver'
                 'glfw: Use GLFW WSI driver')
-    meson install -C build-linux --destdir="$pkgdir"
-    meson install -C build-win32 --destdir="$pkgdir"
-    meson install -C build-win64 --destdir="$pkgdir"
+    meson install -C build-linux --destdir="$pkgdir" --skip-subprojects
+    meson install -C build-win32 --destdir="$pkgdir" --skip-subprojects
+    meson install -C build-win64 --destdir="$pkgdir" --skip-subprojects
     find "$pkgdir/usr/lib/dxvk/x64" -type f -name "*.dll" \
         -printf "Stripping %p...\n" \
         -exec x86_64-w64-mingw32-strip {} +
@@ -85,7 +85,7 @@ package_lib32-dxvk() {
     optdepends=('lib32-sdl2: Use SDL2 WSI driver for 32-bit support'
                 'lib32-sdl3: Use SDL3 WSI driver for 32-bit support'
                 'lib32-glfw: Use GLFW WSI driver for 32-bit support')
-    meson install -C build-linux32 --destdir="$pkgdir"
+    meson install -C build-linux32 --destdir="$pkgdir" --skip-subprojects
     rm -rf "$pkgdir/usr/include"
     install -Dm644 -t "$pkgdir/usr/share/licenses/$pkgname" dxvk/LICENSE
 }

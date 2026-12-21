@@ -38,6 +38,7 @@ const INTL_REPLACEMENTS = [
   ['https://platform.minimaxi.com', 'https://platform.minimax.io'],
   ['https://www.minimaxi.com', 'https://www.minimax.io'],
   ['https://code.minimax.cn', 'https://code.minimax.io'],
+  ['wss://code.minimax.cn', 'wss://code.minimax.io'],
   ['https://share.mcode.cn', 'https://share.mcode.io'],
   ['REGION:"cn"', 'REGION:"overseas"'],
   ['NEXT_PUBLIC_LOCALE="zh"', 'NEXT_PUBLIC_LOCALE="en"'],
@@ -96,14 +97,14 @@ function patchIntl(rel, source) {
   }
   // Up to 3.1.11 the Windows installer carried a duplicated region module
   // (webpack module 58291) exporting a1/isOverseas; the overseas build needs
-  // that flag flipped. Minified variable names differ per chunk, so resolve
-  // the export name first. 3.1.12 ships separate per-region installers and has
-  // no such module, in which case the region is asserted on .env.local below.
-  if (out.includes('58291:function')) {
+  // that flag flipped. Since 3.1.12 the region comes from the channel-specific
+  // installer, and 3.1.27 reuses webpack id 58291 for the platform constants
+  // module, so only an a1 export marks the legacy region module.
+  const start = out.indexOf('58291:function');
+  const legacyA1 = start < 0 ? null : out.slice(start, start + 1200).match(/a1:function\(\)\{return (\w+)\}/);
+  if (legacyA1) {
     regionModuleSeen++;
-    const start = out.indexOf('58291:function');
-    const match = out.slice(start, start + 1200).match(/a1:function\(\)\{return (\w+)\}/);
-    if (!match) throw new Error(`a1 export not found in ${rel}`);
+    const match = legacyA1;
     const name = match[1];
     const assign = new RegExp(`(?<![\\w$])${name}=!(\\d)`);
     const found = assign.exec(out.slice(start));
@@ -168,6 +169,41 @@ function patchTray(rel, source) {
   return source.replace(TRAY_ORIGINAL, TRAY_PATCHED);
 }
 
+// 3.1.27 起主进程入口换成 esbuild 打包的 dist/main/bundle/index.cjs，
+// dist/main/modules/tray/index.js 只剩没人加载的源码副本：只改后者的话
+// 运行时仍是上游的 setContextMenu(null)，托盘菜单为空、关闭窗口后无法退出。
+const TRAY_BUNDLE_ORIGINAL = `  t.setContextMenu(null);
+  t.on("click", () => {
+    bringToFront();
+  });
+  t.on("right-click", () => {
+    t.popUpContextMenu(createContextMenu());
+  });`;
+
+const TRAY_BUNDLE_PATCHED = `  if (process.platform === "linux") {
+    t.setContextMenu(createContextMenu());
+    t.on("click", () => {
+      bringToFront();
+    });
+    return;
+  }
+  t.setContextMenu(null);
+  t.on("click", () => {
+    bringToFront();
+  });
+  t.on("right-click", () => {
+    t.popUpContextMenu(createContextMenu());
+  });`;
+
+function patchTrayBundle(rel, source) {
+  const hits = source.split(TRAY_BUNDLE_ORIGINAL).length - 1;
+  if (hits !== 1) {
+    throw new Error(`tray bundle patch point count ${hits} in ${rel}`);
+  }
+  patched++;
+  return source.replace(TRAY_BUNDLE_ORIGINAL, TRAY_BUNDLE_PATCHED);
+}
+
 function main() {
   const { fd, header, dataOffset } = readHeader(asarPath);
   const packed = collectPacked(header);
@@ -184,6 +220,7 @@ function main() {
     if (isPkg) out = patchPackageName(item.rel, source);
     else if (mode === 'intl' && (isEnv || isJs)) out = patchIntl(item.rel, source);
     if (item.rel === 'dist/main/modules/tray/index.js') out = patchTray(item.rel, out);
+    if (item.rel === 'dist/main/bundle/index.cjs') out = patchTrayBundle(item.rel, out);
     if (out !== source) {
       item.patched = Buffer.from(out, 'utf8');
     } else if (mode === 'intl' && isEnv) {
@@ -199,8 +236,15 @@ function main() {
   }
 
   const trayItem = packed.find((i) => i.rel === 'dist/main/modules/tray/index.js');
-  if (!trayItem || !trayItem.patched) {
+  if (trayItem && !trayItem.patched) {
     throw new Error('tray module was not patched (asar layout changed)');
+  }
+
+  // 实际被 electron 加载的入口必须带上托盘补丁，否则托盘菜单又会消失。
+  const mainRel = JSON.parse(pkgItem.patched.toString('utf8')).main.replace(/^\.\//, '');
+  const mainItem = packed.find((i) => i.rel === mainRel);
+  if (!mainItem || !mainItem.patched) {
+    throw new Error(`main entry ${mainRel} was not patched (tray menu would be empty)`);
   }
 
   if (mode === 'intl') {
@@ -210,11 +254,19 @@ function main() {
     const envItem = packed.find((i) => i.rel === '.env.local');
     if (!envItem || !envItem.patched) throw new Error('.env.local missing from the payload');
     const envText = envItem.patched.toString('utf8');
-    if (!envText.includes('https://agent.minimax.io')) {
+    // 3.1.27 的 .env.local 不再列 agent 端点，只保留业务域名、登录与 WebSocket。
+    if (!envText.includes('NEXT_PUBLIC_DOMAIN_URL="https://code.minimax.io"')) {
       throw new Error('.env.local still points at the cn domain');
     }
     if (envText.includes('minimax.cn')) {
       throw new Error('.env.local still references minimax.cn endpoints');
+    }
+    // 3.1.27 dropped the isOverseas export and derives the region from the
+    // build-time REGION constant in every chunk; make sure none survived.
+    const stillCn = packed.filter(
+      (i) => i.patched && i.patched.toString('utf8').includes('REGION:"cn"'));
+    if (stillCn.length) {
+      throw new Error(`REGION:"cn" left in ${stillCn.map((i) => i.rel).join(', ')}`);
     }
   }
 

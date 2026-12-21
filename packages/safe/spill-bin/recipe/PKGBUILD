@@ -1,29 +1,27 @@
 # Maintainer: Yuval Adam <aur@yuv.al>
 pkgname=spill-bin
-pkgver=0.7.5
+pkgver=0.9.2
 pkgrel=1
-pkgdesc='BitTorrent client and daemon with a web interface (prebuilt binary)'
+pkgdesc='BitTorrent engine and daemon for modern swarms (prebuilt binary)'
 arch=('x86_64' 'aarch64')
 url='https://github.com/spillrs/spill'
 license=('Apache-2.0')
-depends=('glibc' 'libgcc')
 provides=("spill=$pkgver")
 conflicts=('spill')
 options=('!strip' '!debug')
 backup=('etc/spill/spill.toml')
 source=("spill-$pkgver-LICENSE::$url/raw/refs/tags/v$pkgver/LICENSE"
-        'spill-system.service' 'spill-user.service' 'spill.sysusers'
-        'spill.toml' 'spill-user.toml')
-source_x86_64=("$url/releases/download/v$pkgver/spill-$pkgver-x86_64-unknown-linux-gnu.tar.gz")
-source_aarch64=("$url/releases/download/v$pkgver/spill-$pkgver-aarch64-unknown-linux-gnu.tar.gz")
+        'spill-system.service' 'spill-user.service' 'spill.sysusers' 'spill.tmpfiles' 'spill.toml')
+source_x86_64=("$url/releases/download/v$pkgver/spill-$pkgver-x86_64-unknown-linux-musl.tar.gz")
+source_aarch64=("$url/releases/download/v$pkgver/spill-$pkgver-aarch64-unknown-linux-musl.tar.gz")
 sha256sums=('cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30'
-            'fb1ad0e724ad411a5a1c7e7b9cbda8d0ea125bdcaac6c05aac0083d4c8701ce3'
-            '5b65f6a5750a05135483e3d6c07ff0fa2396805c1824b7ce6b27d146b5ab16b1'
+            '6338521f958cc4ec924fe1c6ffeff061f2a9ee114466ef3ef8d44f0cb6a16809'
+            '63823c9811430e54479b3283abe9bee1a9b63b059520dfe561c945ab6f81fdea'
             '48eff72045dc86fc4a8ab0e45186aadef232d03a71029e74ac42b272824968e1'
-            '89810c573543fc97c8fba68727f28525a112e69b0262b959e2953e98b8904d31'
-            '04c011998e62b90637c6ee93fba9d235953cdf36b6a9566aad3773adf8e874c8')
-sha256sums_x86_64=('a9a146ee1f41fd584cb824e4d4241de3c834f6ef292fd6cdb4ff95ca7bbb7a49')
-sha256sums_aarch64=('235ce117e0b08a388d9d4d88ddc820b4c4ddc88278bb118d2d91251dfaf940db')
+            'e5cddcf77a8f559c7e391e903902d4a8f3bb73cd6df05cf5f7b6865a4ad63d11'
+            '4f05efc9f70af7a4492e7dff0526d1f7d8eb6f7d8543efba0bfba62e38ac27ec')
+sha256sums_x86_64=('c18d50b5912a1a576809f34eef1530130d82ad5e19e1f5d81ce1ab2eaea0ac8d')
+sha256sums_aarch64=('dea8223812c3fba3cc10f2621d19044bed6b95fe02790ed2885d5641d72d63c7')
 
 package() {
   install -Dm755 spill "$pkgdir/usr/bin/spill"
@@ -31,6 +29,13 @@ package() {
   install -Dm644 "$srcdir/spill-system.service" "$pkgdir/usr/lib/systemd/system/spill.service"
   install -Dm644 "$srcdir/spill-user.service" "$pkgdir/usr/lib/systemd/user/spill.service"
   install -Dm644 "$srcdir/spill.sysusers" "$pkgdir/usr/lib/sysusers.d/spill.conf"
+  install -Dm644 "$srcdir/spill.tmpfiles" "$pkgdir/usr/lib/tmpfiles.d/spill.conf"
   install -Dm644 "$srcdir/spill.toml" "$pkgdir/etc/spill/spill.toml"
-  install -Dm644 "$srcdir/spill-user.toml" "$pkgdir/usr/share/spill/spill-user.toml"
+  install -dm755 \
+    "$pkgdir/usr/share/bash-completion/completions" \
+    "$pkgdir/usr/share/zsh/site-functions" \
+    "$pkgdir/usr/share/fish/vendor_completions.d"
+  ./spill generate-shell-completion bash > "$pkgdir/usr/share/bash-completion/completions/spill"
+  ./spill generate-shell-completion zsh > "$pkgdir/usr/share/zsh/site-functions/_spill"
+  ./spill generate-shell-completion fish > "$pkgdir/usr/share/fish/vendor_completions.d/spill.fish"
 }

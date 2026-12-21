@@ -1,0 +1,40 @@
+#!/bin/bash
+
+DATA_DIR="/var/lib/mikumikubeam"
+USER="mmb"
+GROUP="mmb"
+
+post_install() {
+    # Create user and group if they do not exist
+    getent group "$GROUP" >/dev/null || groupadd -r "$GROUP"
+    getent passwd "$USER" >/dev/null || useradd -r -g "$GROUP" -d "$DATA_DIR" -s /sbin/nologin "$USER"
+
+    # Create data directory (the service's data/ symlink points here)
+    mkdir -p "$DATA_DIR"
+    chown -R "$USER:$GROUP" "$DATA_DIR"
+
+    # Create empty data files if they do not exist
+    touch "$DATA_DIR/proxies.txt" "$DATA_DIR/uas.txt" 2>/dev/null || true
+    chown "$USER:$GROUP" "$DATA_DIR/proxies.txt" "$DATA_DIR/uas.txt" 2>/dev/null || true
+
+    echo ""
+    echo "==> mikumikubeam installed successfully."
+    echo ""
+    echo "  Data directory: $DATA_DIR"
+    echo "  Add proxies: echo 'http://proxy:8080' >> $DATA_DIR/proxies.txt"
+    echo ""
+    echo "  To start the server:"
+    echo "    systemctl enable --now mmb-server"
+    echo ""
+    echo "  Then open http://localhost:3000 in your browser."
+    echo ""
+}
+
+post_upgrade() {
+    post_install
+}
+
+post_remove() {
+    # Do not remove user data or user on package removal
+    :
+}

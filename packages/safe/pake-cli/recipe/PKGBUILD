@@ -1,8 +1,8 @@
 # Maintainer: guglovich <guglovich164@gmail.com>
-# Created with assistance from SubQ Savant 1.4 Free.
+# Created with assistance from DeepSeek V4.1 Flash.
 
 pkgname=pake-cli
-pkgver=3.22.0
+pkgver=3.23.0
 pkgrel=1
 pkgdesc="Turn any webpage into a desktop app with one command (Tauri/Rust-based CLI)"
 arch=('any')
@@ -19,7 +19,7 @@ options=('!debug')
 _pkgname=pake-cli
 
 source=("https://registry.npmjs.org/${_pkgname}/-/${_pkgname}-${pkgver}.tgz")
-b2sums=('e3693bda0965a080180452d86837926e1af804ba5dcb5b159084af6bc1e32fb09cc0da9572e29ef8d05e9bcd17b245b0fea88af3259f5ac5e1decb7727be3757')
+b2sums=('9f21afc76561214b789e8fd4258da9ed3cbdd7309e87094099f11382bc9b69a232643fee258208e6edbb3a59ba3c6d731bb95369d4a049048202c24fea283368')
 
 prepare() {
     bsdtar -xf "${_pkgname}-${pkgver}.tgz"
@@ -78,8 +78,13 @@ _usr_ver=$(node -p "require('$PAKE_USER_DIR/package.json').version" 2>/dev/null)
 
 if [[ "$_sys_ver" != "$_usr_ver" ]]; then
     echo "pake-cli: updating working directory to version $_sys_ver ..."
-    rm -rf "$PAKE_USER_DIR"
-    cp -r "$PAKE_SYS_DIR" "$PAKE_USER_DIR"
+    # do not rm -rf the whole user dir: only refresh the files owned by the
+    # package, leaving anything else the user keeps there untouched
+    mkdir -p "$PAKE_USER_DIR"
+    cp -r "$PAKE_SYS_DIR/dist"      "$PAKE_USER_DIR/dist"
+    cp -r "$PAKE_SYS_DIR/src-tauri" "$PAKE_USER_DIR/src-tauri"
+    cp -r "$PAKE_SYS_DIR/node_modules" "$PAKE_USER_DIR/node_modules"
+    cp "$PAKE_SYS_DIR/package.json" "$PAKE_USER_DIR/package.json"
 
     # Fix: D-Bus identifier segments must not start with a digit.
     # pake generates identifiers like com.pake.9fd638 which causes a panic.

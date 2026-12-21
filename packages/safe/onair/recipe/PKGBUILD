@@ -1,7 +1,7 @@
 # Maintainer: SteamedFish <steamedfish@hotmail.com>
 
 pkgname=onair
-pkgver=5.2
+pkgver=5.3
 pkgrel=1
 pkgdesc="SDR receiver for digital TV (DVB-T/T2, DVB-S/S2, ATSC), DAB+, FM, DRM, ADS-B, GNSS and DMR"
 arch=('x86_64' 'aarch64')
@@ -34,6 +34,7 @@ optdepends=('codec2: FreeDV and M17 speech (dlopened at run time, searched in /u
             'onair-avsplus: AVS+ (Guangdian) video for Chinese DTMB TV, decoded natively (dlopened at run time)'
             'faad2: HE-AAC SBR/PS decoding for DAB/DAB+ (dlopened at run time)'
             'libfdk-aac: xHE-AAC (USAC) decoding for DRM (dlopened at run time)'
+            'libxaac-git: Ittiam libxaac USAC decoder for DRM xHE-AAC (dlopened at run time; tried before libfdk-aac; AUR only, no stable package)'
             'liblc3: Auracast (Bluetooth LE Audio broadcast) sound (dlopened at run time)'
             'wireshark-qt: View > Wireshark output (pcapng files and the onair-extcap live capture)'
             'wireshark-cli: tshark, the same Wireshark output without the GUI'
@@ -41,6 +42,7 @@ optdepends=('codec2: FreeDV and M17 speech (dlopened at run time, searched in /u
             'libpulse: PulseAudio audio output (dlopened at run time)'
             'jack2: JACK audio output (dlopened at run time; pipewire-jack also provides it)'
             'lame: MP3 recording (dlopened at run time)'
+            'exhale: xHE-AAC encoder for DRM transmit (dlopened at run time; the exhale library or the exhale program on PATH; AUR only, no stable package)'
             'vulkan-icd-loader: GPU-accelerated LDPC decoding (dlopened at run time)'
             'rtl-sdr: native RTL-SDR driver (dlopened at run time)'
             'airspy: native Airspy driver (dlopened at run time)'
@@ -54,7 +56,7 @@ optdepends=('codec2: FreeDV and M17 speech (dlopened at run time, searched in /u
             'libsecret: store credentials for the plugin store (dlopened at run time)')
 conflicts=('onair-bin')
 source=("$pkgname-$pkgver.tar.gz::https://github.com/adswill/OnAir/archive/refs/tags/v$pkgver.tar.gz")
-sha256sums=('af1595b8507440e54663f2da5470380673ae2bd7fe85efe78231013b0fa49573')
+sha256sums=('29d2206b9c082f6fb58f0aaa964b539ae06af1bebc02fdfa3182bc47df506525')
 
 prepare() {
     # 5.1 changed the GitHub archive top-level directory from
@@ -77,9 +79,12 @@ prepare() {
     local src="OnAir-$pkgver"
     # 5.1 crash: ui2_shell modeList() builds std::string from tr(m.sub);
     # four built-in modes leave sub null, so guard it (the new UI aborts with
-    # "basic_string: construction from null is not valid").
-    sed -i 's/const std::string subFull = hid ? std::string() : std::string(tr(m.sub));/const std::string subFull = (hid || !m.sub) ? std::string() : std::string(tr(m.sub));/' "$src/app/ui/ui2_shell.cpp"
-    grep -qF 'const std::string subFull = (hid || !m.sub)' "$src/app/ui/ui2_shell.cpp" || return 1
+    # "basic_string: construction from null is not valid"). 5.3 rewrote the
+    # interface and removed that line, so only patch it when it is present.
+    if grep -qF 'const std::string subFull = hid ? std::string() : std::string(tr(m.sub));' "$src/app/ui/ui2_shell.cpp"; then
+        sed -i 's/const std::string subFull = hid ? std::string() : std::string(tr(m.sub));/const std::string subFull = (hid || !m.sub) ? std::string() : std::string(tr(m.sub));/' "$src/app/ui/ui2_shell.cpp"
+        grep -qF 'const std::string subFull = (hid || !m.sub)' "$src/app/ui/ui2_shell.cpp" || return 1
+    fi
     grep -rq 'install-udev-rules' "$src/app" "$src/core" --include='*.cpp' --include='*.h' || {
         echo 'onair: no dangling udev-script hints found, nothing to rewrite'
         return 0

@@ -1,11 +1,12 @@
 pkgbase = i386-elf-gdb
 	pkgdesc = GNU debugger crosscompiled for i386 development
 	pkgver = 18.1
-	pkgrel = 1
+	pkgrel = 2
 	url = https://www.gnu.org/software/gdb
 	arch = x86_64
 	groups = i386-elf-toolchain
 	license = GPL-3.0-or-later
+	checkdepends = dejagnu
 	makedepends = gmp
 	makedepends = mpfr
 	depends = xz

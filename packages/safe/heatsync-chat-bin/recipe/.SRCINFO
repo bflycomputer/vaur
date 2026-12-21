@@ -1,6 +1,6 @@
 pkgbase = heatsync-chat-bin
 	pkgdesc = twitch, kick and youtube chat in one native window, with heatsync emotes (prebuilt release)
-	pkgver = 0.4.70
+	pkgver = 0.4.76
 	pkgrel = 1
 	url = https://github.com/mellen9999/heatsync-chat
 	arch = x86_64
@@ -10,22 +10,28 @@ pkgbase = heatsync-chat-bin
 	depends = fontconfig
 	depends = libxkbcommon
 	depends = wayland
+	depends = libx11
+	depends = libxcb
+	depends = libxcursor
+	depends = libxi
+	depends = libxkbcommon-x11
+	depends = ca-certificates
+	depends = ttf-font
 	optdepends = libnotify: desktop notification on an @mention
 	optdepends = xdg-utils: open the login page and links
 	optdepends = zenity: file dialog for uploads
 	optdepends = wl-clipboard: copy and paste on wayland
 	optdepends = xclip: copy and paste on x11
-	optdepends = libx11: x11 sessions
 	optdepends = mpv: video links play in their own window
 	optdepends = yt-dlp: lets mpv play youtube and clip links
 	optdepends = pipewire: the mention sound (paplay or aplay work too)
-	provides = heatsync-chat=0.4.70
+	provides = heatsync-chat=0.4.76
 	conflicts = heatsync-chat
 	options = !strip
 	options = !debug
-	source_x86_64 = heatsync-chat-0.4.70-x86_64.tar.gz::https://github.com/mellen9999/heatsync-chat/releases/download/v0.4.70/heatsync-chat-x86_64-linux.tar.gz
-	sha256sums_x86_64 = 03091ef71209e42a1f46f45fd4200f7161776aab45229799762edf7062b5ea17
-	source_aarch64 = heatsync-chat-0.4.70-aarch64.tar.gz::https://github.com/mellen9999/heatsync-chat/releases/download/v0.4.70/heatsync-chat-aarch64-linux.tar.gz
-	sha256sums_aarch64 = 900a8968548f47abd61b0e99afcae148eb307e4944f73f4a07bf171ceac1a596
+	source_x86_64 = heatsync-chat-0.4.76-x86_64.tar.gz::https://github.com/mellen9999/heatsync-chat/releases/download/v0.4.76/heatsync-chat-x86_64-linux.tar.gz
+	sha256sums_x86_64 = c4182699e50447886fa28312bbdba2b5703c99452fd4629d3bf509f494c085b7
+	source_aarch64 = heatsync-chat-0.4.76-aarch64.tar.gz::https://github.com/mellen9999/heatsync-chat/releases/download/v0.4.76/heatsync-chat-aarch64-linux.tar.gz
+	sha256sums_aarch64 = f829b0ea83f5ba2d3a11fbeeedd4fb4bd5119fc6a2377387a411b63444114167
 
 pkgname = heatsync-chat-bin

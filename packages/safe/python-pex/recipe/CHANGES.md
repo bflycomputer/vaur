@@ -1,5 +1,26 @@
 # Release Notes
 
+## 2.109.4
+
+This release improves performance of operations on `--style universal` locks.
+
+* Cache compatible Python versions per requires_python. (#3370)
+
+## 2.109.3
+
+This release fixes resoution of VCS requirements with a subdirectory from `--lock`s created with
+`--no-avoid-downloads`.
+
+* Fix `--lock` resolve VCS subdirectory handling. (#3367)
+
+## 2.109.2
+
+This release fixes `--style universal` locks with `CPython[free-threaded]` (`CPython+t`) or
+`CPython[gil]` (`CPython-t`) interpreter constraints. Previously, such locks rejected all `cp`
+wheels, leaving only `py` wheels and sdists.
+
+* Fix universal locks for `CPython{+,-}t` ICs. (#3360)
+
 ## 2.109.1
 
 This release fixes lock artifact hashing for indexes that do not serve artifact hash metadata.

@@ -1,0 +1,23 @@
+pkgbase = dbased-bin
+	pkgdesc = Clean Libadwaita GUI Database Client for MySQL and PostgreSQL (prebuilt binary)
+	pkgver = 0.3.5
+	pkgrel = 1
+	url = https://github.com/tsndr/dbased
+	arch = x86_64
+	license = MIT
+	depends = gcc-libs
+	depends = glib2
+	depends = glibc
+	depends = gtk4
+	depends = gtksourceview5
+	depends = hicolor-icon-theme
+	depends = libadwaita
+	depends = pango
+	provides = dbased
+	conflicts = dbased
+	options = !strip
+	options = !debug
+	source = dbased-0.3.5-linux-x86_64.tar.gz::https://github.com/tsndr/dbased/releases/download/v0.3.5/dbased-0.3.5-linux-x86_64.tar.gz
+	sha256sums = 3d1a1529c9c00d7bf1973911c538a526fce876f3b7a57e7b5e14163023ef0280
+
+pkgname = dbased-bin

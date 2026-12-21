@@ -3,13 +3,13 @@
 
 pkgname='openwebrx-plus'
 _pkgname='openwebrx'
-pkgver=1.2.133
+pkgver=1.2.134
 pkgrel=1
 pkgdesc='Open source, multi-user SDR receiver software with a web interface'
 arch=('any')
 url='https://luarvique.github.io/ppa/'
 license=('AGPL-3.0-only')
-depends=('python-csdr-luarvique>=0.18.43' 'rtl-sdr' 'owrx_connector-luarvique' 'python-setuptools')
+depends=('python-csdr-luarvique>=0.18.45' 'rtl-sdr' 'owrx_connector-luarvique' 'python-setuptools')
 backup=('etc/openwebrx/openwebrx.conf' 'etc/openwebrx/bands.json' 'etc/openwebrx/bands-r1.json' 'etc/openwebrx/bands-r2.json' 'etc/openwebrx/bands-r3.json' 'etc/openwebrx/bookmarks.txt')
 makedepends=('python-distutils-extra')
 install="${pkgname}".install
@@ -38,7 +38,7 @@ optdepends=(
     'mbelib: Voice codecs for P25, ProVoice, Half Rate'
     'redsea: decode RDS information from FM broadcasts'
     'python-csdr-eti: decode DAB broadcast signals'
-    'dablin: decode DAB broadcast signals'
+    'dablin>=1.16: decode DAB broadcast signals'
     'satdump: receive weather satellite transmissions'
     'nrsc5: decode HDRadio broadcasts'
     'csdr-skimmer: decode multiple CW signals at once'
@@ -84,7 +84,7 @@ source=(
     'openwebrx-plus.sysusers'
     'openwebrx-plus.tmpfiles'
 )
-sha256sums=('3eb81719fe627cacaa341f432bc25f9f393af10d3a7dbe8381e518c6fa24dee9'
+sha256sums=('ac1f269fafd7856740edc08daeaad85e9e3fd68b4531c7608db2175db10b9dc6'
             '4f618a2fd96bca7359a6d52a0ae996d08ab30d94d9d2717f1e353f2296ee0fd7'
             'eea488bd3f4c76b46bffbf3c88691818f93ad73db98c18659856d1690b0deade')
 provides=('openwebrx')

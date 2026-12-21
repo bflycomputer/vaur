@@ -2,7 +2,7 @@
 
 pkgname=catpaw-cn
 pkgver=2026.1127.1736
-pkgrel=1
+pkgrel=2
 _electron=42.11.2
 _node=24.18.0
 _python=3.12.13
@@ -54,6 +54,7 @@ source=(
   'catpaw-cn.sh'
   'catpaw-moon.desktop'
   'catpaw-moon-16.png'
+  'catpaw-moon-22.png'
   'catpaw-moon-24.png'
   'catpaw-moon-32.png'
   'catpaw-moon-48.png'
@@ -63,11 +64,11 @@ source=(
   'catpaw-moon-512.png'
   'DISCLAIMER'
   'LICENSE.port-scripts'
+  'innoextract-linux-amd64::https://github.com/crazy-max/innoextract/releases/download/v1.13.0/innoextract-linux-amd64'
   # innoextract: upstream (dscharrer) stopped at 1.9 and cannot read Inno Setup
   # 6.4 installers; Arch only packages 1.9. crazy-max publishes static Linux
   # builds of the updated fork: version-pinned, sha256-verified, build-time
   # only (never shipped in the package).
-  'innoextract-linux-amd64::https://github.com/crazy-max/innoextract/releases/download/v1.13.0/innoextract-linux-amd64'
 )
 sha256sums=(
   '702baad7815bf2fe0ec6454bee5518efa3af0924b9619f36c8ea94d8d1ef6fa6'
@@ -90,18 +91,19 @@ sha256sums=(
   '1e02acd06fef28c78c33bf84717bd860abda1e374dce495cd20f7b0b8f283938'
   'c052136557d699398f3c4903f37279463e2ff9dc5bc370d15c8ac99149af28c0'
   'ef50b80ae1d55a5f48c94db21cf74c3543723af4e89f85eb9d80c0900b1efdf1'
-  'f3e0d720d575cb6521f639754157d86b7aed60b993bc62708b99ac37ae8e1248'
-  'ffa303d2f54724e538f4696cc7e108d7b73c254e92250f1cd2a0ac583aee22a6'
+  '9eb7f3d3ba2dcf298d520c5d7e626e10823196d8a8dc87e1f4e2e6e6f04a57df'
+  '8ec40b8b888a19fe3736ac709f8a827d59ec76ddcec4e384eec113cecdf6715c'
   '5a7bc6a574ef7ac498c45b4e81132ac769ec7c7235b7125e705d8e14764d9367'
   '88167f36a093afafaa9fd385b8f5ac9ea3486c4d1b70091ff658adaacaeb6974'
-  '0e7405c818c498abe113c7e0acd8e2a6d451d5ad2d1d54475eb1dc5be38e0949'
-  '294fa22865db306ccdd93fe649644b675a09d59d537ea9d23ebbf35bbff84d50'
-  '729b0e4b129d5547ddced8b5420bd2d9ee21b7fa07f8d15ba8909d8f38f9dc05'
-  '687f69c7464a4cd8216bd4243a216f8674cf5ff9618d3abea09ce951b02ca391'
-  '3e1ba260cd50ad1d3c7c26987b2153c9d94858400d5d09c0a0d6651ad13fd1e3'
-  '919134d4b0f960789dcae39cf82e9f91ef2674e8715e164942b56ae55522e13a'
-  '5ca71e98b41dd4728ef1bd10e173d3a5998552eddac23fecb194ce93433f659a'
-  'e193aa185a22a2868ed53f898e5aff1330f6d0cfee48a0e144eb192ab30afcad'
+  '9b97ba8c2e6f5dfb70e986155ee8ecdc0b6221728cdf5d8ca2baba13a738f1d3'
+  '45286e238554e7a63136b2195a996a43d9318aaf72ccc0da6c375f71201ff132'
+  '60e4f83e760ccaf43362d7a2754e63c2ea5048830a9c4a02e90eb9c438a24465'
+  '9363b199706de4abc33a03889700da119eea9e2589367b589814e4a720904bed'
+  '909041f824afdb0ee0b3f9dd05634c575390b770ba82a776151a5a87b3cc7064'
+  '12b2771e0e3a0e40b0ac79c97e4616bcde0a5abef804ff35cd2122d4106ceab5'
+  '974175c6ae57d08463331e0a71703f8bfcec6340a71476bb0d49671bbc4cd175'
+  '64765752004b93ed7e06ff9d5aa9b1b93a5ce4a703c43ec7ab542712809fcd44'
+  'f8bfd652177733bebb73fa9c8c8ad4c4333c8f26c831202525e6b642fbbe1f83'
   '8a8c57d9a0ca52cbf9a124410d2615fbdb5942d8239d5da15f26e3d01909d06d'
   'ff3fd1025ab5883825f6bf3f062a05bce6478acba8b75d305664096167241f42'
   'c898db2ecc282ff8d943e9868d03dd6f1fc6069ddd40430341b211f93826b360'
@@ -169,7 +171,7 @@ package() {
     "$pkgdir/usr/share/applications/catpaw-moon.desktop"
 
   local size
-  for size in 16 24 32 48 64 128 256 512; do
+  for size in 16 22 24 32 48 64 128 256 512; do
     install -Dm644 "$srcdir/catpaw-moon-${size}.png" \
       "$pkgdir/usr/share/icons/hicolor/${size}x${size}/apps/catpaw-moon.png"
   done

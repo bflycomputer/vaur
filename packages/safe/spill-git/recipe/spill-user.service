@@ -1,14 +1,19 @@
 [Unit]
-Description=spill BitTorrent daemon
+Description=spill torrent daemon
 
 [Service]
-Type=exec
-ExecStart=/usr/bin/spill serve --config /usr/share/spill/spill-user.toml
-UMask=0077
+Type=notify
+StandardOutput=journal
+StandardError=journal
+SyslogIdentifier=spill
+SyslogLevelPrefix=true
+ExecStart=/usr/bin/spill serve
 Restart=on-failure
 RestartSec=10s
 TimeoutStopSec=120s
+KillSignal=SIGTERM
 NoNewPrivileges=yes
+MemoryAccounting=true
 
 [Install]
 WantedBy=default.target

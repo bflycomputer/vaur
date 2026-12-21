@@ -1,0 +1,24 @@
+pkgbase = cs-firewall-bouncer
+	pkgdesc = Use the CrowdSec API to create a dynamic blocklist used by supported firewalls.
+	pkgver = 0.0.38
+	pkgrel = 2
+	url = https://github.com/crowdsecurity/cs-firewall-bouncer
+	install = cs-firewall-bouncer.install
+	arch = any
+	license = MIT
+	makedepends = libnewt
+	makedepends = go
+	depends = crowdsec
+	depends = ipset
+	optdepends = iptables: Linux kernel packet control tool
+	optdepends = nftables: netfilter tables userspace tools
+	provides = cs-firewall-bouncer
+	provides = crowdsec-firewall-bouncer
+	source = cs-firewall-bouncer-0.0.38-source.tgz::https://github.com/crowdsecurity/cs-firewall-bouncer/archive/refs/tags/v0.0.38.tar.gz
+	source = cs-firewall-bouncer.install
+	source = install.sh.patch
+	sha256sums = da89f16986ce8e82c4479a1cca82274546dfcc8d4859d282d1e0c8ca7a321296
+	sha256sums = 888766a76d28c7e9bc8ccfa26fd2c6f7904d4cbb1abd52a8c02de39f35117263
+	sha256sums = ba497cc11b456853604dcf38492580369f9557550944acaa56b0a99fc3028800
+
+pkgname = cs-firewall-bouncer

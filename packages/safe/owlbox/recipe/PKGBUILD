@@ -1,7 +1,7 @@
 # Maintainer: Jonathan Lahav <j.lahav@gmail.com>
 
 pkgname=owlbox
-pkgver=0.10.0
+pkgver=0.12.0
 pkgrel=1
 pkgdesc="Stacking Wayland compositor based on Openbox, compatible with its config and themes (not Openbox itself)"
 arch=('x86_64' 'aarch64')
@@ -15,13 +15,13 @@ optdepends=('xorg-xwayland: X applications'
             'xdg-desktop-portal-wlr: screenshots and screen sharing'
             'wireplumber: screen sharing (connects the streams)'
             'xdg-desktop-portal-gtk: file choosers and other portals'
-            'python-gobject: owlbox Settings'
-            'gtk4: owlbox Settings'
+            'python-gobject: Owlbox Settings'
+            'gtk4: Owlbox Settings'
             'foot: a terminal emulator (or any other, set TERMINAL)'
             'grim: screenshots (Print Screen)'
             'slurp: screenshots of an area'
             'wl-clipboard: screenshots copied to the clipboard'
-            "libpulse: the volume keys and owlbox Settings' Sound page (pactl)"
+            "libpulse: the volume keys and Owlbox Settings' Sound page (pactl)"
             'playerctl: the media keys'
             "brightnessctl: the brightness keys (a laptop's screen)"
             'ddcutil: the brightness of external monitors'
@@ -31,14 +31,13 @@ optdepends=('xorg-xwayland: X applications'
             'swaybg: a wallpaper'
             'waybar: the panels (see /usr/share/owlbox/examples)'
             'fuzzel: the launcher tapping Super shows'
-            'fcitx5: input methods'
-            'openbox: more themes')
+            'fcitx5: input methods')
 backup=('etc/xdg/owlbox/rc.xml' 'etc/xdg/owlbox/menu.xml'
         'etc/xdg/owlbox/autostart' 'etc/xdg/owlbox/environment')
-# owbox-git built owlbox's files from r43 until it was pinned
-conflicts=('owbox-git>=0.9.0.r43')
+# owlbox's old name, to be removed in March 2027
+conflicts=('owbox' 'owbox-git')
 source=("$pkgname-$pkgver.tar.gz::$url/archive/refs/tags/v$pkgver.tar.gz")
-sha256sums=('f105482dec65374a8305580681b14346ea50e345e26b322c67399107c3533b1b')
+sha256sums=('5862667a235c6e0561dc974a066c5439351f0b477b54d2ecc95f17cfbfba307b')
 
 build() {
   arch-meson "$pkgname-$pkgver" "$pkgname-$pkgver/build"

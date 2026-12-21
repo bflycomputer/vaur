@@ -1,0 +1,15 @@
+pkgbase = fwbridge-bin
+	pkgdesc = Prebuilt OEM Windows BIOS/UEFI package bridge for fwupd and UEFI Capsule-on-Disk
+	pkgver = 0.2.0
+	pkgrel = 1
+	url = https://github.com/gimgiwer/fwbridge
+	arch = x86_64
+	license = GPL-3.0-or-later
+	depends = glibc
+	provides = fwbridge
+	conflicts = fwbridge
+	conflicts = fwbridge-git
+	source = fwbridge-bin-0.2.0.tar.gz::https://github.com/gimgiwer/fwbridge/releases/download/v0.2.0/fwbridge-v0.2.0-x86_64-unknown-linux-gnu.tar.gz
+	sha256sums = f34dd6b42ebc8a6c578b7a2bdcf5409ca6ed35a513bcbeede45a1e8fc2df8da6
+
+pkgname = fwbridge-bin

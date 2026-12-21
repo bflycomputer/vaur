@@ -3,7 +3,7 @@
 _libadwaita_support=1
 
 pkgname=darkly-gtk-git
-pkgver=r17.cc2d8bb
+pkgver=r38.60836b8
 pkgrel=1
 pkgdesc="Darkly GTK theme"
 arch=('any')
@@ -14,6 +14,7 @@ makedepends=('git' 'sassc')
 conflicts=('darkly-gtk')
 source=("${pkgname}::git+https://github.com/wrymt/darkly-gtk.git")
 sha256sums=('SKIP')
+install=darkly-gtk-git.install
 
 pkgver() {
     cd "$pkgname"

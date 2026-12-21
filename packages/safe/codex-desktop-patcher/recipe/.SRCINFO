@@ -1,0 +1,18 @@
+pkgbase = codex-desktop-patcher
+	pkgdesc = ASAR patcher for Linux Codex Desktop (Fast mode and codex-lb dictation)
+	pkgver = 2026.12.19
+	pkgrel = 7
+	url = https://github.com/gimgiwer/codex-desktop-patcher
+	install = codex-desktop-patcher.install
+	arch = any
+	license = GPL-3.0-or-later
+	checkdepends = python-pytest
+	depends = python
+	optdepends = chatgpt-desktop: target Codex Desktop installation
+	provides = codex-desktop-patcher
+	conflicts = codex-desktop-patcher-bin
+	conflicts = codex-desktop-patcher-git
+	source = codex-desktop-patcher-2026.12.19.tar.gz::https://github.com/gimgiwer/codex-desktop-patcher/archive/refs/tags/v2026.12.19.tar.gz
+	sha256sums = d6b121b19327895c1d4d9cfd3f796895ce3d793e2343e969610a19d23892b1fc
+
+pkgname = codex-desktop-patcher

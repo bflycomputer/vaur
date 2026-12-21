@@ -5,7 +5,7 @@
 # and regenerate .SRCINFO.
 
 pkgname=ajazz-ak870-keyboard-driver
-pkgver=1.0.3
+pkgver=1.0.5
 pkgrel=1
 pkgdesc="AJAZZ AK870 RGB Keyboard Driver — control panel for the AK870 / AKM870 MAX keyboard and LCD"
 arch=('any')
@@ -18,7 +18,7 @@ optdepends=('python-pillow: LCD image and GIF upload'
             'chromium: browser-window fallback (ak870 desktop)')
 install="$pkgname.install"
 source=("$pkgname-$pkgver.tar.gz::https://github.com/$_github/$_repo/archive/refs/tags/v$pkgver.tar.gz")
-sha256sums=('22f4a1612664a21078b842b0d3ee0bb894f98a0bbc0960dfcff58f0b40569401')
+sha256sums=('38eacece8927c69b4bab23e8842911e06c1625251488bed596aa6eb79ce7553a')
 
 check() {
   cd "$_repo-$pkgver"

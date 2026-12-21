@@ -1,0 +1,21 @@
+pkgbase = warpr-bin
+	pkgdesc = Keyboard pointer control for wlroots Wayland compositors, after warpd (prebuilt)
+	pkgver = 0.2.0
+	pkgrel = 1
+	url = https://github.com/araaha/warpr
+	arch = x86_64
+	arch = aarch64
+	license = GPL-3.0-or-later
+	depends = gcc-libs
+	depends = glibc
+	depends = libxkbcommon
+	optdepends = grim: take the picture in screenshot mode
+	optdepends = libnotify: announce a screenshot
+	provides = warpr
+	conflicts = warpr
+	source_x86_64 = https://github.com/araaha/warpr/releases/download/v0.2.0/warpr-0.2.0-x86_64-linux.tar.gz
+	sha256sums_x86_64 = 0d1bca9c3149d8bd5042b17012b7c52d0e6976d65cd8bc501ca85a8700c73d21
+	source_aarch64 = https://github.com/araaha/warpr/releases/download/v0.2.0/warpr-0.2.0-aarch64-linux.tar.gz
+	sha256sums_aarch64 = f14836905db348d3158b4c4aca177975dc4001f8492f6e86049737d00e895508
+
+pkgname = warpr-bin

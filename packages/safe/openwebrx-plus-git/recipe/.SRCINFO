@@ -1,6 +1,6 @@
 pkgbase = openwebrx-plus-git
 	pkgdesc = Open source, multi-user SDR receiver software with a web interface
-	pkgver = 1.2.133.r0.g9bfc9212
+	pkgver = 1.2.134.r0.gec5b4d81
 	pkgrel = 1
 	url = https://luarvique.github.io/ppa/
 	install = openwebrx-plus.install
@@ -8,7 +8,7 @@ pkgbase = openwebrx-plus-git
 	license = AGPL-3.0-only
 	makedepends = git
 	makedepends = python-distutils-extra
-	depends = python-csdr-luarvique>=0.18.43
+	depends = python-csdr-luarvique>=0.18.45
 	depends = rtl-sdr
 	depends = owrx_connector-luarvique
 	depends = python-setuptools
@@ -35,7 +35,7 @@ pkgbase = openwebrx-plus-git
 	optdepends = mbelib: Voice codecs for P25, ProVoice, Half Rate
 	optdepends = redsea: decode RDS information from FM broadcasts
 	optdepends = python-csdr-eti: decode DAB broadcast signals
-	optdepends = dablin: decode DAB broadcast signals
+	optdepends = dablin>=1.16: decode DAB broadcast signals
 	optdepends = satdump: receive weather satellite transmissions
 	optdepends = nrsc5: decode HDRadio broadcasts
 	optdepends = csdr-skimmer: decode multiple CW signals at once

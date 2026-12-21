@@ -6,7 +6,7 @@ _appname=${_gitname}
 pkgname=${_appname}-bin
 pkgdesc="A quick simple editor for your needs. Aims to be smooth like butter when opening large files."
 
-pkgver=0.11.20
+pkgver=0.11.25
 pkgrel=1
 _gitversion=v${pkgver}
 
@@ -20,31 +20,34 @@ url=${_ghurl}
 license=('Apache-2.0')
 
 provides=("${_appname}")
-conflicts=("${_appname}")
-depends=('glibc' 'libgcc')
+conflicts=("${pkgname%-bin}")
 
-options=(!strip)
+options=('!strip')
 
-source_x86_64=("${_appname}-${arch[0]}-${pkgver}.tgz::${_ghurl}/releases/download/${_gitversion}/${_appname}-${pkgver}-${_barch[0]}.tar.gz")
-sha256sums_x86_64=('cbfdd911e19c8b53151cd162827df94cc29010f069305305b149fbb77be0741b')
+source_x86_64=("${_appname}-${arch[0]}-${pkgver}.tgz::${_ghurl}/releases/download/${_gitversion}/${_appname}-${pkgver}-${_barch[0]}.tar.gz"
+			   "${_appname}-language-pack-${arch[0]}-${pkgver}.tgz::${_ghurl}/releases/download/${_gitversion}/${_appname}-language-pack-${pkgver}-${_barch[0]}.tar.gz")
+sha256sums_x86_64=('26fd07fc6718c1cd2e8be9e8a352ad8f5589f3ad2eff6ce4c242c1036b1b7de8'
+                   '651d20530360615a280edabcd042503cc55d9fa99cc1c2323af22c32f14f5096')
 
 
 case ${CARCH} in
-  ${arch[0]})
-    _CARCH=${_barch[0]}
-    ;;
-
-  ${arch[1]})
-    _CARCH=${_barch[1]}
-    ;;
+	${arch[0]})
+		_CARCH=${_barch[0]}
+	;;
 esac
+
+prepare() {
+	cd "${srcdir}/" || exit
+
+	rsync -a --remove-source-files grammars ${_appname}-${pkgver}-${_CARCH}/share/${_appname}/ && rmdir grammars
+}
 
 build() {
 	cd "${srcdir}/${_appname}-${pkgver}-${_CARCH}/" || exit
 
-	./${_appname} do completions bash > ${_appname}.bash
-	./${_appname} do completions zsh > ${_appname}.zsh
-	./${_appname} do completions fish > ${_appname}.fish
+	./${_appname} completions bash > ${_appname}.bash
+	./${_appname} completions zsh > ${_appname}.zsh
+	./${_appname} completions fish > ${_appname}.fish
 }
 
 package() {

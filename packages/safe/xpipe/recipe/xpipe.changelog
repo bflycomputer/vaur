@@ -1,7 +1,9 @@
-- Multi identities and mode identities no longer inherit the access restrictions of their contained identities, as this could lock out every other user from them in shared vaults. This will be handled properly in a follow-up update
-- Fix git vault initialization failing or using a parent repository when the .git directory was broken, e.g. after a crash
-- Fix git vault initialization failing when a previous git operation left a config lock behind
-- Fix Tailscale connections failing when logged out instead of showing the login dialog
-- Fix MCP file transfers hiding the actual read error when a file could not be read completely
-- Fix refreshing an entry failing when it was removed during the refresh
-- Fix possible errors in the file browser when tabs were opened or closed in the background
+- Add support for the Antigravity CLI as an agent
+- Docked sessions of the integrated Windows RDP client can now be switched to fullscreen with a new button in the remote desktop window
+- The sidebar is now located on the left side by default. Existing users are asked once on startup where they want it
+- Fix RDP connections through PAM proxies with composite usernames were split into a domain and username
+- Fix dialogs of a fullscreen RDP session bringing the remote desktop window in front of the session
+- Fix docked RDP sessions briefly showing white areas while repainting
+- Fix the Windows SSH key file permission fix failing for accounts where the username could not be resolved, e.g. Entra ID accounts
+- Fix GitHub Copilot CLI failing to launch when its settings could not be changed, e.g. with older versions
+- Fix waiting for shell output using a full CPU core, which could freeze startup on systems with few cores

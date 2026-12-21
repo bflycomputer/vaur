@@ -29,14 +29,14 @@ TOOLS="${TOOLS:-$ROOT}"   # port sources live next to build.sh (AUR keeps the re
 WORK="$ROOT/work"
 OUT="$ROOT/dist/xtool-studio"
 
-APP_VER="${APP_VER:-1.9.11}"
+APP_VER="${APP_VER:-1.11.9}"
 ELECTRON_VER="${ELECTRON_VER:-}"   # empty: auto-detected from the payload's `version`
 INSTALLER="${INSTALLER:-$ROOT/xTool-Studio-x64-${APP_VER}.exe}"
-INSTALLER_URL="${INSTALLER_URL:-https://storage.atomm.com/efficacy/atomm-package/packages/109/afffecbb-38d7-40ed-8bba-7e7acee5c18c/xTool-Studio-x64-${APP_VER}.exe}"
+INSTALLER_URL="${INSTALLER_URL:-https://storage.atomm.com/efficacy/atomm-package/packages/109/584a8bb9-accb-49a1-8299-34e9dacf53bf/xTool-Studio-x64-${APP_VER}.exe}"
 VERSION_HISTORY_URL="${VERSION_HISTORY_URL:-https://support.xtool.com/article/2419}"
 
 # Native modules whose Linux prebuilds are published on the public npm registry.
-USB_VER="${USB_VER:-2.18.0}"
+USB_VER="${USB_VER:-2.19.1}"
 SERIALPORT_BINDINGS_VER="${SERIALPORT_BINDINGS_VER:-13.0.0}"
 
 log() { printf '\n\033[1;36m==> %s\033[0m\n' "$*"; }
@@ -45,10 +45,20 @@ die() { printf '\n\033[1;31mERROR: %s\033[0m\n' "$*" >&2; exit 1; }
 if [ "${1:-}" = "--check" ]; then
 	log "Checking the upstream version history ($VERSION_HISTORY_URL)"
 	python3 - "$APP_VER" "$VERSION_HISTORY_URL" <<'PY'
-import re, sys, urllib.request
+import re, subprocess, sys, urllib.request
 
 local, url = sys.argv[1], sys.argv[2]
-html = urllib.request.urlopen(url, timeout=30).read().decode("utf-8", "replace")
+# support.xtool.com sits behind Cloudflare and rejects the default urllib UA
+UA = ("Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 "
+      "(KHTML, like Gecko) Chrome/140.0 Safari/537.36")
+try:
+    html = subprocess.run(
+        ["curl", "-sL", "--max-time", "40", "-A", UA, url],
+        capture_output=True, text=True, check=True).stdout
+except (OSError, subprocess.CalledProcessError):
+    html = ""
+if "xTool-Studio-x64-" not in html:
+    html = urllib.request.urlopen(url, timeout=30).read().decode("utf-8", "replace")
 found = {}
 for m in re.finditer(r'https://storage[^"\'\s<>]*?/xTool-Studio-x64-(\d+(?:\.\d+)+)\.exe', html):
     found.setdefault(m.group(1), m.group(0))
@@ -177,6 +187,7 @@ cp -a "$RES_SRC/exts.zip" "$RES_SRC/langs.zip" "$RES_SRC/ext.json" \
 	"$RES_SRC/langs_manifest.json" "$RES_SRC/package.json" "$OUT/resources/"
 cp -a "$RES_SRC/tools" "$OUT/resources/tools"
 cp -a "$RES_SRC/esptool" "$OUT/resources/esptool"
+[ -d "$RES_SRC/ringcheck" ] && cp -a "$RES_SRC/ringcheck" "$OUT/resources/ringcheck"
 
 log "Making the forked service workers EPIPE-tolerant"
 for f in "$OUT/resources/app/.vite/build/"discover-worker.*.cjs \
@@ -214,6 +225,60 @@ for path in sorted(list(root.glob("*.js")) + list(root.glob("*.cjs"))):
         total += n
 if total == 0:
     sys.exit("kill-port pattern not found - upstream code changed")
+PY
+
+# --------------------------------------------- 5b. window resize fix --------
+# The window is a `BaseWindow` hosting the UI in `WebContentsView`s whose bounds
+# are recomputed by `updateViewBounds()` on the window's `resize` event. On
+# Linux the GTK3/X11 path emits `resize` only for WM drag-resizes: maximizing or
+# restoring emits `move` + `maximize`/`unmaximize` but *no* `resize`, and the
+# bounds readable at that instant are still the pre-resize ones, so the views
+# keep the old size and the editor stays pinned to a corner of the window until
+# a new tab recreates its view. Wire the missing handlers and re-apply the
+# bounds once the window manager has settled (measured: a single immediate call
+# still sees the transitional size, a later one sees the final size).
+log "Fixing WebContentsView bounds on maximize/unmaximize"
+python3 - "$OUT/resources/app/.vite/build" <<'PY'
+import pathlib, re, sys
+
+# The handler bodies change between releases (debounce helper names, the
+# notifyWindowActive helper), so match by shape instead of exact text.
+late = (
+	"setTimeout(()=>this.updateViewBounds(),250),"
+	"setTimeout(()=>this.updateViewBounds(),700),"
+)
+rules = [
+	("maximize",
+	 r"onMaximize=\(\)=>\{this\.onMaximizeChange\(\)\};"
+	 r"onUnmaximize=\(\)=>\{this\.onMaximizeChange\(\)\}",
+	 "onMaximize=()=>{this.updateViewBounds()," + late + "this.onMaximizeChange()};"
+	 "onUnmaximize=()=>{this.updateViewBounds()," + late + "this.onMaximizeChange()}"),
+	("restore",
+	 r"onResStore=\(\)=>\{this\.onMaximizeChange\(\),this\.updateViewBounds\(\),",
+	 "onResStore=()=>{this.onMaximizeChange(),this.updateViewBounds()," + late),
+	("show",
+	 r"onShow=\(\)=>\{",
+	 "onShow=()=>{this.updateViewBounds()," + late),
+	("resize",
+	 r"onResize=\(\)=>\{this\.updateViewBounds\(\),",
+	 "onResize=()=>{this.updateViewBounds(),"
+	 "setTimeout(()=>this.updateViewBounds(),350),"),
+]
+root = pathlib.Path(sys.argv[1])
+applied = set()
+for path in sorted(root.glob("*.js")):
+	text = path.read_text(encoding="utf-8", errors="surrogateescape")
+	orig = text
+	for name, rx, repl in rules:
+		text, n = re.subn(rx, repl, text, count=1)
+		if n:
+			applied.add(name)
+	if text != orig:
+		path.write_text(text, encoding="utf-8", errors="surrogateescape")
+		print(f"    patched {path.name} ({len(applied)}/{len(rules)} rules)")
+missing = [name for name, _, _ in rules if name not in applied]
+if missing:
+	sys.exit(f"window-resize anchors not found: {', '.join(missing)} - upstream code changed")
 PY
 
 # ----------------------------------------------------------- 6. algo-server --

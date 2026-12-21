@@ -1,6 +1,6 @@
 pkgbase = haven-desktop-git
 	pkgdesc = Matrix chat and social client, built on Element Web/Desktop (built from source - see docs/building.md for build flags)
-	pkgver = 0.13.2.r26.g9d2d470e83
+	pkgver = 0.14.0.r8.g29d3049d77
 	pkgrel = 1
 	url = https://github.com/Haven-Organization/haven-desktop
 	install = haven-desktop-git.install
@@ -9,6 +9,7 @@ pkgbase = haven-desktop-git
 	makedepends = git
 	makedepends = nodejs
 	makedepends = npm
+	makedepends = python
 	makedepends = libxcrypt-compat
 	depends = gtk3
 	depends = nss

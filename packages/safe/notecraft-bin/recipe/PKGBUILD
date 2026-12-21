@@ -2,7 +2,7 @@
 
 pkgname=notecraft-bin
 _pkgname=notecraft
-pkgver=0.0.36
+pkgver=0.0.40
 pkgrel=1
 pkgdesc='Open-source native note-taking app, OneNote alternative (binary release)'
 arch=('x86_64' 'aarch64')
@@ -21,13 +21,14 @@ _repo='https://github.com/AlienTechSoftware/notecraft'
 # only), aws-lc-rs and aws-lc-sys (not linked), colored (MPL-2.0, test
 # tooling only), uniffi (MPL-2.0, Android build only), the OCR models
 # (CC-BY-SA-4.0, browser build only: the desktop app reads them from a
-# folder the user picks). Embedded fonts: Ubuntu Regular, Noto Naskh
-# Arabic, Noto Sans Hebrew, Devanagari, Bengali, Gujarati, Gurmukhi,
-# Kannada, Malayalam, Oriya, Tamil, Telugu, Georgian and CJK SC, Noto
-# Emoji, Twemoji Mozilla and the KaTeX fonts (upstream ships their
-# license texts), egui's Ubuntu Light and Hack and five glyphs of
-# emoji-icon-font, and Cantarell (title bar drawn on Wayland by
-# sctk-adwaita), whose notices are in the font itself.
+# folder the user picks). Embedded fonts: Ubuntu Regular, Noto Sans
+# (bold page titles), Noto Naskh Arabic, Noto Sans Hebrew, Devanagari,
+# Bengali, Gujarati, Gurmukhi, Kannada, Malayalam, Oriya, Tamil,
+# Telugu, Georgian and CJK SC, Noto Emoji, Twemoji Mozilla and the
+# KaTeX fonts (upstream ships their license texts), egui's Ubuntu
+# Light and Hack and five glyphs of emoji-icon-font, and Cantarell
+# (title bar drawn on Wayland by sctk-adwaita), whose notices are in
+# the font itself.
 license=(
   # NoteCraft, and the craft-libs crates it builds on
   'MIT OR Apache-2.0'
@@ -157,8 +158,8 @@ source_x86_64=("$_repo/releases/download/v$pkgver/$_pkgname-$pkgver-linux-x86_64
 source_aarch64=("$_repo/releases/download/v$pkgver/$_pkgname-$pkgver-linux-aarch64.tar.gz")
 sha256sums=('cfc1cc505827f4c23eedc297975a0fd038268d41293f389dd8ff3b574aefab19'
             '7265c9301c16a8711c992c2d8da90ee77ef54b1ed51482d6dfeb00dc756b1297')
-sha256sums_x86_64=('d26df2be3c78d9d2b617cc31944b6051ce6a4ba6ed58b18a5ec26a4837567435')
-sha256sums_aarch64=('44d9d3d8dc03f28795de3412fddbc36b951561742a7f99ece3380f4e5821db75')
+sha256sums_x86_64=('af2f5e776fc0360fd12487be7be167bbc5d48b733835db8e78689fcdfd744002')
+sha256sums_aarch64=('69e081f1d62880ab69a9b9c897c743fdc863c516c2856e524c9e81cf1bd1dbe6')
 
 package() {
   cd "$_pkgname-$pkgver-linux-$CARCH"

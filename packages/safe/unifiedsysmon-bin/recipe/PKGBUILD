@@ -7,7 +7,7 @@
 #
 pkgname=unifiedsysmon-bin
 _appname=unifiedSysMon
-pkgver=2.2.1
+pkgver=2.4.0
 pkgrel=1
 pkgdesc="System monitor and port scanner desktop app with multi-server support"
 arch=('x86_64')
@@ -20,7 +20,7 @@ conflicts=('unifiedsysmon')
 # The bundled backend is a PyInstaller one-file binary; stripping it breaks it.
 options=('!strip' '!debug')
 source=("${pkgname}-${pkgver}.deb::${url}/releases/download/v${pkgver}/${_appname}_${pkgver}_amd64.deb")
-sha256sums=('6a0ff48364afaf638b3a61fc992a4c99b7c2bb291482b1732517873611657786')
+sha256sums=('12d0194010eecf5541a80cb2047a87aa4e0e295e34b4c929434a4dd70ded540e')
 
 package() {
   # dpkg has used gzip, xz and zstd for data.tar over the years; take whichever.

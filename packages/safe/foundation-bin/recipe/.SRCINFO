@@ -1,0 +1,27 @@
+pkgbase = foundation-bin
+	pkgdesc = Compiled programming language with declarative services, routes and contracts (prebuilt SDK)
+	pkgver = 1.5.3
+	pkgrel = 1
+	url = https://github.com/mirkobrombin/foundation-lang
+	arch = x86_64
+	arch = aarch64
+	license = MIT OR Apache-2.0
+	depends = gcc
+	depends = gcc-libs
+	depends = glibc
+	depends = zlib
+	optdepends = clang: use Clang from a matching LLVM release for LTO builds
+	optdepends = lld: link-time optimization with Clang
+	optdepends = nodejs: JavaScript backend and Vite tooling
+	optdepends = npm: Vite tooling
+	optdepends = sdl3: SDL3 provider for foundation.ui.sdl
+	optdepends = openssl: OpenSSL provider for TLS and QUIC
+	provides = foundation=1.5.3
+	conflicts = foundation
+	options = !debug
+	source_x86_64 = https://github.com/mirkobrombin/foundation-lang/releases/download/v1.5.3/foundation-1.5.3-linux-x86_64.tar.gz
+	sha256sums_x86_64 = 965933e47324c9c4cc92073729d616d264a7781fc503bbe232a808e112f1b6a0
+	source_aarch64 = https://github.com/mirkobrombin/foundation-lang/releases/download/v1.5.3/foundation-1.5.3-linux-aarch64.tar.gz
+	sha256sums_aarch64 = 7c5ce18d6fabc3d73936f5f98ee79ccbc773772c3f47d17724619d00397da60d
+
+pkgname = foundation-bin
