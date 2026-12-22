@@ -35,12 +35,16 @@ def recipe_version(recipe):
         return None
 
 
-def published_version(name):
+def published_metadata(name):
     package = PACKAGES / 'safe' / name
     metadata = package / 'changes' / '.SRCINFO'
     if not metadata.is_file():
         metadata = package / 'recipe' / '.SRCINFO'
-    return srcinfo.version(srcinfo.parse_srcinfo(metadata.read_text())[0])
+    return metadata.read_text()
+
+
+def published_version(name):
+    return srcinfo.version(srcinfo.parse_srcinfo(published_metadata(name))[0])
 
 
 def is_newer(version, published):
