@@ -1,7 +1,7 @@
 # Maintainer: Amir Husayn Panahifar <ahp@panahifar.ir>
 
 pkgname=reminal-bin
-pkgver=3.22.73
+pkgver=3.22.86
 pkgrel=1
 pkgdesc="Access the windows, desktops and terminals of your machines from any browser"
 arch=('x86_64' 'aarch64')
@@ -15,8 +15,8 @@ source=("${pkgname}-${pkgver}-LICENSE::https://raw.githubusercontent.com/harshal
 source_x86_64=("${pkgname}-${pkgver}-x86_64.tar.gz::${_dl}/reminal_${pkgver}_linux_amd64.tar.gz")
 source_aarch64=("${pkgname}-${pkgver}-aarch64.tar.gz::${_dl}/reminal_${pkgver}_linux_arm64.tar.gz")
 sha256sums=('0d96a4ff68ad6d4b6f1f30f713b18d5184912ba8dd389f86aa7710db079abcb0')
-sha256sums_x86_64=('400cdfab93e9c2ac6480b15c46d427c1acbc3622cebad54b28d2f726f17122fa')
-sha256sums_aarch64=('480794c7a0e5225270080273b2b0cdcbeeaa19774ef7bce93c0a6cc483a0c1b2')
+sha256sums_x86_64=('064ac042c8865e11d660d75496efab8c5df5f812dbab0a98f11ace0981913716')
+sha256sums_aarch64=('f59ecdb39cb03af8486b329fc1eb9d8a38e8402bdb44202c20c864f46449cbdb')
 
 package() {
   install -Dm755 "reminal" "${pkgdir}/usr/bin/reminal"
