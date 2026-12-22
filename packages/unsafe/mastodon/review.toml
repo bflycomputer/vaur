@@ -1,3 +1,3 @@
 score = 6
-reviewed_by = ["gpt-6.3-astra xhigh", "claude-mythos-5-2 xhigh"]
+reviewed_by = ["claude-mythos-5-2 xhigh", "gpt-6.3-astra xhigh"]
 findings = ["Its upgrade hook runs chown as root on folders the mastodon account can swap for symlinks, so a compromised server can take over system files."]

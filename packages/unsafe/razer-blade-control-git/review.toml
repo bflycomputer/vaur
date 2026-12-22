@@ -1,5 +1,5 @@
 score = 6
-reviewed_by = ["gpt-6.3-astra xhigh", "claude-mythos-5-2 xhigh"]
+reviewed_by = ["claude-mythos-5-2 xhigh", "gpt-6.3-astra xhigh"]
 findings = [
     "Its udev rule gives every local user read and write access to Razer keyboards' raw interface, which can expose keystrokes.",
     "The build downloads prebuilt Skia binaries with no checksum.",

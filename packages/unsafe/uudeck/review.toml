@@ -1,5 +1,5 @@
 score = 9
-reviewed_by = ["gpt-6.2-sol high", "gpt-6.2-astra xhigh", "claude-mythos-5-2 xhigh", "gpt-6.3-astra xhigh"]
+reviewed_by = ["claude-mythos-5-2 xhigh", "gpt-6.3-astra xhigh", "gpt-6.2-astra xhigh"]
 findings = [
     "Its root service downloads a program with TLS checks turned off and runs it, so anyone on the network path can run code as root.",
     "The service also runs whatever program it finds in a fixed /tmp folder as root, so a local user can plant their own.",

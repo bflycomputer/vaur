@@ -1,3 +1,3 @@
 score = 8
-reviewed_by = ["gpt-6.2-astra xhigh", "claude-mythos-5-2 xhigh", "gpt-6.3-astra xhigh"]
+reviewed_by = ["claude-mythos-5-2 xhigh", "gpt-6.3-astra xhigh", "gpt-6.2-astra xhigh"]
 findings = ["Installing it gives the program CAP_SYS_ADMIN, CAP_BPF and CAP_PERFMON whenever any local user runs it, so a bug in it could be used to take over the system. Upstream doesn't need them."]

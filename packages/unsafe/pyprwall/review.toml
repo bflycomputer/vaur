@@ -1,5 +1,5 @@
 score = 6
-reviewed_by = ["gpt-6.2-sol high", "gpt-6.2-astra xhigh", "claude-mythos-5-2 xhigh", "gpt-6.3-astra xhigh"]
+reviewed_by = ["claude-mythos-5-2 xhigh", "gpt-6.3-astra xhigh", "gpt-6.2-astra xhigh"]
 findings = [
     "Keeps killing Hyprlock while cycling wallpapers without restarting it, which can leave the user locked out.",
     "Writes file names into Hyprlock's config without escaping them, and that config can run commands.",

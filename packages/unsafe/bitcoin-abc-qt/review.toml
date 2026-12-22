@@ -1,5 +1,5 @@
 score = 8
-reviewed_by = ["gpt-6.3-astra xhigh", "claude-mythos-5-2 xhigh"]
+reviewed_by = ["claude-mythos-5-2 xhigh", "gpt-6.3-astra xhigh"]
 findings = [
     "Uninstalling it deletes /srv/bitcoin, which can hold wallet keys, and removes the bitcoin account even if it already existed.",
     "Ships a fixed RPC password, so other local users can control the daemon.",

@@ -1,5 +1,5 @@
 score = 6
-reviewed_by = ["gpt-6.2-astra xhigh", "claude-mythos-5-2 xhigh", "gpt-6.3-astra xhigh"]
+reviewed_by = ["claude-mythos-5-2 xhigh", "gpt-6.3-astra xhigh", "gpt-6.2-astra xhigh"]
 findings = [
     "Gives the service account ownership of its installed programs and libraries, so a compromised service could change code others run.",
     "Creates a data folder writable by any local user.",

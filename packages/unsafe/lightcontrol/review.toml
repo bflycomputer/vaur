@@ -1,5 +1,5 @@
 score = 7
-reviewed_by = ["gpt-6.2-sol high", "gpt-6.2-astra xhigh", "claude-mythos-5-2 xhigh", "gpt-6.3-astra xhigh"]
+reviewed_by = ["claude-mythos-5-2 xhigh", "gpt-6.3-astra xhigh", "gpt-6.2-astra xhigh"]
 findings = [
     "Its sudoers rule lets the sudo group run the whole app as root without a password. Arch has no sudo group by default, so it only applies if one exists.",
     "Installs from an unpinned branch with no checksum.",

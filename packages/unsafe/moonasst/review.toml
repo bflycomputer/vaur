@@ -1,5 +1,5 @@
 score = 7
-reviewed_by = ["gpt-6.2-sol high", "gpt-6.2-astra xhigh", "claude-mythos-5-2 xhigh", "gpt-6.3-astra xhigh"]
+reviewed_by = ["claude-mythos-5-2 xhigh", "gpt-6.3-astra xhigh", "gpt-6.2-astra xhigh"]
 findings = [
     "Creates config folders and files any local user can change, and uses a hardcoded plain HTTP server.",
     "Its uninstaller runs sudo rm -rf on /opt/exec, which may hold other software.",

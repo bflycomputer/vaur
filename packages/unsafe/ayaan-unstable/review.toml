@@ -1,5 +1,5 @@
 score = 8
-reviewed_by = ["gpt-6.2-sol high", "gpt-6.2-astra xhigh", "claude-mythos-5-2 xhigh", "gpt-6.3-astra xhigh"]
+reviewed_by = ["claude-mythos-5-2 xhigh", "gpt-6.3-astra xhigh", "gpt-6.2-astra xhigh"]
 findings = [
     "Building it edits the .bashrc or .zshrc of every user in /home it can write to. Uninstalling doesn't undo this.",
     "Installs Windows executables with no checksum.",

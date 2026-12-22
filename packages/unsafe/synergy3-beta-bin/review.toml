@@ -1,5 +1,5 @@
 score = 9
-reviewed_by = ["gpt-6.3-astra xhigh", "claude-mythos-5-2 xhigh"]
+reviewed_by = ["claude-mythos-5-2 xhigh", "gpt-6.3-astra xhigh"]
 findings = [
     "Installs a program that runs at login with 777 permissions, so any local user can replace the code others run.",
     "Writes the account email, password and serial key to its log in plain text. Fixed upstream in 3.8.2.",

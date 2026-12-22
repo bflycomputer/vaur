@@ -1,5 +1,5 @@
 score = 6
-reviewed_by = ["gpt-6.3-astra xhigh", "claude-mythos-5-2 xhigh"]
+reviewed_by = ["claude-mythos-5-2 xhigh", "gpt-6.3-astra xhigh"]
 findings = [
     "Installing it starts a root daemon that deletes routes and rules for table 51820, which can break unrelated WireGuard tunnels.",
     "Its root migration follows symlinks a user controls, and uninstalling deletes the administrator's systemd overrides.",

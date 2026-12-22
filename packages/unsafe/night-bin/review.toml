@@ -1,5 +1,5 @@
 score = 5
-reviewed_by = ["gpt-6.2-astra xhigh", "claude-mythos-5-2 xhigh", "gpt-6.3-astra xhigh"]
+reviewed_by = ["claude-mythos-5-2 xhigh", "gpt-6.3-astra xhigh", "gpt-6.2-astra xhigh"]
 findings = [
     "Its service and config run programs from /home/irshad/.cargo/bin, so a local account with that name could control other users' desktop sessions.",
     "Several of its dependencies don't exist on the AUR, so someone could register those names.",

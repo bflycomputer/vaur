@@ -1,3 +1,3 @@
 score = 3
-reviewed_by = ["gpt-6.3-astra xhigh", "claude-mythos-5-2 xhigh", "Maintainer"]
+reviewed_by = ["Maintainer", "claude-mythos-5-2 xhigh", "gpt-6.3-astra xhigh"]
 findings = ["After an administrator password, its root helper writes the chosen CPU governor into /etc/default/cpupower without escaping it, so a crafted value could add extra settings there."]

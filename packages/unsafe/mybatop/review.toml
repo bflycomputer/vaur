@@ -1,5 +1,5 @@
 score = 8
-reviewed_by = ["gpt-6.2-sol high", "gpt-6.2-astra xhigh", "claude-mythos-5-2 xhigh", "gpt-6.3-astra xhigh", "gpt-6.3-astra persistent"]
+reviewed_by = ["claude-mythos-5-2 xhigh", "gpt-6.3-astra xhigh", "gpt-6.3-astra persistent", "gpt-6.2-astra xhigh"]
 findings = [
     "Gives the build user ownership of /opt/mybatop, then enables services that run scripts from it as root, so that user can become root.",
     "Skips checksums, and the download returns 404.",

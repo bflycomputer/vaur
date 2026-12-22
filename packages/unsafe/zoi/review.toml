@@ -1,5 +1,5 @@
 score = 4
-reviewed_by = ["gpt-6.3-astra xhigh", "claude-mythos-5-2 xhigh"]
+reviewed_by = ["claude-mythos-5-2 xhigh", "gpt-6.3-astra xhigh"]
 findings = [
     "Its version variables are set in the wrong order, so the download URLs are invalid and it won't build.",
     "Upstream's build script tries to install directly into /usr/bin.",

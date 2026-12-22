@@ -1,5 +1,5 @@
 score = 7
-reviewed_by = ["gpt-6.2-sol high", "gpt-6.2-astra xhigh", "claude-mythos-5-2 xhigh", "gpt-6.3-astra xhigh", "gpt-6.3-astra persistent"]
+reviewed_by = ["claude-mythos-5-2 xhigh", "gpt-6.3-astra xhigh", "gpt-6.3-astra persistent", "gpt-6.2-astra xhigh"]
 findings = [
     "Installing it sets the setuid bit on /usr/bin/swhkd if that file exists, without checking where it came from.",
     "Turns on autostart of its audio engine for every user.",

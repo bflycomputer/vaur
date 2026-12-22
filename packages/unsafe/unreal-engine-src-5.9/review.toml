@@ -1,5 +1,5 @@
 score = 8
-reviewed_by = ["gpt-6.3-astra xhigh", "claude-mythos-5-2 xhigh"]
+reviewed_by = ["claude-mythos-5-2 xhigh", "gpt-6.3-astra xhigh"]
 findings = [
     "Makes its install folder and Engine folder writable by any local user, so they can replace the code others run.",
     "Downloads a plugin unpinned and an SDK with no checksum.",

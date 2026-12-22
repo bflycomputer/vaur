@@ -1,5 +1,5 @@
 score = 6
-reviewed_by = ["gpt-6.2-sol high", "gpt-6.2-astra xhigh", "claude-mythos-5-2 xhigh", "gpt-6.3-astra xhigh"]
+reviewed_by = ["claude-mythos-5-2 xhigh", "gpt-6.3-astra xhigh", "gpt-6.2-astra xhigh"]
 findings = [
     "Downloads a prebuilt program inside package() with no checksum, and fetches other files over plain HTTP.",
     "The app uploads mouse activity and device IDs, and a bug may start collecting before the user agrees.",

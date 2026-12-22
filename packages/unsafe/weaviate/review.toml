@@ -1,3 +1,3 @@
 score = 3
-reviewed_by = ["gpt-6.3-astra xhigh", "claude-mythos-5-2 xhigh"]
+reviewed_by = ["claude-mythos-5-2 xhigh", "gpt-6.3-astra xhigh"]
 findings = ["Anonymous access is on by default. The web API only listens on localhost, but its gRPC port listens on every network interface. Its release tag also fails signature verification."]

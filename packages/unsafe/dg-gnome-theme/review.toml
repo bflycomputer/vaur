@@ -1,5 +1,5 @@
 score = 6
-reviewed_by = ["gpt-6.2-sol high", "gpt-6.2-astra xhigh", "claude-mythos-5-2 xhigh", "gpt-6.3-astra xhigh"]
+reviewed_by = ["claude-mythos-5-2 xhigh", "gpt-6.3-astra xhigh", "gpt-6.2-astra xhigh"]
 findings = [
     "Builds from unpinned source with no checksum and runs an upstream installer that no longer exists, so it won't build.",
     "The source URL uses an old GitHub username that no longer exists, so anyone who registers it could supply the code.",

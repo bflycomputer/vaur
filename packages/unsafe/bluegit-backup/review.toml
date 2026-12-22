@@ -1,3 +1,3 @@
 score = 6
-reviewed_by = ["gpt-6.3-astra xhigh", "claude-mythos-5-2 xhigh"]
+reviewed_by = ["claude-mythos-5-2 xhigh", "gpt-6.3-astra xhigh"]
 findings = ["On upgrade, its install script changes ownership as root in a folder the service account can edit, so a compromised service could redirect it with a symlink."]

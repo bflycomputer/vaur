@@ -1,3 +1,3 @@
 score = 7
-reviewed_by = ["gpt-6.2-astra xhigh", "claude-mythos-5-2 xhigh", "gpt-6.3-astra xhigh"]
+reviewed_by = ["claude-mythos-5-2 xhigh", "gpt-6.3-astra xhigh", "gpt-6.2-astra xhigh"]
 findings = ["Gives the service account ownership of /etc/micdn, then changes ownership and permissions there as root on upgrade, following symlinks, so a compromised service could take over other files."]

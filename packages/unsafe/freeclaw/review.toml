@@ -1,5 +1,5 @@
 score = 6
-reviewed_by = ["gpt-6.3-astra xhigh", "claude-mythos-5-2 xhigh"]
+reviewed_by = ["claude-mythos-5-2 xhigh", "gpt-6.3-astra xhigh"]
 findings = [
     "Bundles a WhatsApp library version with a known critical message-spoofing vulnerability.",
     "No checksum on the source, and the build deletes session files outside its own folder.",

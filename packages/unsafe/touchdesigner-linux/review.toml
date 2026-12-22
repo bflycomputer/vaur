@@ -1,5 +1,5 @@
 score = 7
-reviewed_by = ["gpt-6.3-astra xhigh", "claude-mythos-5-2 xhigh"]
+reviewed_by = ["claude-mythos-5-2 xhigh", "gpt-6.3-astra xhigh"]
 findings = [
     "Its launcher edits the user's project files, deletes existing sidecar files and writes backups with predictable names into a folder anyone can write to.",
     "Skips every checksum and runs an unpinned Winetricks while building.",

@@ -1,5 +1,5 @@
 score = 4
-reviewed_by = ["gpt-6.2-sol high", "gpt-6.2-astra xhigh", "claude-mythos-5-2 xhigh", "gpt-6.3-astra xhigh"]
+reviewed_by = ["claude-mythos-5-2 xhigh", "gpt-6.3-astra xhigh", "gpt-6.2-astra xhigh"]
 findings = [
     "Building it fetches unpinned beta files over rsync, including scripts it installs, with no checksum.",
     "Its pkgver() ends with 'exit 42', so it won't build.",

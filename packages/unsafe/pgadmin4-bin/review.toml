@@ -1,5 +1,5 @@
 score = 6
-reviewed_by = ["gpt-6.2-sol high", "gpt-6.2-astra xhigh", "claude-mythos-5-2 xhigh", "gpt-6.3-astra xhigh"]
+reviewed_by = ["claude-mythos-5-2 xhigh", "gpt-6.3-astra xhigh", "gpt-6.2-astra xhigh"]
 findings = [
     "Skips the checksum for every binary it downloads. They come from a personal repository's release that is recreated on every CI run, so they can be swapped at any time.",
     "Version 9.14 has a critical authorization vulnerability (CVE-2026-7813).",

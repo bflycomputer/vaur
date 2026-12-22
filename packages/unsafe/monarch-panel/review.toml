@@ -1,5 +1,5 @@
 score = 6
-reviewed_by = ["gpt-6.2-astra xhigh", "claude-mythos-5-2 xhigh", "gpt-6.3-astra xhigh"]
+reviewed_by = ["claude-mythos-5-2 xhigh", "gpt-6.3-astra xhigh", "gpt-6.2-astra xhigh"]
 findings = [
     "Its installer can hand the panel and its setup token to an arbitrary user under /home, or leave the network-facing service running as root.",
     "It also deletes systemd overrides the administrator may have created, and skips both source checksums.",

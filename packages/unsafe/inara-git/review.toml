@@ -1,5 +1,5 @@
 score = 6
-reviewed_by = ["gpt-6.3-astra xhigh", "claude-mythos-5-2 xhigh"]
+reviewed_by = ["claude-mythos-5-2 xhigh", "gpt-6.3-astra xhigh"]
 findings = [
     "Its build gives both programs powerful permissions, including CAP_SYS_ADMIN and CAP_DAC_OVERRIDE, and downloads FFmpeg with no checksum.",
     "Once started, its server listens on every network interface with no login.",

@@ -1,5 +1,5 @@
 score = 8
-reviewed_by = ["gpt-6.3-astra xhigh", "claude-mythos-5-2 xhigh"]
+reviewed_by = ["claude-mythos-5-2 xhigh", "gpt-6.3-astra xhigh"]
 findings = [
     "Automatically imports and trusts signing keys named by AUR packages in pacman's system keyring.",
     "Its polkit policy presents any root Bash command as Pachul maintenance and keeps the authorization for a while.",

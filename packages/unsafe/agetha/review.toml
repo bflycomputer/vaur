@@ -1,5 +1,5 @@
 score = 9
-reviewed_by = ["gpt-6.2-sol high", "gpt-6.2-astra xhigh", "claude-mythos-5-2 xhigh", "gpt-6.3-astra xhigh"]
+reviewed_by = ["claude-mythos-5-2 xhigh", "gpt-6.3-astra xhigh", "gpt-6.2-astra xhigh"]
 findings = [
     "While running, it reads the screen every minute and sends the text to Groq without asking.",
     "Its install script runs as root, asks for an API key and is hardcoded to its maintainer's own account.",

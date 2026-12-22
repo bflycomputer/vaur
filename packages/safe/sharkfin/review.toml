@@ -1,3 +1,3 @@
 score = 2
-reviewed_by = ["gpt-6.3-astra xhigh", "claude-mythos-5-2 xhigh", "Maintainer"]
+reviewed_by = ["Maintainer", "claude-mythos-5-2 xhigh", "gpt-6.3-astra xhigh"]
 findings = ["The issue is in Sharkfin's upstream tests, which the packaging recipe runs during the build. If SHARKFIN_DB points to a writable PostgreSQL database, those tests can delete messages, channels, and other Sharkfin data there. Unset SHARKFIN_DB before building."]

@@ -1,5 +1,5 @@
 score = 6
-reviewed_by = ["gpt-6.3-astra xhigh", "claude-mythos-5-2 xhigh"]
+reviewed_by = ["claude-mythos-5-2 xhigh", "gpt-6.3-astra xhigh"]
 findings = [
     "Its install script prints the first administrator password, which ends up in pacman's log where every local user can read it.",
     "Downloads FIDO metadata with no checksum.",

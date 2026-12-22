@@ -1,5 +1,5 @@
 score = 6
-reviewed_by = ["gpt-6.3-astra xhigh", "claude-mythos-5-2 xhigh"]
+reviewed_by = ["claude-mythos-5-2 xhigh", "gpt-6.3-astra xhigh"]
 findings = [
     "Its root daemon has a socket any local user can write to, which accepts shutdown and reboot requests with no login.",
     "Its upgrade script changes any existing greeter account.",

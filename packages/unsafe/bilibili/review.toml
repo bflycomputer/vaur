@@ -1,5 +1,5 @@
 score = 8
-reviewed_by = ["gpt-6.3-astra xhigh", "claude-mythos-5-2 xhigh"]
+reviewed_by = ["claude-mythos-5-2 xhigh", "gpt-6.3-astra xhigh"]
 findings = [
     "Its built-in HTTPS server listens on the network and serves files with no login or path limits, so others on the network may be able to read the user's files.",
     "Repackages an unpinned Windows installer with the version check removed.",

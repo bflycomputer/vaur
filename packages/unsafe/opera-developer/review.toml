@@ -1,5 +1,5 @@
 score = 6
-reviewed_by = ["gpt-6.2-astra xhigh", "claude-mythos-5-2 xhigh", "gpt-6.3-astra xhigh", "Maintainer"]
+reviewed_by = ["Maintainer", "claude-mythos-5-2 xhigh", "gpt-6.3-astra xhigh", "gpt-6.2-astra xhigh"]
 findings = [
     "Installs the browser owned by user ID 1000 instead of root, so the first user account can replace the browser everyone else runs.",
     "The New Private Window shortcut opens a normal window, because the recipe strips --incognito from it.",

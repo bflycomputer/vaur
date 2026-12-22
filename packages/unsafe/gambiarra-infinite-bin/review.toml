@@ -1,5 +1,5 @@
 score = 7
-reviewed_by = ["gpt-6.2-astra xhigh", "claude-mythos-5-2 xhigh", "gpt-6.3-astra xhigh"]
+reviewed_by = ["claude-mythos-5-2 xhigh", "gpt-6.3-astra xhigh", "gpt-6.2-astra xhigh"]
 findings = [
     "Its updater downloads releases with no checksum, overwrites pacman's files and runs the download as root.",
     "Its WARP installer builds an unpinned AUR snapshot and can delete a folder it inherited from the environment.",

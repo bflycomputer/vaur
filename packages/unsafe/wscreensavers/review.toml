@@ -1,5 +1,5 @@
 score = 7
-reviewed_by = ["gpt-6.3-astra xhigh", "claude-mythos-5-2 xhigh"]
+reviewed_by = ["claude-mythos-5-2 xhigh", "gpt-6.3-astra xhigh"]
 findings = [
     "Resets the user's failed-login counter before and after each password check, which defeats account lockout.",
     "Its tests do this to the real build account.",
