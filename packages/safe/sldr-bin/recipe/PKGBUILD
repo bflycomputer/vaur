@@ -1,17 +1,17 @@
 # Maintainer: byteowlz <dev@byteowlz.com>
 pkgname=sldr-bin
-pkgver=0.11.0
+pkgver=0.12.2
 pkgrel=1
-pkgdesc="Modular markdown presentations powered by slidev"
+pkgdesc="Modular Markdown presentations compiled to self-contained HTML, PDF and PowerPoint"
 arch=('x86_64' 'aarch64')
 url="https://github.com/byteowlz/sldr"
 license=('MIT')
 provides=('sldr')
 conflicts=('sldr')
-source_x86_64=("sldr-bin-0.11.0-x86_64.tar.gz::https://github.com/byteowlz/sldr/releases/download/v0.11.0/sldr-v0.11.0-x86_64-unknown-linux-gnu.tar.gz")
-sha256sums_x86_64=('523460645f706d87c5c791aa0a7a64205b2020d9b27d9da5353f45585c949d8d')
-source_aarch64=("sldr-bin-0.11.0-aarch64.tar.gz::https://github.com/byteowlz/sldr/releases/download/v0.11.0/sldr-v0.11.0-aarch64-unknown-linux-gnu.tar.gz")
-sha256sums_aarch64=('12c4bc9ffc55a4982a4bdcea3e83dbd1a55b4bf2e61136e12084a8377772687b')
+source_x86_64=("sldr-bin-0.12.2-x86_64.tar.gz::https://github.com/byteowlz/sldr/releases/download/v0.12.2/sldr-v0.12.2-x86_64-unknown-linux-gnu.tar.gz")
+sha256sums_x86_64=('44882fceed905b3d4813682956690c6d8992f081dee6f857014df39227e19fcf')
+source_aarch64=("sldr-bin-0.12.2-aarch64.tar.gz::https://github.com/byteowlz/sldr/releases/download/v0.12.2/sldr-v0.12.2-aarch64-unknown-linux-gnu.tar.gz")
+sha256sums_aarch64=('f9bb633e74ea0f4b8c25490e62312c88619a0e4963007794e41a477240416ca7')
 
 package() {
     cd "$srcdir"

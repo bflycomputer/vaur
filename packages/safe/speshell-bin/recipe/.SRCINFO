@@ -1,6 +1,6 @@
 pkgbase = speshell-bin
 	pkgdesc = A desktop shell for Wayland: a bar and its panels, a launcher, and animated themes
-	pkgver = r84.g1c198b7
+	pkgver = r86.g410d2ee
 	pkgrel = 1
 	url = https://github.com/vcoscrato/speshell
 	arch = x86_64
@@ -45,14 +45,13 @@ pkgbase = speshell-bin
 	optdepends = tesseract: copy text tool (with a tesseract-data package per language)
 	optdepends = wf-recorder: record tool
 	optdepends = onnxruntime-cpu: local Parakeet dictation on CPU
-	optdepends = whisper-cpp: dictation with Whisper models or a language list
 	optdepends = wtype: pasting from the clipboard history
 	optdepends = zbar: scan code tool
 	provides = speshell
 	conflicts = speshell
 	options = !strip
 	options = !debug
-	source = https://github.com/vcoscrato/speshell/releases/download/r84.g1c198b7/speshell-r84.g1c198b7-x86_64.tar.zst
-	sha256sums = 293e7ddb06f813a294271e1ba82574e031d5eb36a0e7f4e13632c068e7760f51
+	source = https://github.com/vcoscrato/speshell/releases/download/r86.g410d2ee/speshell-r86.g410d2ee-x86_64.tar.zst
+	sha256sums = 14dda6abe54ee36b1c246cd9fd16736f2ef2ab6c7e6631e5afdd2b63c8a3f5fa
 
 pkgname = speshell-bin

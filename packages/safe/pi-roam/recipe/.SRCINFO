@@ -1,0 +1,20 @@
+pkgbase = pi-roam
+	pkgdesc = Personal Pi AI agent server with a web interface and per-session workers
+	pkgver = 1.11.0
+	pkgrel = 1
+	url = https://github.com/earendil-works/pi
+	arch = x86_64
+	arch = aarch64
+	license = MIT
+	makedepends = npm
+	depends = nodejs
+	depends = pi-env
+	optdepends = npm: for installing and managing npm-based Pi Roam plugins
+	optdepends = git: for installing plugins from Git repositories
+	optdepends = openssh: for connecting to remote machines over SSH
+	options = !strip
+	options = !debug
+	source = https://github.com/earendil-works/pi/releases/download/v1.11.0/pi-1.11.0-source.tar.gz
+	sha256sums = 74f2987a961c9ae631f22d1d739eecad8f3091da66e6aee44eb96e3c8ce09374
+
+pkgname = pi-roam

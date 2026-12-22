@@ -1,0 +1,22 @@
+pkgbase = fcitx5-sogou-wayland-fix
+	pkgdesc = Wayland & Hyprland fixes for Fcitx 5 Sogou Input (punctuation & panel drag/pos)
+	pkgver = 0.2.0
+	pkgrel = 1
+	url = https://github.com/crystaldust/fcitx5-sogou-wayland-fix
+	install = fcitx5-sogou-wayland-fix.install
+	arch = x86_64
+	arch = aarch64
+	license = MIT
+	makedepends = cmake
+	makedepends = pkgconf
+	depends = bash
+	depends = fcitx5
+	depends = wayland
+	depends = gcc-libs
+	depends = glibc
+	optdepends = fcitx5-sogou: Sogou Pinyin input method for Fcitx 5
+	optdepends = hyprland: Wayland compositor IPC for Sogou XWayland panel placement & drag
+	source = fcitx5-sogou-wayland-fix-0.2.0.tar.gz::https://github.com/crystaldust/fcitx5-sogou-wayland-fix/archive/refs/tags/v0.2.0.tar.gz
+	sha256sums = e569a9afb9c4e6d59e14fa37671f2a9b0f8e0d0f88e30d351d700ff201b38631
+
+pkgname = fcitx5-sogou-wayland-fix

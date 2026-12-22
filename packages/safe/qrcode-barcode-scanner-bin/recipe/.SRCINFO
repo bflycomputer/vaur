@@ -1,17 +1,20 @@
 pkgbase = qrcode-barcode-scanner-bin
 	pkgdesc = Command-line QR code and barcode scanner with QR quality diagnostics
-	pkgver = 0.13.0
+	pkgver = 0.14.1
 	pkgrel = 1
-	url = https://github.com/qrcode-ai-com/qrcode-barcode-scanner
+	url = https://qrcode-ai.com/en-US/qr-code-scanner/cli
 	arch = x86_64
+	arch = aarch64
 	license = MIT AND Apache-2.0
 	depends = glibc
-	provides = qrcode-barcode-scanner=0.13.0
+	provides = qrcode-barcode-scanner=0.14.1
 	conflicts = qrcode-barcode-scanner
 	conflicts = qrscan
 	options = !strip
 	options = !debug
-	source = https://github.com/qrcode-ai-com/qrcode-barcode-scanner/releases/download/v0.13.0/qrcode-barcode-scanner-cli-0.13.0-x86_64-unknown-linux-gnu.tar.gz
-	sha256sums = 97faaccc9ab0bdca5059c285538debfa41ca8bdaf92acc146efd138b35411265
+	source_x86_64 = https://github.com/qrcode-ai-com/qrcode-barcode-scanner-rust/releases/download/v0.14.1/qrcode-barcode-scanner-cli-0.14.1-x86_64-unknown-linux-gnu.tar.gz
+	sha256sums_x86_64 = d462930655c196faaa218048f84ede3a805adab49bc434e77b199f50d775e875
+	source_aarch64 = https://github.com/qrcode-ai-com/qrcode-barcode-scanner-rust/releases/download/v0.14.1/qrcode-barcode-scanner-cli-0.14.1-aarch64-unknown-linux-gnu.tar.gz
+	sha256sums_aarch64 = eef1c4304606d514175b78db99c20181ca45a90af8eb480956e52cf50f3b52d4
 
 pkgname = qrcode-barcode-scanner-bin

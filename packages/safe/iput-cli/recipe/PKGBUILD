@@ -1,19 +1,19 @@
 # Maintainer: Alex Indigo <iam@alexindigo.com>
 
 pkgname=iput-cli
-pkgver=0.1.9
+pkgver=0.1.17
 pkgrel=1
 pkgdesc='iPod sync tool for music and music videos (CLI and daemon only)'
 arch=('x86_64')
 url='https://github.com/atmosphera-dev/iput'
 license=('GPL-3.0-or-later')
 depends=('qt6-base>=6.8' 'libgpod' 'taglib>=2.0' 'sqlite' 'ffmpeg' 'glib2' 'udisks2')
-makedepends=('cmake>=3.28' 'ninja')
+makedepends=('cmake>=3.28' 'ninja' 'cppcheck')
 provides=('iput-cli')
 conflicts=('iput' 'iput-bin' 'iput-git' 'iput-cli-bin' 'iput-cli-git')
 options=('!debug')
 source=("${pkgname}-${pkgver}.tar.gz::${url}/archive/refs/tags/v${pkgver}.tar.gz")
-sha256sums=('bcefd0410094d34f655f55dad6ccf0f6d7694c5dc7cceafb6d899c06e0501f31')
+sha256sums=('5b6a93b5e311fda690f03bb046b9376e0906b289dc838c270386267f53c01201')
 
 build() {
     cd "$srcdir"

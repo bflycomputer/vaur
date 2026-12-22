@@ -1,6 +1,6 @@
 pkgbase = ai-memory-bin
 	pkgdesc = Local-first long-term memory MCP server for AI coding agents (prebuilt binary)
-	pkgver = 3.7.5
+	pkgver = 3.8.0
 	pkgrel = 1
 	url = https://aimemory.sh
 	install = ai-memory.install
@@ -11,16 +11,16 @@ pkgbase = ai-memory-bin
 	depends = gcc-libs
 	depends = glibc
 	optdepends = systemd: run ai-memory as a system or user service
-	provides = ai-memory=3.7.5
+	provides = ai-memory=3.8.0
 	conflicts = ai-memory
 	conflicts = ai-memory-debug
 	options = !strip
 	options = !debug
 	backup = etc/ai-memory/config.toml
 	backup = etc/ai-memory/env
-	source_x86_64 = ai-memory-3.7.5-x86_64.tar.gz::https://github.com/akitaonrails/ai-memory/releases/download/v3.7.5/ai-memory-linux-x86_64.tar.gz
-	sha256sums_x86_64 = e9579b045c90376efa853b06ee4619894d428e2bde7f09e83af898651356d77a
-	source_aarch64 = ai-memory-3.7.5-aarch64.tar.gz::https://github.com/akitaonrails/ai-memory/releases/download/v3.7.5/ai-memory-linux-aarch64.tar.gz
-	sha256sums_aarch64 = 5e934d18dcabdb996cca7b9f98315fff97656522d7ee297b00af0a0287294b97
+	source_x86_64 = ai-memory-3.8.0-x86_64.tar.gz::https://github.com/akitaonrails/ai-memory/releases/download/v3.8.0/ai-memory-linux-x86_64.tar.gz
+	sha256sums_x86_64 = e5a067b88021086104b53c32c8043670f6e1c843ee935f42bf49bd42e4220ffd
+	source_aarch64 = ai-memory-3.8.0-aarch64.tar.gz::https://github.com/akitaonrails/ai-memory/releases/download/v3.8.0/ai-memory-linux-aarch64.tar.gz
+	sha256sums_aarch64 = 029261b4aa8d69213d1f836638dac4cc36bb84c3dccb91348c0c8b137422fdc6
 
 pkgname = ai-memory-bin

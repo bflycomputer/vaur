@@ -1,6 +1,6 @@
 pkgbase = darkly
 	pkgdesc = Fork of Lightly (A modern style for Qt applications)
-	pkgver = 0.5.49
+	pkgver = 0.6.1
 	pkgrel = 1
 	url = https://github.com/Bali10050/darkly
 	arch = x86_64
@@ -8,6 +8,8 @@ pkgbase = darkly
 	license = GPL-2.0-or-later
 	makedepends = cmake
 	makedepends = extra-cmake-modules
+	makedepends = kwin
+	makedepends = vulkan-headers
 	depends = kdecoration
 	depends = qt6-declarative
 	depends = kcoreaddons
@@ -20,7 +22,7 @@ pkgbase = darkly
 	depends = frameworkintegration
 	depends = libplasma
 	options = !emptydirs
-	source = https://github.com/Bali10050/darkly/archive/refs/tags/v0.5.49.tar.gz
-	sha256sums = 14e4072d72fe946f4ad095a1a02411a6b0518b03ff065db17cf044553aa3fb03
+	source = https://github.com/Bali10050/darkly/archive/refs/tags/v0.6.1.tar.gz
+	sha256sums = 9680a92e53e78f08fbaf96653e5f7d55dbb3f0e017a97916ad0d9cb34d907e29
 
 pkgname = darkly

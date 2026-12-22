@@ -1,10 +1,11 @@
 pkgbase = quadrahq-bin
 	pkgdesc = Play macOS Roblox on Linux via Rosemary.
-	pkgver = 0.54.0
-	pkgrel = 2
+	pkgver = 0.55.1
+	pkgrel = 1
 	url = https://quadrahq.org
 	arch = x86_64
-	license = GPL-3.0-only
+	arch = aarch64
+	license = MIT
 	depends = cairo
 	depends = gtk4
 	depends = glib2
@@ -20,7 +21,9 @@ pkgbase = quadrahq-bin
 	conflicts = quadra
 	replaces = ciderhq-git
 	replaces = macoblox-git
-	source = quadrahq-bin-0.54.0.tar.gz::https://github.com/QuadraHQ/Quadra/releases/download/v0.54.0/Quadra-v0.54.0-x86_64.tar.gz
-	sha512sums = b4271a3897894bdd045fd1c3c49c89fcf37585ce928bc51117b96d80e7c2686e3fe4f4473badbea387387c4f087528b9dd335735279642fde5c7d03b485fbdbb
+	source_x86_64 = quadrahq-bin-0.55.1.tar.gz::https://github.com/QuadraHQ/Quadra/releases/download/v0.55.1/Quadra-v0.55.1-x86_64.tar.gz
+	sha512sums_x86_64 = 329400e9bd53b27e57fdaac616cd7c6f6f6d0f66cda921ddc83588c74f614b7fb1b128408a0d6b8b18584845a8c81655372bd5881d982a0c87a7e31910a648d1
+	source_aarch64 = quadrahq-bin-0.55.1.tar.gz::https://github.com/QuadraHQ/Quadra/releases/download/v0.55.1/Quadra-v0.55.1-aarch64.tar.gz
+	sha512sums_aarch64 = e689a1f0d0213b2ffa3f2158eb87ef225f4214e23728fca44a3db07032dc5f4fd961902f3ad2256a21381d2bd2928aea626043e3f125721621125746a437d16e
 
 pkgname = quadrahq-bin

@@ -1,9 +1,9 @@
 pkgname=hyprlab-mote
-pkgver=1.7.0
+pkgver=1.7.2
 pkgrel=1
-pkgdesc="GNOME remote desktop client for RDP and VNC"
-arch=('x86_64' 'aarch64')
-url="https://mote.hyprlab.co/"
+pkgdesc="GNOME-native RDP and VNC client"
+arch=('x86_64')
+url="https://github.com/hyprlab/mote"
 license=('AGPL-3.0-or-later')
 depends=(
   'cairo'
@@ -25,8 +25,8 @@ optdepends=(
 )
 conflicts=('hyprlab-mote-bin' 'hyprlab-mote-git')
 options=('!debug' '!lto')
-source=("${pkgname}-${pkgver}.tar.gz::https://github.com/hyprlab/mote/archive/refs/tags/v${pkgver}.tar.gz")
-sha256sums=('7760e8b420d6f66c47b9aa8b52b56962941072edd887dfb9963bdc8b1df1d702')
+source=("https://github.com/hyprlab/mote/archive/refs/tags/v${pkgver}.tar.gz")
+sha256sums=('590d4836cc203b1dcfc5d50511deecdd27a23f35f8063eb853a86150bccd4ced')
 
 prepare() {
   cd "mote-${pkgver}"

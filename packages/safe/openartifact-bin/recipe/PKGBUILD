@@ -1,6 +1,6 @@
 # Maintainer: Gianluca Boiano <morf3089@gmail.com>
 pkgname=openartifact-bin
-pkgver=0.29.0 # renovate: datasource=github-releases depName=openartifact/openartifact extractVersion=^v(?<version>\d.+)$
+pkgver=0.31.0 # renovate: datasource=github-releases depName=openartifact/openartifact extractVersion=^v(?<version>\d.+)$
 pkgrel=1
 pkgdesc="Free-as-in-freedom artifact repository manager (Maven, npm, PyPI, OCI, Helm, ...) - prebuilt binaries"
 arch=('x86_64' 'aarch64')
@@ -16,10 +16,10 @@ source_aarch64=("$pkgname-$pkgver-aarch64.tar.gz::$url/releases/download/v$pkgve
                 "oa-$pkgver-aarch64.tar.gz::$url/releases/download/v$pkgver/oa_${pkgver}_linux_arm64.tar.gz")
 noextract=("$pkgname-$pkgver-$CARCH.tar.gz" "oa-$pkgver-$CARCH.tar.gz")
 sha256sums=('bc1ec1cb88982f5c3bfc5a86505bcc8b87e6e83541609526b90b298ea2c473cb')
-sha256sums_x86_64=('04a4e2b494bff9a0d7ccacaba38f58048e06c0d90c1b2d670bb077fd80154471'
-                   '20acd3ff54d194f470228562d8bf8f0305b83955fee4dc39d937c04d66ad9cb9')
-sha256sums_aarch64=('af99d50d2b81ef4c20d730d22f9a5077a0f2c0444401286de63627e92971e50e'
-                    'a7bffb3f2debcc9158e7faaa001105fbb9a271409faf6116937d53a82c73fbfa')
+sha256sums_x86_64=('bb36ff1ed7e4d87e1badaebf5cb6509a12ac3e9ae515fbdfd9b9e623d58eb6b1'
+                   'e8178b826d943660f146cd15ef9869bb5c3632e54ebb01a1e819227c4cb09776')
+sha256sums_aarch64=('cc76e0874941f983ab5285b518ff491cc68d56b003fe25a4bd0ed4e0117cef39'
+                    'c34ec03c0f9aaffc4fe9b0ed647271a94aebb62aa5a55ec6046e141d812c87f7')
 
 prepare() {
   mkdir -p server cli

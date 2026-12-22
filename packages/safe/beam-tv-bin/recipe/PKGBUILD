@@ -4,7 +4,7 @@
 # each tag. Nothing is compiled or tested on install; CI tested this tag.
 pkgname=beam-tv-bin
 _pkgname=beam-tv
-pkgver=0.10.0
+pkgver=0.12.0
 pkgrel=1
 pkgdesc="Beam: control LG, Samsung, Android/Google, Chromecast and DLNA TVs, Sonos, casting and a wireless 4K second screen from Linux (prebuilt)"
 arch=('x86_64' 'aarch64')
@@ -22,7 +22,7 @@ optdepends=(
   "mpv: watch the LG TV's screen (beam tv peek)"
   "openssh: read LG Developer Mode's token (beam devmode fetch)"
   'qrencode: a QR code for the phone remote (beam web)'
-  'soco-cli: beam sonos commands beyond volume, mute and playback'
+  'soco-cli: extended beam sonos commands'
 )
 provides=("$_pkgname=$pkgver")
 conflicts=('beam-tv' 'beam-tv-git')
@@ -31,9 +31,9 @@ install=beam-tv.install
 source=("$_pkgname-$pkgver.tar.gz::$url/archive/refs/tags/v$pkgver.tar.gz")
 source_x86_64=("beam-$pkgver-x86_64::$url/releases/download/v$pkgver/beam-linux-amd64")
 source_aarch64=("beam-$pkgver-aarch64::$url/releases/download/v$pkgver/beam-linux-arm64")
-sha256sums=('5cc2718af3fbd008ce7413bdd49f59a94c7e46f9bb410732a12b142a2667b2c1')
-sha256sums_x86_64=('513922fc355efcbac871feb45d5fb9bd71cb850815b53d522cbe709f4b3d22b9')
-sha256sums_aarch64=('9dffc90222941366ebb0c612d19d5ed15e34fac84e86765f9dff2597a6a15ddc')
+sha256sums=('64bfc7afbfd26b64e3e31c592e40dd29854c478e25a644c972cd46d2efd81a55')
+sha256sums_x86_64=('19247e0049d5fdc54895a129da51ea13a985df11d6ca9266fc7d2805d3d8b34c')
+sha256sums_aarch64=('f3a690ed3c62a234a07e3bb66c67540f37fd0af46e70af6f9f427efeb4de664b')
 
 package() {
   cd "$_pkgname-$pkgver"

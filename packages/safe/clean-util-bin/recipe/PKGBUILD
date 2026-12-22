@@ -1,7 +1,7 @@
 # Maintainer: Miguel Cerrato <miguel.cerrato.es@gmail.com>
 pkgname=clean-util-bin
-pkgver=0.1.1
-pkgrel=1
+pkgver=0.1.2
+pkgrel=2
 pkgdesc="GUI and CLI to scan and clean caches, snapshots and containers on Linux."
 arch=('x86_64')
 url="https://github.com/mijocecr/clean-util"
@@ -30,8 +30,8 @@ optdepends=(
 
 options=('!debug' '!strip')
 
-source=("https://github.com/mijocecr/clean-util/releases/download/clean-util_v0.1.1/CLEAN-Util.tar.gz")
-sha256sums=('c7ddc631c210ab1a58d256ab8ead3677fcc429bffc323988bad1c13395fc5253')
+source=("https://github.com/mijocecr/clean-util/releases/download/clean-util_v0.1.2/CLEAN-Util.tar.gz")
+sha256sums=('ef953a36a9a06dbd649c3059fac43f5eefa0e67f72f4d3ae27eae2fe02c948ea')
 
 package() {
   install -d "$pkgdir/usr/lib/clean-util"

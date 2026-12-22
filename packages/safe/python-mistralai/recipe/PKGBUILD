@@ -3,8 +3,8 @@
 
 _name=mistralai
 pkgname=python-$_name
-pkgver=3.9.0
-pkgrel=1
+pkgver=3.14.0
+pkgrel=2
 pkgdesc="Python Client SDK for the Mistral AI API."
 arch=('any')
 url="https://github.com/mistralai/client-python"
@@ -33,7 +33,11 @@ checkdepends=('python-pyyaml'
               'python-websockets'
               'python-zstandard'
               'python-google-auth')
-optdepends=('python-google-auth: gcp'
+optdepends=('python-livekit: voice-agents'
+            'python-numpy: voice-agents'
+            'python-pyaudio: voice-agents'
+
+            'python-google-auth: gcp'
             'python-requests: gcp'
 
             'python-mcp: mcp'
@@ -59,11 +63,11 @@ optdepends=('python-google-auth: gcp'
 
             'python-msgpack: workflow_payload_compression'
             'python-zstandard: workflow_payload_compression')
-source=("$url/archive/refs/tags/v$pkgver.tar.gz")
-sha256sums=('95504f1f46bbb371fd4d40d6d787e276da0b3f0b77e46a3459d5fe596ef6d961')
+source=("$_name-$pkgver.tar.gz::$url/archive/refs/tags/v$pkgver.tar.gz")
+sha256sums=('6869e13174575d438aa5bf0dd529d17e190105f9046c7f6a314dd6288ab1dbea')
 
 build() {
-  cd "$srcdir"/client-python-$pkgver
+  cd "client-python-$pkgver"
   python -m build --wheel --no-isolation
 }
 
@@ -72,14 +76,15 @@ check(){
     -vv
     --disable-warnings
   )
-  cd "$srcdir"/client-python-$pkgver
+  cd "client-python-$pkgver"
   python -m venv --system-site-packages test-env
   test-env/bin/python -m installer dist/*.whl
   test-env/bin/python -P -m pytest "${pytest_options[@]}" tests
 }
 
 package() {
-  cd "$srcdir"/client-python-$pkgver
+  cd "client-python-$pkgver"
   python -m installer --destdir="$pkgdir" dist/*.whl
+  install -Dm644 LICENSE -t "$pkgdir"/usr/share/licenses/$pkgname/
 }
 

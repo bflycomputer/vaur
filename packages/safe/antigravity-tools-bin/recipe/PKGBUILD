@@ -1,8 +1,8 @@
 # Maintainer: theorangeguo
 # Packaging Repo: https://github.com/theorangeguo/aur-packages/tree/main/packages/antigravity-tools-bin
 pkgname=antigravity-tools-bin
-pkgver=5.0.7
-pkgrel=1
+pkgver=5.0.8
+pkgrel=2
 pkgdesc=Professional\ Antigravity\ Account\ Manager\ \&\ Switcher
 arch=(x86_64 )
 url=https://github.com/lbjlaq/Antigravity-Manager
@@ -18,8 +18,8 @@ validpgpkeys=()
 
 source=(LICENSE )
 sha256sums=('6f0afc78b16f446941c6201dcc0a53e1d19dcb96b9fc2ccb497b1bf029aa3512')
-sha256sums_x86_64=('afdfd00e379f7e6a41ab5d511312788ccb06aa20dbdbb5669b92ee6b59de3397')
-source_x86_64=(antigravity-tools-bin-5.0.7-x86_64.deb::https://github.com/lbjlaq/Antigravity-Manager/releases/download/v5.0.7/Antigravity.Tools_5.0.7_amd64.deb )
+sha256sums_x86_64=('89b023942a135e682361dcffcfa682a7f845e47862e3eb46f6344ce94533bba9')
+source_x86_64=(antigravity-tools-bin-5.0.8-x86_64.deb::https://github.com/lbjlaq/Antigravity-Manager/releases/download/v5.0.8/Antigravity.Tools_5.0.8_amd64.deb )
 
 _deb_relocate_usr_local=true
 _install_bin_path=''
@@ -28,12 +28,13 @@ _service_file=''
 _service_install_path=''
 _doc_files=()
 _license_files=(LICENSE )
+_share_dirs=()
 
 
 prepare() {
     local _deb_source_file
     case "$CARCH" in
-        x86_64) _deb_source_file=antigravity-tools-bin-5.0.7-x86_64.deb ;;
+        x86_64) _deb_source_file=antigravity-tools-bin-5.0.8-x86_64.deb ;;
         *)
             echo "Unsupported architecture: $CARCH" >&2
             return 1
@@ -79,6 +80,16 @@ package() {
     for license_file in "${_license_files[@]}"; do
         [ -f "${srcdir}/${license_file}" ] || continue
         install -Dm644 "${srcdir}/${license_file}" "${pkgdir}/usr/share/licenses/${pkgname}/$(basename "${license_file}")"
+    done
+
+    local share_spec share_src share_dest share_source_dir
+    for share_spec in "${_share_dirs[@]}"; do
+        share_src="${share_spec%%:*}"
+        share_dest="${share_spec#*:}"
+        share_source_dir="${srcdir}/${share_src}"
+        [ -d "${share_source_dir}" ] || { printf 'Expected directory for share entry: %s\n' "${share_src}" >&2; return 1; }
+        install -dm755 "${pkgdir}${share_dest}"
+        cp -a "${share_source_dir}/." "${pkgdir}${share_dest}/"
     done
 
     if [ -n "${_service_file}" ] && [ -f "${srcdir}/${_service_file}" ]; then
