@@ -1,0 +1,25 @@
+pkgbase = basalt-ada-inference
+	pkgdesc = Local inference engine optimized for NVIDIA Ada Lovelace (sm_89)
+	pkgver = 0.11.0.ada.1
+	pkgrel = 1
+	url = https://github.com/KurrynDev13/Basalt-Ada
+	arch = x86_64
+	license = MIT
+	makedepends = cmake
+	makedepends = ninja
+	makedepends = uv
+	depends = cuda
+	depends = python
+	optdepends = ffmpeg: video input
+	provides = basalt
+	provides = basalt-bench
+	provides = basalt-vision
+	provides = basalt-device
+	conflicts = basalt-ada-inference-git
+	conflicts = basalt-inference
+	conflicts = basalt-inference-git
+	noextract = basalt-ada-inference-0.11.0.ada.1.tar.gz
+	source = basalt-ada-inference-0.11.0.ada.1.tar.gz::https://github.com/KurrynDev13/Basalt-Ada/archive/refs/tags/v0.11.0-ada.1.tar.gz
+	sha256sums = 4c72f87c10ff87705e26116db7248bea3da3c879e929f09f8373d406c9d055b3
+
+pkgname = basalt-ada-inference

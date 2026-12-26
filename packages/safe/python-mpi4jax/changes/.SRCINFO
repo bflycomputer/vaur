@@ -1,0 +1,48 @@
+pkgbase = python-mpi4jax
+	pkgdesc = Zero-copy MPI communication of JAX arrays
+	pkgver = 0.9.1.post3
+	pkgrel = 1
+	url = https://github.com/mpi4jax/mpi4jax
+	arch = x86_64
+	groups = jax-ml
+	license = MIT
+	makedepends = cuda
+	makedepends = intel-oneapi-compiler-dpcpp-cpp-runtime
+	makedepends = nanobind>=2.0.0
+	makedepends = python-build
+	makedepends = python-installer
+	makedepends = python-setuptools
+	makedepends = python-wheel
+	depends = openmpi
+	depends = python-jax
+	depends = python-numpy
+	depends = python-mpi4py
+	source = python-mpi4jax-0.9.1.post3.tar.gz::https://github.com/mpi4jax/mpi4jax/archive/refs/tags/v0.9.1.post3.tar.gz
+	source = variant_test.py
+	sha256sums = 42d3be2c797feca23319dc524ea1a0021456a19080936a69561590a3e5e23e24
+	sha256sums = 099e69744d8101c9eb4abd91e2cb29645d95ffb7d502c2a247f50530566a1a10
+
+pkgname = python-mpi4jax
+	pkgdesc = Zero-copy MPI communication of JAX arrays
+	provides = python-mpi4jax
+	conflicts = python-mpi4jax
+
+pkgname = python-mpi4jax-cuda
+	pkgdesc = Zero-copy MPI communication of JAX arrays (with CUDA)
+	depends = openmpi
+	depends = python-jax
+	depends = python-numpy
+	depends = python-mpi4py
+	depends = cuda
+	provides = python-mpi4jax
+	conflicts = python-mpi4jax
+
+pkgname = python-mpi4jax-sycl
+	pkgdesc = Zero-copy MPI communication of JAX arrays (with SYCL)
+	depends = openmpi
+	depends = python-jax
+	depends = python-numpy
+	depends = python-mpi4py
+	depends = intel-oneapi-compiler-dpcpp-cpp-runtime-libs
+	provides = python-mpi4jax
+	conflicts = python-mpi4jax

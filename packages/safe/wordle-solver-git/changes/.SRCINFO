@@ -1,15 +1,15 @@
 pkgbase = wordle-solver-git
 	pkgdesc = A fast wordle solver written in C99
-	pkgver = 1.4.53
+	pkgver = 1.5.1
 	pkgrel = 1
 	url = https://github.com/emile-ross/wordle-solver
 	arch = x86_64
 	license = GPL-2.0-only
 	makedepends = make
-	makedepends = gcc
+	makedepends = clang
 	makedepends = git
 	makedepends = rust
-	provides = wordle-solver=1.4.53
+	provides = wordle-solver=1.5.1
 	conflicts = wordle-solver
 	source = git+https://github.com/emile-ross/wordle-solver.git
 	sha256sums = SKIP

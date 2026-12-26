@@ -1,4 +1,17 @@
 post_install() {
+	# a policy of before: another Hyprseat was removed, or this one takes its place (hyprseat and
+	# hyprseat-git), and what that had turned on is off (pre_remove)
+	if [ -e /etc/hyprseat/policy.conf.pacsave ]; then
+		cat <<'MSG'
+==> Hyprseat: to have it as it was, your admins and seat users too
+    sudo mv /etc/hyprseat/policy.conf.pacsave /etc/hyprseat/policy.conf
+    sudo systemctl enable --now hyprseatd
+    sudo systemctl --global enable hyprseat-provide hyprseat-panel
+    sudo hyprseat login-screen on             # only if the login screen lent the screens
+    Then sign out and in again; `hyprseat doctor` says what is missing.
+MSG
+		return
+	fi
 	cat <<'MSG'
 ==> Hyprseat: to finish
     sudo systemctl enable --now hyprseatd
@@ -10,7 +23,13 @@ MSG
 }
 
 post_upgrade() {
-	echo '==> Hyprseat: restart the service when no seat runs: sudo systemctl restart hyprseatd'
+	echo '==> Hyprseat: restart the service to run the new version: sudo systemctl restart hyprseatd'
+	# the service that hands its seats over came with 1.0.0-beta.1: an older one ends them as it stops
+	if [ "$(vercmp "$2" 1.0.0beta.1)" -lt 0 ]; then
+		echo '    (this once the restart ends the seats: the version you had cannot hand them over)'
+	else
+		echo '    (the seats keep running: their sessions are taken over by the new one)'
+	fi
 }
 
 pre_remove() {
@@ -21,4 +40,15 @@ pre_remove() {
 	fi
 	systemctl disable --now hyprseatd.service >/dev/null 2>&1 || true
 	systemctl --global disable hyprseat-provide.service hyprseat-panel.service >/dev/null 2>&1 || true
+	# the polkit rule hyprseatd writes from its policy: without Hyprseat, nobody is a seat user
+	if head -1 /etc/polkit-1/rules.d/50-hyprseat.rules 2>/dev/null | grep -q '^// Written by hyprseatd'; then
+		rm -f /etc/polkit-1/rules.d/50-hyprseat.rules
+	fi
+	# and the bus policy that keeps them off BlueZ (no package owns it: no hook reloads the bus)
+	if head -1 /etc/dbus-1/system.d/hyprseat.conf 2>/dev/null | grep -q '^<!-- Written by hyprseatd'; then
+		rm -f /etc/dbus-1/system.d/hyprseat.conf
+		busctl call org.freedesktop.DBus /org/freedesktop/DBus org.freedesktop.DBus ReloadConfig >/dev/null 2>&1 || true
+	fi
+	# the directory hyprseatd made for it, unless something else is in it
+	rmdir /etc/dbus-1/system.d /etc/dbus-1 2>/dev/null || true
 }

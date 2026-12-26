@@ -1,0 +1,22 @@
+pkgbase = craft-anything-nightly-bin
+	pkgdesc = Craft Anything creative suite tool - upstream nightly binary
+	pkgver = 0.7.0.nightly.20261224.51536957789.1.g0d5728734dd4
+	pkgrel = 1
+	url = https://github.com/storytold/craft-anything
+	arch = x86_64
+	license = MIT
+	license = Apache-2.0
+	depends = glibc
+	depends = gcc-libs
+	depends = fontconfig
+	depends = libx11
+	depends = libxcursor
+	depends = libxi
+	depends = libxrandr
+	depends = libxkbcommon
+	depends = wayland
+	depends = alsa-lib
+	source = https://github.com/storytold/craft-anything/releases/download/v0.7.0-nightly.20261224.51536957789.1.g0d5728734dd4/craft-anything-0.7.0-nightly.20261224.51536957789.1.g0d5728734dd4-linux-x86_64-nightly.tar.gz
+	sha256sums = d65891df1d8c25eabbda88f9d0990bcd81b88358283ac46c4fd910d436a8d210
+
+pkgname = craft-anything-nightly-bin

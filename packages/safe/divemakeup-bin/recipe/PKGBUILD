@@ -1,7 +1,7 @@
 # Maintainer: Yakov Till <yakov.till@gmail.com>
 
 pkgname=divemakeup-bin
-pkgver=0.7.13
+pkgver=0.9.1
 pkgrel=1
 pkgdesc="Real-time visual desktop tutor and AI computer-use companion (Linux preview)"
 arch=('x86_64' 'aarch64')
@@ -14,8 +14,8 @@ provides=("${pkgname%-bin}")
 conflicts=("${pkgname%-bin}")
 
 source_x86_64=("${pkgname}-${pkgver}-x86_64.tar.gz::https://github.com/web-casa/divemakeup/releases/download/v${pkgver}/DiveMakeup-${pkgver}-linux-amd64-preview.tar.gz")
-sha256sums_x86_64=('d3ad67269025d90234705b4a56f4ba802749bc48a8e8b82317da651ea39f2010')
-sha256sums_aarch64=('89b5a5749cb4e1593984db3ea6bca098a505d13189cd3a99207f4a8ed6e244d5')
+sha256sums_x86_64=('a77d9e4591002546f7839f44830995a3d1b3b8edc5f91f84b6f7966700d503de')
+sha256sums_aarch64=('34b10c8921c65374cdd4930bdd9f65e242425421bd58e26473323c07141b165f')
 source_aarch64=("${pkgname}-${pkgver}-aarch64.tar.gz::https://github.com/web-casa/divemakeup/releases/download/v${pkgver}/DiveMakeup-${pkgver}-linux-arm64-preview.tar.gz")
 
 # The payload is already-stripped Go binaries: stripping removes nothing but still

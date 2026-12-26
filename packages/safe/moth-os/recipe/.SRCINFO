@@ -1,0 +1,19 @@
+pkgbase = moth-os
+	pkgdesc = MOTH OS: bare-metal x86-64 OS in pure MOSS (Root kernel + Lichen OS + Spore 2.0 compositor + Canopy DE)
+	pkgver = 0.5.0
+	pkgrel = 2
+	url = https://gitlab.com/Bingusfan360/moth-os
+	arch = x86_64
+	license = AGPL-3.0-or-later
+	depends = python>=3.12
+	depends = bash
+	depends = moss-language>=0.5.0
+	optdepends = qemu-system-x86: boot MOTH OS Canopy DE live via moth-os-qemu
+	optdepends = grub: build bare-metal GPT and Live ISO images
+	optdepends = xorriso: build Live ISO images
+	options = !strip
+	options = !debug
+	source = https://gitlab.com/Bingusfan360/moth-os/-/archive/v0.5.0/moth-os-v0.5.0.tar.gz
+	sha256sums = cd69189008d1f36c2f4a246fb42f9650fc00d054f423eb2840e98d3bed269d51
+
+pkgname = moth-os

@@ -6,7 +6,7 @@ _appname=${_gitname,,}
 pkgname=${_appname}-bin
 pkgdesc="TUI client app for Jira"
 
-pkgver=0.18.0
+pkgver=0.21.0
 pkgrel=1
 _gitversion=v${pkgver}
 
@@ -28,8 +28,8 @@ options=('!strip')
 
 source_x86_64=("${_appname}-${arch[0]}-${pkgver}.tgz::${_ghurl}/releases/download/${_gitversion}/${_appname}-${pkgver}-${_barch[0]}.tar.gz")
 source_aarch64=("${_appname}-${arch[1]}-${pkgver}.tgz::${_ghurl}/releases/download/${_gitversion}/${_appname}-${pkgver}-${_barch[1]}.tar.gz")
-sha256sums_x86_64=('e8edfc7edbf6105d41637b7d4c5ef22c99fca9e26c283b71cf2e18735f7c9811')
-sha256sums_aarch64=('bc4b20ab7a4c3d2fcedcc4819444c7bfea5897cdb8a8519d3021ebfc45f4a4e6')
+sha256sums_x86_64=('b5f1ec276f9d2ab6dda262168566727083062cd75ef0a6b165048484042cfae3')
+sha256sums_aarch64=('5378eb413ec5871508f0edb0e94589ea146472b99d1c8481c2bda1287992ab7e')
 
 
 case ${CARCH} in

@@ -1,0 +1,25 @@
+pkgbase = crabdrop-rs
+	pkgdesc = Send files to a device nearby or to anyone with a code
+	pkgver = 0.1.1
+	pkgrel = 1
+	url = https://github.com/Satisfactorcraft/crabdrop
+	arch = x86_64
+	license = MIT
+	makedepends = cargo
+	makedepends = cmake
+	depends = cairo
+	depends = cloudflared
+	depends = glib2
+	depends = glibc
+	depends = graphene
+	depends = gtk4
+	depends = hicolor-icon-theme
+	depends = libgcc
+	depends = pango
+	conflicts = crabdrop
+	options = !debug
+	options = !lto
+	source = crabdrop-0.1.1.tar.gz::https://github.com/Satisfactorcraft/crabdrop/archive/refs/tags/v0.1.1.tar.gz
+	sha256sums = bbd2e2a6740e6fc316ff77967b01363ca0f4b74637a3f70d6f66361542562d1d
+
+pkgname = crabdrop-rs

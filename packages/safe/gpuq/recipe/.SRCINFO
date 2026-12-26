@@ -1,0 +1,17 @@
+pkgbase = gpuq
+	pkgdesc = GPU scheduler for Linux
+	pkgver = 0.6.1
+	pkgrel = 1
+	url = https://github.com/spunwave/gpuq
+	arch = x86_64
+	arch = aarch64
+	license = GPL-3.0-or-later
+	makedepends = cargo
+	depends = gcc-libs
+	depends = glibc
+	options = !lto
+	backup = etc/gpuq/config.toml
+	source = gpuq-0.6.1.tar.gz::https://github.com/spunwave/gpuq/archive/refs/tags/v0.6.1.tar.gz
+	sha256sums = 2fb79945bde96d76429080d1602b16259c37ffb338733d4844211e6bed1a63af
+
+pkgname = gpuq

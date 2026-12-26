@@ -1,6 +1,6 @@
 pkgbase = heatsync-chat-bin
 	pkgdesc = twitch, kick and youtube chat in one native window, with heatsync emotes (prebuilt release)
-	pkgver = 0.4.79
+	pkgver = 0.4.82
 	pkgrel = 1
 	url = https://github.com/mellen9999/heatsync-chat
 	arch = x86_64
@@ -25,13 +25,13 @@ pkgbase = heatsync-chat-bin
 	optdepends = mpv: video links play in their own window
 	optdepends = yt-dlp: lets mpv play youtube and clip links
 	optdepends = pipewire: the mention sound (paplay or aplay work too)
-	provides = heatsync-chat=0.4.79
+	provides = heatsync-chat=0.4.82
 	conflicts = heatsync-chat
 	options = !strip
 	options = !debug
-	source_x86_64 = heatsync-chat-0.4.79-x86_64.tar.gz::https://github.com/mellen9999/heatsync-chat/releases/download/v0.4.79/heatsync-chat-x86_64-linux.tar.gz
-	sha256sums_x86_64 = 4829d11cbc4a1b5cf27eaf942075cb5913b1d894639fc0bb49bbe141c0f55598
-	source_aarch64 = heatsync-chat-0.4.79-aarch64.tar.gz::https://github.com/mellen9999/heatsync-chat/releases/download/v0.4.79/heatsync-chat-aarch64-linux.tar.gz
-	sha256sums_aarch64 = c0c125a989d1094a89fbaf5d914d3fdf52faf0e5b570e1d0e56c4a767eb7e60f
+	source_x86_64 = heatsync-chat-0.4.82-x86_64.tar.gz::https://github.com/mellen9999/heatsync-chat/releases/download/v0.4.82/heatsync-chat-x86_64-linux.tar.gz
+	sha256sums_x86_64 = 7f948370b1f69decec52a9c2ffabececdebbfa111498f66822372bf58c94512e
+	source_aarch64 = heatsync-chat-0.4.82-aarch64.tar.gz::https://github.com/mellen9999/heatsync-chat/releases/download/v0.4.82/heatsync-chat-aarch64-linux.tar.gz
+	sha256sums_aarch64 = 79d8da29d84040cae05e291f16018a26f5f65c4e4077bda0523749f4de24540e
 
 pkgname = heatsync-chat-bin

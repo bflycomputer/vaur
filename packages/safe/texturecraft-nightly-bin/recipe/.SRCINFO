@@ -1,0 +1,22 @@
+pkgbase = texturecraft-nightly-bin
+	pkgdesc = TextureCraft 3D texture painting editor - upstream nightly binary
+	pkgver = 0.7.4.nightly.20261223.51262414933.1.ga05b554834ba
+	pkgrel = 1
+	url = https://github.com/storytold/texturecraft
+	arch = x86_64
+	license = MIT
+	license = Apache-2.0
+	depends = glibc
+	depends = gcc-libs
+	depends = fontconfig
+	depends = libx11
+	depends = libxcursor
+	depends = libxi
+	depends = libxrandr
+	depends = libxkbcommon
+	depends = wayland
+	depends = alsa-lib
+	source = https://github.com/storytold/texturecraft/releases/download/v0.7.4-nightly.20261223.51262414933.1.ga05b554834ba/texturecraft-0.7.4-nightly.20261223.51262414933.1.ga05b554834ba-linux-x86_64-nightly.tar.gz
+	sha256sums = 475b22c7886dd76c169f93092bbefef2410e5539291756b0c25d7c1ed807281c
+
+pkgname = texturecraft-nightly-bin

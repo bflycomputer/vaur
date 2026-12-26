@@ -1,0 +1,24 @@
+pkgbase = flamerobin-git
+	pkgdesc = A tool to handle Firebird database management
+	pkgver = 26.12.19.r0.g4149cdcd
+	pkgrel = 1
+	url = http://www.flamerobin.org/
+	arch = i686
+	arch = x86_64
+	license = MIT
+	makedepends = git
+	makedepends = cmake
+	makedepends = boost
+	makedepends = nlohmann-json
+	depends = wxwidgets-gtk3
+	depends = libfbclient
+	depends = boost-libs
+	depends = curl
+	provides = flamerobin
+	conflicts = flamerobin
+	source = flamerobin-git::git+https://github.com/mariuz/flamerobin.git
+	source = fb-cpp::git+https://github.com/asfernandes/fb-cpp.git
+	md5sums = SKIP
+	md5sums = SKIP
+
+pkgname = flamerobin-git

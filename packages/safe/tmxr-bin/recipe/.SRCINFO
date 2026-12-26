@@ -1,16 +1,17 @@
 pkgbase = tmxr-bin
-	pkgdesc = tmux-style terminal multiplexer for Linux, macOS and Windows (binary release)
-	pkgver = 0.20.0
+	pkgdesc = Tmux-style terminal multiplexer for Linux, macOS and Windows (binary release)
+	pkgver = 0.21.2
 	pkgrel = 1
-	url = https://github.com/kryptic-sh/tmxr
+	url = https://www.kryptic.sh/projects/tmxr/
 	arch = x86_64
 	arch = aarch64
 	license = MIT
-	provides = tmxr=0.20.0
+	depends = glibc>=2.28
+	provides = tmxr=0.21.2
 	conflicts = tmxr
-	source_x86_64 = tmxr-v0.20.0-x86_64-unknown-linux-gnu.tar.gz::https://github.com/kryptic-sh/tmxr/releases/download/v0.20.0/tmxr-v0.20.0-x86_64-unknown-linux-gnu.tar.gz
-	sha256sums_x86_64 = 8001d21d1f2c4b72abb703117a8984d528f90f4db7bf7f629c2dd5fd51de8f4c
-	source_aarch64 = tmxr-v0.20.0-aarch64-unknown-linux-gnu.tar.gz::https://github.com/kryptic-sh/tmxr/releases/download/v0.20.0/tmxr-v0.20.0-aarch64-unknown-linux-gnu.tar.gz
-	sha256sums_aarch64 = 4f75658f359cab9281c57f049bc53482069d72a5b738fad8c57f0f22f553e028
+	source_x86_64 = tmxr-v0.21.2-x86_64-unknown-linux-gnu.tar.gz::https://github.com/kryptic-sh/tmxr/releases/download/v0.21.2/tmxr-v0.21.2-x86_64-unknown-linux-gnu.tar.gz
+	sha256sums_x86_64 = 06920755413f17690790b4022061e438d7100455c9bae561d5c9b3a2e76de861
+	source_aarch64 = tmxr-v0.21.2-aarch64-unknown-linux-gnu.tar.gz::https://github.com/kryptic-sh/tmxr/releases/download/v0.21.2/tmxr-v0.21.2-aarch64-unknown-linux-gnu.tar.gz
+	sha256sums_aarch64 = 88a8bf2fe23cee03761815330f756dddb84b968bf424e8923bc0522b33ec477f
 
 pkgname = tmxr-bin

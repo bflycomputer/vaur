@@ -1,0 +1,22 @@
+pkgbase = photocraft-nightly-bin
+	pkgdesc = PhotoCraft image editor - upstream nightly binary
+	pkgver = 0.24.6.nightly.20261223.51386867024.1.g27daf5bb780c
+	pkgrel = 1
+	url = https://github.com/storytold/photocraft
+	arch = x86_64
+	license = MIT
+	license = Apache-2.0
+	depends = glibc
+	depends = gcc-libs
+	depends = fontconfig
+	depends = libx11
+	depends = libxcursor
+	depends = libxi
+	depends = libxrandr
+	depends = libxkbcommon
+	depends = wayland
+	depends = alsa-lib
+	source = https://github.com/storytold/photocraft/releases/download/v0.24.6-nightly.20261223.51386867024.1.g27daf5bb780c/photocraft-0.24.6-nightly.20261223.51386867024.1.g27daf5bb780c-linux-x86_64-nightly.tar.gz
+	sha256sums = 1f9e9894345012f284a9ce703c377f83c236b712400fdbcacebb2d098e738b0b
+
+pkgname = photocraft-nightly-bin

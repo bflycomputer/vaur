@@ -1,0 +1,22 @@
+pkgbase = python-yappi
+	pkgdesc = A tracing profiler that is multithreading, asyncio and gevent aware.
+	pkgver = 1.7.8
+	pkgrel = 1
+	url = https://github.com/sumerc/yappi
+	arch = x86_64
+	license = MIT
+	checkdepends = python-installer
+	checkdepends = python-pytest
+	checkdepends = python-gevent
+	makedepends = python-build
+	makedepends = python-installer
+	makedepends = python-wheel
+	makedepends = python-setuptools
+	depends = python
+	optdepends = python-greenlet
+	source = python-yappi-1.7.8.tar.gz::https://github.com/sumerc/yappi/archive/refs/tags/v1.7.8.tar.gz
+	source = pyproject.toml.add-console-script.patch
+	sha256sums = 9f2cb19c7c69c9071680d0fe1ed09ea802c1afe86bc479d308c26e5093126275
+	sha256sums = afd256f3d0bf9651739e26fb5003572beea9b0029cd4d1cadf5cd0523440ae46
+
+pkgname = python-yappi

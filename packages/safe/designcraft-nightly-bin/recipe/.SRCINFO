@@ -1,0 +1,22 @@
+pkgbase = designcraft-nightly-bin
+	pkgdesc = DesignCraft page layout editor - upstream nightly binary
+	pkgver = 0.23.0.nightly.20261224.51484162675.1.gd0e508ba117a
+	pkgrel = 1
+	url = https://github.com/storytold/designcraft
+	arch = x86_64
+	license = MIT
+	license = Apache-2.0
+	depends = glibc
+	depends = gcc-libs
+	depends = fontconfig
+	depends = libx11
+	depends = libxcursor
+	depends = libxi
+	depends = libxrandr
+	depends = libxkbcommon
+	depends = wayland
+	depends = alsa-lib
+	source = https://github.com/storytold/designcraft/releases/download/v0.23.0-nightly.20261224.51484162675.1.gd0e508ba117a/designcraft-0.23.0-nightly.20261224.51484162675.1.gd0e508ba117a-linux-x86_64-nightly.tar.gz
+	sha256sums = a02136113ad378b225699613f97f8c7cfa1cde60371e435cd9005c1b4b27e8a6
+
+pkgname = designcraft-nightly-bin

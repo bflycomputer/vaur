@@ -1,0 +1,22 @@
+pkgbase = pdfcraft-nightly-bin
+	pkgdesc = PdfCraft PDF editor - upstream nightly binary
+	pkgver = 0.23.2.nightly.20261224.51542198874.1.gbc286df3bfd4
+	pkgrel = 1
+	url = https://github.com/storytold/pdfcraft
+	arch = x86_64
+	license = MIT
+	license = Apache-2.0
+	depends = glibc
+	depends = gcc-libs
+	depends = fontconfig
+	depends = libx11
+	depends = libxcursor
+	depends = libxi
+	depends = libxrandr
+	depends = libxkbcommon
+	depends = wayland
+	depends = alsa-lib
+	source = https://github.com/storytold/pdfcraft/releases/download/v0.23.2-nightly.20261224.51542198874.1.gbc286df3bfd4/pdfcraft-0.23.2-nightly.20261224.51542198874.1.gbc286df3bfd4-linux-x86_64-nightly.tar.gz
+	sha256sums = 86a06ab96ef2f9726491ca973eaf9a271652706ee60a9bac8eab8beaf828821f
+
+pkgname = pdfcraft-nightly-bin

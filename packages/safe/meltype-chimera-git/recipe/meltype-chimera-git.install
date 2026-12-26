@@ -1,0 +1,18 @@
+# SPDX-License-Identifier: GPL-3.0-or-later
+# Copyright (C) 2026 Meltype Contributors
+# shellcheck shell=bash
+
+# Do not create a system cache for the IBus list (ibus write-cache --system): Arch's ibus does not have a system cache,
+# ibus-daemon sees updates to the IBus component folder and rebuilds the user-specific cache.
+
+post_install() {
+  echo "Installed Meltype-Chimera. Please re-login, then add Meltype to the input source (IBus) or fcitx5 settings."
+}
+
+pre_upgrade() {
+  pkill -f /opt/meltype-chimera/ibus-engine-meltype-chimera > /dev/null 2>&1 || true
+}
+
+pre_remove() {
+  pre_upgrade
+}

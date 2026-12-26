@@ -1,6 +1,6 @@
 pkgbase = peep-tui-bin
 	pkgdesc = Terminal file explorer with media, Markdown and Mermaid previews
-	pkgver = 0.4.1
+	pkgver = 0.5.0
 	pkgrel = 1
 	url = https://github.com/lancekrogers/peep
 	arch = x86_64
@@ -9,13 +9,14 @@ pkgbase = peep-tui-bin
 	depends = ffmpeg
 	depends = mpv
 	depends = poppler
+	depends = librsvg
 	conflicts = peep
 	conflicts = peep-bin
 	conflicts = peep-tui
 	options = !strip
-	source_x86_64 = https://github.com/lancekrogers/peep/releases/download/v0.4.1/peep_0.4.1_linux_amd64.tar.gz
-	sha256sums_x86_64 = bf3192222833079682a74bf3468e566667f7892afb15b135ef1bf51872ceb04c
-	source_aarch64 = https://github.com/lancekrogers/peep/releases/download/v0.4.1/peep_0.4.1_linux_arm64.tar.gz
-	sha256sums_aarch64 = 74257f2d813fdf7a77842568adc52da932e00c6ce4999bec5140e4eb64403646
+	source_x86_64 = https://github.com/lancekrogers/peep/releases/download/v0.5.0/peep_0.5.0_linux_amd64.tar.gz
+	sha256sums_x86_64 = 04940790d359b77abb6e0cc68808bcd93fc617448c9a429d8ff68d230d8928fd
+	source_aarch64 = https://github.com/lancekrogers/peep/releases/download/v0.5.0/peep_0.5.0_linux_arm64.tar.gz
+	sha256sums_aarch64 = 31a63bdcf714285626af930edaa2c7167187e2aa58a08c4fca35a1015cea2917
 
 pkgname = peep-tui-bin

@@ -1,6 +1,6 @@
 pkgbase = yoink-bin
 	pkgdesc = url > md
-	pkgver = 0.4.1
+	pkgver = 0.4.4
 	pkgrel = 1
 	url = https://github.com/hyperpuncher/yoink
 	arch = x86_64
@@ -8,12 +8,12 @@ pkgbase = yoink-bin
 	license = MIT
 	depends = curl
 	depends = glibc
-	provides = yoink=0.4.1
+	provides = yoink=0.4.4
 	conflicts = yoink
 	options = !strip
-	source_x86_64 = yoink-bin-0.4.1-linux-x64.tar.zst::https://github.com/hyperpuncher/yoink/releases/download/v0.4.1/yoink-linux-x64.tar.zst
-	sha256sums_x86_64 = c49d0b56c5d6b00e05b7e5375a7a8bbc8d3570f2a7242eeb5e0afdfda6325477
-	source_aarch64 = yoink-bin-0.4.1-linux-arm64.tar.zst::https://github.com/hyperpuncher/yoink/releases/download/v0.4.1/yoink-linux-arm64.tar.zst
-	sha256sums_aarch64 = b74432a0a620bc6a1b2e22626c63356709197239a97c0c5d9a3e547f356028c6
+	source_x86_64 = yoink-bin-0.4.4-linux-x64.tar.zst::https://github.com/hyperpuncher/yoink/releases/download/v0.4.4/yoink-linux-x64.tar.zst
+	sha256sums_x86_64 = d183de76d96282d39433c3702f1ea1f0a7d98ad128121fffbbf100ae492ba63c
+	source_aarch64 = yoink-bin-0.4.4-linux-arm64.tar.zst::https://github.com/hyperpuncher/yoink/releases/download/v0.4.4/yoink-linux-arm64.tar.zst
+	sha256sums_aarch64 = ed04bce4612d362977534d4c8e943abd9fe3aa25e73cbf9a0dce24ecdd67fa36
 
 pkgname = yoink-bin

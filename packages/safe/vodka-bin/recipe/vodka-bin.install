@@ -1,0 +1,5 @@
+post_install() {
+  echo "VODKA is installed. Run 'vodka-launcher' (or the menu entry) to select"
+  echo "the game folder and check the setup. Updates come through pacman:"
+  echo "the launcher's self-update cannot write to /opt/vodka."
+}
