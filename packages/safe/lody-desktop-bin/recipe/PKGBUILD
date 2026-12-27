@@ -2,7 +2,7 @@
 
 pkgname=lody-desktop-bin
 _pkgname=lody-desktop
-pkgver=0.122.0
+pkgver=0.125.1
 pkgrel=1
 pkgdesc='Team workspace for the coding agents you already run'
 arch=('x86_64')
@@ -27,7 +27,7 @@ provides=("${_pkgname}=$pkgver")
 conflicts=("$_pkgname" 'lody' 'lody-bin')
 options=('!debug')
 source=("${_pkgname}-${pkgver}-amd64.deb::https://updates.lody.ai/production/Lody-${pkgver}-amd64.deb")
-sha256sums=('a2cbd15449a9f0ce5826a208ceea07769ec58889fa862ce493374b4d474bfe5a')
+sha256sums=('42b7938bbdbea85cbec07b6349b70a1db7ed0cf5c7c48cf49d8d6d6ff334a792')
 
 prepare() {
   bsdtar -xf "${srcdir}/${_pkgname}-${pkgver}-amd64.deb" -C "${srcdir}" 'data.tar.*'

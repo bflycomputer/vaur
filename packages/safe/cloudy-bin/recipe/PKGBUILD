@@ -1,6 +1,6 @@
 # Maintainer: Neal Peng<vimlinux@proton.me>
 pkgname=cloudy-bin
-pkgver=1.5.2
+pkgver=1.5.5
 pkgrel=1
 pkgdesc="Third-party NetEase Cloud Music desktop client"
 arch=('x86_64' 'aarch64')
@@ -9,7 +9,7 @@ license=('AGPL-3.0-only')
 depends=(
     'alsa-lib'
     'glib2'
-    'gtk3'
+    'gtk4'
     'hicolor-icon-theme'
     'webkit2gtk-4.1'
 )
@@ -21,8 +21,8 @@ conflicts=('cloudy')
 options=(!strip !debug)
 source_x86_64=("https://github.com/nya-owo/cloudy/releases/download/v${pkgver}/cloudy-${pkgver}-linux-amd64.tar.gz")
 source_aarch64=("https://github.com/nya-owo/cloudy/releases/download/v${pkgver}/cloudy-${pkgver}-linux-arm64.tar.gz")
-sha256sums_x86_64=('2e8aa56ff182283c9f0a32a592ed40beff6bcc6181b707f9f601d43d8044cab0')
-sha256sums_aarch64=('e05e8e7de0e8593aac0a04b85f572bf695b324e7e5ac9f0299800891e50c0a27')
+sha256sums_x86_64=('0d5ed101fe50a36c99e3b4fb3ea069994336ca28ab7dc9fe0a85c45de882cad4')
+sha256sums_aarch64=('ae11817486919bee04c34a3396ea2921f55db896cd8d221d7df95b2708d773dd')
 
 package() {
     install -Dm755 "${srcdir}/cloudy" "${pkgdir}/usr/bin/cloudy"

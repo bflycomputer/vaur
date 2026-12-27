@@ -2,13 +2,13 @@
 
 pkgname="pengvin-git"
 _pkgname="pengvin"
-pkgver="0.3.1.r26.g2aba0df"
+pkgver="0.3.3.r30.g868b0c8"
 pkgrel="1"
-pkgdesc="Run an Xbox Series title natively on Linux"
+pkgdesc="Run Grand Theft Auto VI natively on Linux"
 arch=("x86_64")
 url="https://radicle.network/nodes/iris.radicle.network/rad:z2K8fticzSEZb5PF9YDFk2GHY3V3b"
 license=("GPL-3.0-or-later")
-depends=("gcc-libs" "glibc"
+depends=("libgcc" "glibc"
          # graphics
          "vulkan-icd-loader" "vulkan-driver" "libglvnd"
          # windowing
@@ -22,11 +22,11 @@ depends=("gcc-libs" "glibc"
 makedepends=("radicle" "cargo")
 # each optional `pengvin setup` step and mod build checks for its own tools
 optdepends=(# setup and mod builds
-            "curl: setup downloads (fsr4, xess, ray-regeneration, dlss, dlssg), build mods"
-            "rust: setup dlssg, build mods"
+            "curl: build mods, setup fsr4, xess, ray-regeneration, dlss, dlssg, dlssnr"
+            "rust: build mods, setup dlssg"
             # setup
             "patch: setup ray-regeneration, dlssg"
-            "vulkan-headers: setup fsr-mfg, dlss, dlssg"
+            "vulkan-headers: setup fsr-mfg, dlss, dlssg, dlssnr"
             "cmake: setup ray-regeneration"
             "spirv-tools: setup fsr-mfg"
             "mingw-w64-gcc: setup fsr-mfg"
@@ -36,7 +36,9 @@ optdepends=(# setup and mod builds
             "libpipewire: build mods"
             "openssl: build mods"
             # mods
-            "libsndfile: audio files in mods")
+            "libsndfile: audio files in mods"
+            # cpu priority
+            "polkit: CPU priority scheduler")
 provides=("${_pkgname}")
 conflicts=("${_pkgname}")
 options=("!lto")
@@ -50,7 +52,7 @@ b2sums=("SKIP"
 # pinned like in install.sh: repository, release signer, first accepted main release
 _rid="z2K8fticzSEZb5PF9YDFk2GHY3V3b"
 _delegate="z6MkkqggdCL9gzKmDcrEYVjT4NW5TbB8E6jmkrnW34sj9oih"
-_stable_base="bd66bedcb0c35edd55cee7e90a3a0a9e207dce47"
+_stable_base="7bf05fe29c859a3594d4ae17f5a37a956298c413"
 
 pkgver() {
   cd "${_pkgname}"
@@ -84,7 +86,8 @@ build() {
   # makepkg's RUSTFLAGS override .cargo/config.toml, which asks for target-cpu=native
   # so we add it back
   export RUSTFLAGS="-C target-cpu=native ${RUSTFLAGS}"
-  cargo build --release --frozen -p "${_pkgname}"
+  # like install.sh, skip the slint interpreter
+  cargo build --release --frozen -p "${_pkgname}" --no-default-features --features "launcher"
 }
 
 package() {

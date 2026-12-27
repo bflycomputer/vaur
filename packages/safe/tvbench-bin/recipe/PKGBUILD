@@ -1,5 +1,5 @@
 pkgname=tvbench-bin
-pkgver=0.1.1
+pkgver=0.1.3
 pkgrel=1
 pkgdesc='Ad-free media centre with a modern home screen and many media sources (desktop build)'
 arch=('x86_64' 'aarch64')
@@ -16,8 +16,8 @@ options=('!debug')
 _asset=tvbench-$pkgver
 source_x86_64=("$_asset-linux-x86_64.tar.gz::https://github.com/v0l/tvbench/releases/download/v$pkgver/$_asset-linux-x86_64.tar.gz")
 source_aarch64=("$_asset-linux-aarch64.tar.gz::https://github.com/v0l/tvbench/releases/download/v$pkgver/$_asset-linux-aarch64.tar.gz")
-sha256sums_x86_64=('9c30275d58cb00a0bbb3e7dfa86472dd8c30bf6621ae75caa5a234532c827b32')
-sha256sums_aarch64=('0c8d04e34629a2b23e5404debe2cb9f492f8717d964c6ff84757e4bb38afa2e8')
+sha256sums_x86_64=('c13b1067568b0dd1621c09a3bd2a144a523c70349ad13abab5bd94cc6cb85454')
+sha256sums_aarch64=('090caf69d00bc45055807a8bae16451bc4ec1f1225c278b182eb296f08abc81b')
 
 package() {
     cd "$srcdir/$_asset"

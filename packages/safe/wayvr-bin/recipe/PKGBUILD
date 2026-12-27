@@ -4,7 +4,7 @@ _pkgname=wayvr
 orgname=wayvr-org
 pkgname="$_pkgname-bin"
 pkgver='26.12.0'
-pkgrel=1
+pkgrel=2
 pkgdesc="OpenXR desktop overlay for Wayland compositors (binary release)"
 arch=('x86_64')
 url="https://github.com/$orgname/$_pkgname"
@@ -20,24 +20,24 @@ conflicts=(
 )
 
 depends=(
-  'glibc'
-  'gcc-libs'
-  'libx11'
-  'libxrandr'
-  'libxinerama'
-  'libxkbcommon'
-  'wayland'
-  'libdrm'
-  'vulkan-icd-loader'
-  'fontconfig'
-  'freetype2'
-  'dbus'
-  'libpipewire'
-  'libinput'
-  'alsa-lib'
-  'openvr'
-  'dav1d'
-  'openxr'
+  glibc
+  libxkbcommon
+  libxkbcommon-x11
+  hicolor-icon-theme
+  libx11
+  libstdc++
+  libxcb
+  openssl
+  libxext
+  libxrandr
+  libgcc
+  dbus
+  libpipewire
+  libinput
+  alsa-lib
+  openxr
+  openvr
+  dav1d
 )
 
 optdepends=(

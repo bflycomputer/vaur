@@ -1,6 +1,6 @@
 pkgbase = glint-viewer-bin
 	pkgdesc = Minimal, fast image viewer with SVG support (prebuilt)
-	pkgver = 1.2.1
+	pkgver = 1.4.0
 	pkgrel = 1
 	url = https://git.arch-box.net/LukasVH/glint
 	arch = x86_64
@@ -17,12 +17,12 @@ pkgbase = glint-viewer-bin
 	depends = wayland
 	optdepends = ttf-font: text in SVG images
 	optdepends = libheif: AVIF and HEIC images
-	provides = glint-viewer=1.2.1
+	provides = glint-viewer=1.4.0
 	conflicts = glint-viewer
 	conflicts = glint
 	options = !strip
 	options = !debug
-	source = https://git.arch-box.net/LukasVH/glint/releases/download/v1.2.1/glint-1.2.1-x86_64-linux.tar.gz
-	sha256sums = c814cd5258c20d0ac693aa927d46c5d8da1cc23729ca51855ae906b8b15b7519
+	source = https://git.arch-box.net/LukasVH/glint/releases/download/v1.4.0/glint-1.4.0-x86_64-linux.tar.gz
+	sha256sums = c907a06dca73ba029e74a67bf43a28cb70b43ab3b9bb5febbae15d0e8f8034bc
 
 pkgname = glint-viewer-bin

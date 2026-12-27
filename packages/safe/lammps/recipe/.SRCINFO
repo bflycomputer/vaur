@@ -1,0 +1,26 @@
+pkgbase = lammps
+	pkgdesc = Public development project of the LAMMPS MD software package
+	pkgver = 20260930
+	pkgrel = 2
+	url = https://github.com/lammps/lammps
+	arch = x86_64
+	license = GPL
+	makedepends = cmake>=3.1
+	makedepends = python-pip
+	makedepends = python-build
+	makedepends = python-setuptools>=42
+	makedepends = python-wheel
+	makedepends = ffmpeg
+	depends = fftw
+	depends = openmpi
+	depends = libpng
+	depends = python
+	optdepends = ffmpeg: required for dump movie video output
+	optdepends = clang
+	optdepends = python-mpi4py
+	provides = lammps
+	conflicts = lammps-git
+	source = https://github.com/lammps/lammps/archive/refs/tags/stable_30Sep2026_update2.zip
+	sha256sums = 7ce5a21c27e652d794d72235dde8053b503cbdcc2def1750d9927a0d53e5fd27
+
+pkgname = lammps

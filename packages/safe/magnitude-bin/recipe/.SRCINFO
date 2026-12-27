@@ -1,6 +1,6 @@
 pkgbase = magnitude-bin
 	pkgdesc = Inference engine that spreads models across your GPU, RAM, and SSD (prebuilt)
-	pkgver = 0.3.51
+	pkgver = 0.3.55
 	pkgrel = 1
 	url = https://github.com/magnitudedev/magnitude
 	install = magnitude-bin.install
@@ -13,20 +13,20 @@ pkgbase = magnitude-bin
 	depends = bash
 	optdepends = vulkan-icd-loader: inference on Vulkan GPUs
 	optdepends = nvidia-utils: inference on NVIDIA GPUs
-	provides = magnitude=0.3.51
+	provides = magnitude=0.3.55
 	conflicts = magnitude
 	conflicts = magnitude-desktop
 	options = !strip
 	options = !debug
 	source = magnitude.sh
 	sha256sums = 2852139dc3aa194c522a66d7ed93fe1687159cdc58706c6d2a79d6c93160feff
-	source_x86_64 = magnitude-cli-only-0.3.51-x86_64.tar.gz::https://github.com/magnitudedev/magnitude/releases/download/%40magnitudedev%2Fcli%400.3.51/magnitude-cli-only-linux-x64-gnu.tar.gz
-	source_x86_64 = magnitude-icn-base-0.3.51-x86_64.tar.gz::https://github.com/magnitudedev/magnitude/releases/download/%40magnitudedev%2Fcli%400.3.51/magnitude-icn-base-linux-x64-gnu.tar.gz
-	sha256sums_x86_64 = f84d3936d9ac860c8e6b622ff011839d3b46aaf3402a8ec7d63c82ac50ee0651
-	sha256sums_x86_64 = 2a9a19dd8f64aa384f1728bd7f5585afd800a752b91ff48d5b949de76e52be5b
-	source_aarch64 = magnitude-cli-only-0.3.51-aarch64.tar.gz::https://github.com/magnitudedev/magnitude/releases/download/%40magnitudedev%2Fcli%400.3.51/magnitude-cli-only-linux-arm64-gnu.tar.gz
-	source_aarch64 = magnitude-icn-base-0.3.51-aarch64.tar.gz::https://github.com/magnitudedev/magnitude/releases/download/%40magnitudedev%2Fcli%400.3.51/magnitude-icn-base-linux-arm64-gnu.tar.gz
-	sha256sums_aarch64 = 320c58208062bb1c5538073cf9eab99fe58d834f60f6228a89530439f272f552
-	sha256sums_aarch64 = 440fd73c49a2bb230f203b22a7a6ae5052ebbed324bc1d82ab5bdfd3b32069a7
+	source_x86_64 = magnitude-cli-only-0.3.55-x86_64.tar.gz::https://github.com/magnitudedev/magnitude/releases/download/%40magnitudedev%2Fcli%400.3.55/magnitude-cli-only-linux-x64-gnu.tar.gz
+	source_x86_64 = magnitude-icn-base-0.3.55-x86_64.tar.gz::https://github.com/magnitudedev/magnitude/releases/download/%40magnitudedev%2Fcli%400.3.55/magnitude-icn-base-linux-x64-gnu.tar.gz
+	sha256sums_x86_64 = 01d265f4d322f09e43d2caedd22d18906d023882544862a47394c7cf66cf93c1
+	sha256sums_x86_64 = 98bfc60a891361e4eb89d4f952ac25c227322fdf4a2c08946ef6d1e1dec0759e
+	source_aarch64 = magnitude-cli-only-0.3.55-aarch64.tar.gz::https://github.com/magnitudedev/magnitude/releases/download/%40magnitudedev%2Fcli%400.3.55/magnitude-cli-only-linux-arm64-gnu.tar.gz
+	source_aarch64 = magnitude-icn-base-0.3.55-aarch64.tar.gz::https://github.com/magnitudedev/magnitude/releases/download/%40magnitudedev%2Fcli%400.3.55/magnitude-icn-base-linux-arm64-gnu.tar.gz
+	sha256sums_aarch64 = fadc0e5117a4d59c3ee337bde92bb7cdb25fdfd0cfac018a9a3b9367118a2c98
+	sha256sums_aarch64 = 25c4de0a03a6db15e70f6e1ec7df3b02c1cc3380d808bc54f1cb33db2c6dc3f5
 
 pkgname = magnitude-bin

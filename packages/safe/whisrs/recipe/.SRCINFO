@@ -1,6 +1,6 @@
 pkgbase = whisrs
 	pkgdesc = Linux-first voice-to-text dictation tool, written in Rust
-	pkgver = 0.3.0
+	pkgver = 0.3.1
 	pkgrel = 1
 	url = https://github.com/y0sif/whisrs
 	arch = x86_64
@@ -13,12 +13,13 @@ pkgbase = whisrs
 	makedepends = vulkan-icd-loader
 	makedepends = shaderc
 	makedepends = spirv-headers
-	depends = gcc-libs
 	depends = alsa-lib
+	depends = libgcc
+	depends = libstdc++
 	depends = libxkbcommon
 	options = !lto
-	source = whisrs-0.3.0.tar.gz::https://github.com/y0sif/whisrs/archive/refs/tags/v0.3.0.tar.gz
-	sha256sums = bce18067610e09babbc04ce46522d364795f2bcc2510c833758cc63f8250e694
+	source = whisrs-0.3.1.tar.gz::https://github.com/y0sif/whisrs/archive/refs/tags/v0.3.1.tar.gz
+	sha256sums = 9afcaff281988b514dea7b03af13388f4cb1d823aee265ffb49bd84b2ac25729
 
 pkgname = whisrs
 	pkgdesc = Linux-first voice-to-text dictation tool, written in Rust (CPU)
@@ -26,8 +27,9 @@ pkgname = whisrs
 
 pkgname = whisrs-cuda
 	pkgdesc = Linux-first voice-to-text dictation tool, written in Rust (NVIDIA CUDA)
-	depends = gcc-libs
 	depends = alsa-lib
+	depends = libgcc
+	depends = libstdc++
 	depends = libxkbcommon
 	depends = cuda
 	depends = nvidia-utils
@@ -37,8 +39,9 @@ pkgname = whisrs-cuda
 
 pkgname = whisrs-vulkan
 	pkgdesc = Linux-first voice-to-text dictation tool, written in Rust (Vulkan)
-	depends = gcc-libs
 	depends = alsa-lib
+	depends = libgcc
+	depends = libstdc++
 	depends = libxkbcommon
 	depends = vulkan-icd-loader
 	depends = vulkan-driver

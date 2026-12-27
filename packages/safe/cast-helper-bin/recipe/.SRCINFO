@@ -1,6 +1,6 @@
 pkgbase = cast-helper-bin
 	pkgdesc = Chromecast and AirPlay mirroring and media playback, shared by the Dux Shell Cast plugin and other apps (prebuilt binary)
-	pkgver = 0.3.0
+	pkgver = 0.4.0
 	pkgrel = 1
 	url = https://github.com/Conava/cast-helper
 	arch = x86_64
@@ -13,19 +13,21 @@ pkgbase = cast-helper-bin
 	depends = gst-plugins-bad
 	depends = gst-plugin-pipewire
 	depends = gst-plugin-va
-	optdepends = gst-plugins-good: more formats and photos
+	optdepends = nvidia-utils: encoding on NVIDIA GPUs
+	optdepends = gst-plugins-ugly: encoding on the CPU
+	optdepends = gst-plugins-good: more formats, photos, and niri on Intel GPUs
 	optdepends = gst-libav: converting videos
 	optdepends = libheif: HEIC photos
 	optdepends = doubletake-bin: AirPlay mirroring
-	provides = cast-helper=0.3.0
+	provides = cast-helper=0.4.0
 	conflicts = cast-helper
 	options = !strip
 	options = !debug
-	source = LICENSE-0.3.0::https://raw.githubusercontent.com/Conava/cast-helper/v0.3.0/LICENSE
+	source = LICENSE-0.4.0::https://raw.githubusercontent.com/Conava/cast-helper/v0.4.0/LICENSE
 	sha256sums = fb33b89e664985fce73ca1a81265b63c3d741593ef8a4dd94f70d00490a5fdd1
-	source_x86_64 = cast-helper-0.3.0-x86_64::https://github.com/Conava/cast-helper/releases/download/v0.3.0/cast-helper-x86_64
-	sha256sums_x86_64 = 2931a0da157b4033e31e47c3fb5dc0f94f94fe3a67df4831402fa1f777760c6d
-	source_aarch64 = cast-helper-0.3.0-aarch64::https://github.com/Conava/cast-helper/releases/download/v0.3.0/cast-helper-aarch64
-	sha256sums_aarch64 = aa5af3d3014ca34975410e2864985d5895fa9113844f97e0c98da7ebc2bb9465
+	source_x86_64 = cast-helper-0.4.0-x86_64::https://github.com/Conava/cast-helper/releases/download/v0.4.0/cast-helper-x86_64
+	sha256sums_x86_64 = 42d1eb83c86450e165b91b0c94c1cb3e7b12a0693b09a3d2fc1318d217c7aa5a
+	source_aarch64 = cast-helper-0.4.0-aarch64::https://github.com/Conava/cast-helper/releases/download/v0.4.0/cast-helper-aarch64
+	sha256sums_aarch64 = c6e4ebc3c261e5b708c305d6dac466207f030779f3fc10bd1123ec97fe34d458
 
 pkgname = cast-helper-bin

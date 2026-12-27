@@ -1,6 +1,6 @@
 pkgbase = android-studio-dummy
 	pkgdesc = The official Android IDE, dummy package
-	pkgver = 2024.2.1.10
+	pkgver = 2026.2.3.7
 	pkgrel = 1
 	url = https://developer.android.com/
 	install = android-studio-dummy.install
@@ -9,19 +9,24 @@ pkgbase = android-studio-dummy
 	license = APACHE
 	makedepends = unzip
 	depends = alsa-lib
+	depends = fontconfig
 	depends = freetype2
 	depends = libxrender
 	depends = libxtst
 	depends = which
 	optdepends = gtk2: GTK+ look and feel
+	optdepends = libbsd: emulator support
 	optdepends = libgl: emulator support
+	optdepends = libxkbcommon: Wayland support for the bundled runtime
+	optdepends = libxkbfile: emulator support
 	optdepends = ncurses5-compat-libs: native debugger support
+	optdepends = vulkan-icd-loader: Vulkan acceleration for Gemini local models
 	provides = android-studio
 	conflicts = android-studio
 	conflicts = android-studio-beta
 	conflicts = android-studio-canary
 	conflicts = android-studio-dev
 	source = android-studio.desktop::https://aur.archlinux.org/cgit/aur.git/plain/android-studio.desktop?h=android-studio
-	sha256sums = 73cd2dde1d0f99aaba5baad1e2b91c834edd5db3c817f6fb78868d102360d3c4
+	sha256sums = 2761ed0a1617cff9276cd320aa6b6c40bf3758e932b3e1ea7ef96c294dae9fc1
 
 pkgname = android-studio-dummy

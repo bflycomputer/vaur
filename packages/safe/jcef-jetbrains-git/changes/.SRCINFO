@@ -1,0 +1,35 @@
+pkgbase = jcef-jetbrains-git
+	pkgdesc = A simple framework for embedding Chromium-based browsers into Java-based applications. (Used for JetBrainsRuntime)
+	pkgver = 150.0.14.api1.21.r1249.160a2091
+	pkgrel = 1
+	url = https://github.com/JetBrains/jcef
+	arch = x86_64
+	license = BSD-3-Clause
+	makedepends = jdk21-openjdk
+	makedepends = cmake
+	makedepends = git
+	makedepends = ninja
+	makedepends = python
+	makedepends = ant
+	makedepends = unzip
+	makedepends = zip
+	depends = java-runtime
+	depends = libxcursor
+	depends = at-spi2-atk
+	depends = libxkbcommon
+	depends = libxcomposite
+	depends = mesa
+	depends = libcups
+	depends = pango
+	depends = libxrandr
+	depends = alsa-lib
+	depends = nss
+	depends = libxdamage
+	provides = jcef-jetbrains
+	conflicts = jcef-jetbrains
+	source = git+https://github.com/JetBrains/jcef.git#branch=dev
+	source = boost-locale-cmake-4.5.patch
+	sha256sums = SKIP
+	sha256sums = 082b5182012252f37be64ddbe2da9accf0217632b8750f72c9e7bb3c12dcbcaa
+
+pkgname = jcef-jetbrains-git

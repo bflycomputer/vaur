@@ -1,6 +1,6 @@
 pkgbase = finamp-git
 	pkgdesc = An open source Jellyfin music player
-	pkgver = 5030.903b0cfe
+	pkgver = 5787.eae4bf5d
 	pkgrel = 1
 	url = https://github.com/finamp-app/finamp
 	arch = x86_64
@@ -9,13 +9,13 @@ pkgbase = finamp-git
 	makedepends = git
 	makedepends = clang
 	makedepends = cmake
+	makedepends = fvm
 	makedepends = ninja
+	makedepends = patchelf
 	makedepends = xz
 	depends = gtk3
 	depends = pango
-	optdepends = fvm
-	optdepends = flutter-tool
-	optdepends = flutter-target-linux
+	depends = libmpv.so
 	provides = finamp
 	conflicts = finamp
 	source = finamp::git+https://github.com/finamp-app/finamp.git#branch=redesign

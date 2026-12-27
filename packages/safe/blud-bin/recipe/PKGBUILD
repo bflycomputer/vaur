@@ -1,9 +1,9 @@
 # Maintainer: Jonatan Jonasson <notes@madeingotland.com>
 
 pkgname=blud-bin
-pkgver=0.2.0
+pkgver=0.13.2
 pkgrel=1
-pkgdesc='Unofficial native app for T3 Code: every coding agent side by side, on a strip or a canvas'
+pkgdesc='Unofficial native app for T3 Code: see which coding agent needs you, and read, answer and steer them all'
 arch=('x86_64')
 url='https://github.com/OneNoted/blud'
 license=('MIT' 'OFL-1.1')
@@ -34,7 +34,7 @@ provides=('blud')
 conflicts=('blud')
 options=('!debug' '!strip')
 source=("$url/releases/download/v$pkgver/blud-$pkgver-linux-x86_64.tar.gz")
-sha256sums=('045823e15658ff0b4b135b43e0e382a5966fcccf0beeb9d2b9c801033f884ebc')
+sha256sums=('a7ef1932a3133f59b9a28718562e3cde0970b70fa06192831652d4d9cb6a6d46')
 
 package() {
   cd "blud-$pkgver-linux-x86_64"

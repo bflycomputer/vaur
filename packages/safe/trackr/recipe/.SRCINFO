@@ -1,0 +1,25 @@
+pkgbase = trackr
+	pkgdesc = Self-hosted GTK4 news reader for the subjects you follow, with AI translation
+	pkgver = 0.5.1
+	pkgrel = 1
+	url = https://github.com/kristyancarvalho/trackr
+	arch = x86_64
+	arch = aarch64
+	license = GPL-3.0-only
+	makedepends = go
+	makedepends = gobject-introspection
+	depends = glibc
+	depends = glib2
+	depends = gtk4
+	depends = libadwaita
+	depends = cairo
+	depends = pango
+	depends = gdk-pixbuf2
+	depends = graphene
+	depends = hicolor-icon-theme
+	optdepends = trackr-server: run the server on this computer
+	options = !debug
+	source = trackr-0.5.1.tar.gz::https://github.com/kristyancarvalho/trackr/archive/refs/tags/v0.5.1.tar.gz
+	sha256sums = 38a9acef541ed21570d375cd43202dcde0af925b892ed830e9dd4edf020706a8
+
+pkgname = trackr
