@@ -4,14 +4,14 @@
 
 pkgname='fender-studio-pro-8'
 pkgver='8.2.2.115879'
-pkgrel='1'
+pkgrel='2'
 pkgdesc='Digital audio workstation (DAW), used to create, record, mix and master music'
 arch=('x86_64')
 url='https://www.fender.com/redirects/studiopro_product_page'
-license=('custom')
-depends=('alsa-lib' 'wayland' 'sdbus-cpp' 'gcc-libs' 'glibc' 'fontconfig'
-         'openssl-3' 'util-linux-libs' 'libunistring' 'libglvnd' 'libxkbcommon'
-         'hicolor-icon-theme')
+license=('LicenseRef-Fender-Studio-Pro-EULA AND LicenseRef-CCL-3rd-Party AND LicenseRef-FMIC-3rd-Party')
+depends=('alsa-lib' 'wayland' 'sdbus-cpp' 'libatomic' 'libgcc' 'libstdc++' 'glibc'
+         'fontconfig' 'openssl-3' 'util-linux-libs' 'libunistring' 'libglvnd'
+         'libxkbcommon' 'hicolor-icon-theme')
 optdepends=('jack' 'pipewire' 'vulkan-icd-loader' 'vulkan-driver' 'ffmpeg8.1' 'avahi')
 provides=('clap-host' 'vst3-host')
 conflicts=('studio-one-7')

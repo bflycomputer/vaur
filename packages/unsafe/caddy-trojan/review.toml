@@ -1,0 +1,3 @@
+score = 7
+reviewed_by = ["claude-mythos-5-2 xhigh", "gpt-6.3-astra xhigh"]
+findings = ["Its service runs Caddy as root with the control interface open to every local user, which could let them become root.", "Builds whatever version of its Trojan plugin is newest, with no pinned version or checksum."]
