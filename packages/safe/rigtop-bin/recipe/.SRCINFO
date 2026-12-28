@@ -1,6 +1,6 @@
 pkgbase = rigtop-bin
 	pkgdesc = System monitor for workstations, laptops and NAS with storage health, per-process GPU memory
-	pkgver = 0.39.0
+	pkgver = 0.41.0
 	pkgrel = 1
 	url = https://github.com/akivajp/rigtop
 	arch = x86_64
@@ -11,9 +11,9 @@ pkgbase = rigtop-bin
 	provides = rigtop
 	conflicts = rigtop
 	options = !debug
-	source_x86_64 = rigtop-bin-0.39.0-x86_64.tar.gz::https://github.com/akivajp/rigtop/releases/download/v0.39.0/rigtop-v0.39.0-x86_64-unknown-linux-gnu.tar.gz
-	sha256sums_x86_64 = 96d256cc32261aa8e964820830045e7f4dcfe6a37e4105005275fcb6cc46cb33
-	source_aarch64 = rigtop-bin-0.39.0-aarch64.tar.gz::https://github.com/akivajp/rigtop/releases/download/v0.39.0/rigtop-v0.39.0-aarch64-unknown-linux-gnu.tar.gz
-	sha256sums_aarch64 = 034e6e6b5734730d9a3afafa6c14facefe0fb79d4d4c8aab33ab6e84f54d3475
+	source_x86_64 = rigtop-bin-0.41.0-x86_64.tar.gz::https://github.com/akivajp/rigtop/releases/download/v0.41.0/rigtop-v0.41.0-x86_64-unknown-linux-gnu.tar.gz
+	sha256sums_x86_64 = d9f223a9a1304c1032431eb769b46a5abde97f517c22faee4f0e0bb6d4b1065d
+	source_aarch64 = rigtop-bin-0.41.0-aarch64.tar.gz::https://github.com/akivajp/rigtop/releases/download/v0.41.0/rigtop-v0.41.0-aarch64-unknown-linux-gnu.tar.gz
+	sha256sums_aarch64 = e998c45e94b1d8c919b1fab28dc3979036ef4e7b1a7559f228e54a3b25eb0747
 
 pkgname = rigtop-bin
