@@ -1,0 +1,32 @@
+pkgbase = lightzone
+	pkgdesc = Open-source professional-level digital darkroom software
+	pkgver = 5.1.2
+	pkgrel = 1
+	url = https://github.com/ktgw0316/LightZone/
+	arch = x86_64
+	license = BSD-3-Clause
+	makedepends = java-environment>=25
+	makedepends = autoconf
+	makedepends = gcc
+	makedepends = make
+	makedepends = git
+	makedepends = libx11
+	makedepends = pkgconf
+	depends = gcc-libs
+	depends = glibc
+	depends = hicolor-icon-theme
+	depends = java-runtime>=25
+	depends = lcms2
+	depends = lensfun
+	depends = libjpeg-turbo
+	depends = libtiff
+	depends = libraw
+	depends = libxext
+	depends = libxrender
+	depends = libxtst
+	provides = lightzone
+	conflicts = lightzone-git
+	source = https://github.com/ktgw0316/LightZone//archive/6b1b9d4d47b396a7c4899f4af3094916d0bc4434.zip
+	sha256sums = 488cb364482d5ec5419ae3782f9d7ba61520b8b5aaa252708bb1ee1126234c0f
+
+pkgname = lightzone
