@@ -1,0 +1,16 @@
+pkgbase = science-mcp-bin
+	pkgdesc = Bounded scientific computing MCP server written in V (prebuilt binary)
+	pkgver = 0.2.0
+	pkgrel = 1
+	url = https://vlang-science.github.io/science-mcp/
+	arch = x86_64
+	license = MIT
+	depends = glibc
+	provides = science-mcp
+	conflicts = science-mcp
+	options = !strip
+	options = !debug
+	source_x86_64 = science-mcp-v0.2.0-linux-x86_64.tar.gz::https://github.com/vlang-science/science-mcp/releases/download/v0.2.0/science-mcp-v0.2.0-linux-x86_64.tar.gz
+	sha256sums_x86_64 = 3899b79a5e3290824cba35e65df93c91170021fd49ea17a6d066b85d45deef25
+
+pkgname = science-mcp-bin

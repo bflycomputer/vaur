@@ -1,0 +1,22 @@
+pkgbase = peerlark-server
+	pkgdesc = Enrollment server for the Peerlark (formerly Weft) overlay network, with a web interface and a lighthouse
+	pkgver = 0.3.4
+	pkgrel = 1
+	url = https://github.com/justusjz/peerlark
+	install = peerlark-server.install
+	arch = x86_64
+	arch = aarch64
+	license = Apache-2.0
+	makedepends = cargo
+	makedepends = nodejs
+	makedepends = npm
+	depends = glibc
+	depends = libgcc
+	optdepends = caddy: reverse proxy that gets TLS certificates by itself
+	options = !lto
+	options = !debug
+	backup = etc/peerlark/server.env
+	source = peerlark-server-0.3.4.tar.gz::https://github.com/justusjz/peerlark/archive/refs/tags/v0.3.4.tar.gz
+	sha256sums = e908f0a0ed75a6aed59d60501517aedab2dee73bb1f2fe2881c543d8eba31d62
+
+pkgname = peerlark-server

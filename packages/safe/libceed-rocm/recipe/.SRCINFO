@@ -1,0 +1,23 @@
+pkgbase = libceed-rocm
+	pkgdesc = Code for Efficient Extensible Discretizations (with ROCm)
+	pkgver = 1.1.2
+	pkgrel = 1
+	url = https://github.com/CEED/libCEED
+	arch = x86_64
+	license = BSD-2-Clause
+	makedepends = gcc-fortran
+	makedepends = valgrind
+	depends = glibc
+	depends = libgcc
+	depends = libstdc++
+	depends = libxsmm
+	depends = hip-runtime-amd
+	depends = hipblas
+	depends = magma-hip
+	provides = libceed=1.1.2
+	provides = libceed.so
+	conflicts = libceed
+	source = libCEED-1.1.2.tar.gz::https://github.com/CEED/libCEED/archive/refs/tags/v1.1.2.tar.gz
+	sha256sums = 2f749e03f8a5cff04585a5d7a387628b138db63d7991736c9078069b6676cfeb
+
+pkgname = libceed-rocm

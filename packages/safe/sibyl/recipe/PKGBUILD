@@ -1,7 +1,7 @@
 # Maintainer: Stefanie Jane <stef@hyperbliss.tech>
 
 pkgname=sibyl
-pkgver=1.7.2
+pkgver=1.9.1
 pkgrel=1
 pkgdesc="Cross-agent memory, tasks and messages for a whole team"
 arch=('any')
@@ -13,6 +13,7 @@ depends=(
     'docker'
     'docker-compose'
     'python>=3.13'
+    'python-anyio'
     'python-cryptography'
     'python-httpx'
     'python-packaging'
@@ -34,12 +35,12 @@ makedepends=(
     'python-wheel'
 )
 source=(
-    "sibyl-dev-${pkgver}.tar.gz::https://files.pythonhosted.org/packages/02/91/77768070ca1c45ca7df10e5e89943c778a1f59d340ab9159ea77b62110ca/sibyl_dev-1.7.2.tar.gz"
-    "sibyl-core-${pkgver}.tar.gz::https://files.pythonhosted.org/packages/9f/a6/7b3d893c0e3387e869f80ae8c4810a9fa0b8417c48460db4e54619582a1d/sibyl_core-1.7.2.tar.gz"
+    "sibyl-dev-${pkgver}.tar.gz::https://files.pythonhosted.org/packages/ed/06/7ec6d98af6eacea94693fc26d2831d5d4d0c44ab78e1b49a4667e26db586/sibyl_dev-1.9.1.tar.gz"
+    "sibyl-core-${pkgver}.tar.gz::https://files.pythonhosted.org/packages/97/8f/71b93f75b5000086142d7b1fad6770a480c2da4ff04687d5894182205b52/sibyl_core-1.9.1.tar.gz"
 )
 sha256sums=(
-    '1fff138eb8085722701af226f60f7a3b34a92f3e1d825e4643a4692401dd111f'
-    '0ebc0c5871ead6626971b55ba77101727767d8c3367cb3b27913709562c2cab0'
+    '12e809667fbc259cf0abf7125bda0246fe1af58931de5612560352d506785305'
+    '3ff5a2cb3051b8a8a087832e8fdc6865647109874041d21d088b260a72ae736d'
 )
 
 build() {

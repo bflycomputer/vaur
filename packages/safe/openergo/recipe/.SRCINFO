@@ -1,0 +1,19 @@
+pkgbase = openergo
+	pkgdesc = Keyboard and mouse usage tracker and break reminders
+	pkgver = 0.4.1
+	pkgrel = 1
+	url = https://github.com/wpbrown/openergo
+	arch = x86_64
+	license = GPL-3.0-only
+	makedepends = cargo
+	depends = alsa-lib
+	depends = glibc
+	depends = libgcc
+	depends = systemd
+	depends = systemd-libs
+	options = !lto
+	backup = etc/openergo.toml
+	source = https://github.com/wpbrown/openergo/releases/download/v0.4.1/openergo-0.4.1.tar.gz
+	sha256sums = 04d10b43013e6d8003971dc3e020b8ce3fc99fdcee1ba519c4d527180e498470
+
+pkgname = openergo

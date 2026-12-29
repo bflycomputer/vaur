@@ -1,12 +1,12 @@
 pkgbase = mcbtodo-desktop-bin
 	pkgdesc = Desktop client for mcbtodo workspaces (prebuilt)
-	pkgver = 0.11.4
+	pkgver = 0.13.0
 	pkgrel = 1
 	url = https://github.com/MCB-SMART-BOY/mcbtodo-desktop
 	arch = x86_64
 	arch = aarch64
 	license = Apache-2.0
-	depends = mcbtodo-workspace-ipc-9
+	depends = mcbtodo-workspace-ipc-13-segments-v2.plan-set-v2.vault-v1.errors-v1
 	depends = glibc
 	depends = gcc-libs
 	depends = libxkbcommon
@@ -20,13 +20,13 @@ pkgbase = mcbtodo-desktop-bin
 	depends = libx11
 	depends = vulkan-icd-loader
 	depends = vulkan-driver
-	provides = mcbtodo-desktop=0.11.4
+	provides = mcbtodo-desktop=0.13.0
 	conflicts = mcbtodo-desktop
 	options = !strip
 	options = !debug
-	source_x86_64 = mcbtodo-desktop-0.11.4-linux-x86_64.tar.gz::https://github.com/MCB-SMART-BOY/mcbtodo-desktop/releases/download/v0.11.4/mcbtodo-desktop-linux-x86_64.tar.gz
-	sha256sums_x86_64 = c00c63aadb4c4345306145e4f4cdbb64f5ad46d6b430d20b1402fd1cd8c0024c
-	source_aarch64 = mcbtodo-desktop-0.11.4-linux-aarch64.tar.gz::https://github.com/MCB-SMART-BOY/mcbtodo-desktop/releases/download/v0.11.4/mcbtodo-desktop-linux-aarch64.tar.gz
-	sha256sums_aarch64 = e441a6202aee106771ebbfa4b37cc17cbe5db44005b51d3927a8ed5e96bbc00b
+	source_x86_64 = mcbtodo-desktop-0.13.0-linux-x86_64.tar.gz::https://github.com/MCB-SMART-BOY/mcbtodo-desktop/releases/download/v0.13.0/mcbtodo-desktop-linux-x86_64.tar.gz
+	sha256sums_x86_64 = 49b7e9099b2071b173e2b9d523cb6ddcef90f8d912af6ef7f9f98446f5a7dbef
+	source_aarch64 = mcbtodo-desktop-0.13.0-linux-aarch64.tar.gz::https://github.com/MCB-SMART-BOY/mcbtodo-desktop/releases/download/v0.13.0/mcbtodo-desktop-linux-aarch64.tar.gz
+	sha256sums_aarch64 = eff48c80395768da51d109e311be583645502b46c6f44abe09e28f006d4b4861
 
 pkgname = mcbtodo-desktop-bin

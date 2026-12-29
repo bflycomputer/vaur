@@ -2,11 +2,11 @@
 
 pkgname=kibi-bin
 pkgver=0.3.3
-pkgrel=1
+pkgrel=2
 pkgdesc="A tiny text editor, written in Rust"
 url="https://github.com/ilai-deutel/kibi"
 makedepends=('slsa-verifier')
-depends=('gcc-libs' 'glibc' 'hicolor-icon-theme')
+depends=('libgcc' 'glibc' 'hicolor-icon-theme')
 conflicts=('kibi')
 provides=('kibi')
 arch=('x86_64' 'i686' 'aarch64')

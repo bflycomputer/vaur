@@ -3,13 +3,17 @@
 _pkgname=uiua
 pkgname=uiua-git
 pkgver=0.20.0.dev.3.r2.g9f9d2ba1e
-pkgrel=1
+pkgrel=2
 pkgdesc='A stack-based array programming language'
 arch=('aarch64' 'arm' 'armv6h' 'armv7h' 'i686' 'x86_64')
 url='https://www.uiua.org/'
 license=('MIT')
 depends=('alsa-lib' 'glibc' 'libffi' 'libgcc')
+# clang is required for bindgen in v4l.
 makedepends=('cargo' 'clang' 'git')
+# on x86_64 and i686, nasm is required for SIMD support in mozjpeg-sys.
+makedepends_i686=('nasm')
+makedepends_x86_64=('nasm')
 provides=("${_pkgname}=${pkgver}")
 conflicts=($_pkgname)
 source=("${_pkgname}::git+https://github.com/uiua-lang/uiua")
@@ -25,7 +29,7 @@ prepare() {
     export RUSTUP_TOOLCHAIN=stable
 
     cd $_pkgname
-    cargo fetch --locked --target "$(rustc -vV | sed -n 's/host: //p')"
+    cargo fetch --locked --target host-tuple
 }
 
 build() {

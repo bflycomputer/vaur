@@ -1,6 +1,6 @@
 pkgbase = bentwire-bin
 	pkgdesc = Desktop characters (Microsoft Agent and Office Assistant formats) for Wayland (release binaries)
-	pkgver = 0.15.0
+	pkgver = 0.17.0
 	pkgrel = 1
 	url = https://github.com/mschabhuettl/bentwire
 	arch = x86_64
@@ -12,12 +12,12 @@ pkgbase = bentwire-bin
 	depends = libgcc
 	depends = libxkbcommon
 	optdepends = espeak-ng: speech output
-	provides = bentwire=0.15.0
+	provides = bentwire=0.17.0
 	conflicts = bentwire
 	options = !debug
-	source_x86_64 = https://github.com/mschabhuettl/bentwire/releases/download/v0.15.0/bentwire-0.15.0-x86_64-unknown-linux-gnu.tar.gz
-	sha256sums_x86_64 = 82c8ddecffeccd72deff6e557eee1e46763e48e18eba899581913d9b929f01bc
-	source_aarch64 = https://github.com/mschabhuettl/bentwire/releases/download/v0.15.0/bentwire-0.15.0-aarch64-unknown-linux-gnu.tar.gz
-	sha256sums_aarch64 = c562c9f039d2a6afbadebaf1d3e8265f2431c0bbca3244d2234e9249eeca2922
+	source_x86_64 = https://github.com/mschabhuettl/bentwire/releases/download/v0.17.0/bentwire-0.17.0-x86_64-unknown-linux-gnu.tar.gz
+	sha256sums_x86_64 = 3956e3a138d8c306f16d2e49dec2bc837bce0006f57b0de8e5e76b00b7378746
+	source_aarch64 = https://github.com/mschabhuettl/bentwire/releases/download/v0.17.0/bentwire-0.17.0-aarch64-unknown-linux-gnu.tar.gz
+	sha256sums_aarch64 = d1c8b2ef84e5a8dfd7b3af901ce5021a11b827e842d002b9a3d61b3997142522
 
 pkgname = bentwire-bin

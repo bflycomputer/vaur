@@ -1,18 +1,18 @@
 # Maintainer: Anas Elgarhy <anas.elgarhy.dev@gmail.com>
 # Maintainer: Eric Kochen <eric@getpurple.sh>
 pkgname=purple
-pkgver=4.1.1
+pkgver=4.5.0
 pkgrel=1
 pkgdesc='Terminal SSH manager with provider sync, tunnels, containers and an MCP server'
 arch=('x86_64' 'aarch64')
 url='https://github.com/erickochen/purple'
 license=('MIT')
-depends=('gcc-libs' 'openssh')
+depends=('glibc' 'libgcc' 'openssh')
 makedepends=('cargo')
-options=(!lto)
+options=(!lto !debug)
 conflicts=('purple-git' 'purple-bin')
 source=("$pkgname-$pkgver.tar.gz::$url/archive/refs/tags/v$pkgver.tar.gz")
-sha256sums=('226937ba34b922c98fd46004c18c9294229f9150198dd25b7303668165da9435')
+sha256sums=('8d9837508bcf9423cc062121512786adea4ee1b7a3808dcc1c1da85a8c29b9e4')
 
 prepare() {
     cd "$pkgname-$pkgver"
@@ -31,6 +31,7 @@ package() {
     cd "$pkgname-$pkgver"
     install -Dm0755 -t "$pkgdir/usr/bin" 'target/release/purple'
     install -Dm644 -t "$pkgdir/usr/share/licenses/$pkgname/" LICENSE
+    echo "paru -S $pkgname" | install -Dm644 /dev/stdin "$pkgdir/usr/lib/purple/update-command"
     install -Dm644 -t "$pkgdir/usr/share/doc/$pkgname/" README.md
 }
 

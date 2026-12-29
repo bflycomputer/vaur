@@ -1,0 +1,18 @@
+pkgbase = llama-v-bin
+	pkgdesc = GGUF LLM inference engine with llama.cpp-compatible CLI/server (prebuilt)
+	pkgver = 0.2.0
+	pkgrel = 1
+	url = https://vlang-science.github.io/llama.v/
+	arch = x86_64
+	license = MIT
+	depends = glibc
+	optdepends = vulkan-icd-loader: Vulkan runtime for GPU-accelerated builds
+	optdepends = ffmpeg: Video frame extraction support for multimodal GGUF models
+	provides = llama-v
+	conflicts = llama-v
+	options = !strip
+	options = !debug
+	source_x86_64 = llama-v-0.2.0-linux-x86_64-cpu.tar.gz::https://github.com/vlang-science/llama.v/releases/download/v0.2.0/llama-v-linux-x86_64-cpu.tar.gz
+	sha256sums_x86_64 = dc21ec8e779cda5eb599ba62aa2ab7a2f78e9a30d482a106a7facce8dcf46397
+
+pkgname = llama-v-bin

@@ -1,7 +1,7 @@
-# Maintainer: Jonatan Jonasson <notes@madeingotland.com>
+# Maintainer: Jonatan Jonasson <notes@madeingotland.com> https://aur.archlinux.org/account/Notes
 
 pkgname=blud-bin
-pkgver=0.13.2
+pkgver=0.26.0
 pkgrel=1
 pkgdesc='Unofficial native app for T3 Code: see which coding agent needs you, and read, answer and steer them all'
 arch=('x86_64')
@@ -16,6 +16,7 @@ depends=(
   'libgcc'
   'libxcb'
   'libxkbcommon'
+  'openssl'
   'ttf-font'
   'vulkan-driver'
   'vulkan-icd-loader'
@@ -34,7 +35,6 @@ provides=('blud')
 conflicts=('blud')
 options=('!debug' '!strip')
 source=("$url/releases/download/v$pkgver/blud-$pkgver-linux-x86_64.tar.gz")
-sha256sums=('a7ef1932a3133f59b9a28718562e3cde0970b70fa06192831652d4d9cb6a6d46')
 
 package() {
   cd "blud-$pkgver-linux-x86_64"
@@ -42,6 +42,7 @@ package() {
   install -Dm755 blud "$pkgdir/usr/lib/blud/blud"
   install -Dm755 lib/libwgpu_native.so "$pkgdir/usr/lib/blud/lib/libwgpu_native.so"
   install -Dm644 -t "$pkgdir/usr/lib/blud/fonts" fonts/*.ttf
+  install -Dm644 -t "$pkgdir/usr/lib/blud/sounds" sounds/*.wav
   install -Dm644 -t "$pkgdir/usr/lib/blud/plates" plates/plates.js
   install -d "$pkgdir/usr/bin"
   ln -s /usr/lib/blud/blud "$pkgdir/usr/bin/blud"
@@ -51,3 +52,4 @@ package() {
   install -Dm644 LICENSE "$pkgdir/usr/share/licenses/$pkgname/LICENSE"
   install -Dm644 -t "$pkgdir/usr/share/licenses/$pkgname" licenses/*.txt
 }
+sha256sums=('f95e489490628bc1d376384bbead4cd42f4112e4129472f8d8edf07ff369b2b3')

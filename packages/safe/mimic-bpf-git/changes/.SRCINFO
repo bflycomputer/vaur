@@ -1,0 +1,24 @@
+pkgbase = mimic-bpf-git
+	pkgdesc = eBPF UDP -> TCP obfuscator
+	pkgver = 0.7.2.r18.7586fd3
+	pkgrel = 1
+	url = https://github.com/hack3ric/mimic
+	arch = x86_64
+	arch = aarch64
+	arch = riscv64
+	license = GPL-2.0-only
+	makedepends = git
+	makedepends = clang
+	makedepends = bpf
+	makedepends = ruby-ronn-ng
+	makedepends = libxdp
+	depends = glibc
+	depends = libgcc
+	depends = libbpf
+	optdepends = libxdp: Load multiple XDP programs on one network interface
+	provides = mimic-bpf
+	conflicts = mimic-bpf
+	source = git+https://github.com/hack3ric/mimic#branch=master
+	b2sums = SKIP
+
+pkgname = mimic-bpf-git

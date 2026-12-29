@@ -1,6 +1,14 @@
 post_install() {
   echo 'Start AsciiWm from your Wayland desktop with: asciiwm'
   echo 'Or choose AsciiWm on the login screen to use it as the window manager.'
+  post_upgrade
+}
+
+post_upgrade() {
+  echo 'AsciiWm: log out and back in, or reopen the AsciiWm window to use this version.'
+  echo 'Unmodified configs update automatically. For a custom config.toml, choose Keep my config or Use new defaults.'
+  echo 'New defaults save your old file as config.toml.previous. You can log out later.'
+  echo 'On next launch, AsciiWm will ask whether to use ASCII icons in supported file managers.'
 }
 
 post_remove() {

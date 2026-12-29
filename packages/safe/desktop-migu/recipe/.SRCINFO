@@ -1,0 +1,25 @@
+pkgbase = desktop-migu
+	pkgdesc = Interactive 3D desktop pet
+	pkgver = 0.2.2
+	pkgrel = 1
+	url = https://github.com/mercen-lee/desktop-migu
+	arch = x86_64
+	arch = aarch64
+	license = MIT
+	license = OFL-1.1
+	makedepends = cargo
+	makedepends = pkgconf
+	depends = alsa-lib
+	depends = libx11
+	depends = libxkbcommon
+	depends = wayland
+	depends = vulkan-icd-loader
+	optdepends = mesa: OpenGL fallback and software Vulkan
+	optdepends = pipewire-audio: PipeWire ALSA support
+	optdepends = gnome-shell: desktop integration on GNOME Wayland through the bundled extension
+	provides = migu
+	conflicts = migu
+	source = desktop-migu-0.2.2.tar.gz::https://github.com/mercen-lee/desktop-migu/archive/refs/tags/v0.2.2.tar.gz
+	sha256sums = 8dd0c10e6a6849db671a6b5125548d710b2064f491c7981c9c816c2d00d035a2
+
+pkgname = desktop-migu

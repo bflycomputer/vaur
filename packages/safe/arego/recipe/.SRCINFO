@@ -1,6 +1,6 @@
 pkgbase = arego
 	pkgdesc = Design with HTML and CSS on a native canvas
-	pkgver = 1.1.0
+	pkgver = 1.1.7
 	pkgrel = 1
 	url = https://arego.design
 	arch = x86_64
@@ -24,12 +24,12 @@ pkgbase = arego
 	depends = desktop-file-utils
 	optdepends = vulkan-driver: GPU rendering (mesa provides one)
 	optdepends = xdg-desktop-portal-impl: open and save dialogs (from your desktop, or xdg-desktop-portal-gtk)
-	optdepends = org.freedesktop.secrets: stay signed in and remember your Figma token (gnome-keyring, kwallet, keepassxc)
+	optdepends = org.freedesktop.secrets: keep your session in a keyring and remember your Figma token (gnome-keyring, kwallet, keepassxc)
 	options = !strip
 	options = !debug
-	source_x86_64 = Arego-1.1.0-linux-x86_64.tar.gz::https://releases.arego.design/v1.1.0/Arego-1.1.0-linux-x86_64.tar.gz
-	sha256sums_x86_64 = 12df3bd74ee5238915f0daf431f5700f150aaa690122a4fed93f0d7ca711425d
-	source_aarch64 = Arego-1.1.0-linux-arm64.tar.gz::https://releases.arego.design/v1.1.0/Arego-1.1.0-linux-arm64.tar.gz
-	sha256sums_aarch64 = f435f8248fc6512b153e1945083e347838c27868d4df41b684c6a5120cff7931
+	source_x86_64 = Arego-1.1.7-linux-x86_64.tar.gz::https://releases.arego.design/v1.1.7/Arego-1.1.7-linux-x86_64.tar.gz
+	sha256sums_x86_64 = 65b47c75e2fb6f975bbeb4d9d53282802b3462f6fd40e1049c95d5d22212e552
+	source_aarch64 = Arego-1.1.7-linux-arm64.tar.gz::https://releases.arego.design/v1.1.7/Arego-1.1.7-linux-arm64.tar.gz
+	sha256sums_aarch64 = d7f587cb18d4282d69154cfe0b30c808f969e629cb912ccb3f314c7385ef11fb
 
 pkgname = arego

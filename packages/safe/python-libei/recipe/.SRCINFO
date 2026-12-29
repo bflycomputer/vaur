@@ -1,0 +1,19 @@
+pkgbase = python-libei
+	pkgdesc = Python bindings for libei, libeis and liboeffis — the Wayland input-emulation libraries.
+	pkgver = 0.8.6
+	pkgrel = 1
+	url = https://github.com/ctrondlp/python-libei
+	arch = any
+	license = MIT
+	checkdepends = python-pytest
+	makedepends = python-build
+	makedepends = python-installer
+	makedepends = python-setuptools
+	makedepends = python-wheel
+	depends = libei
+	depends = python
+	optdepends = python-gobject: RemoteDesktop portal over D-Bus
+	source = python-libei-0.8.6.tar.gz::https://github.com/ctrondlp/python-libei/archive/refs/tags/v0.8.6.tar.gz
+	sha256sums = 66c1d280b292c20899ffea74d5670ae96a970e7e7d1f3577a77048e07f583784
+
+pkgname = python-libei

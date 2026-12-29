@@ -1,7 +1,7 @@
 pkgbase = lfc
 	pkgdesc = A multi-platform proxy client based on the Concord core with LazyCat network support
 	pkgver = 0.9.7
-	pkgrel = 5
+	pkgrel = 7
 	url = https://github.com/xxnuo/lfc
 	install = lfc.install
 	arch = x86_64
@@ -24,9 +24,9 @@ pkgbase = lfc
 	optdepends = polkit: for installing the privileged TUN helper service
 	options = !strip
 	options = !debug
-	source_x86_64 = lfc-0.9.7-4-linux-amd64.rpm::https://github.com/xxnuo/lfc/releases/download/v0.9.7-4/lfc-0.9.7-4-linux-amd64.rpm
-	sha256sums_x86_64 = f1c933451121c2e851b4fefef31d61e92a0e521619535e007158c2013fa9566d
-	source_aarch64 = lfc-0.9.7-4-linux-arm64.rpm::https://github.com/xxnuo/lfc/releases/download/v0.9.7-4/lfc-0.9.7-4-linux-arm64.rpm
-	sha256sums_aarch64 = 79e5c9c900aebcfab8588e81f785ed9e0fa490cd88638bc92f71727343b45080
+	source_x86_64 = lfc-0.9.7-7-linux-amd64.rpm::https://github.com/xxnuo/lfc/releases/download/v0.9.7-7/lfc-0.9.7-7-linux-amd64.rpm
+	sha256sums_x86_64 = 94353edb45785a7ed77257981f4789a237ec79ecfad5d9e335e000653e36cab8
+	source_aarch64 = lfc-0.9.7-7-linux-arm64.rpm::https://github.com/xxnuo/lfc/releases/download/v0.9.7-7/lfc-0.9.7-7-linux-arm64.rpm
+	sha256sums_aarch64 = 95e66265557636580c5d4cc687ae299bb846599882d3339d2733b22dfd1f0a43
 
 pkgname = lfc
