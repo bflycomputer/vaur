@@ -2,7 +2,7 @@
 # Portable builds only in rgy-search-bin; never detect builder CPU in package().
 pkgname=rgy-search-bin
 install='rgy-search-bin.install'
-pkgver=0.9.0
+pkgver=0.9.3
 pkgrel=1
 pkgdesc="Whole-filesystem name search and content search in one stack (portable binary release)"
 arch=('x86_64' 'aarch64')
@@ -20,16 +20,15 @@ optdepends=(
     'fontconfig: system font discovery for the CAS font picker'
     'libglvnd: optional hardware-accelerated 2D/3D plots (calc.plot_gpu = true)'
     'mesa: OpenGL/EGL drivers for optional GPU plots (calc.plot_gpu = true)'
-    'glib2: provides gdbus for Wayland GlobalShortcuts portal support'
     'xdg-desktop-portal: Wayland GlobalShortcuts portal backend (KDE, GNOME, Hyprland)'
 )
 provides=('rgy-search')
 conflicts=('rgy-search' 'rgy-search-avx2-bin' 'rgy-search-znver4-bin' 'rgy-search-git')
 options=('!strip' '!debug')
-source_x86_64=('rgy-v0.9.0-x86_64-linux.tar.gz::https://github.com/danalec/rgy/releases/download/rgy-v0.9.0/rgy-v0.9.0-x86_64-linux.tar.gz')
-sha256sums_x86_64=('3b27c46fdef98eab081e480b8a26b0b76f598c144f777835346305890f0cdc37')
-source_aarch64=('rgy-v0.9.0-aarch64-linux.tar.gz::https://github.com/danalec/rgy/releases/download/rgy-v0.9.0/rgy-v0.9.0-aarch64-linux.tar.gz')
-sha256sums_aarch64=('28eaa2bf4d6e797f79e455a4746112a65dfd6bb891eb890e34a8e8e560095a4f')
+source_x86_64=('rgy-v0.9.3-x86_64-linux.tar.gz::https://github.com/danalec/rgy/releases/download/rgy-v0.9.3/rgy-v0.9.3-x86_64-linux.tar.gz')
+sha256sums_x86_64=('2be4005745a2926f14d65cb86283a3605e3fc9c5748cc306c161a3d58a1be9f1')
+source_aarch64=('rgy-v0.9.3-aarch64-linux.tar.gz::https://github.com/danalec/rgy/releases/download/rgy-v0.9.3/rgy-v0.9.3-aarch64-linux.tar.gz')
+sha256sums_aarch64=('95d9f6516ff0d76f35dc01456cd223eb7b4a69f7b754333c772025da8b8e2c36')
 
 package() {
     cd "${srcdir}"
@@ -41,6 +40,9 @@ package() {
     install -Dm644 README.md "${pkgdir}/usr/share/doc/${pkgname}/README.md"
     install -Dm644 MANUAL.md "${pkgdir}/usr/share/doc/${pkgname}/MANUAL.md"
     install -Dm644 FORMATS.md "${pkgdir}/usr/share/doc/${pkgname}/FORMATS.md"
+    if [[ -f PRIVACY.md ]]; then
+        install -Dm644 PRIVACY.md "${pkgdir}/usr/share/doc/${pkgname}/PRIVACY.md"
+    fi
     if [[ -d docs ]]; then
         install -d "${pkgdir}/usr/share/doc/${pkgname}/docs"
         cp -a docs/. "${pkgdir}/usr/share/doc/${pkgname}/docs/"

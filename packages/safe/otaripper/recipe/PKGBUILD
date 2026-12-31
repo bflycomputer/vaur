@@ -1,6 +1,6 @@
 # Maintainer: Syed Insaf <syedinsaf@proton.me>
 pkgname=otaripper
-pkgver=3.7.0
+pkgver=3.8.1
 pkgrel=1
 pkgdesc="Ultra-fast partition extractor for Android OTA files (source)"
 arch=('x86_64' 'aarch64')
@@ -12,7 +12,7 @@ provides=('otaripper')
 conflicts=('otaripper-bin' 'otaripper-git')
 options=('!lto')
 source=("$pkgname-$pkgver.tar.gz::$url/archive/refs/tags/v$pkgver.tar.gz")
-sha256sums=('c4c78dea445c780269acc676202884612cc9eb5ce74acec80af5f8c9bc3ed1de')
+sha256sums=('ba98ef7c23e0a5e8ff82a47eab5453c3dfac4d7cb5dc824f1b7b4bd826e341b6')
 
 build() {
   cd "$pkgname-$pkgver"

@@ -1,5 +1,5 @@
 pkgname=vleer-nightly-bin
-pkgver=0.3.0_nightly.20261215.491
+pkgver=0.5.0_nightly.20261229.508
 pkgrel=1
 pkgdesc='Music, but without the subscription (nightly build)'
 arch=('x86_64' 'aarch64')
@@ -18,9 +18,9 @@ source_x86_64=("https://cdn.vleer.app/nightly/Vleer-${_ver}-x86_64.tar.gz"
                "https://cdn.vleer.app/nightly/Vleer-${_ver}-x86_64.tar.gz.minisig")
 source_aarch64=("https://cdn.vleer.app/nightly/Vleer-${_ver}-aarch64.tar.gz"
                 "https://cdn.vleer.app/nightly/Vleer-${_ver}-aarch64.tar.gz.minisig")
-sha256sums_x86_64=('2a94858efa96eacd841d58327189555aaf72ede9bcbc75702e674689f2354840'
+sha256sums_x86_64=('89acab69875f0406eeb60ac8739c4539423e821c5c0cd0c1a97d03920126c23f'
                    'SKIP')
-sha256sums_aarch64=('fafc99f4a15e1c9e7ec2b3ebe74dab52d1dfaf2d506f0005cb6195515e234018'
+sha256sums_aarch64=('cd3f99a36f0a79ee6552250440075f524eecd7e9724a9e5d4781fcc668d38b31'
                     'SKIP')
 
 prepare() {

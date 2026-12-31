@@ -1,9 +1,9 @@
 # Maintainer: Jeremy Asuncion <2176050+codemonkey800@users.noreply.github.com>
 pkgname=serv-cli
-_ver='0.7.0'
-pkgver='0.7.0'
+_ver='0.8.1'
+pkgver='0.8.1'
 pkgrel=1
-pkgdesc='A fast, single-binary static file server with a built-in file browser and viewers'
+pkgdesc='Self-hosted file server with a web file browser, uploads and WebDAV'
 arch=('x86_64' 'aarch64')
 url='https://github.com/codemonkey800/serv'
 license=('MIT')
@@ -13,8 +13,8 @@ options=('!lto')
 optdepends=('ffmpeg: video and audio cover thumbnails, video metadata')
 provides=('serv-cli')
 conflicts=('serv-cli-bin' 'serv-bin')
-source=("$pkgname-$_ver.tar.gz::https://github.com/codemonkey800/serv/releases/download/v0.7.0/source.tar.gz")
-sha256sums=('a850007e627ef73a7df1328ed085e729b92dee25700ee643bbc28a2b788db9bf')
+source=("$pkgname-$_ver.tar.gz::https://github.com/codemonkey800/serv/releases/download/v0.8.1/source.tar.gz")
+sha256sums=('8437a88081dd7cfc71e328e596d9aa4287a123be6b146103d9547f8b702fde74')
 
 prepare() {
   cd "$srcdir/serv-cli-$_ver"

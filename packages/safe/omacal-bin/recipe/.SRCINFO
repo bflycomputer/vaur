@@ -1,17 +1,19 @@
 pkgbase = omacal-bin
 	pkgdesc = Native desktop calendar for Google Calendar, iCloud and any CalDAV server
-	pkgver = 6.17.0
-	pkgrel = 1
+	pkgver = 6.22.0
+	pkgrel = 2
 	url = https://omacal.app/
 	arch = x86_64
-	license = unknown
+	license = MIT
 	depends = hicolor-icon-theme
 	depends = webkit2gtk-4.1
 	depends = gtk3
 	depends = libayatana-appindicator
 	provides = omacal
 	conflicts = omacal
-	source = omacal-bin-6.17.0.deb::https://github.com/x3me/omacal/releases/download/v6.17.0/omacal_6.17.0_amd64.deb
-	sha256sums = 2201667a24ad03643942f25ac533ced515fa736bf6a70af8b2323175f1795029
+	source = omacal-bin-6.22.0.deb::https://github.com/x3me/omacal/releases/download/v6.22.0/omacal_6.22.0_amd64.deb
+	source = LICENSE-6.22.0::https://raw.githubusercontent.com/x3me/omacal/v6.22.0/LICENSE
+	sha256sums = 9b2fbefe2e1e7ae7cdc2c369bcc15430d869c7f8f9dae6058bc1098528abd856
+	sha256sums = 6d6c6bf89ad055436e423034485b18882a00ce3a1aa0464a3377d2f0c6d9f622
 
 pkgname = omacal-bin

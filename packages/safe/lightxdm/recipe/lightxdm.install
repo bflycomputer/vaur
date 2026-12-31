@@ -1,16 +1,7 @@
 post_install() {
     cat <<'AURGEN_MESSAGES'
-lightXDM is installed, but nothing is set up yet. As your regular user, run: lightxdm-install
+If lightXDM is not set up on this computer yet, run as your regular user: lightxdm-install
 The first install on a clean machine records your account as the TTY1 login owner. Preview with lightxdm-install --de <id> --dry-run.
-AURGEN_MESSAGES
-}
-
-post_upgrade() {
-    cat <<'AURGEN_MESSAGES'
-Security: lightXDM 1.1.0 and older wrote a keyring line to /etc/pam.d/login that can accept a wrong password when no other rule there decides. The stock Arch login file is not affected. Updating the package does not replace the line: run lightxdm-update in a terminal as the account that set lightXDM up, and answer y when it asks whether that account is the owner. lightxdm-install --doctor tells whether the line is still there.
-The update asks only while there is no owner record (/etc/lightxdm/owner-uid). Until there is one, it leaves PAM unchanged and sudo lightxdm-uninstall stops. sudo lightxdm-install --set-owner <user> records the owner without an update.
-Each configured user can run lightxdm-update to refresh their home files. Only the machine login owner updates shared login settings.
-lightxdm-update --dry-run shows the current owner and planned changes. When an owner is already recorded, skip --set-owner during routine upgrades; use it only to deliberately transfer ownership to another account.
 AURGEN_MESSAGES
 }
 

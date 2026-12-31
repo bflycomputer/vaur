@@ -1,0 +1,26 @@
+pkgbase = soroi-jukebox-bin
+	pkgdesc = A small player for Spotify: search, playlists, mixes that sort your songs, the queue and devices, with Rosé Pine themes (prebuilt binary)
+	pkgver = 0.2.1
+	pkgrel = 1
+	url = https://github.com/soroistack/soroi-desktop
+	arch = x86_64
+	license = MIT
+	depends = gcc-libs
+	depends = glibc
+	depends = libglvnd
+	depends = libxkbcommon
+	depends = wayland
+	depends = libx11
+	depends = libxcursor
+	depends = libxi
+	depends = libxrandr
+	optdepends = xdg-utils: open the Spotify sign-in in the browser
+	optdepends = procps-ng: stop the Spotify player that a crash left behind
+	provides = soroi-jukebox
+	conflicts = soroi-jukebox
+	conflicts = jukebox
+	options = !debug
+	source_x86_64 = jukebox-0.2.1-x86_64.tar.gz::https://github.com/soroistack/soroi-desktop/releases/download/jukebox-v0.2.1/jukebox-v0.2.1-x86_64-unknown-linux-gnu.tar.gz
+	sha256sums_x86_64 = 55eead24a4894da3eec6c138f883d0ba07933c2c2c2eba02f57f805c2176041d
+
+pkgname = soroi-jukebox-bin

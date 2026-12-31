@@ -1,6 +1,6 @@
 pkgbase = rgy-search-avx2-bin
 	pkgdesc = Whole-filesystem name search and content search in one stack (AVX2 x86-64-v3 binary release)
-	pkgver = 0.9.0
+	pkgver = 0.9.3
 	pkgrel = 1
 	url = https://github.com/danalec/rgy
 	install = rgy-search-avx2-bin.install
@@ -18,7 +18,6 @@ pkgbase = rgy-search-avx2-bin
 	optdepends = fontconfig: system font discovery for the CAS font picker
 	optdepends = libglvnd: optional hardware-accelerated 2D/3D plots (calc.plot_gpu = true)
 	optdepends = mesa: OpenGL/EGL drivers for optional GPU plots (calc.plot_gpu = true)
-	optdepends = glib2: provides gdbus for Wayland GlobalShortcuts portal support
 	optdepends = xdg-desktop-portal: Wayland GlobalShortcuts portal backend (KDE, GNOME, Hyprland)
 	provides = rgy-search
 	provides = rgy-search-bin
@@ -28,7 +27,7 @@ pkgbase = rgy-search-avx2-bin
 	conflicts = rgy-search-git
 	options = !strip
 	options = !debug
-	source = rgy-v0.9.0-avx2-linux.tar.gz::https://github.com/danalec/rgy/releases/download/rgy-v0.9.0/rgy-v0.9.0-avx2-linux.tar.gz
-	sha256sums = d432c43cf2c258adeaef7f41cbfa2e002031451a3cba360773c319c111566b2e
+	source = rgy-v0.9.3-avx2-linux.tar.gz::https://github.com/danalec/rgy/releases/download/rgy-v0.9.3/rgy-v0.9.3-avx2-linux.tar.gz
+	sha256sums = 3abcda0aa04e4fc65fdd48f31a3d5adf739b65a6eb55c5e7eb4b5834dc2633b3
 
 pkgname = rgy-search-avx2-bin

@@ -1,6 +1,6 @@
 pkgbase = ghostex-bin
 	pkgdesc = Native AI agent workspaces with terminals and an embedded browser (prebuilt)
-	pkgver = 14.3.0
+	pkgver = 15.0.2
 	pkgrel = 1
 	url = https://github.com/maddada/Ghostex
 	arch = x86_64
@@ -28,13 +28,13 @@ pkgbase = ghostex-bin
 	depends = fontconfig
 	depends = wmctrl
 	depends = hicolor-icon-theme
-	provides = ghostex=14.3.0
+	provides = ghostex=15.0.2
 	conflicts = ghostex
 	options = !strip
 	options = !debug
-	source = ghostex-14.3.0-linux-x64.tar.zst::https://github.com/maddada/Ghostex/releases/download/v14.3.0/ghostex-14.3.0-linux-x64.tar.zst
-	source = ghostex-14.3.0-LICENSE::https://raw.githubusercontent.com/maddada/Ghostex/v14.3.0/LICENSE
-	sha256sums = 8764661d8338a0e789e50e78b2ad9f84f4b7c247826418a568edf06e0aef5f98
+	source = ghostex-15.0.2-linux-x64.tar.zst::https://github.com/maddada/Ghostex/releases/download/v15.0.2/ghostex-15.0.2-linux-x64.tar.zst
+	source = ghostex-15.0.2-LICENSE::https://raw.githubusercontent.com/maddada/Ghostex/v15.0.2/LICENSE
+	sha256sums = 4f1d4f713839f64d232167a397948f85968aca491e5422fdf27e43daf895a2e1
 	sha256sums = 50c3e6ee30c68e93ebed3e549770999eaee10b88618588d57c9d5355d0996509
 
 pkgname = ghostex-bin

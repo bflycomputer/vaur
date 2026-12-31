@@ -1,0 +1,23 @@
+pkgbase = kaltvox-bin
+	pkgdesc = Fast local desktop music player built with Rust and Tauri (prebuilt binary)
+	pkgver = 0.1.5
+	pkgrel = 1
+	url = https://github.com/BlucherSKK/KaltVox
+	arch = x86_64
+	arch = aarch64
+	license = GPL-3.0-or-later
+	depends = alsa-lib
+	depends = gcc-libs
+	depends = glibc
+	depends = gtk3
+	depends = hicolor-icon-theme
+	depends = webkit2gtk-4.1
+	optdepends = xdg-desktop-portal: native folder chooser dialog
+	provides = kaltvox
+	conflicts = kaltvox
+	source_x86_64 = https://github.com/BlucherSKK/KaltVox/releases/download/v0.1.5/kaltvox-v0.1.5-linux-x86_64-gnu.tar.gz
+	sha256sums_x86_64 = 78042ca470a37a42f76409320ada35673a19a7fbe2dc3efc5f28367afacd3e54
+	source_aarch64 = https://github.com/BlucherSKK/KaltVox/releases/download/v0.1.5/kaltvox-v0.1.5-linux-aarch64-gnu.tar.gz
+	sha256sums_aarch64 = 8213298c6ce6d679ca2b970816997c708d6ffd931c18525f5fa38b74bb77b9d4
+
+pkgname = kaltvox-bin

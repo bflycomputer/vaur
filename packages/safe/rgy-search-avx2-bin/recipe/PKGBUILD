@@ -2,7 +2,7 @@
 # Portable builds only in rgy-search-bin; never detect builder CPU in package().
 pkgname=rgy-search-avx2-bin
 install='rgy-search-avx2-bin.install'
-pkgver=0.9.0
+pkgver=0.9.3
 pkgrel=1
 pkgdesc="Whole-filesystem name search and content search in one stack (AVX2 x86-64-v3 binary release)"
 arch=('x86_64')
@@ -20,14 +20,13 @@ optdepends=(
     'fontconfig: system font discovery for the CAS font picker'
     'libglvnd: optional hardware-accelerated 2D/3D plots (calc.plot_gpu = true)'
     'mesa: OpenGL/EGL drivers for optional GPU plots (calc.plot_gpu = true)'
-    'glib2: provides gdbus for Wayland GlobalShortcuts portal support'
     'xdg-desktop-portal: Wayland GlobalShortcuts portal backend (KDE, GNOME, Hyprland)'
 )
 provides=('rgy-search' 'rgy-search-bin')
 conflicts=('rgy-search' 'rgy-search-bin' 'rgy-search-znver4-bin' 'rgy-search-git')
 options=('!strip' '!debug')
-source=('rgy-v0.9.0-avx2-linux.tar.gz::https://github.com/danalec/rgy/releases/download/rgy-v0.9.0/rgy-v0.9.0-avx2-linux.tar.gz')
-sha256sums=('d432c43cf2c258adeaef7f41cbfa2e002031451a3cba360773c319c111566b2e')
+source=('rgy-v0.9.3-avx2-linux.tar.gz::https://github.com/danalec/rgy/releases/download/rgy-v0.9.3/rgy-v0.9.3-avx2-linux.tar.gz')
+sha256sums=('3abcda0aa04e4fc65fdd48f31a3d5adf739b65a6eb55c5e7eb4b5834dc2633b3')
 
 package() {
     cd "${srcdir}"
@@ -39,6 +38,9 @@ package() {
     install -Dm644 README.md "${pkgdir}/usr/share/doc/${pkgname}/README.md"
     install -Dm644 MANUAL.md "${pkgdir}/usr/share/doc/${pkgname}/MANUAL.md"
     install -Dm644 FORMATS.md "${pkgdir}/usr/share/doc/${pkgname}/FORMATS.md"
+    if [[ -f PRIVACY.md ]]; then
+        install -Dm644 PRIVACY.md "${pkgdir}/usr/share/doc/${pkgname}/PRIVACY.md"
+    fi
     if [[ -d docs ]]; then
         install -d "${pkgdir}/usr/share/doc/${pkgname}/docs"
         cp -a docs/. "${pkgdir}/usr/share/doc/${pkgname}/docs/"

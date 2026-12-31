@@ -2,7 +2,7 @@
 # Contributor: wszqkzqk
 
 pkgname=wechat-bin
-pkgver=4.1.13.26
+pkgver=4.1.13.29
 pkgrel=1
 epoch=
 pkgdesc="微信是一种生活方式. This is a repackage of WeChat."
@@ -18,34 +18,30 @@ replaces+=()
 
 depends=(
 	"nss"
-	"xcb-util-renderutil"
 	"xcb-util-keysyms"
-	"xcb-util-image"
-	"xcb-util-wm"
-	"libxkbcommon-x11"
 	"libxkbcommon"
 	"libxcb"
-	"gcc-libs"
+	"systemd-libs"
+	"libstdc++"
+	"libgcc"
+	"libatomic"
 	"nspr"
 	"glibc"
 	"zlib"
 	"libxcomposite"
 	"glib2"
-	"libxrender"
 	"libxext"
 	"alsa-lib"
 	"dbus"
 	"libxrandr"
 	"fontconfig"
 	"pango"
-	"freetype2"
 	"libxfixes"
 	"cairo"
 	"libx11"
 	"expat"
 	"libvlc"
 	"libxdamage"
-	"libdrm"
 	"mesa"
 	"libglvnd"
 	"libpulse"
